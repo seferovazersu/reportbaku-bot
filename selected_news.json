@@ -1,42 +1,43 @@
 [
   {
-    "source": "Trend.az",
-    "title": "Qiymətli metallar bazarının həftəlik icmalı",
+    "image_url": "https://cdn4.telesco.pe/file/pA3gEbrgwOkaXOZZPxTpuLjdJWerguGUeKbTATnk0f56WsK9HWIVU5afa6POPYoFUwWDyt4k8sQMEbqchMVJqcFcBxUG9xntykC-FwLPcAeaobcsY3rmcR_y9ivPhD3l1cl4sEy4NVWIiTBFeEcx6yQk6pYGsW9esGizPe15sJxdhw1psqD_aJqRZ1604CMUaT3ijHTD7Z516Su3Ujn-pAVg4QehslFgHBI5obLdLfNt7CWTZPfrkr6-a5zSLtRJEv8kWR0T_xeEIscGkGr-xFgadXJrlSocH6NUZTNOlP3C4ndp3PS45BeC1jdwcxoDXBbVCDraxotqTKHOvQ1bxg.jpg",
+    "source": "Daxili İşlər Nazirliyi",
+    "title": "📊 Noyabrın 27-də polis tərəfindən: - 57 cinayətin açılması təmin olunub (51-i cari, 6-sı əvvəlki dövrlərdən).",
+    "snippet": "📊 Noyabrın 27-də polis tərəfindən: - 57 cinayətin açılması təmin olunub (51-i cari, 6-sı əvvəlki dövrlərdən). - 107 axtarışda olan şəxs saxlanılıb (81-i borclu şəxs). - 54 cinayət törətməkdə şübhəli bilinən şəxs saxlanılıb. - 8 itkin kimi axtarılan şəxs tapılıb. - 22 narkotik, 6 qanunsuz silah-sursat faktı aşkarlanıb. - Dələduzluğa görə axtarışda olan 8 nəfər saxlanılıb. - 1 avtomat silahı, 1 qumbara, 1 alışdırıcı, 5 tüfəng, 3 patron darağı və 394 ədəd müxtəlif çaplı patron aşkar edilərək götürülüb.",
+    "needs_fulltext": false,
+    "link": "https://t.me/polisazerbaycan/7085",
+    "published": "2026-11-28T07:00:26+00:00"
+  },
+  {
+    "source": "Sia.az",
+    "title": "“Mehriban xanım Əliyevanın çoxşaxəli fəaliyyəti: humanizm, sosial qayğı və xalqa xidmət nümunəsi”",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/business/4251679.html",
-    "published": "2026-11-28T11:23:00+00:00"
+    "link": "https://sesqazeti.az/news/social/1377417.html",
+    "published": "2026-11-28T13:17:00+00:00"
   },
   {
-    "source": "Day.az",
-    "title": "Həftə sonu üçün hava proqnozu",
-    "snippet": "Milli Hidrometeorologiya Xidmətinin məlumatına əsasən Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir. Səhər bəzi yerlərdə zəif duman, az çiskin olacaq. Mülayim şimal-qərb küləyi əsəcək. Day.Az xəbər verir ki, havanın temperaturu gecə 7-10° isti, gündüz 12-15° isti olacaq.",
+    "source": "Oxu.az",
+    "title": "Müəllim işləmək üçün magistr təhsili məcburi olacaq?",
+    "snippet": "Təhsil eksperti Elşən Qafarov orta məktəblərdə müəllimlərin işə qəbulu ilə bağlı yeni təkliflə çıxış edib. O, pedaqoji fəaliyyətlə məşğul olmaq istəyənlər üçün magistratura təhsilini məcburi şərt kimi təklif edir.",
     "needs_fulltext": false,
-    "link": "https://news.day.az/azerinews/1877806.html",
-    "published": "2026-11-28T08:12:23+00:00"
-  },
-  {
-    "source": "Haqqin.az",
-    "title": "Аль Тани заявил о войне с Ираном",
-    "snippet": "Катар находится в состоянии войны с Ираном, заявил экс-премьер эмирата шейх Хамад бин Джасим бин Джабер Аль Тани. «Иран угрожает странам региона из-за чего-то, что эти страны не делали, а сделал...",
-    "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/399706",
-    "published": "2026-11-28T13:32:54+00:00"
-  },
-  {
-    "source": "Minval.az",
-    "title": "Состояние Илона Маска за сутки выросло почти на $40 млрд",
-    "snippet": "Состояние американского предпринимателя Илона Маска за сутки увеличилось на 39,7 млрд долларов, достигнув 859 млрд долларов. Об этом свидетельствуют данные Bloomberg Billionaires Index. Рост состояния...",
-    "needs_fulltext": false,
-    "link": "https://minval.az/news/124564773",
-    "published": "2026-11-28T13:25:56+00:00"
+    "link": "https://oxu.az/cemiyyet/muellim-islemek-ucun-magistr-tehsili-mecburi-olacaq",
+    "published": "2026-11-28T13:36:00+00:00"
   },
   {
     "source": "APA",
-    "title": "Qorlovkada Ukrayna zərbəsi nəticəsində sakin yaralanıb",
+    "title": "Sabahın hava proqnozu açıqlanıb",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://apa.az/europe/qorlovkada-ukrayna-zerbesi-neticesinde-sakin-yaralanib-1018011",
-    "published": "2026-11-28T10:28:59+00:00"
+    "link": "https://apa.az/weather-forecast/sabahin-hava-proqnozu-aciqlanib-1017996",
+    "published": "2026-11-28T08:02:46+00:00"
+  },
+  {
+    "source": "Baku TV",
+    "title": "Sakinlər çuxurları özləri doldururlar",
+    "snippet": "Sakinlər çuxurları özləri doldururlar",
+    "needs_fulltext": true,
+    "link": "https://baku.tv/cemiyyet/sakinler-cuxurlari-ozleri-doldururlar",
+    "published": "2026-11-28T10:35:23+00:00"
   }
 ]
