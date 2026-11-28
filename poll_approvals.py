@@ -397,6 +397,18 @@ def scrub_sources(text):
     return out or re.sub(r"\s+", " ", text or "").strip()
 
 
+def _tg_send_file(method, field, path, data):
+    """Faylı birbaşa Telegram-a multipart ilə göndərir (GitHub linkindən asılı deyil)."""
+    import requests
+    with open(path, "rb") as f:
+        r = requests.post("https://api.telegram.org/bot%s/%s" % (TG_TOKEN, method),
+                          data=data, files={field: f}, timeout=180)
+    j = r.json()
+    if not j.get("ok"):
+        raise ApiError(str(j.get("description", "naməlum xəta"))[:200])
+    return j.get("result") or {}
+
+
 def publish_telegram_channel(post):
     """Eyni paylaşımı Telegram kanalına göndərir, mesajın linkini post["tg_link"]-ə yazır."""
     chan = os.environ.get("TELEGRAM_CHANNEL_ID", "")
@@ -420,16 +432,25 @@ def publish_telegram_channel(post):
             r = tg("sendMediaGroup", {"chat_id": chan, "media": json.dumps(media)})
             msg_id = (r[0] if isinstance(r, list) and r else {}).get("message_id")
         elif post.get("kind") == "reel":
-            url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, MEDIA_BRANCH, post["video"])
-            r = tg("sendVideo", {"chat_id": chan, "video": url, "caption": cap, "supports_streaming": "true"})
+            local = os.path.join("videos_out", post["video"])
+            if os.path.exists(local):
+                r = _tg_send_file("sendVideo", "video", local,
+                                  {"chat_id": chan, "caption": cap, "supports_streaming": "true"})
+            else:
+                url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, MEDIA_BRANCH, post["video"])
+                r = tg("sendVideo", {"chat_id": chan, "video": url, "caption": cap, "supports_streaming": "true"})
             msg_id = (r or {}).get("message_id")
         else:
-            url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, BRANCH, post["image"])
-            r = tg("sendPhoto", {"chat_id": chan, "photo": url, "caption": cap})
+            local = post.get("image", "")
+            if local and os.path.exists(local):
+                r = _tg_send_file("sendPhoto", "photo", local, {"chat_id": chan, "caption": cap})
+            else:
+                url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, BRANCH, post["image"])
+                r = tg("sendPhoto", {"chat_id": chan, "photo": url, "caption": cap})
             msg_id = (r or {}).get("message_id")
-    except ApiError as e:
-        print("  Kanal xətası:", str(e)[:150])
-        return "\n⚠️ Telegram kanalına göndərilmədi (bot admin deyil?)"
+    except Exception as e:
+        print("  Kanal xətası:", str(e)[:200])
+        return "\n⚠️ Telegram kanalına göndərilmədi: %s" % str(e)[:150]
     if msg_id:
         post["tg_link"] = "https://t.me/%s/%s" % (chan.lstrip("@"), msg_id)
         return "\n📣 Telegram kanalına da göndərildi"
