@@ -21380,7 +21380,7 @@
  },
  {
   "created": "2026-11-28T11:58:39.510168+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Nizami rayonunda toylardan telefon oğurlayan şəxs saxlanılıb",
   "summary": "Paytaxtın Nizami rayonunda toy məclislərində qonaqların telefonlarını oğurlayan şübhəli şəxs tutulub. Faktla bağlı cinayət işi başlanılıb və həmin şəxs həbs edilib.",
@@ -21392,11 +21392,14 @@
   "id": "20261128-155817-u-r",
   "kind": "reel",
   "video": "20261128-155817-u-r.mp4",
-  "cover": "20261128-155817-u-r.jpg"
+  "cover": "20261128-155817-u-r.jpg",
+  "published_at": "2026-11-28T12:08:21.339174+00:00",
+  "instagram_id": "18235917589326768",
+  "permalink": "https://www.instagram.com/reel/DgSN-wnMQWt/"
  },
  {
   "created": "2026-11-28T11:58:39.510168+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Nizami rayonunda toylardan telefon oğurlayan şəxs saxlanılıb",
   "summary": "Paytaxtın Nizami rayonunda toy məclislərində qonaqların telefonlarını oğurlayan şübhəli şəxs tutulub. Faktla bağlı cinayət işi başlanılıb və həmin şəxs həbs edilib.",
@@ -21407,6 +21410,9 @@
   "tg_caption": "🚨 Nizami rayonunda toy məclislərinə qatılaraq vətəndaşların mobil telefonlarını oğurlayan şəxs saxlanılıb.\n\nMüəyyən edilib ki, şübhəli şəxs qonaqlar rəqs etmək üçün masadan uzaqlaşdıqları anlardan istifadə edərək oğurluq törədib. O, ümumi dəyəri 3300 manat olan iki telefonu başqa şəxsə 710 manata satıb.\n\nFaktla əlaqədar cinayət işi başlanılıb. Şübhəli şəxs barəsində həbs qətimkan tədbiri seçilib. Hadisə ilə bağlı araşdırmalar davam etdirilir.",
   "id": "20261128-155817-u-s",
   "kind": "story",
-  "image": "posts/20261128-155817-u-s.jpg"
+  "image": "posts/20261128-155817-u-s.jpg",
+  "published_at": "2026-11-28T12:07:43.895489+00:00",
+  "instagram_id": "18014929920005989",
+  "permalink": ""
  }
 ]
