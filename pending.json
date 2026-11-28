@@ -22302,5 +22302,31 @@
   "id": "20261128-184452-03-s",
   "kind": "story",
   "image": "posts/20261128-184452-03-s.jpg"
+ },
+ {
+  "id": "20261128-193915-u",
+  "kind": "news",
+  "created": "2026-11-28T15:39:15.001929+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb.\n\n🔹 74 yaşlı Tapdıq Şabanovun meyiti yaşadığı evdə aşkarlanıb. Meyitin üzərində zorakılıq əlamətləri olmayıb.\n\n🔍 Faktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAII4GsK9XnxpfNAPgfQWCPDcPCvAikVAAIUKGsbn1lZSEJQH-cg5YVTAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qe",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb.\n\n🔹 74 yaşlı Tapdıq",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
