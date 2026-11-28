@@ -22584,7 +22584,7 @@
  },
  {
   "created": "2026-11-28T16:15:26.667695+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti ilə görüşüb",
   "summary": "Türkiyə Prezidenti İstanbulda yunanıstanlı həmkarı ilə bir araya gəlib. Tərəflər ikitərəfli əlaqələri və əməkdaşlıq potensialını müzakirə ediblər.",
@@ -22595,7 +22595,10 @@
   "tg_caption": "🏛 Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti Konstantinos Tasulas ilə görüş keçirib. İstanbulda, Prezident Administrasiyasının Dolmabağça ofisində baş tutan təmasda iki ölkə arasındakı ikitərəfli münasibətlər hərtərəfli müzakirə olunub. Türkiyə lideri münasibətlərin bütün sahələrdə ciddi potensiala malik olduğunu bildirib. O, ölkələr arasında müsbət gündəliyin inkişaf etdirilməsi istiqamətində səylərin davam etdirildiyini vurğulayıb. Tərəflər qarşılıqlı maraq doğuran məsələlər ətrafında fikir mübadiləsi aparıblar.",
   "id": "20261128-201509-u-p",
   "kind": "post",
-  "image": "posts/20261128-201509-u-p.jpg"
+  "image": "posts/20261128-201509-u-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/107",
+  "published_via": "telegram",
+  "published_at": "2026-11-28T16:16:55.673105+00:00"
  },
  {
   "created": "2026-11-28T16:15:26.667695+00:00",
@@ -22615,7 +22618,7 @@
  },
  {
   "created": "2026-11-28T16:15:26.667695+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "DÜNYA",
   "headline": "Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti ilə görüşüb",
   "summary": "Türkiyə Prezidenti İstanbulda yunanıstanlı həmkarı ilə bir araya gəlib. Tərəflər ikitərəfli əlaqələri və əməkdaşlıq potensialını müzakirə ediblər.",
