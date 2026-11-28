@@ -22512,7 +22512,7 @@
  },
  {
   "created": "2026-11-28T16:05:13.193346+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub",
   "summary": "Bakı sakini sosial şəbəkədə kredit elanına aldanaraq dələduzluqla üzləşib. O, əldə etmədiyi kreditə görə aylarla ödəniş etmək məcburiyyətində qaldığını bildirib.",
@@ -22524,5 +22524,31 @@
   "id": "20261128-195842-03-s",
   "kind": "story",
   "image": "posts/20261128-195842-03-s.jpg"
+ },
+ {
+  "id": "20261128-201334-u",
+  "kind": "news",
+  "created": "2026-11-28T16:13:34.003894+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Albaniyada polislə etirazçılar arasında toqquşma olub: Yaralılar var",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAII9WsK_X-04KYlQV-mX2d2243ozCeVAALGrAACn1lZSNi40VMqI04uPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Albaniyada polislə etirazçılar arasında toqquşma olub: Yaralılar var",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Albaniyada polislə etirazçılar arasında toqquşma olub: Yaralılar var",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
