@@ -22687,7 +22687,7 @@
  },
  {
   "created": "2026-11-28T16:58:49.367301+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq",
   "summary": "Sabah paytaxtda və Abşeron yarımadasında hava əsasən yağmursuz keçəcək. Səhər saatlarında bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.",
@@ -22699,7 +22699,10 @@
   "id": "20261128-205826-u-r",
   "kind": "reel",
   "video": "20261128-205826-u-r.mp4",
-  "cover": "20261128-205826-u-r.jpg"
+  "cover": "20261128-205826-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/110",
+  "published_via": "telegram",
+  "published_at": "2026-11-28T17:00:07.630980+00:00"
  },
  {
   "created": "2026-11-28T16:58:49.367301+00:00",
