@@ -21935,19 +21935,20 @@
  },
  {
   "created": "2026-11-28T13:21:13.150519+00:00",
-  "status": "pending",
+  "status": "check",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycan neftinin qiyməti ucuzlaşaraq 101 dollardan aşağı düşdü",
   "summary": "Dünya bazarlarında Azərbaycan neftinin qiyməti geriləyib. “Azeri Light” markalı neftin 1 bareli 101.4 ABŞ dolları olub.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/azeri-lightin-qiymeti-101-dollara-dusdu-530089",
   "sensitive": false,
-  "caption": "Azərbaycan neftinin qiyməti ucuzlaşaraq 101 dollardan aşağı düşdü\n\nDünya bazarında Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. Məlumata əsasən, “Azeri Light” (CIF) markalı neftin 1 barelinin dəyəri 1.37 dollar və ya 1,33% azalaraq 101.4 ABŞ dolları təşkil edib. Xatırladaq ki, əvvəlki gün neftimiz 102.77 ABŞ dollarına satılırdı. Qeyd edək ki, cari ilin dövlət büdcəsində Azərbaycan neftinin 1 barelinin orta qiyməti 65 ABŞ dolları səviyyəsində nəzərdə tutulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #AzəriNefti #İqtisadiyyat #NeftQiymətləri #AzeriLight",
+  "caption": "Azərbaycan neftinin qiyməti ucuzlaşaraq 101 dollardan aşağı düşdü\n\nDünya bazarında Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. Məlumata əsasən, “Azeri Light” (CIF) markalı neftin 1 barelinin dəyəri 1.37 dollar və ya 1,33% azalaraq 101.4 ABŞ dolları təşkil edib. Xatırladaq ki, əvvəlki gün neftimiz 102.77 ABŞ dollarına satılırdı. Qeyd edək ki, cari ilin dövlət büdcəsində Azərbaycan neftinin 1 barelinin orta qiyməti 65 ABŞ dolları səviyyəsində nəzərdə tutulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/98\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #AzəriNefti #İqtisadiyyat #NeftQiymətləri #AzeriLight",
   "tg_caption": "💰 Dünya bazarlarında “Azeri Light” (CIF) markalı Azərbaycan neftinin qiymətində ucuzlaşma müşahidə olunub.\n\nAzərbaycan neftinin 1 barelə olan qiyməti 1.37 dollar və ya 1,33% azalaraq 101.4 ABŞ dolları olub. Ötən gün isə neftimiz 102.77 ABŞ dollarına ticarət edilmişdi.\n\nXatırladaq ki, ölkənin builki dövlət büdcəsində “Azeri Light” markalı Azərbaycan neftinin 1 barelinin orta qiyməti 65 ABŞ dollarından hesablanıb.",
   "id": "20261128-171517-03-r",
   "kind": "reel",
   "video": "20261128-171517-03-r.mp4",
-  "cover": "20261128-171517-03-r.jpg"
+  "cover": "20261128-171517-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/98"
  },
  {
   "created": "2026-11-28T13:21:13.150519+00:00",
@@ -21963,5 +21964,31 @@
   "id": "20261128-171517-03-s",
   "kind": "story",
   "image": "posts/20261128-171517-03-s.jpg"
+ },
+ {
+  "id": "20261128-172528-u",
+  "kind": "news",
+  "created": "2026-11-28T13:25:28.943645+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇹🇷🇮🇱 Batumidə Türkiyə və İsrail klublarının azarkeşləri arasında yenidən qarşıdurma yaşanıb.\n\nNoyabrın 28-də Gürcüstanın Batumi hava limanında Türkiyənin “Beşiktaş” və İsrailin “Hapoel Beer-Şeva” futbol klublarının azarkeşləri arasında qarşıdurma baş verib.\n\nGürcüstan polisi müdaxilə edərək tərəfləri ayırıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIIrWsK1h7HgiXrHhodrlfUQ3SUjcIDAAJiswACn1lRSJIZP94xVvjnPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇹🇷🇮🇱 Batumidə Türkiyə və İsrail klublarının azarkeşləri arasında yenidən qarşıdurma yaşanı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇹🇷🇮🇱 Batumidə Türkiyə və İsrail klublarının azarkeşləri arasında yenidən qarşıdurma yaşanıb.\n\nNoyabrın 28-də Gürcüstanın",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
