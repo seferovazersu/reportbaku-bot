@@ -462,7 +462,7 @@ def run_publish(post, kind, pending, msg):
     cq = {"message": msg}
     post["status"] = "publishing"
     save(pending)  # ikiqat paylaşımın qarşısını almaq üçün əvvəlcədən yazırıq
-    tg_note = publish_telegram_channel(post) if post.get("kind") != "story" else ""
+    tg_note = publish_telegram_channel(post) if (post.get("kind") != "story" and not post.get("tg_link")) else ""
     if post.get("tg_link") and post.get("caption"):
         if "📲 Ətraflı və tam xəbər:" in post["caption"]:
             post["caption"] = re.sub(r"📲 Ətraflı və tam xəbər: \S+",
@@ -470,6 +470,14 @@ def run_publish(post, kind, pending, msg):
         else:
             post["caption"] += "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"]
     result = publish(post)
+    err_text = str(result.get("error", ""))
+    if not result["ok"] and ("2207042" in err_text or "too many actions" in err_text):
+        post["status"] = "pending"          # limit açılanda yenidən basmaq olar
+        post.pop("publish_at", None)
+        save(pending)
+        notify("⏳ Instagram 24 saatlıq API paylaşım limitinə çatıb, post paylaşılmayıb.\n"
+               "Post saxlanıldı. Limit açılanda (təxminən 24 saat sonra) düyməyə yenidən basın.\n\n%s" % post["headline"])
+        return
     if result["ok"]:
         post["status"] = "published"
         post["published_at"] = datetime.now(timezone.utc).isoformat()
