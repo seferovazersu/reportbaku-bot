@@ -47,11 +47,20 @@ def tg_post(method, data, files=None):
         return False
 
 
+def share_rows(id_, kind="post"):
+    """Paylaşım düymələri: hər ikisində / yalnız Instagram / yalnız Telegram / ləğv et."""
+    if kind == "story":
+        return [[{"text": "📷 Instagram-da paylaş", "callback_data": "ig:" + id_}],
+                [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+    return [[{"text": "✅ Hər ikisində", "callback_data": "both:" + id_}],
+            [{"text": "📷 Yalnız Instagram", "callback_data": "ig:" + id_},
+             {"text": "📣 Yalnız Telegram", "callback_data": "tg:" + id_}],
+            [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+
+
 def buttons(ok_text, ok_data, id_):
-    return json.dumps({"inline_keyboard": [[
-        {"text": ok_text, "callback_data": ok_data + ":" + id_},
-        {"text": "⚡ İndi", "callback_data": "now:" + id_}],
-        [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]})
+    kind = "story" if ok_data == "story" else "post"
+    return json.dumps({"inline_keyboard": share_rows(id_, kind)})
 
 
 def notify(text):
@@ -236,10 +245,9 @@ def build_for(e, pending):
             if vid_fid and not e.get("original_audio"):
                 reel["src_video_file_id"] = vid_fid
             pending.append(reel)
-            rows = [[{"text": "🎬 Reels paylaş", "callback_data": "reel:" + rid}, {"text": "⚡ İndi", "callback_data": "now:" + rid}]]
+            rows = share_rows(rid, "post")
             if reel.get("src_video_file_id"):
-                rows.append([{"text": "🔊 Orijinal səsi ilə yenidən", "callback_data": "reelo:" + rid}])
-            rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + rid}])
+                rows.insert(-1, [{"text": "🔊 Orijinal səsi ilə yenidən", "callback_data": "reelo:" + rid}])
             with open(out, "rb") as f:
                 tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
                                       "supports_streaming": "true", "width": VW, "height": VH,

@@ -457,13 +457,36 @@ def publish_telegram_channel(post):
     return "\n⚠️ Kanal mesajı nömrəsi alınmadı"
 
 
-def run_publish(post, kind, pending, msg):
-    """Postu dərhal paylaşır və Telegram mesajını yeniləyir."""
+def send_manual_pack(post):
+    """Limit dolanda: media + mətn Telegram-a gedir, manual paylaşmaq üçün düymə ilə."""
+    kb = {"inline_keyboard": [[{"text": "✋ Manual paylaşdım", "callback_data": "manual:" + post["id"]}],
+                              [{"text": "❌ Ləğv et", "callback_data": "del:" + post["id"]}]]}
+    head = "⛔ Instagram API limiti doldu. Bu postu MANUAL paylaşın, sonra aşağıdakı düyməyə basın:\n\n"
+    cap = post.get("caption") or post.get("headline") or ""
+    if post.get("kind") == "reel":
+        path, meth, field = os.path.join("videos_out", post.get("video", "")), "sendVideo", "video"
+    elif post.get("kind") == "carousel":
+        path = next((i["path"] for i in (post.get("items") or []) if i.get("type") == "image"), None)
+        meth, field = "sendPhoto", "photo"
+    else:
+        path, meth, field = post.get("image"), "sendPhoto", "photo"
+    try:
+        if path and os.path.exists(path):
+            _tg_send_file(meth, field, path, {"chat_id": TG_CHAT, "caption": (head + cap)[:1000],
+                                              "reply_markup": json.dumps(kb)})
+        else:
+            tg("sendMessage", {"chat_id": TG_CHAT, "text": (head + cap)[:4000], "reply_markup": json.dumps(kb)})
+    except Exception as e:
+        print("  Manual paket göndərilmədi:", str(e)[:150])
+
+
+def run_publish(post, kind, pending, msg, channel=True):
+    """Instagram-a (və ya yalnız kanala) paylaşır, Telegram mesajını yeniləyir."""
     cq = {"message": msg}
     post["status"] = "publishing"
-    save(pending)  # ikiqat paylaşımın qarşısını almaq üçün əvvəlcədən yazırıq
-    tg_note = publish_telegram_channel(post) if (post.get("kind") != "story" and not post.get("tg_link")) else ""
-    if post.get("tg_link") and post.get("caption"):
+    save(pending)
+    tg_note = publish_telegram_channel(post) if (channel and kind != "story" and not post.get("tg_link")) else ""
+    if channel and post.get("tg_link") and post.get("caption"):
         if "📲 Ətraflı və tam xəbər:" in post["caption"]:
             post["caption"] = re.sub(r"📲 Ətraflı və tam xəbər: \S+",
                                      "📲 Ətraflı və tam xəbər: " + post["tg_link"], post["caption"], count=1)
@@ -472,11 +495,10 @@ def run_publish(post, kind, pending, msg):
     result = publish(post)
     err_text = str(result.get("error", ""))
     if not result["ok"] and ("2207042" in err_text or "too many actions" in err_text):
-        post["status"] = "pending"          # limit açılanda yenidən basmaq olar
+        post["status"] = "pending"          # limit: post saxlanılır, manual paylaşım təklif olunur
         post.pop("publish_at", None)
         save(pending)
-        notify("⏳ Instagram 24 saatlıq API paylaşım limitinə çatıb, post paylaşılmayıb.\n"
-               "Post saxlanıldı. Limit açılanda (təxminən 24 saat sonra) düyməyə yenidən basın.\n\n%s" % post["headline"])
+        send_manual_pack(post)
         return
     if result["ok"]:
         post["status"] = "published"
@@ -501,6 +523,25 @@ def run_publish(post, kind, pending, msg):
         finish_message(cq, "⚠️ NƏTİCƏ BƏLLİ DEYİL: Instagram-ı əl ilə yoxlayın")
         notify("⚠️ Paylaşım əmri xəta ilə bitdi: %s\nİkiqat paylaşımın qarşısını almaq üçün bu post bağlandı. "
                "Instagram profilinə baxıb yoxlayın.\n\n%s" % (result["error"], post["headline"]))
+
+
+def run_share(post, kind, target, pending, msg):
+    """Hədəfə görə paylaşır: both (IG + kanal), ig (yalnız Instagram), tg (yalnız Telegram kanalı)."""
+    cq = {"message": msg}
+    if target == "tg":
+        note = publish_telegram_channel(post) if kind != "story" else ""
+        if post.get("tg_link"):
+            post["status"] = "published"
+            post["published_via"] = "telegram"
+            post["published_at"] = datetime.now(timezone.utc).isoformat()
+            save(pending)
+            finish_message(cq, "📣 YALNIZ TELEGRAM-A PAYLAŞILDI\n" + post["tg_link"])
+        else:
+            post["status"] = "pending"
+            save(pending)
+            notify("⚠️ Kanala göndərilmədi: %s" % note.strip())
+        return
+    run_publish(post, kind, pending, msg, channel=(target == "both"))
 
 
 def run_scheduled(pending):
@@ -637,6 +678,12 @@ def main():
             continue
 
         kind = post.get("kind", "post")
+        if action == "manual":
+            post["status"] = "manual_done"
+            save(pending)
+            answer(cq, "Qeyd edildi.")
+            finish_message(cq, "✋ MANUAL PAYLAŞILDI (sistem təkrar paylaşmayacaq)")
+            continue
         if action == "reelo":
             if kind != "reel" or not post.get("src_video_file_id"):
                 answer(cq, "Bu Reels üçün orijinal səs seçimi yoxdur.")
@@ -646,15 +693,17 @@ def main():
             answer(cq, "Orijinal səslə hazırlanır...")
             finish_message(cq, "🔊 ORİJİNAL SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
             continue
-        if (action == "pub" and kind not in ("post", "carousel")) or (action == "reel" and kind != "reel") \
-                or (action == "story" and kind != "story") or action not in ("pub", "reel", "story", "now"):
+        target_map = {"both": "both", "pub": "both", "reel": "both", "now": "both", "story": "both",
+                      "ig": "ig", "tg": "tg"}
+        if action not in target_map:
             answer(cq, "Naməlum əmr.")
             continue
-        if post["status"] == "scheduled" and action != "now":
-            answer(cq, "Artıq planlaşdırılıb. ⚡ İndi və ya ❌ ilə dəyişə bilərsiniz.")
+        target = target_map[action]
+        if kind == "story" and target == "both":
+            target = "ig"                    # Story yalnız Instagram-a
+        if kind == "story" and target == "tg":
+            answer(cq, "Story yalnız Instagram-a paylaşılır.")
             continue
-
-        # --- Paylaşım ---
         age = datetime.now(timezone.utc) - datetime.fromisoformat(post["created"])
         if age > timedelta(hours=MAX_AGE_HOURS):
             post["status"] = "expired"
@@ -662,21 +711,8 @@ def main():
             answer(cq, "Vaxtı keçib.")
             finish_message(cq, "⏱ VAXTI KEÇİB (%d saatdan çox)" % MAX_AGE_HOURS)
             continue
-
-        if action != "now":
-            slot = next_slot(pending)
-            if slot and (slot - datetime.fromisoformat(post["created"])) <= timedelta(hours=MAX_AGE_HOURS):
-                post["status"] = "scheduled"
-                post["publish_at"] = slot.isoformat()
-                post["msg"] = slim_msg(cq)
-                save(pending)
-                answer(cq, "Planlaşdırıldı.")
-                finish_message(cq, "🕒 PLANLAŞDIRILDI: %s (Bakı vaxtı)" % (slot + timedelta(hours=4)).strftime("%d.%m %H:%M"),
-                               {"inline_keyboard": [[{"text": "⚡ İndi paylaş", "callback_data": "now:" + post["id"]},
-                                                     {"text": "❌ Ləğv et", "callback_data": "del:" + post["id"]}]]})
-                continue
-        answer(cq, "Reels paylaşılır..." if kind == "reel" else "Paylaşılır...")
-        run_publish(post, kind, pending, slim_msg(cq))
+        answer(cq, "Paylaşılır...")
+        run_share(post, kind, target, pending, slim_msg(cq))
 
     # emal olunmuş düymələri Telegram-dan silmək üçün təsdiqləyirik
     tg("getUpdates", {"offset": max_update + 1, "limit": 1,
