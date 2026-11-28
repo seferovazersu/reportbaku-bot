@@ -22307,26 +22307,77 @@
   "id": "20261128-193915-u",
   "kind": "news",
   "created": "2026-11-28T15:39:15.001929+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb.\n\n🔹 74 yaşlı Tapdıq Şabanovun meyiti yaşadığı evdə aşkarlanıb. Meyitin üzərində zorakılıq əlamətləri olmayıb.\n\n🔍 Faktla bağlı araşdırma aparılır.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAII4GsK9XnxpfNAPgfQWCPDcPCvAikVAAIUKGsbn1lZSEJQH-cg5YVTAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb",
+  "summary": "Yevlax şəhərində 74 yaşlı sakinin meyiti evində aşkar edilib. Meyit üzərində zorakılıq əlamətləri müəyyən olunmayıb.",
+  "caption_text": "Yevlax şəhərində 74 yaşlı kişinin meyiti yaşadığı ünvanda tapılıb. Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb.\n\nAparılan ilkin yoxlama zamanı Tapdıq Şabanovun meyitinin üzərində hər hansı zorakılıq əlamətləri aşkarlanmayıb.\n\nHazırda baş verən hadisə ilə əlaqədar müvafiq araşdırmalar davam etdirilir.",
+  "voiceover": "Yevlaxda 74 yaşlı kişinin meyiti evində tapıldı. Hadisə Əliağa Şıxlinski küçəsində qeydə alınıb. Tapdıq Şabanovun meyitinin üzərində zorakılıq əlamətləri aşkar olunmayıb. Faktla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Yevlax",
+   "#Hadisə",
+   "#Xəbər",
+   "#Araşdırma"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qe",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Yevlaxda",
+   "74 yaşlı kişinin",
+   "meyiti"
+  ],
   "source_note": "",
   "source_title": "🚨 Yevlaxda 74 yaşlı kişinin meyiti tapılıb\n\n🔹 Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb.\n\n🔹 74 yaşlı Tapdıq",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Yevlax şəhərində 74 yaşlı sakinin ölümü ilə nəticələnən hadisə qeydə alınıb.\n\nŞəhərin Əliağa Şıxlinski küçəsində yerləşən evlərin birində 74 yaşlı Tapdıq Şabanovun meyiti aşkarlanaraq tapılıb.\n\nMütəxəssislərin və aidiyyəti qurumların ilkin baxışı zamanı meyitin üzərində heç bir zorakılıq əlaməti qeydə alınmayıb.\n\nFaktla bağlı araşdırma aparılır və ölümün dəqiq səbəbləri araşdırılır."
+ },
+ {
+  "created": "2026-11-28T15:42:53.422347+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb",
+  "summary": "Yevlax şəhərində 74 yaşlı sakinin meyiti evində aşkar edilib. Meyit üzərində zorakılıq əlamətləri müəyyən olunmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb\n\nYevlax şəhərində 74 yaşlı kişinin meyiti yaşadığı ünvanda tapılıb. Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb. Aparılan ilkin yoxlama zamanı Tapdıq Şabanovun meyitinin üzərində hər hansı zorakılıq əlamətləri aşkarlanmayıb. Hazırda baş verən hadisə ilə əlaqədar müvafiq araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax #Araşdırma",
+  "tg_caption": "🚨 Yevlax şəhərində 74 yaşlı sakinin ölümü ilə nəticələnən hadisə qeydə alınıb.\n\nŞəhərin Əliağa Şıxlinski küçəsində yerləşən evlərin birində 74 yaşlı Tapdıq Şabanovun meyiti aşkarlanaraq tapılıb.\n\nMütəxəssislərin və aidiyyəti qurumların ilkin baxışı zamanı meyitin üzərində heç bir zorakılıq əlaməti qeydə alınmayıb.\n\nFaktla bağlı araşdırma aparılır və ölümün dəqiq səbəbləri araşdırılır.",
+  "id": "20261128-193915-u-p",
+  "kind": "post",
+  "image": "posts/20261128-193915-u-p.jpg"
+ },
+ {
+  "created": "2026-11-28T15:42:53.422347+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb",
+  "summary": "Yevlax şəhərində 74 yaşlı sakinin meyiti evində aşkar edilib. Meyit üzərində zorakılıq əlamətləri müəyyən olunmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb\n\nYevlax şəhərində 74 yaşlı kişinin meyiti yaşadığı ünvanda tapılıb. Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb. Aparılan ilkin yoxlama zamanı Tapdıq Şabanovun meyitinin üzərində hər hansı zorakılıq əlamətləri aşkarlanmayıb. Hazırda baş verən hadisə ilə əlaqədar müvafiq araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax #Araşdırma",
+  "tg_caption": "🚨 Yevlax şəhərində 74 yaşlı sakinin ölümü ilə nəticələnən hadisə qeydə alınıb.\n\nŞəhərin Əliağa Şıxlinski küçəsində yerləşən evlərin birində 74 yaşlı Tapdıq Şabanovun meyiti aşkarlanaraq tapılıb.\n\nMütəxəssislərin və aidiyyəti qurumların ilkin baxışı zamanı meyitin üzərində heç bir zorakılıq əlaməti qeydə alınmayıb.\n\nFaktla bağlı araşdırma aparılır və ölümün dəqiq səbəbləri araşdırılır.",
+  "id": "20261128-193915-u-r",
+  "kind": "reel",
+  "video": "20261128-193915-u-r.mp4",
+  "cover": "20261128-193915-u-r.jpg"
+ },
+ {
+  "created": "2026-11-28T15:42:53.422347+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb",
+  "summary": "Yevlax şəhərində 74 yaşlı sakinin meyiti evində aşkar edilib. Meyit üzərində zorakılıq əlamətləri müəyyən olunmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Yevlaxda 74 yaşlı kişinin meyiti yaşadığı evdə tapılıb\n\nYevlax şəhərində 74 yaşlı kişinin meyiti yaşadığı ünvanda tapılıb. Hadisə şəhərin Əliağa Şıxlinski küçəsində qeydə alınıb. Aparılan ilkin yoxlama zamanı Tapdıq Şabanovun meyitinin üzərində hər hansı zorakılıq əlamətləri aşkarlanmayıb. Hazırda baş verən hadisə ilə əlaqədar müvafiq araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax #Araşdırma",
+  "tg_caption": "🚨 Yevlax şəhərində 74 yaşlı sakinin ölümü ilə nəticələnən hadisə qeydə alınıb.\n\nŞəhərin Əliağa Şıxlinski küçəsində yerləşən evlərin birində 74 yaşlı Tapdıq Şabanovun meyiti aşkarlanaraq tapılıb.\n\nMütəxəssislərin və aidiyyəti qurumların ilkin baxışı zamanı meyitin üzərində heç bir zorakılıq əlaməti qeydə alınmayıb.\n\nFaktla bağlı araşdırma aparılır və ölümün dəqiq səbəbləri araşdırılır.",
+  "id": "20261128-193915-u-s",
+  "kind": "story",
+  "image": "posts/20261128-193915-u-s.jpg"
  }
 ]
