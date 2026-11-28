@@ -22674,7 +22674,7 @@
  },
  {
   "created": "2026-11-28T19:11:23.193220+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "HADİSƏ",
   "headline": "Siyəzəndə kanala düşən uşaqlardan biri xilas edilib, digəri axtarılır",
   "summary": "Siyəzəndə Taxtakörpü-Ceyranbatan su kanalına iki azyaşlı düşüb. Uşaqlardan biri xəstəxanaya çatdırılıb, digərinin isə axtarışları davam etdirilir.",
@@ -22686,5 +22686,31 @@
   "id": "20261128-230945-u-s",
   "kind": "story",
   "image": "posts/20261128-230945-u-s.jpg"
+ },
+ {
+  "id": "20261129-004028-u",
+  "kind": "news",
+  "created": "2026-11-28T20:40:28.886962+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Gəncədə köşkdə kişi meyiti tapılıb\n\nGəncədə, Şah İsmayıl Xətai prospektində yerləşən köşklərdən birində orta yaşlı kişinin meyiti aşkarlanıb.\n\nHadisə yerinə polis və prokurorluq əməkdaşları cəlb olunublar.\n\nÖlən şəxsin kimliyi və ölüm səbəbi araşdırılır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJEWsLPBU0QLo7MggS1Lv-488rJuFRAAI-Kmsbn1lZSFGB4ZM4xcVsAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Gəncədə köşkdə kişi meyiti tapılıb\n\nGəncədə, Şah İsmayıl Xətai prospektində yerləşən köş",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Gəncədə köşkdə kişi meyiti tapılıb\n\nGəncədə, Şah İsmayıl Xətai prospektində yerləşən köşklərdən birində orta yaşlı kiş",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
