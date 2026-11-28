@@ -22644,26 +22644,76 @@
   "id": "20261128-205826-u",
   "kind": "news",
   "created": "2026-11-28T16:58:26.921038+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və çiskin olacaq.\n\nRayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı, dağlıq ərazilərdə qar yağacağı gözlənilir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIJBGsLCAaS2utOnf3iWiN-ec-wB7ObAAIuKWsbn1lZSBLtrScRZFWyAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və ç",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq",
+  "summary": "Sabah paytaxtda və Abşeron yarımadasında hava əsasən yağmursuz keçəcək. Səhər saatlarında bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.",
+  "caption_text": "Sabah Bakıda və Abşeronda hava şəraitinin əsasən yağmursuz keçəcəyi proqnozlaşdırılır. Səhər saatlarında paytaxtın və yarımadanın bəzi ərazilərində duman və çiskin olacaq.\n\nBölgələrdə isə hava şəraitinin fərqli olacağı gözlənilir. Axşam saatlarında bəzi rayonlarda yağış yağacağı, şimşək çaxacağı ehtimal edilir. Dağlıq ərazilərdə isə qar yağacağı proqnozlaşdırılır.",
+  "voiceover": "Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və çiskin olacaq. Rayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı, dağlıq ərazilərdə qar yağacağı gözlənilir.",
+  "hashtags": [
+   "#hava",
+   "#bakı",
+   "#abşeron",
+   "#proqnoz"
+  ],
+  "highlight": [
+   "Bakıda",
+   "Abşeronda"
+  ],
   "source_note": "",
   "source_title": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və çiskin olacaq.\n\nRayonlarda axşa",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava şəraiti əsasən yağmursuz keçəcək. Səhər saatlarında isə bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.\n\nÖlkənin digər regionlarında hava şəraiti ilə bağlı proqnoz açıqlanıb. Rayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı gözlənilir. Eyni zamanda, dağlıq ərazilərdə qar yağacağı ehtimal olunur."
+ },
+ {
+  "created": "2026-11-28T16:58:49.367301+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq",
+  "summary": "Sabah paytaxtda və Abşeron yarımadasında hava əsasən yağmursuz keçəcək. Səhər saatlarında bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq\n\nSabah Bakıda və Abşeronda hava şəraitinin əsasən yağmursuz keçəcəyi proqnozlaşdırılır. Səhər saatlarında paytaxtın və yarımadanın bəzi ərazilərində duman və çiskin olacaq. Bölgələrdə isə hava şəraitinin fərqli olacağı gözlənilir. Axşam saatlarında bəzi rayonlarda yağış yağacağı, şimşək çaxacağı ehtimal edilir. Dağlıq ərazilərdə isə qar yağacağı proqnozlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #abşeron #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava şəraiti əsasən yağmursuz keçəcək. Səhər saatlarında isə bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.\n\nÖlkənin digər regionlarında hava şəraiti ilə bağlı proqnoz açıqlanıb. Rayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı gözlənilir. Eyni zamanda, dağlıq ərazilərdə qar yağacağı ehtimal olunur.",
+  "id": "20261128-205826-u-p",
+  "kind": "post",
+  "image": "posts/20261128-205826-u-p.jpg"
+ },
+ {
+  "created": "2026-11-28T16:58:49.367301+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq",
+  "summary": "Sabah paytaxtda və Abşeron yarımadasında hava əsasən yağmursuz keçəcək. Səhər saatlarında bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq\n\nSabah Bakıda və Abşeronda hava şəraitinin əsasən yağmursuz keçəcəyi proqnozlaşdırılır. Səhər saatlarında paytaxtın və yarımadanın bəzi ərazilərində duman və çiskin olacaq. Bölgələrdə isə hava şəraitinin fərqli olacağı gözlənilir. Axşam saatlarında bəzi rayonlarda yağış yağacağı, şimşək çaxacağı ehtimal edilir. Dağlıq ərazilərdə isə qar yağacağı proqnozlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #abşeron #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava şəraiti əsasən yağmursuz keçəcək. Səhər saatlarında isə bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.\n\nÖlkənin digər regionlarında hava şəraiti ilə bağlı proqnoz açıqlanıb. Rayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı gözlənilir. Eyni zamanda, dağlıq ərazilərdə qar yağacağı ehtimal olunur.",
+  "id": "20261128-205826-u-r",
+  "kind": "reel",
+  "video": "20261128-205826-u-r.mp4",
+  "cover": "20261128-205826-u-r.jpg"
+ },
+ {
+  "created": "2026-11-28T16:58:49.367301+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq",
+  "summary": "Sabah paytaxtda və Abşeron yarımadasında hava əsasən yağmursuz keçəcək. Səhər saatlarında bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda hava yağmursuz olacaq\n\nSabah Bakıda və Abşeronda hava şəraitinin əsasən yağmursuz keçəcəyi proqnozlaşdırılır. Səhər saatlarında paytaxtın və yarımadanın bəzi ərazilərində duman və çiskin olacaq. Bölgələrdə isə hava şəraitinin fərqli olacağı gözlənilir. Axşam saatlarında bəzi rayonlarda yağış yağacağı, şimşək çaxacağı ehtimal edilir. Dağlıq ərazilərdə isə qar yağacağı proqnozlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #abşeron #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava şəraiti əsasən yağmursuz keçəcək. Səhər saatlarında isə bəzi yerlərdə duman və çiskin müşahidə olunacağı gözlənilir.\n\nÖlkənin digər regionlarında hava şəraiti ilə bağlı proqnoz açıqlanıb. Rayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı gözlənilir. Eyni zamanda, dağlıq ərazilərdə qar yağacağı ehtimal olunur.",
+  "id": "20261128-205826-u-s",
+  "kind": "story",
+  "image": "posts/20261128-205826-u-s.jpg"
  }
 ]
