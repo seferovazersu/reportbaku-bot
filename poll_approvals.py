@@ -517,6 +517,11 @@ def run_publish(post, kind, pending, msg, channel=True):
             line += "\n" + result["permalink"]
         line += tg_note
         finish_message(cq, line)
+        if result.get("thumb") and post.get("kind") == "reel":
+            try:
+                tg("sendPhoto", {"chat_id": TG_CHAT, "photo": result["thumb"], "caption": "🖼 Instagram-da bu Reels-in örtüyü"})
+            except ApiError as ex:
+                print("  Örtük göndərilmədi:", str(ex)[:100])
     elif result["stage"] == "container":
         post["status"] = "pending"   # hələ paylaşılmayıb, yenidən cəhd etmək olar
         post.pop("publish_at", None)
@@ -576,10 +581,16 @@ def publish(post):
     if is_reel:
         media_url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, MEDIA_BRANCH, post["video"])
         params = {"media_type": "REELS", "video_url": media_url, "share_to_feed": "true"}
-        if post.get("cover"):       # örtük şəkli (videonun 3-cü saniyəsindən çıxarılıb)
-            params["cover_url"] = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, MEDIA_BRANCH, post["cover"])
-        else:
-            params["thumb_offset"] = "3000"
+        params["thumb_offset"] = "3000"
+        if post.get("cover"):       # örtük şəkli: əvvəl linkin açıldığını yoxlayırıq
+            cov_url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, MEDIA_BRANCH, post["cover"])
+            try:
+                with urllib.request.urlopen(urllib.request.Request(cov_url, headers={"Range": "bytes=0-99"}), timeout=30) as r:
+                    r.read(16)
+                params["cover_url"] = cov_url
+                params.pop("thumb_offset", None)
+            except Exception as ex:
+                print("  Örtük linki açılmadı, 3-cü saniyə istifadə olunur:", str(ex)[:80])
         wait_rounds = 60        # videonu emal etmək üçün ~6 dəqiqəyə qədər gözləyirik
     else:
         media_url = "https://raw.githubusercontent.com/%s/%s/%s" % (REPO, BRANCH, post["image"])
@@ -620,13 +631,14 @@ def publish(post):
     except ApiError as e:
         return {"ok": False, "stage": stage, "error": str(e)}
 
-    permalink = ""
+    permalink, thumb = "", ""
     try:
-        info = http("GET", GRAPH + media_id, {"fields": "permalink", "access_token": IG_TOKEN})
+        info = http("GET", GRAPH + media_id, {"fields": "permalink,thumbnail_url", "access_token": IG_TOKEN})
         permalink = info.get("permalink", "")
+        thumb = info.get("thumbnail_url", "") or ""
     except ApiError:
         pass
-    return {"ok": True, "media_id": media_id, "permalink": permalink}
+    return {"ok": True, "media_id": media_id, "permalink": permalink, "thumb": thumb}
 
 
 def save(pending):
