@@ -22316,7 +22316,7 @@
  },
  {
   "created": "2026-11-28T20:49:25.505276+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Binəqədi rayonunda yolkənarı obyektlərin nömrələnməsi söküntü müzakirələrinə səbəb olub",
   "summary": "Bakının 7-ci mikrorayonunda obyektlərin nömrələnməsi sakinlər və sahibkarlar arasında müzakirələr doğurub. Qurumdan bildirilib ki, bu proses yol tikintisi layihəsinin ilkin mərhələsidir.",
@@ -22331,7 +22331,7 @@
  },
  {
   "created": "2026-11-28T20:49:25.505276+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binəqədi rayonunda yolkənarı obyektlərin nömrələnməsi söküntü müzakirələrinə səbəb olub",
   "summary": "Bakının 7-ci mikrorayonunda obyektlərin nömrələnməsi sakinlər və sahibkarlar arasında müzakirələr doğurub. Qurumdan bildirilib ki, bu proses yol tikintisi layihəsinin ilkin mərhələsidir.",
@@ -22343,7 +22343,10 @@
   "id": "20261129-004902-u-r",
   "kind": "reel",
   "video": "20261129-004902-u-r.mp4",
-  "cover": "20261129-004902-u-r.jpg"
+  "cover": "20261129-004902-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/115",
+  "published_via": "telegram",
+  "published_at": "2026-11-28T20:50:36.692261+00:00"
  },
  {
   "created": "2026-11-28T20:49:25.505276+00:00",
