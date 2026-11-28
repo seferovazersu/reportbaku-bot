@@ -1,50 +1,5 @@
 [
  {
-  "id": "20261121-194858-01-r",
-  "kind": "reel",
-  "created": "2026-11-21T15:48:58.665064+00:00",
-  "status": "published",
-  "category": "İQTİSADİYYAT",
-  "headline": "Ermənistan Azərbaycan və Türkiyə ilə elektrik enerjisi şəbəkələrini birləşdirməyi planlaşdırır",
-  "summary": "Ermənistanın baş naziri Nikol Paşinyan ölkəsinin elektrik şəbəkəsini Azərbaycan və Türkiyənin enerji sistemləri ilə əlaqələndirməyi planlaşdırdıqlarını bildirib. Bu addım TRIPP proqramının əsas istiqamətlərindən biri olan energetika və elektrik enerjisi tranziti çərçivəsində həyata keçiriləcək.",
-  "voiceover": "Ermənistanın baş naziri Nikol Paşinyan ölkəsinin elektrik şəbəkəsini Azərbaycan və Türkiyənin enerji sistemləri ilə birləşdirməyi planlaşdırdıqlarını bildirib. Onun sözlərinə görə, bu addım TRIPP proqramının əsas istiqamətləri olan energetika və elektrik enerjisi tranziti çərçivəsində reallaşdırılacaq. Paşinyan qeyd edib ki, Ermənistan artıq İran və Gürcüstanla enerji sistemləri vasitəsilə bağlıdır.",
-  "visual_keywords": [
-   "power lines",
-   "electricity transmission tower",
-   "energy grid"
-  ],
-  "highlight": [
-   "Ermənistan",
-   "Azərbaycan",
-   "Türkiyə"
-  ],
-  "source_note": "Mənbə: Haqqin.az",
-  "link": "https://haqqin.az/newsarchive/399042",
-  "sensitive": false,
-  "video": "20261121-194858-01-r.mp4",
-  "caption": "Ermənistan Azərbaycan və Türkiyə ilə elektrik enerjisi şəbəkələrini birləşdirməyi planlaşdırır\n\nErmənistanın baş naziri Nikol Paşinyan ölkəsinin elektrik şəbəkəsini Azərbaycan və Türkiyənin enerji sistemləri ilə birləşdirməyi planlaşdırdıqlarını açıqlayıb.\n\nOnun sözlərinə görə, bu təşəbbüs TRIPP proqramının əsas istiqamətlərindən biri olan energetika və elektrik enerjisi tranziti çərçivəsində həyata keçiriləcək. Paşinyan qeyd edib ki, Ermənistan hazırda İran və Gürcüstanın enerji sistemləri ilə əlaqəlidir və elektrik enerjisinin ötürülməsi səmərəliliyinin artırılmasına investisiyalar yatırır.\n\nBu açıqlama \"Digitec 2026\" tədbiri çərçivəsində baş tutan açıq müzakirə zamanı səsləndirilib. Tədbirdə \"NVIDIA\" şirkətinin vitse-prezidenti Rev Lebaredян da iştirak edib.\n\nMənbə: Haqqin.az\n\n#ReportBaku #xəbər #Azərbaycan #Bakı",
-  "instagram_id": "18342579307274287",
-  "permalink": "https://www.instagram.com/reel/DgAm1etCflO/"
- },
- {
-  "id": "20261121-194858-02",
-  "created": "2026-11-21T15:48:58.742793+00:00",
-  "status": "published",
-  "category": "SAĞLAMLIQ",
-  "headline": "Qazaxıstanda virus səbəbindən minlərlə sakin tibbi yardım istəyib",
-  "summary": "Qazaxıstanda virus yayılması səbəbindən Almatı şəhərinin 14 mindən çox sakini tibbi yardım üçün müraciət edib. Xəstəliyin yayılması ölkədə narahatlıq doğurub.",
-  "source_note": "Mənbə: Oxu.az",
-  "link": "https://oxu.az/dunya/qazaxistanda-elden-salan-virus-yayilir-uc-min-usaq-xestexanada",
-  "sensitive": true,
-  "highlight": [
-   "Qazaxıstanda"
-  ],
-  "image": "posts/20261121-194858-02.jpg",
-  "caption": "Qazaxıstanda virus səbəbindən minlərlə sakin tibbi yardım istəyib\n\nQazaxıstanda yoluxucu xəstəliyin yayılması səbəbindən əhali arasında müraciətlər artdı. Məlumata görə, Almatı şəhərində 14 mindən çox sakin virusla əlaqədar tibbi yardım almaq məcburiyyətində qalıb. Aidiyyəti qurumlar tərəfindən vəziyyətlə bağlı müvafiq tədbirlərin görülməsi gözlənilir.\n\nMənbə: Oxu.az\n\n#ReportBaku #xəbər #Azərbaycan #Bakı",
-  "instagram_id": "18114339782267977",
-  "permalink": "https://www.instagram.com/p/DgAmzJWjT3P/"
- },
- {
   "id": "20261121-202057-01-r",
   "kind": "reel",
   "created": "2026-11-21T16:20:57.676488+00:00",
@@ -22384,7 +22339,7 @@
   "id": "20261128-195842-01",
   "kind": "news",
   "created": "2026-11-28T15:58:42.130467+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -22407,13 +22362,15 @@
   "source_title": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi - Video",
   "link": "https://oxu.az/dunya/peruda-qiymetli-esyalar-dasiyan-avtomobil-gullebaran-edildi-video",
   "sensitive": true,
-  "card_id": 2278
+  "card_id": 2278,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261128-195842-02",
   "kind": "news",
   "created": "2026-11-28T15:58:42.130467+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -22435,13 +22392,14 @@
   "source_title": "Bazar gününün havası",
   "link": "https://www.qafqazinfo.az/news/detail/bazar-gununun-havasi-530110",
   "sensitive": false,
-  "card_id": 2279
+  "card_id": 2279,
+  "raw_text": ""
  },
  {
   "id": "20261128-195842-03",
   "kind": "news",
   "created": "2026-11-28T15:58:42.130467+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -22465,6 +22423,100 @@
   "source_title": "Əldə etmədiyi kreditə görə ödəniş etmək məcburiyyətində qalıb - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/elde-etmediyi-kredite-gore-odenis-etmek-mecburiyyetinde-qalib-vi-deo",
   "sensitive": true,
-  "card_id": 2280
+  "card_id": 2280,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-11-28T16:04:50.949366+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi",
+  "summary": "Peruda silahlı şəxslər qiymətli əşyalar daşıyan yolsuzluq avtomobilinin yolunu kəsiblər. Hücum edənlər nəqliyyat vasitəsini atəşə tutublar.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/peruda-qiymetli-esyalar-dasiyan-avtomobil-gullebaran-edildi-video",
+  "sensitive": true,
+  "caption": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\nPeruda qiymətli əşyalar daşıyan avtomobilə qarşı silahlı hücum təşkil olunub. Naməlum şəxslər yolsuzluq avtomobilinin hərəkətini dayandıraraq onu atəşə tutublar. Hadisə ilə bağlı araşdırmalara başlanılıb. Hücum nəticəsində dəyən ziyanın miqdarı və digər təfərrüatlar dəqiqləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Peru #DünyaXəbərləri",
+  "tg_caption": "🚨 Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\n🚗 Ölkədə qiymətli əşyaların daşınmasını həyata keçirən yolsuzluq avtomobili silahlı hücuma məruz qalıb.\n\n⚙️ Silahlı şəxslər nəqliyyat vasitəsinin qarşısını kəsərək onu atəşə tutublar. Hadisənin təfərrüatları və hücum edənlərin şəxsiyyəti müəyyənləşdirilir.",
+  "id": "20261128-195842-01-p",
+  "kind": "post",
+  "image": "posts/20261128-195842-01-p.jpg"
+ },
+ {
+  "created": "2026-11-28T16:04:50.949366+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi",
+  "summary": "Peruda silahlı şəxslər qiymətli əşyalar daşıyan yolsuzluq avtomobilinin yolunu kəsiblər. Hücum edənlər nəqliyyat vasitəsini atəşə tutublar.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/peruda-qiymetli-esyalar-dasiyan-avtomobil-gullebaran-edildi-video",
+  "sensitive": true,
+  "caption": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\nPeruda qiymətli əşyalar daşıyan avtomobilə qarşı silahlı hücum təşkil olunub. Naməlum şəxslər yolsuzluq avtomobilinin hərəkətini dayandıraraq onu atəşə tutublar. Hadisə ilə bağlı araşdırmalara başlanılıb. Hücum nəticəsində dəyən ziyanın miqdarı və digər təfərrüatlar dəqiqləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Peru #DünyaXəbərləri",
+  "tg_caption": "🚨 Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\n🚗 Ölkədə qiymətli əşyaların daşınmasını həyata keçirən yolsuzluq avtomobili silahlı hücuma məruz qalıb.\n\n⚙️ Silahlı şəxslər nəqliyyat vasitəsinin qarşısını kəsərək onu atəşə tutublar. Hadisənin təfərrüatları və hücum edənlərin şəxsiyyəti müəyyənləşdirilir.",
+  "id": "20261128-195842-01-r",
+  "kind": "reel",
+  "video": "20261128-195842-01-r.mp4",
+  "cover": "20261128-195842-01-r.jpg"
+ },
+ {
+  "created": "2026-11-28T16:04:50.949366+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi",
+  "summary": "Peruda silahlı şəxslər qiymətli əşyalar daşıyan yolsuzluq avtomobilinin yolunu kəsiblər. Hücum edənlər nəqliyyat vasitəsini atəşə tutublar.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/peruda-qiymetli-esyalar-dasiyan-avtomobil-gullebaran-edildi-video",
+  "sensitive": true,
+  "caption": "Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\nPeruda qiymətli əşyalar daşıyan avtomobilə qarşı silahlı hücum təşkil olunub. Naməlum şəxslər yolsuzluq avtomobilinin hərəkətini dayandıraraq onu atəşə tutublar. Hadisə ilə bağlı araşdırmalara başlanılıb. Hücum nəticəsində dəyən ziyanın miqdarı və digər təfərrüatlar dəqiqləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Peru #DünyaXəbərləri",
+  "tg_caption": "🚨 Peruda qiymətli əşyalar daşıyan avtomobil gülləbaran edildi\n\n🚗 Ölkədə qiymətli əşyaların daşınmasını həyata keçirən yolsuzluq avtomobili silahlı hücuma məruz qalıb.\n\n⚙️ Silahlı şəxslər nəqliyyat vasitəsinin qarşısını kəsərək onu atəşə tutublar. Hadisənin təfərrüatları və hücum edənlərin şəxsiyyəti müəyyənləşdirilir.",
+  "id": "20261128-195842-01-s",
+  "kind": "story",
+  "image": "posts/20261128-195842-01-s.jpg"
+ },
+ {
+  "created": "2026-11-28T16:05:13.193346+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub",
+  "summary": "Bakı sakini sosial şəbəkədə kredit elanına aldanaraq dələduzluqla üzləşib. O, əldə etmədiyi kreditə görə aylarla ödəniş etmək məcburiyyətində qaldığını bildirib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/elde-etmediyi-kredite-gore-odenis-etmek-mecburiyyetinde-qalib-vi-deo",
+  "sensitive": true,
+  "caption": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub\n\nBakı sakini sosial şəbəkələrdə qarşısına çıxan kredit elanı səbəbindən dələduzluqla üzləşib. Zərərçəkən şəxs 300 manat məbləğində kredit götürmək istəsə də, aldadılıb və nəticədə əldə etmədiyi pul üçün ödəniş etmək məcburiyyətində qalıb. İddialara görə, vətəndaş 40 gün ərzində faktiki olaraq götürmədiyi 104 manat ödəməli olub. Qeyd edilən əlaqə nömrələri isə bağlı olduğundan həmin nömrələrlə əlaqə saxlamaq mümkün olmayıb. Şikayətçi digər insanların da bu cür hallarla qarşılaşmaması üçün məsələni ictimailəşdirdiyini və yaxın günlərdə hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #dələduzluq #kredit #xəbərlər",
+  "tg_caption": "🚨 Bakıda sosial şəbəkələr vasitəsilə vətəndaşın dələduzluqla üzləşdiyi bildirilir.\n\n📱 Paytaxt sakini kredit götürmək məqsədilə instaqramda gördüyü elanın əlaqə nömrəsinə müraciət edib. Onun 300 manat kredit götürmək istədiyi, lakin aldadıldığı qeyd olunub.\n\n💰 İddialara əsasən, vətəndaş 40 gün ərzində ümumilikdə əldə etmədiyi 104 manat ödəniş etmək məcburiyyətində qalıb. Məsələ ilə əlaqədar göstərilən nömrələrə zəng etmək cəhdləri isə nömrələrin bağlı olması səbəbindən nəticəsiz qalıb.\n\n⚖️ Şikayətçi digər vətəndaşların da bu cür hallarla üzləşməməsi üçün məsələni ictimailəşdirdiyini və yaxın vaxtlarda hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.",
+  "id": "20261128-195842-03-p",
+  "kind": "post",
+  "image": "posts/20261128-195842-03-p.jpg"
+ },
+ {
+  "created": "2026-11-28T16:05:13.193346+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub",
+  "summary": "Bakı sakini sosial şəbəkədə kredit elanına aldanaraq dələduzluqla üzləşib. O, əldə etmədiyi kreditə görə aylarla ödəniş etmək məcburiyyətində qaldığını bildirib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/elde-etmediyi-kredite-gore-odenis-etmek-mecburiyyetinde-qalib-vi-deo",
+  "sensitive": true,
+  "caption": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub\n\nBakı sakini sosial şəbəkələrdə qarşısına çıxan kredit elanı səbəbindən dələduzluqla üzləşib. Zərərçəkən şəxs 300 manat məbləğində kredit götürmək istəsə də, aldadılıb və nəticədə əldə etmədiyi pul üçün ödəniş etmək məcburiyyətində qalıb. İddialara görə, vətəndaş 40 gün ərzində faktiki olaraq götürmədiyi 104 manat ödəməli olub. Qeyd edilən əlaqə nömrələri isə bağlı olduğundan həmin nömrələrlə əlaqə saxlamaq mümkün olmayıb. Şikayətçi digər insanların da bu cür hallarla qarşılaşmaması üçün məsələni ictimailəşdirdiyini və yaxın günlərdə hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #dələduzluq #kredit #xəbərlər",
+  "tg_caption": "🚨 Bakıda sosial şəbəkələr vasitəsilə vətəndaşın dələduzluqla üzləşdiyi bildirilir.\n\n📱 Paytaxt sakini kredit götürmək məqsədilə instaqramda gördüyü elanın əlaqə nömrəsinə müraciət edib. Onun 300 manat kredit götürmək istədiyi, lakin aldadıldığı qeyd olunub.\n\n💰 İddialara əsasən, vətəndaş 40 gün ərzində ümumilikdə əldə etmədiyi 104 manat ödəniş etmək məcburiyyətində qalıb. Məsələ ilə əlaqədar göstərilən nömrələrə zəng etmək cəhdləri isə nömrələrin bağlı olması səbəbindən nəticəsiz qalıb.\n\n⚖️ Şikayətçi digər vətəndaşların da bu cür hallarla üzləşməməsi üçün məsələni ictimailəşdirdiyini və yaxın vaxtlarda hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.",
+  "id": "20261128-195842-03-r",
+  "kind": "reel",
+  "video": "20261128-195842-03-r.mp4",
+  "cover": "20261128-195842-03-r.jpg"
+ },
+ {
+  "created": "2026-11-28T16:05:13.193346+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub",
+  "summary": "Bakı sakini sosial şəbəkədə kredit elanına aldanaraq dələduzluqla üzləşib. O, əldə etmədiyi kreditə görə aylarla ödəniş etmək məcburiyyətində qaldığını bildirib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/elde-etmediyi-kredite-gore-odenis-etmek-mecburiyyetinde-qalib-vi-deo",
+  "sensitive": true,
+  "caption": "Bakı sakini kredit istəyərkən dələduzluğun qurbanı olub\n\nBakı sakini sosial şəbəkələrdə qarşısına çıxan kredit elanı səbəbindən dələduzluqla üzləşib. Zərərçəkən şəxs 300 manat məbləğində kredit götürmək istəsə də, aldadılıb və nəticədə əldə etmədiyi pul üçün ödəniş etmək məcburiyyətində qalıb. İddialara görə, vətəndaş 40 gün ərzində faktiki olaraq götürmədiyi 104 manat ödəməli olub. Qeyd edilən əlaqə nömrələri isə bağlı olduğundan həmin nömrələrlə əlaqə saxlamaq mümkün olmayıb. Şikayətçi digər insanların da bu cür hallarla qarşılaşmaması üçün məsələni ictimailəşdirdiyini və yaxın günlərdə hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #dələduzluq #kredit #xəbərlər",
+  "tg_caption": "🚨 Bakıda sosial şəbəkələr vasitəsilə vətəndaşın dələduzluqla üzləşdiyi bildirilir.\n\n📱 Paytaxt sakini kredit götürmək məqsədilə instaqramda gördüyü elanın əlaqə nömrəsinə müraciət edib. Onun 300 manat kredit götürmək istədiyi, lakin aldadıldığı qeyd olunub.\n\n💰 İddialara əsasən, vətəndaş 40 gün ərzində ümumilikdə əldə etmədiyi 104 manat ödəniş etmək məcburiyyətində qalıb. Məsələ ilə əlaqədar göstərilən nömrələrə zəng etmək cəhdləri isə nömrələrin bağlı olması səbəbindən nəticəsiz qalıb.\n\n⚖️ Şikayətçi digər vətəndaşların da bu cür hallarla üzləşməməsi üçün məsələni ictimailəşdirdiyini və yaxın vaxtlarda hüquq-mühafizə orqanlarına müraciət edəcəyini bildirib.",
+  "id": "20261128-195842-03-s",
+  "kind": "story",
+  "image": "posts/20261128-195842-03-s.jpg"
  }
 ]
