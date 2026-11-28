@@ -234,25 +234,29 @@ def pick_caption_size(probe, chunks, max_w, cap_h):
 
 
 def make_cover_image(photo, category, headline, out, highlight=None, date=None):
-    """Reels örtüyü (1080x1920): xəbərin şəkli tam ekran, altda tag və böyük başlıq.
-    Profil şəbəkəsində ortadakı 3:4 hissə görünür, ona görə mətn y=950-1500 aralığındadır."""
+    """Reels örtüyü (1080x1920). Profil grid-i 3:4 kəsdiyi üçün başlıq mərkəzdə (y≈500-1400), böyük yazılır,
+    arxasında oxunaqlı tünd qat olur."""
     date = date or baku_today()
-    img = background(photo, (VW, VH), base_y=VH - 4)
-    mask = ImageChops.lighter(gradient_mask((VW, VH), 700, 1500, 0.0, 0.93),
-                              gradient_mask((VW, VH), 0, 520, 0.55, 0.0))
-    img = darken(img, mask)
+    img = background(photo, (VW, VH), base_y=VH - 4).convert("RGBA")
+    dark = Image.new("RGBA", (VW, VH), (4, 12, 30, 0))
+    dark_a = Image.new("L", (VW, VH), 0)
+    dd = ImageDraw.Draw(dark_a)
+    dd.rectangle([0, 0, VW, VH], fill=110)                     # ümumi yüngül qaralma
+    dd.rectangle([0, 430, VW, 1480], fill=190)                 # başlıq zonası daha tünd
+    dark.putalpha(dark_a)
+    img = Image.alpha_composite(img, dark).convert("RGB")
     top = Image.new("RGBA", (VW, 160), (0, 0, 0, 0))
     draw_topbar(top, date)
     img.paste(top, (0, 200), top)
     d = ImageDraw.Draw(img)
-    max_w = VW - 2 * MARGIN
     words = headline.split()
-    f, size, lines, _ = fit_block(d, words, "extrabold", max_w, 92, 54, 5, 1.1, max_h=470)
+    max_w = VW - 2 * MARGIN
+    f, size, lines, _ = fit_block(d, words, "extrabold", max_w, 132, 64, 5, 1.08, max_h=640)
     hl = highlight_indices(words, highlight)
-    h = len(lines) * int(size * 1.1)
-    y = 1520 - h
-    draw_tag(img, MARGIN, y - 48 - 22, az_upper(category))
-    draw_lines(d, MARGIN, y, words, lines, f, size, 1.1,
+    h = len(lines) * int(size * 1.08)
+    y = 940 - h // 2
+    draw_tag(img, MARGIN, y - 48 - 40, az_upper(category))
+    draw_lines(d, MARGIN, y, words, lines, f, size, 1.08,
                lambda i: ELECTRIC if i in hl else (255, 255, 255))
     foot = Image.new("RGBA", (VW, 96), (0, 0, 0, 0))
     draw_footer(foot, 0, "")

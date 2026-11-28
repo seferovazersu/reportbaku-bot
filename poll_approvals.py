@@ -474,6 +474,11 @@ def send_manual_pack(post):
         if path and os.path.exists(path):
             _tg_send_file(meth, field, path, {"chat_id": TG_CHAT, "caption": (head + cap)[:1000],
                                               "reply_markup": json.dumps(kb)})
+            if post.get("kind") == "reel" and post.get("cover"):
+                cov = os.path.join("videos_out", post["cover"])
+                if os.path.exists(cov):
+                    _tg_send_file("sendPhoto", "photo", cov, {"chat_id": TG_CHAT,
+                                  "caption": "🖼 Reels ÖRTÜYÜ (profil grid-i üçün bunu seçin)"})
         else:
             tg("sendMessage", {"chat_id": TG_CHAT, "text": (head + cap)[:4000], "reply_markup": json.dumps(kb)})
     except Exception as e:
