@@ -22302,5 +22302,31 @@
   "id": "20261129-004028-u-s",
   "kind": "story",
   "image": "posts/20261129-004028-u-s.jpg"
+ },
+ {
+  "id": "20261129-004902-u",
+  "kind": "news",
+  "created": "2026-11-28T20:49:02.705946+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakının Binəqədi rayonunun 7-ci mikrorayonunda, Bakı Qars küçəsinin ətrafında yerləşən yolkənarı obyektlərin nömrələnməsi ərazidə söküntü işlərinin aparılacağı ilə bağlı müzakirələrə səbəb olub.\n\n\"Unikal\" \"Xəzər\" TV-yə istinadən xəbər verir ki, bir neçə gün əvvəl obyektlərin üzərinə vurulan nömrələr sakinlər və sahibkarlar arasında müxtəlif ehtimalların yaranmasına səbəb olub. Onların bir qismi ərazidə mövcud yolun genişləndiriləcəyini, digərləri isə yeni yolun və ya parkın salınacağını ehtimal edir.\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyindən şifahi şəkildə bildirilib ki, obyektlərin nömrələnməsi yol tikintisi layihəsinin ilkin mərhələsidir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJF2sLPhSrxsyQdq26zbR36erKJNp8AAJKKmsbn1lZSHnhyde0fmk2AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakının Binəqədi rayonunun 7-ci mikrorayonunda, Bakı Qars küçəsinin ətrafında yerləşən yol",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakının Binəqədi rayonunun 7-ci mikrorayonunda, Bakı Qars küçəsinin ətrafında yerləşən yolkənarı obyektlərin nömrələnməs",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
