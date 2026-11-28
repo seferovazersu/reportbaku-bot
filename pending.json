@@ -22630,5 +22630,31 @@
   "id": "20261128-201509-u-s",
   "kind": "story",
   "image": "posts/20261128-201509-u-s.jpg"
+ },
+ {
+  "id": "20261128-204318-u",
+  "kind": "news",
+  "created": "2026-11-28T16:43:18.682601+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️❗️❗️ Bakının Nərimanov rayonunda borclu olduğu şəxsin velosipedini oğurlayıb sataraq əldə etdiyi pulla borcunu qaytaran şəxs saxlanılıb.\n\nOxu. Az-ın əldə etdiyi məlumata görə, hadisə polis əməkdaşlarının velosiped oğurluğu ilə bağlı apardıqları araşdırma zamanı üzə çıxıb.\n\nAraşdırma zamanı məlum olub ki, saxlanılan şəxsin velosipedini oğurladığı zərərçəkənə borcu olub. M.Xəlilzadə elə həmin şəxsə məxsus velosipedi oğurlayıb sataraq ona olan borcunu qaytarıb.\n\nMəhkəmənin qərarı ilə M.Xəlilzadə inzibati qaydada həbs edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAII_msLBHTXdypTUVgZKwXaUVNaSoUBAALWKGsbn1lZSMGGOXziwfHtAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️❗️❗️ Bakının Nərimanov rayonunda borclu olduğu şəxsin velosipedini oğurlayıb sataraq əld",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️❗️❗️ Bakının Nərimanov rayonunda borclu olduğu şəxsin velosipedini oğurlayıb sataraq əldə etdiyi pulla borcunu qaytara",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
