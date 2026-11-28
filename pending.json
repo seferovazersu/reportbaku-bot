@@ -22551,5 +22551,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261128-201509-u",
+  "kind": "news",
+  "created": "2026-11-28T16:15:09.682074+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti Konstantinos Tasulas ilə görüşüb.\n\n\"Report\" xəbər verir ki, bu barədə Türkiyə Prezident Administrasiyası məlumat yayıb.\n\nQeyd olunub ki, görüş İstanbulda Prezident Administrasiyasının Dolmabağça ofisində baş tutub.\n\nGörüşdə Türkiyə ilə Yunanıstan arasında ikitərəfli münasibətlər müzakirə olunub.\nƏrdoğan iki ölkə arasında münasibətlərin bütün sahələrdə ciddi potensiala malik olduğunu bildirib. O, müsbət gündəliyin inkişaf etdirilməsi istiqamətində səylərin davam etdirildiyini vurğulayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAII-GsK_gnbZvwubc9HfVXmWMiiuu9nAAJzKGsbn1lZSIRns8ODC6ROAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti Konstantinos Tasulas ilə g",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan Yunanıstan Prezidenti Konstantinos Tasulas ilə görüşüb.\n\n\"Report\" xəbər verir ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
