@@ -22639,5 +22639,31 @@
   "id": "20261128-204318-u-s",
   "kind": "story",
   "image": "posts/20261128-204318-u-s.jpg"
+ },
+ {
+  "id": "20261128-205826-u",
+  "kind": "news",
+  "created": "2026-11-28T16:58:26.921038+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və çiskin olacaq.\n\nRayonlarda axşam bəzi yerlərdə yağış yağacağı, şimşək çaxacağı, dağlıq ərazilərdə qar yağacağı gözlənilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJBGsLCAaS2utOnf3iWiN-ec-wB7ObAAIuKWsbn1lZSBLtrScRZFWyAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və ç",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "☁️ Sabah Bakıda və Abşeronda hava əsasən yağmursuz keçəcək, səhər bəzi yerlərdə duman və çiskin olacaq.\n\nRayonlarda axşa",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
