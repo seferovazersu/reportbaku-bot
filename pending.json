@@ -22529,13 +22529,14 @@
   "id": "20261128-201334-u",
   "kind": "news",
   "created": "2026-11-28T16:13:34.003894+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Albaniyada polislə etirazçılar arasında toqquşma olub: Yaralılar var",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAII9WsK_X-04KYlQV-mX2d2243ozCeVAALGrAACn1lZSNi40VMqI04uPQQ",
-    "type": "video"
+    "type": "video",
+    "file": "incoming/20261128-201334-u/1.mp4"
    }
   ],
   "category": "CƏMİYYƏT",
