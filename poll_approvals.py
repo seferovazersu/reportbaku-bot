@@ -504,6 +504,10 @@ def run_publish(post, kind, pending, msg, channel=True):
         post.pop("publish_at", None)
         save(pending)
         send_manual_pack(post)
+        if not any(x.get("kind") == "meta" and x.get("id") == "meta-limit" for x in pending):
+            pending.append({"id": "meta-limit", "kind": "meta", "status": "waiting",
+                            "created": datetime.now(timezone.utc).isoformat()})
+            save(pending)
         return
     if result["ok"]:
         post["status"] = "published"
@@ -568,6 +572,30 @@ def run_scheduled(pending):
             continue
         print("Planlaşdırılmış paylaşım: %s" % post["id"])
         run_publish(post, post.get("kind", "post"), pending, post.get("msg") or {})
+
+
+def check_limit_notice(pending):
+    """Instagram paylaşım limiti açılanda Telegram-a bildiriş göndərir."""
+    meta = next((x for x in pending if x.get("kind") == "meta" and x.get("id") == "meta-limit"), None)
+    if not meta or meta.get("status") != "waiting":
+        return
+    opened = False
+    try:
+        res = http("GET", GRAPH + IG_USER_ID + "/content_publishing_limit",
+                   {"fields": "config,quota_usage", "access_token": IG_TOKEN})
+        data = (res.get("data") or [{}])[0]
+        total = (data.get("config") or {}).get("quota_total", 50)
+        usage = data.get("quota_usage", total)
+        opened = usage < total
+    except ApiError:
+        pass
+    if not opened:
+        since = datetime.fromisoformat(meta["created"])
+        opened = datetime.now(timezone.utc) - since >= timedelta(hours=24)
+    if opened:
+        meta["status"] = "done"
+        save(pending)
+        notify("✅ Instagram paylaşım limiti açıldı. İndi paylaşa bilərsiniz.")
 
 
 def publish(post):
@@ -738,6 +766,7 @@ def main():
                       "allowed_updates": json.dumps(["callback_query", "message"])})
     save(pending)
     run_scheduled(pending)
+    check_limit_notice(pending)
     send_touch_messages(touched)
     save(pending)
     if any((p.get("kind") == "news" and p.get("status") == "building") or p.get("status") == "rebuild_orig" for p in pending):
