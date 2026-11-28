@@ -21419,26 +21419,77 @@
   "id": "20261128-161705-u",
   "kind": "news",
   "created": "2026-11-28T12:17:05.894711+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "📢📢📢Bərdədə dəm qazından zəhərlənən ər-arvadla bağlı detalar məlum olub.\n\nCütlük yeni ailə qurubmuş.\n\nHadisə zamanı zəhərlənən 2003-cü il təvəllüdlü Kənan İmaməliyev və onun 2008-ci il təvəllüdlü həyat yoldaşı Pərvanə Hüseynova əslən Ağdam rayonundandırlar.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIIemsKxf6B2Y8aQxsv69clqpUJyau5AAKFJmsbn1lRSI4j_y-9occIAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb",
+  "summary": "Bərdədə dəm qazından zəhərlənən şəxslərin yeni ailə quran ər-arvad olduğu müəyyənləşib. Hadisə qurbanları 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Onlar əslən Ağdam rayonundandırlar.",
+  "caption_text": "Bərdə rayonunda dəm qazından zəhərlənmə nəticəsində xəsarət alan ər-arvada dair təfərrüatlar bəlli olub. Məlum olub ki, zəhərlənən cütlük yeni ailə qurubmuş.\n\nHadisə zamanı zəhərlənən şəxslər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Məlumata əsasən, onlar əslən Ağdam rayonundandırlar.",
+  "voiceover": "Bərdədə dəm qazından zəhərlənən ər-arvada dair təfərrüatlar məlum olub. Hadisə qurbanlarının yeni ailə quran 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynova olduğu açıqlanıb. Cütlük əslən Ağdam rayonundandırlar.",
+  "hashtags": [
+   "#Bərdə",
+   "#dəm_qazı",
+   "#hadisə",
+   "#xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "📢📢📢Bərdədə dəm qazından zəhərlənən ər-arvadla bağlı detalar məlum olub.\n\nCütlük yeni ailə ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bərdədə",
+   "dəm qazından zəhərlənən",
+   "ər-arvadın"
+  ],
   "source_note": "",
   "source_title": "📢📢📢Bərdədə dəm qazından zəhərlənən ər-arvadla bağlı detalar məlum olub.\n\nCütlük yeni ailə qurubmuş.\n\nHadisə zamanı zəhər",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Bərdə rayonunda baş verən dəm qazından zəhərlənmə hadisəsi ilə bağlı yeni detallar açıqlanıb.\n\nMəlumata görə, hadisə zamanı zəhərllənən şəxslər yeni ailə quran cütlükdür. Araşdırma nəticəsində onların kimliyi müəyyənləşdirilib.\n\nZəhərlənənlər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Bildirilib ki, hər iki şəxs əslən Ağdam rayonundandırlar."
+ },
+ {
+  "created": "2026-11-28T12:17:32.252725+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb",
+  "summary": "Bərdədə dəm qazından zəhərlənən şəxslərin yeni ailə quran ər-arvad olduğu müəyyənləşib. Hadisə qurbanları 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Onlar əslən Ağdam rayonundandırlar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb\n\nBərdə rayonunda dəm qazından zəhərlənmə nəticəsində xəsarət alan ər-arvada dair təfərrüatlar bəlli olub. Məlum olub ki, zəhərlənən cütlük yeni ailə qurubmuş. Hadisə zamanı zəhərlənən şəxslər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Məlumata əsasən, onlar əslən Ağdam rayonundandırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bərdə #dəm_qazı",
+  "tg_caption": "🚨 Bərdə rayonunda baş verən dəm qazından zəhərlənmə hadisəsi ilə bağlı yeni detallar açıqlanıb.\n\nMəlumata görə, hadisə zamanı zəhərllənən şəxslər yeni ailə quran cütlükdür. Araşdırma nəticəsində onların kimliyi müəyyənləşdirilib.\n\nZəhərlənənlər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Bildirilib ki, hər iki şəxs əslən Ağdam rayonundandırlar.",
+  "id": "20261128-161705-u-p",
+  "kind": "post",
+  "image": "posts/20261128-161705-u-p.jpg"
+ },
+ {
+  "created": "2026-11-28T12:17:32.252725+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb",
+  "summary": "Bərdədə dəm qazından zəhərlənən şəxslərin yeni ailə quran ər-arvad olduğu müəyyənləşib. Hadisə qurbanları 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Onlar əslən Ağdam rayonundandırlar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb\n\nBərdə rayonunda dəm qazından zəhərlənmə nəticəsində xəsarət alan ər-arvada dair təfərrüatlar bəlli olub. Məlum olub ki, zəhərlənən cütlük yeni ailə qurubmuş. Hadisə zamanı zəhərlənən şəxslər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Məlumata əsasən, onlar əslən Ağdam rayonundandırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bərdə #dəm_qazı",
+  "tg_caption": "🚨 Bərdə rayonunda baş verən dəm qazından zəhərlənmə hadisəsi ilə bağlı yeni detallar açıqlanıb.\n\nMəlumata görə, hadisə zamanı zəhərllənən şəxslər yeni ailə quran cütlükdür. Araşdırma nəticəsində onların kimliyi müəyyənləşdirilib.\n\nZəhərlənənlər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Bildirilib ki, hər iki şəxs əslən Ağdam rayonundandırlar.",
+  "id": "20261128-161705-u-r",
+  "kind": "reel",
+  "video": "20261128-161705-u-r.mp4",
+  "cover": "20261128-161705-u-r.jpg"
+ },
+ {
+  "created": "2026-11-28T12:17:32.252725+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb",
+  "summary": "Bərdədə dəm qazından zəhərlənən şəxslərin yeni ailə quran ər-arvad olduğu müəyyənləşib. Hadisə qurbanları 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Onlar əslən Ağdam rayonundandırlar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bərdədə dəm qazından zəhərlənən ər-arvadın şəxsiyyəti açıqlanıb\n\nBərdə rayonunda dəm qazından zəhərlənmə nəticəsində xəsarət alan ər-arvada dair təfərrüatlar bəlli olub. Məlum olub ki, zəhərlənən cütlük yeni ailə qurubmuş. Hadisə zamanı zəhərlənən şəxslər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Məlumata əsasən, onlar əslən Ağdam rayonundandırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bərdə #dəm_qazı",
+  "tg_caption": "🚨 Bərdə rayonunda baş verən dəm qazından zəhərlənmə hadisəsi ilə bağlı yeni detallar açıqlanıb.\n\nMəlumata görə, hadisə zamanı zəhərllənən şəxslər yeni ailə quran cütlükdür. Araşdırma nəticəsində onların kimliyi müəyyənləşdirilib.\n\nZəhərlənənlər 2003-cü il təvəllüdlü Kənan İmaməliyev və onun həyat yoldaşı, 2008-ci il təvəllüdlü Pərvanə Hüseynovadır. Bildirilib ki, hər iki şəxs əslən Ağdam rayonundandırlar.",
+  "id": "20261128-161705-u-s",
+  "kind": "story",
+  "image": "posts/20261128-161705-u-s.jpg"
  }
 ]
