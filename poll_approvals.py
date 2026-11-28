@@ -656,6 +656,7 @@ def main():
             continue
 
         action, _, post_id = (cq.get("data") or "").partition(":")
+        post_id, _, extra = post_id.partition(":")
         post = by_id.get(post_id)
         print("Düymə: %s %s" % (action, post_id))
         if not post:
@@ -689,6 +690,7 @@ def main():
                 answer(cq, "Bu Reels üçün orijinal səs seçimi yoxdur.")
                 continue
             post["status"] = "rebuild_orig"
+            post["rebuild_target"] = extra if extra in ("both", "ig", "tg") else "both"
             save(pending)
             answer(cq, "Orijinal səslə hazırlanır...")
             finish_message(cq, "🔊 ORİJİNAL SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")

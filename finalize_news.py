@@ -247,7 +247,9 @@ def build_for(e, pending):
             pending.append(reel)
             rows = share_rows(rid, "post")
             if reel.get("src_video_file_id"):
-                rows.insert(-1, [{"text": "🔊 Orijinal səsi ilə yenidən", "callback_data": "reelo:" + rid}])
+                rows = [[{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
+                        [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
+                         {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
             with open(out, "rb") as f:
                 tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
                                       "supports_streaming": "true", "width": VW, "height": VH,
