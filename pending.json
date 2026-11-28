@@ -22655,7 +22655,7 @@
  },
  {
   "created": "2026-11-28T19:11:23.193220+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Siyəzəndə kanala düşən uşaqlardan biri xilas edilib, digəri axtarılır",
   "summary": "Siyəzəndə Taxtakörpü-Ceyranbatan su kanalına iki azyaşlı düşüb. Uşaqlardan biri xəstəxanaya çatdırılıb, digərinin isə axtarışları davam etdirilir.",
@@ -22667,7 +22667,10 @@
   "id": "20261128-230945-u-r",
   "kind": "reel",
   "video": "20261128-230945-u-r.mp4",
-  "cover": "20261128-230945-u-r.jpg"
+  "cover": "20261128-230945-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/112",
+  "published_via": "telegram",
+  "published_at": "2026-11-28T19:12:59.579833+00:00"
  },
  {
   "created": "2026-11-28T19:11:23.193220+00:00",
