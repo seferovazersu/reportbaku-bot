@@ -22685,5 +22685,31 @@
   "id": "20261130-021446-u-s",
   "kind": "story",
   "image": "posts/20261130-021446-u-s.jpg"
+ },
+ {
+  "id": "20261130-022154-u",
+  "kind": "news",
+  "created": "2026-11-29T22:21:54.384311+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Faciə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJpmsMpUwFBmJJfs5LK28YykSenqqeAAK2KGsbed5gSNmVLv7a0t1pAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xızı rayonundakı “Qaraheybət” po",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
