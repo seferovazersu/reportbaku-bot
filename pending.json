@@ -22278,26 +22278,76 @@
   "id": "20261129-104659-u",
   "kind": "news",
   "created": "2026-11-29T06:46:59.329919+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 milyon illik kəhrəba fosillərində əvvəllər məlum olmayan, qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Araşdırmaya görə, bu çəyirtkələr dinozavrlarla eyni dövrdə yaşayıb və suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər. Mütəxəssislər bildiriblər ki, suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar bu xüsusiyyəti təmin edib. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar. Yeni növ “Hydrelcana zhangi” adlandırılıb və “Hydrelcanidae” adlı yeni fəsiləyə daxil edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIJNGsLyPVPz96XXAqaRwvDc_Qw3qPCAALBKGsbed5YSBj-4MG0G94RAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər",
+  "summary": "Dinozavrlar dövrünə aid kəhrəba fosillərində su üzərində hərəkət edə bilən qanadsız çəyirtkə növü tapılıb. Hydrelcana zhangi adlandırılan bu növün toplu qidalandığı müəyyən edilib.",
+  "caption_text": "Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri tərəfindən aparılan araşdırma nəticəsində qədim kəhrəba fosillərində yeni çəyirtkə növü aşkar olunub. Təxminən 99 milyon il əvvəl dinozavrlarla eyni dövrdə yaşayan bu həşəratların suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət etmə qabiliyyətinə malik olduğu bildirilib. Mütəxəssislərin qənaətinə görə, bu xüsusiyyət onlara suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə verilib.\n\nEyni kəhrəba parçasında 9 çəyirtkənin bir yerdə aşkarlanması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına aid edilən ən qədim nümunə ola biləcəyini vurğulayıblar. Elmi aləmdə Hydrelcana zhangi adlandırılan yeni növ Hydrelcanidae adlı yeni fəsiləyə daxil edilib.",
+  "voiceover": "Alimlər 99 milyon illik kəhrəba fosillərində yeni çəyirtkə növü aşkar ediblər. Dinozavrlarla eyni dövrdə yaşayan bu həşəratlar suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər. Hydrelcana zhangi adlandırılan yeni növ Hydrelcanidae fəsiləsinə daxil edilib.",
+  "hashtags": [
+   "#elm",
+   "#tədqiqat",
+   "#kəhrəba",
+   "#paleontologiya"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 mi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "99 milyon illik",
+   "çəyirtkə növü"
+  ],
   "source_note": "",
   "source_title": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 milyon illik kəhrəba fosillərind",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "🔬 Alimlər 99 milyon illik kəhrəba fosillərində əvvəllər elmə məlum olmayan qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Dinozavrlarla eyni dövrdə yaşadıqları müəyyən edilən həşəratlar suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər.\n\nMütəxəssislərin bildirdiyinə görə, bu xüsusiyyət onlarda suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə təmin olunub. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını üzə çıxarıb. Tədqiqatçılar bu kəşfin çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar.\n\nAşkar edilən yeni növ Hydrelcana zhangi adlandırılıb və Hydrelcanidae adlı yeni fəsiləyə daxil edilib. Bu qədim tapıntı həşəratların təkamül tarixinə və qədim ekosistemlərin davranış xüsusiyyətlərinə işıq salır."
+ },
+ {
+  "created": "2026-11-29T06:47:37.686899+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər",
+  "summary": "Dinozavrlar dövrünə aid kəhrəba fosillərində su üzərində hərəkət edə bilən qanadsız çəyirtkə növü tapılıb. Hydrelcana zhangi adlandırılan bu növün toplu qidalandığı müəyyən edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər\n\nÇin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri tərəfindən aparılan araşdırma nəticəsində qədim kəhrəba fosillərində yeni çəyirtkə növü aşkar olunub. Təxminən 99 milyon il əvvəl dinozavrlarla eyni dövrdə yaşayan bu həşəratların suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət etmə qabiliyyətinə malik olduğu bildirilib. Mütəxəssislərin qənaətinə görə, bu xüsusiyyət onlara suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə verilib. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə aşkarlanması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına aid edilən ən qədim nümunə ola biləcəyini vurğulayıblar. Elmi aləmdə Hydrelcana zhangi adlandırılan yeni növ Hydrelcanidae adlı yeni fəsiləyə daxil edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #elm #tədqiqat #kəhrəba #paleontologiya",
+  "tg_caption": "🔬 Alimlər 99 milyon illik kəhrəba fosillərində əvvəllər elmə məlum olmayan qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Dinozavrlarla eyni dövrdə yaşadıqları müəyyən edilən həşəratlar suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər.\n\nMütəxəssislərin bildirdiyinə görə, bu xüsusiyyət onlarda suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə təmin olunub. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını üzə çıxarıb. Tədqiqatçılar bu kəşfin çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar.\n\nAşkar edilən yeni növ Hydrelcana zhangi adlandırılıb və Hydrelcanidae adlı yeni fəsiləyə daxil edilib. Bu qədim tapıntı həşəratların təkamül tarixinə və qədim ekosistemlərin davranış xüsusiyyətlərinə işıq salır.",
+  "id": "20261129-104659-u-p",
+  "kind": "post",
+  "image": "posts/20261129-104659-u-p.jpg"
+ },
+ {
+  "created": "2026-11-29T06:47:37.686899+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər",
+  "summary": "Dinozavrlar dövrünə aid kəhrəba fosillərində su üzərində hərəkət edə bilən qanadsız çəyirtkə növü tapılıb. Hydrelcana zhangi adlandırılan bu növün toplu qidalandığı müəyyən edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər\n\nÇin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri tərəfindən aparılan araşdırma nəticəsində qədim kəhrəba fosillərində yeni çəyirtkə növü aşkar olunub. Təxminən 99 milyon il əvvəl dinozavrlarla eyni dövrdə yaşayan bu həşəratların suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət etmə qabiliyyətinə malik olduğu bildirilib. Mütəxəssislərin qənaətinə görə, bu xüsusiyyət onlara suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə verilib. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə aşkarlanması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına aid edilən ən qədim nümunə ola biləcəyini vurğulayıblar. Elmi aləmdə Hydrelcana zhangi adlandırılan yeni növ Hydrelcanidae adlı yeni fəsiləyə daxil edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #elm #tədqiqat #kəhrəba #paleontologiya",
+  "tg_caption": "🔬 Alimlər 99 milyon illik kəhrəba fosillərində əvvəllər elmə məlum olmayan qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Dinozavrlarla eyni dövrdə yaşadıqları müəyyən edilən həşəratlar suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər.\n\nMütəxəssislərin bildirdiyinə görə, bu xüsusiyyət onlarda suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə təmin olunub. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını üzə çıxarıb. Tədqiqatçılar bu kəşfin çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar.\n\nAşkar edilən yeni növ Hydrelcana zhangi adlandırılıb və Hydrelcanidae adlı yeni fəsiləyə daxil edilib. Bu qədim tapıntı həşəratların təkamül tarixinə və qədim ekosistemlərin davranış xüsusiyyətlərinə işıq salır.",
+  "id": "20261129-104659-u-r",
+  "kind": "reel",
+  "video": "20261129-104659-u-r.mp4",
+  "cover": "20261129-104659-u-r.jpg"
+ },
+ {
+  "created": "2026-11-29T06:47:37.686899+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər",
+  "summary": "Dinozavrlar dövrünə aid kəhrəba fosillərində su üzərində hərəkət edə bilən qanadsız çəyirtkə növü tapılıb. Hydrelcana zhangi adlandırılan bu növün toplu qidalandığı müəyyən edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Alimlər 99 milyon illik kəhrəba fosilində yeni çəyirtkə növü aşkar ediblər\n\nÇin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri tərəfindən aparılan araşdırma nəticəsində qədim kəhrəba fosillərində yeni çəyirtkə növü aşkar olunub. Təxminən 99 milyon il əvvəl dinozavrlarla eyni dövrdə yaşayan bu həşəratların suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət etmə qabiliyyətinə malik olduğu bildirilib. Mütəxəssislərin qənaətinə görə, bu xüsusiyyət onlara suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə verilib. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə aşkarlanması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına aid edilən ən qədim nümunə ola biləcəyini vurğulayıblar. Elmi aləmdə Hydrelcana zhangi adlandırılan yeni növ Hydrelcanidae adlı yeni fəsiləyə daxil edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #elm #tədqiqat #kəhrəba #paleontologiya",
+  "tg_caption": "🔬 Alimlər 99 milyon illik kəhrəba fosillərində əvvəllər elmə məlum olmayan qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Dinozavrlarla eyni dövrdə yaşadıqları müəyyən edilən həşəratlar suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər.\n\nMütəxəssislərin bildirdiyinə görə, bu xüsusiyyət onlarda suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar vasitəsilə təmin olunub. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını üzə çıxarıb. Tədqiqatçılar bu kəşfin çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar.\n\nAşkar edilən yeni növ Hydrelcana zhangi adlandırılıb və Hydrelcanidae adlı yeni fəsiləyə daxil edilib. Bu qədim tapıntı həşəratların təkamül tarixinə və qədim ekosistemlərin davranış xüsusiyyətlərinə işıq salır.",
+  "id": "20261129-104659-u-s",
+  "kind": "story",
+  "image": "posts/20261129-104659-u-s.jpg"
  }
 ]
