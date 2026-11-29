@@ -22430,5 +22430,31 @@
   "published_at": "2026-11-29T22:01:03.965772+00:00",
   "instagram_id": "17906553849673461",
   "permalink": ""
+ },
+ {
+  "id": "20261130-020715-u",
+  "kind": "news",
+  "created": "2026-11-29T22:07:15.123088+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Əməliyyat-axtarış tədbirləri nəticəsində Binəqədi rayonunda vətəndaşlara qarşı əxlaqsız davranışlar sərgiləyən Ülvi Mikayılov saxlanılıb.\nQryd edək ki, qadınlara, qızlara və uşaqlara zor tətbiq etdiyi də deyilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJkGsMoe3abM9_8k_VgS8d1ibYftVSAAKoKGsbed5gSHKgmP6uAoO6AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Əməliyyat-axtarış tədbirləri nəticəsində Binəqədi rayonunda vətəndaşlara qarşı əxlaqsız da",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Əməliyyat-axtarış tədbirləri nəticəsində Binəqədi rayonunda vətəndaşlara qarşı əxlaqsız davranışlar sərgiləyən Ülvi Mika",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
