@@ -1,42 +1,42 @@
 [
   {
-    "source": "Haqqin.az",
-    "title": "На Баку идут грозы",
-    "snippet": "В Баку и на Абшеронском полуострове завтра ожидаются осадки, в горных районах выпадет снег....",
-    "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/399766",
-    "published": "2026-11-29T10:24:00+00:00"
-  },
-  {
     "source": "Qafqazinfo",
-    "title": "Hava pisləşəcək",
+    "title": "Faktiki hava",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/hava-pislesecek-leysan-simsek-qar-530169",
-    "published": "2026-11-29T08:35:00+00:00"
+    "link": "https://www.qafqazinfo.az/news/detail/faktiki-hava-aciqlandi-530168",
+    "published": "2026-11-29T07:45:00+00:00"
   },
   {
-    "source": "Trend.az",
-    "title": "Sabahın havası açıqlanıb",
+    "source": "Sia.az",
+    "title": "İran ABŞ hərbçilərinə qarşı “Starlink”dən istifadə edə bilər",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/azerbaijan/society/4251910.html",
-    "published": "2026-11-29T08:32:00+00:00"
+    "link": "https://sesqazeti.az/news/world/1377481.html",
+    "published": "2026-11-29T10:45:00+00:00"
+  },
+  {
+    "source": "APA",
+    "title": "Küləkli hava şəraiti ilə bağlı sarı xəbərdarlıq verilib",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://apa.az/weather-forecast/kulekli-hava-seraiti-ile-bagli-sari-xeberdarliq-verilib-1018153",
+    "published": "2026-11-29T13:39:10+00:00"
+  },
+  {
+    "source": "Haqqin.az",
+    "title": "Более 1600 дронов атаковали Россию: били по полигону «Орешника», в Тольятти горят заводы",
+    "snippet": "29 ноября операторы дальнобойных беспилотников Главного управления разведки (ГУР) Минобороны Украины нанесли удар по крупному российскому химическому предприятию «КуйбышевАзот» в городе То...",
+    "needs_fulltext": false,
+    "link": "https://haqqin.az/newsarchive/399741",
+    "published": "2026-11-29T13:41:00+00:00"
   },
   {
     "source": "Metbuat.az",
-    "title": "Hava kəskin dəyişəcək -",
-    "snippet": "Bakıda və Abşeron yarımadasında bəzi yerlərdə arabir yağış yağacağı gözlənilir. Metbuat.az xəbər verir ki, Milli Hidrometeorologiya Xidməti məlumat yayıb.Bildirilib ki, yarımadanın ayrı-ayrı yerlərində yağışın leysan xarakterli intensiv olacağı, şimşək çaxacağı ehtimalı var.Mülayim şimal-qərb küləyi...",
+    "title": "Ağcabədidə bəy evi olmuş keçmiş məktəb binası yandı",
+    "snippet": "Ağcabədi rayonunda bir əsrdən artıq yaşı olan tarixi tikilidə yanğın baş verib.Metbuat.az APA-ya istinadən xəbər verir ki, hadisə gecə saatlarında rayonun Minaxorlu kəndində, Məlikov adına kənd tam orta məktəbinin həyətində yerləşən binada qeydə alınıb.Məlumata görə, 1880–1890-cı illərdə inşa edilən...",
     "needs_fulltext": false,
-    "link": "https://metbuat.az/news/1567740/hava-keskin-deyisecek.html",
-    "published": "2026-11-29T08:37:00+00:00"
-  },
-  {
-    "source": "Minval.az",
-    "title": "Германия входит в зиму с рекордно пустыми газохранилищами",
-    "snippet": "Немецкие газохранилища заполнены лишь на 54%, что стало рекордно низким показателем для начала отопительного сезона, сообщает Bild. По данным издания, почти во всей Германии температура...",
-    "needs_fulltext": false,
-    "link": "https://minval.az/news/124564850",
-    "published": "2026-11-29T10:41:50+00:00"
+    "link": "https://metbuat.az/news/1567749/agcabedide-bey-evi-olmus-kecmis-mekteb-binasi-yandi.html",
+    "published": "2026-11-29T12:23:00+00:00"
   }
 ]
