@@ -1,51 +1,5 @@
 [
  {
-  "id": "20261122-125943-01-r",
-  "kind": "reel",
-  "created": "2026-11-22T08:59:43.390994+00:00",
-  "status": "published",
-  "category": "TEXNOLOGİYA",
-  "headline": "SpaceX-in yük kosmik gəmisi Yerə qayıdıb",
-  "summary": "Cargo Dragon kosmik gəmisi Beynəlxalq Kosmik Stansiyadan ayrıılaraq Sakit okeana eniş edib. Bununla da şirkətin 35-ci kommersiya missiyası başa çatıb.",
-  "voiceover": "SpaceX şirkətinə məxsus Cargo Dragon yük kosmik gəmisi Beynəlxalq Kosmik Stansiyadan ayrılaraq Yerə qayıdıb. Kosmik gəminin Sakit okeana enişi təsdiqlənib və bununla da 35-ci kommersiya missiyası başa çatıb. Oktyabrın 15-də stansiyaya 2,8 tondan çox yük çatdıran aparat, elmi təcrübələrin nəticələrini də Yerə gətirib.",
-  "visual_keywords": [
-   "space station",
-   "ocean sunset",
-   "spacecraft"
-  ],
-  "highlight": [
-   "SpaceX"
-  ],
-  "source_note": "Mənbə: Metbuat.az",
-  "link": "https://metbuat.az/news/1567322/spacex-in-yuk-kosmik-gemisi-yere-qayitdi.html",
-  "sensitive": false,
-  "video": "20261122-125943-01-r.mp4",
-  "caption": "SpaceX-in yük kosmik gəmisi Yerə qayıdıb\n\nSpaceX şirkətinə məxsus Cargo Dragon yük kosmik gəmisi Beynəlxalq Kosmik Stansiyadan ayrıılaraq Yerə qayıdıb. Şirkətin sosial şəbəkə hesabında aparılan açıqlamaya görə, gəminin Sakit okeana enişi təsdiqlənib və bununla da 35-ci kommersiya missiyası yekunlaşıb.\n\nOktyabrın 15-də orbital stansiyaya çatan aparat 2,8 tondan çox yük çatdırmışdı. Yüklərin sırasında mikroqravitasiyanın 3D ürək toxuması modellərinin böyüməsinə təsirini öyrənmək üçün materiallar da var idi. Noyabrın 20-də stansiyadan ayrılan gəmi 24 saatdan çox davam edən uçuşdan sonra Kaliforniya sahilləri yaxınlığında suya enib və stansiyadakı elmi təcrübələrin nəticələrini də geri gətirib.\n\nMənbə: Metbuat.az\n\nİllüstrativ görüntü: Pixabay\n\n#ReportBaku #xəbər #Azərbaycan #Bakı",
-  "cover": "20261122-125943-01-r.jpg",
-  "instagram_id": "18360850648174349",
-  "permalink": "https://www.instagram.com/reel/DgCdk4HDgbf/"
- },
- {
-  "id": "20261122-125943-02",
-  "created": "2026-11-22T08:59:43.488458+00:00",
-  "status": "published",
-  "category": "HADİSƏ",
-  "headline": "İndoneziyada fabrik yanğınında ölənlərin sayı artıb",
-  "summary": "İndoneziyanın Banten əyalətindəki şirniyyat fabrikində baş verən yanğından sonra itkin düşənlərin sayı artıb. Hadisə yerindən meyit torbaları çıxarılıb, axtarış-xilasetmə işləri davam etdirilir.",
-  "source_note": "Mənbə: APA",
-  "link": "https://apa.az/asia/indoneziyada-fabrikde-yangin-olub-3-nefer-olub-itkin-dusenlerin-sayi-50-ye-catib-yenilenib-1016119",
-  "sensitive": true,
-  "highlight": [
-   "İndoneziyada",
-   "fabrik",
-   "yanğınında"
-  ],
-  "image": "posts/20261122-125943-02.jpg",
-  "caption": "İndoneziyada fabrik yanğınında ölənlərin sayı artıb\n\nİndoneziyanın Banten əyalətinin Çikande bölgəsində yerləşən şirniyyat fabrikində qeydə alınan yanğından sonra axtarış tədbirləri davam edir. Seranq bölgəsinin Çikande sənaye ərazisindəki müəssisədə baş verən hadisə zamanı xilas edilən şəxslərdən dördü xəstəxanaya yerləşdirilib. \n\nMilli Axtarış və Xilasetmə Agentliyinin məlumatına görə, əməliyyatlar nəticəsində bölgədən meyit torbaları çıxarılıb və itkin düşən şəxslərin tapılması istiqamətində işlər davam etdirilir. Yanğının baş vermə səbəbi hələlik məlum deyil.\n\nMənbə: APA\n\n#ReportBaku #xəbər #Azərbaycan #Bakı",
-  "instagram_id": "18171637240485393",
-  "permalink": "https://www.instagram.com/p/DgCdpa8na76/"
- },
- {
   "id": "20261122-154626-01-r",
   "kind": "reel",
   "created": "2026-11-22T11:46:26.903300+00:00",
@@ -22078,7 +22032,7 @@
   "id": "20261129-145210-01",
   "kind": "news",
   "created": "2026-11-29T10:52:10.801117+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -22101,7 +22055,9 @@
   "source_title": "На Баку идут грозы",
   "link": "https://haqqin.az/newsarchive/399766",
   "sensitive": false,
-  "card_id": 2369
+  "card_id": 2369,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261129-145210-02",
@@ -22162,5 +22118,51 @@
   "link": "https://az.trend.az/azerbaijan/society/4251910.html",
   "sensitive": false,
   "card_id": 2371
+ },
+ {
+  "created": "2026-11-29T11:14:55.193115+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir",
+  "summary": "Sabah Bakıda və Abşeron yarımadasında yağış yağacağı, bəzi yerlərdə leysan və şimşək çaxacağı gözlənilir. Dağlıq rayonlarda isə qar yağacağı proqnozlaşdırılır.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/399766",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir\n\nSabah Bakı və Abşeron yarımadasında hava şəraitinin dəyişəcəyi proqnozlaşdırılır. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi bildirilir. Paytaxtda gecə temperatura 8-10, gündüz isə 10-12 dərəcə isti olacaq. Azərbaycanın digər bölgələrində də yağıntılı hava şəraiti gözlənilir, dağlıq rayonlarda qar yağacaq. Bəzi yerlərdə yağıntıların intensiv olacağı və duman müşahidə ediləcəyi ehtimal olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava yağıntılı olacaq, dağlıq rayonlara qar yağacaq.\n\nMilli Hidrometeorologiya Xidmətinin proqnozuna əsasən, noyabrın 30-da paytaxtda və Abşeron yarımadasında yağış yağacaq, bəzi yerlərdə isə leysan və şimşək müşahidə olunacaq. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi gözlənilir.\n\nBakıda hava temperaturu gecə 8-10, gündüz isə 10-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 764-dən 767 millímetros civə sütununa yüksələcək, nisbi rütubət isə 75-85 faiz olacaq.\n\nÖlkənin digər rayonlarında da yağış yağacağı, dağlıq ərazilərdə qarın yağacağı gözlənilir. Bəzi yerlərdə yağıntılar intensiv xarakter alacaq və duman düşəcək. Qərb küləyinin əfəsəcəyi proqnozlaşdırılır.",
+  "id": "20261129-145210-01-p",
+  "kind": "post",
+  "image": "posts/20261129-145210-01-p.jpg"
+ },
+ {
+  "created": "2026-11-29T11:14:55.193115+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir",
+  "summary": "Sabah Bakıda və Abşeron yarımadasında yağış yağacağı, bəzi yerlərdə leysan və şimşək çaxacağı gözlənilir. Dağlıq rayonlarda isə qar yağacağı proqnozlaşdırılır.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/399766",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir\n\nSabah Bakı və Abşeron yarımadasında hava şəraitinin dəyişəcəyi proqnozlaşdırılır. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi bildirilir. Paytaxtda gecə temperatura 8-10, gündüz isə 10-12 dərəcə isti olacaq. Azərbaycanın digər bölgələrində də yağıntılı hava şəraiti gözlənilir, dağlıq rayonlarda qar yağacaq. Bəzi yerlərdə yağıntıların intensiv olacağı və duman müşahidə ediləcəyi ehtimal olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava yağıntılı olacaq, dağlıq rayonlara qar yağacaq.\n\nMilli Hidrometeorologiya Xidmətinin proqnozuna əsasən, noyabrın 30-da paytaxtda və Abşeron yarımadasında yağış yağacaq, bəzi yerlərdə isə leysan və şimşək müşahidə olunacaq. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi gözlənilir.\n\nBakıda hava temperaturu gecə 8-10, gündüz isə 10-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 764-dən 767 millímetros civə sütununa yüksələcək, nisbi rütubət isə 75-85 faiz olacaq.\n\nÖlkənin digər rayonlarında da yağış yağacağı, dağlıq ərazilərdə qarın yağacağı gözlənilir. Bəzi yerlərdə yağıntılar intensiv xarakter alacaq və duman düşəcək. Qərb küləyinin əfəsəcəyi proqnozlaşdırılır.",
+  "id": "20261129-145210-01-r",
+  "kind": "reel",
+  "video": "20261129-145210-01-r.mp4",
+  "cover": "20261129-145210-01-r.jpg"
+ },
+ {
+  "created": "2026-11-29T11:14:55.193115+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir",
+  "summary": "Sabah Bakıda və Abşeron yarımadasında yağış yağacağı, bəzi yerlərdə leysan və şimşək çaxacağı gözlənilir. Dağlıq rayonlarda isə qar yağacağı proqnozlaşdırılır.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/399766",
+  "sensitive": false,
+  "caption": "Sabah Bakıda və Abşeronda yağış və şimşək gözlənilir\n\nSabah Bakı və Abşeron yarımadasında hava şəraitinin dəyişəcəyi proqnozlaşdırılır. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi bildirilir. Paytaxtda gecə temperatura 8-10, gündüz isə 10-12 dərəcə isti olacaq. Azərbaycanın digər bölgələrində də yağıntılı hava şəraiti gözlənilir, dağlıq rayonlarda qar yağacaq. Bəzi yerlərdə yağıntıların intensiv olacağı və duman müşahidə ediləcəyi ehtimal olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #proqnoz",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeronda hava yağıntılı olacaq, dağlıq rayonlara qar yağacaq.\n\nMilli Hidrometeorologiya Xidmətinin proqnozuna əsasən, noyabrın 30-da paytaxtda və Abşeron yarımadasında yağış yağacaq, bəzi yerlərdə isə leysan və şimşək müşahidə olunacaq. Axşam saatlarında mülayim şimal-qərb küləyinin güclənəcəyi gözlənilir.\n\nBakıda hava temperaturu gecə 8-10, gündüz isə 10-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 764-dən 767 millímetros civə sütununa yüksələcək, nisbi rütubət isə 75-85 faiz olacaq.\n\nÖlkənin digər rayonlarında da yağış yağacağı, dağlıq ərazilərdə qarın yağacağı gözlənilir. Bəzi yerlərdə yağıntılar intensiv xarakter alacaq və duman düşəcək. Qərb küləyinin əfəsəcəyi proqnozlaşdırılır.",
+  "id": "20261129-145210-01-s",
+  "kind": "story",
+  "image": "posts/20261129-145210-01-s.jpg"
  }
 ]
