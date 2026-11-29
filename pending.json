@@ -22690,26 +22690,77 @@
   "id": "20261130-022154-u",
   "kind": "news",
   "created": "2026-11-29T22:21:54.384311+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Faciə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIJpmsMpUwFBmJJfs5LK28YykSenqqeAAK2KGsbed5gSNmVLv7a0t1pAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qaraheybət faciəsindən 5 il ötür",
+  "summary": "2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı Qaraheybət poliqonunda qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "caption_text": "Azərbaycanda “Qaraheybət” faciəsindən 5 il keçir. 2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonunda yerləşən “Qaraheybət” poliqonunda təlim uçuşu həyata keçirərkən qəzaya uğramışdı.\n\nBaş vermiş bu ağır hadisə nəticəsində 14 nəfər həlak olmuş, 2 nəfər isə müxtəlif dərəcəli xəsarətlərlə yaralanmışdı.",
+  "voiceover": "Qaraheybət faciəsindən 5 il ötür. 2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı Qaraheybət poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "hashtags": [
+   "#Qaraheybət",
+   "#DSX",
+   "#Xızı",
+   "#Faciə",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xı",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Qaraheybət",
+   "5 il"
+  ],
   "source_note": "",
   "source_title": "“Qaraheybət” faciəsindən 5 il ötür\n 2021-ci il noyabrın 30-da DSX-nin hərbi helikopteri Xızı rayonundakı “Qaraheybət” po",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 “Qaraheybət” faciəsindən 5 il ötür.\n\n2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər isə yaralanıb. Bu ağır itki hər zaman yaddaşlarda qalacaq."
+ },
+ {
+  "created": "2026-11-29T22:22:38.006092+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qaraheybət faciəsindən 5 il ötür",
+  "summary": "2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı Qaraheybət poliqonunda qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qaraheybət faciəsindən 5 il ötür\n\nAzərbaycanda “Qaraheybət” faciəsindən 5 il keçir. 2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonunda yerləşən “Qaraheybət” poliqonunda təlim uçuşu həyata keçirərkən qəzaya uğramışdı. Baş vermiş bu ağır hadisə nəticəsində 14 nəfər həlak olmuş, 2 nəfər isə müxtəlif dərəcəli xəsarətlərlə yaralanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaraheybət #DSX #Xızı #Faciə",
+  "tg_caption": "🚨 “Qaraheybət” faciəsindən 5 il ötür.\n\n2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər isə yaralanıb. Bu ağır itki hər zaman yaddaşlarda qalacaq.",
+  "id": "20261130-022154-u-p",
+  "kind": "post",
+  "image": "posts/20261130-022154-u-p.jpg"
+ },
+ {
+  "created": "2026-11-29T22:22:38.006092+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qaraheybət faciəsindən 5 il ötür",
+  "summary": "2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı Qaraheybət poliqonunda qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qaraheybət faciəsindən 5 il ötür\n\nAzərbaycanda “Qaraheybət” faciəsindən 5 il keçir. 2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonunda yerləşən “Qaraheybət” poliqonunda təlim uçuşu həyata keçirərkən qəzaya uğramışdı. Baş vermiş bu ağır hadisə nəticəsində 14 nəfər həlak olmuş, 2 nəfər isə müxtəlif dərəcəli xəsarətlərlə yaralanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaraheybət #DSX #Xızı #Faciə",
+  "tg_caption": "🚨 “Qaraheybət” faciəsindən 5 il ötür.\n\n2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər isə yaralanıb. Bu ağır itki hər zaman yaddaşlarda qalacaq.",
+  "id": "20261130-022154-u-r",
+  "kind": "reel",
+  "video": "20261130-022154-u-r.mp4",
+  "cover": "20261130-022154-u-r.jpg"
+ },
+ {
+  "created": "2026-11-29T22:22:38.006092+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qaraheybət faciəsindən 5 il ötür",
+  "summary": "2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı Qaraheybət poliqonunda qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər yaralanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qaraheybət faciəsindən 5 il ötür\n\nAzərbaycanda “Qaraheybət” faciəsindən 5 il keçir. 2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonunda yerləşən “Qaraheybət” poliqonunda təlim uçuşu həyata keçirərkən qəzaya uğramışdı. Baş vermiş bu ağır hadisə nəticəsində 14 nəfər həlak olmuş, 2 nəfər isə müxtəlif dərəcəli xəsarətlərlə yaralanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaraheybət #DSX #Xızı #Faciə",
+  "tg_caption": "🚨 “Qaraheybət” faciəsindən 5 il ötür.\n\n2021-ci il noyabrın 30-da Dövlət Sərhəd Xidmətinin hərbi helikopteri Xızı rayonundakı “Qaraheybət” poliqonunda təlim uçuşu zamanı qəzaya uğrayıb. Hadisə nəticəsində 14 nəfər həlak olub, 2 nəfər isə yaralanıb. Bu ağır itki hər zaman yaddaşlarda qalacaq.",
+  "id": "20261130-022154-u-s",
+  "kind": "story",
+  "image": "posts/20261130-022154-u-s.jpg"
  }
 ]
