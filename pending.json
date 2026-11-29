@@ -22932,11 +22932,12 @@
   "kind": "reel",
   "video": "20261130-023050-u-r.mp4",
   "cover": "20261130-023050-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIJtGsMp4HS3kabopp1Zr1gdYPxv2GUAALbugACed5gSKyQUYJJGfBPPQQ"
+  "rebuild_target": "both",
+  "original_audio": true
  },
  {
   "created": "2026-11-29T22:31:08.851393+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib",
   "summary": "Nizami rayonunda qeydə alınan qəzada avtomobillər toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
@@ -22947,6 +22948,9 @@
   "tg_caption": "🚨 Bakının Nizami rayonunda, Heydər Əliyev prospektinin kənar köməkçi yolunda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə nəqliyyat vasitəsinin toqquşması nəticəsində maşınlar aşıb. Qəza səbəbindən ərazidə xəsarət alan şəxslərin olduğu qeyd edilib. Hadisənin başvermə səbəbləri və digər təfərrüatlar araşdırılır.",
   "id": "20261130-023050-u-s",
   "kind": "story",
-  "image": "posts/20261130-023050-u-s.jpg"
+  "image": "posts/20261130-023050-u-s.jpg",
+  "published_at": "2026-11-29T22:32:24.000851+00:00",
+  "instagram_id": "18426919009156904",
+  "permalink": ""
  }
 ]
