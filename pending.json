@@ -22273,5 +22273,31 @@
   "id": "20261129-080916-03-s",
   "kind": "story",
   "image": "posts/20261129-080916-03-s.jpg"
+ },
+ {
+  "id": "20261129-104659-u",
+  "kind": "news",
+  "created": "2026-11-29T06:46:59.329919+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 milyon illik kəhrəba fosillərində əvvəllər məlum olmayan, qanadsız və uzunayaqlı çəyirtkə növü aşkar ediblər. Araşdırmaya görə, bu çəyirtkələr dinozavrlarla eyni dövrdə yaşayıb və suyun səthi gərilməsindən istifadə edərək su üzərində hərəkət edə biliblər. Mütəxəssislər bildiriblər ki, suitələyici tüklər və arxa ayaqlardakı avarvari çıxıntılar bu xüsusiyyəti təmin edib. Eyni kəhrəba parçasında 9 çəyirtkənin bir yerdə tapılması onların böyük qruplar halında qidalandığını göstərir. Tədqiqatçılar bu tapıntının çəyirtkə və cırcıramalarda toplu qidalanma davranışına dair ən qədim nümunə ola biləcəyini vurğulayıblar. Yeni növ “Hydrelcana zhangi” adlandırılıb və “Hydrelcanidae” adlı yeni fəsiləyə daxil edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJNGsLyPVPz96XXAqaRwvDc_Qw3qPCAALBKGsbed5YSBj-4MG0G94RAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 mi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🦗 Çin Elmlər Akademiyasının Nankin Geologiya və Paleontologiya İnstitutunun alimləri 99 milyon illik kəhrəba fosillərind",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
