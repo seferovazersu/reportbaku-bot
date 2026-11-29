@@ -22867,26 +22867,86 @@
   "id": "20261130-023050-u",
   "kind": "news",
   "created": "2026-11-29T22:30:50.670789+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚨Paytaxtın Nizami rayonu, Heydər Əliyev prospektində, kənar yolda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə avtomobil toqquşaraq aşıb, xəsarət alanlar var.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIJtGsMp4HS3kabopp1Zr1gdYPxv2GUAALbugACed5gSKyQUYJJGfBPPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib",
+  "summary": "Nizami rayonunda qeydə alınan qəzada avtomobillər toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "caption_text": "Paytaxtın Nizami rayonunda ağır yol-nəqliyyat hadisəsi qeydə alınıb. Heydər Əliyev prospektinin kənar yolunda baş verən qəza zamanı bir neçə avtomobil bir-birinə çırpılaraq aşıb.\n\nİlkin məlumata görə, toqquşma nəticəsində xəsarət alanlar var. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.",
+  "voiceover": "Bakının Nizami rayonunda ağır yol qəzası baş verib. Heydər Əliyev prospektinin kənar yolunda bir neçə avtomobil toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilir.",
+  "hashtags": [
+   "#Bakı",
+   "#NizamiRayonu",
+   "#YolQəzası",
+   "#Hadisə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚨Paytaxtın Nizami rayonu, Heydər Əliyev prospektində, kənar yolda yol-nəqliyyat hadisəsi b",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bakıda",
+   "yol qəzası"
+  ],
   "source_note": "",
   "source_title": "🚨Paytaxtın Nizami rayonu, Heydər Əliyev prospektində, kənar yolda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə avtomobil ",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Bakının Nizami rayonunda, Heydər Əliyev prospektinin kənar köməkçi yolunda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə nəqliyyat vasitəsinin toqquşması nəticəsində maşınlar aşıb. Qəza səbəbindən ərazidə xəsarət alan şəxslərin olduğu qeyd edilib. Hadisənin başvermə səbəbləri və digər təfərrüatlar araşdırılır."
+ },
+ {
+  "created": "2026-11-29T22:31:08.851393+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib",
+  "summary": "Nizami rayonunda qeydə alınan qəzada avtomobillər toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib\n\nPaytaxtın Nizami rayonunda ağır yol-nəqliyyat hadisəsi qeydə alınıb. Heydər Əliyev prospektinin kənar yolunda baş verən qəza zamanı bir neçə avtomobil bir-birinə çırpılaraq aşıb. İlkin məlumata görə, toqquşma nəticəsində xəsarət alanlar var. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NizamiRayonu #YolQəzası",
+  "tg_caption": "🚨 Bakının Nizami rayonunda, Heydər Əliyev prospektinin kənar köməkçi yolunda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə nəqliyyat vasitəsinin toqquşması nəticəsində maşınlar aşıb. Qəza səbəbindən ərazidə xəsarət alan şəxslərin olduğu qeyd edilib. Hadisənin başvermə səbəbləri və digər təfərrüatlar araşdırılır.",
+  "id": "20261130-023050-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261130-023050-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261130-023050-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-11-29T22:31:08.851393+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib",
+  "summary": "Nizami rayonunda qeydə alınan qəzada avtomobillər toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib\n\nPaytaxtın Nizami rayonunda ağır yol-nəqliyyat hadisəsi qeydə alınıb. Heydər Əliyev prospektinin kənar yolunda baş verən qəza zamanı bir neçə avtomobil bir-birinə çırpılaraq aşıb. İlkin məlumata görə, toqquşma nəticəsində xəsarət alanlar var. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NizamiRayonu #YolQəzası",
+  "tg_caption": "🚨 Bakının Nizami rayonunda, Heydər Əliyev prospektinin kənar köməkçi yolunda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə nəqliyyat vasitəsinin toqquşması nəticəsində maşınlar aşıb. Qəza səbəbindən ərazidə xəsarət alan şəxslərin olduğu qeyd edilib. Hadisənin başvermə səbəbləri və digər təfərrüatlar araşdırılır.",
+  "id": "20261130-023050-u-r",
+  "kind": "reel",
+  "video": "20261130-023050-u-r.mp4",
+  "cover": "20261130-023050-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIJtGsMp4HS3kabopp1Zr1gdYPxv2GUAALbugACed5gSKyQUYJJGfBPPQQ"
+ },
+ {
+  "created": "2026-11-29T22:31:08.851393+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib",
+  "summary": "Nizami rayonunda qeydə alınan qəzada avtomobillər toqquşaraq aşıb. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda bir neçə avtomobilin iştirakı ilə yol qəzası baş verib\n\nPaytaxtın Nizami rayonunda ağır yol-nəqliyyat hadisəsi qeydə alınıb. Heydər Əliyev prospektinin kənar yolunda baş verən qəza zamanı bir neçə avtomobil bir-birinə çırpılaraq aşıb. İlkin məlumata görə, toqquşma nəticəsində xəsarət alanlar var. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NizamiRayonu #YolQəzası",
+  "tg_caption": "🚨 Bakının Nizami rayonunda, Heydər Əliyev prospektinin kənar köməkçi yolunda yol-nəqliyyat hadisəsi baş verib.\n\nBir neçə nəqliyyat vasitəsinin toqquşması nəticəsində maşınlar aşıb. Qəza səbəbindən ərazidə xəsarət alan şəxslərin olduğu qeyd edilib. Hadisənin başvermə səbəbləri və digər təfərrüatlar araşdırılır.",
+  "id": "20261130-023050-u-s",
+  "kind": "story",
+  "image": "posts/20261130-023050-u-s.jpg"
  }
 ]
