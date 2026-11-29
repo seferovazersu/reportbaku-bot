@@ -22517,26 +22517,86 @@
   "id": "20261130-021009-u",
   "kind": "news",
   "created": "2026-11-29T22:10:09.537498+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🎄 Bakı bulvarında Yeni il hazırlıqları davam edir\n\n✨ Dənizkənarı Milli Park tezliklə bayram ab-havasına bürünəcək.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIJl2sMoq2Bh2rlsVQkxm7h6yBlamZPAAKxugACed5gSPk7aNF7PBXHPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "🎄 Bakı bulvarında Yeni il hazırlıqları davam edir\n\n✨ Dənizkənarı Milli Park tezliklə bayra",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Bakı bulvarında Yeni il hazırlıqları davam edir",
+  "summary": "Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq işləri aparılır. Ərazi tezliklə bayram ab-havasına bürünəcək.",
+  "caption_text": "Dənizkənarı Milli Parkda Yeni il bayramı ilə əlaqədar hazırlıq işləri həyata keçirilir.\n\nAparılan tədbirlər nəticəsində paytaxtın əsas istirahət məkanlarından biri olan park tezliklə bayram ab-havasına bürünəcək.\n\nMövsümlə əlaqədar şəhər sakinlərinin və qonaqların istirahəti üçün müvafiq işlər görülür.",
+  "voiceover": "Bakı bulvarında Yeni il hazırlıqları davam edir. Dənizkənarı Milli Park tezliklə bayram ab-havasına bürünəcək.",
+  "hashtags": [
+   "#BakıBulvarı",
+   "#Yeniİl",
+   "#DənizkənarıMilliPark",
+   "#Bakı"
+  ],
+  "highlight": [
+   "Bakı bulvarında",
+   "Yeni il"
+  ],
   "source_note": "",
   "source_title": "🎄 Bakı bulvarında Yeni il hazırlıqları davam edir\n\n✨ Dənizkənarı Milli Park tezliklə bayram ab-havasına bürünəcək.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "🎄 Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq prosesi davam edir.\n\nGörülən tədbirlər çərçivəsində paytaxtın əsas istirahət məkanı tezliklə bayram ab-havasına bürünəcək. Hazırlıq işləri sakinlər və paytaxt qonaqları üçün xoş abu-hava yaratmağa xidmət edir. Şəhər sakinləri yaxın vaxtlarda yenilənmiş bayram mənzərəsi ilə qarşılaşacaqlar."
+ },
+ {
+  "created": "2026-11-29T22:10:52.533764+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı bulvarında Yeni il hazırlıqları davam edir",
+  "summary": "Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq işləri aparılır. Ərazi tezliklə bayram ab-havasına bürünəcək.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı bulvarında Yeni il hazırlıqları davam edir\n\nDənizkənarı Milli Parkda Yeni il bayramı ilə əlaqədar hazırlıq işləri həyata keçirilir. Aparılan tədbirlər nəticəsində paytaxtın əsas istirahət məkanlarından biri olan park tezliklə bayram ab-havasına bürünəcək. Mövsümlə əlaqədar şəhər sakinlərinin və qonaqların istirahəti üçün müvafiq işlər görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıBulvarı #Yeniİl #DənizkənarıMilliPark",
+  "tg_caption": "🎄 Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq prosesi davam edir.\n\nGörülən tədbirlər çərçivəsində paytaxtın əsas istirahət məkanı tezliklə bayram ab-havasına bürünəcək. Hazırlıq işləri sakinlər və paytaxt qonaqları üçün xoş abu-hava yaratmağa xidmət edir. Şəhər sakinləri yaxın vaxtlarda yenilənmiş bayram mənzərəsi ilə qarşılaşacaqlar.",
+  "id": "20261130-021009-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261130-021009-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261130-021009-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-11-29T22:10:52.533764+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı bulvarında Yeni il hazırlıqları davam edir",
+  "summary": "Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq işləri aparılır. Ərazi tezliklə bayram ab-havasına bürünəcək.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı bulvarında Yeni il hazırlıqları davam edir\n\nDənizkənarı Milli Parkda Yeni il bayramı ilə əlaqədar hazırlıq işləri həyata keçirilir. Aparılan tədbirlər nəticəsində paytaxtın əsas istirahət məkanlarından biri olan park tezliklə bayram ab-havasına bürünəcək. Mövsümlə əlaqədar şəhər sakinlərinin və qonaqların istirahəti üçün müvafiq işlər görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıBulvarı #Yeniİl #DənizkənarıMilliPark",
+  "tg_caption": "🎄 Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq prosesi davam edir.\n\nGörülən tədbirlər çərçivəsində paytaxtın əsas istirahət məkanı tezliklə bayram ab-havasına bürünəcək. Hazırlıq işləri sakinlər və paytaxt qonaqları üçün xoş abu-hava yaratmağa xidmət edir. Şəhər sakinləri yaxın vaxtlarda yenilənmiş bayram mənzərəsi ilə qarşılaşacaqlar.",
+  "id": "20261130-021009-u-r",
+  "kind": "reel",
+  "video": "20261130-021009-u-r.mp4",
+  "cover": "20261130-021009-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIJl2sMoq2Bh2rlsVQkxm7h6yBlamZPAAKxugACed5gSPk7aNF7PBXHPQQ"
+ },
+ {
+  "created": "2026-11-29T22:10:52.533764+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı bulvarında Yeni il hazırlıqları davam edir",
+  "summary": "Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq işləri aparılır. Ərazi tezliklə bayram ab-havasına bürünəcək.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı bulvarında Yeni il hazırlıqları davam edir\n\nDənizkənarı Milli Parkda Yeni il bayramı ilə əlaqədar hazırlıq işləri həyata keçirilir. Aparılan tədbirlər nəticəsində paytaxtın əsas istirahət məkanlarından biri olan park tezliklə bayram ab-havasına bürünəcək. Mövsümlə əlaqədar şəhər sakinlərinin və qonaqların istirahəti üçün müvafiq işlər görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıBulvarı #Yeniİl #DənizkənarıMilliPark",
+  "tg_caption": "🎄 Dənizkənarı Milli Parkda Yeni il bayramına hazırlıq prosesi davam edir.\n\nGörülən tədbirlər çərçivəsində paytaxtın əsas istirahət məkanı tezliklə bayram ab-havasına bürünəcək. Hazırlıq işləri sakinlər və paytaxt qonaqları üçün xoş abu-hava yaratmağa xidmət edir. Şəhər sakinləri yaxın vaxtlarda yenilənmiş bayram mənzərəsi ilə qarşılaşacaqlar.",
+  "id": "20261130-021009-u-s",
+  "kind": "story",
+  "image": "posts/20261130-021009-u-s.jpg"
  }
 ]
