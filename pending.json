@@ -23699,7 +23699,12 @@
   "created": "2026-11-30T05:40:21.317506+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIKA2sNDQSDPqOcuNFT5o3mFcM6YQQ-AAMkaxt53mhI9QH_xFvYmv8BAAMCAAN5AAM9BA",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur",
   "summary": "Daxili İşlər Nazirliyinin Nəqliyyatı İntellektual İdarəetmə Mərkəzi paytaxtın əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranan ünvanları açıqlayıb. Siyahıya əsasən, bir çox istiqamətlərdə avtomobillərin hərəkətində ləngimələr qeydə alınır.",
@@ -23720,7 +23725,8 @@
   "source_title": "Bakıda bu yollarda sıxlıq var - SİYAHI",
   "link": "https://apa.az/social/bakida-bu-yollarda-sixliq-var-siyahi-1018226",
   "sensitive": false,
-  "card_id": 2560
+  "card_id": 2560,
+  "card_sent": true
  },
  {
   "id": "20261130-094021-02",
@@ -23728,7 +23734,12 @@
   "created": "2026-11-30T05:40:21.317506+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIKBGsNDRfp0OdVQQdFLviXpdsZKjZ3AAIBJGsbed5oSDMAAT94OW0txgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Qızıl və gümüşün qiymətində artım qeydə alınıb",
   "summary": "Comex birjasında gümüşün qiyməti 45 dolları ötüb. Qızıl fyuçersləri də bahalaşaraq troya unsiyası üçün 3 694,8 dollara yüksəlib.",
@@ -23749,7 +23760,8 @@
   "source_title": "Qızıl və gümüşün qiymətində artım qeydə alınıb",
   "link": "https://az.trend.az/business/4252015.html",
   "sensitive": false,
-  "card_id": 2561
+  "card_id": 2561,
+  "card_sent": true
  },
  {
   "id": "20261130-094021-03",
@@ -23757,7 +23769,12 @@
   "created": "2026-11-30T05:40:21.317506+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIKBWsNDSmSKCgmhgknv5ALIjpxEzGmAAICJGsbed5oSNUWrYJsKzDDAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Göygöldə iki nəfərin bıçaqlanması ilə bağlı axtarış tədbirləri aparılır",
   "summary": "Göygöldə iki sakinin bıçaqlanması faktı ilə bağlı araşdırma aparılır. Hadisəni törətdiyi güman edilən şəxsin saxlanılması istiqamətində tədbirlər görülür.",
@@ -23778,6 +23795,7 @@
   "source_title": "Göygöldə iki nəfər bıçaqlanıb",
   "link": "https://xezerxeber.az/az/hadise/goygolde-iki-nefer-bicaqlanib",
   "sensitive": true,
-  "card_id": 2562
+  "card_id": 2562,
+  "card_sent": true
  }
 ]
