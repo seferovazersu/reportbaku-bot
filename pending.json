@@ -22700,7 +22700,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 10,
+  "count": 11,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -23539,14 +23539,14 @@
  },
  {
   "created": "2026-11-30T13:55:25.260362+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"20 Sentyabr\" metrostansiyası 2027-ci ildə açılacaq",
   "summary": "Bakı metrosunun \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi planlaşdırılır. Qurum rəsmisi bildirib ki, Bənövşəyi xəttin beşinci stansiyasında tikinti işləri son mərhələdədir.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1878197.html",
   "sensitive": false,
-  "caption": "\"20 Sentyabr\" metrostansiyası 2027-ci ildə açılacaq\n\nBakı metrosunun Bənövşəyi xəttində inşa edilən \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi nəzərdə tutulur. \"Bakı Metropoliteni\" QSC-nin Mətbuat xidmətinin rəhbəri Bəxtiyar Məmmədov bildirib ki, əvvəlki şərti adı B4 olan bu stansiyada tikinti son mərhələdədir. Qurum rəsmisinin sözlərinə görə, obyektdə tərtibat və elektrik təchizatı üzrə yekun işlər davam edir, eskalator və liftlərin quraşdırılması başa çatmaq üzrədir. Həmçinin yerüstü hissədə asfalt döşənib və abadlıq işlərinə başlanılıb. Növbəti mərhələdə həmin stansiya ilə \"8 Noyabr\" stansiyaları arasında qatarların hərəkətini təmin edəcək sistemlər quraşdırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıMetropoliteni #20Sentyabr #BənövşəyiXətt #Metrostansiya",
+  "caption": "\"20 Sentyabr\" metrostansiyası 2027-ci ildə açılacaq\n\nBakı metrosunun Bənövşəyi xəttində inşa edilən \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi nəzərdə tutulur. \"Bakı Metropoliteni\" QSC-nin Mətbuat xidmətinin rəhbəri Bəxtiyar Məmmədov bildirib ki, əvvəlki şərti adı B4 olan bu stansiyada tikinti son mərhələdədir. Qurum rəsmisinin sözlərinə görə, obyektdə tərtibat və elektrik təchizatı üzrə yekun işlər davam edir, eskalator və liftlərin quraşdırılması başa çatmaq üzrədir. Həmçinin yerüstü hissədə asfalt döşənib və abadlıq işlərinə başlanılıb. Növbəti mərhələdə həmin stansiya ilə \"8 Noyabr\" stansiyaları arasında qatarların hərəkətini təmin edəcək sistemlər quraşdırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/159\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıMetropoliteni #20Sentyabr #BənövşəyiXətt #Metrostansiya",
   "tg_caption": "🚇 Bakı metrosunun Bənövşəyi xəttində inşa olunan \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi nəzərdə tutulur.\n\n\"Bakı Metropoliteni\" QSC-nin Mətbuat xidmətinin rəhbəri Bəxtiyar Məmmədov bildirib ki, Bənövşəyi xəttin beşinci stansiyası olan və əvvəlki şərti adı B4 olan \"20 Sentyabr\"da tikinti son mərhələdədir. Stansiyada tərtibat və elektrik təchizatı üzrə yekun işlər davam edir, eskalator və liftlərin quraşdırılması başa çatmaq üzrədir.\n\nYerüstü hissədə asfalt döşənib və abadlıq işlərinə başlanılıb. Növbəti mərhələdə \"20 Sentyabr\" və \"8 Noyabr\" stansiyaları arasında qatarların hərəkətini təmin edəcək sistemlər quraşdırılacaq.",
   "id": "20261130-154009-01-r",
   "kind": "reel",
@@ -23558,11 +23558,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261130-154009-01-r.jpg"
+  "cover": "20261130-154009-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/159",
+  "published_at": "2026-11-30T13:57:49.346132+00:00",
+  "instagram_id": "18106543091040884",
+  "permalink": "https://www.instagram.com/reel/DgXkF4rJ5l3/"
  },
  {
   "created": "2026-11-30T13:55:25.260362+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"20 Sentyabr\" metrostansiyası 2027-ci ildə açılacaq",
   "summary": "Bakı metrosunun \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi planlaşdırılır. Qurum rəsmisi bildirib ki, Bənövşəyi xəttin beşinci stansiyasında tikinti işləri son mərhələdədir.",
@@ -23573,7 +23577,10 @@
   "tg_caption": "🚇 Bakı metrosunun Bənövşəyi xəttində inşa olunan \"20 Sentyabr\" stansiyasının 2027-ci ilin birinci yarısında istifadəyə verilməsi nəzərdə tutulur.\n\n\"Bakı Metropoliteni\" QSC-nin Mətbuat xidmətinin rəhbəri Bəxtiyar Məmmədov bildirib ki, Bənövşəyi xəttin beşinci stansiyası olan və əvvəlki şərti adı B4 olan \"20 Sentyabr\"da tikinti son mərhələdədir. Stansiyada tərtibat və elektrik təchizatı üzrə yekun işlər davam edir, eskalator və liftlərin quraşdırılması başa çatmaq üzrədir.\n\nYerüstü hissədə asfalt döşənib və abadlıq işlərinə başlanılıb. Növbəti mərhələdə \"20 Sentyabr\" və \"8 Noyabr\" stansiyaları arasında qatarların hərəkətini təmin edəcək sistemlər quraşdırılacaq.",
   "id": "20261130-154009-01-s",
   "kind": "story",
-  "image": "posts/20261130-154009-01-s.jpg"
+  "image": "posts/20261130-154009-01-s.jpg",
+  "published_at": "2026-11-30T13:58:02.567627+00:00",
+  "instagram_id": "18444530350183047",
+  "permalink": ""
  },
  {
   "created": "2026-11-30T13:56:00.198929+00:00",
