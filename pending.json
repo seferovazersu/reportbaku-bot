@@ -23265,7 +23265,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 8,
+  "count": 9,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -23860,14 +23860,14 @@
  },
  {
   "created": "2026-11-30T09:26:06.919859+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tural Əhmədov vəzifəsindən azad olunub",
   "summary": "Təhsildə Keyfiyyət Təminatı Agentliyinin İdarə Heyətinin sədri vəzifəsindən çıxarılıb. Elm və Təhsil Nazirliyindən bildirilib ki, əmək müqaviləsinin müddəti başa çatdığı üçün bu qərar qəbul olunub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Tural Əhmədov vəzifəsindən azad olunub\n\nTəhsildə Keyfiyyət Təminatı Agentliyində rəhbər şəxs dəyişib. Qurumun İdarə Heyətinin sədri Tural Əhmədov tutduğu vəzifədən azad edilib. Elm və Təhsil Nazirliyinin açıqlamasına əsasən, bu addım əmək müqaviləsinin müddətinin başa çatması ilə əlaqədar atılıb. Müqavilənin müddəti bitdiyi üçün sədr ilə olan münasibətlərə xitam verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TəhsilNazirliyi #TuralƏhmədov #TKTA #Xəbərlər",
+  "caption": "Tural Əhmədov vəzifəsindən azad olunub\n\nTəhsildə Keyfiyyət Təminatı Agentliyində rəhbər şəxs dəyişib. Qurumun İdarə Heyətinin sədri Tural Əhmədov tutduğu vəzifədən azad edilib. Elm və Təhsil Nazirliyinin açıqlamasına əsasən, bu addım əmək müqaviləsinin müddətinin başa çatması ilə əlaqədar atılıb. Müqavilənin müddəti bitdiyi üçün sədr ilə olan münasibətlərə xitam verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/157\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TəhsilNazirliyi #TuralƏhmədov #TKTA #Xəbərlər",
   "tg_caption": "🏛 Təhsildə Keyfiyyət Təminatı Agentliyinin İdarə Heyətinin sədri Tural Əhmədov tutduğu vəzifədən azad olunub.\n\nElm və Təhsil Nazirliyindən verilən məlumata görə, bu qərar əmək müqaviləsinin müddətinin başa çatması səbəbindən qəbul edilib. Sədr ilə bağlanmış müqaviləyə müddəti bitdiyi üçün xitam verilib. Hazırda qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı əlavə məlumat verilməyib.",
   "id": "20261130-132549-u-r",
   "kind": "reel",
@@ -23879,11 +23879,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261130-132549-u-r.jpg"
+  "cover": "20261130-132549-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/157",
+  "published_at": "2026-11-30T09:27:30.140855+00:00",
+  "instagram_id": "18125195290964641",
+  "permalink": "https://www.instagram.com/reel/DgXFLPctNot/"
  },
  {
   "created": "2026-11-30T09:26:06.919859+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tural Əhmədov vəzifəsindən azad olunub",
   "summary": "Təhsildə Keyfiyyət Təminatı Agentliyinin İdarə Heyətinin sədri vəzifəsindən çıxarılıb. Elm və Təhsil Nazirliyindən bildirilib ki, əmək müqaviləsinin müddəti başa çatdığı üçün bu qərar qəbul olunub.",
@@ -23894,6 +23898,9 @@
   "tg_caption": "🏛 Təhsildə Keyfiyyət Təminatı Agentliyinin İdarə Heyətinin sədri Tural Əhmədov tutduğu vəzifədən azad olunub.\n\nElm və Təhsil Nazirliyindən verilən məlumata görə, bu qərar əmək müqaviləsinin müddətinin başa çatması səbəbindən qəbul edilib. Sədr ilə bağlanmış müqaviləyə müddəti bitdiyi üçün xitam verilib. Hazırda qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı əlavə məlumat verilməyib.",
   "id": "20261130-132549-u-s",
   "kind": "story",
-  "image": "posts/20261130-132549-u-s.jpg"
+  "image": "posts/20261130-132549-u-s.jpg",
+  "published_at": "2026-11-30T09:27:40.634983+00:00",
+  "instagram_id": "17993285268087146",
+  "permalink": ""
  }
 ]
