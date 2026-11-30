@@ -485,9 +485,60 @@ def send_manual_pack(post):
         print("  Manual paket göndərilmədi:", str(e)[:150])
 
 
+MAX_IG_PER_DAY = int(os.environ.get("MAX_IG_PER_DAY", "100"))   # yalnız Instagram sorğusu alınmazsa istifadə olunur
+
+
+def ig_quota():
+    """Instagram-ın öz limit məlumatı: (istifadə, ümumi) və ya None."""
+    try:
+        res = http("GET", GRAPH + IG_USER_ID + "/content_publishing_limit",
+                   {"fields": "config,quota_usage", "access_token": IG_TOKEN})
+        data = (res.get("data") or [{}])[0]
+        total = (data.get("config") or {}).get("quota_total")
+        usage = data.get("quota_usage")
+        if total is not None and usage is not None:
+            return int(usage), int(total)
+    except ApiError:
+        pass
+    return None
+
+
+def ig_count_last_day(pending):
+    now = datetime.now(timezone.utc)
+    return sum(1 for x in pending if x.get("status") == "published" and x.get("instagram_id")
+               and x.get("kind") != "story"
+               and now - datetime.fromisoformat(x.get("published_at") or x["created"]) <= timedelta(hours=24))
+
+
+def maybe_send_quota(pending):
+    """Hər 10 uğurlu Instagram paylaşımından sonra qalıq limiti Telegram-a göndərir."""
+    meta = next((x for x in pending if x.get("kind") == "meta" and x.get("id") == "meta-quota"), None)
+    if meta is None:
+        meta = {"id": "meta-quota", "kind": "meta", "status": "ok", "count": 0,
+                "created": datetime.now(timezone.utc).isoformat()}
+        pending.append(meta)
+    meta["count"] = int(meta.get("count", 0)) + 1
+    if meta["count"] % 10 == 0:
+        q = ig_quota()
+        if q:
+            notify("📊 %d paylaşım tamamlandı. Limit: %d/%d istifadə olunub, qalıq: %d"
+                   % (meta["count"], q[0], q[1], max(0, q[1] - q[0])))
+        else:
+            notify("📊 %d paylaşım tamamlandı (limit məlumatı alınmadı)." % meta["count"])
+    save(pending)
+
+
 def run_publish(post, kind, pending, msg, channel=True):
     """Instagram-a (və ya yalnız kanala) paylaşır, Telegram mesajını yeniləyir."""
     cq = {"message": msg}
+    q = ig_quota()
+    limit_hit = (q[0] >= q[1]) if q else (ig_count_last_day(pending) >= MAX_IG_PER_DAY)
+    if channel is not None and kind != "story" and limit_hit:
+        post["status"] = "pending"
+        save(pending)
+        notify("🛑 Instagram 24 saatlıq paylaşım limiti dolub (%s/%s). Post saxlanıldı, limit açılanda yenidən basın."
+               % (q[0], q[1]) if q else "🛑 Instagram 24 saatlıq paylaşım limiti dolub. Post saxlanıldı.")
+        return
     post["status"] = "publishing"
     save(pending)
     tg_note = publish_telegram_channel(post) if (channel and kind != "story" and not post.get("tg_link")) else ""
@@ -521,6 +572,8 @@ def run_publish(post, kind, pending, msg, channel=True):
             line += "\n" + result["permalink"]
         line += tg_note
         finish_message(cq, line)
+        if kind != "story":
+            maybe_send_quota(pending)
         if result.get("thumb") and post.get("kind") == "reel":
             try:
                 tg("sendPhoto", {"chat_id": TG_CHAT, "photo": result["thumb"], "caption": "🖼 Instagram-da bu Reels-in örtüyü"})
@@ -559,6 +612,8 @@ def run_share(post, kind, target, pending, msg):
 
 
 def run_scheduled(pending):
+    if os.environ.get("SCHEDULE", "0") != "1":
+        return                       # avtomatik (planlaşdırılmış) paylaşım söndürülüb
     now = datetime.now(timezone.utc)
     for post in pending:
         if post.get("status") != "scheduled" or not post.get("publish_at"):
@@ -775,6 +830,9 @@ def main():
     tg("getUpdates", {"offset": max_update + 1, "limit": 1,
                       "allowed_updates": json.dumps(["callback_query", "message"])})
     save(pending)
+    for x in pending:
+        if x.get("status") == "scheduled":
+            x["status"] = "cancelled"        # köhnə planlaşdırmalar avtomatik işə düşməsin
     run_scheduled(pending)
     check_limit_notice(pending)
     send_touch_messages(touched)
