@@ -1,43 +1,42 @@
 [
   {
-    "source": "Baku TV",
-    "title": "Abituriyentlərin düşünmə bacarığı da qiymətləndiriləcək",
-    "snippet": "Abituriyentlərin düşünmə bacarığı da qiymətləndiriləcək",
+    "source": "Qafqazinfo",
+    "title": "Bərdədə məktəbdə şagird bıçaqlandı",
+    "snippet": "",
     "needs_fulltext": true,
-    "link": "https://baku.tv/cemiyyet/abituriyentlerin-dusunme-bacarigi-da-qiymetlendirilecek",
-    "published": "2026-11-30T11:50:22+00:00"
+    "link": "https://www.qafqazinfo.az/news/detail/berdede-mektebde-sagird-bicaqlandi-yeniyetme-saxlanildi-530269",
+    "published": "2026-11-30T12:05:00+00:00"
   },
   {
-    "image_url": null,
-    "source": "Daxili İşlər Nazirliyi",
-    "title": "Avtobusda səhhəti pisləşən sərnişinə operativ yardım 🚍 🚔 Nərimanov rayonunda avtobusda səhhəti qəfil pisləşən sərnişin ərazidə xidmət aparan polis tərəfindən xi",
-    "snippet": "Avtobusda səhhəti pisləşən sərnişinə operativ yardım 🚍 🚔 Nərimanov rayonunda avtobusda səhhəti qəfil pisləşən sərnişin ərazidə xidmət aparan polis tərəfindən xidməti avtomobillə xəstəxanaya çatdırılıb.",
-    "needs_fulltext": false,
-    "link": "https://t.me/polisazerbaycan/7090",
-    "published": "2026-11-30T12:36:27+00:00"
-  },
-  {
-    "source": "Day.az",
-    "title": "Yalan vədlərə və qanunsuz təkliflərə aldanmayın",
-    "snippet": "Son vaxtlar sosial şəbəkələrdə işğaldan azad edilmiş ərazilərdəki daimi yaşayış yerlərinə qayıtmaq istəyən məcburi köçkünlərdən pul tələb edilməsi və ya alınması ilə bağlı məlumatlar və videoçəkilişlər yayılır.",
-    "needs_fulltext": false,
-    "link": "https://news.day.az/azerinews/1878261.html",
-    "published": "2026-11-30T13:47:00+00:00"
+    "source": "Xəzər Xəbər",
+    "title": "Təcili Tibbi Yardım xidməti ödənişli olur? - RƏSMİ AÇIQLAMA",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://xezerxeber.az/az/cemiyyet/tecili-tibbi-yardim-xidmeti-odenisli-olur-resmi-aciqlama",
+    "published": "2026-11-30T12:00:00+00:00"
   },
   {
     "source": "Trend.az",
-    "title": "Çexiyanın dövlət rəqəmsal xidmətləri haker hücumuna məruz qalıb",
+    "title": "Daşkənddə istilik sistemi tarifləri artırılır",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/business/4252336.html",
-    "published": "2026-11-30T13:43:00+00:00"
+    "link": "https://az.trend.az/other/world/4252300.html",
+    "published": "2026-11-30T12:36:13+00:00"
   },
   {
-    "source": "Metbuat.az",
-    "title": "“Cəfər Cabbarlı”da yeni piyada keçidi və birinci yol istifadəyə verilir",
-    "snippet": "AZCON Holding şirkətlərindən olan “Bakı Metropoliteni” QSC-də 2025–2030-cu illəri əhatə edən Dövlət Proqramına uyğun olaraq həyata keçirilən xətlərin ayrılması layihəsi çərçivəsində “28 May” və “Cəfər Cabbarlı” stansiyaları arasında inşa edilmiş yeni piyada keçidi dekabrın 1-dən istifadəyə verilir....",
+    "source": "Oxu.az",
+    "title": "Bakı metrosunda sabah istifadəyə veriləcək qurğuda problem yaranıb",
+    "snippet": "Bakı metrosunun \"Cəfər Cabbarlı\" və \"28 May\" stansiyaları arasında quraşdırılan əlillər üçün nəzərdə tutulmuş qurğuda problem yaranıb.",
     "needs_fulltext": false,
-    "link": "https://metbuat.az/news/1567794/cefer-cabbarli-da-yeni-piyada-kecidi-ve-birinci-yol-istifade.html",
-    "published": "2026-11-30T11:09:00+00:00"
+    "link": "https://oxu.az/cemiyyet/baki-metrosunun-tarixinde-ilk-sabah-istifadeye-verilecek-video",
+    "published": "2026-11-30T13:59:00+00:00"
+  },
+  {
+    "source": "APA",
+    "title": "Bəzi ərazilərə qar yağır - FAKTİKİ HAVA",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://apa.az/weather-forecast/bezi-erazilere-qar-yagir-faktiki-hava-1018458",
+    "published": "2026-11-30T13:05:01+00:00"
   }
 ]

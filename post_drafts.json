@@ -1,59 +1,138 @@
 [
   {
-    "category": "TEXNOLOGİYA",
-    "headline": "Çexiyanın dövlət rəqəmsal xidmətləri haker hücumuna məruz qalıb",
-    "summary": "Çexiyanın rəsmi rəqəmsal xidmətləri haker hücumu səbəbindən işləmir. Mütəxəssislər hadisəni ciddi insident kimi qiymətləndiriblər.",
-    "caption_text": "Çexiyanın bir sıra dövlət rəqəmsal xidmətləri haker hücumuna məruz qalması nəticəsində fəaliyyətini dayandırıb. Ölkənin rəsmi informasiya və xidmət portalı olan “Portál občana”, eləcə də “eDoklady” tətbiqi artıq ikinci gündür ki, işləmir.\n\nMütəxəssislərin qiymətləndirməsinə əsasən, “Portál občana”ya qarşı həyata keçirilən kiberhücum ciddi insident kimi qəbul olunur. Bununla belə, portalda mövcud olan məlumatların sızmadığı bildirilib.\n\nİnsidentlə əlaqədar araşdırma işləri Çexiyanın Milli Kibertəhlükəsizlik və İnformasiya Təhlükəsizliyi İdarəsi tərəfindən aparılır. Yerli medianın yaydığı məlumata görə, hələlik kiberhücumun arxasında kimin dayandığını dəqiq müəyyənləşdirmək mümkün olmayıb.",
-    "voiceover": "Çexiyanın bir sıra dövlət rəqəmsal xidmətləri haker hücumuna məruz qalıb. Portál občana və eDoklady tətbiqi ikinci gündür ki, fəaliyyət göstərmir. Mütəxəssislər hadisəni ciddi insident hesab edirlər, məlumatların sızmadığı bildirilir. Araşdırmanı Çexiyanın müvafiq qurumu aparır.",
-    "tg_caption": "💻 Çexiyanın bir sıra dövlət rəqəmsal xidmətləri kiberhücum nəticəsində fəaliyyətini dayandırıb. Ölkənin rəsmi informasiya və xidmət portalı olan “Portál občana” və “eDoklady” tətbiqi artıq ikinci gündür ki, işləmir.\n\nMütəxəssislərin qiymətləndirməsinə görə, “Portál občana”ya qarşı həyata keçirilən kiberhücum ciddi insident hesab olunur. Bununla belə, portalda saxlanılan məlumatların sızmadığı bildirilir.\n\nİnsidentlə bağlı araşdırmanı Çexiyanın Milli Kibertəhlükəsizlik və İnformasiya Təhlükəsizliyi İdarəsi aparır. Çexiya mediasının məlumatına görə, hələlik kiberhücumun arxasında kimin dayandığını dəqiq müəyyənləşdirmək mümkün olmayıb.",
+    "category": "HADİSƏ",
+    "headline": "Bərdədə məktəbdө şagird bıçaqlandı",
+    "summary": "Bərdə şəhər 8 saylı orta məktəbində 9-cu sinif şagirdi yaşıdını bıçaqlayıb. Yaralı xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
+    "caption_text": "Bərdə rayonunda yerləşən məktəblərin birində bıçaqlanma hadisəsi qeydə alınıb. Məlumata görə, təhsil müəssisəsinin 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. \n\nHadisə yerindən xəstəxanaya çatdırılan yaralıya zəruri tibbi xidmətlər göstərilib. TƏBİB-dən bildirilib ki, pasiyentin vəziyyəti orta ağır qiymətləndirilir və müalicəsi davam etdirilir. Hüquq-mühafizə orqanlarının əməkdaşları tərəfindən araşdırmalar aparılır.",
+    "voiceover": "Bərdə şəhər 8 saylı orta məktəbində bıçaqlanma hadisəsi baş verib. Məktəbin 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Xəstəxanaya yerləşdirilən yaralının vəziyyəti orta ağır qiymətləndirilir. Hadisəni törədən yeniyetmə polis tərəfindən saxlanılıb.",
+    "tg_caption": "🚨 Bərdə rayonunda orta məktəbdə bıçaqlanma hadisəsi baş verib.\n\nŞəhərdə yerləşən 8 saylı orta məktəbdə 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Hadisədən sonra yaralı yeniyetmə Bərdə Rayon Mərkəzi Xəstəxanasına çatdırılıb. TƏBİB-in məlumatına görə, xəstəxananın Təcili tibbi yardım şöbəsinə qəbul edilən pasiyentə qarın divarının açıq yarası diaqnozu təyin olunub. Hazırda onun müalicəsi müvafiq şöbədə davam etdirilir, vəziyyəti orta ağır qiymətləndirilir.\n\nDİN Mətbuat xidmətinin Bərdə regional qrupundan verilən məlumata əsasən, hadisəni törədən yeniyetmə polis tərəfindən müəyyən edilərək saxlanılıb. Faktla bağlı araşdırmalar davam etdirilir.",
     "hashtags": [
-      "#Çexiya",
-      "#Kibertəhlükəsizlik",
-      "#Texnologiya",
-      "#HakerHücumu"
+      "#Bərdə",
+      "#məktəb",
+      "#hadisə",
+      "#polis",
+      "#TƏBİB"
     ],
     "image_url": null,
-    "source_title": "Çexiyanın dövlət rəqəmsal xidmətləri haker hücumuna məruz qalıb",
+    "source_title": "Bərdədə məktəbdə şagird bıçaqlandı",
     "visual_keywords": [
-      "cyber attack digital security server room",
-      "hacker code screen digital threat"
+      "school building exterior",
+      "police car",
+      "hospital entrance"
     ],
     "highlight": [
-      "Çexiyanın",
-      "haker hücumuna",
-      "rəqəmsal xidmətləri"
+      "Bərdədə",
+      "şagird"
     ],
-    "source_note": "Mənbə: Trend.az",
-    "link": "https://az.trend.az/business/4252336.html",
+    "source_note": "Mənbə: Qafqazinfo",
+    "link": "https://www.qafqazinfo.az/news/detail/berdede-mektebde-sagird-bicaqlandi-yeniyetme-saxlanildi-530269",
     "sensitive": true
   },
   {
-    "category": "CƏMİYYƏT",
-    "headline": "“Cəfər Cabbarlı”da yeni piyada keçidi və birinci yol istifadəyə verilir",
-    "summary": "Bakı metropolitenində “28 May” və “Cəfər Cabbarlı” stansiyaları arasında inşa edilən yeni piyada keçidi dekabrın 1-dən istifadəyə verilir. Eyni zamanda “Cəfər Cabbarlı” stansiyasının birinci yolunda əsaslı təmir və yenidənqurma işləri tam başa çatdırılıb.",
-    "caption_text": "Bakı metropolitenində həyata keçirilən xətlərin ayrılması layihəsi çərçivəsində “28 May” və “Cəfər Cabbarlı” stansiyaları arasında inşa edilmiş yeni piyada keçidi dekabrın 1-dən istifadəyə verilir. Üç meydança və 45 pillədən ibarət yeni keçid sərnişinlərin hər iki stansiyanın platformaları arasında birbaşa, rahat və təhlükəsiz hərəkətini təmin edəcək.\n\nBununla yanaşı, “Cəfər Cabbarlı” stansiyasının birinci yolunda əsaslı təmir və yenidənqurma işləri tam başa çatdırılıb. Yeni pilləkənin mühüm xüsusiyyətlərindən biri Bakı metropolitenində ilk dəfə təkərli oturacaqların daşınması üçün avtomatik qurğunun quraşdırılmasıdır. Bu yenilik metro infrastrukturunda əlçatanlığın və inklüzivliyin artırılması istiqamətində atılan addımlardandır.\n\nKeçidin istifadəyə verilməsi ilə əlaqədar dekabrın 1-dən “Cəfər Cabbarlı–Xətai” mənzilində qatarların hərəkəti yenidənqurma işləri başa çatmış birinci yol vasitəsilə təşkil ediləcək. Sərnişinlərin hərəkət istiqamətləri üzrə müvafiq dəyişikliklər edilib.",
-    "voiceover": "Bakı metropolitenində “28 May” və “Cəfər Cabbarlı” stansiyaları arasında yeni piyada keçidi dekabrın 1-dən istifadəyə verilir. Eyni zamanda “Cəfər Cabbarlı” stansiyasının birinci yolunda əsaslı təmir və yenidənqurma işləri tam başa çatdırılıb. Yeni keçiddə təkərli oturacaqların daşınması üçün avtomatik qurğu quraşdırılıb.",
-    "tg_caption": "🚇 Bakı metropolitenində “28 May” və “Cəfər Cabbarlı” stansiyaları arasında yeni piyada keçidi dekabrın 1-dən istifadəyə verilir. Eyni zamanda, “Cəfər Cabbarlı” stansiyasının birinci yolunda əsaslı təmir və yenidənqurma işləri tam başa çatdırılıb.\n\nÜç meydança və 45 pillədən ibarət yeni keçid sərnişinlərin hər iki stansiyanın platformaları arasında birbaşa, rahat və təhlükəsiz hərəkətini təmin edəcək. Yeni pilləkənin ən mühüm xüsusiyyətlərindən biri Bakı metropolitenində ilk dəfə olaraq təkərli oturacaqların daşınması üçün avtomatik qurğunun quraşdırılmasıdır.\n\nAparılan yenidənqurma çərçivəsində platformadan sərnişin qalereyasına aparan 6 keçid pilonu, platformaaltı sahə və döşəmə konstruksiyası yenilənib, sərnişin platforması monolit dəmir-betondan yenidən inşa edilib. Xətlərin ayrılması layihəsi çərçivəsində nəzərdə tutulan 7 mühüm mərhələdən ikisi üzrə işlər yekunlaşdırılıb.\n\nDekabrın 1-dən “Cəfər Cabbarlı–Xətai” mənzilində qatarların",
+    "category": "SAĞLAMLIQ",
+    "headline": "Təcili tibbi yardım xidmətinin ödənişli olması barədə məlumatlar təkzib edildi",
+    "summary": "Təcili tibbi yardım xidmətinin ödənişli sistemə keçirilməsi haqda yayılan xəbərlər həqiqəti əks etdirmir. Bildirilib ki, bu xidmətlər icbari tibbi sığortanın Xidmətlər Zərfinə daxildir.",
+    "caption_text": "Son günlər mediada təcili tibbi yardım xidmətinin ödənişli sistemə keçiriləcəyi ilə bağlı yayılan iddialar həqiqəti əks etdirmir. Rəsmi açıqlamada qeyd olunub ki, təcili və təxirəsalınmaz tibbi yardım xidmətləri icbari tibbi sığortanın Xidmətlər Zərfinə daxildir və vətəndaşlara qanunvericiliklə müəyyən edilmiş qaydada təqdim olunur.\n\nBu xidmət əhalinin sağlamlığının və həyatının qorunmasında, həmçinin həyati təhlükə yaradan hallarda operativ tibbi müdaxilənin təmin edilməsində xüsusi əhəmiyyət daşıyır. Vətəndaşların təcili tibbi yardıma əlçatanlığı əsas prioritetlərdən biridir və qurumlar bu sahədə məsuliyyətli olmağa çağırır.",
+    "voiceover": "Təcili tibbi yardım xidmətinin ödənişli sistemə keçirilməsi ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. Bildirilib ki, təcili və təxirəsalınmaz tibbi yardım xidmətləri icbari tibbi sığortanın Xidmətlər Zərfinə daxildir və əhaliyə qanunvericiliklə müəyyən edilmiş qaydada təqdim olunur.",
+    "tg_caption": "🏥 Son günlər bəzi media resurslarında təcili tibbi yardım xidmətinin ödənişli sistemə keçirilməsi ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. \n\nAçıqlamada qeyd edilib ki, təcili və təxirəsalınmaz tibbi yardım xidmətləri icbari tibbi sığortanın Xidmətlər Zərfinə daxildir və qanunvericiliklə müəyyən edilmiş qaydada əhaliyə təqdim olunur. Bildirilib ki, bu xidmət əhalinin sağlamlığının və həyatının qorunması, həyati təhlükə yaradan hallarda vaxtında və operativ tibbi müdaxilənin təmin edilməsi baxımından xüsusi əhəmiyyət daşıyır.\n\nVətəndaşların təcili tibbi yardıma əlçatanlığının təmin edilməsi və zəruri hallarda operativ tibbi xidmət göstərilməsi əsas prioritetlərdəndir. Sonda vətəndaşlardan və media nümayəndələrindən belə həssas məsələlərlə bağlı yalnız rəsmi mənbələrə istinad etmələri xahiş olunub.",
     "hashtags": [
-      "#BakıMetropoliteni",
-      "#Metrostansiya",
-      "#CəfərCabbarlı",
-      "#28May",
-      "#Xəbərlər"
+      "#TəciliYardım",
+      "#İcbariTibbiSığorta",
+      "#Səhiyyə",
+      "#ReportBaku"
     ],
     "image_url": null,
-    "source_title": "“Cəfər Cabbarlı”da yeni piyada keçidi və birinci yol istifadəyə verilir",
+    "source_title": "Təcili Tibbi Yardım xidməti ödənişli olur? - RƏSMİ AÇIQLAMA",
     "visual_keywords": [
-      "baku metro station interior",
-      "escalator and stairs in subway",
-      "subway platform passengers"
+      "ambulance car",
+      "hospital building",
+      "medical assistance"
     ],
     "highlight": [
-      "“Cəfər Cabbarlı”",
-      "yeni piyada keçidi"
+      "Təcili tibbi yardım"
     ],
-    "source_note": "Mənbə: Metbuat.az",
-    "link": "https://metbuat.az/news/1567794/cefer-cabbarli-da-yeni-piyada-kecidi-ve-birinci-yol-istifade.html",
+    "source_note": "Mənbə: Xəzər Xəbər",
+    "link": "https://xezerxeber.az/az/cemiyyet/tecili-tibbi-yardim-xidmeti-odenisli-olur-resmi-aciqlama",
+    "sensitive": true
+  },
+  {
+    "category": "DÜNYA",
+    "headline": "Daşkənddə istilik sistemi və isti su tarifləri artırılır",
+    "summary": "Daşkənddə 2026-cı il dekabrın 10-dan etibarən mərkəzləşdirilmiş istilik və isti su təchizatı tarifləri artırılacaq. 2030-cu ilədək güzəştli tariflərin xidmətlərin real maya dəyərinə çatdırılması planlaşdırılır.",
+    "caption_text": "Daşkənddə 2026-cı il dekabrın 10-dan etibarən mərkəzləşdirilmiş istilik sistemi və isti su təchizatı tariflərində artım olacaq. Yeni qərara əsasən, ƏDV daxil olmaqla, 1 qiqakaloriya istilik enerjisinin qiyməti 203 636 sum təşkil edəcək.\n\nBundan əlavə, isti suyun kubmetr qiyməti və adambaşına aylıq ödənişlər də dəyişdirilib. 2028-ci ildən etibarən tariflərin hər il mayın 1-də inflyasiya səviyyəsinə uyğun indeksləşdirilməsi nəzərdə tutulur.\n\nPlanlara əsasən, 2030-cu ilədək əhali üçün güzəştli tariflərin xidmətlərin real maya dəyərinə çatdırılması qarşıya məqsəd qoyulub. Eyni zamanda istilik enerjisinin maya dəyərinin və şəbəkə itkilərinin azaldılması planlaşdırılır.",
+    "voiceover": "Daşkənddə mərkəzləşdirilmiş istilik və isti su təchizatı tarifləri artırılır. Dəyişikliklər 2026-cı il dekabrın 10-dan etibarən qüvvəyə minəcək. 2030-cu ilədək isə güzəştli tariflərin xidmətlərin real maya dəyərinə çatdırılması hədəflənir.",
+    "tg_caption": "🏛 Daşkənddə mərkəzləşdirilmiş istilik sistemi və isti su təchizatı tarifləri artırılır.\n\n2026-cı il dekabrın 10-dan etibarən qüvvəyə minəcək yeni tariflərə əsasən, ƏDV daxil olmaqla, 1 qiqakaloriya istilik enerjisinin qiyməti 203 636 sum müəyyənləşdirilib. Yaşayış sahəsinin hər kvadratmetri üçün gündəlik istilik haqqı isə 314 sum təşkil edəcək. İsti suyun 1 kubmetrinin sayğacla hesablanan qiyməti 11 607 sum, sayğac olmadıqda isə adambaşına aylıq ödəniş 45 330 sum olacaq. Yataqxanalarda yaşayanlar üçün bu məbləğ adambaşına 33 720 sum səviyyəsində müəyyənləşdirilib.\n\n2028-ci il yanvarın 1-dən etibarən əhali üçün istilik və isti su tarifləri hər il mayın 1-də inflyasiya səviyyəsinə uyğun indeksləşdiriləcək və illik artım 10 faizdən çox olmayacaq. 2030-cu ilədək güzəştli tariflərin xidmətlərin real maya dəyərinə çatdırılması planlaşdırılır. Həmçinin istilik enerjisinin maya dəyərinin 15 faiz, şəbəkə itkilərinin 2027-ci ilin sonunadək 25 fai",
+    "hashtags": [
+      "#Daşkənd",
+      "#İstilik",
+      "#Tarif",
+      "#DünyaXəbərləri"
+    ],
+    "image_url": null,
+    "source_title": "Daşkənddə istilik sistemi tarifləri artırılır",
+    "visual_keywords": [
+      "heating system pipes",
+      "city skyline",
+      "hot water supply"
+    ],
+    "highlight": [
+      "Daşkənddə",
+      "istilik sistemi"
+    ],
+    "source_note": "Mənbə: Trend.az",
+    "link": "https://az.trend.az/other/world/4252300.html",
+    "sensitive": false
+  },
+  {
+    "category": "CƏMİYYƏT",
+    "headline": "Bakı metrosunda əlillər üçün nəzərdə tutulmuş qurğuda problem yaranıb",
+    "summary": "Bakı metrosunun \"Cəfər Cabbarlı\" və \"28 May\" stansiyaları arasında əlillər üçün quraşdırılan qurğuda problem yaranıb. Məsələ ilə bağlı hələ ki rəsmi açıqlama verilməyib.",
+    "caption_text": "Bakı metrosunda əlillər üçün nəzərdə tutulmuş qurğuda problem yaranıb. \"Cəfər Cabbarlı\" və \"28 May\" stansiyaları arasında quraşdırılan vasitənin fəaliyyətində çətinliklər müşahidə olunur.\n\nSərnişinlərin hərəkətini asanlaşdırmaq üçün quraşdırılan bu avadanlığın işində yaranmış nasazlığın aradan qaldırılması istiqamətində müvafiq addımların atılması gözlənilir. Qurğunun texniki vəziyyəti ilə bağlı aidiyyəti qurumlar tərəfindən əlavə məlumatın verilməsi təmin ediləcək.",
+    "voiceover": "Bakı metrosunun Cəfər Cabbarlı və 28 May stansiyaları arasında əlillər üçün quraşdırılan qurğuda problem yaranıb. Avadanlığın işində müşahidə olunan çətinliklərin aradan qaldırılması istiqamətində işlər aparılır.",
+    "tg_caption": "🚇 Bakı metrosunun \"Cəfər Cabbarlı\" və \"28 May\" stansiyaları arasında əlillər üçün nəzərdə tutulmuş qurğuda problem yaranıb.\n\nMəlumata görə, hərəkət məhdudiyyəti olan şəxslərin rahatlığı üçün quraşdırılan avadanlığın işində nasazlıq müşahidə olunur. Sərnişinlərin bu xidmətdən maneəsiz yararlanması üçün texniki problemin tezliklə aradan qaldırılması gözlənilir.\n\nVəziyyətlə bağlı aidiyyəti qurumlar tərəfinən əlavə açıqlamanın veriləcəyi gözlənilir.",
+    "hashtags": [
+      "#BakıMetrosu",
+      "#CəfərCabbarlı",
+      "#28May",
+      "#Metropoliten"
+    ],
+    "image_url": null,
+    "source_title": "Bakı metrosunda sabah istifadəyə veriləcək qurğuda problem yaranıb",
+    "visual_keywords": [
+      "Baku metro station interior",
+      "escalator and stairs in subway"
+    ],
+    "highlight": [],
+    "source_note": "Mənbə: Oxu.az",
+    "link": "https://oxu.az/cemiyyet/baki-metrosunun-tarixinde-ilk-sabah-istifadeye-verilecek-video",
+    "sensitive": false
+  },
+  {
+    "category": "CƏMİYYƏT",
+    "headline": "Azərbaycanın əksər bölgələrində yağıntılı hava şəraiti müşahidə olunur",
+    "summary": "Milli Hidrometeorologiya Xidmətinin məlumatına görө, ölkə ərazisinin əksər hissəsində yağıntılar davam edir. Ayrı-ayrı bölgələrdə intensiv xarakter alan yağıntılar dağlıq ərazilərdə qarla müşayiət olunur.",
+    "caption_text": "Ölkə ərazisində qeydə alınan faktiki hava şəraiti ilə bağlı məlumat açıqlanıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, respublikanın əksər bölgələrində yağıntılı hava şəraiti hökm sürür.\n\nBəzi rayonlarda yağıntılar intensiv xarakter alır. Paytaxt Bakıda və Abşeron yarımadasında, eləcə də bir sıra düzən və dağətəyi rayonlarda yağış yağır.\n\nDağlıq və yüksək dağlıq ərazilərdə isə yağıntı qar formasındadır. Sinoptiklər mövcud hava şəraitinin xüsusiyyətlərini qeyd edərək ərazilər üzrə yağıntının növünü açıqlayıblar.",
+    "voiceover": "Azərbaycanın əksər bölgələrində yağıntılı hava şəraiti davam edir. Sinoptiklərin məlumatına görə, bəzi ərazilərdə yağıntılar intensiv xarakter alır, dağlıq rayonlara isə qar yağır.",
+    "tg_caption": "🌦 Ölkə ərazisində faktiki hava şəraiti açıqlanıb. \n\nMilli Hidrometeorologiya Xidmətinin məlumatına görə, respublikanın əksər yerlərində yağıntılı hava şəraiti davam edir. Bəzi bölgələrdə yağıntılar intensiv xarakter daşıyır, dağlıq ərazilərə isə qar yağır.\n\nBakıda və Abşeron yarımadasında, o cümlədən Gəncə, Naxçıvan istiqamətindəki bəzi rayonlarda yağış qeydə alınıb. Daşkəsən, Gədəbəy, Xınalıq, Xaltan, Şahdağ, Xızı və Qaxın Sarıbaş kəndi kimi yüksək dağlıq ərazilərdə isə qar yağıntıları müşahidə olunur.",
+    "hashtags": [
+      "#hava",
+      "#qar",
+      "#yağış",
+      "#ekologiya"
+    ],
+    "image_url": null,
+    "source_title": "Bəzi ərazilərə qar yağır - FAKTİKİ HAVA",
+    "visual_keywords": [
+      "rainy weather Baku",
+      "snow in mountains Azerbaijan",
+      "cloudy weather streets"
+    ],
+    "highlight": [
+      "Azərbaycan",
+      "hava"
+    ],
+    "source_note": "Mənbə: APA",
+    "link": "https://apa.az/weather-forecast/bezi-erazilere-qar-yagir-faktiki-hava-1018458",
     "sensitive": false
   }
 ]
