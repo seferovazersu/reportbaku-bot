@@ -740,6 +740,16 @@ def main():
             answer(cq, "Orijinal səslə hazırlanır...")
             finish_message(cq, "🔊 ORİJİNAL SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
             continue
+        if action == "voice":
+            if kind != "reel" or post.get("original_audio"):
+                answer(cq, "Bu Reels üçün səs dəyişdirmək mümkün deyil.")
+                continue
+            post["status"] = "rebuild_voice"
+            post["voice_idx"] = int(post.get("voice_idx", 1)) + 1
+            save(pending)
+            answer(cq, "Başqa səslə hazırlanır...")
+            finish_message(cq, "🔁 BAŞQA SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
+            continue
         target_map = {"both": "both", "pub": "both", "reel": "both", "now": "both", "story": "both",
                       "ig": "ig", "tg": "tg"}
         if action not in target_map:

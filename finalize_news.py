@@ -231,7 +231,7 @@ def build_for(e, pending):
         if not res:
             notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
         else:
-            reel = dict(entry_common, id=rid, kind="reel", video=out.name)
+            reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""))
             cover = VIDEOS_DIR / (rid + ".jpg")
             if photo:
                 try:
@@ -245,7 +245,7 @@ def build_for(e, pending):
             if vid_fid and not e.get("original_audio"):
                 reel["src_video_file_id"] = vid_fid
             pending.append(reel)
-            rows = share_rows(rid, "post")
+            rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
             if reel.get("src_video_file_id"):
                 rows = [[{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
                         [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
@@ -295,12 +295,40 @@ def rebuild_original(r, pending):
                               "reply_markup": buttons("🎬 Reels paylaş", "reel", r["id"])}, files={"video": f})
 
 
+VOICES = ["Kore", "Charon", "Puck", "Leda"]
+
+
+def rebuild_voice(r, pending):
+    """Reels-i başqa diktor səsi ilə yenidən hazırlayır."""
+    voice = VOICES[int(r.get("voice_idx", 1)) % len(VOICES)]
+    out = VIDEOS_DIR / r["video"]
+    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
+                     voiceover=r.get("voiceover", ""), voice=voice)
+    if not res:
+        raise RuntimeError("Başqa səslə video hazırlanmadı")
+    r["status"] = "pending"
+    with open(out, "rb") as f:
+        tg_post("sendVideo", {"caption": ("🔁 REELS (SƏS: %s, %d san.)\n\n%s" % (voice, round(res["duration"]), r["headline"]))[:900],
+                              "supports_streaming": "true", "width": VW, "height": VH,
+                              "reply_markup": json.dumps({"inline_keyboard": [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + r["id"]}]] + share_rows(r["id"], "post")})},
+                files={"video": f})
+
+
 def main():
     if not PENDING_FILE.exists():
         print("pending.json yoxdur.")
         return
     pending = cleanup(json.loads(PENDING_FILE.read_text(encoding="utf-8")))
     todo = [p for p in pending if p.get("kind") == "news" and p.get("status") == "building"]
+    for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_voice"]:
+        print("Başqa səslə yenidən hazırlanır:", r["headline"])
+        try:
+            rebuild_voice(r, pending)
+        except Exception as ex:
+            r["status"] = "pending"
+            print("  XƏTA:", str(ex)[:200])
+            notify("⚠️ Başqa səslə hazırlanmadı: %s" % str(ex)[:200])
+        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_orig"]:
         print("Orijinal səslə yenidən hazırlanır:", r["headline"])
         try:

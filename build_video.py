@@ -92,7 +92,7 @@ def expand_abbreviations(text):
 
 
 # ---------------- Səs ----------------
-def tts_pcm(text):
+def tts_pcm(text, voice=None):
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
         print("  GEMINI_API_KEY yoxdur.")
@@ -104,7 +104,7 @@ def tts_pcm(text):
                     "contents": [{"parts": [{"text": text}]}],
                     "generationConfig": {
                         "responseModalities": ["AUDIO"],
-                        "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": TTS_VOICE}}},
+                        "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice or TTS_VOICE}}},
                     },
                 }
                 r = requests.post(
@@ -267,7 +267,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     headline, summary = headline.strip(), (summary or "").strip()
     script = (voiceover or "").strip() or (headline.rstrip(".") + ". " + summary)
@@ -281,7 +281,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         else:
             print("  Videoda səs yoxdur, diktor səsi işlədilir.")
     if not got:
-        got = tts_pcm(script)
+        got = tts_pcm(script, voice)
     if not got:
         return None
     pcm, rate, model = got
