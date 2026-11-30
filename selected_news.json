@@ -1,42 +1,42 @@
 [
   {
-    "source": "APA",
-    "title": "Bakıda bu yollarda sıxlıq var - SİYAHI",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://apa.az/social/bakida-bu-yollarda-sixliq-var-siyahi-1018226",
-    "published": "2026-11-30T04:20:01+00:00"
+    "source": "Haqqin.az",
+    "title": "Африканский десант в Газе",
+    "snippet": "Первая группа международных стабилизационных сил, которые планируется разместить в секторе Газа, будет состоять из военнослужащих Марокко и Уганды. Об этом со ссылкой на источники сообщил портал Axios...",
+    "needs_fulltext": false,
+    "link": "https://haqqin.az/newsarchive/399812",
+    "published": "2026-11-30T06:10:50+00:00"
   },
   {
     "source": "Qafqazinfo",
-    "title": "Məktəbin həyətindəki 100 illik bina yandı",
+    "title": "Qobuda yol kənarında dayanmış avtomobil yandı",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/mektebin-heyetindeki-100-illik-bina-yandi-bir-vaxtlar-bey-evi-olubmusfotolar-yenilenib-530165",
-    "published": "2026-11-29T06:36:00+00:00"
+    "link": "https://www.qafqazinfo.az/news/detail/qobuda-yol-kenarinda-dayanmis-avtomobil-yandi-video-yenilenib-530209",
+    "published": "2026-11-30T06:03:00+00:00"
   },
   {
     "source": "Trend.az",
-    "title": "Qızıl və gümüşün qiymətində artım qeydə alınıb",
+    "title": "Yol polisi yağışlı hava ilə bağlı sürücülərə müraciət etdi",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/business/4252015.html",
-    "published": "2026-11-30T04:56:00+00:00"
+    "link": "https://az.trend.az/azerbaijan/gundem/4252026.html",
+    "published": "2026-11-30T05:56:00+00:00"
+  },
+  {
+    "source": "Publika",
+    "title": "Cənubi Koreyada naməlum şəxs məktəbdə qətliam törətdi",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://publika.az/news/dunya/650779.html",
+    "published": "2026-11-30T04:48:00+00:00"
   },
   {
     "source": "Oxu.az",
-    "title": "Tərəvəzlərin qiyməti artır: Satıcılar mövcud vəziyyətdən danışdılar - Video",
-    "snippet": "Bəzi tərəvəzlərin qiymətində artım müşahidə olunur.",
-    "needs_fulltext": true,
-    "link": "https://oxu.az/cemiyyet/terevezlerin-qiymeti-artir-saticilar-movcud-veziyyetden-danisdilar-video",
-    "published": "2026-11-29T20:36:00+00:00"
-  },
-  {
-    "source": "Xəzər Xəbər",
-    "title": "Göygöldə iki nəfər bıçaqlanıb",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/hadise/goygolde-iki-nefer-bicaqlanib",
-    "published": "2026-11-30T05:32:00+00:00"
+    "title": "Elm və Təhsil Nazirliyinin rəsmisinin adından sosial şəbəkədə dələduzluq cəhdi edilib - Foto",
+    "snippet": "Təhsil İnstitutunun direktor müavini Fuad Qarayevin adından istifadə edilərək sosial şəbəkədə dələduzluq cəhdi edilib.",
+    "needs_fulltext": false,
+    "link": "https://oxu.az/hadise/elm-ve-tehsil-nazirliyinin-resmisinin-adindan-sosial-sebekede-deleduzluq-cehdi-edilib-foto",
+    "published": "2026-11-29T20:20:00+00:00"
   }
 ]
