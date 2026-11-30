@@ -466,7 +466,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         print("  ffmpeg xətası")
         return None
     add_intro(out, at_end=True)
-    add_music(out)
+    if not audio_from:              # orijinal səsli videolara fon tonu əlavə olunmur
+        add_music(out)
     return {"duration": total + 1.0, "model": model, "words": len(script.split())}
 
 
