@@ -510,6 +510,25 @@ def ig_count_last_day(pending):
                and now - datetime.fromisoformat(x.get("published_at") or x["created"]) <= timedelta(hours=24))
 
 
+def limit_line(pending):
+    """Paylaşımdan sonra: qalıq limit və yeni yerin açılmasına qalan dəqiqə (təxmini)."""
+    q = ig_quota()
+    now = datetime.now(timezone.utc)
+    recent = [x for x in pending if x.get("status") == "published" and x.get("instagram_id")
+              and x.get("kind") != "story"
+              and now - datetime.fromisoformat(x.get("published_at") or x["created"]) <= timedelta(hours=24)]
+    if q:
+        usage, total = q
+        left = max(0, total - usage)
+    else:
+        usage, total, left = len(recent), MAX_IG_PER_DAY, max(0, MAX_IG_PER_DAY - len(recent))
+    if left > 0 or not recent:
+        return "📊 Limit: qalıq %d/%d · indi paylaşa bilərsiniz" % (left, total)
+    oldest = min(datetime.fromisoformat(x.get("published_at") or x["created"]) for x in recent)
+    mins = max(0, int((oldest + timedelta(hours=24) - now).total_seconds() // 60))
+    return "📊 Limit: qalıq 0/%d · təxminən %d dəqiqə sonra yeni yer açılacaq" % (total, mins)
+
+
 def maybe_send_quota(pending):
     """Hər 10 uğurlu Instagram paylaşımından sonra qalıq limiti Telegram-a göndərir."""
     meta = next((x for x in pending if x.get("kind") == "meta" and x.get("id") == "meta-quota"), None)
@@ -518,13 +537,6 @@ def maybe_send_quota(pending):
                 "created": datetime.now(timezone.utc).isoformat()}
         pending.append(meta)
     meta["count"] = int(meta.get("count", 0)) + 1
-    if meta["count"] % 10 == 0:
-        q = ig_quota()
-        if q:
-            notify("📊 %d paylaşım tamamlandı. Limit: %d/%d istifadə olunub, qalıq: %d"
-                   % (meta["count"], q[0], q[1], max(0, q[1] - q[0])))
-        else:
-            notify("📊 %d paylaşım tamamlandı (limit məlumatı alınmadı)." % meta["count"])
     save(pending)
 
 
@@ -571,9 +583,10 @@ def run_publish(post, kind, pending, msg, channel=True):
         if result["permalink"]:
             line += "\n" + result["permalink"]
         line += tg_note
-        finish_message(cq, line)
         if kind != "story":
             maybe_send_quota(pending)
+            line += "\n" + limit_line(pending)
+        finish_message(cq, line)
         if result.get("thumb") and post.get("kind") == "reel":
             try:
                 tg("sendPhoto", {"chat_id": TG_CHAT, "photo": result["thumb"], "caption": "🖼 Instagram-da bu Reels-in örtüyü"})
