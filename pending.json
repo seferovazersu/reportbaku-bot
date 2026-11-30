@@ -24085,5 +24085,31 @@
   "published_at": "2026-11-30T18:58:59.325967+00:00",
   "instagram_id": "18114524726223562",
   "permalink": ""
+ },
+ {
+  "id": "20261130-225954-u",
+  "kind": "news",
+  "created": "2026-11-30T18:59:54.640398+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib.\n\nMəhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə iddia rədd edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIKxmsNx551KgwGJqP4MtMJhN5t3POoAAJfK2sbFJtwSDPYeJUI3LYJAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq idd",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal R",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
