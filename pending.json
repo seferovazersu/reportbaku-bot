@@ -24145,5 +24145,31 @@
   "id": "20261130-225954-u-s",
   "kind": "story",
   "image": "posts/20261130-225954-u-s.jpg"
+ },
+ {
+  "id": "20261130-230958-u",
+  "kind": "news",
+  "created": "2026-11-30T19:09:58.240796+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Minlərlə işiq və sehr dolu ab-hava..\nBu il Bakı bulvarının Yeni il yarmarkası daha parlaq, daha rengareng ve daha füsunkardır.\nQişin ən gözəl günlərini birlikdə yaşamaq üçün 1 dekabr saat 19:00-dan etibarən ixtiyarınızda.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIKzWsNyct8drEmzohqSxMICouk7EC0AAI_sQACFJtwSJGWWFYjdQABvj0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Minlərlə işiq və sehr dolu ab-hava..\nBu il Bakı bulvarının Yeni il yarmarkası daha parlaq,",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Minlərlə işiq və sehr dolu ab-hava..\nBu il Bakı bulvarının Yeni il yarmarkası daha parlaq, daha rengareng ve daha füsunk",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
