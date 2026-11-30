@@ -1,34 +1,5 @@
 [
  {
-  "id": "20261123-230014-u",
-  "kind": "news",
-  "created": "2026-11-23T19:00:14.479545+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "HADİSƏ",
-  "headline": "Paytaxtda əməkdar müəllimi piyada keçidində maşın vuraraq öldürüb",
-  "summary": "Bakının Nəsimi rayonunda baş verən yol qəzasında məktəb müəllimi həyatını itirib. Xəstəxanaya aparılan yaralı yolda dünyasını dəyişib.",
-  "caption_text": "Paytaxtın Nəsimi rayonunun 4-cü mikrorayon ərazisində ölümlə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. Samir Hacıyev adına 5 nömrəli orta məktəbin ingilis dili müəllimi piyada keçidindən keçərkən avtomobil zərbəsinə məruz qalıb.\n\nAğır xəsarətlər alan təhsil işçisi tibb müəssisəsinə çatdırılan zaman yolda ölüb. Məlum olub ki, həlak olan şəxs Birinci Qarabağ müharibəsi şəhidinin həyat yoldaşı olub və \"Əməkdar müəllim\" fəxri adına layiq görülüb.",
-  "voiceover": "Bakıda piyada keçidində baş verən ağır yol qəzasında məktəb müəllimi ölüb. Nəsimi rayonunun 4-cü mikrorayon ərazisində ingilis dili müəllimini avtomobil vurub. Ağır xəsarət alan təhsil işçisi xəstəxanaya aparılarkən yolda dünyasını dəyişib. Həlak olan şəxsin Birinci Qarabağ müharibəsi şəhidinin həyat yoldaşı və Əməkdar müəllim olduğu bildirilib.",
-  "hashtags": [
-   "#Bakı",
-   "#NəsimiRayonu",
-   "#YolQəzası",
-   "#Xəbər"
-  ],
-  "highlight": [
-   "əməkdar müəllimi",
-   "piyada keçidində"
-  ],
-  "source_note": "",
-  "source_title": "🥀 Əməkdar müəllimi piyada keçidində maşın vurub öldürdü\n\nPaytaxtın Nəsimi rayonunun 4-cü mikrorayon ərazisində ölümlə nə",
-  "link": "",
-  "sensitive": true,
-  "card_sent": true
- },
- {
   "created": "2026-11-23T19:09:09.245684+00:00",
   "status": "pending",
   "category": "HADİSƏ",
@@ -24090,26 +24061,84 @@
   "id": "20261130-225954-u",
   "kind": "news",
   "created": "2026-11-30T18:59:54.640398+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib.\n\nMəhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə iddia rədd edilib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib",
+  "summary": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin olunmayıb. Yasamal Rayon Məhkəməsi filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gəlib.",
+  "caption_text": "Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib.\n\nMəhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə irəli sürülən iddia rədd edilib.",
+  "voiceover": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və kompensasiya tələb edib. Məhkəmə yazışmaları araşdırdıqdan sonra filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gələrək iddianı rədd edib.",
+  "hashtags": [
+   "#KənanMahmudov",
+   "#İTV",
+   "#Məhkəmə",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "Kənan Mahmudov",
+   "İTV",
+   "55 min manat"
+  ],
+  "source_note": "",
+  "source_title": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal R",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə tərəflərin yazışmalarını və səsli mesajlarını araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz şəkildə təqdim edildiyi qənaətinə gəlib.\n\nApardığı araşdırmanın nəticəsinə əsasən, məhkəmə iddiaçının tələbini rədd edib."
+ },
+ {
+  "created": "2026-11-30T19:00:29.231396+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib",
+  "summary": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin olunmayıb. Yasamal Rayon Məhkəməsi filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gəlib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib\n\nRejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə irəli sürülən iddia rədd edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KənanMahmudov #İTV #Məhkəmə #Xəbərlər",
+  "tg_caption": "🚨 Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə tərəflərin yazışmalarını və səsli mesajlarını araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz şəkildə təqdim edildiyi qənaətinə gəlib.\n\nApardığı araşdırmanın nəticəsinə əsasən, məhkəmə iddiaçının tələbini rədd edib.",
+  "id": "20261130-225954-u-p",
+  "kind": "post",
+  "image": "posts/20261130-225954-u-p.jpg"
+ },
+ {
+  "created": "2026-11-30T19:00:29.231396+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib",
+  "summary": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin olunmayıb. Yasamal Rayon Məhkəməsi filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gəlib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib\n\nRejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə irəli sürülən iddia rədd edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KənanMahmudov #İTV #Məhkəmə #Xəbərlər",
+  "tg_caption": "🚨 Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə tərəflərin yazışmalarını və səsli mesajlarını araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz şəkildə təqdim edildiyi qənaətinə gəlib.\n\nApardığı araşdırmanın nəticəsinə əsasən, məhkəmə iddiaçının tələbini rədd edib.",
+  "id": "20261130-225954-u-r",
+  "kind": "reel",
+  "video": "20261130-225954-u-r.mp4",
+  "voiceover": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və kompensasiya tələb edib. Məhkəmə yazışmaları araşdırdıqdan sonra filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gələrək iddianı rədd edib.",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIKxmsNx551KgwGJqP4MtMJhN5t3POoAAJfK2sbFJtwSDPYeJUI3LYJAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq idd",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261130-225954-u-r.jpg"
+ },
+ {
+  "created": "2026-11-30T19:00:29.231396+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib",
+  "summary": "Rejissor Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin olunmayıb. Yasamal Rayon Məhkəməsi filmlərin kanala könüllü və ödənişsiz təqdim edildiyi qənaətinə gəlib.",
   "source_note": "",
-  "source_title": "📺❌ Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal R",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Kənan Mahmudovun İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib\n\nRejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib. Yasamal Rayon Məhkəməsində baxılan işdə rejissor filmin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə yazışmaları və səsli mesajları araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz təqdim edilməsi qənaətinə gəlib. Nəticədə irəli sürülən iddia rədd edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KənanMahmudov #İTV #Məhkəmə #Xəbərlər",
+  "tg_caption": "🚨 Rejissor və ssenarist Kənan Mahmudovun (MM) İTV-yə qarşı qaldırdığı 55 min manatlıq iddia təmin edilməyib.\n\nYasamal Rayon Məhkəməsində baxılan işdə rejissor 2025-ci il dekabrın 17-də “Gecə qonağı 2” filminin icazəsiz yayımlandığını iddia edərək təkzib və 55 min manat kompensasiya tələb edib. Məhkəmə tərəflərin yazışmalarını və səsli mesajlarını araşdırdıqdan sonra filmlərin İTV-yə könüllü və ödənişsiz şəkildə təqdim edildiyi qənaətinə gəlib.\n\nApardığı araşdırmanın nəticəsinə əsasən, məhkəmə iddiaçının tələbini rədd edib.",
+  "id": "20261130-225954-u-s",
+  "kind": "story",
+  "image": "posts/20261130-225954-u-s.jpg"
  }
 ]
