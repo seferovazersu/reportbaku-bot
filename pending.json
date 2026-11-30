@@ -22645,7 +22645,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 12,
+  "count": 13,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -23769,14 +23769,14 @@
  },
  {
   "created": "2026-11-30T14:13:48.418355+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bərdədə məktəbdө şagird bıçaqlandı",
   "summary": "Bərdə şəhər 8 saylı orta məktəbində 9-cu sinif şagirdi yaşıdını bıçaqlayıb. Yaralı xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/berdede-mektebde-sagird-bicaqlandi-yeniyetme-saxlanildi-530269",
   "sensitive": true,
-  "caption": "Bərdədə məktəbdө şagird bıçaqlandı\n\nBərdə rayonunda yerləşən məktəblərin birində bıçaqlanma hadisəsi qeydə alınıb. Məlumata görə, təhsil müəssisəsinin 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Hadisə yerindən xəstəxanaya çatdırılan yaralıya zəruri tibbi xidmətlər göstərilib. TƏBİB-dən bildirilib ki, pasiyentin vəziyyəti orta ağır qiymətləndirilir və müalicəsi davam etdirilir. Hüquq-mühafizə orqanlarının əməkdaşları tərəfindən araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bərdə #məktəb #polis #TƏBİB",
+  "caption": "Bərdədə məktəbdө şagird bıçaqlandı\n\nBərdə rayonunda yerləşən məktəblərin birində bıçaqlanma hadisəsi qeydə alınıb. Məlumata görə, təhsil müəssisəsinin 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Hadisə yerindən xəstəxanaya çatdırılan yaralıya zəruri tibbi xidmətlər göstərilib. TƏBİB-dən bildirilib ki, pasiyentin vəziyyəti orta ağır qiymətləndirilir və müalicəsi davam etdirilir. Hüquq-mühafizə orqanlarının əməkdaşları tərəfindən araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/161\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bərdə #məktəb #polis #TƏBİB",
   "tg_caption": "🚨 Bərdə rayonunda orta məktəbdə bıçaqlanma hadisəsi baş verib.\n\nŞəhərdə yerləşən 8 saylı orta məktəbdə 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Hadisədən sonra yaralı yeniyetmə Bərdə Rayon Mərkəzi Xəstəxanasına çatdırılıb. TƏBİB-in məlumatına görə, xəstəxananın Təcili tibbi yardım şöbəsinə qəbul edilən pasiyentə qarın divarının açıq yarası diaqnozu təyin olunub. Hazırda onun müalicəsi müvafiq şöbədə davam etdirilir, vəziyyəti orta ağır qiymətləndirilir.\n\nDİN Mətbuat xidmətinin Bərdə regional qrupundan verilən məlumata əsasən, hadisəni törədən yeniyetmə polis tərəfindən müəyyən edilərək saxlanılıb. Faktla bağlı araşdırmalar davam etdirilir.",
   "id": "20261130-181015-01-r",
   "kind": "reel",
@@ -23788,11 +23788,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261130-181015-01-r.jpg"
+  "cover": "20261130-181015-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/161",
+  "published_at": "2026-11-30T14:16:23.290298+00:00",
+  "instagram_id": "17923666650242548",
+  "permalink": "https://www.instagram.com/reel/DgXmNnwoqu3/"
  },
  {
   "created": "2026-11-30T14:13:48.418355+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bərdədə məktəbdө şagird bıçaqlandı",
   "summary": "Bərdə şəhər 8 saylı orta məktəbində 9-cu sinif şagirdi yaşıdını bıçaqlayıb. Yaralı xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
@@ -23803,7 +23807,10 @@
   "tg_caption": "🚨 Bərdə rayonunda orta məktəbdə bıçaqlanma hadisəsi baş verib.\n\nŞəhərdə yerləşən 8 saylı orta məktəbdə 9-cu sinif şagirdi yaşıdına bıçaqla xəsarət yetirib. Hadisədən sonra yaralı yeniyetmə Bərdə Rayon Mərkəzi Xəstəxanasına çatdırılıb. TƏBİB-in məlumatına görə, xəstəxananın Təcili tibbi yardım şöbəsinə qəbul edilən pasiyentə qarın divarının açıq yarası diaqnozu təyin olunub. Hazırda onun müalicəsi müvafiq şöbədə davam etdirilir, vəziyyəti orta ağır qiymətləndirilir.\n\nDİN Mətbuat xidmətinin Bərdə regional qrupundan verilən məlumata əsasən, hadisəni törədən yeniyetmə polis tərəfindən müəyyən edilərək saxlanılıb. Faktla bağlı araşdırmalar davam etdirilir.",
   "id": "20261130-181015-01-s",
   "kind": "story",
-  "image": "posts/20261130-181015-01-s.jpg"
+  "image": "posts/20261130-181015-01-s.jpg",
+  "published_at": "2026-11-30T14:16:32.794978+00:00",
+  "instagram_id": "18156853417557747",
+  "permalink": ""
  },
  {
   "created": "2026-11-30T14:14:13.876103+00:00",
