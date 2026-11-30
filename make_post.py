@@ -289,6 +289,13 @@ def draw_lines(d, x, y, words, lines, f, size, line_h, color_fn, truncated=False
     return y
 
 
+TAG_COLORS = {
+    "SİYASƏT": (229, 38, 45), "İQTİSADİYYAT": (200, 150, 20), "CƏMİYYƏT": (46, 125, 255),
+    "HADİSƏ": (230, 110, 30), "DÜNYA": (130, 80, 220), "İDMAN": (30, 170, 80),
+    "MƏDƏNİYYƏT": (200, 60, 140), "TEXNOLOGİYA": (0, 160, 170), "SAĞLAMLIQ": (20, 170, 120),
+}
+
+
 def draw_tag(img, x, y, text):
     d = ImageDraw.Draw(img)
     f = font(25, "bold")
@@ -296,7 +303,7 @@ def draw_tag(img, x, y, text):
     tw = tracked_width(d, text, f, tr)
     pad = 22
     h = 48
-    d.rectangle([x, y, x + tw + 2 * pad, y + h], fill=RED)
+    d.rectangle([x, y, x + tw + 2 * pad, y + h], fill=TAG_COLORS.get(text, RED))
     bbox = d.textbbox((0, 0), "A", font=f)
     ty = y + (h - (bbox[3] - bbox[1])) / 2 - bbox[1]
     draw_tracked(d, x + pad, ty, text, f, WHITE, tr)

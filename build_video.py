@@ -29,7 +29,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from make_post import (MARGIN, NAVY, NAVY_DEEP, ELECTRIC, RED, cover,
                        font, wrap_words, fit_block, highlight_indices, draw_lines,
                        draw_tag, draw_topbar, draw_footer, background, gradient_mask, darken,
-                       az_upper, baku_today)
+                       az_upper, baku_today, draw_logo, MUTED)
 
 VW, VH = 1080, 1920
 FPS = 24
@@ -266,6 +266,73 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None):
     return out
 
 
+# ---------------- Brend: intro və şəffaf logo ----------------
+def brand_watermark(size=210, alpha=0.5):
+    """Yarımşəffaf RB loqosu (videonun içində)."""
+    logo = draw_logo(size, "light").convert("RGBA")
+    a = logo.getchannel("A").point(lambda v: int(v * alpha))
+    logo.putalpha(a)
+    return logo
+
+
+def add_intro(main_path, seconds=1.0, at_end=True):
+    """Videonun əvvəlinə 1 saniyəlik loqo animasiyası əlavə edir (örtük şəkli dəyişmir)."""
+    intro = str(Path(main_path).with_name("intro_tmp.mp4"))
+    joined = str(Path(main_path).with_name("joined_tmp.mp4"))
+    n = int(FPS * seconds)
+    base = Image.new("RGB", (VW, VH), NAVY)
+    d0 = ImageDraw.Draw(base)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (VW, VH),
+           "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-shortest",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "128k", intro]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    f_slogan = font(40, "semibold")
+    for i in range(n):
+        t = i / max(1, n - 1)
+        frame = base.copy()
+        size = int(220 + 90 * min(1.0, t * 1.6))
+        logo = draw_logo(size, "light").convert("RGBA")
+        logo.putalpha(logo.getchannel("A").point(lambda v: int(v * min(1.0, t * 3))))
+        frame.paste(logo, ((VW - size) // 2, VH // 2 - size // 2 - 60), logo)
+        if t > 0.5:
+            sl = "HADİSƏLƏRİN DOĞRU ÜZÜ."
+            sw = ImageDraw.Draw(frame).textlength(sl, font=f_slogan)
+            ImageDraw.Draw(frame).text(((VW - sw) / 2, VH // 2 + 170), sl, font=f_slogan, fill=MUTED)
+        proc.stdin.write(frame.tobytes())
+    proc.stdin.close()
+    proc.wait()
+    if proc.returncode != 0 or not Path(intro).exists():
+        return False
+    first, second = (str(main_path), intro) if at_end else (intro, str(main_path))
+    ok = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", first, "-i", second, "-filter_complex",
+                         "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+                         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", joined]).returncode == 0
+    if ok:
+        os.replace(joined, main_path)
+    for tmp in (intro, joined):
+        try:
+            os.remove(tmp)
+        except OSError:
+            pass
+    return ok
+
+
+def add_music(path):
+    """Səsin altına çox yumşaq, öz hazırladığımız ambient ton əlavə edir (diktor səsi üstün qalır)."""
+    tmp = str(Path(path).with_name("music_tmp.mp4"))
+    flt = ("[1:a]volume=0.10[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-f", "lavfi", "-i",
+                        "aevalsrc=0.5*sin(2*PI*110*t)+0.3*sin(2*PI*165*t)+0.2*sin(2*PI*220*t):s=44100",
+                        "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "128k", "-shortest", tmp])
+    if r.returncode == 0 and Path(tmp).exists():
+        os.replace(tmp, path)
+        return True
+    return False
+
+
 def make_video(category, headline, summary, source_note, out, photo=None,
                highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
@@ -359,6 +426,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
            "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
            "-movflags", "+faststart", "-shortest", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    WM = brand_watermark()
     bar_y = footer_y - 18
     bar_w = VW - 2 * MARGIN
     for i in range(n_frames):
@@ -381,6 +449,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         frame.paste(topbar, (0, 120), topbar)
         for lay, x, y, ta in layers:
             paste_fade(frame, lay, x, y, clamp((t - ta) / 0.35))
+        frame.paste(WM, (VW - 250, top_h - 250), WM)         # yarımşəffaf RB logosu
         d = ImageDraw.Draw(frame)                          # irəliləyiş xətti
         d.rectangle([MARGIN, bar_y, MARGIN + bar_w, bar_y + 5], fill=(30, 46, 80))
         d.rectangle([MARGIN, bar_y, MARGIN + int(bar_w * clamp(t / total)), bar_y + 5], fill=ELECTRIC)
@@ -396,7 +465,9 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     if proc.returncode != 0:
         print("  ffmpeg xətası")
         return None
-    return {"duration": total, "model": model, "words": len(script.split())}
+    add_intro(out, at_end=True)
+    add_music(out)
+    return {"duration": total + 1.0, "model": model, "words": len(script.split())}
 
 
 # ---------------- Sınaq ----------------
