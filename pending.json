@@ -23212,7 +23212,12 @@
   "created": "2026-11-30T03:43:08.500621+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJ12sM8UhZBuDva4FfyIqKcRcFsEvJAAKoI2sbed5oSAM_7FI6XncdAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Tramp İranın Starlink sistemindən istifadə edə biləcəyini istisna etməyib",
   "summary": "ABŞ Prezidenti Donald Tramp İranın hərbi əməliyyatlarda Starlink-dən yararlanmış ola biləcəyini mümkün sayıb. SpaceX şirkəti isə bu iddiaları qəti şəkildə təkzib edib.",
@@ -23235,7 +23240,8 @@
   "source_title": "Tramp İranın “Starlink” peyk sistemindən istifadə ehtimalını mümkün sayıb",
   "link": "https://az.trend.az/other/world/4251993.html",
   "sensitive": false,
-  "card_id": 2516
+  "card_id": 2516,
+  "card_sent": true
  },
  {
   "id": "20261130-074308-02",
@@ -23243,7 +23249,12 @@
   "created": "2026-11-30T03:43:08.500621+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIJ2GsM8bbojihQbidmmadjamC-41wVAAKqI2sbed5oSB6oUFqpkC7pAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Ağcabədi rayonunda köhnə məktəb binasında yanğın olub",
   "summary": "Ağcabədi rayonunun Minaxorlu kəndində fəaliyyət göstərməyən ikimərtəbəli məktəb binasında yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələri tərəfindən alovun yaxınlıqdakı işləyən məktəbə keçməsinin qarşısı alınıb.",
@@ -23264,7 +23275,8 @@
   "source_title": "Köhnə məktəb binasında YANĞIN",
   "link": "https://xezerxeber.az/az/hadise/kohne-mekteb-binasinda-yangin",
   "sensitive": true,
-  "card_id": 2517
+  "card_id": 2517,
+  "card_sent": true
  },
  {
   "id": "20261130-074308-03",
