@@ -232,6 +232,7 @@ def build_for(e, pending):
             notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
         else:
             reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""))
+            reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]
             cover = VIDEOS_DIR / (rid + ".jpg")
             if photo:
                 try:
@@ -299,11 +300,32 @@ VOICES = ["Kore", "Charon", "Puck", "Leda"]
 
 
 def rebuild_voice(r, pending):
-    """Reels-i başqa diktor səsi ilə yenidən hazırlayır."""
+    """Reels-i başqa diktor səsi ilə yenidən hazırlayır, yüklənmiş media eyni pəncərədə qalır."""
     voice = VOICES[int(r.get("voice_idx", 1)) % len(VOICES)]
+    folder = INCOMING / r["id"]
+    folder.mkdir(parents=True, exist_ok=True)
+    ordered = []
+    for n, m in enumerate(r.get("media_fids", []), 1):
+        info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
+                             data={"file_id": m["file_id"]}, timeout=60).json().get("result")
+        if not info:
+            continue
+        data = requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content
+        ext = os.path.splitext(info["file_path"])[1] or (".jpg" if m["type"] == "photo" else ".mp4")
+        path = folder / ("%d%s" % (n, ext))
+        path.write_bytes(data)
+        ordered.append((str(path), m["type"]))
+    inset = None
+    if len(ordered) >= 2:
+        mont = folder / "montage.mp4"
+        if montage(ordered, mont):
+            inset = {"path": str(mont), "kind": "video", "credit": "", "keyword": "xəbərin mediası (ardıcıl)"}
+    if inset is None and ordered:
+        path, typ = ordered[0]
+        inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
-                     voiceover=r.get("voiceover", ""), voice=voice)
+                     voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
     if not res:
         raise RuntimeError("Başqa səslə video hazırlanmadı")
     r["status"] = "pending"
