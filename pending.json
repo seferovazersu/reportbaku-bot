@@ -22335,7 +22335,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 18,
+  "count": 19,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -24043,14 +24043,14 @@
  },
  {
   "created": "2026-11-30T18:56:25.840094+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakıda bəzi kəsim məntəqələrində quzu əti ucuzlaşıb",
   "summary": "Paytaxtın bəzi ət kəsimi məntəqələrində quzu ətinin qiymətində ucuzlaşma qeydə alınıb. Əvvəllər daha baha satılan məhsul hazırda aşağı qiymətə təklif olunur.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakıda bəzi kəsim məntəqələrində quzu əti ucuzlaşıb\n\nBakıda bəzi ət kəsimi məntəqələrində quzu əti ucuzlaşıb. Əvvəllər kiloqramı 20-22 manata satılan quzu əti hazırda 18 manat 50 qəpiyə təklif olunur. Sosial şəbəkə istifadəçiləri ölkəyə idxal olunan dondurulmuş ətin yerli bazarda, xüsusilə də quzu ətinin ucuzlaşmasına səbəb olduğunu iddia edirlər. Bəzi qəssablar qiymətlərin aşağı düşdüyünü təsdiqləsələr də, əksəriyyəti bu fikirlə razılaşmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #quzuəti #qiymətlər #baki",
+  "caption": "Bakıda bəzi kəsim məntəqələrində quzu əti ucuzlaşıb\n\nBakıda bəzi ət kəsimi məntəqələrində quzu əti ucuzlaşıb. Əvvəllər kiloqramı 20-22 manata satılan quzu əti hazırda 18 manat 50 qəpiyə təklif olunur. Sosial şəbəkə istifadəçiləri ölkəyə idxal olunan dondurulmuş ətin yerli bazarda, xüsusilə də quzu ətinin ucuzlaşmasına səbəb olduğunu iddia edirlər. Bəzi qəssablar qiymətlərin aşağı düşdüyünü təsdiqləsələr də, əksəriyyəti bu fikirlə razılaşmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/167\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #quzuəti #qiymətlər #baki",
   "tg_caption": "💰 Bakıda bəzi ət kəsimi məntəqələrində quzu ətinin qiymətində ucuzlaşma müşahidə olunub. Əvvəllər kiloqramı 20-22 manata təklif edilən quzu əti hazırda 18 manat 50 qəpiyə satılır. Sosial şəbəkə istifadəçilərinin iddiasına görə, ölkəyə idxal olunan dondurulmuş ət yerli bazarda quzu ətinin ucuzlaşmasına səbəb olub. Bəzi qəssablar qiymətlərin aşağı düşdüyünü təsdiqləsələr də, qəssabların əksəriyyəti bu fikirlə razılaşmır.",
   "id": "20261130-225600-u-r",
   "kind": "reel",
@@ -24062,11 +24062,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261130-225600-u-r.jpg"
+  "cover": "20261130-225600-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/167",
+  "published_at": "2026-11-30T18:58:47.511749+00:00",
+  "instagram_id": "18138409426782701",
+  "permalink": "https://www.instagram.com/reel/DgYGis1t8zv/"
  },
  {
   "created": "2026-11-30T18:56:25.840094+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakıda bəzi kəsim məntəqələrində quzu əti ucuzlaşıb",
   "summary": "Paytaxtın bəzi ət kəsimi məntəqələrində quzu ətinin qiymətində ucuzlaşma qeydə alınıb. Əvvəllər daha baha satılan məhsul hazırda aşağı qiymətə təklif olunur.",
@@ -24077,6 +24081,9 @@
   "tg_caption": "💰 Bakıda bəzi ət kəsimi məntəqələrində quzu ətinin qiymətində ucuzlaşma müşahidə olunub. Əvvəllər kiloqramı 20-22 manata təklif edilən quzu əti hazırda 18 manat 50 qəpiyə satılır. Sosial şəbəkə istifadəçilərinin iddiasına görə, ölkəyə idxal olunan dondurulmuş ət yerli bazarda quzu ətinin ucuzlaşmasına səbəb olub. Bəzi qəssablar qiymətlərin aşağı düşdüyünü təsdiqləsələr də, qəssabların əksəriyyəti bu fikirlə razılaşmır.",
   "id": "20261130-225600-u-s",
   "kind": "story",
-  "image": "posts/20261130-225600-u-s.jpg"
+  "image": "posts/20261130-225600-u-s.jpg",
+  "published_at": "2026-11-30T18:58:59.325967+00:00",
+  "instagram_id": "18114524726223562",
+  "permalink": ""
  }
 ]
