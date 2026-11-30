@@ -1,35 +1,5 @@
 [
  {
-  "id": "20261123-133153-01",
-  "kind": "news",
-  "created": "2026-11-23T09:31:53.330679+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "SİYASƏT",
-  "headline": "Nikol Paşinyan və Donald Tramp TRIPP layihəsinə başlayıblar",
-  "summary": "Ermənistanın Baş naziri və ABŞ-nin prezidenti TRIPP layihəsinin başlanğıcını elan ediblər. Onlar bu barədə videoaçıqlamalarla çıxış ediblər.",
-  "caption_text": "Ermənistanın Baş naziri Nikol Paşinyan və ABŞ-nin prezidenti Donald TRIPP layihəsinə start veriblər. Məlumatda bildirilir ki, hər iki ölkə rəhbəri bu barədə xüsusi videoaçıqlamalarla çıxış ediblər. Sənədlərin imzalanması və layihənin başlanması tərəflərin müraciətlərində qeyd olunub.",
-  "voiceover": "Ermənistanın Baş naziri Nikol Paşinyan və Amerika Birləşmiş Ştatlarının prezidenti Donald Tramp TRIPP layihəsinə start veriblər. Liderlər bu münasibətlə videoaçıqlamalarla çıxış ediblər.",
-  "hashtags": [
-   "#NikolPaşinyan",
-   "#DonaldTramp",
-   "#TRIPP",
-   "#Ermənistan",
-   "#ABŞ"
-  ],
-  "highlight": [
-   "Nikol Paşinyan",
-   "Donald Tramp",
-   "TRIPP"
-  ],
-  "source_note": "Mənbə: Minval.az",
-  "source_title": "Пашинян и Трамп дали старт проекту TRIPP",
-  "link": "https://minval.az/news/124563898",
-  "sensitive": false,
-  "raw_text": ""
- },
- {
   "created": "2026-11-23T09:37:34.713458+00:00",
   "status": "pending",
   "category": "SİYASƏT",
@@ -23907,26 +23877,83 @@
   "id": "20261130-133343-u",
   "kind": "news",
   "created": "2026-11-30T09:33:43.904817+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🇦🇿 DSX: İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb.\n\n• Əməliyyat zamanı 60 kiloqram 200 qram narkotik vasitə – 56 kiloqram marixuana və 4 kiloqram 200 qram tiryək aşkarlanıb.\n\n• Faktla bağlı əməliyyat-istintaq tədbirləri davam etdirilir.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb",
+  "summary": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində sərhədi pozmağa cəhd göstərən uçuş aparatının qarşısını alıb. Keçirilən tədbirlər zamanı 60 kiloqramdan artıq narkotik vasitə aşkarlanaraq götürülüb.",
+  "caption_text": "Dövlət Sərhəd Xidməti tərəfindən həyata keçirilən tədbirlər nəticəsində İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb. Aparılan əməliyyat zamanı ümumilikdə 60 kiloqram 200 qram narkotik vasitə aşkar olunub. Onlardan 56 kiloqramının marixuana, 4 kiloqram 200 qramının isə tiryək olduğu müəyyən edilib. Hazırda faktla bağlı zəruri əməliyyat-istintaq tədbirləri davam etdirilir.",
+  "voiceover": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində uçuş aparatının sərhədi pozması cəhdinin qarşısını alıb. Əməliyyat zamanı 60 kiloqram 200 qram narkotik vasitə aşkarlanıb. Faktla bağlı istintaq tədbirləri davam edir.",
+  "hashtags": [
+   "#DSX",
+   "#SərhədNəzarəti",
+   "#NarkotikləMübarizə",
+   "#Azərbaycan"
+  ],
+  "highlight": [
+   "DSX",
+   "İrandan"
+  ],
+  "source_note": "",
+  "source_title": "🇦🇿 DSX: İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alı",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Dövlət Sərhəd Xidmətinin məlumatına əsasən, İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb.\n\nƏməliyyat zamanı sərhəd pozucularına məxsus narkotik vasitələr aşkarlanıb. Ümumilikdə 60 kiloqram 200 qram narkotik vasitə, o cümlədən 56 kiloqram marixuana və 4 kiloqram 200 qram tiryək götürülüb.\n\nHazırda hadisə ilə əlaqədar olaraq zəruri əməliyyat-istintaq tədbirləri davam etdirilir."
+ },
+ {
+  "created": "2026-11-30T09:35:02.069703+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb",
+  "summary": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində sərhədi pozmağa cəhd göstərən uçuş aparatının qarşısını alıb. Keçirilən tədbirlər zamanı 60 kiloqramdan artıq narkotik vasitə aşkarlanaraq götürülüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb\n\nDövlət Sərhəd Xidməti tərəfindən həyata keçirilən tədbirlər nəticəsində İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb. Aparılan əməliyyat zamanı ümumilikdə 60 kiloqram 200 qram narkotik vasitə aşkar olunub. Onlardan 56 kiloqramının marixuana, 4 kiloqram 200 qramının isə tiryək olduğu müəyyən edilib. Hazırda faktla bağlı zəruri əməliyyat-istintaq tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DSX #SərhədNəzarəti #NarkotikləMübarizə",
+  "tg_caption": "🚨 Dövlət Sərhəd Xidmətinin məlumatına əsasən, İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb.\n\nƏməliyyat zamanı sərhəd pozucularına məxsus narkotik vasitələr aşkarlanıb. Ümumilikdə 60 kiloqram 200 qram narkotik vasitə, o cümlədən 56 kiloqram marixuana və 4 kiloqram 200 qram tiryək götürülüb.\n\nHazırda hadisə ilə əlaqədar olaraq zəruri əməliyyat-istintaq tədbirləri davam etdirilir.",
+  "id": "20261130-133343-u-p",
+  "kind": "post",
+  "image": "posts/20261130-133343-u-p.jpg"
+ },
+ {
+  "created": "2026-11-30T09:35:02.069703+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb",
+  "summary": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində sərhədi pozmağa cəhd göstərən uçuş aparatının qarşısını alıb. Keçirilən tədbirlər zamanı 60 kiloqramdan artıq narkotik vasitə aşkarlanaraq götürülüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb\n\nDövlət Sərhəd Xidməti tərəfindən həyata keçirilən tədbirlər nəticəsində İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb. Aparılan əməliyyat zamanı ümumilikdə 60 kiloqram 200 qram narkotik vasitə aşkar olunub. Onlardan 56 kiloqramının marixuana, 4 kiloqram 200 qramının isə tiryək olduğu müəyyən edilib. Hazırda faktla bağlı zəruri əməliyyat-istintaq tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DSX #SərhədNəzarəti #NarkotikləMübarizə",
+  "tg_caption": "🚨 Dövlət Sərhəd Xidmətinin məlumatına əsasən, İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb.\n\nƏməliyyat zamanı sərhəd pozucularına məxsus narkotik vasitələr aşkarlanıb. Ümumilikdə 60 kiloqram 200 qram narkotik vasitə, o cümlədən 56 kiloqram marixuana və 4 kiloqram 200 qram tiryək götürülüb.\n\nHazırda hadisə ilə əlaqədar olaraq zəruri əməliyyat-istintaq tədbirləri davam etdirilir.",
+  "id": "20261130-133343-u-r",
+  "kind": "reel",
+  "video": "20261130-133343-u-r.mp4",
+  "voiceover": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində uçuş aparatının sərhədi pozması cəhdinin qarşısını alıb. Əməliyyat zamanı 60 kiloqram 200 qram narkotik vasitə aşkarlanıb. Faktla bağlı istintaq tədbirləri davam edir.",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIKaGsNQsxN1BzRypkTyoTxVsor03omAAILJmsbed5oSBmVf2_evsXlAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🇦🇿 DSX: İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədin",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261130-133343-u-r.jpg"
+ },
+ {
+  "created": "2026-11-30T09:35:02.069703+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb",
+  "summary": "Dövlət Sərhəd Xidməti İrandan Azərbaycan istiqamətində sərhədi pozmağa cəhd göstərən uçuş aparatının qarşısını alıb. Keçirilən tədbirlər zamanı 60 kiloqramdan artıq narkotik vasitə aşkarlanaraq götürülüb.",
   "source_note": "",
-  "source_title": "🇦🇿 DSX: İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alı",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "DSX İrandan sərhədi pozmaq istəyən uçuş aparatının qarşısını alıb\n\nDövlət Sərhəd Xidməti tərəfindən həyata keçirilən tədbirlər nəticəsində İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb. Aparılan əməliyyat zamanı ümumilikdə 60 kiloqram 200 qram narkotik vasitə aşkar olunub. Onlardan 56 kiloqramının marixuana, 4 kiloqram 200 qramının isə tiryək olduğu müəyyən edilib. Hazırda faktla bağlı zəruri əməliyyat-istintaq tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DSX #SərhədNəzarəti #NarkotikləMübarizə",
+  "tg_caption": "🚨 Dövlət Sərhəd Xidmətinin məlumatına əsasən, İrandan Azərbaycan istiqamətində “Paratrike” tipli uçuş aparatının dövlət sərhədini pozması cəhdinin qarşısı alınıb.\n\nƏməliyyat zamanı sərhəd pozucularına məxsus narkotik vasitələr aşkarlanıb. Ümumilikdə 60 kiloqram 200 qram narkotik vasitə, o cümlədən 56 kiloqram marixuana və 4 kiloqram 200 qram tiryək götürülüb.\n\nHazırda hadisə ilə əlaqədar olaraq zəruri əməliyyat-istintaq tədbirləri davam etdirilir.",
+  "id": "20261130-133343-u-s",
+  "kind": "story",
+  "image": "posts/20261130-133343-u-s.jpg"
  }
 ]
