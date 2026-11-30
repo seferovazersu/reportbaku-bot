@@ -119,15 +119,20 @@ def main():
             lines.append("• %s — %d (%s)" % (r["headline"], score(r), LABEL.get(r["kind"], r["kind"])))
         top_k = sorted(by_kind.items(), key=lambda x: -avg([score(r) for r in x[1]]))[0][0]
         lines.append("\n💡 Bu həftə ən güclü format: %s. Ona üstünlük verin." % LABEL.get(top_k, top_k))
+    from collections import Counter
     week = [p for p in pending if p.get("status") == "published"
             and datetime.fromisoformat(p.get("published_at") or p["created"]) >= now - timedelta(days=7)]
-    if week:
-        from collections import Counter
-        kinds = Counter(LABEL.get(p.get("kind", "post"), p.get("kind", "post")) for p in week)
-        cats = Counter(p.get("category", "?") for p in week)
-        lines.append("\n🗓 Son 7 gündə: %d paylaşım" % len(week))
+    ig_posts = [p for p in week if p.get("instagram_id") and p.get("kind") != "story"]
+    stories = [p for p in week if p.get("kind") == "story" and p.get("instagram_id")]
+    tg_only = [p for p in week if p.get("published_via") == "telegram"]
+    dup = [h for h, c in Counter(p.get("headline", "") for p in ig_posts).items() if c > 1]
+    lines.append("\n🗓 Son 7 gün (Instagram paylaşımları): %d" % len(ig_posts))
+    if ig_posts:
+        kinds = Counter(LABEL.get(p.get("kind", "post"), p.get("kind", "post")) for p in ig_posts)
         lines.append("• Növ: " + ", ".join("%s %d" % (k, v) for k, v in kinds.most_common()))
-        lines.append("• Mövzu: " + ", ".join("%s %d" % (k, v) for k, v in cats.most_common(3)))
+    lines.append("• Story: %d · Yalnız Telegram: %d" % (len(stories), len(tg_only)))
+    if dup:
+        lines.append("⚠️ Təkrar paylaşılan xəbər: %d (ilk: %s)" % (len(dup), dup[0][:60]))
     STATS.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding="utf-8")
     tg("\n".join(lines))
 
