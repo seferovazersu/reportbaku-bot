@@ -19395,7 +19395,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 28,
+  "count": 30,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -22668,14 +22668,14 @@
  },
  {
   "created": "2026-12-01T14:08:57.345453+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Daxili İşlər Nazirliyi küləkli havada təhlükəsizliklə bağlı xəbərdarlıq edib",
   "summary": "Güclü külək zamanı ağacların aşması və müxtəlif əşyaların maneə yaratması təhlükəsi artır. Vətəndaşlardan avtomobillərini təhlükəli yerlərdə saxlamamaq və ehtiyatlı olmaq xahiş edilir.",
   "source_note": "Mənbə: Daxili İşlər Nazirliyi",
   "link": "https://t.me/polisazerbaycan/7095",
   "sensitive": true,
-  "caption": "Daxili İşlər Nazirliyi küləkli havada təhlükəsizliklə bağlı xəbərdarlıq edib\n\nDaxili İşlər Nazirliyi güclü küləkli hava şəraiti ilə əlaqədar əhaliyə xəbərdarlıq ünvanlayıb. Bildirilib ki, belə havalarda ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükəsi artır. Sürücülərə avtomobillərini ağacların, reklam lövhələrinin və elektrik dirəklərinin altında saxlamamaq tövsiyə olunur. Həmçinin hərəkət zamanı sürətin hava şəraitinə uyğun seçilməsi, ara məsafəsinin qorunması və sükan arxasında diqqətli olmaq vacibdir. Piyadalar da aşma təhlükəsi olan konstruksiyaların və ağacların yaxınlığından keçərkən diqqətli olmağa, mümkün qədər belə ərazilərdən uzaq gəzməyə çağırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #Xəbərdarlıq #Külək #Təhlükəsizlik",
+  "caption": "Daxili İşlər Nazirliyi küləkli havada təhlükəsizliklə bağlı xəbərdarlıq edib\n\nDaxili İşlər Nazirliyi güclü küləkli hava şəraiti ilə əlaqədar əhaliyə xəbərdarlıq ünvanlayıb. Bildirilib ki, belə havalarda ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükəsi artır. Sürücülərə avtomobillərini ağacların, reklam lövhələrinin və elektrik dirəklərinin altında saxlamamaq tövsiyə olunur. Həmçinin hərəkət zamanı sürətin hava şəraitinə uyğun seçilməsi, ara məsafəsinin qorunması və sükan arxasında diqqətli olmaq vacibdir. Piyadalar da aşma təhlükəsi olan konstruksiyaların və ağacların yaxınlığından keçərkən diqqətli olmağa, mümkün qədər belə ərazilərdən uzaq gəzməyə çağırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/179\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #Xəbərdarlıq #Külək #Təhlükəsizlik",
   "tg_caption": "🚨 Daxili İşlər Nazirliyi güclü küləkli hava şəraiti ilə bağlı vətəndaşlara müraciət edib.\n\nQurumdan bildirilib ki, küləkli havada ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükəsi artır. Sürücülərə avtomobillərini ağacların, reklam lövhələrinin və elektrik dirəklərinin altında saxlamamaq tövsiyə olunur. Yolda hərəkət edərkən sürəti hava şəraitinə uyğun seçmək, ara məsafəsini qorumaq və sükan arxasında diqqətli olmaq lazımdır.\n\nPiyadalar da ehtiyatlı olmağa çağırılır. Onlara ağacların və aşma təhlükəsi olan konstruksiyaların yaxınlığından keçməmək, mümkün qədər həmin ərazilərdən uzaq hərəkət etmək məsləhət görülür.",
   "id": "20261201-180255-02-r",
   "kind": "reel",
@@ -22687,7 +22687,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261201-180255-02-r.jpg"
+  "cover": "20261201-180255-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/179",
+  "published_at": "2026-12-01T14:13:21.096777+00:00",
+  "instagram_id": "18102631967077810",
+  "permalink": "https://www.instagram.com/reel/DgaKqaFBl4h/"
  },
  {
   "created": "2026-12-01T14:08:57.345453+00:00",
@@ -22706,18 +22710,22 @@
  },
  {
   "created": "2026-12-01T14:09:29.695025+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir",
   "summary": "Tədris proqramları ilə imtahan sualları arasındakı uyğunsuzluqlar şagirdlərin repetitor yanına getməsinə səbəb olur. Qeyd olunub ki, problemin həlli üçün Dövlət İmtahan Mərkəzi Elm və Təhsil Nazirliyinə birləşdirilməlidir.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/social/tedris-ve-ali-mekteblere-qebul-arasinda-uygunsuzluqlara-gore-dim-elm-ve-tehsil-nazirliyine-birlesdirilmelidir-rey-1018711",
   "sensitive": false,
-  "caption": "DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir\n\nTəhsil müəssisələrində tədris olunan proqramlarla Dövlət İmtahan Mərkəzinin imtahan sualları arasındakı uyğunsuzluğun aradan qaldırılması üçün DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir. \"Vətəndaşların Sosial Rifahı Naminə\" İctimai Birliyin sədri İradə Rizazadə bildirib ki, bu uyğunsuzluq ailələr üçün əlavə maliyyə yükü yaradır və şagirdləri repetitor yanına getməyə məcbur edir. Ekspert qeyd edib ki, maddi imkanı olmayan şagirdlər üçün bu vəziyyət əlavə çətinliklər törədir. Məktəblərdə tədrisin lazımi səviyyədə təşkil olunmaması və müəllimlərin əlavə məsələlərlə yüklənməsi də dərslərin keyfiyyətinə təsir göstərir. Həmçinin təhsil sistemində şəffaflığın təmin edilməsi və məktəb illərinin yalnız hazırlıq prosesi ilə keçməsinin qarşısının alınması vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #DİM #ElmvəTəhsilNazirliyi #Məktəb",
+  "caption": "DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir\n\nTəhsil müəssisələrində tədris olunan proqramlarla Dövlət İmtahan Mərkəzinin imtahan sualları arasındakı uyğunsuzluğun aradan qaldırılması üçün DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir. \"Vətəndaşların Sosial Rifahı Naminə\" İctimai Birliyin sədri İradə Rizazadə bildirib ki, bu uyğunsuzluq ailələr üçün əlavə maliyyə yükü yaradır və şagirdləri repetitor yanına getməyə məcbur edir. Ekspert qeyd edib ki, maddi imkanı olmayan şagirdlər üçün bu vəziyyət əlavə çətinliklər törədir. Məktəblərdə tədrisin lazımi səviyyədə təşkil olunmaması və müəllimlərin əlavə məsələlərlə yüklənməsi də dərslərin keyfiyyətinə təsir göstərir. Həmçinin təhsil sistemində şəffaflığın təmin edilməsi və məktəb illərinin yalnız hazırlıq prosesi ilə keçməsinin qarşısının alınması vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/180\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #DİM #ElmvəTəhsilNazirliyi #Məktəb",
   "tg_caption": "🏛 Tədris proqramları ilə imtahan sualları arasındakı uyğunsuzluqların aradan qaldırılması məqsədilə Dövlət İmtahan Mərkəzi Elm və Təhsil Nazirliyinə birləşdirilməlidir.\n\n\"Vətəndaşların Sosial Rifahı Naminə\" İctimai Birliyin sədri İradə Rizazadə bildirib ki, mövcud uyğunsuzluq ailələr üçün maliyyə yükü yaradır və uşaqların repetitor yanına getməsinə səbəb olur. Maddi imkanı məhdud olan şagirdlər üçün bu vəziyyət bərabərsizlik yaradır. Məktəblərdə tədrisin səviyyəsi və müəllimlərin iş yükü də əsas müzakirə mövzularındandır.\n\nQeyd olunub ki, şagirdlərin həqiqi biliklərlə ali məktəbə qəbulu təmin edilməli, əzbərçilik aradan qaldırılmalıdır. Eyni zamanda, ailələrin təhsil xərclərinin sosial vəziyyətə təsiri nəzərə alınmalı, təhsil sistemində imtahan proseslərinin şəffaflığı qorunmalıdır.",
   "id": "20261201-180255-03-p",
   "kind": "post",
-  "image": "posts/20261201-180255-03-p.jpg"
+  "image": "posts/20261201-180255-03-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/180",
+  "published_at": "2026-12-01T14:13:32.257144+00:00",
+  "instagram_id": "17931670038425587",
+  "permalink": "https://www.instagram.com/p/DgaKvgojI5y/"
  },
  {
   "created": "2026-12-01T14:09:29.695025+00:00",
