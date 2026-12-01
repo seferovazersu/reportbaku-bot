@@ -1,143 +1,115 @@
 [
   {
-    "category": "İQTİSADİYYAT",
-    "headline": "Azər Türk Bank “Jisr” platforması vasitəsilə ödəniş əməliyyatı keçirən ilk Azərbaycan bankı oldu",
-    "summary": "Azər Türk Bank Birləşmiş Ərəb Əmirliklərinin Mərkəzi Bankının “Jisr” platformasına inteqrasiya edən ilk yerli bank seçilib. Qurum bu sistem üzərindən “Abu Dhabi Islamic Bank” ilə 1 000 000 BƏƏ rəqəmsal dirhəmi həcmində real ölkələrarası ödəniş əməliyyatını uğurla həyata keçirib.",
-    "caption_text": "Azər Türk Bank beynəlxalq ödəniş imkanlarının genişləndirilməsi və innovativ maliyyə texnologiyalarının tətbiqi istiqamətində mühüm addım atıb. Azərbaycan Respublikası Mərkəzi Bankının Birləşmiş Ərəb Əmirliklərinin Mərkəzi Bankının “Jisr” platformasına aparıcı iştirakçı kimi qoşulmasına dair saziş çərçivəsində bank bu sistemə inteqrasiya edən ilk Azərbaycan bankı seçilib.\n\nBanka əsasən BƏƏ ilə ticarət və investisiya əlaqəsi olan korporativ müştərilərin bu istiqamətdə pul köçürmələrini və hesablaşmaları rəqəmsal dirhəm vasitəsilə daha sürətli həyata keçirməsi nəzərdə tutulur. “Azər-Türk Bank” ASC-nin İdarə Heyətinin sədri Günel Nəbiyeva bu təşəbbüsün tarixi əhəmiyyətini vurğulayaraq bildirib: “Azər Türk Bank üçün “Jisr” platformasına qoşulmaq yalnız texnoloji yenilik deyil, həm də Azərbaycanın beynəlxalq maliyyə sisteminə inteqrasiyası prosesində iştirak baxımından mühüm strateji addımdır.”",
-    "voiceover": "Azər Türk Bank Birləşmiş Ərəb Əmirliklərinin Mərkəzi Bankının “Jisr” platformasına inteqrasiya edən ilk Azərbaycan bankı olub. Bank bu sistem üzərindən 1 milyon BƏƏ rəqəmsal dirhəmi həcmində real ölkələrarası ödəniş əməliyyatını uğurla həyata keçirib. Təşəbbüs müştərilərə ödənişləri daha sürətli və səmərəli şəkildə icra etməyə imkan yaradacaq.",
-    "tg_caption": "💰 Azər Türk Bank beynəlxalq ödəniş imkanlarının genişləndirilməsi və innovativ maliyyə texnologiyalarının tətbiqi istiqamətində növbəti addım atıb.\n\nAzərbaycan Respublikası Mərkəzi Bankının Birləşmiş Ərəb Əmirliklərinin Mərkəzi Bankının “Jisr” platformasına aparıcı iştirakçı kimi qoşulmasına dair imzalanmış saziş çərçivəsində Azər Türk Bank platformaya inteqrasiya edən ilk Azərbaycan bankı seçilib. Bank “Jisr” üzərindən “Abu Dhabi Islamic Bank” ilə 1 000 000 BƏƏ rəqəmsal dirhəmi həcmində real ölkələrarası ödəniş əməliyyatını uğurla həyata keçirib.\n\nQeyd olunan platforma ölkələrarası ticarət və investisiya əməliyyatları üzrə hesablaşmaların mərkəzi bankların rəqəmsal valyutaları vasitəsilə aparılmasına şərait yaradır. İnteqrasiya çərçivəsində ilk növbədə BƏƏ ilə ticarət əlaqəsi olan korporativ müştərilər üçün ödənişlərin icrası nəzərdə tutulur. Müştərilər bu istiqamətdə pul köçürmələrini və hesablaşmaları rəqəmsal dirhəm vasitəsilə daha ",
+    "category": "DÜNYA",
+    "headline": "ABŞ Çinə qarşı kiçik dövlətlərlə əməkdaşlıq edə bilər",
+    "summary": "Foreign Policy nəşrinin məlumatına görə, ABŞ Çinin təsirinə qarşı çıxmaq üçün kiçik dövlətlərlə əməkdaşlıq edə bilər. Liderlər arasında daha əvvəl bu mövzuda müzakirələr aparılıb.",
+    "caption_text": "ABŞ-ın Çinin qlobal təsirinə qarşı mübarizə aparmaq məqsədilə kiçik dövlətlərlə əməkdaşlıq imkanlarını nəzərdən keçirdiyi bildirilir. Foreign Policy nəşrinin yaydığı məlumata əsasən, bu strategiya beynəlxalq münasibətlərdə yeni balansların yaranmasına səbəb ola bilər.\n\nDaha əvvəl Vaşinqtonda baş tutan görüşlərdə tərəflər qlobal təhlükəsizlik və rəqabət məsələlərini müzakirə ediblər. Ekspertlər hesab edछirlər ki, kiçik ölkələrin bu prosesə cəlb olunması regiondakı güc balansına əhəmiyyətli təsir göstərə bilər.",
+    "voiceover": "ABŞ Çinin təsirinə qarşı kiçik dövlətlərlə əməkdaşlıq edə bilər. Foreign Policy nəşrinin məlumatına görə, bu strategiya qlobal rəqabətdə yeni addım ola bilər.",
+    "tg_caption": "🌐 ABŞ-ın Çinlə qlobal rəqabətdə yeni strategiyası müzakirə olunur.\n\nForeign Policy nəşrinin yazdığına görө, Vaşinqton Pekinin təsir imkanlarını məhdudlaşdırmaq üçün kiçik dövlətlərlə sıx əməkdaşlıq etmək imkanlarını dəyərləndirir. Xatırladaq ki, daha əvvəl Çin lideri Si Tsinpin ABŞ Prezidenti Donald Trampla görüşündə \"Tukidid tələsi\"nin aradan qaldırıla biləcəyini bəyan etmişdi. Hazırda baş verən proseslər iki ölkə arasındakı münasibətlərin yeni mərhələyə qədəm qoyduğunu göstərir.",
     "hashtags": [
-      "#AzərTürkBank",
-      "#Jisr",
-      "#MərkəziBank",
-      "#İqtisadiyyat",
-      "#Bankçılıq"
+      "#ABŞ",
+      "#Çin",
+      "#Siyasət",
+      "#Dünya"
     ],
     "image_url": null,
-    "source_title": "Azər Türk Bank “Jisr” platforması vasitəsilə ödəniş əməliyyatı keçirən ilk Azərbaycan bankı oldu",
+    "source_title": "Foreign Policy: США могут сотрудничать с малыми державами для противодействия Китаю",
     "visual_keywords": [
-      "modern bank office",
-      "digital payment technology",
-      "financial transactions"
+      "US flag",
+      "China map",
+      "global diplomacy"
     ],
     "highlight": [
-      "Azər Türk Bank",
-      "Jisr",
-      "ilk Azərbaycan bankı"
+      "ABŞ",
+      "Çin"
     ],
-    "source_note": "Mənbə: APA",
-    "link": "https://apa.az/finance/azer-turk-bank-jisr-platformasi-vasitesile-odenis-emeliyyati-keciren-ilk-azerbaycan-banki-oldu-1018677",
+    "source_note": "Mənbə: Minval.az",
+    "link": "https://minval.az/news/124565084",
     "sensitive": false
   },
   {
-    "category": "HADİSƏ",
-    "headline": "Ucarda məktəbli dəm qazından boğulub",
-    "summary": "Ucar rayonunun Şahlıq kəndində bədbəxt hadisə baş verib. Ailəsi ilə babasıgilə qonaq gedən 16 yaşlı qız hamam otağında dəm qazından zəhərlənərək ölüb.",
-    "caption_text": "Ucar rayonunda dəm qazından zəhərlənmə ilə nəticələnən bədbəxt hadisə qeydə alınıb. Hadisə rayonun Şahlıq kəndində baş verib.\n\nƏldə olunan məlumata görə, ailəsi ilə birlikdə babasıgilə qonaq gedən 2010-cu il təvəllüdlü Ayşən Rəsulova evin hamam otağında dəm qazından zəhərlənib. Həyata keçirilən tədbirlərə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb. Faktla bağlı araşdırma aparılır.",
-    "voiceover": "Ucarda 16 yaşlı qız dəm qazından boğulub. Hadisə rayonun Şahlıq kəndində baş verib. Ailəsi ilə babasıgilə qonaq gedən yeniyetmə evin hamam otağında zəhərlənib. Onun həyatını xilas etmək mümkün olmayıb.",
-    "tg_caption": "🚨 Ucarda 16 yaşlı qız dəm qazından zəhərlənərək həyatını itirib.\n\nFaciə rayonun Şahlıq kəndində qeydiyyata alınıb. Bildirilib ki, 2010-cu il təvəllüdlü Ayşən Rəsulova ailəsi ilə birlikdə babasına məxsus evə qonaq gedibmiş.\n\nO, evin hamam otağında olarkən dəm qazından zəhərlənib. Təcili tibbi yardımlara baxmayaraq, yeniyetmənin həyatını xilas etmək mümkün olmayıb. Hüquq-mühafizə orqanları tərəfindən hadisənin təfərrüatları araşdırılır.",
+    "category": "CƏMİYYƏT",
+    "headline": "Daxili İşlər Nazirliyi küləkli havada təhlükəsizliklə bağlı xəbərdarlıq edib",
+    "summary": "Güclü külək zamanı ağacların aşması və müxtəlif əşyaların maneə yaratması təhlükəsi artır. Vətəndaşlardan avtomobillərini təhlükəli yerlərdə saxlamamaq və ehtiyatlı olmaq xahiş edilir.",
+    "caption_text": "Daxili İşlər Nazirliyi güclü küləkli hava şəraiti ilə əlaqədar əhaliyə xəbərdarlıq ünvanlayıb. Bildirilib ki, belə havalarda ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükəsi artır.\n\nSürücülərə avtomobillərini ağacların, reklam lövhələrinin və elektrik dirəklərinin altında saxlamamaq tövsiyə olunur. Həmçinin hərəkət zamanı sürətin hava şəraitinə uyğun seçilməsi, ara məsafəsinin qorunması və sükan arxasında diqqətli olmaq vacibdir.\n\nPiyadalar da aşma təhlükəsi olan konstruksiyaların və ağacların yaxınlığından keçərkən diqqətli olmağa, mümkün qədər belə ərazilərdən uzaq gəzməyə çağırılır.",
+    "voiceover": "Daxili İşlər Nazirliyi küləkli havada təhlükəsizliklə bağlı xəbərdarlıq edib. Güclü külək zamanı ağacların aşması və əşyaların maneə yaratması təhlükəsi artır. Sürücülərdən avtomobillərini təhlükəli yerlərdə saxlamamaq və sürət həddinə əməl etmək xahiş olunur. Piyadalar isə ehtiyatlı olmağa çağırılır.",
+    "tg_caption": "🚨 Daxili İşlər Nazirliyi güclü küləkli hava şəraiti ilə bağlı vətəndaşlara müraciət edib.\n\nQurumdan bildirilib ki, küləkli havada ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükəsi artır. Sürücülərə avtomobillərini ağacların, reklam lövhələrinin və elektrik dirəklərinin altında saxlamamaq tövsiyə olunur. Yolda hərəkət edərkən sürəti hava şəraitinə uyğun seçmək, ara məsafəsini qorumaq və sükan arxasında diqqətli olmaq lazımdır.\n\nPiyadalar da ehtiyatlı olmağa çağırılır. Onlara ağacların və aşma təhlükəsi olan konstruksiyaların yaxınlığından keçməmək, mümkün qədər həmin ərazilərdən uzaq hərəkət etmək məsləhət görülür.",
     "hashtags": [
-      "#Ucar",
-      "#demgazi",
-      "#xeberler",
-      "#hadise"
+      "#DİN",
+      "#Xəbərdarlıq",
+      "#Külək",
+      "#Təhlükəsizlik",
+      "#ReportBaku"
     ],
-    "image_url": null,
-    "source_title": "Babasıgilə qonaq gedən məktəbli qazdan boğuldu",
+    "image_url": "https://cdn4.telesco.pe/file/ZnqwvDkXf6S8DH8xpWpPPDYl65VQsVHQvxwQ-ecKi0_S2sL_MB6wzC7dxOfVJQ3krGO4RDkAJ2gamYBydDVRZZAMYLpND-rja_t8hPc3_eoK16aIbMbBtETtq_8QrEDNsEZVA-wXZEIHWqoIBX243NNHRtT9QQOWf7GCvyuYcT4YjBekWt9Rg3VSvYfw4ddPnKVHJEDM4E6c03092BFQczqApkjZdzrb5vqcMtYXYmsOIcs47A4cAGvt2sm_4YiHsm7JvVNdhNF_qaluV6VnHwgf5ba-XXZktd-TCFyCGenIRlRZ5v_H45MIFsZ_th3ACvTNfeS5TPjmdIeokTJz_g.jpg",
+    "source_title": "Küləkli havada təhlükəsizliyə diqqət edin 🌪️ ⚠️ Güclü külək zamanı ağacların aşması, budaqların qırılması və müxtəlif əşyaların hərəkətə maneə yaratması təhlükə",
     "visual_keywords": [
-      "emergency services",
-      "ambulance car",
-      "winter heating safety"
+      "windy weather city",
+      "strong wind trees",
+      "traffic in wind"
     ],
     "highlight": [
-      "Ucarda",
-      "dəm qazından"
+      "Daxili İşlər Nazirliyi"
     ],
-    "source_note": "Mənbə: Qafqazinfo",
-    "link": "https://www.qafqazinfo.az/news/detail/babasigile-qonaq-geden-mektebli-qazdan-boguldu-530324",
+    "source_note": "Mənbə: Daxili İşlər Nazirliyi",
+    "link": "https://t.me/polisazerbaycan/7095",
     "sensitive": true
   },
   {
     "category": "CƏMİYYƏT",
-    "headline": "Milli Aviasiya Akademiyası beynəlxalq təhsil proqramına qəbul elan edir",
-    "summary": "Milli Aviasiya Akademiyası texniki xidmət texnologiyası üzrə yeni beynəlxalq təhsil proqramına qəbul elan edib. İkiillik proqram çərçivəsində təhsil xərcləri qarşılanır və məzunlar işlə təmin olunurlar.",
-    "caption_text": "Milli Aviasiya Akademiyası mülki aviasiya sektoru üçün kadr hazırlığını gücləndirmək məqsədilə beynəlxalq tərəfdaşlıqla yeni təhsil proqramına start verir. Aviasiya Texniki Xidmət Texnologiyası üzrə ikiillik proqram AZAL, \"Silk Way Group\", ADA Universiteti, ABŞ-nin Spartan Aeronavtika və Texnologiya Kolleci və ALG Nəqliyyat şirkətinin əməkdaşlığı ilə reallaşır.\n\nProqrama qəbul olunan şəxslər oxudqları dövrdə AZAL və ya \"Silk Way Group\" tərəfindən işə qəbul edilir və təhsil xərcləri tam ödənilir. Təhsil prosesi onlayn, əyani və ABŞ-də praktiki mərhələlərdən ibarətdir. Müraciət üçün son tarix 6 dekabr 2026-cı ildir.",
-    "voiceover": "Milli Aviasiya Akademiyası texniki xidmət texnologiyası üzrə beynəlxalq təhsil proqramına qəbul elan edir. İkiillik proqram çərçivəsində iştirakçılar işlə təmin olunur və təhsil xərcləri tam qarşılanır. Müraciət üçün son tarix 6 dekabr 2026-cı ildir.",
-    "tg_caption": "🎓 Milli Aviasiya Akademiyası beynəlxalq təhsil proqramına qəbul elan edir\n\nAkademiya ölkənin mülki aviasiya sektorunun yüksək ixtisaslı texniki mütəxəssislərə olan tələbatını ödəmək üçün Aviasiya Texniki Xidmət Texnologiyası üzrə yeni beynəlxalq proqrama sənəd qəbuluna başlayıb. İkiillik təşəbbüs AZAL, \"Silk Way Group\", ADA Universiteti, ABŞ-nin Spartan Aeronavtika və Texnologiya Kolleci və ALG Nəqliyyat şirkətinin tərəfdaşlığı ilə həyata keçirilir.\n\nProqrama qəbul edilən iştirakçılar təhsil müddətində AZAL və ya \"Silk Way Group\" tərəfindən işə qəbul olunurlar və xərcləri tam qarşılanır. Məzunlar həmin qurumlarda işlə təmin edilməklə yanaşı, Spartan Kollecinin diplomunu və ABŞ Federal Aviasiya Administrasiyasının beynəlxalq sertifikatını əldə etmək imkanı qazanırlar. Təhsil proqramına müraciət üçün son tarix 6 dekabr 2026-cı ildir.",
+    "headline": "DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir",
+    "summary": "Tədris proqramları ilə imtahan sualları arasındakı uyğunsuzluqlar şagirdlərin repetitor yanına getməsinə səbəb olur. Qeyd olunub ki, problemin həlli üçün Dövlət İmtahan Mərkəzi Elm və Təhsil Nazirliyinə birləşdirilməlidir.",
+    "caption_text": "Təhsil müəssisələrində tədris olunan proqramlarla Dövlət İmtahan Mərkəzinin imtahan sualları arasındakı uyğunsuzluğun aradan qaldırılması üçün DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir. \"Vətəndaşların Sosial Rifahı Naminə\" İctimai Birliyin sədri İradə Rizazadə bildirib ki, bu uyğunsuzluq ailələr üçün əlavə maliyyə yükü yaradır və şagirdləri repetitor yanına getməyə məcbur edir.\n\nEkspert qeyd edib ki, maddi imkanı olmayan şagirdlər üçün bu vəziyyət əlavə çətinliklər törədir. Məktəblərdə tədrisin lazımi səviyyədə təşkil olunmaması və müəllimlərin əlavə məsələlərlə yüklənməsi də dərslərin keyfiyyətinə təsir göstərir. Həmçinin təhsil sistemində şəffaflığın təmin edilməsi və məktəb illərinin yalnız hazırlıq prosesi ilə keçməsinin qarşısının alınması vacibdir.",
+    "voiceover": "Tədris proqramları ilə imtahan sualları arasındakı uyğunsuzluğun aradan qaldırılması üçün Dövlət İmtahan Mərkəzi Elm və Təhsil Nazirliyinə birləşdirilməlidir. İctimai birlik sədrinin sözlərinə görə, bu uyğunsuzluq ailələr üçün əlavə maliyyə yükü yaradır.",
+    "tg_caption": "🏛 Tədris proqramları ilə imtahan sualları arasındakı uyğunsuzluqların aradan qaldırılması məqsədilə Dövlət İmtahan Mərkəzi Elm və Təhsil Nazirliyinə birləşdirilməlidir.\n\n\"Vətəndaşların Sosial Rifahı Naminə\" İctimai Birliyin sədri İradə Rizazadə bildirib ki, mövcud uyğunsuzluq ailələr üçün maliyyə yükü yaradır və uşaqların repetitor yanına getməsinə səbəb olur. Maddi imkanı məhdud olan şagirdlər üçün bu vəziyyət bərabərsizlik yaradır. Məktəblərdə tədrisin səviyyəsi və müəllimlərin iş yükü də əsas müzakirə mövzularındandır.\n\nQeyd olunub ki, şagirdlərin həqiqi biliklərlə ali məktəbə qəbulu təmin edilməli, əzbərçilik aradan qaldırılmalıdır. Eyni zamanda, ailələrin təhsil xərclərinin sosial vəziyyətə təsiri nəzərə alınmalı, təhsil sistemində imtahan proseslərinin şəffaflığı qorunmalıdır.",
     "hashtags": [
-      "#MilliAviasiyaAkademiyası",
-      "#AZAL",
-      "#SilkWayGroup",
-      "#təhsil",
-      "#aviasiya"
+      "#Təhsil",
+      "#DİM",
+      "#ElmvəTəhsilNazirliyi",
+      "#Məktəb"
     ],
     "image_url": null,
-    "source_title": "Milli Aviasiya Akademiyası texniki xidmət texnologiyası üzrə beynəlxalq təhsil proqramına qəbul elan edir",
+    "source_title": "Tədris və ali məktəblərə qəbul arasında uyğunsuzluqlara görə DİM Elm və Təhsil Nazirliyinə birləşdirilməlidir - RƏY",
     "visual_keywords": [
-      "aviation academy",
-      "airplane maintenance",
-      "students studying"
+      "school building",
+      "students in classroom",
+      "exam room"
     ],
     "highlight": [
-      "Milli Aviasiya Akademiyası",
-      "beynəlxalq təhsil proqramı"
+      "DİM",
+      "Elm və Təhsil Nazirliyinə"
     ],
-    "source_note": "Mənbə: Trend.az",
-    "link": "https://az.trend.az/azerbaijan/society/4252579.html",
+    "source_note": "Mənbə: APA",
+    "link": "https://apa.az/social/tedris-ve-ali-mekteblere-qebul-arasinda-uygunsuzluqlara-gore-dim-elm-ve-tehsil-nazirliyine-birlesdirilmelidir-rey-1018711",
     "sensitive": false
   },
   {
-    "category": "CƏMİYYƏT",
-    "headline": "Dekabrda Səyyar ASAN xidmətin fəaliyyət göstərəcəyi ünvanlar",
-    "summary": "Dekabr ayında respublikanın bir sıra rayon və şəhərlərində Səyyar ASAN xidmət avtobusları vətəndaşlara səyyar şəkildə çalışacaq. Xidmət həftənin beş günü müəyyən edilmiş saatlarda fəaliyyət göstərəcək.",
-    "caption_text": "Dekabr ayının 1-dən 18-dək ölkənin bir sıra bölgələrində Səyyar ASAN xidmət avtobusları vətəndaşların qəbulunu həyata keçirəcək. Bu məqsədlə səyyar xidmətlər Şəmkir, Cəlilabad, Tərtər, Ağsu, Zaqatala, Xudat, Biləcəri, Xırdalan və Şirvanda təşkil olunacaq. Avtobuslar həftəiçi 5 gün saat 10:00-dan 17:00-dək çalışacaq, Ağsuda isə iş qrafiki saat 11:00-dan 17:00-dək müəyyənləşdirilib.\n\nSəyyar xidmətin təşkilində əsas məqsəd dövlət xidmətlərini vətəndaşlar üçün daha əlçatan, rahat və sürətli şəkildə təqdim etməkdir. Vətəndaşlar səyyar xidmətlərlə bağlı ətraflı məlumatı 108 Çağrı mərkəzinin 3 nömrəli daxili nömrəsinə zəng edərək öyrənə bilərlər.",
-    "voiceover": "Dekabr ayında Səyyar ASAN xidmət avtobusları bir sıra rayon və şəhərlərdə vətəndaşlara xidmət göstərəcək. 1-18 dekabr tarixlərində Şəmkir, Cəlilabad, Tərtər, Ağsu, Zaqatala, Xudat, Biləcəri, Xırdalan və Şirvanda səyyar qruplar fəaliyyət göstərəcək. Avtobuslar həftəiçi 5 gün saat 10:00-dan 17:00-dək, Ağsuda isə saat 11:00-dan 17:00-dək çalışacaq.",
-    "tg_caption": "🏛 Dekabr ayında respublikanın bir sıra bölgələrində Səyyar ASAN xidmət avtobusları vətəndaşlara xidmət göstərəcək.\n\n1-18 dekabr tarixlərində Şəmkir, Cəlilabad, Tərtər, Ağsu, Zaqatala, Xudat, Biləcəri, Xırdalan və Şirvanda səyyar xidmətlər təşkil olunacaq. Səyyar qruplar həftənin beş günü saat 10:00-dan 17:00-dək fəaliyyət göstərəcək, Ağsuda isə bu qrafik saat 11:00-dan 17:00-dək nəzərdə tutulub.\n\nTəşəbbüsün əsas məqsədi dövlət xidmətlərini hər kəs üçün daha əlçatan, rahat və innovativ üsullarla təqdim etməkdir. Xidmətlər barədə əlavə məlumat almaq istəyənlər 108 Çağrı mərkəzinin 3 nömrəli daxili nömrəsinə müraciət edə bilərlər.",
+    "category": "TEXNOLOGİYA",
+    "headline": "Trendyol INMerge sammitində süni intellekt həllərindən danışıb",
+    "summary": "Trendyol şirkətinin nümayəndəsi INMerge innovasiya sammitində süni intellekt texnologiyaları və onların elektron ticarətdəki rolu barədə məlumat verib. Platformanın sistemləri gündəlik olaraq yüz milyonlarla qərar qəbul edir və proqnozlar formalaşdırır.",
+    "caption_text": "Trendyol platforması INMerge sammitində süni intellekt həllərini təqdim edib. Tədbir çərçivəsində təşkil olunan panel müzakirəsində texnoloji infrastrukturlar və e-ticarətin inkişafı müzakirə olunub.\n\nTrendyol Group-un məhsul rəhbəri Mühittin Akalın şirkətin süni intellekt əsaslı texnologiyalarından bəhs edib. Bildirilib ki, süni intellekt sistemləri gündə 500 milyondan çox qərar qəbul edir, böyük dil modeli isə gündəlik 110 milyondan çox sorğunu emal edir.\n\nŞirkət beynəlxalq bazarlarda fəaliyyət göstərərkən yerli istehlakçı vərdişlərinə uyğunlaşmağa diqqət yetirir. Platforma Türkiyə, Azərbaycan və digər regionlarda milyonlarla istifadəçi ilə satıcını birləşdirir.",
+    "voiceover": "Trendyol INMerge sammitində süni intellekt əsaslı həllərini təqdim edib. Şirkət nümayəndəsi sistemlərin gündəlik olaraq yüz milyonlarla qərar qəbul etdiyini bildirib. Platforma beynəlxalq bazarlarda yerli istehlakçı vərdişlərinə uyğunlaşır.",
+    "tg_caption": "🌐 Trendyol INMerge sammitində süni intellekt və e-ticarət həllərini təqdim edib\n\nPASHA Holding tərəfindən təşkil olunan INMerge innovasiya sammitində Trendyol platforması elektron ticarət tərəfdaşı kimi çıxış edib. Tədbirin ikinci günündə keçirilən panel müzakirəsində texnoloji infrastruktur və süni intellekt həlləri müzakirə olunub.\n\nTrendyol Group-un məhsul rəhbəri Mühittin Akalın bildirib: \"Və Trendyol, nashi sistemi na osnove iskusstvennogo intellekta ejednevno prinimayut bolee 500 millionov resheniy i formiruyut prognozy\". Şirkətin böyük dil modeli Trendyol LLM gündə 110 milyondan çox sorğunu emal etməyə qadirdir.\n\nBeynəlxalq bazarlara çıxış zamanı yerli xüsusiyyətlərin nəzərə alındığı qeyd edilib. Platforma daxili mühəndis resursları ilə ödəniş və logistika infrastrukturlarını inkişaf etdirir.",
     "hashtags": [
-      "#ASANxidmət",
-      "#SəyyarASAN",
-      "#Cəmiyyət",
-      "#Azərbaycan"
+      "#Trendyol",
+      "#INMerge",
+      "#Süniİntellekt",
+      "#Texnologiya",
+      "#ETicarət"
     ],
     "image_url": null,
-    "source_title": "Dekabrda Səyyar ASAN xidmətin fəaliyyət göstərəcəyi ünvanlar",
+    "source_title": "На саммите INMerge Trendyol рассказала о применении искусственного интеллекта в электронной коммерции",
     "visual_keywords": [
-      "mobile service bus",
-      "citizens queue",
-      "public service office"
+      "technology summit",
+      "artificial intelligence concept",
+      "ecommerce platform"
     ],
     "highlight": [
-      "Səyyar ASAN xidmət"
+      "Trendyol",
+      "INMerge"
     ],
-    "source_note": "Mənbə: Metbuat.az",
-    "link": "https://metbuat.az/news/1567846/dekabrda-seyyar-asan-xidmetin-fealiyyet-gostereceyi-unvanlar.html",
-    "sensitive": false
-  },
-  {
-    "category": "İDMAN",
-    "headline": "Fərid Qayıfov noyabr ayı üzrə idman yekunlarını açıqlayıb",
-    "summary": "Gənclər və idman naziri Fərid Qayıfov ölkədə idman sahəsində görülən işləri qiymətləndirib. Nazir infrastruktur layihələri, beynəlxalq yarışlar və xarici əməkdaşlıq barədə məlumat verib.",
-    "caption_text": "Gənclər və idman naziri Fərid Qayıfov ötən ay idman sahəsində görülən işlərin yekunlarını açıqlayıb. \"Nazirin nöqteyi-nəzəri\" rubrikasının 63-cü buraxılışında idman infrastrukturunun inkişafı, beynəlxalq yarışlar, bölgələrdə keçirilən tədbirlər və xarici tərəfdaşlarla əməkdaşlıq diqqət mərkəzində olub.\n\nFərid Qayıfov Xankəndi stadionunun yenidənqurmadan sonra açılmasını və Qaradağlı qəsəbəsində yeni idman zalının istifadəyə verilməsini xüsusi vurğulayıb. Eyni zamanda, 2026-cı ilin idman paytaxtı elan edilən Qazaxda təşkil olunan festival və paytaxtda keçirilən beynəlxalq turnirlər barədə danışılıb.",
-    "voiceover": "Gənclər və idman naziri Fərid Qayıfov noyabr ayı üzrə idman yekunlarını açıqlayıb. Nazir idman infrastrukturu, beynəlxalq yarışlar və xarici əməkdaşlıq barədə məlumat verib.",
-    "tg_caption": "🏆 Gənclər və idman naziri Fərid Qayıfov ölkədə idman sahəsinin noyabr ayı üzrə yekunlarını bölüşüb.\n\nƏnənəvi \"Nazirin nöqteyi-nəzəri\" rubrikasında idman infrastrukturunun genişlənməsi, beynəlxalq yarışlar və regional tədbirlər müzakirə olunub. Nazir Xankəndi şəhər stadionunun əsaslı təmirdən sonra istifadəyə verilməsinin və Bakının Qaraçuxur qəsəbəsində yeni idman zalının açılmasının əhəmiyyətini qeyd edib. Həmçinin 2026-cı ilin idman paytaxtı Qazaxda keçirilən festival və Bakıda təşkil olunan gрэпплинг, armrestling, cüdo, badminton və digər beynəlxalq yarışlar diqqətə çatdırılıb.\n\nBundan əlavə, Mонаkoda Avropa Şurasının idman nazirlərinin konfransında iştirak edildiyi, İstanbulda IV Avropa İyun Oyunlarına hazırlıq məsələlərinin müzakirə olunduğu və müxtəlif qurumların nümayəndələri ilə görüşlər keçirildiyi bildirilib.",
-    "hashtags": [
-      "#GənclərVəİdmanNazirliyi",
-      "#FəridQayıfov",
-      "#İdman",
-      "#Azərbaycanİdmanı"
-    ],
-    "image_url": null,
-    "source_title": "Фарид Гаибов подвел спортивные итоги ноября в Азербайджане",
-    "visual_keywords": [
-      "sports stadium",
-      "athletes competing",
-      "gym training"
-    ],
-    "highlight": [
-      "Fərid Qayıfov"
-    ],
-    "source_note": "Mənbə: Day.az",
-    "link": "https://news.day.az/sport/1878452.html",
+    "source_note": "Mənbə: Haqqin.az",
+    "link": "https://haqqin.az/newsarchive/399986",
     "sensitive": false
   }
 ]
