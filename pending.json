@@ -21845,7 +21845,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 21,
+  "count": 22,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -23891,7 +23891,7 @@
  },
  {
   "created": "2026-12-01T03:21:54.212264+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Cəlilabadda avtomobil 14 yaşlı məktəblini vurub",
   "summary": "Cəlilabad rayonunun Əliqasımlı kəndində minik avtomobili yolu keçmək istəyən 14 yaşlı məktəblini vurub. Xəsarət alan yeniyetmə rayon xəstəxanasına yerləşdirilib.",
@@ -23911,7 +23911,10 @@
    }
   ],
   "cover": "20261201-070618-01-r.jpg",
-  "tg_link": "https://t.me/reportbaku_news/170"
+  "tg_link": "https://t.me/reportbaku_news/170",
+  "published_at": "2026-12-01T03:44:25.285576+00:00",
+  "instagram_id": "18141596419659170",
+  "permalink": "https://www.instagram.com/reel/DgZCr_SymIc/"
  },
  {
   "created": "2026-12-01T03:21:54.212264+00:00",
