@@ -24258,5 +24258,42 @@
   "id": "20261201-074940-03-s",
   "kind": "story",
   "image": "posts/20261201-074940-03-s.jpg"
+ },
+ {
+  "id": "20261201-081242-u",
+  "kind": "news",
+  "created": "2026-12-01T04:12:42.649434+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Hal-hazırda yollardakı vəziyyət:\n\nBakı-Sumqayıt şosesi, “20 Yanvar” metro stansiyası istiqamətində;\n\nBinəqədi şosesi, “Azadlıq prospekti” metro stansiyası istiqamətində;\n\nTbilisi prospekti, “20 Yanvar” metro stansiyasından mərkəz istiqamətində;\n\nZiya Bünyadov prospekti, \nAeroport şosesi, “Koroğlu” metro stansiyası istiqamətində;\n\nHeydər Əliyev prospekti, əsas yol, mərkəz istiqamətində;\n\nHeydər Əliyev prospekti, köməkçi yol, mərkəz istiqamətində;\nAfiyəddin Cəlilov küçəsi, Yusif Səfərov küçəsi istiqamətində;\n\nYusif Səfərov küçəsi, mərkəz istiqamətində;\nÜzeyir Hacıbəyli küçəsi, Azadlıq prospekti ilə kəsişməyə qədər;\nKoroğlu Rəhimov küçəsi, Ak. Həsən Əliyev küçəsi ilə kəsişmədən Heydər Əliyev prospekti istiqamətində;\n “Badamdar” dairəsindən 20 nörməli məktəb-lisey istiqamətində;\n28 May küçəsi, Puşkin küçəsi ilə kəsişmədən Rəşid Behbudov küçəsi ilə kəsişməyə qədər;\nBabək prospekti, mərkəz istiqamətində;\n Ziya Bünyadov prospekti istiqamətində sıxlıq müşahidə olunur.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILBmsOSQABo9254D6Snkw8bWvWqmLHfgAClCxrGxSbcEirgZ_4NPyFqwEAAwIAA3kAAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAILB2sOSQABkTM3lRvYaUExfHIvfbOZhgAClSxrGxSbcEjEwsILeb0P5QEAAwIAA3kAAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAILCGsOSQABdddU35f0bDTv_i0nfFExJAAClixrGxSbcEhlFHBZNaSK2AEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Hal-hazırda yollardakı vəziyyət:\n\nBakı-Sumqayıt şosesi, “20 Yanvar” metro stansiyası istiq",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Hal-hazırda yollardakı vəziyyət:\n\nBakı-Sumqayıt şosesi, “20 Yanvar” metro stansiyası istiqamətində;\n\nBinəqədi şosesi, “A",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14368786436762242"
+  ],
+  "card_sent": true
  }
 ]
