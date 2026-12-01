@@ -38,23 +38,29 @@ class ApiError(Exception):
 
 
 def http(method, url, params=None, timeout=60):
-    """Sadə HTTP sorğusu. Xəta mətnlərində token görünməsin deyə URL yazılmır."""
-    data = None
-    if params is not None:
-        enc = urllib.parse.urlencode(params)
-        if method == "POST":
-            data = enc.encode()
-        else:
-            url = url + "?" + enc
-    req = urllib.request.Request(url, data=data, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.loads(r.read())
-    except urllib.error.HTTPError as e:
-        body = e.read().decode(errors="replace")[:300]
-        raise ApiError("HTTP %s: %s" % (e.code, body))
-    except Exception as e:
-        raise ApiError(type(e).__name__)
+    """Sadə HTTP sorğusu. Müvəqqəti bağlantı xətalarında 3 dəfəyə qədər yenidən cəhd edir."""
+    import time as _t
+    last = None
+    for attempt in range(3):
+        data = None
+        u = url
+        if params is not None:
+            enc = urllib.parse.urlencode(params)
+            if method == "POST":
+                data = enc.encode()
+            else:
+                u = url + "?" + enc
+        req = urllib.request.Request(u, data=data, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            body = e.read().decode(errors="replace")[:300]
+            raise ApiError("HTTP %s: %s" % (e.code, body))
+        except Exception as e:
+            last = type(e).__name__
+            _t.sleep(3 * (attempt + 1))
+    raise ApiError(last or "bağlantı xətası")
 
 
 def tg(method, params):
@@ -746,7 +752,11 @@ def main():
         print("Telegram ayarları yoxdur.")
         raise SystemExit(1)
 
-    updates = tg("getUpdates", {"allowed_updates": json.dumps(["callback_query", "message"]), "limit": 100}) or []
+    try:
+        updates = tg("getUpdates", {"allowed_updates": json.dumps(["callback_query", "message"]), "limit": 100}) or []
+    except ApiError as e:
+        print("Telegram bağlantısı alınmadı (növbəti dəfə yenidən cəhd olunacaq):", str(e)[:120])
+        return
     if not updates:
         print("Yeni düymə basılması və ya mesaj yoxdur.")
         return
