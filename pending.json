@@ -24162,5 +24162,31 @@
   "id": "20261201-081242-u-s",
   "kind": "story",
   "image": "posts/20261201-081242-u-s.jpg"
+ },
+ {
+  "id": "20261201-103107-u",
+  "kind": "news",
+  "created": "2026-12-01T06:31:07.369328+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️❗️ 2027-ci il yanvarın 1-dən Azərbaycanda qazın paylanması üzrə ayrıca tarif tətbiq ediləcək.\n\nTarif 2028-ci il iyulun 1-dək Tarif Şurası tərəfindən tənzimlənəcək.\n\nHəmin tarixdən qazın nəqli, paylanması, saxlanması, topdan və pərakəndə satışı, eləcə də idxalı SOCAR-ın tabeliyindəki ayrı-ayrı hüquqi şəxslər tərəfindən həyata keçiriləcək. \n\nMənbə: Trend\n\n🔗 Son xəbərlər  ℹ Bizimlə əlaqə",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILD2sOZMrihUUt-JCyDQqmuhdKR9BsAAJcI2sbFJt4SEq7Y9JtfLWFAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️❗️ 2027-ci il yanvarın 1-dən Azərbaycanda qazın paylanması üzrə ayrıca tarif tətbiq edil",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️❗️ 2027-ci il yanvarın 1-dən Azərbaycanda qazın paylanması üzrə ayrıca tarif tətbiq ediləcək.\n\nTarif 2028-ci il iyulun",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
