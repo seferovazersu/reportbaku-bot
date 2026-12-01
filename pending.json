@@ -24260,7 +24260,12 @@
   "created": "2026-12-01T09:38:40.564286+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILGGsOlmcNL0s9FIiKPe5DRKRvZVKMAAJzJGsbFJt4SJnHso2Xqe4RAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azər Türk Bank “Jisr” platforması vasitəsilə ödəniş əməliyyatı keçirən ilk Azərbaycan bankı oldu",
   "summary": "Azər Türk Bank Birləşmiş Ərəb Əmirliklərinin Mərkəzi Bankının “Jisr” platformasına inteqrasiya edən ilk yerli bank seçilib. Qurum bu sistem üzərindən “Abu Dhabi Islamic Bank” ilə 1 000 000 BƏƏ rəqəmsal dirhəmi həcmində real ölkələrarası ödəniş əməliyyatını uğurla həyata keçirib.",
@@ -24283,7 +24288,8 @@
   "source_title": "Azər Türk Bank “Jisr” platforması vasitəsilə ödəniş əməliyyatı keçirən ilk Azərbaycan bankı oldu",
   "link": "https://apa.az/finance/azer-turk-bank-jisr-platformasi-vasitesile-odenis-emeliyyati-keciren-ilk-azerbaycan-banki-oldu-1018677",
   "sensitive": false,
-  "card_id": 2837
+  "card_id": 2837,
+  "card_sent": true
  },
  {
   "id": "20261201-133840-02",
@@ -24291,7 +24297,12 @@
   "created": "2026-12-01T09:38:40.564286+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILGWsOlnePOMNUqXzsrzayMtIVv99hAAJ3JGsbFJt4SP6OXVuBI4BfAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Ucarda məktəbli dəm qazından boğulub",
   "summary": "Ucar rayonunun Şahlıq kəndində bədbəxt hadisə baş verib. Ailəsi ilə babasıgilə qonaq gedən 16 yaşlı qız hamam otağında dəm qazından zəhərlənərək ölüb.",
@@ -24312,7 +24323,8 @@
   "source_title": "Babasıgilə qonaq gedən məktəbli qazdan boğuldu",
   "link": "https://www.qafqazinfo.az/news/detail/babasigile-qonaq-geden-mektebli-qazdan-boguldu-530324",
   "sensitive": true,
-  "card_id": 2838
+  "card_id": 2838,
+  "card_sent": true
  },
  {
   "id": "20261201-133840-03",
@@ -24320,7 +24332,12 @@
   "created": "2026-12-01T09:38:40.564286+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILGmsOlpiCqaXOP6hpdbrS15OH7ATaAAJ4JGsbFJt4SMEYFAi3pdZiAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Milli Aviasiya Akademiyası beynəlxalq təhsil proqramına qəbul elan edir",
   "summary": "Milli Aviasiya Akademiyası texniki xidmət texnologiyası üzrə yeni beynəlxalq təhsil proqramına qəbul elan edib. İkiillik proqram çərçivəsində təhsil xərcləri qarşılanır və məzunlar işlə təmin olunurlar.",
@@ -24342,6 +24359,7 @@
   "source_title": "Milli Aviasiya Akademiyası texniki xidmət texnologiyası üzrə beynəlxalq təhsil proqramına qəbul elan edir",
   "link": "https://az.trend.az/azerbaijan/society/4252579.html",
   "sensitive": false,
-  "card_id": 2839
+  "card_id": 2839,
+  "card_sent": true
  }
 ]
