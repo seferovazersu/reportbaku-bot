@@ -19395,7 +19395,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 30,
+  "count": 31,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -22615,14 +22615,14 @@
  },
  {
   "created": "2026-12-01T14:08:33.641864+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ Çinə qarşı kiçik dövlətlərlə əməkdaşlıq edə bilər",
   "summary": "Foreign Policy nəşrinin məlumatına görə, ABŞ Çinin təsirinə qarşı çıxmaq üçün kiçik dövlətlərlə əməkdaşlıq edə bilər. Liderlər arasında daha əvvəl bu mövzuda müzakirələr aparılıb.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124565084",
   "sensitive": false,
-  "caption": "ABŞ Çinə qarşı kiçik dövlətlərlə əməkdaşlıq edə bilər\n\nABŞ-ın Çinin qlobal təsirinə qarşı mübarizə aparmaq məqsədilə kiçik dövlətlərlə əməkdaşlıq imkanlarını nəzərdən keçirdiyi bildirilir. Foreign Policy nəşrinin yaydığı məlumata əsasən, bu strategiya beynəlxalq münasibətlərdə yeni balansların yaranmasına səbəb ola bilər. Daha əvvəl Vaşinqtonda baş tutan görüşlərdə tərəflər qlobal təhlükəsizlik və rəqabət məsələlərini müzakirə ediblər. Ekspertlər hesab edछirlər ki, kiçik ölkələrin bu prosesə cəlb olunması regiondakı güc balansına əhəmiyyətli təsir göstərə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Çin #Siyasət",
+  "caption": "ABŞ Çinə qarşı kiçik dövlətlərlə əməkdaşlıq edə bilər\n\nABŞ-ın Çinin qlobal təsirinə qarşı mübarizə aparmaq məqsədilə kiçik dövlətlərlə əməkdaşlıq imkanlarını nəzərdən keçirdiyi bildirilir. Foreign Policy nəşrinin yaydığı məlumata əsasən, bu strategiya beynəlxalq münasibətlərdə yeni balansların yaranmasına səbəb ola bilər. Daha əvvəl Vaşinqtonda baş tutan görüşlərdə tərəflər qlobal təhlükəsizlik və rəqabət məsələlərini müzakirə ediblər. Ekspertlər hesab edछirlər ki, kiçik ölkələrin bu prosesə cəlb olunması regiondakı güc balansına əhəmiyyətli təsir göstərə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/181\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Çin #Siyasət",
   "tg_caption": "🌐 ABŞ-ın Çinlə qlobal rəqabətdə yeni strategiyası müzakirə olunur.\n\nForeign Policy nəşrinin yazdığına görө, Vaşinqton Pekinin təsir imkanlarını məhdudlaşdırmaq üçün kiçik dövlətlərlə sıx əməkdaşlıq etmək imkanlarını dəyərləndirir. Xatırladaq ki, daha əvvəl Çin lideri Si Tsinpin ABŞ Prezidenti Donald Trampla görüşündə \"Tukidid tələsi\"nin aradan qaldırıla biləcəyini bəyan etmişdi. Hazırda baş verən proseslər iki ölkə arasındakı münasibətlərin yeni mərhələyə qədəm qoyduğunu göstərir.",
   "id": "20261201-180255-01-r",
   "kind": "reel",
@@ -22634,7 +22634,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261201-180255-01-r.jpg"
+  "cover": "20261201-180255-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/181",
+  "published_at": "2026-12-01T14:18:35.584446+00:00",
+  "instagram_id": "18118527842616966",
+  "permalink": "https://www.instagram.com/reel/DgaLPAphQDz/"
  },
  {
   "created": "2026-12-01T14:08:33.641864+00:00",
