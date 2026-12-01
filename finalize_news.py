@@ -9,6 +9,7 @@ və hamısını Telegram-a təsdiq üçün göndərir (düymələrlə). Öz xəb
 """
 
 import json
+import re
 import os
 import subprocess
 import sys
@@ -172,6 +173,9 @@ def build_for(e, pending):
     base = e["id"]
     POSTS_DIR.mkdir(exist_ok=True)
     VIDEOS_DIR.mkdir(exist_ok=True)
+    if e.get("custom"):
+        ms = re.search(r"mənbə\s*[:\-]\s*(.+)", e.get("raw_text", ""), re.IGNORECASE)
+        e["custom_source"] = ("Mənbə: " + ms.group(1).strip()[:120]) if ms else ""
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
