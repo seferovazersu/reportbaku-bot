@@ -22804,7 +22804,12 @@
   "created": "2026-12-01T19:35:07.108218+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILTGsPIkV10BmGO_qqKVVXGWFCXAj8AAKIKGsbFJt4SHoBWu_X1GwHAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Azərbaycan Prezidentinin ABŞ-yə səfəri dünya mediasının diqqət mərkəzindədir",
   "summary": "Azərbaycan Prezidentinin ABŞ-yə səfəri və liderlərin görüşü beynəlxalq KİV-də geniş işıqlandırılıb. Xartiyanın imzalanması və ikitərəfli əməkdaşlıq diqqət mərkəzində olub.",
@@ -22825,7 +22830,8 @@
   "source_title": "Azərbaycan Prezidentinin ABŞ-yə səfəri dünya mediasının diqqət mərkəzindədir (FOTO)",
   "link": "https://az.trend.az/azerbaijan/politics/4252901.html",
   "sensitive": false,
-  "card_id": 2890
+  "card_id": 2890,
+  "card_sent": true
  },
  {
   "id": "20261201-233507-03",
