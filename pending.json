@@ -23406,5 +23406,31 @@
   "id": "20261201-133840-03-s",
   "kind": "story",
   "image": "posts/20261201-133840-03-s.jpg"
+ },
+ {
+  "id": "20261201-153747-u",
+  "kind": "news",
+  "created": "2026-12-01T11:37:47.593088+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🌨 🌡 Bu axşam Bakıya sulu qar yağacaq\n\nDekabrın 1-i günün ikinci yarısında Bakıda və Abşeron yarımadasında havanın bəzi yerlərdə fasilələrlə yağıntılı olacağı gözlənilir.\n\nBildirilib ki, yağıntının axşam yarımadanın ayrı-ayrı yerlərində intensivləşəcəyi, bəzi şəhərətrafı ərazilərdə yağışın qısamüddətli sulu qarla qarışıq yağma ehtimalı var. Arabir güclənən şimal-qərb küləyi əsəcək.\n\nHavanın temperaturu gündüz saatlarında 7-9, axşam isə 5 dərəcə isti olacaq. \n\n🔗 Son xəbərlər  ℹ Bizimlə əlaqə",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILKmsOsWLg5fTqYsFyUQkwVkHdPNfYAAISJWsbFJt4SDWE6Keadz30AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🌨 🌡 Bu axşam Bakıya sulu qar yağacaq\n\nDekabrın 1-i günün ikinci yarısında Bakıda və Abşero",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🌨 🌡 Bu axşam Bakıya sulu qar yağacaq\n\nDekabrın 1-i günün ikinci yarısında Bakıda və Abşeron yarımadasında havanın bəzi y",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
