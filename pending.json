@@ -21839,5 +21839,31 @@
   "id": "20261202-065208-03-s",
   "kind": "story",
   "image": "posts/20261202-065208-03-s.jpg"
+ },
+ {
+  "id": "20261202-083330-u",
+  "kind": "news",
+  "created": "2026-12-02T04:33:30.824759+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yollarda ehtiyatlı olun. Yağışlı hava şəraitinə görə yollarda ehtiyatlı olun",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILZ2sPn5Lsurf7CHt_o9VhhHi3KozzAALqI2sbFJuASPrCg8LpiXOOAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yollarda ehtiyatlı olun. Yağışlı hava şəraitinə görə yollarda ehtiyatlı olun",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yollarda ehtiyatlı olun. Yağışlı hava şəraitinə görə yollarda ehtiyatlı olun",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
