@@ -22103,7 +22103,12 @@
   "created": "2026-12-02T19:00:27.664554+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIMLGsQbp05acn2aezm7TC4SO-8n26rAAJzKmsbl7iBSGHnkjnJyXJwAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Rusiya Ermənistanın Aİİ-dən çıxma ehtimalını problem olaraq görmür",
   "summary": "Moskva Ermənistanın Avrasiya İqtisadi İttifaqından çıxmaq ehtimalını dalan kimi qiymətləndirmir. Rusiya baş nazirinin müavini Aleksey Overçuk risklərin əvvəlcədən hesablandığını bildirib.",
@@ -22126,7 +22131,8 @@
   "source_title": "В Москве заявили об отсутствии проблем из-за возможного выхода Армении из ЕАЭС",
   "link": "https://news.day.az/world/1878896.html",
   "sensitive": false,
-  "card_id": 3111
+  "card_id": 3111,
+  "card_sent": true
  },
  {
   "id": "20261202-230027-02",
@@ -22134,7 +22140,12 @@
   "created": "2026-12-02T19:00:27.664554+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIMKmsQbna9eoPPp_eEdmz5xKGpK_-gAAKbvwACl7iBSIMUAwKII24EPQQ",
+    "type": "video"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Xırdalan və Masazırda yolları su basdı",
   "summary": "Güclü yağışlar səbəbindən Xırdalan və Masazırda yolları su basıb, hərəkət çətinləşib. Qurum sosial şəbəkələrdəki bəzi görüntülərin köhnə olduğunu bildirib.",
@@ -22157,7 +22168,8 @@
   "source_title": "Xırdalan və Masazırda yolları su basdı",
   "link": "https://www.qafqazinfo.az/news/detail/xirdalan-ve-masazirda-yollari-su-basdi-yenilenib-video-530474",
   "sensitive": true,
-  "card_id": 3112
+  "card_id": 3112,
+  "card_sent": true
  },
  {
   "id": "20261202-230027-03",
@@ -22165,7 +22177,12 @@
   "created": "2026-12-02T19:00:27.664554+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIMK2sQboX17W52UuI1rNXoIqLVv5ajAAJwKmsbl7iBSHEbMsIFBjXtAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Nərimanov rayonunda bəzi binalara istilik verilmir",
   "summary": "Nərimanov rayonu Atatürk prospektində yerləşən bəzi binalara istilik verilməməsinə baxmayaraq aylıq ödəniş tələb olunur. \"Azəristilik\" ASC magistral xəttdə baş verən qəza səbəbindən yaranan problemin qısa müddətdə aradan qaldırılacağını bildirib.",
@@ -22186,6 +22203,7 @@
   "source_title": "İstilik yoxdur, amma aylıq ödəniş tələb edilir - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/i-stilik-yoxdur-amma-ayliq-odenis-teleb-edilir-vi-deo",
   "sensitive": true,
-  "card_id": 3113
+  "card_id": 3113,
+  "card_sent": true
  }
 ]
