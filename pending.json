@@ -18066,7 +18066,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 32,
+  "count": 33,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -21698,14 +21698,14 @@
  },
  {
   "created": "2026-12-02T03:51:28.540663+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Azərbaycanda Google-un axtarış bazarındakı payı azalıb",
   "summary": "Statcounter-in məlumatına görə, noyabr ayında Google-un Azərbaycandakı bazar payı azalsa da, liderlik qorunub. Digər axtarış sistemləri arasında Yandex, Bing, DuckDuckGo və Yahoo qərarlaşıb.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1567899/azerbaycanda-google-un-axtaris-bazarindaki-payi-azalib.html",
   "sensitive": false,
-  "caption": "Azərbaycanda Google-un axtarış bazarındakı payı azalıb\n\nAzərbaycanda axtarış sistemləri bazarında cari ilin noyabr ayı üzrə göstəricilər açıqlanıb. Statcounter-in təqdim etdiyi məlumatlara əsasən, ötən ay ölkə üzrə Google-un bazar payında azalma qeydə alınıb. Buna baxmayaraq, şirkət kompüter, mobil cihaz və planşetlər üzrə bazarda lider mövqeyini qoruyub saxlaya bilib. Statistikaya görə, digər axtarış platformalarının da payında müəyyən dəyişikliklər baş verib. Siyahıda ikinci pillədə qərarlaşan Yandex-in göstəricisi aylıq müqayisədə artıb, illik müqayisədə isə azalıb. İlk beşliyi isə müvafiq olaraq Bing, DuckDuckGo və Yahoo platformaları tamamlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Google #Statistika",
+  "caption": "Azərbaycanda Google-un axtarış bazarındakı payı azalıb\n\nAzərbaycanda axtarış sistemləri bazarında cari ilin noyabr ayı üzrə göstəricilər açıqlanıb. Statcounter-in təqdim etdiyi məlumatlara əsasən, ötən ay ölkə üzrə Google-un bazar payında azalma qeydə alınıb. Buna baxmayaraq, şirkət kompüter, mobil cihaz və planşetlər üzrə bazarda lider mövqeyini qoruyub saxlaya bilib. Statistikaya görə, digər axtarış platformalarının da payında müəyyən dəyişikliklər baş verib. Siyahıda ikinci pillədə qərarlaşan Yandex-in göstəricisi aylıq müqayisədə artıb, illik müqayisədə isə azalıb. İlk beşliyi isə müvafiq olaraq Bing, DuckDuckGo və Yahoo platformaları tamamlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/184\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Google #Statistika",
   "tg_caption": "💻 Azərbaycanda axtarış sistemləri bazarında cari ilin noyabr ayı üzrə rəsmi statistika açıqlanıb.\n\nStatcounter-in məlumatına əsasən, ötən ay ölkə üzrə Google-un bazar payı 89,81% təşkil edib. Bu göstərici oktyabr ayı ilə müqayisədə azalsa da, şirkət bazarda lider mövqeyini qoruyub saxlayıb. Axtarış sistemləri arasında ikinci yerdə qərarlaşan Yandex-in bazar payı 8,27% olub. Üçüncü sırada yer alan Bing platformasının göstəricisi 1,35% təşkil edib. Siyahının davamında DuckDuckGo 0,36%, Yahoo isə 0,16% bazar payı ilə qərarlaşıb. Mütəxəssislər platformaların göstəricilərində aylıq və illik müqayisədə müxtəlif istiqamətli dəyişikliklərin baş verdiyini qeyd edirlər.",
   "id": "20261202-065208-01-r",
   "kind": "reel",
@@ -21717,11 +21717,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261202-065208-01-r.jpg"
+  "cover": "20261202-065208-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/184",
+  "published_at": "2026-12-02T04:35:27.760154+00:00",
+  "instagram_id": "17914782909584845",
+  "permalink": "https://www.instagram.com/reel/DgbtVV-sMfa/"
  },
  {
   "created": "2026-12-02T03:51:28.540663+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Azərbaycanda Google-un axtarış bazarındakı payı azalıb",
   "summary": "Statcounter-in məlumatına görə, noyabr ayında Google-un Azərbaycandakı bazar payı azalsa da, liderlik qorunub. Digər axtarış sistemləri arasında Yandex, Bing, DuckDuckGo və Yahoo qərarlaşıb.",
@@ -21732,7 +21736,10 @@
   "tg_caption": "💻 Azərbaycanda axtarış sistemləri bazarında cari ilin noyabr ayı üzrə rəsmi statistika açıqlanıb.\n\nStatcounter-in məlumatına əsasən, ötən ay ölkə üzrə Google-un bazar payı 89,81% təşkil edib. Bu göstərici oktyabr ayı ilə müqayisədə azalsa da, şirkət bazarda lider mövqeyini qoruyub saxlayıb. Axtarış sistemləri arasında ikinci yerdə qərarlaşan Yandex-in bazar payı 8,27% olub. Üçüncü sırada yer alan Bing platformasının göstəricisi 1,35% təşkil edib. Siyahının davamında DuckDuckGo 0,36%, Yahoo isə 0,16% bazar payı ilə qərarlaşıb. Mütəxəssislər platformaların göstəricilərində aylıq və illik müqayisədə müxtəlif istiqamətli dəyişikliklərin baş verdiyini qeyd edirlər.",
   "id": "20261202-065208-01-s",
   "kind": "story",
-  "image": "posts/20261202-065208-01-s.jpg"
+  "image": "posts/20261202-065208-01-s.jpg",
+  "published_at": "2026-12-02T04:35:44.522388+00:00",
+  "instagram_id": "18117932006036173",
+  "permalink": ""
  },
  {
   "created": "2026-12-02T03:52:24.868490+00:00",
