@@ -21934,5 +21934,31 @@
   "id": "20261202-171759-02-s",
   "kind": "story",
   "image": "posts/20261202-171759-02-s.jpg"
+ },
+ {
+  "id": "20261202-182731-u",
+  "kind": "news",
+  "created": "2026-12-02T14:27:31.879328+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIL62sQKpklKMGvmnRUIMTxXLprsh7wAALRKGsbl7iBSK0P6Uhdx81LAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
