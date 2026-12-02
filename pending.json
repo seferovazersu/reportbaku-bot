@@ -21587,13 +21587,14 @@
   "id": "20261202-083921-u",
   "kind": "news",
   "created": "2026-12-02T04:39:21.226898+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Yollarda ehtiyatlı olun. Yağışlı hava şəraitinə görə yollarda ehtiyatlı olun",
   "media": [
    {
     "file_id": "AgACAgIAAxkBAAILZ2sPn5Lsurf7CHt_o9VhhHi3KozzAALqI2sbFJuASPrCg8LpiXOOAQADAgADdwADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20261202-083921-u/1.jpg"
    }
   ],
   "category": "CƏMİYYƏT",
