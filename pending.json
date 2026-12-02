@@ -22697,7 +22697,12 @@
   "created": "2026-12-02T02:52:08.355345+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILVWsPiCLp_9LbkpSZO8Pal1bh2BPGAAKzI2sbFJuASFXA7j-TxzbPAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "TEXNOLOGİYA",
   "headline": "Azərbaycanda Google-un axtarış bazarındakı payı azalıb",
   "summary": "Statcounter-in məlumatına görə, noyabr ayında Google-un Azərbaycandakı bazar payı azalsa da, liderlik qorunub. Digər axtarış sistemləri arasında Yandex, Bing, DuckDuckGo və Yahoo qərarlaşıb.",
@@ -22718,7 +22723,8 @@
   "source_title": "Azərbaycanda \"Google\"un axtarış bazarındakı payı azalıb",
   "link": "https://metbuat.az/news/1567899/azerbaycanda-google-un-axtaris-bazarindaki-payi-azalib.html",
   "sensitive": false,
-  "card_id": 2898
+  "card_id": 2898,
+  "card_sent": true
  },
  {
   "id": "20261202-065208-02",
@@ -22726,7 +22732,12 @@
   "created": "2026-12-02T02:52:08.355345+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILVmsPiGzv9gQNlmdnJF9wcNNqw6OXAAK0I2sbFJuASFA-UdPb1Y6IAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "BMT baş katibi Ukraynanın ərazi bütövlüyünün qorunmasının vacibliyini bildirib",
   "summary": "BMT-nin baş katibi Antoniu Quterriş sülh sazişinin Ukraynanın ərazi bütövlüyünü ehtiva etməli olduğunu bildirib. O, ərazilərin zəbt edilməsinin tanınmasının digər ölkələr üçün təhlükəli presedent yaradacağını vurğulayıb.",
@@ -22748,7 +22759,8 @@
   "source_title": "Генсек ООН: Территориальная целостность Украины должна уважаться",
   "link": "https://haqqin.az/newsarchive/400020",
   "sensitive": true,
-  "card_id": 2899
+  "card_id": 2899,
+  "card_sent": true
  },
  {
   "id": "20261202-065208-03",
@@ -22756,7 +22768,12 @@
   "created": "2026-12-02T02:52:08.355345+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAILV2sPiHuY1K2N_uGqiFziiU_R5C4bAAK1I2sbFJuASCLurKNg01upAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Donald Tramp TRIPP nəqliyyat dəhlizinin adlandırılmasını xoş jest kimi qiymətləndirib",
   "summary": "ABŞ Prezidenti Donald Tramp nəqliyyat dəhlizinə adının verilməsini xoş jest kimi qiymətləndirib. Ağ Evdə keçirilən görüşdə o, bu addımın sürpriz olduğunu və yüksək qiymətləndirdiklərini bildirib.",
@@ -22778,6 +22795,7 @@
   "source_title": "ABŞ Prezidenti nəqliyyat dəhlizinin TRIPP adlandırılmasını özünə qarşı xoş jest kimi qiymətləndirib",
   "link": "https://apa.az/foreign-policy/abs-prezidenti-neqliyyat-dehlizinin-tripp-adlandirilmasini-ozune-qarsi-xos-jest-kimi-qiymetlendirib-1018844",
   "sensitive": false,
-  "card_id": 2900
+  "card_id": 2900,
+  "card_sent": true
  }
 ]
