@@ -21886,7 +21886,12 @@
   "created": "2026-12-02T13:17:59.114025+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIL3msQJHQJh_yw1SNiVzuTULAUGeLMAAKZKGsbl7iBSIFlF_U1CfD8AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Əflatun Məmmədovun cinayət işi məhkəməyə göndərildi",
   "summary": "Ədliyyə Nazirliyinin sabiq idarə rəisi Əflatun Məmmədovun qanunsuz əməlləri ilə bağlı cinayət işinin istintaqı başa çatıb. İttihama görə, o, rüşvət almaqda şübhəli bilinir.",
@@ -21906,7 +21911,8 @@
   "source_title": "Əflatun Məmmədovun qanunsuz əməlləri ilə bağlı cinayət işi məhkəməyə göndərildi",
   "link": "https://news.day.az/azerinews/1878785.html",
   "sensitive": true,
-  "card_id": 3035
+  "card_id": 3035,
+  "card_sent": true
  },
  {
   "id": "20261202-171759-02",
@@ -21914,7 +21920,12 @@
   "created": "2026-12-02T13:17:59.114025+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIL32sQJKbDgJyBfkYPSrkYfeZUGLO0AAKaKGsbl7iBSCd7Xw5OSpInAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Sümqayıtda Yeni Sumqayıt yaşayış kompleksində mənzil satışları başladı",
   "summary": "Yeni Sumqayıt yaşayış kompleksində tam təmirli mənzillərin satışına başlanılıb. Alıcılara 30 faiz ilkin ödəniş və 10 ilədək kredit şərtləri təklif olunur.",
@@ -21934,7 +21945,8 @@
   "source_title": "Хорошая новость для тех, кто ищет однокомнатную квартиру в Сумгайыте",
   "link": "https://haqqin.az/newsarchive/400093",
   "sensitive": false,
-  "card_id": 3036
+  "card_id": 3036,
+  "card_sent": true
  },
  {
   "id": "20261202-171759-03",
