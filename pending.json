@@ -1,64 +1,5 @@
 [
  {
-  "id": "20261125-113811-01",
-  "kind": "news",
-  "created": "2026-11-25T07:38:11.187935+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "DÜNYA",
-  "headline": "ABŞ Rusiyanı müharibəni dayandırmağa təşviq etmək planından imtina edib",
-  "summary": "Vaşinqton administrasiyası Rusiyanı Ukraynada döyüşləri dayandırmağa sövq etmək üçün biznes sazişlərindən istifadə etmək planını gündəmdən çıxarıb. Buna səbəb Moskvanın ABŞ-ın təklif etdiyi layihələrə maraq göstərməməsidir.",
-  "caption_text": "Amerika Birləşmiş Ştatları administrasiyası Rusiyanı Ukraynadakı müharibəni dayandırmağa təşviq etmək məqsədilə biznes sazişlərindən istifadə planını gündəmdən çıxarıb. \"Financial Times\" nəşrinin yaydığı məlumata görө, buna səbəb Moskvanın təklif olunan enerji və aviasiya layihələrinə maraq göstərməməsi olub.\n\nAmerika Birləşmiş Ştatları prezidentinin xüsusi nümayəndələri Stiv Uitkoff və Cared Kuşner Avropa rəsmilərinə bildiriblər ki, Rusiya ilə korporativ əməkdaşlıq artıq Vaşinqtonun əsas təklifləri sırasında yer almır. Kuşner əvvəllər müharibədən sonrakı dövrdə Amerika Birləşmiş Ştatları şirkətlərinin Rusiyanın neft layihələrinə və titan istehsalına sərmayə yatırması ideyasını irəli sürüb, həmçinin \"Şimal axını\" boru kəmərlərinə investorların cəlb edilməsi müzakirə olunub. Lakin Rusiya tərəfi sonradan bu təşəbbüslərə marağını itirib. Qeyd olunur ki, Moskva sülh müqabilində Ukraynanın ərazilərdən imtina etməsini tələb edir, Kiyev isə bu şərtləri qəbuledilməz hesab edir.",
-  "voiceover": "Amerika Birləşmiş Ştatları administrasiyası Rusiyanı Ukraynada müharibəni dayandırmağa təşviq etmək məqsədilə biznes sazişlərindən istifadə planını gündəmdən çıxarıb. \"Financial Times\" nəşrinin məlumatına görə, buna səbəb Moskvanın Amerika Birləşmiş Ştatlarının təklif etdiyi enerji və aviasiya layihələrinə maraq göstərməməsi olub. Amerika Birləşmiş Ştatları prezidentinin xüsusi nümayəndələri Avropa rəsmilərinə Rusiya ilə korporativ əməkdaşlığın artıq əsas təkliflər sırasında olmadığını bildiriblər.",
-  "hashtags": [
-   "#ABŞ",
-   "#Rusiya",
-   "#Ukrayna",
-   "#Müharibə",
-   "#Siyasət"
-  ],
-  "highlight": [
-   "ABŞ",
-   "Rusiya",
-   "plan"
-  ],
-  "source_note": "Mənbə: Publika",
-  "source_title": "ABŞ-dan Rusiya ilə bağlı gözlənilməz qərar: Bu plan baş tutmadı",
-  "link": "https://publika.az/news/dunya/650067.html",
-  "sensitive": false,
-  "card_id": 1099,
-  "raw_text": ""
- },
- {
-  "id": "20261125-113811-02",
-  "kind": "news",
-  "created": "2026-11-25T07:38:11.187935+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "İQTİSADİYYAT",
-  "headline": "Birbank müştərilərə rəqəmsal imzalı çıxarış əldə etmək imkanı yaradıb",
-  "summary": "Birbank istifadəçiləri banka getmədən tətbiq vasitəsilə imzalı və möhürlü çıxarış ala bilərlər. Xidmət tamamilə ödənişsiz şəkildə həyata keçirilir.",
-  "caption_text": "Birbank müştəriləri artıq banka müraciət etmədən, birbaşa mobil tətbiqdə möhürlü və imzalı bank çıxarışlarını PDF formatında əldə edə bilərlər. Bunun üçün tətbiqdəki süni intellekt köməkçisindən istifadə etmək, həmçinin əməliyyatlar tarixçəsindən və ya kart menyusundan daxil olmaq mümkündür. Müştərilər hesablarını, 1, 3, 6, 12 və ya 36 aylıq dövrləri, eləcə də fərdi tarix aralığını seçə bilərlər. Çıxarış yalnız mədaxil, məxaric və ya hər iki əməliyyat növü üzrə təyin edilə bilər.\n\nSənəd istənilən dildə hazırlanır və proses cəmi bir neçə dəqiqə çəkir. Hazırlanan çıxarış və yazışma 7 gün ərzində Birbank çatının arxivində saxlanılır. Tamamilə ödənişsiz təqdim edilən bu rəqəmsal xidmətin tətbiqindən sonra istifadəçilərin sayı 45% artıb. Kapital Bank-ın əmtəə nişanı olan Birbank 3 milyondan çox aktiv istifadəçiyə malikdir.",
-  "voiceover": "Birbank istifadəçiləri artıq banka müraciət etmədən mobil tətbiq üzərindən möhürlü və imzalı çıxarış əldə edə bilərlər. Müştərilər süni intellekt köməkçisi və ya digər menyular vasitəsilə istədikləri dövr və əməliyyat növü üzrə PDF formatında sənədi ödənişsiz olaraq yarada bilirlər. Yeniliyin tətbiqindən sonra rəqəmsal çıxarışdan istifadə edənlərin sayı 45 faiz artıb.",
-  "hashtags": [
-   "#Birbank",
-   "#KapitalBank",
-   "#İqtisadiyyat",
-   "#RəqəmsalXidmət"
-  ],
-  "highlight": [
-   "Birbank"
-  ],
-  "source_note": "Mənbə: Metbuat.az",
-  "source_title": "“Birbank”dan yeni rəqəmsal imkan:",
-  "link": "https://metbuat.az/news/1567505/birbank-dan-yeni-reqemsal-imkan.html",
-  "sensitive": false,
-  "card_id": 1100,
-  "raw_text": ""
- },
- {
   "created": "2026-11-25T07:47:31.662735+00:00",
   "status": "pending",
   "category": "DÜNYA",
@@ -21250,7 +21191,7 @@
   "id": "20261202-113535-01",
   "kind": "news",
   "created": "2026-12-02T07:35:35.201932+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -21273,13 +21214,15 @@
   "source_title": "В Каспийском море затонуло иранское судно: 15 человек пропали без вести",
   "link": "https://minval.az/news/124565295",
   "sensitive": true,
-  "card_id": 2948
+  "card_id": 2948,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261202-113535-02",
   "kind": "news",
   "created": "2026-12-02T07:35:35.201932+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -21301,7 +21244,9 @@
   "source_title": "Qətiyyət və prinsipiallıq öz sözünü dedi, \"907-ci düzəliş\" ləğv olundu",
   "link": "https://sesqazeti.az/news/politics/1377986.html",
   "sensitive": false,
-  "card_id": 2949
+  "card_id": 2949,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261202-113535-03",
@@ -21331,5 +21276,111 @@
   "link": "https://az.trend.az/azerbaijan/society/4252977.html",
   "sensitive": true,
   "card_id": 2950
+ },
+ {
+  "created": "2026-12-02T07:39:54.954784+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb",
+  "summary": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Hadisə nəticəsində 15 nəfər itkin düşüb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565295",
+  "sensitive": true,
+  "caption": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb\n\nXəzər dənizinin İran sahillərində yerləşən Bəndər-Ənzəli limanının lövbər dayanacağında bədbəxt hadisə baş verib. Məlumata görə, ümumi çəkisi 2,8 min ton olan Rusiya buğdası daşıyan \"Morvarid-e Darya\" adlı İran gəmisi suyun altlıq hissəsinə batıb. Hadisə zamanı gəmidə olan 15 nəfər itkin düşüb və onların taleyi hələlik naməlum qalır. Axtarış-xilasetmə tədbirləri barədə digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #XəzərDənizi #İranGəmisi #Xəbərlər",
+  "tg_caption": "🚢 Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Fars agentliyinin yaydığı məlumata görə, 2,8 min ton yük daşıyan \"Morvarid-e Darya\" gəmisi Bəndər-Ənzəli limanının lövbər dayanacağında suyun altına gömülüb.\n\nİnsident nəticəsində 15 nəfər itkin düşmüş hesab olunur. Hazırda itkin düşənlərin axtarışı istiqamətində müvafiq işlər həyata keçirilir. Gəminin batma səbəbləri və ərazi üzrə mövcud vəziyyət barədə əlavə rəsmi açıqlamaların verilməsi gözlənilir.",
+  "id": "20261202-113535-01-p",
+  "kind": "post",
+  "image": "posts/20261202-113535-01-p.jpg"
+ },
+ {
+  "created": "2026-12-02T07:39:54.954784+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb",
+  "summary": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Hadisə nəticəsində 15 nəfər itkin düşüb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565295",
+  "sensitive": true,
+  "caption": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb\n\nXəzər dənizinin İran sahillərində yerləşən Bəndər-Ənzəli limanının lövbər dayanacağında bədbəxt hadisə baş verib. Məlumata görə, ümumi çəkisi 2,8 min ton olan Rusiya buğdası daşıyan \"Morvarid-e Darya\" adlı İran gəmisi suyun altlıq hissəsinə batıb. Hadisə zamanı gəmidə olan 15 nəfər itkin düşüb və onların taleyi hələlik naməlum qalır. Axtarış-xilasetmə tədbirləri barədə digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #XəzərDənizi #İranGəmisi #Xəbərlər",
+  "tg_caption": "🚢 Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Fars agentliyinin yaydığı məlumata görə, 2,8 min ton yük daşıyan \"Morvarid-e Darya\" gəmisi Bəndər-Ənzəli limanının lövbər dayanacağında suyun altına gömülüb.\n\nİnsident nəticəsində 15 nəfər itkin düşmüş hesab olunur. Hazırda itkin düşənlərin axtarışı istiqamətində müvafiq işlər həyata keçirilir. Gəminin batma səbəbləri və ərazi üzrə mövcud vəziyyət barədə əlavə rəsmi açıqlamaların verilməsi gözlənilir.",
+  "id": "20261202-113535-01-r",
+  "kind": "reel",
+  "video": "20261202-113535-01-r.mp4",
+  "voiceover": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Bəndər-Ənzəli limanının akvatoriyasında baş verən hadisə zamanı 15 nəfər itkin düşüb. Gəmi 2,8 min ton yük daşıyırdı.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAILh2sPyl26wu1mMHdYNauRWFseiJvBAALBJmsbl7h5SJqXjX5Vv1vhAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261202-113535-01-r.jpg"
+ },
+ {
+  "created": "2026-12-02T07:39:54.954784+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb",
+  "summary": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Hadisə nəticəsində 15 nəfər itkin düşüb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565295",
+  "sensitive": true,
+  "caption": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb\n\nXəzər dənizinin İran sahillərində yerləşən Bəndər-Ənzəli limanının lövbər dayanacağında bədbəxt hadisə baş verib. Məlumata görə, ümumi çəkisi 2,8 min ton olan Rusiya buğdası daşıyan \"Morvarid-e Darya\" adlı İran gəmisi suyun altlıq hissəsinə batıb. Hadisə zamanı gəmidə olan 15 nəfər itkin düşüb və onların taleyi hələlik naməlum qalır. Axtarış-xilasetmə tədbirləri barədə digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #XəzərDənizi #İranGəmisi #Xəbərlər",
+  "tg_caption": "🚢 Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Fars agentliyinin yaydığı məlumata görə, 2,8 min ton yük daşıyan \"Morvarid-e Darya\" gəmisi Bəndər-Ənzəli limanının lövbər dayanacağında suyun altına gömülüb.\n\nİnsident nəticəsində 15 nəfər itkin düşmüş hesab olunur. Hazırda itkin düşənlərin axtarışı istiqamətində müvafiq işlər həyata keçirilir. Gəminin batma səbəbləri və ərazi üzrə mövcud vəziyyət barədə əlavə rəsmi açıqlamaların verilməsi gözlənilir.",
+  "id": "20261202-113535-01-s",
+  "kind": "story",
+  "image": "posts/20261202-113535-01-s.jpg"
+ },
+ {
+  "created": "2026-12-02T07:40:18.521466+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "\"907-ci düzəliş\" tamamilə ləğv olundu",
+  "summary": "Prezident İlham Əliyevin Vaşinqtona səfəri çərçivəsində Strateji Tərəfdaşlıq Xartiyası imzalanıb. Sənədə əsasən, illərdir Azərbaycana qarşı tətbiq edilən məhdudiyyət aradan qaldırılıb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1377986.html",
+  "sensitive": false,
+  "caption": "\"907-ci düzəliş\" tamamilə ləğv olundu\n\nAzərbaycan ilə ABŞ arasında münasibətlərdə yeni mərhələ başlayıb. Dövlət başçısının Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və mühüm razılaşmalar əldə olunub. Əsas yeniliklərdən biri uzun illərdir Azərbaycana qarşı saxlanılan məhdudiyyətin tamamilə ləğv edilməsidir. Mütəxəssislər bunu ölkənin diplomatik uğuru kimi qiymətləndirirlər. Ekspertlərin fikrincə, bu addım ikitərəfli əlaqələrin bərabərhüquqlu strateji tərəfdaşlıq səviyyəsinə yüksəldiyini göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #Xəbərlər",
+  "tg_caption": "🏛 Azərbaycan ilə ABŞ arasında strateji tərəfdaşlıq əlaqələrində mühüm irəliləyiş əldə olunub.\n\nPrezident İlham Əliyevin Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və ikitərəfli münasibətlərin bütün sahələri əhatə etdiyi təsdiqlənib. Əsas razılaşmalar arasında illərdir qüvvədə olan məhdudiyyətin tamamilə aradan qaldırılması diqqət çəkir.\n\nEkspertlər bu qərarın ölkənin beynəlxalq müstəvidə nüfuzunu artırdığını və bərabərhüquqlu tərəfdaşlıq münasibətlərini gücləndirdiyini bildirirlər. ABŞ Prezidenti Donald Trampın müvafiq qərarı imzalaması isə əlaqələrin yeni müstəviyə keçdiyini göstərir.",
+  "id": "20261202-113535-02-p",
+  "kind": "post",
+  "image": "posts/20261202-113535-02-p.jpg"
+ },
+ {
+  "created": "2026-12-02T07:40:18.521466+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "\"907-ci düzəliş\" tamamilə ləğv olundu",
+  "summary": "Prezident İlham Əliyevin Vaşinqtona səfəri çərçivəsində Strateji Tərəfdaşlıq Xartiyası imzalanıb. Sənədə əsasən, illərdir Azərbaycana qarşı tətbiq edilən məhdudiyyət aradan qaldırılıb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1377986.html",
+  "sensitive": false,
+  "caption": "\"907-ci düzəliş\" tamamilə ləğv olundu\n\nAzərbaycan ilə ABŞ arasında münasibətlərdə yeni mərhələ başlayıb. Dövlət başçısının Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və mühüm razılaşmalar əldə olunub. Əsas yeniliklərdən biri uzun illərdir Azərbaycana qarşı saxlanılan məhdudiyyətin tamamilə ləğv edilməsidir. Mütəxəssislər bunu ölkənin diplomatik uğuru kimi qiymətləndirirlər. Ekspertlərin fikrincə, bu addım ikitərəfli əlaqələrin bərabərhüquqlu strateji tərəfdaşlıq səviyyəsinə yüksəldiyini göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #Xəbərlər",
+  "tg_caption": "🏛 Azərbaycan ilə ABŞ arasında strateji tərəfdaşlıq əlaqələrində mühüm irəliləyiş əldə olunub.\n\nPrezident İlham Əliyevin Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və ikitərəfli münasibətlərin bütün sahələri əhatə etdiyi təsdiqlənib. Əsas razılaşmalar arasında illərdir qüvvədə olan məhdudiyyətin tamamilə aradan qaldırılması diqqət çəkir.\n\nEkspertlər bu qərarın ölkənin beynəlxalq müstəvidə nüfuzunu artırdığını və bərabərhüquqlu tərəfdaşlıq münasibətlərini gücləndirdiyini bildirirlər. ABŞ Prezidenti Donald Trampın müvafiq qərarı imzalaması isə əlaqələrin yeni müstəviyə keçdiyini göstərir.",
+  "id": "20261202-113535-02-r",
+  "kind": "reel",
+  "video": "20261202-113535-02-r.mp4",
+  "voiceover": "Azərbaycan Prezidentinin Vaşinqtona səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb. Sənədə əsasən, illərdir tətbiq edilən məhdudiyyət tamamilə aradan qaldırılıb. Mütəxəssislər bu addımı ölkənin mühüm diplomatik uğuru kimi qiymətləndirirlər.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAILiGsPyp14dR9HUwfSr99LczYnx-E1AALDJmsbl7h5SI8out4JOl_RAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261202-113535-02-r.jpg"
+ },
+ {
+  "created": "2026-12-02T07:40:18.521466+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "\"907-ci düzəliş\" tamamilə ləğv olundu",
+  "summary": "Prezident İlham Əliyevin Vaşinqtona səfəri çərçivəsində Strateji Tərəfdaşlıq Xartiyası imzalanıb. Sənədə əsasən, illərdir Azərbaycana qarşı tətbiq edilən məhdudiyyət aradan qaldırılıb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1377986.html",
+  "sensitive": false,
+  "caption": "\"907-ci düzəliş\" tamamilə ləğv olundu\n\nAzərbaycan ilə ABŞ arasında münasibətlərdə yeni mərhələ başlayıb. Dövlət başçısının Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və mühüm razılaşmalar əldə olunub. Əsas yeniliklərdən biri uzun illərdir Azərbaycana qarşı saxlanılan məhdudiyyətin tamamilə ləğv edilməsidir. Mütəxəssislər bunu ölkənin diplomatik uğuru kimi qiymətləndirirlər. Ekspertlərin fikrincə, bu addım ikitərəfli əlaqələrin bərabərhüquqlu strateji tərəfdaşlıq səviyyəsinə yüksəldiyini göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #Xəbərlər",
+  "tg_caption": "🏛 Azərbaycan ilə ABŞ arasında strateji tərəfdaşlıq əlaqələrində mühüm irəliləyiş əldə olunub.\n\nPrezident İlham Əliyevin Vaşinqtona rəsmi səfəri zamanı Strateji Tərəfdaşlıq Xartiyası imzalanıb və ikitərəfli münasibətlərin bütün sahələri əhatə etdiyi təsdiqlənib. Əsas razılaşmalar arasında illərdir qüvvədə olan məhdudiyyətin tamamilə aradan qaldırılması diqqət çəkir.\n\nEkspertlər bu qərarın ölkənin beynəlxalq müstəvidə nüfuzunu artırdığını və bərabərhüquqlu tərəfdaşlıq münasibətlərini gücləndirdiyini bildirirlər. ABŞ Prezidenti Donald Trampın müvafiq qərarı imzalaması isə əlaqələrin yeni müstəviyə keçdiyini göstərir.",
+  "id": "20261202-113535-02-s",
+  "kind": "story",
+  "image": "posts/20261202-113535-02-s.jpg"
  }
 ]
