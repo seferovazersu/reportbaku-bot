@@ -1,15 +1,22 @@
 name: Kesfet AI test
-on: workflow_dispatch
+
+on:
+  workflow_dispatch:
+
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - run: pip install requests
-      - run: python test_insights.py
+          python-version: "3.11"
+
+      - name: Kəşfet analizi
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python test_insights.py
