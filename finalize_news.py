@@ -118,12 +118,28 @@ def montage(items, out, photo_secs=4, video_secs=8):
 
 
 def fill_from_text(e):
-    """Özünüzün göndərdiyi mətndən başlıq, xülasə, caption, səsləndirmə mətni hazırlayır (Gemini)."""
+    """Özünüzün göndərdiyi mətndən başlıq, xülasə, caption, səsləndirmə mətni hazırlayır.
+    AI cavab verməsə və ya xəbər kimi qəbul etməsə, mətnin özündən istifadə olunur."""
     from process_news import ask_gemini
-    item = {"source": "ReportBaku (öz məlumatımız)", "title": e["raw_text"].split("\n")[0][:120], "link": ""}
-    res = ask_gemini(item, e["raw_text"], [])
+    raw = e["raw_text"]
+    item = {"source": "ReportBaku (öz məlumatımız)", "title": raw.split("\n")[0][:120], "link": ""}
+    try:
+        res = ask_gemini(item, raw, [])
+    except Exception:
+        res = None
     if not res or res.get("skip"):
-        return False
+        first = re.split(r"(?<=[.!?])\s+", raw.strip())[0]
+        words = first.split()
+        e["headline"] = " ".join(words[:14])[:100].rstrip(".,;:")
+        e["summary"] = raw.strip()[:280]
+        e["caption_text"] = raw.strip()[:1500]
+        e["tg_caption"] = raw.strip()[:900]
+        e["voiceover"] = raw.strip()[:500]
+        e["category"] = "CƏMİYYƏT"
+        e["hashtags"] = []
+        e["highlight"] = []
+        e["sensitive"] = False
+        return True
     e["headline"] = str(res.get("headline", "")).strip().rstrip(".") or e["headline"]
     e["summary"] = str(res.get("summary", "")).strip()
     e["caption_text"] = str(res.get("caption", "")).strip()[:1500] or e["summary"]

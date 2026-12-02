@@ -238,7 +238,7 @@ def new_custom_entry(text):
     return {
         "id": (now + timedelta(hours=4)).strftime("%Y%m%d-%H%M%S") + "-u",
         "kind": "news", "created": now.isoformat(), "status": "awaiting_media", "custom": True,
-        "raw_text": text[:3000], "media": [], "category": "CƏMİYYƏT", "headline": text[:90],
+        "raw_text": text[:4000], "media": [], "category": "CƏMİYYƏT", "headline": text[:90],
         "summary": "", "caption_text": "", "voiceover": "", "hashtags": [], "highlight": [],
         "source_note": "", "source_title": text[:120], "link": "", "sensitive": False,
     }
@@ -251,9 +251,14 @@ def handle_message(m, pending, by_id, touched):
     media = message_media(m)
     text = (m.get("caption") or m.get("text") or "").strip()
     if not media:
-        if text and not text.startswith("/"):
-            notify("ℹ️ Xəbər üçün şəkil və ya video göndərin. Öz xəbərinizi yaratmaq üçün şəkil/videonun altına "
-                   "xəbər mətni (ən azı 40 simvol) yazın.")
+        if text and not text.startswith("/") and len(text) >= 40:
+            entry = new_custom_entry(text)
+            pending.append(entry)
+            by_id[entry["id"]] = entry
+            touched.setdefault("entries", {})[entry["id"]] = entry
+            touched["current"] = entry
+        elif text and not text.startswith("/"):
+            notify("ℹ️ Xəbər mətni ən azı 40 simvol olmalıdır. Və ya şəkil/video göndərin.")
         return
     kind, file_id = media
     gid = m.get("media_group_id")
@@ -342,7 +347,7 @@ def handle_news_action(cq, action, e, pending):
             return
         e["original_audio"] = True
         action = "build"
-    if action == "build" and not e["media"]:
+    if action == "build" and not e["media"] and not e.get("custom"):
         answer(cq, "Əvvəl şəkil/video göndərin, ya da ⏭ Mediasız hazırla basın.")
         return
     if action == "skip":
