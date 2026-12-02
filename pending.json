@@ -17085,7 +17085,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 35,
+  "count": 36,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -21294,14 +21294,14 @@
  },
  {
   "created": "2026-12-02T07:39:54.954784+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb",
   "summary": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Hadisə nəticəsində 15 nəfər itkin düşüb.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124565295",
   "sensitive": true,
-  "caption": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb\n\nXəzər dənizinin İran sahillərində yerləşən Bəndər-Ənzəli limanının lövbər dayanacağında bədbəxt hadisə baş verib. Məlumata görə, ümumi çəkisi 2,8 min ton olan Rusiya buğdası daşıyan \"Morvarid-e Darya\" adlı İran gəmisi suyun altlıq hissəsinə batıb. Hadisə zamanı gəmidə olan 15 nəfər itkin düşüb və onların taleyi hələlik naməlum qalır. Axtarış-xilasetmə tədbirləri barədə digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #XəzərDənizi #İranGəmisi #Xəbərlər",
+  "caption": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb\n\nXəzər dənizinin İran sahillərində yerləşən Bəndər-Ənzəli limanının lövbər dayanacağında bədbəxt hadisə baş verib. Məlumata görə, ümumi çəkisi 2,8 min ton olan Rusiya buğdası daşıyan \"Morvarid-e Darya\" adlı İran gəmisi suyun altlıq hissəsinə batıb. Hadisə zamanı gəmidə olan 15 nəfər itkin düşüb və onların taleyi hələlik naməlum qalır. Axtarış-xilasetmə tədbirləri barədə digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/188\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #XəzərDənizi #İranGəmisi #Xəbərlər",
   "tg_caption": "🚢 Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Fars agentliyinin yaydığı məlumata görə, 2,8 min ton yük daşıyan \"Morvarid-e Darya\" gəmisi Bəndər-Ənzəli limanının lövbər dayanacağında suyun altına gömülüb.\n\nİnsident nəticəsində 15 nəfər itkin düşmüş hesab olunur. Hazırda itkin düşənlərin axtarışı istiqamətində müvafiq işlər həyata keçirilir. Gəminin batma səbəbləri və ərazi üzrə mövcud vəziyyət barədə əlavə rəsmi açıqlamaların verilməsi gözlənilir.",
   "id": "20261202-113535-01-r",
   "kind": "reel",
@@ -21313,11 +21313,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261202-113535-01-r.jpg"
+  "cover": "20261202-113535-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/188",
+  "published_at": "2026-12-02T07:42:17.122651+00:00",
+  "instagram_id": "17986925930902810",
+  "permalink": "https://www.instagram.com/reel/DgcCtd9PE3G/"
  },
  {
   "created": "2026-12-02T07:39:54.954784+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xəzər dənizində İran gəmisi batıb, 15 nəfər itkin düşüb",
   "summary": "Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Hadisə nəticəsində 15 nəfər itkin düşüb.",
@@ -21328,7 +21332,10 @@
   "tg_caption": "🚢 Xəzər dənizində Rusiya buğdası daşıyan İran gəmisi batıb. Fars agentliyinin yaydığı məlumata görə, 2,8 min ton yük daşıyan \"Morvarid-e Darya\" gəmisi Bəndər-Ənzəli limanının lövbər dayanacağında suyun altına gömülüb.\n\nİnsident nəticəsində 15 nəfər itkin düşmüş hesab olunur. Hazırda itkin düşənlərin axtarışı istiqamətində müvafiq işlər həyata keçirilir. Gəminin batma səbəbləri və ərazi üzrə mövcud vəziyyət barədə əlavə rəsmi açıqlamaların verilməsi gözlənilir.",
   "id": "20261202-113535-01-s",
   "kind": "story",
-  "image": "posts/20261202-113535-01-s.jpg"
+  "image": "posts/20261202-113535-01-s.jpg",
+  "published_at": "2026-12-02T07:42:34.215063+00:00",
+  "instagram_id": "17901630357405187",
+  "permalink": ""
  },
  {
   "created": "2026-12-02T07:40:18.521466+00:00",
