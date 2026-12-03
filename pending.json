@@ -14762,7 +14762,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 59,
+  "count": 60,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -22112,14 +22112,14 @@
  },
  {
   "created": "2026-12-03T08:05:38.482862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Gəncə-Daşkəsən yolunun bəzi hissələrində donma olub",
   "summary": "Gəncə-Daşkəsən avtomobil yolunun müəyyən hissələrində donma hadisəsi qeydə alınıb. Bu səbəbdən nəqliyyat vasitələrinin hərəkətində qismən çətinliklər yaranıb.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/gence-daskesen-yolunun-bezi-hisselerinde-donma-olub-foto",
   "sensitive": true,
-  "caption": "Gəncə-Daşkəsən yolunun bəzi hissələrində donma olub\n\nGəncə-Daşkəsən avtomobil yolunun bəzi hissələrində donma müşahidə olunub. Yaranan buzlanma səbəbindən yolda nəqliyyat vasitələrinin hərəkətində qismən çətinliklər meydana gəlib. Sürücülərdən ehtiyatlı olmağı və yollardakı mövcud şəraitə uyğun hərəkət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Gəncə #Daşkəsən #yol #donma",
+  "caption": "Gəncə-Daşkəsən yolunun bəzi hissələrində donma olub\n\nGəncə-Daşkəsən avtomobil yolunun bəzi hissələrində donma müşahidə olunub. Yaranan buzlanma səbəbindən yolda nəqliyyat vasitələrinin hərəkətində qismən çətinliklər meydana gəlib. Sürücülərdən ehtiyatlı olmağı və yollardakı mövcud şəraitə uyğun hərəkət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/214\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Gəncə #Daşkəsən #yol #donma",
   "tg_caption": "🚗 Gəncə-Daşkəsən avtomobil yolunun bəzi hissələrində donma olub.\n\nYolun müəyyən hissələrində qeydə alınan buzlanma nəticəsində nəqliyyat vasitələrinin hərəkətində qismən çətinliklər yaranıb. Səlahiyyətli qurumlar tərəfindən tədbirlərin görülməsi istiqamətində işlər aparılır. Sürücülərdən yollarda diqqətli olmaları və sürət həddinə riayət etmələri tövsiyə olunur.",
   "id": "20261203-115701-01-r",
   "kind": "reel",
@@ -22131,11 +22131,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261203-115701-01-r.jpg"
+  "cover": "20261203-115701-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/214",
+  "published_at": "2026-12-03T08:08:07.133840+00:00",
+  "instagram_id": "17921596866537374",
+  "permalink": "https://www.instagram.com/reel/DgeqduNi9CI/"
  },
  {
   "created": "2026-12-03T08:05:38.482862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Gəncə-Daşkəsən yolunun bəzi hissələrində donma olub",
   "summary": "Gəncə-Daşkəsən avtomobil yolunun müəyyən hissələrində donma hadisəsi qeydə alınıb. Bu səbəbdən nəqliyyat vasitələrinin hərəkətində qismən çətinliklər yaranıb.",
@@ -22146,7 +22150,10 @@
   "tg_caption": "🚗 Gəncə-Daşkəsən avtomobil yolunun bəzi hissələrində donma olub.\n\nYolun müəyyən hissələrində qeydə alınan buzlanma nəticəsində nəqliyyat vasitələrinin hərəkətində qismən çətinliklər yaranıb. Səlahiyyətli qurumlar tərəfindən tədbirlərin görülməsi istiqamətində işlər aparılır. Sürücülərdən yollarda diqqətli olmaları və sürət həddinə riayət etmələri tövsiyə olunur.",
   "id": "20261203-115701-01-s",
   "kind": "story",
-  "image": "posts/20261203-115701-01-s.jpg"
+  "image": "posts/20261203-115701-01-s.jpg",
+  "published_at": "2026-12-03T08:08:23.172784+00:00",
+  "instagram_id": "17896063647685499",
+  "permalink": ""
  },
  {
   "created": "2026-12-03T08:06:01.109964+00:00",
