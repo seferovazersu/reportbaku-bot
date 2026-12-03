@@ -22116,11 +22116,12 @@
    }
   ],
   "cover": "20261203-135144-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIMuGsRO5xtUMh-NMUmcUsVf_1lrliDAAIcswACl7iJSP5kDlKLD6O3PQQ"
+  "rebuild_target": "both",
+  "original_audio": true
  },
  {
   "created": "2026-12-03T09:53:28.267265+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb",
   "summary": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
@@ -22131,6 +22132,9 @@
   "tg_caption": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
   "id": "20261203-135144-u-s",
   "kind": "story",
-  "image": "posts/20261203-135144-u-s.jpg"
+  "image": "posts/20261203-135144-u-s.jpg",
+  "published_at": "2026-12-03T09:55:20.097964+00:00",
+  "instagram_id": "18042194552896744",
+  "permalink": ""
  }
 ]
