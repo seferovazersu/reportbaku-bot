@@ -14272,7 +14272,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 65,
+  "count": 66,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -22096,14 +22096,14 @@
  },
  {
   "created": "2026-12-03T09:53:28.267265+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb",
   "summary": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb\n\n🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb\n\n🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/220\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
   "id": "20261203-135144-u-r",
   "kind": "reel",
@@ -22117,7 +22117,11 @@
   ],
   "cover": "20261203-135144-u-r.jpg",
   "rebuild_target": "both",
-  "original_audio": true
+  "original_audio": true,
+  "tg_link": "https://t.me/reportbaku_news/220",
+  "published_at": "2026-12-03T10:00:35.094700+00:00",
+  "instagram_id": "17986025907135280",
+  "permalink": "https://www.instagram.com/reel/Dge3U0kRG6S/"
  },
  {
   "created": "2026-12-03T09:53:28.267265+00:00",
