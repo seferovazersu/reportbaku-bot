@@ -15275,7 +15275,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 55,
+  "count": 56,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -21855,14 +21855,14 @@
  },
  {
   "created": "2026-12-03T03:04:10.711747+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Dünyanın ən uzunömürlü yolsuzluq avtomobili açıqlandı",
   "summary": "ABŞ-nin analitik agentliyinin apardığı araşdırmaya görə, ən uzunömürlü yolsuzluq avtomobili \"Toyota Sequoia\" seçilib. Modelin 402 min kilometrdən çox məsafə qət etmək potensialı 42,3 faiz qiymətləndirilib.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1878835.html",
   "sensitive": false,
-  "caption": "Dünyanın ən uzunömürlü yolsuzluq avtomobili açıqlandı\n\nABŞ-nin \"iSeeCars\" analitik agentliyi avtomobillərin uzunömürlülüyü ilə bağlı yeni araşdırma dərc edib. Nəticələrə əsasən, 402 min kilometrdən çox məsafə qət etmək potensialına görə siyahıya \"Toyota Sequoia\" modeli başçılıq edir. Bu avtomobillərin göstərilən məsafəni aşmaq ehtimalı 42,3 faiz təşkil edir və bu rəqəm yolsuzluq avtomobilləri üzrə orta göstəricidən təxminən doqquz dəfə yüksəkdir. Reytinqin ikinci pilləsində 33,1 faizlə \"Toyota 4Runner\" qərarlaşıb. İlk üçlüyü isə 23,3 faizlik göstərici ilə \"Lexus GX\" modeli tamamlayıb. Müqayisə üçün qeyd edilib ki, \"Chevrolet Tahoe\" avtomobilinin həmin məsafəni qət etmək ehtimalı cəmi 7,1 faizdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #ToyotaSequoia #avtomobil #yolsuzluqavtomobili #iSeeCars",
+  "caption": "Dünyanın ən uzunömürlü yolsuzluq avtomobili açıqlandı\n\nABŞ-nin \"iSeeCars\" analitik agentliyi avtomobillərin uzunömürlülüyü ilə bağlı yeni araşdırma dərc edib. Nəticələrə əsasən, 402 min kilometrdən çox məsafə qət etmək potensialına görə siyahıya \"Toyota Sequoia\" modeli başçılıq edir. Bu avtomobillərin göstərilən məsafəni aşmaq ehtimalı 42,3 faiz təşkil edir və bu rəqəm yolsuzluq avtomobilləri üzrə orta göstəricidən təxminən doqquz dəfə yüksəkdir. Reytinqin ikinci pilləsində 33,1 faizlə \"Toyota 4Runner\" qərarlaşıb. İlk üçlüyü isə 23,3 faizlik göstərici ilə \"Lexus GX\" modeli tamamlayıb. Müqayisə üçün qeyd edilib ki, \"Chevrolet Tahoe\" avtomobilinin həmin məsafəni qət etmək ehtimalı cəmi 7,1 faizdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/210\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #ToyotaSequoia #avtomobil #yolsuzluqavtomobili #iSeeCars",
   "tg_caption": "🚗 ABŞ-nin \"iSeeCars\" analitik agentliyi avtomobillərin uzunömürlülüyü ilə bağlı yeni reytinq açıqlayıb. Araşdırmada nəqliyyat vasitələrinin 402 min kilometrdən çox məsafə qət etmək ehtimalı qiymətləndirilib.\n\nNəticələrə görə, siyahıya \"Toyota Sequoia\" markalı yolsuzluq avtomobili başçılıq edir. Bu modellərin 42,3 faizinin qeyd olunan məsafəni aşmaq potensialı var. Bildirilib ki, bu göstərici krossover və yolsuzluq avtomobilləri üzrə orta səviyyədən təxminən doqquz dəfə çoxdur.\n\nReytinqdə ikinci yeri 33,1 faizlə \"Toyota 4Runner\" tutub. İlk üçlüyü isə 23,3 faiz göstərici ilə \"Lexus GX\" tamamlayıb. Müqayisə üçün qeyd olunub ki, \"Chevrolet Tahoe\" modelinin 402 min kilometrdən çox yol qət etmək ehtimalı cəmi 7,1 faiz təşkil edir.",
   "id": "20261203-064702-02-r",
   "kind": "reel",
@@ -21875,7 +21875,11 @@
    }
   ],
   "cover": "20261203-064702-02-r.jpg",
-  "voice_idx": 2
+  "voice_idx": 2,
+  "tg_link": "https://t.me/reportbaku_news/210",
+  "published_at": "2026-12-03T03:21:36.267995+00:00",
+  "instagram_id": "18115719359180803",
+  "permalink": "https://www.instagram.com/reel/DgeJrLpBLhR/"
  },
  {
   "created": "2026-12-03T03:04:10.711747+00:00",
