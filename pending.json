@@ -22140,5 +22140,31 @@
   "published_at": "2026-12-03T09:55:20.097964+00:00",
   "instagram_id": "18042194552896744",
   "permalink": ""
+ },
+ {
+  "id": "20261203-140100-u",
+  "kind": "news",
+  "created": "2026-12-03T10:01:00.656031+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Zərdabda 52 min manatlıq qızıl-zinət əşyaları oğurlayan iki nəfər saxlanılıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIMv2sRPbhyA9SPDK1bBGDVeMHr59HNAAIrswACl7iJSKN7s65w12lTPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Zərdabda 52 min manatlıq qızıl-zinət əşyaları oğurlayan iki nəfər saxlanılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Zərdabda 52 min manatlıq qızıl-zinət əşyaları oğurlayan iki nəfər saxlanılıb",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
