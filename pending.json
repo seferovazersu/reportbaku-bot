@@ -21785,7 +21785,12 @@
   "created": "2026-12-03T14:09:31.602065+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAINAmsRnMi8_N-xtjz6Y4livfiumTNWAAJaKmsbl7iJSL5b0o8YowrOAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 4-də gözlənilən hava proqnozu açıqlanıb",
   "summary": "Sabah Bakıda və Abşeron yarımadasında fasilələrlə yağış yağacağı, axşam isə bəzi yerlərdə intensivləşəcəyi gözlənilir. Bölgələrin dağlıq və dağətəyi rayonlarında arabir qar yağacağı, axşam yağıntıların tədricən kəsiləcəyi proqnozlaşdırılır.",
@@ -21806,7 +21811,8 @@
   "source_title": "Sabahın hava proqnozu açıqlanıb",
   "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-40",
   "sensitive": false,
-  "card_id": 3327
+  "card_id": 3327,
+  "card_sent": true
  },
  {
   "id": "20261203-180931-02",
@@ -21814,7 +21820,12 @@
   "created": "2026-12-03T14:09:31.602065+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAINA2sRnOSiovmcIVyiGEcdKzuLzbR3AAJdKmsbl7iJSNUAAQj237vppQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "TEXNOLOGİYA",
   "headline": "Texnopark rezidentləri ilə yeni qanunvericilikdəki güzəştlər və imkanlar müzakirə edilib",
   "summary": "İnnovasiya və Rəqəmsal İnkişaf Agentliyinin təşkil etdiyi tədbirdə 150 texnopark rezidenti iştirak edib. Görüşdə 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri və güzəştlər müzakirə olunub.",
@@ -21835,7 +21846,8 @@
   "source_title": "Texnopark rezidentləri ilə növbəti görüşdə yeni qanunvericiliyin yaratdığı imkanlar və İKT sektorunun inkişaf perspektivləri müzakirə edilib",
   "link": "https://oxu.az/digar/texnopark-rezidentleri-ile-novbeti-gorusde-yeni-qanunvericiliyin-yaratdigi-imkanlar-ve-ikt-sektorunun-inkisaf-perspektivleri-muzakire-edilib",
   "sensitive": false,
-  "card_id": 3328
+  "card_id": 3328,
+  "card_sent": true
  },
  {
   "id": "20261203-180931-03",
