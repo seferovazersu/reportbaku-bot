@@ -1,42 +1,42 @@
 [
   {
-    "source": "Xəzər Xəbər",
-    "title": "Sabahın hava proqnozu açıqlanıb",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-40",
-    "published": "2026-12-03T08:57:00+00:00"
-  },
-  {
-    "source": "Oxu.az",
-    "title": "Texnopark rezidentləri ilə növbəti görüşdə yeni qanunvericiliyin yaratdığı imkanlar və İKT sektorunun inkişaf perspektivləri müzakirə edilib",
-    "snippet": "İnnovasiya və Rəqəmsal İnkişaf Agentliyinin (İRİA) təşəbbüsü ilə keçirlən \"Texnopark Meet-Up\" tədbirində 150 texnopark rezidenti, texnologiya şirkətlərinin nümayəndələri, startaplar, sahibkarlar və ümumilikdə innovasiya ekosisteminin 300-ə yaxın nümayəndəsi iştirak edib. Görüş çərçivəsində 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri, texnopark rezidentləri üçün yeni güzəştlər və texnoloji sahibkarlığın inkişafı istiqamətində yaradılan imkanlar müzakirə olunub.",
-    "needs_fulltext": false,
-    "link": "https://oxu.az/digar/texnopark-rezidentleri-ile-novbeti-gorusde-yeni-qanunvericiliyin-yaratdigi-imkanlar-ve-ikt-sektorunun-inkisaf-perspektivleri-muzakire-edilib",
-    "published": "2026-12-03T13:58:00+00:00"
-  },
-  {
     "source": "Publika",
-    "title": "Bu ölkədən Moskvaya mesaj: Rusiya ilə sərhəd bağlana bilər",
+    "title": "Vəhşi heyvanlar üçün dünyanın ən böyük körpüsü istifadəyə verildi",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://publika.az/news/dunya/651390.html",
-    "published": "2026-12-03T13:36:00+00:00"
-  },
-  {
-    "source": "Haqqin.az",
-    "title": "Китай показал новый беспилотный вертолет",
-    "snippet": "Китай представил беспилотный вертолет, способный развивать скорость свыше 400 км/ч. Это примерно вдвое превышает крейсерскую скорость обычных вертолетов. Об этом сообщает Hi-Tech Mail....",
-    "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/400222",
-    "published": "2026-12-03T14:03:00+00:00"
+    "link": "https://publika.az/news/abs/651438.html",
+    "published": "2026-12-03T16:24:00+00:00"
   },
   {
     "source": "Sia.az",
-    "title": "TRIPP marşrutu regionun nəqliyyat və iqtisadi xəritəsini dəyişəcək",
+    "title": "Həddindən artıq yoluxucudur və sürətlə yayılır",
+    "snippet": "Yeni növ koronavirus üçün təhlükəli olan nədir - bu, artıq Rusiyadadır",
+    "needs_fulltext": true,
+    "link": "https://sesqazeti.az/news/society/1378452.html",
+    "published": "2026-12-03T16:32:00+00:00"
+  },
+  {
+    "source": "Xəzər Xəbər",
+    "title": "Təcili tibbi yardım xidmətinin ödənişli olub-olmayacağına aydınlıq gəldi",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://sesqazeti.az/news/politics/1378398.html",
-    "published": "2026-12-03T13:04:00+00:00"
+    "link": "https://xezerxeber.az/az/cemiyyet/tecili-tibbi-yardim-xidmetinin-odenisli-olub-olmayacagina-aydinliq-geldi",
+    "published": "2026-12-03T14:54:00+00:00"
+  },
+  {
+    "source": "Minval.az",
+    "title": "Лавров нашел повод отвергнуть переговоры с европейскими лидерами",
+    "snippet": "Глава МИД России Сергей Лавров считает подлинной запись телефонного разговора премьер-министра Великобритании Энди Бернема и президента Франции Эммануэля Макрона, несмотря на попытки Лондона и Парижа...",
+    "needs_fulltext": false,
+    "link": "https://minval.az/news/124565613",
+    "published": "2026-12-03T19:17:18+00:00"
+  },
+  {
+    "source": "Day.az",
+    "title": "Dəm qazından xilas olmağın yolu - Maksimum 3-4 dəqiqəniz var...",
+    "snippet": "Qış gəldi, dəm qazı faciəsi təəssüf ki, artır. Məlumatlı olsaq, dəm qazı ilə zəhərlənmənin baş verdiyi ilk dəqiqələrdə həm özümüzü qoruya bilərik, həm də yanımızda boğulan insanı xilas edərik. Day.Az Xəzər TV-yə istinadən bildirir ki, əsas bilməli olduğumuz isə maximum 3-4 dəqiqə vaxtımızın olduğudur.",
+    "needs_fulltext": false,
+    "link": "https://news.day.az/azerinews/1879135.html",
+    "published": "2026-12-03T17:50:00+00:00"
   }
 ]
