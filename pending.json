@@ -22129,5 +22129,31 @@
   "published_at": "2026-12-03T09:16:58.734622+00:00",
   "instagram_id": "18348358810256271",
   "permalink": ""
+ },
+ {
+  "id": "20261203-135144-u",
+  "kind": "news",
+  "created": "2026-12-03T09:51:44.826905+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIMuGsRO5xtUMh-NMUmcUsVf_1lrliDAAIcswACl7iJSP5kDlKLD6O3PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Siyəzəndə silsilə oğurluq edən 4 nəfər saxlanılıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
