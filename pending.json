@@ -1,288 +1,5 @@
 [
  {
-  "id": "20261126-084822-01",
-  "kind": "news",
-  "created": "2026-11-26T04:48:22.910038+00:00",
-  "status": "awaiting_media",
-  "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIFBWsHvOlXVf6uCQXtW3P4i1zLOZ83AAKEHmsbDcBBSAgMYxRW4hI5AQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
-  "category": "İDMAN",
-  "headline": "Sabah Çempionlar Liqasında bir sıra klubları qabaqlayır",
-  "summary": "Çempionlar Liqasının 5-ci turundan sonra Azərbaycan təmsilçisi Sabah turnir cədvəlində 33-cü pillədə qərarlaşıb. Klub Lens, Slaviya və Slovanı geridə qoyub.",
-  "caption_text": "UEFA Çempionlar Liqasının əsas mərhələsinin 5-ci turunun nəticələrinə əsasən, Azərbaycanın Sabah komandası turnir cədvəlində mövqeyini müəyyənləşdirib. Kollektiv yarış cədvəlində 33-cü sırada yer alaraq Fransa təmsilçisi Lens, Çexiyanın Slaviya və Slovakiya nümayəndəsi Slovan klublarını qabaqlayıb. \n\nTurnirin vahid lideri qrupdakı bütün beş matçında qalib gələn İspaniyanın Real Madrid komandasıdır. Digər İspaniya təmsilçisi Barselona isə aktivindəki 12 xalla dördüncü pilləyə yüksəlib.",
-  "voiceover": "Çempionlar Liqasının 5-ci turundan sonra Sabah klubu turnir cədvəlində 33-cü pillədə qərarlaşıb. Komanda bu nəticə ilə Fransanın Lens, Çexiyanın Slaviya və Slovakiyanın Slovan klublarını qabaqlayıb. Yarışda bütün oyunlarını qazanan Madridin Real klubu liderdir, 12 xalı olan Barselona isə dördüncü yerə yüksəlib.",
-  "hashtags": [
-   "#SabahFK",
-   "#ChampionsLeague",
-   "#ÇempionlarLiqası",
-   "#Futbol"
-  ],
-  "highlight": [
-   "Sabah",
-   "Çempionlar Liqası"
-  ],
-  "source_note": "Mənbə: Haqqin.az",
-  "source_title": "«Сабах» опережает в Лиге чемпионов «Ланс», «Славию» и «Слован»",
-  "link": "https://haqqin.az/newsarchive/399447",
-  "sensitive": false,
-  "card_id": 1282
- },
- {
-  "id": "20261126-084822-02",
-  "kind": "news",
-  "created": "2026-11-26T04:48:22.910038+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "HADİSƏ",
-  "headline": "Qazaxda fərdi yaşayış evində partlayış olub",
-  "summary": "Qazax rayonunun Yuxarı Salahlı kəndində baş verən partlayış nəticəsində ana və oğlu xəsarət alıb. Fövqəladə Hallar Nazirliyinin qüvvələri ərazidə təhlükəsizlik tədbirləri görüb.",
-  "caption_text": "Qazax rayonunun Yuxarı Salahlı kəndində fərdi yaşayış evinin həyətyanı sahəsində yerləşən köməkçi tikilidə partlayış baş verib. İlkin məlumata görə, hadisə qaz sızması səbəbindən qeydə alınıb.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə məlumat daxil olduqdan sonra qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Araşdırma zamanı ümumi sahəsi 20 kvadratmetr olan tikilidə yanğınla nəticələnməyən partlayışın baş verdiyi müəyyən edilib.\n\nHadisə nəticəsində 1939-cu il təvəllüdlü D.Kəlayeva və oğlu, 1961-ci il təvəllüdlü M.Kəlayev yanıq xəsarətləri alaraq xəstəxanaya yerləşdiriliblər. Hər iki şəxsə tibbi yardım göstərilib, M.Kəlayevin vəziyyətinin orta ağır olduğu bildirilir. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.",
-  "voiceover": "Qazax rayonunun Yuxarı Salahlı kəndində fərdi yaşayış evində partlayış baş verib. Fövqəladə Hallar Nazirliyindən verilən məlumata görə, hadisə nəticəsində 2 nəfər xəsarət alıb. İlkin ehtimala görə, hadisə qaz sızması səbəbindən yaranıb. 1939-cu il təvəllüdlü D.Kəlayeva və onun oğlu, 1961-ci il təvəllüdlü M.Kəlayev xəstəxanaya yerləşdiriliblər. Fövqəladə Hallar Nazirliyinin qüvvələri tərəfindən hadisə yerində təhlükəsizlik tədbirləri görülüb, araşdırma aparılır.",
-  "hashtags": [
-   "#Qazax",
-   "#YuxarıSalahlı",
-   "#FHN",
-   "#Partlayış",
-   "#Xəbərlər"
-  ],
-  "highlight": [
-   "Qazaxda",
-   "partlayış"
-  ],
-  "source_note": "Mənbə: Oxu.az",
-  "source_title": "Qazaxda ana və oğlunun xəsarət aldığı partlayış yerindən görüntülər - Foto/Video",
-  "link": "https://oxu.az/hadise/qazaxda-evde-partlayis-olub-ana-ve-oglu-xesaret-aldilar",
-  "sensitive": true,
-  "card_id": 1283,
-  "raw_text": ""
- },
- {
-  "id": "20261126-084822-03",
-  "kind": "news",
-  "created": "2026-11-26T04:48:22.910038+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "CƏMİYYƏT",
-  "headline": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib",
-  "summary": "Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, paytaxtın əsas yollarında avtomobil sıxlığı müşahidə olunur. Sürücülərin hərəkətində yaranan çətinliklər bir sıra şose və prospektləri əhatə edir.",
-  "caption_text": "Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, paytaxtın bir sıra küçə və prospektlərində avtomobil sıxlığı qeydə alınıb. Hərəkət istiqamətləri üzrə yaranan tıxaclar Bakı-Sumqayıt və Sabunçu-Zabrat şoselərini, eləcə də Tbilisi, Ziya Bünyadov, 8 Noyabr, Babək və Heydər Əliyev prospektlərini əhatə edir.\n\nBundan əlavə, Binəqədi şosesi, Alı Mustafayev, Əbdülvahab Salamzadə, Mikayıl Əliyev, 28 May küçələri və 1-ci Göl kənarı yolunda da nəqliyyat vasitələrinin hərəkətində çətinliklər müşahidə olunur.",
-  "voiceover": "Paytaxtın bir sıra küçə və prospektlərində avtomobil sıxlığı müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar Bakı-Sumqayıt və Sabunçu-Zabrat şoselərində, həmçinin Tbilisi, Ziya Bünyadov, 8 Noyabr, Babək və Heydər Əliyev prospektlərində qeydə alınıb. Həmçinin Binəqədi şosesi, Alı Mustafayev, Əbdülvahab Salamzadə, Mikayıl Əliyev, 28 May küçələri və 1-ci Göl kənarı yolunda da nəqliyyat vasitələrinin hərəkətində çətinliklər yaranıb.",
-  "hashtags": [
-   "#Bakı",
-   "#NİİM",
-   "#tıxac",
-   "#nəqliyyat"
-  ],
-  "highlight": [
-   "Paytaxtın"
-  ],
-  "source_note": "Mənbə: Trend.az",
-  "source_title": "DİQQƏT: Bu yollarda tıxac var - SİYAHI",
-  "link": "https://az.trend.az/azerbaijan/society/4243542.html",
-  "sensitive": false,
-  "card_id": 1284,
-  "raw_text": ""
- },
- {
-  "created": "2026-11-26T05:04:03.209490+00:00",
-  "status": "pending",
-  "category": "HADİSƏ",
-  "headline": "Qazaxda fərdi yaşayış evində partlayış olub",
-  "summary": "Qazax rayonunun Yuxarı Salahlı kəndində baş verən partlayış nəticəsində ana və oğlu xəsarət alıb. Fövqəladə Hallar Nazirliyinin qüvvələri ərazidə təhlükəsizlik tədbirləri görüb.",
-  "source_note": "Mənbə: Oxu.az",
-  "link": "https://oxu.az/hadise/qazaxda-evde-partlayis-olub-ana-ve-oglu-xesaret-aldilar",
-  "sensitive": true,
-  "caption": "Qazaxda fərdi yaşayış evində partlayış olub\n\nQazax rayonunun Yuxarı Salahlı kəndində fərdi yaşayış evinin həyətyanı sahəsində yerləşən köməkçi tikilidə partlayış baş verib. İlkin məlumata görə, hadisə qaz sızması səbəbindən qeydə alınıb.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə məlumat daxil olduqdan sonra qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Araşdırma zamanı ümumi sahəsi 20 kvadratmetr olan tikilidə yanğınla nəticələnməyən partlayışın baş verdiyi müəyyən edilib.\n\nHadisə nəticəsində 1939-cu il təvəllüdlü D.Kəlayeva və oğlu, 1961-ci il təvəllüdlü M.Kəlayev yanıq xəsarətləri alaraq xəstəxanaya yerləşdiriliblər. Hər iki şəxsə tibbi yardım göstərilib, M.Kəlayevin vəziyyətinin orta ağır olduğu bildirilir. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.\n\nMənbə: Oxu.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qazax #YuxarıSalahlı #FHN #Partlayış",
-  "id": "20261126-084822-02-k",
-  "kind": "carousel",
-  "items": [
-   {
-    "type": "image",
-    "path": "posts/20261126-084822-02-p.jpg"
-   },
-   {
-    "type": "video",
-    "file": "20261126-084822-02-k1.mp4"
-   }
-  ]
- },
- {
-  "created": "2026-11-26T05:04:03.209490+00:00",
-  "status": "published",
-  "category": "HADİSƏ",
-  "headline": "Qazaxda fərdi yaşayış evində partlayış olub",
-  "summary": "Qazax rayonunun Yuxarı Salahlı kəndində baş verən partlayış nəticəsində ana və oğlu xəsarət alıb. Fövqəladə Hallar Nazirliyinin qüvvələri ərazidə təhlükəsizlik tədbirləri görüb.",
-  "source_note": "Mənbə: Oxu.az",
-  "link": "https://oxu.az/hadise/qazaxda-evde-partlayis-olub-ana-ve-oglu-xesaret-aldilar",
-  "sensitive": true,
-  "caption": "Qazaxda fərdi yaşayış evində partlayış olub\n\nQazax rayonunun Yuxarı Salahlı kəndində fərdi yaşayış evinin həyətyanı sahəsində yerləşən köməkçi tikilidə partlayış baş verib. İlkin məlumata görə, hadisə qaz sızması səbəbindən qeydə alınıb.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə məlumat daxil olduqdan sonra qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Araşdırma zamanı ümumi sahəsi 20 kvadratmetr olan tikilidə yanğınla nəticələnməyən partlayışın baş verdiyi müəyyən edilib.\n\nHadisə nəticəsində 1939-cu il təvəllüdlü D.Kəlayeva və oğlu, 1961-ci il təvəllüdlü M.Kəlayev yanıq xəsarətləri alaraq xəstəxanaya yerləşdiriliblər. Hər iki şəxsə tibbi yardım göstərilib, M.Kəlayevin vəziyyətinin orta ağır olduğu bildirilir. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.\n\nMənbə: Oxu.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qazax #YuxarıSalahlı #FHN #Partlayış",
-  "id": "20261126-084822-02-r",
-  "kind": "reel",
-  "video": "20261126-084822-02-r.mp4",
-  "cover": "20261126-084822-02-r.jpg",
-  "instagram_id": "18118240283596669",
-  "permalink": "https://www.instagram.com/reel/DgMUUNUNNGn/"
- },
- {
-  "created": "2026-11-26T05:04:03.209490+00:00",
-  "status": "published",
-  "category": "HADİSƏ",
-  "headline": "Qazaxda fərdi yaşayış evində partlayış olub",
-  "summary": "Qazax rayonunun Yuxarı Salahlı kəndində baş verən partlayış nəticəsində ana və oğlu xəsarət alıb. Fövqəladə Hallar Nazirliyinin qüvvələri ərazidə təhlükəsizlik tədbirləri görüb.",
-  "source_note": "Mənbə: Oxu.az",
-  "link": "https://oxu.az/hadise/qazaxda-evde-partlayis-olub-ana-ve-oglu-xesaret-aldilar",
-  "sensitive": true,
-  "caption": "Qazaxda fərdi yaşayış evində partlayış olub\n\nQazax rayonunun Yuxarı Salahlı kəndində fərdi yaşayış evinin həyətyanı sahəsində yerləşən köməkçi tikilidə partlayış baş verib. İlkin məlumata görə, hadisə qaz sızması səbəbindən qeydə alınıb.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə məlumat daxil olduqdan sonra qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Araşdırma zamanı ümumi sahəsi 20 kvadratmetr olan tikilidə yanğınla nəticələnməyən partlayışın baş verdiyi müəyyən edilib.\n\nHadisə nəticəsində 1939-cu il təvəllüdlü D.Kəlayeva və oğlu, 1961-ci il təvəllüdlü M.Kəlayev yanıq xəsarətləri alaraq xəstəxanaya yerləşdiriliblər. Hər iki şəxsə tibbi yardım göstərilib, M.Kəlayevin vəziyyətinin orta ağır olduğu bildirilir. Hadisə ilə bağlı aidiyyəti qurumlar tərəfindən araşdırma aparılır.\n\nMənbə: Oxu.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qazax #YuxarıSalahlı #FHN #Partlayış",
-  "id": "20261126-084822-02-s",
-  "kind": "story",
-  "image": "posts/20261126-084822-02-s.jpg",
-  "instagram_id": "18086015180559389",
-  "permalink": ""
- },
- {
-  "created": "2026-11-26T05:05:02.386126+00:00",
-  "status": "pending",
-  "category": "CƏMİYYƏT",
-  "headline": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib",
-  "summary": "Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, paytaxtın əsas yollarında avtomobil sıxlığı müşahidə olunur. Sürücülərin hərəkətində yaranan çətinliklər bir sıra şose və prospektləri əhatə edir.",
-  "source_note": "Mənbə: Trend.az",
-  "link": "https://az.trend.az/azerbaijan/society/4243542.html",
-  "sensitive": false,
-  "caption": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, paytaxtın bir sıra küçə və prospektlərində avtomobil sıxlığı qeydə alınıb. Hərəkət istiqamətləri üzrə yaranan tıxaclar Bakı-Sumqayıt və Sabunçu-Zabrat şoselərini, eləcə də Tbilisi, Ziya Bünyadov, 8 Noyabr, Babək və Heydər Əliyev prospektlərini əhatə edir.\n\nBundan əlavə, Binəqədi şosesi, Alı Mustafayev, Əbdülvahab Salamzadə, Mikayıl Əliyev, 28 May küçələri və 1-ci Göl kənarı yolunda da nəqliyyat vasitələrinin hərəkətində çətinliklər müşahidə olunur.\n\nMənbə: Trend.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #NİİM #tıxac #nəqliyyat",
-  "id": "20261126-084822-03-p",
-  "kind": "post",
-  "image": "posts/20261126-084822-03-p.jpg"
- },
- {
-  "created": "2026-11-26T05:05:02.386126+00:00",
-  "status": "published",
-  "category": "CƏMİYYƏT",
-  "headline": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib",
-  "summary": "Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, paytaxtın əsas yollarında avtomobil sıxlığı müşahidə olunur. Sürücülərin hərəkətində yaranan çətinliklər bir sıra şose və prospektləri əhatə edir.",
-  "source_note": "Mənbə: Trend.az",
-  "link": "https://az.trend.az/azerbaijan/society/4243542.html",
-  "sensitive": false,
-  "caption": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, paytaxtın bir sıra küçə və prospektlərində avtomobil sıxlığı qeydə alınıb. Hərəkət istiqamətləri üzrə yaranan tıxaclar Bakı-Sumqayıt və Sabunçu-Zabrat şoselərini, eləcə də Tbilisi, Ziya Bünyadov, 8 Noyabr, Babək və Heydər Əliyev prospektlərini əhatə edir.\n\nBundan əlavə, Binəqədi şosesi, Alı Mustafayev, Əbdülvahab Salamzadə, Mikayıl Əliyev, 28 May küçələri və 1-ci Göl kənarı yolunda da nəqliyyat vasitələrinin hərəkətində çətinliklər müşahidə olunur.\n\nMənbə: Trend.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #NİİM #tıxac #nəqliyyat",
-  "id": "20261126-084822-03-r",
-  "kind": "reel",
-  "video": "20261126-084822-03-r.mp4",
-  "cover": "20261126-084822-03-r.jpg",
-  "instagram_id": "18116736788130933",
-  "permalink": "https://www.instagram.com/reel/DgMUaFgAScC/"
- },
- {
-  "created": "2026-11-26T05:05:02.386126+00:00",
-  "status": "published",
-  "category": "CƏMİYYƏT",
-  "headline": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib",
-  "summary": "Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, paytaxtın əsas yollarında avtomobil sıxlığı müşahidə olunur. Sürücülərin hərəkətində yaranan çətinliklər bir sıra şose və prospektləri əhatə edir.",
-  "source_note": "Mənbə: Trend.az",
-  "link": "https://az.trend.az/azerbaijan/society/4243542.html",
-  "sensitive": false,
-  "caption": "Paytaxtın bir sıra küçə və prospektlərində hərəkət çətinləşib\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, paytaxtın bir sıra küçə və prospektlərində avtomobil sıxlığı qeydə alınıb. Hərəkət istiqamətləri üzrə yaranan tıxaclar Bakı-Sumqayıt və Sabunçu-Zabrat şoselərini, eləcə də Tbilisi, Ziya Bünyadov, 8 Noyabr, Babək və Heydər Əliyev prospektlərini əhatə edir.\n\nBundan əlavə, Binəqədi şosesi, Alı Mustafayev, Əbdülvahab Salamzadə, Mikayıl Əliyev, 28 May küçələri və 1-ci Göl kənarı yolunda da nəqliyyat vasitələrinin hərəkətində çətinliklər müşahidə olunur.\n\nMənbə: Trend.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #NİİM #tıxac #nəqliyyat",
-  "id": "20261126-084822-03-s",
-  "kind": "story",
-  "image": "posts/20261126-084822-03-s.jpg",
-  "instagram_id": "17872029330658869",
-  "permalink": ""
- },
- {
-  "id": "20261126-091142-01",
-  "kind": "news",
-  "created": "2026-11-26T05:11:42.274469+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "DÜNYA",
-  "headline": "İlon Mask ABŞ-də hər uşağa SpaceX səhmi veriləcəyini bildirib",
-  "summary": "İlon Mask ABŞ-də hər bir uşağa SpaceX şirkətinin iki səhminin veriləcəyini açıqlayıb. Bu səhmlərin birinin şirkət, digərinin isə şəxsən Mask tərəfindən təqdim olunacağı bildirilib.",
-  "caption_text": "Amerikalı sahibkar İlon Mask sosial şəbəkə hesabında Birləşmiş Ştatlarda hər bir uşağa SpaceX aerokosmik şirkətinin iki səhminin veriləcəyini qeyd edib. Onun sözlərinə görə, səhmlərdən biri şirkət, digəri isə şəxsən özü tərəfindən hədiyyə olunacaq.\n\nXatırladaq ki, milyarder oktyabr ayında 2027-ci ildə ABŞ-də hər uşağa şirkətin bir səhmini verəcəyini vəd etmişdi. CNBC telekanalının məlumatına görə, İlon Maska SpaceX şirkətinin təxminən 4,8 milyard səhmi məxsusdur. Rəsmi statistikaya əsasən, 2025-ci il iyulun 1-nə olan məlumata görə, Birləşmiş Ştatlarda 18 yaşına çatmamış uşaqların sayı 72 milyon nəfər təşkil edib.",
-  "voiceover": "İlon Mask Amerika Birləşmiş Ştatlarında hər bir uşağa SpaceX şirkətinin iki səhminin veriləcəyini bildirib. O, səhmlərdən birinin şirkət, digərinin isə şəxsən özü tərəfindən təqdim olunacağını qeyd edib. Oktyabr ayında milyarder iki min iyirmi yeddinci ildə hər uşağa bir səhm hədiyyə edəcəyini vəd etmişdi. CNBC telekanalının məlumatına görə, İlon Maska şirkətin dörd milyard səkkiz yüz milyon səhmi məxsusdur. İki min iyirmi beşinci il iyulun birinə olan məlumata görə, Birləşmiş Ştatlarda səkkiz yaşınadək uşaqların sayı yetmiş iki milyon nəfərdir.",
-  "hashtags": [
-   "#ElonMusk",
-   "#SpaceX",
-   "#ABŞ",
-   "#Səhm",
-   "#Dünya"
-  ],
-  "highlight": [
-   "İlon Mask",
-   "SpaceX",
-   "ABŞ"
-  ],
-  "source_note": "Mənbə: Trend.az",
-  "source_title": "ABŞ-də hər bir uşağa “SpaceX”in iki səhmi veriləcək",
-  "link": "https://az.trend.az/other/world/4250792.html",
-  "sensitive": false,
-  "card_id": 1299,
-  "raw_text": ""
- },
- {
-  "id": "20261126-091142-02",
-  "kind": "news",
-  "created": "2026-11-26T05:11:42.274469+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "İDMAN",
-  "headline": "\"Barselona\" futbolçusu Fermin Lopes iki oyunluq cəza alıb",
-  "summary": "\"Barselona\"nın yarımmüdafiəçisi Fermin Lopes İspaniya çempionatında iki matçlıq diskvalifikasiya olunub. Futbolçu \"Vilyarreal\" ilə oyunda hakimin qərarına etiraz etdiyi üçün qırmızı vərəqə alıb.",
-  "caption_text": "\"Barselona\" klubunun yarımmüdafiəçisi Fermin Lopes İspaniya çempionatında iki matçlıq diskvalifikasiya olunub. Məlumata görə, 23 yaşlı oyunçu La Liqanın 13-cü turunda \"Vilyarreal\" ilə keçirilən və 3:2 hesablı qələbə ilə başa çatan matçda ehtiyat oyunçular skamyasında olarkən qırmızı vərəqə ilə cəzalandırılıb.\n\nBildirilib ki, komanda yoldaşının cərimə meydançasında yıxılmasına penalti verilməməsinə etiraz edən futbolçu ehtiyat hakimə \"İşinə qarışma!\" deyib. İspaniya Kral Futbol Federasiyasının Yarışlar Komitəsinin qərarına əsasən, bu səbəbdən meydandan qovulan Lopes \"Deportivo\" və Madrid \"Atletiko\"su ilə qarşılaşmaları buraxacaq.",
-  "voiceover": "\"Barselona\"nın yarımmüdafiəçisi Fermin Lopes İspaniya çempionatında 2 matçlıq diskvalifikasiya olunub. 23 yaşlı futbolçu La Liqanın 13-cü turunda \"Vilyarreal\" ilə oyunda ehtiyat oyunçular skamyasında olarkən qırmızı vərəqə alıb. Matçın protokolunda onun ehtiyat hakimə etiraz etdiyi qeyd olunub. İspaniya Kral Futbol Federasiyasının Yarışlar Komitəsinin qərarına əsasən, Lopes \"Deportivo\" və Madrid \"Atletiko\"su ilə qarşılaşmaları buraxacaq.",
-  "hashtags": [
-   "#Barselona",
-   "#FerminLopes",
-   "#LaLiqa",
-   "#Futbol"
-  ],
-  "highlight": [
-   "Barselona",
-   "Fermin Lopes"
-  ],
-  "source_note": "Mənbə: Sia.az",
-  "source_title": "\"Barselona\"nın furbolçusu iki oyunluq cəza aldı...",
-  "link": "https://sia.az/az/news/sport/1376962.html",
-  "sensitive": false,
-  "card_id": 1300,
-  "raw_text": ""
- },
- {
-  "id": "20261126-091142-03",
-  "kind": "news",
-  "created": "2026-11-26T05:11:42.274469+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "DÜNYA",
-  "headline": "ABŞ və Rusiya qarşılıqlı təhlükələrin aradan qaldırılmasını müzakirə edib",
-  "summary": "ABŞ və Rusiya tərəflərin bir-birindən təhlükə hiss etməməsi üçün atılacaq addımları müzakirə ediblər. Bu barədə ABŞ prezidentinin xüsusi elçisi Cared Kuşner məlumat verib.",
-  "caption_text": "Amerika Birləşmiş Ştatları və Rusiya hər iki ölkənin bir-birindən gələn təhlükələri hiss etməməsi üçün atıla biləcək addımları müzakirə edib. Bu barədə ABŞ prezidentinin xüsusi elçisi Cared Kuşner bildirib.\n\nOnun sözlərinə görə, Moskva Şimali Atlantika Alyansını şərqə doğru genişlənən təxribatçı qüvvə kimi qiymətləndirir. Xüsusi elçi qeyd edib ki, Ukraynadakı münaqişə illər ərzində bir çox liderlərin buraxdığı səhvlər və anlaşılmazlıqlar nəticəsində yaranıb. Əsas məqsədin təkcə atəşkəsə nail olmaq deyil, həm də möhkəm sülh üçün düzgün şərait yaratmaq olduğu vurğulanıb.",
-  "voiceover": "Amerika Birləşmiş Ştatları və Rusiya tərəflərin bir-birindən təhlükə hiss etməməsi üçün atıla biləcək addımları müzakirə edib. Bu barədə ABŞ prezidentinin xüsusi elçisi Cared Kuşner məlumat verib. O bildirib ki, Moskva Şimali Atlantika Alyansını şərqə doğru genişlənən təxribatçı qüvvə hesab edir. Kuşner əlavə edib ki, əsas məqsəd təkcə atəşkəsə nail olmaq deyil, həm də möhkəm sülh üçün lazımi şərait yaratmaqdır.",
-  "hashtags": [
-   "#ABŞ",
-   "#Rusiya",
-   "#CaredKuşner",
-   "#Dünya"
-  ],
-  "highlight": [
-   "ABŞ",
-   "Rusiya"
-  ],
-  "source_note": "Mənbə: Day.az",
-  "source_title": "США и Россия обсудили устранение взаимных угроз",
-  "link": "https://news.day.az/world/1877179.html",
-  "sensitive": true,
-  "card_id": 1301,
-  "raw_text": ""
- },
- {
   "created": "2026-11-26T05:30:39.603616+00:00",
   "status": "pending",
   "category": "DÜNYA",
@@ -22219,7 +21936,7 @@
   "id": "20261203-091858-01",
   "kind": "news",
   "created": "2026-12-03T05:18:58.643211+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -22241,13 +21958,18 @@
   "source_title": "Kiyevə endirilən hava zərbələri nəticəsində azərbaycanlıların restoranına ziyan dəydi - Foto/Video",
   "link": "https://oxu.az/dunya/kiyeve-endirilen-hava-zerbeleri-neticesinde-azerbaycan-restoranina-ziyan-deydi-foto",
   "sensitive": true,
-  "card_id": 3186
+  "card_id": 3186,
+  "groups": [
+   "14370203043852842"
+  ],
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261203-091858-02",
   "kind": "news",
   "created": "2026-12-03T05:18:58.643211+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -22270,13 +21992,15 @@
   "source_title": "DİQQƏT: Bu yollarda tıxac var",
   "link": "https://news.day.az/azerinews/1878915.html",
   "sensitive": false,
-  "card_id": 3187
+  "card_id": 3187,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261203-091858-03",
   "kind": "news",
   "created": "2026-12-03T05:18:58.643211+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -22301,6 +22025,197 @@
   "source_title": "Avropada elektrik enerjisinin qiyməti son beş ilin ən yüksək səviyyəsinə çatıb",
   "link": "https://az.trend.az/business/4253332.html",
   "sensitive": false,
-  "card_id": 3188
+  "card_id": 3188,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-03T05:24:59.167266+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb",
+  "summary": "Rusiya ordusunun dekabrın 2-də Kiyevə endirdiyi dron zərbələri nəticəsində azərbaycanlıların restoranı ziyan görüb. Hadisə nəticəsində \"Daşburger\" adına iaşə obyektinə ziyan dəyib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/kiyeve-endirilen-hava-zerbeleri-neticesinde-azerbaycan-restoranina-ziyan-deydi-foto",
+  "sensitive": true,
+  "caption": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb\n\nRusiya ordusunun dekabrın 2-də Ukraynanın paytaxtı Kiyevə endirdiyi dron zərbələri zamanı azərbaycanlılara məxsus iaşə obyekti zərər çəkib. Hücum nəticəsində azərbaycanlıların işlətdiyi \"Daşburger\" restoranına ziyan dəyib. Hadisə ilə bağlı başqa təfərrüatlar hələlik açıqlanmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Kiyev #Ukrayna",
+  "tg_caption": "🚨 Rusiya ordusunun dekabrın 2-də Kiyev şəhərinə endirdiyi dron zərbələri nəticəsində azərbaycanlılara məxsus obyektə ziyan dəyib. Hücum zamanı azərbaycanlıların restoranı olan \"Daşburger\" zərər görüb. Hadisənin nəticələri ilə bağlı rəsmi qurumlar tərəfindən əlavə məlumat verilməyib.",
+  "id": "20261203-091858-01-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261203-091858-01-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261203-091858-01-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261203-091858-01-c3.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261203-091858-01-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-03T05:24:59.167266+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb",
+  "summary": "Rusiya ordusunun dekabrın 2-də Kiyevə endirdiyi dron zərbələri nəticəsində azərbaycanlıların restoranı ziyan görüb. Hadisə nəticəsində \"Daşburger\" adına iaşə obyektinə ziyan dəyib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/kiyeve-endirilen-hava-zerbeleri-neticesinde-azerbaycan-restoranina-ziyan-deydi-foto",
+  "sensitive": true,
+  "caption": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb\n\nRusiya ordusunun dekabrın 2-də Ukraynanın paytaxtı Kiyevə endirdiyi dron zərbələri zamanı azərbaycanlılara məxsus iaşə obyekti zərər çəkib. Hücum nəticəsində azərbaycanlıların işlətdiyi \"Daşburger\" restoranına ziyan dəyib. Hadisə ilə bağlı başqa təfərrüatlar hələlik açıqlanmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Kiyev #Ukrayna",
+  "tg_caption": "🚨 Rusiya ordusunun dekabrın 2-də Kiyev şəhərinə endirdiyi dron zərbələri nəticəsində azərbaycanlılara məxsus obyektə ziyan dəyib. Hücum zamanı azərbaycanlıların restoranı olan \"Daşburger\" zərər görüb. Hadisənin nəticələri ilə bağlı rəsmi qurumlar tərəfindən əlavə məlumat verilməyib.",
+  "id": "20261203-091858-01-r",
+  "kind": "reel",
+  "video": "20261203-091858-01-r.mp4",
+  "voiceover": "Rusiya ordusunun dekabrın 2-də Kiyevə endirdiyi dron zərbələri nəticəsində azərbaycanlıların restoranı olan \"Daşburger\"ə ziyan dəyib.",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIMdWsQ_LQpnpj4FwOKhNmSvI7GargeAAIssQACl7iJSGmMy6SqEjtuPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIMdmsQ_LTMQhBZtEiGn18mmQycEl7pAAKlJmsbl7iJSNdZjMOSy6ycAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIMd2sQ_LR-U_Wev5HEujE760_ZoWZoAAKmJmsbl7iJSCyAKi-X5ehAAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIMeGsQ_LQYVgMitpcbKRHcYI7hY7FNAAKnJmsbl7iJSIteB2xk0MH3AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261203-091858-01-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIMdWsQ_LQpnpj4FwOKhNmSvI7GargeAAIssQACl7iJSGmMy6SqEjtuPQQ"
+ },
+ {
+  "created": "2026-12-03T05:24:59.167266+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb",
+  "summary": "Rusiya ordusunun dekabrın 2-də Kiyevə endirdiyi dron zərbələri nəticəsində azərbaycanlıların restoranı ziyan görüb. Hadisə nəticəsində \"Daşburger\" adına iaşə obyektinə ziyan dəyib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/kiyeve-endirilen-hava-zerbeleri-neticesinde-azerbaycan-restoranina-ziyan-deydi-foto",
+  "sensitive": true,
+  "caption": "Kiyevdə azərbaycanlılara məxsus restoran dron zərbəsindən zərər görüb\n\nRusiya ordusunun dekabrın 2-də Ukraynanın paytaxtı Kiyevə endirdiyi dron zərbələri zamanı azərbaycanlılara məxsus iaşə obyekti zərər çəkib. Hücum nəticəsində azərbaycanlıların işlətdiyi \"Daşburger\" restoranına ziyan dəyib. Hadisə ilə bağlı başqa təfərrüatlar hələlik açıqlanmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Kiyev #Ukrayna",
+  "tg_caption": "🚨 Rusiya ordusunun dekabrın 2-də Kiyev şəhərinə endirdiyi dron zərbələri nəticəsində azərbaycanlılara məxsus obyektə ziyan dəyib. Hücum zamanı azərbaycanlıların restoranı olan \"Daşburger\" zərər görüb. Hadisənin nəticələri ilə bağlı rəsmi qurumlar tərəfindən əlavə məlumat verilməyib.",
+  "id": "20261203-091858-01-s",
+  "kind": "story",
+  "image": "posts/20261203-091858-01-s.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:02.608607+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb",
+  "summary": "Paytaxtın bir sıra mərkəzi yollarında və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən hərəkətin çətinləşdiyi ərazilərin siyahısı açıqlanıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1878915.html",
+  "sensitive": false,
+  "caption": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb\n\nBakının bir sıra əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar paytaxtın müxtəlif istiqamətlərini, o cümlədən Bakı-Sumqayıt şosesini, Ziya Bünyadov və Heydər Əliyev prospektlərini əhatə edir. Sıxlıq həmçinin Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Niyazi küçələrində, eləcə də Tbilisi və Babək prospektlərində qeydə alınıb. Sürücülərdən yollarda hərəkət edərkən diqqətli olmaları və alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Nəqliyyat #Tıxac #NİİM #Xəbərlər",
+  "tg_caption": "🚨 Paytaxtın bir sıra əsas yollarında və küçələrində nəqliyyat sıxlığı qeydə alınıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hazırda Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və Tbilisi prospekti istiqamətində avtomobillərin hərəkətində çətinliklər yaranıb. Həmçinin Xətai prospekti, Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Mikayıl Müşfiq, Niyazi, Əbdülvahab Salamzadə, Alı Mustafayev küçələrində, 8 Noyabr və Babək prospektlərində, eləcə də Binəqədi şosesində sıxlıq müşahidə olunur.\n\nSürücülərdən yollarda quraşdırılmış qaydalara riayət etmələri və hərəkət istiqamətlərini öncədən planlaşdırmaları xahiş olunur.",
+  "id": "20261203-091858-02-p",
+  "kind": "post",
+  "image": "posts/20261203-091858-02-p.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:02.608607+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb",
+  "summary": "Paytaxtın bir sıra mərkəzi yollarında və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən hərəkətin çətinləşdiyi ərazilərin siyahısı açıqlanıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1878915.html",
+  "sensitive": false,
+  "caption": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb\n\nBakının bir sıra əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar paytaxtın müxtəlif istiqamətlərini, o cümlədən Bakı-Sumqayıt şosesini, Ziya Bünyadov və Heydər Əliyev prospektlərini əhatə edir. Sıxlıq həmçinin Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Niyazi küçələrində, eləcə də Tbilisi və Babək prospektlərində qeydə alınıb. Sürücülərdən yollarda hərəkət edərkən diqqətli olmaları və alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Nəqliyyat #Tıxac #NİİM #Xəbərlər",
+  "tg_caption": "🚨 Paytaxtın bir sıra əsas yollarında və küçələrində nəqliyyat sıxlığı qeydə alınıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hazırda Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və Tbilisi prospekti istiqamətində avtomobillərin hərəkətində çətinliklər yaranıb. Həmçinin Xətai prospekti, Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Mikayıl Müşfiq, Niyazi, Əbdülvahab Salamzadə, Alı Mustafayev küçələrində, 8 Noyabr və Babək prospektlərində, eləcə də Binəqədi şosesində sıxlıq müşahidə olunur.\n\nSürücülərdən yollarda quraşdırılmış qaydalara riayət etmələri və hərəkət istiqamətlərini öncədən planlaşdırmaları xahiş olunur.",
+  "id": "20261203-091858-02-r",
+  "kind": "reel",
+  "video": "20261203-091858-02-r.mp4",
+  "voiceover": "Bakının bir neçə əsas yolunda və küçəsində nəqliyyat sıxlığı müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, Bakı-Sumqayıt şosesi, Ziya Bünyadov, Heydər Əliyev və Tbilisi prospektlərində avtomobillərin hərəkətində çətinliklər yaranıb. Sürücülərdən diqqətli olmaları xahiş olunur.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIMeWsQ_MjI4oIdRfLIw5q2i5Paiz-iAAKoJmsbl7iJSMKStqLszwa8AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261203-091858-02-r.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:02.608607+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb",
+  "summary": "Paytaxtın bir sıra mərkəzi yollarında və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən hərəkətin çətinləşdiyi ərazilərin siyahısı açıqlanıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1878915.html",
+  "sensitive": false,
+  "caption": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb\n\nBakının bir sıra əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar paytaxtın müxtəlif istiqamətlərini, o cümlədən Bakı-Sumqayıt şosesini, Ziya Bünyadov və Heydər Əliyev prospektlərini əhatə edir. Sıxlıq həmçinin Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Niyazi küçələrində, eləcə də Tbilisi və Babək prospektlərində qeydə alınıb. Sürücülərdən yollarda hərəkət edərkən diqqətli olmaları və alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Nəqliyyat #Tıxac #NİİM #Xəbərlər",
+  "tg_caption": "🚨 Paytaxtın bir sıra əsas yollarında və küçələrində nəqliyyat sıxlığı qeydə alınıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hazırda Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və Tbilisi prospekti istiqamətində avtomobillərin hərəkətində çətinliklər yaranıb. Həmçinin Xətai prospekti, Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Mikayıl Müşfiq, Niyazi, Əbdülvahab Salamzadə, Alı Mustafayev küçələrində, 8 Noyabr və Babək prospektlərində, eləcə də Binəqədi şosesində sıxlıq müşahidə olunur.\n\nSürücülərdən yollarda quraşdırılmış qaydalara riayət etmələri və hərəkət istiqamətlərini öncədən planlaşdırmaları xahiş olunur.",
+  "id": "20261203-091858-02-s",
+  "kind": "story",
+  "image": "posts/20261203-091858-02-s.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:51.944939+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi",
+  "summary": "Soyuq hava və alternativ enerji istehsalının azalması səbəbindən Avropada elektrik enerjisinin qiymətləri artıb. Almaniyada meqavat-saat üçün qiymət 558 avroya çatıb.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/business/4253332.html",
+  "sensitive": false,
+  "caption": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi\n\nSoyuq hava şəraiti, enerji daşıyıcılarının bahalaşması və alternativ enerji istehsalının azalması fonunda Avropada elektrik enerjisinin qiymətləri son beş ilin ən yüksək həddinə çatıb. Bildirilib ki, Almaniyada çərşənbə günü qiymətlər iki dəfə artaraq meqavat-saat üçün 558 avro təşkil edib. Bu göstərici 2022-ci ilin enerji böhranından bəri qeydə alınan rekord səviyyədir. Qeyd olunub ki, gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadə edilməməsi külək stansiyalarında istehsalı azaldıb. Şaxtalı havada tələbatın istehsal həcmini üstələməsi səbəbindən Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saatlarında enerji istehlakını azaltmağı xahiş ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Avropa #ElektrikEnerjisi #İqtisadiyyat #Almaniya",
+  "tg_caption": "💰 Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəlib. Soyuq hava şəraiti, enerji daşıyıcılarının qiymətlərinin artması və alternativ enerji istehsalının azalması qiymətlərin kəskin bahalaşmasına səbəb olub.\n\nMəlumata görə, Almaniyada çərşənbə günü elektrik enerjisinin qiyməti iki dəfə artaraq meqavat-saat üçün 558 avroya çatıb. Bu, 2022-ci ildəki enerji böhranından bəri qeydə alınan ən yüksək göstəricidir. Gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadənin mümkünsüzlüyü alternativ mənbələrdən istehsalı azaldıb.\n\nŞaxtalı hava şəraitində elektrik enerjisinə tələbat istehsal həcmini kəskin şəkildə üstələyib. Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saat 19:00 ilə 22:00 arasında enerji istehlakını azaltmağı xahiş ediblər, çünki əsas elektrik xətləri Şimali Almaniyadan enerji ötürmək üçün kifayət qədər gücə malik olmayıb.",
+  "id": "20261203-091858-03-p",
+  "kind": "post",
+  "image": "posts/20261203-091858-03-p.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:51.944939+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi",
+  "summary": "Soyuq hava və alternativ enerji istehsalının azalması səbəbindən Avropada elektrik enerjisinin qiymətləri artıb. Almaniyada meqavat-saat üçün qiymət 558 avroya çatıb.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/business/4253332.html",
+  "sensitive": false,
+  "caption": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi\n\nSoyuq hava şəraiti, enerji daşıyıcılarının bahalaşması və alternativ enerji istehsalının azalması fonunda Avropada elektrik enerjisinin qiymətləri son beş ilin ən yüksək həddinə çatıb. Bildirilib ki, Almaniyada çərşənbə günü qiymətlər iki dəfə artaraq meqavat-saat üçün 558 avro təşkil edib. Bu göstərici 2022-ci ilin enerji böhranından bəri qeydə alınan rekord səviyyədir. Qeyd olunub ki, gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadə edilməməsi külək stansiyalarında istehsalı azaldıb. Şaxtalı havada tələbatın istehsal həcmini üstələməsi səbəbindən Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saatlarında enerji istehlakını azaltmağı xahiş ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Avropa #ElektrikEnerjisi #İqtisadiyyat #Almaniya",
+  "tg_caption": "💰 Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəlib. Soyuq hava şəraiti, enerji daşıyıcılarının qiymətlərinin artması və alternativ enerji istehsalının azalması qiymətlərin kəskin bahalaşmasına səbəb olub.\n\nMəlumata görə, Almaniyada çərşənbə günü elektrik enerjisinin qiyməti iki dəfə artaraq meqavat-saat üçün 558 avroya çatıb. Bu, 2022-ci ildəki enerji böhranından bəri qeydə alınan ən yüksək göstəricidir. Gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadənin mümkünsüzlüyü alternativ mənbələrdən istehsalı azaldıb.\n\nŞaxtalı hava şəraitində elektrik enerjisinə tələbat istehsal həcmini kəskin şəkildə üstələyib. Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saat 19:00 ilə 22:00 arasında enerji istehlakını azaltmağı xahiş ediblər, çünki əsas elektrik xətləri Şimali Almaniyadan enerji ötürmək üçün kifayət qədər gücə malik olmayıb.",
+  "id": "20261203-091858-03-r",
+  "kind": "reel",
+  "video": "20261203-091858-03-r.mp4",
+  "voiceover": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə çatıb. Soyuq hava və alternativ enerji istehsalının azalması səbəbindən Almaniyada meqavat-saatın qiyməti 558 avroya yüksəlib.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIMemsQ_Otd1uKcpOFgaIVTDFxB5gFMAAKsJmsbl7iJSAb4ch1gcd0qAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261203-091858-03-r.jpg"
+ },
+ {
+  "created": "2026-12-03T05:26:51.944939+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi",
+  "summary": "Soyuq hava və alternativ enerji istehsalının azalması səbəbindən Avropada elektrik enerjisinin qiymətləri artıb. Almaniyada meqavat-saat üçün qiymət 558 avroya çatıb.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/business/4253332.html",
+  "sensitive": false,
+  "caption": "Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəldi\n\nSoyuq hava şəraiti, enerji daşıyıcılarının bahalaşması və alternativ enerji istehsalının azalması fonunda Avropada elektrik enerjisinin qiymətləri son beş ilin ən yüksək həddinə çatıb. Bildirilib ki, Almaniyada çərşənbə günü qiymətlər iki dəfə artaraq meqavat-saat üçün 558 avro təşkil edib. Bu göstərici 2022-ci ilin enerji böhranından bəri qeydə alınan rekord səviyyədir. Qeyd olunub ki, gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadə edilməməsi külək stansiyalarında istehsalı azaldıb. Şaxtalı havada tələbatın istehsal həcmini üstələməsi səbəbindən Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saatlarında enerji istehlakını azaltmağı xahiş ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Avropa #ElektrikEnerjisi #İqtisadiyyat #Almaniya",
+  "tg_caption": "💰 Avropada elektrik enerjisinin qiyməti son beş ilin rekord səviyyəsinə yüksəlib. Soyuq hava şəraiti, enerji daşıyıcılarının qiymətlərinin artması və alternativ enerji istehsalının azalması qiymətlərin kəskin bahalaşmasına səbəb olub.\n\nMəlumata görə, Almaniyada çərşənbə günü elektrik enerjisinin qiyməti iki dəfə artaraq meqavat-saat üçün 558 avroya çatıb. Bu, 2022-ci ildəki enerji böhranından bəri qeydə alınan ən yüksək göstəricidir. Gecə saatlarında küləyin zəif olması və günəş enerjisindən istifadənin mümkünsüzlüyü alternativ mənbələrdən istehsalı azaldıb.\n\nŞaxtalı hava şəraitində elektrik enerjisinə tələbat istehsal həcmini kəskin şəkildə üstələyib. Almaniyanın cənub-qərbində şəbəkə operatorları istehlakçılardan axşam saat 19:00 ilə 22:00 arasında enerji istehlakını azaltmağı xahiş ediblər, çünki əsas elektrik xətləri Şimali Almaniyadan enerji ötürmək üçün kifayət qədər gücə malik olmayıb.",
+  "id": "20261203-091858-03-s",
+  "kind": "story",
+  "image": "posts/20261203-091858-03-s.jpg"
  }
 ]
