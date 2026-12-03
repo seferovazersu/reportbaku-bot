@@ -202,6 +202,16 @@ def fit_blur(img, size):
     return bgc
 
 
+def probe_duration(path):
+    """Media faylının müddəti (san.) və ya None."""
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                              "-of", "csv=p=0", str(path)], capture_output=True, text=True, timeout=60).stdout.strip()
+        return float(out) if out else None
+    except Exception:
+        return None
+
+
 def extract_pcm(video, rate=24000, max_secs=59):
     """Videonun öz səsini PCM kimi çıxarır; səs yoxdursa None."""
     try:
@@ -354,6 +364,11 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     pcm, rate, model = got
     speech = len(pcm) / 2 / rate
     total = lead + speech + tail
+    if inset and inset.get("kind") == "video" and not audio_from:
+        vd = probe_duration(inset["path"])
+        if vd:
+            total = max(total, min(vd, 40.0))          # video səs bitəndən sonra da öz müddəti qədər davam etsin
+            tail = total - lead - speech
     n_frames = int(total * FPS)
     date = date or baku_today()
     top_h = FULL_TOP if inset else TOP_H
