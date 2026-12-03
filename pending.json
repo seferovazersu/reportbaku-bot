@@ -14992,7 +14992,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 58,
+  "count": 59,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -22133,14 +22133,14 @@
  },
  {
   "created": "2026-12-03T05:26:02.608607+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi yollarında və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən hərəkətin çətinləşdiyi ərazilərin siyahısı açıqlanıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1878915.html",
   "sensitive": false,
-  "caption": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb\n\nBakının bir sıra əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar paytaxtın müxtəlif istiqamətlərini, o cümlədən Bakı-Sumqayıt şosesini, Ziya Bünyadov və Heydər Əliyev prospektlərini əhatə edir. Sıxlıq həmçinin Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Niyazi küçələrində, eləcə də Tbilisi və Babək prospektlərində qeydə alınıb. Sürücülərdən yollarda hərəkət edərkən diqqətli olmaları və alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Nəqliyyat #Tıxac #NİİM #Xəbərlər",
+  "caption": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb\n\nBakının bir sıra əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, tıxaclar paytaxtın müxtəlif istiqamətlərini, o cümlədən Bakı-Sumqayıt şosesini, Ziya Bünyadov və Heydər Əliyev prospektlərini əhatə edir. Sıxlıq həmçinin Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Niyazi küçələrində, eləcə də Tbilisi və Babək prospektlərində qeydə alınıb. Sürücülərdən yollarda hərəkət edərkən diqqətli olmaları və alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/213\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Nəqliyyat #Tıxac #NİİM #Xəbərlər",
   "tg_caption": "🚨 Paytaxtın bir sıra əsas yollarında və küçələrində nəqliyyat sıxlığı qeydə alınıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hazırda Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və Tbilisi prospekti istiqamətində avtomobillərin hərəkətində çətinliklər yaranıb. Həmçinin Xətai prospekti, Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Mikayıl Müşfiq, Niyazi, Əbdülvahab Salamzadə, Alı Mustafayev küçələrində, 8 Noyabr və Babək prospektlərində, eləcə də Binəqədi şosesində sıxlıq müşahidə olunur.\n\nSürücülərdən yollarda quraşdırılmış qaydalara riayət etmələri və hərəkət istiqamətlərini öncədən planlaşdırmaları xahiş olunur.",
   "id": "20261203-091858-02-r",
   "kind": "reel",
@@ -22152,11 +22152,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261203-091858-02-r.jpg"
+  "cover": "20261203-091858-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/213",
+  "published_at": "2026-12-03T05:45:09.831907+00:00",
+  "instagram_id": "18051283007831227",
+  "permalink": "https://www.instagram.com/reel/DgeaGLuo1f-/"
  },
  {
   "created": "2026-12-03T05:26:02.608607+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakının bir neçө əsas yolunda və küçəsində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi yollarında və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən hərəkətin çətinləşdiyi ərazilərin siyahısı açıqlanıb.",
@@ -22167,7 +22171,10 @@
   "tg_caption": "🚨 Paytaxtın bir sıra əsas yollarında və küçələrində nəqliyyat sıxlığı qeydə alınıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hazırda Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və Tbilisi prospekti istiqamətində avtomobillərin hərəkətində çətinliklər yaranıb. Həmçinin Xətai prospekti, Yusif Səfərov, Üzeyir Hacıbəyli, Rəşid Behbudov, Mikayıl Müşfiq, Niyazi, Əbdülvahab Salamzadə, Alı Mustafayev küçələrində, 8 Noyabr və Babək prospektlərində, eləcə də Binəqədi şosesində sıxlıq müşahidə olunur.\n\nSürücülərdən yollarda quraşdırılmış qaydalara riayət etmələri və hərəkət istiqamətlərini öncədən planlaşdırmaları xahiş olunur.",
   "id": "20261203-091858-02-s",
   "kind": "story",
-  "image": "posts/20261203-091858-02-s.jpg"
+  "image": "posts/20261203-091858-02-s.jpg",
+  "published_at": "2026-12-03T05:44:12.158584+00:00",
+  "instagram_id": "18141691079504494",
+  "permalink": ""
  },
  {
   "created": "2026-12-03T05:26:51.944939+00:00",
