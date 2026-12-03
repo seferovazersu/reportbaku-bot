@@ -4,6 +4,7 @@ ReportBaku - növbə gözətçisi: 30 dəqiqədən çox işləyən və ya növb�
 """
 import json
 import os
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -43,6 +44,11 @@ def main():
                 except Exception as e:
                     print("Ləğv olunmadı:", r["name"], str(e)[:100])
     print("Ləğv edilən işlər:", cancelled or "yoxdur")
+    tok, chat = os.environ.get("TELEGRAM_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", "")
+    if cancelled and tok and chat:
+        text = "🛑 Növbə gözətçisi tıxanmış işləri ləğv etdi:\n\n" + "\n".join("• " + c for c in cancelled)
+        data = urllib.parse.urlencode({"chat_id": chat, "text": text[:4000]}).encode()
+        urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % tok, data=data, timeout=60)
 
 
 if __name__ == "__main__":
