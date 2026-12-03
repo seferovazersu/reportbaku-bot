@@ -1,0 +1,23 @@
+name: Növbə gözətçisi
+
+# Hər 30 dəqiqədə bir tıxanmış (30 dəqiqədən çox işləyən və ya növbədə qalan) işləri ləğv edir.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tıxanmış işləri ləğv et
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python watchdog.py
