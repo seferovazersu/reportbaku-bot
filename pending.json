@@ -22089,11 +22089,12 @@
    }
   ],
   "cover": "20261203-140100-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIMv2sRPbhyA9SPDK1bBGDVeMHr59HNAAIrswACl7iJSKN7s65w12lTPQQ"
+  "rebuild_target": "both",
+  "original_audio": true
  },
  {
   "created": "2026-12-03T10:02:40.092046+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Zərdabda 52 min manatlıq qızıl oğurlayan iki nəfər saxlanıldı",
   "summary": "Zərdab rayonunda külli miqdarda qızıl-zinət əşyaları oğurlamaqda şübhəli bilinən iki şəxs tutulub. Hadisə nəticəsində dəyən ziyanın 52 min manat olduğu bildirilib.",
@@ -22104,6 +22105,9 @@
   "tg_caption": "🚨 Zərdab rayonunda külli miqdarda oğurluq hadisəsi törətməkdə şübhəli bilinən şəxslər saxlanılıblar. \n\nAparılan araşdırmalar zamanı məlum olub ki, saxlanılan iki nəfər ümumi dəyəri 52 min manat təşkil edən qızıl-zinət əşyalarını ələ keçiriblər. Keçirilən əməliyyat tədbirləri nəticəsində həmin şəxslər müəyyən edilərək tutulublar. Faktla bağlı müvafiq araşdırma aparılır.",
   "id": "20261203-140100-u-s",
   "kind": "story",
-  "image": "posts/20261203-140100-u-s.jpg"
+  "image": "posts/20261203-140100-u-s.jpg",
+  "published_at": "2026-12-03T10:13:29.697307+00:00",
+  "instagram_id": "18083135588471802",
+  "permalink": ""
  }
 ]
