@@ -1,42 +1,43 @@
 [
   {
-    "source": "Baku TV",
-    "title": "260-a yaxın ailə su üzünə həsrət qalıb | Sakinlərin səsini eşidən niyə yoxdur? - Baku TV",
-    "snippet": "Baku TV – Azərbaycan xəbərləri, son xəbərlər, son dəqiqə xəbərləri və gündəmin ən aktual hadisələri. Siyasət, iqtisadiyyat, dünya xəbərləri, kriminal xəbərlər, sosial hadisələr, idman, hava proqnozu, xüsusi reportajlar, müsahibələr və canlı yayımlar – bir sözlə, Azərbaycanda və dünyada baş verən...",
-    "needs_fulltext": false,
-    "link": "https://baku.tv/cemiyyet/260-a-yaxin-aile-su-uzune-hesret-qalib-sakinlerin-sesini-esiden-niye-yoxdur-baku-tv",
-    "published": "2026-12-03T10:24:59+00:00"
-  },
-  {
-    "source": "Oxu.az",
-    "title": "Şəmkirdə məktəbdə halı pisləşən şagirdin ölümü ilə bağlı yeni detallar",
-    "snippet": "Şəmkir rayonunda 10-cu sinif şagirdinin dünyasını dəyişməsi ilə bağlı yeni detallar məlum olub.",
-    "needs_fulltext": false,
-    "link": "https://oxu.az/hadise/semkirde-mektebde-hali-pislesen-sagird-oldu",
-    "published": "2026-12-03T10:28:00+00:00"
-  },
-  {
-    "source": "Qafqazinfo",
-    "title": "70 təhsil müəssisəsi BŞTİ-nin tabeliyinə verildi",
+    "source": "Publika",
+    "title": "Sumqayıtda sağlamlıq imkanları məhdud uşaqların təhsili diqqət mərkəzində saxlanılır",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/70-tehsil-muessisesi-bsti-nin-tabeliyine-verildi-530649",
-    "published": "2026-12-03T09:41:00+00:00"
+    "link": "https://publika.az/news/sosial/651414.html",
+    "published": "2026-12-03T12:24:00+00:00"
+  },
+  {
+    "image_url": null,
+    "source": "Daxili İşlər Nazirliyi",
+    "title": "Skuterdən istifadə edərkən qaydaları bilmək təhlükəsiz hərəkətin əsas şərtidir 🛴 ⚠️ #YolTəhlükəsizliyi #QaydalaraƏməlEdək #BDYPİ #PolisAzərbaycan",
+    "snippet": "Skuterdən istifadə edərkən qaydaları bilmək təhlükəsiz hərəkətin əsas şərtidir 🛴 ⚠️ #YolTəhlükəsizliyi #QaydalaraƏməlEdək #BDYPİ #PolisAzərbaycan",
+    "needs_fulltext": false,
+    "link": "https://t.me/polisazerbaycan/7131",
+    "published": "2026-12-03T11:45:32+00:00"
+  },
+  {
+    "source": "Sia.az",
+    "title": "Uğurlu diplomatiyanın təməlində milli maraqlar dayanır",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://sesqazeti.az/news/politics/1378397.html",
+    "published": "2026-12-03T13:02:00+00:00"
   },
   {
     "source": "Trend.az",
-    "title": "Ermənistanda hərbi xidmətdən yayınanlar ölkəyə qayıtmadan cinayət məsuliyyətindən azad oluna bilər",
+    "title": "Xankəndidə huşsuz vəziyyətdə tapılan 4 nəfər ixtisaslaşmış xəstəxanaya köçürülə bilər",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/other/world/4253480.html",
-    "published": "2026-12-03T10:08:00+00:00"
+    "link": "https://az.trend.az/azerbaijan/incident/4253608.html",
+    "published": "2026-12-03T12:47:00+00:00"
   },
   {
-    "source": "Haqqin.az",
-    "title": "Российской певице не разрешают выступить в Алматы",
-    "snippet": "Российский музыкальный продюсер Иосиф Пригожин заявил, что его супруге певице Валерии не разрешают дать концерт в Казахстане. Об этом он сообщил подписчикам в Instagram. По словам Пригожина, артистка ...",
+    "source": "Metbuat.az",
+    "title": "BBC-nin Azərbaycanla bağlı materiallarında qərəzə yol verilir -",
+    "snippet": "“Beynəlxalq media qurumlarının əsas missiyası baş verən hadisələri obyektiv, qərəzsiz və hərtərəfli işıqlandırmaq, ictimaiyyəti dolğun və etibarlı informasiya ilə təmin etməkdir. Təəssüf ki, BBC xidməti tərəfindən yayımlanan bəzi materiallarda bu prinsiplərin gözlənilməməsi, Azərbaycanla bağlı məsəl...",
     "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/400191",
-    "published": "2026-12-03T10:46:08+00:00"
+    "link": "https://metbuat.az/news/1567991/bbc-nin-azerbaycanla-bagli-materiallarinda-qereze-yol-verili.html",
+    "published": "2026-12-03T07:09:00+00:00"
   }
 ]
