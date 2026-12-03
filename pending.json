@@ -11483,7 +11483,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 71,
+  "count": 74,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20293,14 +20293,14 @@
  },
  {
   "created": "2026-12-03T20:18:01.790744+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Xaricdə təhsil alanlar üçün dekabrın 15-də imtahan keçiriləcək",
   "summary": "Xarici ölkələrdə ali təhsil almış şəxslərin peşə tanınması üzrə imtahanı təşkil olunacaq. Yoxlama dekabrın 15-də Dövlət İmtahan Mərkəzinin korpusunda keçiriləcək.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/xaricde-tehsil-almis-sexslerin-nezerine",
   "sensitive": false,
-  "caption": "Xaricdə təhsil alanlar üçün dekabrın 15-də imtahan keçiriləcək\n\nXarici dövlətlərdə ali təhsil almış şəxslərin peşə tanınması məqsədilə növbəti imtahan təşkil olunacaq. Sınaq prosesi dekabrın 15-də baş tutacaq. İmtahan Dövlət İmtahan Mərkəzinin elektron imtahanlar korpusunda kompüter vasitəsilə həyata keçiriləcək. Bu proses xaricdə əldə olunan diplomların tanınması prosedurlarının tərkib hissəsidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİM #təhsil #imtahan #xaricdətəhsil",
+  "caption": "Xaricdə təhsil alanlar üçün dekabrın 15-də imtahan keçiriləcək\n\nXarici dövlətlərdə ali təhsil almış şəxslərin peşə tanınması məqsədilə növbəti imtahan təşkil olunacaq. Sınaq prosesi dekabrın 15-də baş tutacaq. İmtahan Dövlət İmtahan Mərkəzinin elektron imtahanlar korpusunda kompüter vasitəsilə həyata keçiriləcək. Bu proses xaricdə əldə olunan diplomların tanınması prosedurlarının tərkib hissəsidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/226\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİM #təhsil #imtahan #xaricdətəhsil",
   "tg_caption": "🏛 Xarici dövlətlərdə ali təhsil almış şəxslərin peşə tanınması üzrə imtahanın keçiriləcəyi tarix açıqlanıb.\n\nBildirilib ki, sınaq prosesi dekabrın 15-də baş tutacaq. İmtahan Dövlət İmtahan Mərkəzinin elektron imtahanlar korpusunda kompüterlər vasitəsilə təşkil olunacaq.\n\nQeyd olunan tarixdə namizədlər müvafiq yoxlamadan keçəcəklər. Proses xaricdə alınmış ali təhsil sənədlərinin tanınması məqsədi daşıyır.",
   "id": "20261204-001535-01-r",
   "kind": "reel",
@@ -20312,11 +20312,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-001535-01-r.jpg"
+  "cover": "20261204-001535-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/226",
+  "published_at": "2026-12-03T20:21:34.958836+00:00",
+  "instagram_id": "17993711976071179",
+  "permalink": "https://www.instagram.com/reel/Dgf-aKuMOk3/"
  },
  {
   "created": "2026-12-03T20:18:01.790744+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Xaricdə təhsil alanlar üçün dekabrın 15-də imtahan keçiriləcək",
   "summary": "Xarici ölkələrdə ali təhsil almış şəxslərin peşə tanınması üzrə imtahanı təşkil olunacaq. Yoxlama dekabrın 15-də Dövlət İmtahan Mərkəzinin korpusunda keçiriləcək.",
@@ -20327,7 +20331,10 @@
   "tg_caption": "🏛 Xarici dövlətlərdə ali təhsil almış şəxslərin peşə tanınması üzrə imtahanın keçiriləcəyi tarix açıqlanıb.\n\nBildirilib ki, sınaq prosesi dekabrın 15-də baş tutacaq. İmtahan Dövlət İmtahan Mərkəzinin elektron imtahanlar korpusunda kompüterlər vasitəsilə təşkil olunacaq.\n\nQeyd olunan tarixdə namizədlər müvafiq yoxlamadan keçəcəklər. Proses xaricdə alınmış ali təhsil sənədlərinin tanınması məqsədi daşıyır.",
   "id": "20261204-001535-01-s",
   "kind": "story",
-  "image": "posts/20261204-001535-01-s.jpg"
+  "image": "posts/20261204-001535-01-s.jpg",
+  "published_at": "2026-12-03T20:21:45.521913+00:00",
+  "instagram_id": "18181852801448109",
+  "permalink": ""
  },
  {
   "created": "2026-12-03T20:18:48.201447+00:00",
@@ -20346,14 +20353,14 @@
  },
  {
   "created": "2026-12-03T20:18:48.201447+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Almaniya Ukraynaya əlavə hava hücumundan müdafiə raketləri verəcək",
   "summary": "Almaniya Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər göndərəcək. Tədarük ediləcək sursatlar ölkənin Silahlı Qüvvələrinin ehtiyatlarından təmin olunacaq.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/europe/almaniya-ukraynaya-elave-hava-hucumundan-mudafie-raketleri-verecek-1019566",
   "sensitive": true,
-  "caption": "Almaniya Ukraynaya əlavə hava hücumundan müdafiə raketləri verəcək\n\nAlmaniya Müdafiə Nazirliyinin məlumatına əsasən, yaxın vaxtlarda Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər tədarük ediləcək. Bildirilib ki, hərbi vasitələr Almaniya Silahlı Qüvvələrinin (Bundesver) ehtiyatlarından ayrılacaq, lakin veriləcək raketlərin sayı hələlik açıqlanmayıb. Qeyd edək ki, Almaniya Ukraynanın Avropadakı ən böyük donorudur. 2022-ci il fevralın 24-dən bu yana Kiyevə mülki yardım üçün 45,7 milyard avrodan çox, hərbi yardım üçün isə təxminən 57,8 milyard avro vəsait ayrılıb və ya ehtiyatda saxlanılıb. Həmçinin 2027-ci il dövlət büdcəsində Ukraynaya 12 milyard avroya yaxın yardımın nəzərdə tutulduğu bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Almaniya #Ukrayna #HavaHücumundanMüdafiə #DünyaXəbərləri",
+  "caption": "Almaniya Ukraynaya əlavə hava hücumundan müdafiə raketləri verəcək\n\nAlmaniya Müdafiə Nazirliyinin məlumatına əsasən, yaxın vaxtlarda Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər tədarük ediləcək. Bildirilib ki, hərbi vasitələr Almaniya Silahlı Qüvvələrinin (Bundesver) ehtiyatlarından ayrılacaq, lakin veriləcək raketlərin sayı hələlik açıqlanmayıb. Qeyd edək ki, Almaniya Ukraynanın Avropadakı ən böyük donorudur. 2022-ci il fevralın 24-dən bu yana Kiyevə mülki yardım üçün 45,7 milyard avrodan çox, hərbi yardım üçün isə təxminən 57,8 milyard avro vəsait ayrılıb və ya ehtiyatda saxlanılıb. Həmçinin 2027-ci il dövlət büdcəsində Ukraynaya 12 milyard avroya yaxın yardımın nəzərdə tutulduğu bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/227\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Almaniya #Ukrayna #HavaHücumundanMüdafiə #DünyaXəbərləri",
   "tg_caption": "🇪🇺 Almaniya yaxın vaxtlarda Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər tədarük edəcək.\n\nMəlumata görə, hərbi sursatlar Almaniya Silahlı Qüvvələrinin (Bundesver) ehtiyatları hesabına veriləcək. Bununla belə, tədarük olunacaq raketlərin dəqiq sayı hələlik açıqlanmayıb.\n\nXatırladaq ki, Almaniya Ukraynanın Avropadakı əsas donorudur. Ölkə 2022-ci il fevralın 24-dən etibarən Kiyevə mülki sahə üzrə 45,7 milyard avrodan çox, hərbi istiqamətdə isə təxminən 57,8 milyard avro vəsait yönəldib və ya ehtiyatda saxlayıb. Həmçinin Almaniyanın 2027-ci il dövlət büdcəsində Ukraynaya dəstək məqsədilə 12 milyard avroya yaxın vəsaitin nəzərdə tutulduğu qeyd olunur. Rusiya tərəfi isə dəfələrlə Ukraynaya silah ötürülməsinin münaqişənin uzanmasına səbəb olduğunu bildirib.",
   "id": "20261204-001535-02-r",
   "kind": "reel",
@@ -20365,11 +20372,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-001535-02-r.jpg"
+  "cover": "20261204-001535-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/227",
+  "published_at": "2026-12-03T20:22:38.664596+00:00",
+  "instagram_id": "18092615654285350",
+  "permalink": "https://www.instagram.com/reel/Dgf-g8eiSXq/"
  },
  {
   "created": "2026-12-03T20:18:48.201447+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Almaniya Ukraynaya əlavə hava hücumundan müdafiə raketləri verəcək",
   "summary": "Almaniya Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər göndərəcək. Tədarük ediləcək sursatlar ölkənin Silahlı Qüvvələrinin ehtiyatlarından təmin olunacaq.",
@@ -20380,7 +20391,10 @@
   "tg_caption": "🇪🇺 Almaniya yaxın vaxtlarda Ukraynaya \"IRIS-T SLM\" zenit-raket kompleksləri üçün əlavə idarəolunan raketlər tədarük edəcək.\n\nMəlumata görə, hərbi sursatlar Almaniya Silahlı Qüvvələrinin (Bundesver) ehtiyatları hesabına veriləcək. Bununla belə, tədarük olunacaq raketlərin dəqiq sayı hələlik açıqlanmayıb.\n\nXatırladaq ki, Almaniya Ukraynanın Avropadakı əsas donorudur. Ölkə 2022-ci il fevralın 24-dən etibarən Kiyevə mülki sahə üzrə 45,7 milyard avrodan çox, hərbi istiqamətdə isə təxminən 57,8 milyard avro vəsait yönəldib və ya ehtiyatda saxlayıb. Həmçinin Almaniyanın 2027-ci il dövlət büdcəsində Ukraynaya dəstək məqsədilə 12 milyard avroya yaxın vəsaitin nəzərdə tutulduğu qeyd olunur. Rusiya tərəfi isə dəfələrlə Ukraynaya silah ötürülməsinin münaqişənin uzanmasına səbəb olduğunu bildirib.",
   "id": "20261204-001535-02-s",
   "kind": "story",
-  "image": "posts/20261204-001535-02-s.jpg"
+  "image": "posts/20261204-001535-02-s.jpg",
+  "published_at": "2026-12-03T20:22:52.240956+00:00",
+  "instagram_id": "18103532735410210",
+  "permalink": ""
  },
  {
   "created": "2026-12-03T20:19:41.306315+00:00",
@@ -20399,14 +20413,14 @@
  },
  {
   "created": "2026-12-03T20:19:41.306315+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsveçrə Rusiya vətəndaşlarına viza verilməsinin sərtləşdirilməsini dəstəkləyir",
   "summary": "İsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının sərtləşdirilməsi planlarını dəstəkləyir. Məhdudiyyətlərin əsasən turizm məqsədilə səfərlərə şamil olunacağı bildirilir.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4253710.html",
   "sensitive": false,
-  "caption": "İsveçrə Rusiya vətəndaşlarına viza verilməsinin sərtləşdirilməsini dəstəkləyir\n\nİsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının daha da sərtləşdirilməsinə dair planlarını dəstəkləyir. Brüsseldə Aİ-yə üzv ölkələrin daxili işlər nazirlərinin keçirdiyi görüşdə viza verilməsinin əlavə məhdudlaşdırılması müzakirə olunub. Görüşdə iştirak edən İsveçrənin ədliyyə və polis naziri Beat Yans ölkəsinin viza siyasətinin sərtləşdirilməsinə yönəlmiş daha ciddi addımları dəstəklədiyini vurğulayıb. Nəzərdə tutulan məhdudiyyətlər, əsasən, turizm məqsədilə səfərlərə şamil ediləcək. Bununla yanaşı, İsveçrə hökuməti Rusiya vətəndaşlarına verilən vizaların sayının əlavə olaraq azaldılması imkanlarını da qiymətləndirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsveçrə #Avropaİttifaqı #Viza #Rusiya",
+  "caption": "İsveçrə Rusiya vətəndaşlarına viza verilməsinin sərtləşdirilməsini dəstəkləyir\n\nİsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının daha da sərtləşdirilməsinə dair planlarını dəstəkləyir. Brüsseldə Aİ-yə üzv ölkələrin daxili işlər nazirlərinin keçirdiyi görüşdə viza verilməsinin əlavə məhdudlaşdırılması müzakirə olunub. Görüşdə iştirak edən İsveçrənin ədliyyə və polis naziri Beat Yans ölkəsinin viza siyasətinin sərtləşdirilməsinə yönəlmiş daha ciddi addımları dəstəklədiyini vurğulayıb. Nəzərdə tutulan məhdudiyyətlər, əsasən, turizm məqsədilə səfərlərə şamil ediləcək. Bununla yanaşı, İsveçrə hökuməti Rusiya vətəndaşlarına verilən vizaların sayının əlavə olaraq azaldılması imkanlarını da qiymətləndirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/228\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsveçrə #Avropaİttifaqı #Viza #Rusiya",
   "tg_caption": "🏛 İsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının daha da sərtləşdirilməsinə dair planlarını dəstəkləyir.\n\nBrüsseldə Aİ-yə üzv ölkələrin daxili işlər nazirlərinin keçirdiyi görüşdə Rusiya vətəndaşlarına viza verilməsinin əlavə məhdudlaşdırılması üçün nəzərdə tutulan tədbirlər və qanunvericiliyə mümkün dəyişikliklər müzakirə olunub. Görüşdə iştirak edən İsveçrənin ədliyyə və polis naziri Beat Yans ölkəsinin viza siyasətinin sərtləşdirilməsinə yönəlmiş daha ciddi addımları dəstəklədiyini vurğulayıb.\n\nBildirilir ki, nəzərdə tutulan məhdudiyyətlər, əsasən, turizm məqsədilə səfərlərə şamil ediləcək. Eyni zamanda, İsveçrə hökuməti Rusiya vətəndaşlarına verilən vizaların sayının əlavə olaraq azaldılması imkanlarını da qiymətləndirir.",
   "id": "20261204-001535-03-r",
   "kind": "reel",
@@ -20418,11 +20432,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-001535-03-r.jpg"
+  "cover": "20261204-001535-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/228",
+  "published_at": "2026-12-03T20:23:34.361634+00:00",
+  "instagram_id": "18159388903523973",
+  "permalink": "https://www.instagram.com/reel/Dgf-n_vMH7f/"
  },
  {
   "created": "2026-12-03T20:19:41.306315+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsveçrə Rusiya vətəndaşlarına viza verilməsinin sərtləşdirilməsini dəstəkləyir",
   "summary": "İsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının sərtləşdirilməsi planlarını dəstəkləyir. Məhdudiyyətlərin əsasən turizm məqsədilə səfərlərə şamil olunacağı bildirilir.",
@@ -20433,6 +20451,9 @@
   "tg_caption": "🏛 İsveçrə Avropa İttifaqının Rusiya vətəndaşları üçün viza qaydalarının daha da sərtləşdirilməsinə dair planlarını dəstəkləyir.\n\nBrüsseldə Aİ-yə üzv ölkələrin daxili işlər nazirlərinin keçirdiyi görüşdə Rusiya vətəndaşlarına viza verilməsinin əlavə məhdudlaşdırılması üçün nəzərdə tutulan tədbirlər və qanunvericiliyə mümkün dəyişikliklər müzakirə olunub. Görüşdə iştirak edən İsveçrənin ədliyyə və polis naziri Beat Yans ölkəsinin viza siyasətinin sərtləşdirilməsinə yönəlmiş daha ciddi addımları dəstəklədiyini vurğulayıb.\n\nBildirilir ki, nəzərdə tutulan məhdudiyyətlər, əsasən, turizm məqsədilə səfərlərə şamil ediləcək. Eyni zamanda, İsveçrə hökuməti Rusiya vətəndaşlarına verilən vizaların sayının əlavə olaraq azaldılması imkanlarını da qiymətləndirir.",
   "id": "20261204-001535-03-s",
   "kind": "story",
-  "image": "posts/20261204-001535-03-s.jpg"
+  "image": "posts/20261204-001535-03-s.jpg",
+  "published_at": "2026-12-03T20:23:53.579712+00:00",
+  "instagram_id": "17929971414442062",
+  "permalink": ""
  }
 ]
