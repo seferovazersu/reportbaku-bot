@@ -15275,7 +15275,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 54,
+  "count": 55,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -21874,7 +21874,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20261203-064702-02-r.jpg"
+  "cover": "20261203-064702-02-r.jpg",
+  "voice_idx": 2
  },
  {
   "created": "2026-12-03T03:04:10.711747+00:00",
@@ -21908,14 +21909,14 @@
  },
  {
   "created": "2026-12-03T03:05:00.077758+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Göygöl rayon şöbəsinin rəisi Abidin Rüstəmov saxlanılıb",
   "summary": "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Göygöl rayon şöbəsinin rəisi saxlanılıb. Abidin Rüstəmov rüşvət almaqda ittiham olunur.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/gundem/seferberlik-xidmetinin-sobe-reisi-saxlanilib-2",
   "sensitive": true,
-  "caption": "Göygöl rayon şöbəsinin rəisi Abidin Rüstəmov saxlanılıb\n\nSəfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Göygöl rayon şöbəsinin rəisi saxlanılıb. İttihama görə, qurum rəsmisi çağırışçıya hərbi xidmətə möhlət hüququnun verilməsi müqabilində rüşvət alıb. Abidin Rüstəmov Baş Prokuror yanında Korrupsiyaya qarşı Mübarizə Baş İdarəsinin başladığı cinayət işi çərçivəsində tutulub və ona rüşvət alma ittihamı elan edilib. Yaxın vaxtlarda onun barəsində qətimkan tədbirinin seçilməsi məqsədilə məhkəməyə təqdimat göndərilməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #SəfərbərlikXidməti #Göygöl #Korrupsiya #Xəbərlər",
+  "caption": "Göygöl rayon şöbəsinin rəisi Abidin Rüstəmov saxlanılıb\n\nSəfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Göygöl rayon şöbəsinin rəisi saxlanılıb. İttihama görə, qurum rəsmisi çağırışçıya hərbi xidmətə möhlət hüququnun verilməsi müqabilində rüşvət alıb. Abidin Rüstəmov Baş Prokuror yanında Korrupsiyaya qarşı Mübarizə Baş İdarəsinin başladığı cinayət işi çərçivəsində tutulub və ona rüşvət alma ittihamı elan edilib. Yaxın vaxtlarda onun barəsində qətimkan tədbirinin seçilməsi məqsədilə məhkəməyə təqdimat göndərilməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/209\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #SəfərbərlikXidməti #Göygöl #Korrupsiya #Xəbərlər",
   "tg_caption": "🚨 Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Göygöl rayon şöbəsinin rəisi Abidin Rüstəmov saxlanılıb.\n\nBaş Prokuror yanında Korrupsiyaya qarşı Mübarizə Baş İdarəsinin başladığı cinayət işi çərçivəsində tutulan şöbə rəisinə rüşvət alma ittihamı elan olunub. İttihama görə, o, çağırışçıya hərbi xidmətə möhlət hüququnun verilməsi üçün rüşvət alıb.\n\nYaxın zamanlarda Abidin Rüstəmov barəsində qətimkan tədbirinin seçilməsi ilə əlaqədar məhkəməyə təqdimat daxil olacağı gözlənilir.",
   "id": "20261203-064702-03-r",
   "kind": "reel",
@@ -21927,7 +21928,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261203-064702-03-r.jpg"
+  "cover": "20261203-064702-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/209",
+  "published_at": "2026-12-03T03:19:39.325331+00:00",
+  "instagram_id": "17923618500464535",
+  "permalink": "https://www.instagram.com/reel/DgeJc4JBYbR/"
  },
  {
   "created": "2026-12-03T03:05:00.077758+00:00",
