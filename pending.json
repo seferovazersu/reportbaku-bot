@@ -21778,5 +21778,92 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261203-180931-01",
+  "kind": "news",
+  "created": "2026-12-03T14:09:31.602065+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Dekabrın 4-də gözlənilən hava proqnozu açıqlanıb",
+  "summary": "Sabah Bakıda və Abşeron yarımadasında fasilələrlə yağış yağacağı, axşam isə bəzi yerlərdə intensivləşəcəyi gözlənilir. Bölgələrin dağlıq və dağətəyi rayonlarında arabir qar yağacağı, axşam yağıntıların tədricən kəsiləcəyi proqnozlaşdırılır.",
+  "caption_text": "Sabah ölkə ərazisində gözlənilən hava şəraiti ilə bağlı məlumat açıqlanıb. Milli Hidrometeorologiya Xidmətindən verilən xəbərə əsasən, dekabrın 4-də Bakıda və Abşeron yarımadasında bəzi yerlərdə fasilələrlə yağış yağacağı, axşam isə ayrı-ayrı nöqtələrdə qısamüddətli intensivləşəcəyi ehtimal olunur. Paytaxtda şimal-şərq küləyi əsəcək, havanın temperaturu gecə 2-5, gündüz isə 7-9 dərəcə isti olacaq.\n\nAzərbaycanın rayonlarında, əsasən dağlıq və dağətəyi ərazilərdə fasilələrlə yağıntılı hava şəraitinin hökm sürəcəyi, arabir qar yağacağı gözlənilir. Ayrı-ayrı yerlərdə yağıntıların qısamüddətli intensiv olacağı ehtimal edilir, lakin axşam saatlarından etibarən əksər yerlərdə yağıntılar tədricən kəsiləcək. Bəzi bölgələrdə arabir duman müşahidə olunacaq, qərb küləyi əsəcək. Rayonlarda gecə temperaturu 1-4, gündüz 4-7 dərəcə isti, dağlıq ərazilərdə isə gecə 3-8 dərəcə şaxta, gündüz 0-3 dərəcə isti təşkil edəcək.",
+  "tg_caption": "🌦 Sabah Bakıda və bölgələrdə gözlənilən hava proqnozu açıqlanıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına görə, dekabrın 4-də Bakıda və Abşeron yarımadasında bəzi yerlərdə fasilələrlə yağış yağacağı gözlənilir. Axşam yarımadanın ayrı-ayrı yerlərində yağıntının qısamüddətli intensivləşəcəyi ehtimalı var. Paytaxtda şimal-şərq küləyi əsəcək, havanın temperaturu gecə 2-5°, gündüz 7-9° isti olacaq. Atmosfer təzyiqi 763 mm civə sütunu, nisbi rütubət 70-80 faiz təşkil edəcək.\n\nAzərbaycanın əsasən dağlıq və dağətəyi rayonlarında fasilələrlə yağıntılı hava şəraitinin olacağı, arabir qar yağacağı gözlənilir. Ayrı-ayrı yerlərdə yağıntının qısamüddətli intensiv olacağı ehtimalı var və axşam əksər yerlərdə yağıntılar tədricən kəsiləcək. Bəzi yerlərdə arabir duman müşahidə olunacaq, qərb küləyi əsəcək. Bölgələrdə havanın temperaturu gecə 1-4° isti, gündüz 4-7° isti, dağlarda isə gecə 3-8° şaxta, gündüz 0-3° isti olacaq.",
+  "voiceover": "Dekabrın 4-də gözlənilən hava proqnozu açıqlanıb. Bakıda və Abşeron yarımadasında fasilələrlə yağış yağacağı, axşam isə bəzi yerlərdə intensivləşəcəyi gözlənilir. Paytaxtda havanın temperaturu gecə 2-5, gündüz 7-9 dərəcə isti olacaq. Dağlıq rayonlarda arabir qar yağacağı, gecə 3-8 dərəcə şaxta olacağı proqnozlaşdırılır.",
+  "hashtags": [
+   "#havaproqnozu",
+   "#Meteo",
+   "#Baki",
+   "#Azerbaycan"
+  ],
+  "highlight": [
+   "Dekabrın 4-də",
+   "hava proqnozu"
+  ],
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "source_title": "Sabahın hava proqnozu açıqlanıb",
+  "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-40",
+  "sensitive": false,
+  "card_id": 3327
+ },
+ {
+  "id": "20261203-180931-02",
+  "kind": "news",
+  "created": "2026-12-03T14:09:31.602065+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "Texnopark rezidentləri ilə yeni qanunvericilikdəki güzəştlər və imkanlar müzakirə edilib",
+  "summary": "İnnovasiya və Rəqəmsal İnkişaf Agentliyinin təşkil etdiyi tədbirdə 150 texnopark rezidenti iştirak edib. Görüşdə 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri və güzəştlər müzakirə olunub.",
+  "caption_text": "İnnovasiya və Rəqəmsal İnkişaf Agentliyinin təşəbbüsü ilə \"Texnopark Meet-Up\" tədbiri keçirilib. Tədbirdə 150 texnopark rezidenti, texnologiya şirkətlərinin nümayəndələri, startaplar, sahibkarlar və innovasiya ekosisteminin 300-ə yaxın nümayəndəsi qatılıb.\n\nGörüş zamanı 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri nəzərdən keçirilib. Eyni zamanda, texnopark rezidentləri üçün yeni güzəştlər və texnoloji sahibkarlığın inkişafı istiqamətində yaradılan imkanlar müzakirə olunub.",
+  "tg_caption": "💻 İnnovasiya və Rəqəmsal İnkişaf Agentliyinin təşəbbüsü ilə \"Texnopark Meet-Up\" tədbiri baş tutub. Tədbirdə 150 texnopark rezidenti, texnologiya şirkətlərinin nümayəndələri, startaplar, sahibkarlar və ümumilikdə innovasiya ekosisteminin 300-ə yaxın nümayəndəsi iştirak edib.\n\nGörüş çərçivəsində 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri müzakirə olunub. Həmçinin texnopark rezidentləri üçün yeni güzəştlər və texnoloji sahibkarlığın inkişafı istiqamətində yaradılan imkanlar ətrafında fikir mübadiləsi aparılıb.",
+  "voiceover": "İnnovasiya və Rəqəmsal İnkişaf Agentliyinin təşəbbüsü ilə Texnopark Meet-Up tədbiri keçirilib. Görüşdə 150 texnopark rezidenti və 300-ə yaxın ekosistem nümayəndəsi iştirak edib. Tədbirdə 2027-ci il yanvarın 1-dən qüvvəyə minəcək qanunvericilik dəyişiklikləri müzakirə olunub.",
+  "hashtags": [
+   "#Texnopark",
+   "#İRİA",
+   "#İnnovasiya",
+   "#Texnologiya"
+  ],
+  "highlight": [
+   "Texnopark rezidentləri",
+   "qanunvericilik"
+  ],
+  "source_note": "Mənbə: Oxu.az",
+  "source_title": "Texnopark rezidentləri ilə növbəti görüşdə yeni qanunvericiliyin yaratdığı imkanlar və İKT sektorunun inkişaf perspektivləri müzakirə edilib",
+  "link": "https://oxu.az/digar/texnopark-rezidentleri-ile-novbeti-gorusde-yeni-qanunvericiliyin-yaratdigi-imkanlar-ve-ikt-sektorunun-inkisaf-perspektivleri-muzakire-edilib",
+  "sensitive": false,
+  "card_id": 3328
+ },
+ {
+  "id": "20261203-180931-03",
+  "kind": "news",
+  "created": "2026-12-03T14:09:31.602065+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Polşanın Rusiya ilə sərhədi müvəqqəti bağlaması təklif edilib",
+  "summary": "Polşanın Avropa Korpusunun keçmiş komandanı Yaroslav Qromadzinski Rusiya ilə sərhədin bağlanmasını təklif edib. O, nəqliyyat əlaqəsinin bir həftəlik dayandırılmasının vacibliyini bildirib.",
+  "caption_text": "Polşanın Avropa Korpusunun keçmiş komandanı, general Yaroslav Qromadzinski ölkəyə Rusiya ilə sərhədi müvəqqəti bağlamağı təklif edib. Bu barədə yerli mətbuat məlumat yayıb.\n\nGeneral qeyd edib ki, Rusiya mövcud vəziyyətin böhranla nəticələnə biləcəyini anlamalıdır. Onun sözlərinə görə, Moskvaya hərəkətlərinin ciddi nəticələrə səbəb olacağını göstərmək üçün dəmir yolu və avtomobil nəqliyyatı əlaqəsini bir həftəlik dayandırmaq olardı.",
+  "tg_caption": "🇪🇺 Polşanın Avropa Korpusunun keçmiş komandanı, general Yaroslav Qromadzinski ölkəyə Rusiya ilə sərhədi müvəqqəti bağlamağı təklif edib.\n\nİddiaya görə, Rusiya hazırkı situasiyanın böhranla nəticələnə biləcəyini anlamalıdır. General hesab edir ki, Moskvaya təzyiq göstərmək məqsədilə nəqliyyat əlaqələrini məhdudlaşdırmaq lazımdır.\n\n“Moskvaya onun hərəkətlərinin ciddi nəticələrə səbəb olacağını göstərmək üçün dəmir yolu və avtomobil nəqliyyatı əlaqəsini bir həftəlik dayandırmaq olardı”, - deyə Qromadzinski qeyd edib.",
+  "voiceover": "Polşanın keçmiş komandanı Yaroslav Qromadzinski Rusiya ilə sərhədin bir həftəlik bağlanmasını təklif edib. O bildirib ki, bu addım Moskvaya hərəkətlərinin ciddi nəticələrə səbəb olacağını göstərmək üçün atılmalıdır.",
+  "hashtags": [
+   "#Polşa",
+   "#Rusiya",
+   "#sərhəd",
+   "#siyasət"
+  ],
+  "highlight": [
+   "Polşanın",
+   "Rusiya"
+  ],
+  "source_note": "Mənbə: Publika",
+  "source_title": "Bu ölkədən Moskvaya mesaj: Rusiya ilə sərhəd bağlana bilər",
+  "link": "https://publika.az/news/dunya/651390.html",
+  "sensitive": false,
+  "card_id": 3329
  }
 ]
