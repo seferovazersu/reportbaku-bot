@@ -21740,5 +21740,43 @@
   "id": "20261203-175055-u-s",
   "kind": "story",
   "image": "posts/20261203-175055-u-s.jpg"
+ },
+ {
+  "id": "20261203-175534-u",
+  "kind": "news",
+  "created": "2026-12-03T13:55:34.583428+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📍 Hal-hazırda yollardakı vəziyyət:\n\n 1. Neftçilər prospekti, Yusif Səfərov küçəsi istiqamətində;\n 2. Üzeyir Hacıbəyli küçəsi, Azadlıq prospekti ilə kəsişməyə qədər;\n 3. 28 May küçəsi, Puşkin küçəsi ilə kəsişmədən Rəşid Behbudov küçəsi ilə kəsişməyə qədər;\n 4. Dənizkənarı küçəsi, Bayraq Meydanının qarşısından “Azneft” dairəsi istiqamətində;\n 5. Niyazi küçəsi, “Azneft” dairəsi istiqamətində;\n 6. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində; \n 7. Yusif Səfərov küçəsi, Heydər Əliyev prospekti istiqamətində;\n 8. Xətai prospekti, Heydər Əliyev prospekti istiqamətində;\n 9. Tbilisi prospekti, “20 Yanvar” metro stansiyasından mərkəz istiqamətində;\n 10. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;\n 11. Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən “20 Yanvar” metro stansiyası istiqamətində;\n 12. Ziya Bünyadov prospekti, Əbdülvahab Salamzadə küçəsi ilə kəsişmədən Əhməd Rəcəbli küçəsi istiqamətində;\n 13. Bakı-Sumqayıt şosesi, “Xırdalan” dairəsi istiqamətində;\n 14. Mikayıl Müşfiq küçəsi, “Badamdar” dairəsindən 20 nörməli məktəb-lisey istiqamətində;\n 15. Koroğlu Rəhimov küçəsi, Ak. Həsən Əliyev küçəsi ilə kəsişmədən Heydər Əliyev prospekti istiqamətində;\n 16. Rəşid Behbudov küçəsi, Mərkəzi Bank istiqamətində sıxlıq müşahidə olunur.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIM62sRczuezW7J6MSKEqQGmRBm0SPgAAJOKWsbl7iJSEzs0IDbJnK1AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIM7GsRczucFoJjDNTM23kLAALius_hAAJPKWsbl7iJSNJ-FmmHeEKoAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIM7WsRczuqj-sTBEbboguru8G84PznAAJQKWsbl7iJSPcE63M1-_9pAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIM7msRczudC3oDdQFcL8Fx5FR6vcY-AAJRKWsbl7iJSLefmBXk6MG8AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📍 Hal-hazırda yollardakı vəziyyət:\n\n 1. Neftçilər prospekti, Yusif Səfərov küçəsi istiqamə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📍 Hal-hazırda yollardakı vəziyyət:\n\n 1. Neftçilər prospekti, Yusif Səfərov küçəsi istiqamətində;\n 2. Üzeyir Hacıbəyli kü",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
