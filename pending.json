@@ -18489,7 +18489,7 @@
   "id": "20261205-000916-01",
   "kind": "news",
   "created": "2026-12-04T20:09:16.061234+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -18510,13 +18510,15 @@
   "source_title": "Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşından ilk açıqlama",
   "link": "https://publika.az/news/magazin1/651624.html",
   "sensitive": false,
-  "card_id": 3570
+  "card_id": 3570,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261205-000916-02",
   "kind": "news",
   "created": "2026-12-04T20:09:16.061234+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -18536,13 +18538,15 @@
   "source_title": "Gəlib evdə “lövbər salan” qonaqları nəzakətlə necə yola salmaq olar?",
   "link": "https://sia.az/az/news/social/1378689.html",
   "sensitive": false,
-  "card_id": 3571
+  "card_id": 3571,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261205-000916-03",
   "kind": "news",
   "created": "2026-12-04T20:09:16.061234+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İDMAN",
@@ -18566,6 +18570,167 @@
   "source_title": "Криштиану Роналду забил 988-й гол в карьере",
   "link": "https://news.day.az/sport/1879417.html",
   "sensitive": false,
-  "card_id": 3572
+  "card_id": 3572,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-04T20:14:15.457331+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama",
+  "summary": "Xanəndə Pərviz Qasımovun İstanbuldakı görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama verib. O, şəxsi həyatı ilə bağlı qərarları ictimai təzyiq altında vermədiyini bildirib. Firuzə Məmmədova övladının psixoloji rahatlığının hər şeydən üstün olduğunu qeyd edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin1/651624.html",
+  "sensitive": false,
+  "caption": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama\n\nÖlkə gündəmində müzakirələrə səbəb olan xanəndə Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşı Firuzə Məmmədova açıqlama yayıb. Firuzə Məmmədova bildirib ki, şəxsi həyatı ilə bağlı qərarları sosial şəbəkələrin və ictimai təzyiqin təsiri altında vermir. O, ailəsində baş verənləri ictimaiyyətə izah etmək məcburiyyətində olmadığını vurğulayıb. Ən həssas məqamın övladının psixoloji rahatlığı olduğunu qeyd edən Firuzə Məmmədova hər kəsən şəxsi həyata və məxfiliyə hörmətlə yanaşmağı xahiş edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PərvizQasımov #ŞouBiznes #Xəbərlər",
+  "tg_caption": "🏛 Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşından açıqlama\n\nXanəndə Pərviz Qasımovun İstanbulda lentə alınan görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama ilə çıxış edib. O, sosial şəbəkələrdə yayılan görüntülərdən və yaranan müzakirələrdən xəbərdar olduğunu bildirib.\n\nFiruzə Məmmədovanın sözlərinə görə, onun həyatdakı mövqeyi baş verən hadisələrlə ölçülmür və şəxsi həyatla bağlı qərarlar ictimai təzyiq altında verilmir. O qeyd edib ki, heç kimin qarşısında özünü sübut etmək və ailədə baş verənləri izah etmək məcburiyyətində deyil. Ən həssas məqamın övladın psixoloji rahatlığı olduğunu vurğulayan Firuzə Məmmədova hər kəsdən məxfiliyə hörmətlə yanaşmağı xahiş edib.",
+  "id": "20261205-000916-01-p",
+  "kind": "post",
+  "image": "posts/20261205-000916-01-p.jpg"
+ },
+ {
+  "created": "2026-12-04T20:14:15.457331+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama",
+  "summary": "Xanəndə Pərviz Qasımovun İstanbuldakı görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama verib. O, şəxsi həyatı ilə bağlı qərarları ictimai təzyiq altında vermədiyini bildirib. Firuzə Məmmədova övladının psixoloji rahatlığının hər şeydən üstün olduğunu qeyd edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin1/651624.html",
+  "sensitive": false,
+  "caption": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama\n\nÖlkə gündəmində müzakirələrə səbəb olan xanəndə Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşı Firuzə Məmmədova açıqlama yayıb. Firuzə Məmmədova bildirib ki, şəxsi həyatı ilə bağlı qərarları sosial şəbəkələrin və ictimai təzyiqin təsiri altında vermir. O, ailəsində baş verənləri ictimaiyyətə izah etmək məcburiyyətində olmadığını vurğulayıb. Ən həssas məqamın övladının psixoloji rahatlığı olduğunu qeyd edən Firuzə Məmmədova hər kəsən şəxsi həyata və məxfiliyə hörmətlə yanaşmağı xahiş edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PərvizQasımov #ŞouBiznes #Xəbərlər",
+  "tg_caption": "🏛 Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşından açıqlama\n\nXanəndə Pərviz Qasımovun İstanbulda lentə alınan görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama ilə çıxış edib. O, sosial şəbəkələrdə yayılan görüntülərdən və yaranan müzakirələrdən xəbərdar olduğunu bildirib.\n\nFiruzə Məmmədovanın sözlərinə görə, onun həyatdakı mövqeyi baş verən hadisələrlə ölçülmür və şəxsi həyatla bağlı qərarlar ictimai təzyiq altında verilmir. O qeyd edib ki, heç kimin qarşısında özünü sübut etmək və ailədə baş verənləri izah etmək məcburiyyətində deyil. Ən həssas məqamın övladın psixoloji rahatlığı olduğunu vurğulayan Firuzə Məmmədova hər kəsdən məxfiliyə hörmətlə yanaşmağı xahiş edib.",
+  "id": "20261205-000916-01-r",
+  "kind": "reel",
+  "video": "20261205-000916-01-r.mp4",
+  "voiceover": "Xanəndə Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşı Firuzə Məmmədova açıqlama verib. O, şəxsi həyatı ilə bağlı qərarları ictimai təzyiq altında vermədiyini bildirib. Firuzə Məmmədova övladının psixoloji rahatlığının hər şeydən üstün olduğunu qeyd edərək məxfiliyə hörmət göstərilməsini xahiş edib.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIN9WsTHqCfCxVNLZ64eObMYUoT33mAAAKxIWsb9SagSM_UF4wReXLQAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261205-000916-01-r.jpg"
+ },
+ {
+  "created": "2026-12-04T20:14:15.457331+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama",
+  "summary": "Xanəndə Pərviz Qasımovun İstanbuldakı görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama verib. O, şəxsi həyatı ilə bağlı qərarları ictimai təzyiq altında vermədiyini bildirib. Firuzə Məmmədova övladının psixoloji rahatlığının hər şeydən üstün olduğunu qeyd edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin1/651624.html",
+  "sensitive": false,
+  "caption": "Pərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama\n\nÖlkə gündəmində müzakirələrə səbəb olan xanəndə Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşı Firuzə Məmmədova açıqlama yayıb. Firuzə Məmmədova bildirib ki, şəxsi həyatı ilə bağlı qərarları sosial şəbəkələrin və ictimai təzyiqin təsiri altında vermir. O, ailəsində baş verənləri ictimaiyyətə izah etmək məcburiyyətində olmadığını vurğulayıb. Ən həssas məqamın övladının psixoloji rahatlığı olduğunu qeyd edən Firuzə Məmmədova hər kəsən şəxsi həyata və məxfiliyə hörmətlə yanaşmağı xahiş edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PərvizQasımov #ŞouBiznes #Xəbərlər",
+  "tg_caption": "🏛 Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşından açıqlama\n\nXanəndə Pərviz Qasımovun İstanbulda lentə alınan görüntülərindən sonra həyat yoldaşı Firuzə Məmmədova açıqlama ilə çıxış edib. O, sosial şəbəkələrdə yayılan görüntülərdən və yaranan müzakirələrdən xəbərdar olduğunu bildirib.\n\nFiruzə Məmmədovanın sözlərinə görə, onun həyatdakı mövqeyi baş verən hadisələrlə ölçülmür və şəxsi həyatla bağlı qərarlar ictimai təzyiq altında verilmir. O qeyd edib ki, heç kimin qarşısında özünü sübut etmək və ailədə baş verənləri izah etmək məcburiyyətində deyil. Ən həssas məqamın övladın psixoloji rahatlığı olduğunu vurğulayan Firuzə Məmmədova hər kəsdən məxfiliyə hörmətlə yanaşmağı xahiş edib.",
+  "id": "20261205-000916-01-s",
+  "kind": "story",
+  "image": "posts/20261205-000916-01-s.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:15.579590+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?",
+  "summary": "TIME nəşri uzun müddət qalan qonaqları evdən nəzakətlə yola salmağın üsullarını dərc edib. Mütəxəssislər əvvəlcədən vaxt çərçivəsi təyin etməyi və birbaşa ünsiyyət qurmağı məsləhət görürlər.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/social/1378689.html",
+  "sensitive": false,
+  "caption": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək istəməyən qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib. Jurnalist Angela Haupt mütəxəssislərdən tövsiyələr toplayıb. Məsləhətçilər dəvətnamədə əvvəlcədən vaxt çərçivəsi təyin etməyi, musiqini söndürməyi və ya təbii sonluq yaratmaq üçün desert qablaşdırmağı tövsiyə edirlər. Qonaq dolayı siqnallara başa düşməsə, birbaşa vidalaşmaq vaxtının gəldiyini bildirmək olar. Həmçinin sərhədləri qorumaq üçün görüşün bitməsinə az qala xəbərdarlıq etmək və ya sərxoş qonağa taksi çağırmaq məsləhət görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qonaq #etika #cemiyyet #xeberler",
+  "tg_caption": "👥 Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək niyyətində olmayan qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib.\n\nMütəxəssislər dəvətnamədə görüşün bitmə vaxtını əvvəlcədən göstərməyi məsləhət görürlər. Axşamın sonuna yaxın musiqini söndürmək, desert qablaşdırmaq və ya girişdə palto saxlamaq kimi üsullardan istifadə etmək olar. Əgər qonaq işarələri anlamırsa, birbaşa olaraq istirahət vaxtının gəldiyini bildirmək tövsiyə edilir. Söhbəti bitirmək üçün ertəsi gün zəng etməyi təklif etmək də mümkündür. Sükan arxasına keçəcək sərxoş qonaqlar üçün isə taksi çağırıb maşını gözləmək vacibdir.",
+  "id": "20261205-000916-02-p",
+  "kind": "post",
+  "image": "posts/20261205-000916-02-p.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:15.579590+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?",
+  "summary": "TIME nəşri uzun müddət qalan qonaqları evdən nəzakətlə yola salmağın üsullarını dərc edib. Mütəxəssislər əvvəlcədən vaxt çərçivəsi təyin etməyi və birbaşa ünsiyyət qurmağı məsləhət görürlər.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/social/1378689.html",
+  "sensitive": false,
+  "caption": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək istəməyən qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib. Jurnalist Angela Haupt mütəxəssislərdən tövsiyələr toplayıb. Məsləhətçilər dəvətnamədə əvvəlcədən vaxt çərçivəsi təyin etməyi, musiqini söndürməyi və ya təbii sonluq yaratmaq üçün desert qablaşdırmağı tövsiyə edirlər. Qonaq dolayı siqnallara başa düşməsə, birbaşa vidalaşmaq vaxtının gəldiyini bildirmək olar. Həmçinin sərhədləri qorumaq üçün görüşün bitməsinə az qala xəbərdarlıq etmək və ya sərxoş qonağa taksi çağırmaq məsləhət görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qonaq #etika #cemiyyet #xeberler",
+  "tg_caption": "👥 Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək niyyətində olmayan qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib.\n\nMütəxəssislər dəvətnamədə görüşün bitmə vaxtını əvvəlcədən göstərməyi məsləhət görürlər. Axşamın sonuna yaxın musiqini söndürmək, desert qablaşdırmaq və ya girişdə palto saxlamaq kimi üsullardan istifadə etmək olar. Əgər qonaq işarələri anlamırsa, birbaşa olaraq istirahət vaxtının gəldiyini bildirmək tövsiyə edilir. Söhbəti bitirmək üçün ertəsi gün zəng etməyi təklif etmək də mümkündür. Sükan arxasına keçəcək sərxoş qonaqlar üçün isə taksi çağırıb maşını gözləmək vacibdir.",
+  "id": "20261205-000916-02-r",
+  "kind": "reel",
+  "video": "20261205-000916-02-r.mp4",
+  "voiceover": "TIME nəşri evdə uzun müddət qalan qonaqları nəzakətlə yola salmağın yollarını açıqlayıb. Mütəxəssislər əvvəlcədən vaxt çərçivəsi təyin etməyi və birbaşa ünsiyyət qurmağı məsləhət görürlər.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIN9msTHrSTxy7gdtTWCBFQT1TaaBNiAAKyIWsb9SagSEOOV1UBroLlAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261205-000916-02-r.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:15.579590+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?",
+  "summary": "TIME nəşri uzun müddət qalan qonaqları evdən nəzakətlə yola salmağın üsullarını dərc edib. Mütəxəssislər əvvəlcədən vaxt çərçivəsi təyin etməyi və birbaşa ünsiyyət qurmağı məsləhət görürlər.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/social/1378689.html",
+  "sensitive": false,
+  "caption": "Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək istəməyən qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib. Jurnalist Angela Haupt mütəxəssislərdən tövsiyələr toplayıb. Məsləhətçilər dəvətnamədə əvvəlcədən vaxt çərçivəsi təyin etməyi, musiqini söndürməyi və ya təbii sonluq yaratmaq üçün desert qablaşdırmağı tövsiyə edirlər. Qonaq dolayı siqnallara başa düşməsə, birbaşa vidalaşmaq vaxtının gəldiyini bildirmək olar. Həmçinin sərhədləri qorumaq üçün görüşün bitməsinə az qala xəbərdarlıq etmək və ya sərxoş qonağa taksi çağırmaq məsləhət görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qonaq #etika #cemiyyet #xeberler",
+  "tg_caption": "👥 Uzun müddət qalan qonaqları nəzakətlə necə yola salmaq olar?\n\nTIME nəşri evdə uzun müddət qalan və getmək niyyətində olmayan qonaqları nəzakətlə necə yola salmaq barədə məsləhətlər dərc edib.\n\nMütəxəssislər dəvətnamədə görüşün bitmə vaxtını əvvəlcədən göstərməyi məsləhət görürlər. Axşamın sonuna yaxın musiqini söndürmək, desert qablaşdırmaq və ya girişdə palto saxlamaq kimi üsullardan istifadə etmək olar. Əgər qonaq işarələri anlamırsa, birbaşa olaraq istirahət vaxtının gəldiyini bildirmək tövsiyə edilir. Söhbəti bitirmək üçün ertəsi gün zəng etməyi təklif etmək də mümkündür. Sükan arxasına keçəcək sərxoş qonaqlar üçün isə taksi çağırıb maşını gözləmək vacibdir.",
+  "id": "20261205-000916-02-s",
+  "kind": "story",
+  "image": "posts/20261205-000916-02-s.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:40.625676+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu",
+  "summary": "Portuqaliyalı hücumçu Kriştianu Ronaldu Səudiyyə Ərəbistanı çempionatının oyununda karyerasında 988-ci qoluna imza atıb. Onun çıxış etdiyi \"Əl-Nəsr\" qələbə sayəsində 34 xal toplayaraq turnir cədvəlində ikinci pilləyə yüksəlib.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/sport/1879417.html",
+  "sensitive": false,
+  "caption": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu\n\nPortuqaliyalı hücumçu Kriştianu Ronaldu karyerasında vurduğu qolların sayını 988-ə çatdırıb. Səudiyyə Ərəbistanı çempionatının 14-cü turu çərçivəsində keçirilən ev matçında \"Əl-Nəsr\" \"Əl-Kadisiyə\" ilə qarşılaşıb. Görüşdə 41 yaşlı futbolçu 61-ci dəqiqədə fərqlənib və onun vurduğu top matçda yeganə olub. Bu qələbə nəticəsində \"Əl-Nəsr\" 34 xal toplayaraq rəqibini qabaqlayıb və turnir cədvəlində ikinci yerə çıxıb. \"Əl-Kadisiyanın\" isə 34 xaldan sonra 31 xalı qalıb. Növbəti turda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şababı\" qəbul edəcək, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\" ilə oynayacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #KriştianuRonaldu #ƏlNəsr #Futbol #SəudiyyəƏrəbistanı",
+  "tg_caption": "⚽️ Kriştianu Ronaldu karyerasında 988-ci qoluna imza atıb.\n\nSəudiyyə Ərəbistanı çempionatının 14-cü turunun ev matçında \"Əl-Nəsr\" \"Əl-Kadisiya\" ilə üz-üzə gəlib. Qarşılaşmanın 61-ci dəqiqəsində fərqlənən 41 yaşlı hücumçu komandasına qələbə qazandırıb. Bu qol matçda yeganə olub və \"Əl-Nəsr\"ə 3 xal qazandırıb.\n\nQələbədən sonra xalını 34-ə çatdıran \"Əl-Nəsr\" turnir cədvəlində ikinci pilləyə yüksəlib. 31 xalı qalan \"Əl-Kadisiya\" isə mövqeyini dəyişib. Çempionatın növbəti turunda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şabab\" ilə qarşılaşacaq, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\"ı qəbul edəcək.",
+  "id": "20261205-000916-03-p",
+  "kind": "post",
+  "image": "posts/20261205-000916-03-p.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:40.625676+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu",
+  "summary": "Portuqaliyalı hücumçu Kriştianu Ronaldu Səudiyyə Ərəbistanı çempionatının oyununda karyerasında 988-ci qoluna imza atıb. Onun çıxış etdiyi \"Əl-Nəsr\" qələbə sayəsində 34 xal toplayaraq turnir cədvəlində ikinci pilləyə yüksəlib.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/sport/1879417.html",
+  "sensitive": false,
+  "caption": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu\n\nPortuqaliyalı hücumçu Kriştianu Ronaldu karyerasında vurduğu qolların sayını 988-ə çatdırıb. Səudiyyə Ərəbistanı çempionatının 14-cü turu çərçivəsində keçirilən ev matçında \"Əl-Nəsr\" \"Əl-Kadisiyə\" ilə qarşılaşıb. Görüşdə 41 yaşlı futbolçu 61-ci dəqiqədə fərqlənib və onun vurduğu top matçda yeganə olub. Bu qələbə nəticəsində \"Əl-Nəsr\" 34 xal toplayaraq rəqibini qabaqlayıb və turnir cədvəlində ikinci yerə çıxıb. \"Əl-Kadisiyanın\" isə 34 xaldan sonra 31 xalı qalıb. Növbəti turda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şababı\" qəbul edəcək, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\" ilə oynayacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #KriştianuRonaldu #ƏlNəsr #Futbol #SəudiyyəƏrəbistanı",
+  "tg_caption": "⚽️ Kriştianu Ronaldu karyerasında 988-ci qoluna imza atıb.\n\nSəudiyyə Ərəbistanı çempionatının 14-cü turunun ev matçında \"Əl-Nəsr\" \"Əl-Kadisiya\" ilə üz-üzə gəlib. Qarşılaşmanın 61-ci dəqiqəsində fərqlənən 41 yaşlı hücumçu komandasına qələbə qazandırıb. Bu qol matçda yeganə olub və \"Əl-Nəsr\"ə 3 xal qazandırıb.\n\nQələbədən sonra xalını 34-ə çatdıran \"Əl-Nəsr\" turnir cədvəlində ikinci pilləyə yüksəlib. 31 xalı qalan \"Əl-Kadisiya\" isə mövqeyini dəyişib. Çempionatın növbəti turunda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şabab\" ilə qarşılaşacaq, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\"ı qəbul edəcək.",
+  "id": "20261205-000916-03-r",
+  "kind": "reel",
+  "video": "20261205-000916-03-r.mp4",
+  "voiceover": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu. Səudiyyə Ərəbistanı çempionatında \"Əl-Nəsr\"in heyətində çıxış edən 41 yaşlı hücumçu \"Əl-Kadisiya\" ilə oyunda 61-ci dəqiqədə fərqləndi. Bu qələbə komandanın turnir cədvəlində ikinci yerə yüksəlməsini təmin etdi.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIN92sTHsPweDc6BVarXDMq6ivdR2cfAAKzIWsb9SagSFyqlWpVcyonAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261205-000916-03-r.jpg"
+ },
+ {
+  "created": "2026-12-04T20:15:40.625676+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu",
+  "summary": "Portuqaliyalı hücumçu Kriştianu Ronaldu Səudiyyə Ərəbistanı çempionatının oyununda karyerasında 988-ci qoluna imza atıb. Onun çıxış etdiyi \"Əl-Nəsr\" qələbə sayəsində 34 xal toplayaraq turnir cədvəlində ikinci pilləyə yüksəlib.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/sport/1879417.html",
+  "sensitive": false,
+  "caption": "Kriştianu Ronaldu karyerasında 988-ci qolunu vurdu\n\nPortuqaliyalı hücumçu Kriştianu Ronaldu karyerasında vurduğu qolların sayını 988-ə çatdırıb. Səudiyyə Ərəbistanı çempionatının 14-cü turu çərçivəsində keçirilən ev matçında \"Əl-Nəsr\" \"Əl-Kadisiyə\" ilə qarşılaşıb. Görüşdə 41 yaşlı futbolçu 61-ci dəqiqədə fərqlənib və onun vurduğu top matçda yeganə olub. Bu qələbə nəticəsində \"Əl-Nəsr\" 34 xal toplayaraq rəqibini qabaqlayıb və turnir cədvəlində ikinci yerə çıxıb. \"Əl-Kadisiyanın\" isə 34 xaldan sonra 31 xalı qalıb. Növbəti turda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şababı\" qəbul edəcək, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\" ilə oynayacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #KriştianuRonaldu #ƏlNəsr #Futbol #SəudiyyəƏrəbistanı",
+  "tg_caption": "⚽️ Kriştianu Ronaldu karyerasında 988-ci qoluna imza atıb.\n\nSəudiyyə Ərəbistanı çempionatının 14-cü turunun ev matçında \"Əl-Nəsr\" \"Əl-Kadisiya\" ilə üz-üzə gəlib. Qarşılaşmanın 61-ci dəqiqəsində fərqlənən 41 yaşlı hücumçu komandasına qələbə qazandırıb. Bu qol matçda yeganə olub və \"Əl-Nəsr\"ə 3 xal qazandırıb.\n\nQələbədən sonra xalını 34-ə çatdıran \"Əl-Nəsr\" turnir cədvəlində ikinci pilləyə yüksəlib. 31 xalı qalan \"Əl-Kadisiya\" isə mövqeyini dəyişib. Çempionatın növbəti turunda \"Əl-Nəsr\" dekabrın 12-də \"Əl-Şabab\" ilə qarşılaşacaq, \"Əl-Kadisiya\" isə dekabrın 11-də evdə \"Əl-Faht\"ı qəbul edəcək.",
+  "id": "20261205-000916-03-s",
+  "kind": "story",
+  "image": "posts/20261205-000916-03-s.jpg"
  }
 ]
