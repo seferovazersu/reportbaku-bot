@@ -9225,7 +9225,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 82,
+  "count": 85,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19545,14 +19545,14 @@
  },
  {
   "created": "2026-12-04T10:44:46.102560+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Instagram süni intellekt məzmunları ilə bağlı qaydaları sərtləşdirir",
   "summary": "Instagram süni intellektlə hazırlanan realistik materialların işarələnməməsi halında tövsiyələr bölməsindən kənarlaşdırılacağını açıqlayıb. Qaydaları təkrar pozan hesabların tövsiyələrdən məhrum olacağı bildirilib.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1879251.html",
   "sensitive": false,
-  "caption": "Instagram süni intellekt məzmunları ilə bağlı qaydaları sərtləşdirir\n\nInstagram süni intellekt vasitəsilə yaradılan realistik foto, video və audio paylaşımların işarələnməsi qaydalarını sərtləşdirir. Yeni tələbə görə, süni intellektlə hazırlanan və real görüntülərlə qarışdırıla bilən materiallar müvafiq nişan olmadan paylaşılarsa, tövsiyələr bölməsində yer almayacaq. Bu dəyişiklik cizgi filmlərinə, illüstrasiyalara və kiçik redaktələrə şamil edilmir. Platforma süni intellekt izləri aşkarladığı hallarda istifadəçilərə xəbərdarlıq edəcək. Qaydaları dəfələrlə pozan hesablar isə tövsiyələrdən tamamilə kənarlaşdırıla bilər. Eyni zamanda, sosial şəbəkə real kamera ilə çəkilən paylaşımlar üçün \"Kamera ilə çəkilib\" nişanının tətbiqini də sınaqdan keçirməyə başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Instagram #Süniİntellekt #SosialŞəbəkə",
+  "caption": "Instagram süni intellekt məzmunları ilə bağlı qaydaları sərtləşdirir\n\nInstagram süni intellekt vasitəsilə yaradılan realistik foto, video və audio paylaşımların işarələnməsi qaydalarını sərtləşdirir. Yeni tələbə görə, süni intellektlə hazırlanan və real görüntülərlə qarışdırıla bilən materiallar müvafiq nişan olmadan paylaşılarsa, tövsiyələr bölməsində yer almayacaq. Bu dəyişiklik cizgi filmlərinə, illüstrasiyalara və kiçik redaktələrə şamil edilmir. Platforma süni intellekt izləri aşkarladığı hallarda istifadəçilərə xəbərdarlıq edəcək. Qaydaları dəfələrlə pozan hesablar isə tövsiyələrdən tamamilə kənarlaşdırıla bilər. Eyni zamanda, sosial şəbəkə real kamera ilə çəkilən paylaşımlar üçün \"Kamera ilə çəkilib\" nişanının tətbiqini də sınaqdan keçirməyə başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/238\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Instagram #Süniİntellekt #SosialŞəbəkə",
   "tg_caption": "📱 Instagram süni intellektlə yaradılan məzmunların işarələnməsi qaydalarını sərtləşdirir.\n\nYeni tənzimləmələrə əsasən, süni intellekt vasitəsilə hazırlanan və real görüntülərdən seçilməsi çətin olan materiallar müvafiq nişanla işarələnmədikdə tövsiyələr bölməsində göstərilməyəcək. Sözügedən qayda cizgi filmlərinə, müxtəlif illüstrasiyalara və kiçik redaktələrə şamil olunmur.\n\nSistem süni intellekt izləri aşkar etdikdə istifadəçiyə xəbərdarlıq göndərəcək. Qaydaların təkrar pozulması halında isə hesablar tövsiyələrdən kənarlaşdırılacaq. Bunlarla yanaşı, platforma real kamera ilə çəkilən paylaşımlar üçün xüsusi \"Kamera ilə çəkilib\" nişanını da sınaqdan keçirir.",
   "id": "20261204-143237-01-r",
   "kind": "reel",
@@ -19564,11 +19564,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-143237-01-r.jpg"
+  "cover": "20261204-143237-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/238",
+  "published_at": "2026-12-04T12:12:14.898118+00:00",
+  "instagram_id": "18351176542259695",
+  "permalink": "https://www.instagram.com/reel/DghrMhNOPz8/"
  },
  {
   "created": "2026-12-04T10:44:46.102560+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Instagram süni intellekt məzmunları ilə bağlı qaydaları sərtləşdirir",
   "summary": "Instagram süni intellektlə hazırlanan realistik materialların işarələnməməsi halında tövsiyələr bölməsindən kənarlaşdırılacağını açıqlayıb. Qaydaları təkrar pozan hesabların tövsiyələrdən məhrum olacağı bildirilib.",
@@ -19579,7 +19583,10 @@
   "tg_caption": "📱 Instagram süni intellektlə yaradılan məzmunların işarələnməsi qaydalarını sərtləşdirir.\n\nYeni tənzimləmələrə əsasən, süni intellekt vasitəsilə hazırlanan və real görüntülərdən seçilməsi çətin olan materiallar müvafiq nişanla işarələnmədikdə tövsiyələr bölməsində göstərilməyəcək. Sözügedən qayda cizgi filmlərinə, müxtəlif illüstrasiyalara və kiçik redaktələrə şamil olunmur.\n\nSistem süni intellekt izləri aşkar etdikdə istifadəçiyə xəbərdarlıq göndərəcək. Qaydaların təkrar pozulması halında isə hesablar tövsiyələrdən kənarlaşdırılacaq. Bunlarla yanaşı, platforma real kamera ilə çəkilən paylaşımlar üçün xüsusi \"Kamera ilə çəkilib\" nişanını da sınaqdan keçirir.",
   "id": "20261204-143237-01-s",
   "kind": "story",
-  "image": "posts/20261204-143237-01-s.jpg"
+  "image": "posts/20261204-143237-01-s.jpg",
+  "published_at": "2026-12-04T12:12:29.132448+00:00",
+  "instagram_id": "17923839846461371",
+  "permalink": ""
  },
  {
   "created": "2026-12-04T10:45:17.523053+00:00",
@@ -19598,14 +19605,14 @@
  },
  {
   "created": "2026-12-04T10:45:17.523053+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Zorakılıqla mübarizədə tək qanun kifayət etmir",
   "summary": "Qadınlara qarşı zorakılıqla mübarizədə təkcə qanunların mövcudluğu kifayət etmir. Cəmiyyətdə zorakılığın normallaşdırılmasına və qurbanın günahlandırılmasına son qoyulmalıdır.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/politics/1378624.html",
   "sensitive": true,
-  "caption": "Zorakılıqla mübarizədə tək qanun kifayət etmir\n\nQadınlara qarşı zorakılıqla mübarizə yalnız hüquqi mexanizmlərlə məhdudlaşmamalı, cəmiyyətin hər bir üzvünün münasibətində dəyişiklik tələb edir. Bəzən təhdid və şikayətlərin görməzlikdən gəlinməsi geridönüşü olmayan faciələrə yol açır. Dekabrın 10-dək davam edən \"Gender əsaslı zorakılığa qarşı 16 günlük fəallıq\" kampaniyası bu sahədə həmrəyliyin vacibliyini bir daha nümayiş etdirir. Zorakılığın hər hansı bəhanə ilə ailə məsələsi kimi təqdim olunması yolverilməzdir. Zərərçəkmiş şəxslərin hüquqlarının qorunması, təhlükəsiz sığınacaq, psixoloji və hüquqi dəstəklə təmin edilməsi vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ZorakılığaSon #İnsanHüquqları",
+  "caption": "Zorakılıqla mübarizədə tək qanun kifayət etmir\n\nQadınlara qarşı zorakılıqla mübarizə yalnız hüquqi mexanizmlərlə məhdudlaşmamalı, cəmiyyətin hər bir üzvünün münasibətində dəyişiklik tələb edir. Bəzən təhdid və şikayətlərin görməzlikdən gəlinməsi geridönüşü olmayan faciələrə yol açır. Dekabrın 10-dək davam edən \"Gender əsaslı zorakılığa qarşı 16 günlük fəallıq\" kampaniyası bu sahədə həmrəyliyin vacibliyini bir daha nümayiş etdirir. Zorakılığın hər hansı bəhanə ilə ailə məsələsi kimi təqdim olunması yolverilməzdir. Zərərçəkmiş şəxslərin hüquqlarının qorunması, təhlükəsiz sığınacaq, psixoloji və hüquqi dəstəklə təmin edilməsi vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/239\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ZorakılığaSon #İnsanHüquqları",
   "tg_caption": "🚨 Qadınlara qarşı zorakılıqla mübarizədə təkcə qanunların mövcudluğu kifayət etmir, hüquqi mexanizmlərlə yanaşı cəmiyyətin mövqeyi də əsas rol oynayır.\n\nBəzən cəmiyyətdə zorakılıq halları \"ailə daxili mübahisə\" adı ilə normallaşdırılır və zərərçəkmiş qadının özü sorğu-sual olunur. Lakin heç kimin zorakılığa məruz qalan şəxsi mühakimə etməyə haqqı yoxdur. Qadının hər hansı qərarından asılı olmayaraq, onun yaşamaq, təhlükəsiz olmaq və ləyaqətini qorumaq hüququ toxunulmazdır.\n\nDekabrın 10-dək davam edən \"Gender əsaslı zorakılığa qarşı 16 günlük fəallıq\" kampaniyası çərçivəsində bu problemə diqqət artırılır. Zərərçəkmiş şəxslər təhlükəsiz sığınacaq, eləcə də psixoloji, sosial və hüquqi dəstəklə təmin olunmalı, təqsirkar şəxslər isə məsuliyyətdən yayınmamalıdır.",
   "id": "20261204-143237-02-r",
   "kind": "reel",
@@ -19617,7 +19624,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-143237-02-r.jpg"
+  "cover": "20261204-143237-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/239",
+  "published_at": "2026-12-04T12:13:16.030445+00:00",
+  "instagram_id": "18131115970894138",
+  "permalink": "https://www.instagram.com/reel/DghrT4jRYgW/"
  },
  {
   "created": "2026-12-04T10:45:17.523053+00:00",
@@ -19651,14 +19662,14 @@
  },
  {
   "created": "2026-12-04T10:45:47.143957+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Yevlaxda iki yaşlı uşaq nar yeyərkən boğularaq ölüb",
   "summary": "Yevlax rayonunun Varvara kəndində azyaşlı nar dənələrinin boğazında ilişməsi səbəbindən boğulub. Xəstəxanaya çatdırılan uşağın həyatını xilas etmək mümkün olmayıb.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/incident/4253960.html",
   "sensitive": true,
-  "caption": "Yevlaxda iki yaşlı uşaq nar yeyərkən boğularaq ölüb\n\nYevlax rayonunda azyaşlı uşağın ölümü ilə nəticələnən bədbəxt hadisə qeydə alınıb. Rayonun Varvara kəndində baş verən insident zamanı 2024-cü il təvəllüdlü azyaşlı nar yeyərkən dənələrin boğazında ilişməsi nəticəsində boğulub və halsız vəziyyətə düşüb. Yaxınları tərəfindən dərhal xəstəxanaya çatdırılan uşağa tibbi yardım göstərilib. Lakin həkimlərin səylərinə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax",
+  "caption": "Yevlaxda iki yaşlı uşaq nar yeyərkən boğularaq ölüb\n\nYevlax rayonunda azyaşlı uşağın ölümü ilə nəticələnən bədbəxt hadisə qeydə alınıb. Rayonun Varvara kəndində baş verən insident zamanı 2024-cü il təvəllüdlü azyaşlı nar yeyərkən dənələrin boğazında ilişməsi nəticəsində boğulub və halsız vəziyyətə düşüb. Yaxınları tərəfindən dərhal xəstəxanaya çatdırılan uşağa tibbi yardım göstərilib. Lakin həkimlərin səylərinə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/240\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax",
   "tg_caption": "🚨 Yevlax rayonunda azyaşlı uşağın ölümü ilə nəticələnən bədbəxt hadisə baş verib.\n\nİnsident rayonun Varvara kəndində qeydə alınıb. İlkin məlumata görə, 2024-cü il təvəllüdlü kənd sakini nar yeyərkən dənələri boğazında ilişib və nəticədə uşaq boğularaq halsız vəziyyətə düşüb. \n\nYaxınları tərəfindən dərhal tibb müəssisəsinə çatdırılan azyaşlıya həkimlər tərəfindən müdaxilə edilib. Lakin göstərilən tibbi yardımlara baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.",
   "id": "20261204-143237-03-r",
   "kind": "reel",
@@ -19670,11 +19681,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-143237-03-r.jpg"
+  "cover": "20261204-143237-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/240",
+  "published_at": "2026-12-04T12:14:02.457604+00:00",
+  "instagram_id": "18162051454513466",
+  "permalink": "https://www.instagram.com/reel/DghrZs6vxlY/"
  },
  {
   "created": "2026-12-04T10:45:47.143957+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Yevlaxda iki yaşlı uşaq nar yeyərkən boğularaq ölüb",
   "summary": "Yevlax rayonunun Varvara kəndində azyaşlı nar dənələrinin boğazında ilişməsi səbəbindən boğulub. Xəstəxanaya çatdırılan uşağın həyatını xilas etmək mümkün olmayıb.",
@@ -19685,6 +19700,9 @@
   "tg_caption": "🚨 Yevlax rayonunda azyaşlı uşağın ölümü ilə nəticələnən bədbəxt hadisə baş verib.\n\nİnsident rayonun Varvara kəndində qeydə alınıb. İlkin məlumata görə, 2024-cü il təvəllüdlü kənd sakini nar yeyərkən dənələri boğazında ilişib və nəticədə uşaq boğularaq halsız vəziyyətə düşüb. \n\nYaxınları tərəfindən dərhal tibb müəssisəsinə çatdırılan azyaşlıya həkimlər tərəfindən müdaxilə edilib. Lakin göstərilən tibbi yardımlara baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.",
   "id": "20261204-143237-03-s",
   "kind": "story",
-  "image": "posts/20261204-143237-03-s.jpg"
+  "image": "posts/20261204-143237-03-s.jpg",
+  "published_at": "2026-12-04T12:14:26.745294+00:00",
+  "instagram_id": "18655040590008263",
+  "permalink": ""
  }
 ]
