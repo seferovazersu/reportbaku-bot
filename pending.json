@@ -9015,7 +9015,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 85,
+  "count": 87,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19575,14 +19575,14 @@
  },
  {
   "created": "2026-12-04T13:20:46.280885+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Mirasın siyahıya alınması üçün dövlət rüsumları müəyyənləşir",
   "summary": "Milli Məclisin komitə iclasında \"Notariat haqqında\" və \"Dövlət rüsumu haqqında\" qanunlara dəyişikliklər müzakirə edilib. Dəyişikliklərə əsasən, mirasın siyahıya alınması notariat hərəkətlərinə daxil edilir və bunun üçün müvafiq rüsum məbləğləri təsdiqlənir.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568091/mirasin-siyahiya-alinmasina-gore-dovlet-rusumlari-mueyyenles.html",
   "sensitive": false,
-  "caption": "Mirasın siyahıya alınması üçün dövlət rüsumları müəyyənləşir\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında qanunvericiliyə yeni dəyişikliklər müzakirə olunub. Müzakirələr zamanı dövlət notariusu tərəfindən icra olunan notariat hərəkətləri siyahısına \"mirasın siyahıya alınması\" əlavə edilib. Bununla yanaşı, \"Dövlət rüsumu haqqında\" qanuna təklif edilən əlavələrə əsasən, mirasın siyahıya alınması üçün konkret rüsum məbləğləri müəyyənləşdirilib. Ödənişlər miras aktivlərinin dəyərindən asılı olaraq differensial şəkildə tənzimlənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Miras #DövlətRüsumu #MilliMəclis #Notariat",
+  "caption": "Mirasın siyahıya alınması üçün dövlət rüsumları müəyyənləşir\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında qanunvericiliyə yeni dəyişikliklər müzakirə olunub. Müzakirələr zamanı dövlət notariusu tərəfindən icra olunan notariat hərəkətləri siyahısına \"mirasın siyahıya alınması\" əlavə edilib. Bununla yanaşı, \"Dövlət rüsumu haqqında\" qanuna təklif edilən əlavələrə əsasən, mirasın siyahıya alınması üçün konkret rüsum məbləğləri müəyyənləşdirilib. Ödənişlər miras aktivlərinin dəyərindən asılı olaraq differensial şəkildə tənzimlənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/241\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Miras #DövlətRüsumu #MilliMəclis #Notariat",
   "tg_caption": "💰 Mirasın siyahıya alınması üçün dövlət rüsumları müəyyənləşdirilir.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin keçirilən iclasında qanunvericiliyə təklif olunan dəyişikliklər müzakirəyə çıxarılıb. Təklifə əsasən, dövlət notariusu tərəfindən həyata keçirilən notariat hərəkətləri sırasına \"mirasın siyahıya alınması\" da daxil edilir.\n\nEyni zamanda, \"Dövlət rüsumu haqqında\" qanuna edilən əlavə ilə həmin xidmət üçün rüsum məbləğləri təsdiqlənir. Miras aktivinin dəyəri 1000 manatadək olduqda 30 manat, 1000 manatdan 10000 manatadək olduqda 30 manat üstəgəl 1000 manatdan yuxarı hissənin 1 faizi qədər rüsum nəzərdə tutulur. Aktivlərin dəyəri artdıqca rüsum məbləğləri faiz nisbətinə uyğun olaraq pilləli şəkildə dəyişir.",
   "id": "20261204-170341-01-r",
   "kind": "reel",
@@ -19594,7 +19594,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-170341-01-r.jpg"
+  "cover": "20261204-170341-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/241",
+  "published_at": "2026-12-04T13:42:57.669538+00:00",
+  "instagram_id": "18102261734097369",
+  "permalink": "https://www.instagram.com/reel/Dgh1kloBM9V/"
  },
  {
   "created": "2026-12-04T13:20:46.280885+00:00",
@@ -19628,14 +19632,14 @@
  },
  {
   "created": "2026-12-04T13:21:20.312936+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ödənişli avtomobil yollarından istifadə qaydaları dəyişir",
   "summary": "Milli Məclisin komitə iclasında ödənişli avtomagistrallardan istifadə ilə bağlı yeni tələblər müzakirə olunub. Dəyişikliklərə əsasən, ödənişlər müxtəlif elektron vasitələrlə və ya məntəqələrdə həyata keçiriləcək.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/odenisli-avtomobil-yollarindan-istifadeye-dair-yeni-teleb",
   "sensitive": false,
-  "caption": "Ödənişli avtomobil yollarından istifadə qaydaları dəyişir\n\nÖdənişli avtomagistrallardan istifadəyə görə ödəniş qaydalarında dəyişikliklər nəzərdə tutulur. Milli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında “Avtomobil yolları haqqında” qanuna təklif edilən dəyişikliklər müzakirə olunub. Layihəyə əsasən, ödənişlər SMS, xüsusi proqram təminatı, digər ödəniş vasitələri və ya müvafiq məntəqələrdə aparılacaq. Məntəqə olan yollarda ödəniş magistrala daxil olmazdan əvvəl edilməlidir. Məntəqə olmadqda isə sürücülər yoldan çıxdıqdan sonra ən geci 24 saat ərzində borcu ödeməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #avtomobil #yol #qanun",
+  "caption": "Ödənişli avtomobil yollarından istifadə qaydaları dəyişir\n\nÖdənişli avtomagistrallardan istifadəyə görə ödəniş qaydalarında dəyişikliklər nəzərdə tutulur. Milli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında “Avtomobil yolları haqqında” qanuna təklif edilən dəyişikliklər müzakirə olunub. Layihəyə əsasən, ödənişlər SMS, xüsusi proqram təminatı, digər ödəniş vasitələri və ya müvafiq məntəqələrdə aparılacaq. Məntəqə olan yollarda ödəniş magistrala daxil olmazdan əvvəl edilməlidir. Məntəqə olmadqda isə sürücülər yoldan çıxdıqdan sonra ən geci 24 saat ərzində borcu ödeməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/242\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #avtomobil #yol #qanun",
   "tg_caption": "🚗 Ödənişli avtomobil yollarından istifadəyə dair yeni tələblər müəyyənləşir\n\nMilli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında “Avtomobil yolları haqqında” qanuna təklif edilən dəyişikliklər müzakirə edilib. Layihəyə əsasən, ödənişli avtomagistrallardan istifadə haqqı SMS, xüsusi proqram təminatı və ya ödəniş məntəqələri vasitəsilə ödəniləcək.\n\nÖdəniş məntəqəsi olan yollarda vəsait magistrala daxil olmazdan əvvəl ödənilməlidir. Məntəqə quraşdırılmadıqda isə sürücü avtomagistralı tərk etdiyi andan etibarən ən geci 24 saat ərzində ödənişi həyata keçirməlidir. Ödənişə dair məlumatlar dərhal aidiyyəti qurumun informasiya sisteminə ötürüləcək.\n\nQaydalara əsasən, müəyyən edilmiş qaydada ödəniş edilmədən yollara daxil olmağa və ya çıxmağa görə istifadəçilər məsuliyyət daşıyacaqlar. Sənəd qəbul olunacağı təqdirdə 2027-ci il iyunun 1-dən qüvvəyə minəcək.",
   "id": "20261204-170341-02-r",
   "kind": "reel",
@@ -19647,7 +19651,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-170341-02-r.jpg"
+  "cover": "20261204-170341-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/242",
+  "published_at": "2026-12-04T13:43:53.038494+00:00",
+  "instagram_id": "18153718408567687",
+  "permalink": "https://www.instagram.com/reel/Dgh1r2dQY0r/"
  },
  {
   "created": "2026-12-04T13:21:20.312936+00:00",
