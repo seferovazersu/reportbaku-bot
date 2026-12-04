@@ -20460,7 +20460,7 @@
   "id": "20261204-062744-01",
   "kind": "news",
   "created": "2026-12-04T02:27:44.950456+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -20485,13 +20485,15 @@
   "source_title": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi",
   "link": "https://metbuat.az/news/1568038/pasinyan-metro-stansiyasinin-tikintisini-rusiyaya-teklif-etd.html",
   "sensitive": false,
-  "card_id": 3365
+  "card_id": 3365,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261204-062744-02",
   "kind": "news",
   "created": "2026-12-04T02:27:44.950456+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -20515,13 +20517,15 @@
   "source_title": "Obyektdən yayılan tüstü sakinləri təngə gətirdi - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/obyektden-yayilan-tustu-sakinleri-tenge-getirdi-vi-deo",
   "sensitive": false,
-  "card_id": 3366
+  "card_id": 3366,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261204-062744-03",
   "kind": "news",
   "created": "2026-12-04T02:27:44.950456+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -20544,6 +20548,167 @@
   "source_title": "Məhkəmə çəkişməsinə son qoydular",
   "link": "https://publika.az/news/magazin2/651470.html",
   "sensitive": false,
-  "card_id": 3367
+  "card_id": 3367,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-04T02:43:05.752618+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi",
+  "summary": "Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. O, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkətinin həyata keçirməsini təklif edib.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568038/pasinyan-metro-stansiyasinin-tikintisini-rusiyaya-teklif-etd.html",
+  "sensitive": false,
+  "caption": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi\n\nErmənistanın baş nazirinin açıqlamasına görə, İrəvan metrosunun genişləndirilməsi layihəsində Rusiya şirkətləri ilə əməkdaşlıq təklif olunub. Nikol Pasinyan dekabrın 3-də jurnalistlərə açıqlamasında bildirib ki, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkəti həyata keçirə bilər. Bu təklif Moskvada keçirilən görüşün nəticələrini şərh edərkən səsləndirilib. Paşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini vurğulayıb. Eyni zamanda Akademik şəhərcik ərazisində də stansiya tikilməsi və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılması planlaşdırılır. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu qeyd edilib. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #İrəvan #Rusiya #metro",
+  "tg_caption": "🚇 Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. Dekabrın 3-də jurnalistlərə açıqlama verən hökumət başçısı Moskvada keçirilən görüşün nəticələrini şərh edib.\n\n\"Biz təklif edirik ki, hansısa təcrübəli Rusiya şirkəti Acapnyak metro stansiyasının tikintisini həyata keçirsin. Bu, strateji layihədir\", - deyə o bildirib.\n\nPaşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini qeyd edib. O, həmçinin Akademik şəhərcik ərazisində də stansiya tikilməsini və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılmasını istədiyini bildirib. Qeyd olunub ki, İrəvan və Moskva metroları eyni standartlarla tikildiyi üçün Ermənistan bu sahədə Rusiya ilə əməkdaşlığı vacib hesab edir. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.",
+  "id": "20261204-062744-01-p",
+  "kind": "post",
+  "image": "posts/20261204-062744-01-p.jpg"
+ },
+ {
+  "created": "2026-12-04T02:43:05.752618+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi",
+  "summary": "Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. O, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkətinin həyata keçirməsini təklif edib.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568038/pasinyan-metro-stansiyasinin-tikintisini-rusiyaya-teklif-etd.html",
+  "sensitive": false,
+  "caption": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi\n\nErmənistanın baş nazirinin açıqlamasına görə, İrəvan metrosunun genişləndirilməsi layihəsində Rusiya şirkətləri ilə əməkdaşlıq təklif olunub. Nikol Pasinyan dekabrın 3-də jurnalistlərə açıqlamasında bildirib ki, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkəti həyata keçirə bilər. Bu təklif Moskvada keçirilən görüşün nəticələrini şərh edərkən səsləndirilib. Paşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini vurğulayıb. Eyni zamanda Akademik şəhərcik ərazisində də stansiya tikilməsi və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılması planlaşdırılır. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu qeyd edilib. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #İrəvan #Rusiya #metro",
+  "tg_caption": "🚇 Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. Dekabrın 3-də jurnalistlərə açıqlama verən hökumət başçısı Moskvada keçirilən görüşün nəticələrini şərh edib.\n\n\"Biz təklif edirik ki, hansısa təcrübəli Rusiya şirkəti Acapnyak metro stansiyasının tikintisini həyata keçirsin. Bu, strateji layihədir\", - deyə o bildirib.\n\nPaşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini qeyd edib. O, həmçinin Akademik şəhərcik ərazisində də stansiya tikilməsini və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılmasını istədiyini bildirib. Qeyd olunub ki, İrəvan və Moskva metroları eyni standartlarla tikildiyi üçün Ermənistan bu sahədə Rusiya ilə əməkdaşlığı vacib hesab edir. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.",
+  "id": "20261204-062744-01-r",
+  "kind": "reel",
+  "video": "20261204-062744-01-r.mp4",
+  "voiceover": "Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. O, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkətinin həyata keçirməsini təklif edib. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu bildirilib.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAINKGsSKDyJfVuIgaMFFbULhcV-JxeRAAKnH2sb9SaYSIScZzUXyqSlAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261204-062744-01-r.jpg"
+ },
+ {
+  "created": "2026-12-04T02:43:05.752618+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi",
+  "summary": "Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. O, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkətinin həyata keçirməsini təklif edib.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568038/pasinyan-metro-stansiyasinin-tikintisini-rusiyaya-teklif-etd.html",
+  "sensitive": false,
+  "caption": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi\n\nErmənistanın baş nazirinin açıqlamasına görə, İrəvan metrosunun genişləndirilməsi layihəsində Rusiya şirkətləri ilə əməkdaşlıq təklif olunub. Nikol Pasinyan dekabrın 3-də jurnalistlərə açıqlamasında bildirib ki, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkəti həyata keçirə bilər. Bu təklif Moskvada keçirilən görüşün nəticələrini şərh edərkən səsləndirilib. Paşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini vurğulayıb. Eyni zamanda Akademik şəhərcik ərazisində də stansiya tikilməsi və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılması planlaşdırılır. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu qeyd edilib. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #İrəvan #Rusiya #metro",
+  "tg_caption": "🚇 Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. Dekabrın 3-də jurnalistlərə açıqlama verən hökumət başçısı Moskvada keçirilən görüşün nəticələrini şərh edib.\n\n\"Biz təklif edirik ki, hansısa təcrübəli Rusiya şirkəti Acapnyak metro stansiyasının tikintisini həyata keçirsin. Bu, strateji layihədir\", - deyə o bildirib.\n\nPaşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini qeyd edib. O, həmçinin Akademik şəhərcik ərazisində də stansiya tikilməsini və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılmasını istədiyini bildirib. Qeyd olunub ki, İrəvan və Moskva metroları eyni standartlarla tikildiyi üçün Ermənistan bu sahədə Rusiya ilə əməkdaşlığı vacib hesab edir. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.",
+  "id": "20261204-062744-01-s",
+  "kind": "story",
+  "image": "posts/20261204-062744-01-s.jpg"
+ },
+ {
+  "created": "2026-12-04T02:43:40.002755+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir",
+  "summary": "Paytaxtın Xəzər rayonunun Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakin evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/obyektden-yayilan-tustu-sakinleri-tenge-getirdi-vi-deo",
+  "sensitive": false,
+  "caption": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir\n\nPaytaxtın Xəzər rayonunun Binə qəsəbəsində yaşayan sakinlər obyektin tüstüsündən narazıdırlar. Sakin Baləhməd Quliyev evinin divarına bitişik kabab evinin açılmasının həm onu, həm də digər sakinləri narahat etdiyini bildirib. Onun sözlərinə görə, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın fəaliyyəti narahatlıq doğurur. Obyektin icarədarı Gəray Cəfərov manqalın üstündə və arxasında qoxunu və tüstünü çəkən sorucu çətirin quraşdırıldığını qeyd edib. Lakin ətrafa yayılan tüstünün qarşısını almaq üçün təmizləyici qurğuların quraşdırılmasının unudulduğu məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binə #XəzərRayonu #Şikayət #XəzərXəbər",
+  "tg_caption": "🚨 Bakı sakinlərini obyektlərdən yayılan tüstü narahat edir.\n\nPaytaxtın Xəzər rayonunun Binə qəsəbə sakini Baləhməd Quliyev evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir. O, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın açılmasının sakinlərin narahatlığına səbəb olduğunu bildirib.\n\nObyektin icarədarı Gəray Cəfərov açıqlamasında manqalın üstündə və arxasında qoxunu və tüstünü birbaşa çəkən sorucu çətirin quraşdırıldığını deyib. Lakin ətrafa yayılan tüstünün qarşısının alınması üçün təmizləyici qurğuların quraşdırılması unudulub.",
+  "id": "20261204-062744-02-p",
+  "kind": "post",
+  "image": "posts/20261204-062744-02-p.jpg"
+ },
+ {
+  "created": "2026-12-04T02:43:40.002755+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir",
+  "summary": "Paytaxtın Xəzər rayonunun Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakin evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/obyektden-yayilan-tustu-sakinleri-tenge-getirdi-vi-deo",
+  "sensitive": false,
+  "caption": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir\n\nPaytaxtın Xəzər rayonunun Binə qəsəbəsində yaşayan sakinlər obyektin tüstüsündən narazıdırlar. Sakin Baləhməd Quliyev evinin divarına bitişik kabab evinin açılmasının həm onu, həm də digər sakinləri narahat etdiyini bildirib. Onun sözlərinə görə, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın fəaliyyəti narahatlıq doğurur. Obyektin icarədarı Gəray Cəfərov manqalın üstündə və arxasında qoxunu və tüstünü çəkən sorucu çətirin quraşdırıldığını qeyd edib. Lakin ətrafa yayılan tüstünün qarşısını almaq üçün təmizləyici qurğuların quraşdırılmasının unudulduğu məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binə #XəzərRayonu #Şikayət #XəzərXəbər",
+  "tg_caption": "🚨 Bakı sakinlərini obyektlərdən yayılan tüstü narahat edir.\n\nPaytaxtın Xəzər rayonunun Binə qəsəbə sakini Baləhməd Quliyev evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir. O, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın açılmasının sakinlərin narahatlığına səbəb olduğunu bildirib.\n\nObyektin icarədarı Gəray Cəfərov açıqlamasında manqalın üstündə və arxasında qoxunu və tüstünü birbaşa çəkən sorucu çətirin quraşdırıldığını deyib. Lakin ətrafa yayılan tüstünün qarşısının alınması üçün təmizləyici qurğuların quraşdırılması unudulub.",
+  "id": "20261204-062744-02-r",
+  "kind": "reel",
+  "video": "20261204-062744-02-r.mp4",
+  "voiceover": "Bakının Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakinlər evlərinə bitişik fəaliyyət göstərən kabab evindən şikayətlənirlər. Obyektin icarədarı sorucu çətirin quraşdırıldığını, lakin təmizləyici qurğuların unudulduğunu bildirib.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAINKWsSKHc-XtfZDD5rrdTPQaNJ_uNJAAKoH2sb9SaYSJ2OyG7oLZjdAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261204-062744-02-r.jpg"
+ },
+ {
+  "created": "2026-12-04T02:43:40.002755+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir",
+  "summary": "Paytaxtın Xəzər rayonunun Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakin evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/obyektden-yayilan-tustu-sakinleri-tenge-getirdi-vi-deo",
+  "sensitive": false,
+  "caption": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir\n\nPaytaxtın Xəzər rayonunun Binə qəsəbəsində yaşayan sakinlər obyektin tüstüsündən narazıdırlar. Sakin Baləhməd Quliyev evinin divarına bitişik kabab evinin açılmasının həm onu, həm də digər sakinləri narahat etdiyini bildirib. Onun sözlərinə görə, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın fəaliyyəti narahatlıq doğurur. Obyektin icarədarı Gəray Cəfərov manqalın üstündə və arxasında qoxunu və tüstünü çəkən sorucu çətirin quraşdırıldığını qeyd edib. Lakin ətrafa yayılan tüstünün qarşısını almaq üçün təmizləyici qurğuların quraşdırılmasının unudulduğu məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binə #XəzərRayonu #Şikayət #XəzərXəbər",
+  "tg_caption": "🚨 Bakı sakinlərini obyektlərdən yayılan tüstü narahat edir.\n\nPaytaxtın Xəzər rayonunun Binə qəsəbə sakini Baləhməd Quliyev evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir. O, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın açılmasının sakinlərin narahatlığına səbəb olduğunu bildirib.\n\nObyektin icarədarı Gəray Cəfərov açıqlamasında manqalın üstündə və arxasında qoxunu və tüstünü birbaşa çəkən sorucu çətirin quraşdırıldığını deyib. Lakin ətrafa yayılan tüstünün qarşısının alınması üçün təmizləyici qurğuların quraşdırılması unudulub.",
+  "id": "20261204-062744-02-s",
+  "kind": "story",
+  "image": "posts/20261204-062744-02-s.jpg"
+ },
+ {
+  "created": "2026-12-04T02:44:08.957320+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub",
+  "summary": "Amerikalı aktyorlar Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrini başa çatdırıblar. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq üçün qəbul edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin2/651470.html",
+  "sensitive": false,
+  "caption": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub\n\nAmerikalı tanınmış aktyorlar Bred Pitt və Ancelina Coli arasındakı uzunmüddətli məhkəmə çəkişmələrinin başa çatmasının səbəbləri məlum olub. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin həddindən artıq diqqətindən uzaq tutmaq məqsədilə verib. Uşaqların bu münaqişədən əziyyət çəkdiyi bəlli olduqdan sonra mübahisələri davam etdirməyin mənası qalmayıb. Xatırladaq ki, cütlük arasındakı fikir ayrılıqları Fransadakı şərab zavodu ilə bağlı məhkəmə iddialarından qaynaqlanırdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #BredPitt #AncelinaColi #Hollywood #məhkəmə",
+  "tg_caption": "🎬 Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrinə son qoyublar.\n\nKeçmiş cütlüyün bu qərarı qəbul etməsinin əsas səbəbi uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq istəyidir. Nəşrin məlumatına görə, uzunmüddətli məhkəmə prosesi tərəflər üçün həm ciddi maliyyə xərclərinə, həm də emosional tükənməyə səbəb olub. Uşaqların bu münaqişədən əziyyət çəkdiyi aydın olduqdan sonra məhkəmə çəkişmələrini davam etdirməyin mənası qalmayıb.\n\nQeyd edək ki, Bred Pitt 2022-ci ilin noyabrında Fransanın cənub-şərqində yerləşən “Chateau Miraval” şərab zavodu ilə bağlı fikir ayrılıqlarına görə Ancelina Colini məhkəməyə vermişdi. Aktyor keçmiş həyat yoldaşının öz payını onun razılığı olmadan üçüncü şəxsə satdığını iddia edirdi. Cütlük 2016-cı ildə ayrılmış, boşanma prosesi isə 2024-cü ildə rəsmən yekunlaşmışdı.",
+  "id": "20261204-062744-03-p",
+  "kind": "post",
+  "image": "posts/20261204-062744-03-p.jpg"
+ },
+ {
+  "created": "2026-12-04T02:44:08.957320+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub",
+  "summary": "Amerikalı aktyorlar Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrini başa çatdırıblar. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq üçün qəbul edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin2/651470.html",
+  "sensitive": false,
+  "caption": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub\n\nAmerikalı tanınmış aktyorlar Bred Pitt və Ancelina Coli arasındakı uzunmüddətli məhkəmə çəkişmələrinin başa çatmasının səbəbləri məlum olub. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin həddindən artıq diqqətindən uzaq tutmaq məqsədilə verib. Uşaqların bu münaqişədən əziyyət çəkdiyi bəlli olduqdan sonra mübahisələri davam etdirməyin mənası qalmayıb. Xatırladaq ki, cütlük arasındakı fikir ayrılıqları Fransadakı şərab zavodu ilə bağlı məhkəmə iddialarından qaynaqlanırdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #BredPitt #AncelinaColi #Hollywood #məhkəmə",
+  "tg_caption": "🎬 Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrinə son qoyublar.\n\nKeçmiş cütlüyün bu qərarı qəbul etməsinin əsas səbəbi uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq istəyidir. Nəşrin məlumatına görə, uzunmüddətli məhkəmə prosesi tərəflər üçün həm ciddi maliyyə xərclərinə, həm də emosional tükənməyə səbəb olub. Uşaqların bu münaqişədən əziyyət çəkdiyi aydın olduqdan sonra məhkəmə çəkişmələrini davam etdirməyin mənası qalmayıb.\n\nQeyd edək ki, Bred Pitt 2022-ci ilin noyabrında Fransanın cənub-şərqində yerləşən “Chateau Miraval” şərab zavodu ilə bağlı fikir ayrılıqlarına görə Ancelina Colini məhkəməyə vermişdi. Aktyor keçmiş həyat yoldaşının öz payını onun razılığı olmadan üçüncü şəxsə satdığını iddia edirdi. Cütlük 2016-cı ildə ayrılmış, boşanma prosesi isə 2024-cü ildə rəsmən yekunlaşmışdı.",
+  "id": "20261204-062744-03-r",
+  "kind": "reel",
+  "video": "20261204-062744-03-r.mp4",
+  "voiceover": "Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrinə son qoyub. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq məqsədilə qəbul edib. Uzunmüddətli proses tərəflər üçün maliyyə xərcləri və emosional tükənmə yaradıb.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAINKmsSKIZHGae-smr5IxgVwswl-KQTAAKpH2sb9SaYSCGqz3Ajk1uQAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261204-062744-03-r.jpg"
+ },
+ {
+  "created": "2026-12-04T02:44:08.957320+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub",
+  "summary": "Amerikalı aktyorlar Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrini başa çatdırıblar. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq üçün qəbul edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin2/651470.html",
+  "sensitive": false,
+  "caption": "Bred Pitt və Ancelina Coli məhkəmə çəkişmələrinə son qoyub\n\nAmerikalı tanınmış aktyorlar Bred Pitt və Ancelina Coli arasındakı uzunmüddətli məhkəmə çəkişmələrinin başa çatmasının səbəbləri məlum olub. Keçmiş cütlük bu qərarı uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin həddindən artıq diqqətindən uzaq tutmaq məqsədilə verib. Uşaqların bu münaqişədən əziyyət çəkdiyi bəlli olduqdan sonra mübahisələri davam etdirməyin mənası qalmayıb. Xatırladaq ki, cütlük arasındakı fikir ayrılıqları Fransadakı şərab zavodu ilə bağlı məhkəmə iddialarından qaynaqlanırdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #BredPitt #AncelinaColi #Hollywood #məhkəmə",
+  "tg_caption": "🎬 Bred Pitt və Ancelina Coli uzun müddət davam edən məhkəmə çəkişmələrinə son qoyublar.\n\nKeçmiş cütlüyün bu qərarı qəbul etməsinin əsas səbəbi uşaqlarının psixoloji vəziyyətini qorumaq və ailələrini ictimaiyyətin diqqətindən uzaq tutmaq istəyidir. Nəşrin məlumatına görə, uzunmüddətli məhkəmə prosesi tərəflər üçün həm ciddi maliyyə xərclərinə, həm də emosional tükənməyə səbəb olub. Uşaqların bu münaqişədən əziyyət çəkdiyi aydın olduqdan sonra məhkəmə çəkişmələrini davam etdirməyin mənası qalmayıb.\n\nQeyd edək ki, Bred Pitt 2022-ci ilin noyabrında Fransanın cənub-şərqində yerləşən “Chateau Miraval” şərab zavodu ilə bağlı fikir ayrılıqlarına görə Ancelina Colini məhkəməyə vermişdi. Aktyor keçmiş həyat yoldaşının öz payını onun razılığı olmadan üçüncü şəxsə satdığını iddia edirdi. Cütlük 2016-cı ildə ayrılmış, boşanma prosesi isə 2024-cü ildə rəsmən yekunlaşmışdı.",
+  "id": "20261204-062744-03-s",
+  "kind": "story",
+  "image": "posts/20261204-062744-03-s.jpg"
  }
 ]
