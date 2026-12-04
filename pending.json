@@ -11483,7 +11483,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 74,
+  "count": 76,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20569,14 +20569,14 @@
  },
  {
   "created": "2026-12-04T02:43:05.752618+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi",
   "summary": "Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. O, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkətinin həyata keçirməsini təklif edib.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568038/pasinyan-metro-stansiyasinin-tikintisini-rusiyaya-teklif-etd.html",
   "sensitive": false,
-  "caption": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi\n\nErmənistanın baş nazirinin açıqlamasına görə, İrəvan metrosunun genişləndirilməsi layihəsində Rusiya şirkətləri ilə əməkdaşlıq təklif olunub. Nikol Pasinyan dekabrın 3-də jurnalistlərə açıqlamasında bildirib ki, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkəti həyata keçirə bilər. Bu təklif Moskvada keçirilən görüşün nəticələrini şərh edərkən səsləndirilib. Paşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini vurğulayıb. Eyni zamanda Akademik şəhərcik ərazisində də stansiya tikilməsi və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılması planlaşdırılır. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu qeyd edilib. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #İrəvan #Rusiya #metro",
+  "caption": "Paşinyan metro stansiyasının tikintisini Rusiyaya təklif etdi\n\nErmənistanın baş nazirinin açıqlamasına görə, İrəvan metrosunun genişləndirilməsi layihəsində Rusiya şirkətləri ilə əməkdaşlıq təklif olunub. Nikol Pasinyan dekabrın 3-də jurnalistlərə açıqlamasında bildirib ki, Acapnyak metro stansiyasının tikintisini təcrübəli Rusiya şirkəti həyata keçirə bilər. Bu təklif Moskvada keçirilən görüşün nəticələrini şərh edərkən səsləndirilib. Paşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini vurğulayıb. Eyni zamanda Akademik şəhərcik ərazisində də stansiya tikilməsi və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılması planlaşdırılır. İrəvan və Moskva metrolarının eyni standartlarla tikildiyi üçün bu sahədə əməkdaşlığın vacib olduğu qeyd edilib. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/229\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #İrəvan #Rusiya #metro",
   "tg_caption": "🚇 Ermənistanın baş naziri Nikol Paşinyan Rusiya şirkətlərini İrəvan metrosunun genişləndirilməsində strateji tərəfdaş olmağa dəvət edib. Dekabrın 3-də jurnalistlərə açıqlama verən hökumət başçısı Moskvada keçirilən görüşün nəticələrini şərh edib.\n\n\"Biz təklif edirik ki, hansısa təcrübəli Rusiya şirkəti Acapnyak metro stansiyasının tikintisini həyata keçirsin. Bu, strateji layihədir\", - deyə o bildirib.\n\nPaşinyan şəhərin nəqliyyat vəziyyəti üçün bir stansiyanın kifayət etmədiyini qeyd edib. O, həmçinin Akademik şəhərcik ərazisində də stansiya tikilməsini və onun Çarbax stansiyası ilə birləşdirilərək dairəvi xətt yaradılmasını istədiyini bildirib. Qeyd olunub ki, İrəvan və Moskva metroları eyni standartlarla tikildiyi üçün Ermənistan bu sahədə Rusiya ilə əməkdaşlığı vacib hesab edir. Xatırladaq ki, Acapnyak stansiyasının layihələndirilməsi üzrə tenderi 2022-ci ildə Rusiyanın Metroqiprotrans şirkəti qazanmışdı.",
   "id": "20261204-062744-01-r",
   "kind": "reel",
@@ -20588,7 +20588,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-062744-01-r.jpg"
+  "cover": "20261204-062744-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/229",
+  "published_at": "2026-12-04T02:48:38.527377+00:00",
+  "instagram_id": "18137446252600018",
+  "permalink": "https://www.instagram.com/reel/DggqsJxIAE7/"
  },
  {
   "created": "2026-12-04T02:43:05.752618+00:00",
@@ -20622,14 +20626,14 @@
  },
  {
   "created": "2026-12-04T02:43:40.002755+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir",
   "summary": "Paytaxtın Xəzər rayonunun Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakin evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/obyektden-yayilan-tustu-sakinleri-tenge-getirdi-vi-deo",
   "sensitive": false,
-  "caption": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir\n\nPaytaxtın Xəzər rayonunun Binə qəsəbəsində yaşayan sakinlər obyektin tüstüsündən narazıdırlar. Sakin Baləhməd Quliyev evinin divarına bitişik kabab evinin açılmasının həm onu, həm də digər sakinləri narahat etdiyini bildirib. Onun sözlərinə görə, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın fəaliyyəti narahatlıq doğurur. Obyektin icarədarı Gəray Cəfərov manqalın üstündə və arxasında qoxunu və tüstünü çəkən sorucu çətirin quraşdırıldığını qeyd edib. Lakin ətrafa yayılan tüstünün qarşısını almaq üçün təmizləyici qurğuların quraşdırılmasının unudulduğu məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binə #XəzərRayonu #Şikayət #XəzərXəbər",
+  "caption": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir\n\nPaytaxtın Xəzər rayonunun Binə qəsəbəsində yaşayan sakinlər obyektin tüstüsündən narazıdırlar. Sakin Baləhməd Quliyev evinin divarına bitişik kabab evinin açılmasının həm onu, həm də digər sakinləri narahat etdiyini bildirib. Onun sözlərinə görə, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın fəaliyyəti narahatlıq doğurur. Obyektin icarədarı Gəray Cəfərov manqalın üstündə və arxasında qoxunu və tüstünü çəkən sorucu çətirin quraşdırıldığını qeyd edib. Lakin ətrafa yayılan tüstünün qarşısını almaq üçün təmizləyici qurğuların quraşdırılmasının unudulduğu məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/230\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binə #XəzərRayonu #Şikayət #XəzərXəbər",
   "tg_caption": "🚨 Bakı sakinlərini obyektlərdən yayılan tüstü narahat edir.\n\nPaytaxtın Xəzər rayonunun Binə qəsəbə sakini Baləhməd Quliyev evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir. O, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın açılmasının sakinlərin narahatlığına səbəb olduğunu bildirib.\n\nObyektin icarədarı Gəray Cəfərov açıqlamasında manqalın üstündə və arxasında qoxunu və tüstünü birbaşa çəkən sorucu çətirin quraşdırıldığını deyib. Lakin ətrafa yayılan tüstünün qarşısının alınması üçün təmizləyici qurğuların quraşdırılması unudulub.",
   "id": "20261204-062744-02-r",
   "kind": "reel",
@@ -20641,11 +20645,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-062744-02-r.jpg"
+  "cover": "20261204-062744-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/230",
+  "published_at": "2026-12-04T02:49:23.060875+00:00",
+  "instagram_id": "17988908367093458",
+  "permalink": "https://www.instagram.com/reel/Dggqx7eIBx0/"
  },
  {
   "created": "2026-12-04T02:43:40.002755+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binə qəsəbəsində fəaliyyət göstərən kabab evinin tüstüsü sakinləri narahat edir",
   "summary": "Paytaxtın Xəzər rayonunun Binə qəsəbəsində sakinləri obyektin tüstüsü narahat edir. Sakin evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir.",
@@ -20656,7 +20664,10 @@
   "tg_caption": "🚨 Bakı sakinlərini obyektlərdən yayılan tüstü narahat edir.\n\nPaytaxtın Xəzər rayonunun Binə qəsəbə sakini Baləhməd Quliyev evinin divarına bitişik kabab evinin fəaliyyətindən şikayətlənir. O, ətrafı avtoyuma və digər obyektlərlə dolu olan məhəllədə kababxananın açılmasının sakinlərin narahatlığına səbəb olduğunu bildirib.\n\nObyektin icarədarı Gəray Cəfərov açıqlamasında manqalın üstündə və arxasında qoxunu və tüstünü birbaşa çəkən sorucu çətirin quraşdırıldığını deyib. Lakin ətrafa yayılan tüstünün qarşısının alınması üçün təmizləyici qurğuların quraşdırılması unudulub.",
   "id": "20261204-062744-02-s",
   "kind": "story",
-  "image": "posts/20261204-062744-02-s.jpg"
+  "image": "posts/20261204-062744-02-s.jpg",
+  "published_at": "2026-12-04T02:49:36.251682+00:00",
+  "instagram_id": "17897707830433086",
+  "permalink": ""
  },
  {
   "created": "2026-12-04T02:44:08.957320+00:00",
