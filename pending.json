@@ -10063,7 +10063,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 80,
+  "count": 81,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19926,14 +19926,14 @@
  },
  {
   "created": "2026-12-04T08:22:03.093808+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
   "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/science-and-education/novbeti-tedris-ilinden-susa-dovlet-pese-tehsil-merkezine-qebul-aparilacaq-1019708",
   "sensitive": false,
-  "caption": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq\n\nNövbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbuluna başlanılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, təhsil ocağında dörd istiqamət üzrə dərslərin keçilməsi planlaşdırılır. Qurum rəsmisinin sözlərinə görə, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə kadr hazırlığı həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şuşa #PeşəTəhsili #Təhsil",
+  "caption": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq\n\nNövbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbuluna başlanılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, təhsil ocağında dörd istiqamət üzrə dərslərin keçilməsi planlaşdırılır. Qurum rəsmisinin sözlərinə görə, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə kadr hazırlığı həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/236\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şuşa #PeşəTəhsili #Təhsil",
   "tg_caption": "🎓 Növbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu həyata keçiriləcək. Bu barədə Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli məlumat verib.\n\nOnun sözlərinə görə, təhsil müəssisəsində dörd əsas istiqamət üzrə tədris nəzərdə tutulub. Mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə mütəxəssislərin hazırlanması planlaşdırılır.",
   "id": "20261204-115434-01-r",
   "kind": "reel",
@@ -19945,11 +19945,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261204-115434-01-r.jpg"
+  "cover": "20261204-115434-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/236",
+  "published_at": "2026-12-04T08:24:20.497528+00:00",
+  "instagram_id": "18001796757012820",
+  "permalink": "https://www.instagram.com/reel/DghRHQ8tglE/"
  },
  {
   "created": "2026-12-04T08:22:03.093808+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
   "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
@@ -19960,7 +19964,10 @@
   "tg_caption": "🎓 Növbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu həyata keçiriləcək. Bu barədə Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli məlumat verib.\n\nOnun sözlərinə görə, təhsil müəssisəsində dörd əsas istiqamət üzrə tədris nəzərdə tutulub. Mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə mütəxəssislərin hazırlanması planlaşdırılır.",
   "id": "20261204-115434-01-s",
   "kind": "story",
-  "image": "posts/20261204-115434-01-s.jpg"
+  "image": "posts/20261204-115434-01-s.jpg",
+  "published_at": "2026-12-04T08:24:40.298850+00:00",
+  "instagram_id": "17990336163120793",
+  "permalink": ""
  },
  {
   "created": "2026-12-04T08:22:36.960631+00:00",
