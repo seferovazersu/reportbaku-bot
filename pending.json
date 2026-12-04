@@ -19766,14 +19766,9 @@
   "id": "20261204-115434-01",
   "kind": "news",
   "created": "2026-12-04T07:54:34.961524+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAINZGsSd061utErxQ5ReuXWI6hf-3JYAAKrIGsb9SaYSOF5_tW-nDvqAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
   "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
@@ -19795,7 +19790,8 @@
   "link": "https://apa.az/science-and-education/novbeti-tedris-ilinden-susa-dovlet-pese-tehsil-merkezine-qebul-aparilacaq-1019708",
   "sensitive": false,
   "card_id": 3425,
-  "card_sent": true
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261204-115434-02",
@@ -19832,14 +19828,9 @@
   "id": "20261204-115434-03",
   "kind": "news",
   "created": "2026-12-04T07:54:34.961524+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAINZWsSd2xTWXT0NYl8QB9XGlyVhqWCAAKsIGsb9SaYSG1dKBB6OlT-AQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub",
   "summary": "Yeni Azərbaycan Partiyasının təşkilatçılığı ilə reallaşdırılan qış məktəbinin bağlanış mərasimi keçirilib. Tədbirdə gənclərin ideoloji təhlükəsizliyi və rəqəmsal savadlılığı müzakirə olunub.",
@@ -19860,7 +19851,8 @@
   "link": "https://sesqazeti.az/news/politics/1378534.html",
   "sensitive": false,
   "card_id": 3427,
-  "card_sent": true
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "created": "2026-12-04T08:19:50.872086+00:00",
@@ -19916,5 +19908,111 @@
   "published_at": "2026-12-04T08:21:28.294246+00:00",
   "instagram_id": "17916992163476851",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-04T08:22:03.093808+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
+  "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/science-and-education/novbeti-tedris-ilinden-susa-dovlet-pese-tehsil-merkezine-qebul-aparilacaq-1019708",
+  "sensitive": false,
+  "caption": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq\n\nNövbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbuluna başlanılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, təhsil ocağında dörd istiqamət üzrə dərslərin keçilməsi planlaşdırılır. Qurum rəsmisinin sözlərinə görə, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə kadr hazırlığı həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şuşa #PeşəTəhsili #Təhsil",
+  "tg_caption": "🎓 Növbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu həyata keçiriləcək. Bu barədə Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli məlumat verib.\n\nOnun sözlərinə görə, təhsil müəssisəsində dörd əsas istiqamət üzrə tədris nəzərdə tutulub. Mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə mütəxəssislərin hazırlanması planlaşdırılır.",
+  "id": "20261204-115434-01-p",
+  "kind": "post",
+  "image": "posts/20261204-115434-01-p.jpg"
+ },
+ {
+  "created": "2026-12-04T08:22:03.093808+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
+  "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/science-and-education/novbeti-tedris-ilinden-susa-dovlet-pese-tehsil-merkezine-qebul-aparilacaq-1019708",
+  "sensitive": false,
+  "caption": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq\n\nNövbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbuluna başlanılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, təhsil ocağında dörd istiqamət üzrə dərslərin keçilməsi planlaşdırılır. Qurum rəsmisinin sözlərinə görə, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə kadr hazırlığı həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şuşa #PeşəTəhsili #Təhsil",
+  "tg_caption": "🎓 Növbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu həyata keçiriləcək. Bu barədə Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli məlumat verib.\n\nOnun sözlərinə görə, təhsil müəssisəsində dörd əsas istiqamət üzrə tədris nəzərdə tutulub. Mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə mütəxəssislərin hazırlanması planlaşdırılır.",
+  "id": "20261204-115434-01-r",
+  "kind": "reel",
+  "video": "20261204-115434-01-r.mp4",
+  "voiceover": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu aparılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələrində tədris nəzərdə tutulur.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAINZGsSd061utErxQ5ReuXWI6hf-3JYAAKrIGsb9SaYSOF5_tW-nDvqAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261204-115434-01-r.jpg"
+ },
+ {
+  "created": "2026-12-04T08:22:03.093808+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq",
+  "summary": "Növbəti tədris ilindən Şuşa Dövlət Peşə Təhsil Mərkəzində tələbə qəbulu həyata keçiriləcək. Mərkəzdə dörd istiqamət üzrə tədris nəzərdə tutulur.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/science-and-education/novbeti-tedris-ilinden-susa-dovlet-pese-tehsil-merkezine-qebul-aparilacaq-1019708",
+  "sensitive": false,
+  "caption": "Şuşa Dövlət Peşə Təhsil Mərkəzinə qəbul aparılacaq\n\nNövbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbuluna başlanılacaq. Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli bildirib ki, təhsil ocağında dörd istiqamət üzrə dərslərin keçilməsi planlaşdırılır. Qurum rəsmisinin sözlərinə görə, mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə kadr hazırlığı həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şuşa #PeşəTəhsili #Təhsil",
+  "tg_caption": "🎓 Növbəti tədris ilindən etibarən Şuşa Dövlət Peşə Təhsil Mərkəzinə tələbə qəbulu həyata keçiriləcək. Bu barədə Peşə Təhsili üzrə Dövlət Agentliyinin şöbə müdiri Kənan Həsənli məlumat verib.\n\nOnun sözlərinə görə, təhsil müəssisəsində dörd əsas istiqamət üzrə tədris nəzərdə tutulub. Mərkəzdə turizm, xalq yaradıcılığı, texnologiya və sənaye sahələri üzrə mütəxəssislərin hazırlanması planlaşdırılır.",
+  "id": "20261204-115434-01-s",
+  "kind": "story",
+  "image": "posts/20261204-115434-01-s.jpg"
+ },
+ {
+  "created": "2026-12-04T08:22:36.960631+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub",
+  "summary": "Yeni Azərbaycan Partiyasının təşkilatçılığı ilə reallaşdırılan qış məktəbinin bağlanış mərasimi keçirilib. Tədbirdə gənclərin ideoloji təhlükəsizliyi və rəqəmsal savadlılığı müzakirə olunub.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1378534.html",
+  "sensitive": false,
+  "caption": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub\n\nYeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi baş tutub. Tədbirdə çıxış edənlər müasir informasiya mühitində gənclərin ideoloji dayanıqlığının gücləndirilməsi, rəqəmsal savadlılığın artırılması və milli-mənəvi dəyərlərin qorunmasının vacibliyini vurğulayıblar. Qloballaşma şəraitində gənclərin innovativ biliklərə yiyələnməsinin və informasiya təhlükəsizliyinə məsuliyyətlə yanaşmasının dövlətçilik maraqlarının qorunması baxımından əhəmiyyəti qeyd olunub. Sonda iştirakçılara sertifikatlar təqdim edilib. Proqram çərçivəsində gənclərin Lənkəranda yerləşən “Citrus Valley” təsərrüfatına ekskursiyası da təşkil olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HeydərƏliyevMəktəbi #YAP #Gənclər #İnnovasiya",
+  "tg_caption": "🏛 Yeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə “Şəhərsalma və Memarlıq İli” çərçivəsində reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi keçirilib.\n\nTədbir zamanı əvvəlcə Ulu Öndər Heydər Əliyevin və Azərbaycanın ərazi bütövlüyü və suverenliyi uğrunda canlarını qurban vermiş şəhidlərin xatirəsi bir dəqiqəlik sükutla yad edilib, Dövlət Himni səsləndirilib.\n\nYAP İdarə Heyətinin üzvü Mübariz Qurbanlı, YAP Mərkəzi Aparatının rəhbərinin müavini Ramilə Bədəlova, YAP Lənkəran rayon təşkilatının sədri İqbal Əmənullayev və YAP Mərkəzi Aparatının baş məsləhətçisi Əli Axundovun iştirak etdiyi tədbirdə çıxış edənlər gənclərin ideoloji dayanıqlığının gücləndirilməsi və rəqəmsal savadlılığının artırılmasının vacibliyini vurğulayıblar.\n\nGörüşdə gəncləri maraqlandıran suallar ",
+  "id": "20261204-115434-03-p",
+  "kind": "post",
+  "image": "posts/20261204-115434-03-p.jpg"
+ },
+ {
+  "created": "2026-12-04T08:22:36.960631+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub",
+  "summary": "Yeni Azərbaycan Partiyasının təşkilatçılığı ilə reallaşdırılan qış məktəbinin bağlanış mərasimi keçirilib. Tədbirdə gənclərin ideoloji təhlükəsizliyi və rəqəmsal savadlılığı müzakirə olunub.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1378534.html",
+  "sensitive": false,
+  "caption": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub\n\nYeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi baş tutub. Tədbirdə çıxış edənlər müasir informasiya mühitində gənclərin ideoloji dayanıqlığının gücləndirilməsi, rəqəmsal savadlılığın artırılması və milli-mənəvi dəyərlərin qorunmasının vacibliyini vurğulayıblar. Qloballaşma şəraitində gənclərin innovativ biliklərə yiyələnməsinin və informasiya təhlükəsizliyinə məsuliyyətlə yanaşmasının dövlətçilik maraqlarının qorunması baxımından əhəmiyyəti qeyd olunub. Sonda iştirakçılara sertifikatlar təqdim edilib. Proqram çərçivəsində gənclərin Lənkəranda yerləşən “Citrus Valley” təsərrüfatına ekskursiyası da təşkil olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HeydərƏliyevMəktəbi #YAP #Gənclər #İnnovasiya",
+  "tg_caption": "🏛 Yeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə “Şəhərsalma və Memarlıq İli” çərçivəsində reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi keçirilib.\n\nTədbir zamanı əvvəlcə Ulu Öndər Heydər Əliyevin və Azərbaycanın ərazi bütövlüyü və suverenliyi uğrunda canlarını qurban vermiş şəhidlərin xatirəsi bir dəqiqəlik sükutla yad edilib, Dövlət Himni səsləndirilib.\n\nYAP İdarə Heyətinin üzvü Mübariz Qurbanlı, YAP Mərkəzi Aparatının rəhbərinin müavini Ramilə Bədəlova, YAP Lənkəran rayon təşkilatının sədri İqbal Əmənullayev və YAP Mərkəzi Aparatının baş məsləhətçisi Əli Axundovun iştirak etdiyi tədbirdə çıxış edənlər gənclərin ideoloji dayanıqlığının gücləndirilməsi və rəqəmsal savadlılığının artırılmasının vacibliyini vurğulayıblar.\n\nGörüşdə gəncləri maraqlandıran suallar ",
+  "id": "20261204-115434-03-r",
+  "kind": "reel",
+  "video": "20261204-115434-03-r.mp4",
+  "voiceover": "Yeni Azərbaycan Partiyasının təşkilatçılığı ilə Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub. Qış məktəbinin bağlanış mərasimində gənclərin ideoloji təhlükəsizliyi və rəqəmsal savadlılığı müzakirə edilib. Sonda iştirakçılara sertifikatlar təqdim olunub.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAINZWsSd2xTWXT0NYl8QB9XGlyVhqWCAAKsIGsb9SaYSG1dKBB6OlT-AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261204-115434-03-r.jpg"
+ },
+ {
+  "created": "2026-12-04T08:22:36.960631+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub",
+  "summary": "Yeni Azərbaycan Partiyasının təşkilatçılığı ilə reallaşdırılan qış məktəbinin bağlanış mərasimi keçirilib. Tədbirdə gənclərin ideoloji təhlükəsizliyi və rəqəmsal savadlılığı müzakirə olunub.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/politics/1378534.html",
+  "sensitive": false,
+  "caption": "Heydər Əliyev məktəbi layihəsinin beşinci mərhələsinə yekun vurulub\n\nYeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi baş tutub. Tədbirdə çıxış edənlər müasir informasiya mühitində gənclərin ideoloji dayanıqlığının gücləndirilməsi, rəqəmsal savadlılığın artırılması və milli-mənəvi dəyərlərin qorunmasının vacibliyini vurğulayıblar. Qloballaşma şəraitində gənclərin innovativ biliklərə yiyələnməsinin və informasiya təhlükəsizliyinə məsuliyyətlə yanaşmasının dövlətçilik maraqlarının qorunması baxımından əhəmiyyəti qeyd olunub. Sonda iştirakçılara sertifikatlar təqdim edilib. Proqram çərçivəsində gənclərin Lənkəranda yerləşən “Citrus Valley” təsərrüfatına ekskursiyası da təşkil olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HeydərƏliyevMəktəbi #YAP #Gənclər #İnnovasiya",
+  "tg_caption": "🏛 Yeni Azərbaycan Partiyasının Mərkəzi Aparatının təşkilatçılığı ilə “Şəhərsalma və Memarlıq İli” çərçivəsində reallaşdırılan “Heydər Əliyev məktəbi” layihəsinin beşinci mərhələsi - qış məktəbinin sonuncu günündə “Rəqəmsal dünyada ideoloji təhlükəsizlik: gənclik və innovasiya” mövzusunda görüş və bağlanış mərasimi keçirilib.\n\nTədbir zamanı əvvəlcə Ulu Öndər Heydər Əliyevin və Azərbaycanın ərazi bütövlüyü və suverenliyi uğrunda canlarını qurban vermiş şəhidlərin xatirəsi bir dəqiqəlik sükutla yad edilib, Dövlət Himni səsləndirilib.\n\nYAP İdarə Heyətinin üzvü Mübariz Qurbanlı, YAP Mərkəzi Aparatının rəhbərinin müavini Ramilə Bədəlova, YAP Lənkəran rayon təşkilatının sədri İqbal Əmənullayev və YAP Mərkəzi Aparatının baş məsləhətçisi Əli Axundovun iştirak etdiyi tədbirdə çıxış edənlər gənclərin ideoloji dayanıqlığının gücləndirilməsi və rəqəmsal savadlılığının artırılmasının vacibliyini vurğulayıblar.\n\nGörüşdə gəncləri maraqlandıran suallar ",
+  "id": "20261204-115434-03-s",
+  "kind": "story",
+  "image": "posts/20261204-115434-03-s.jpg"
  }
 ]
