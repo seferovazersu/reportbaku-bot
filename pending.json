@@ -19678,7 +19678,12 @@
   "created": "2026-12-04T13:55:34.071181+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAINtWsSyziZyqdhfMZSW9znim_Eg7dwAALfImsb9SaYSDuqvoJO0eEkAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Əsgər ölümündə təqsirləndirilən Emil Fərmana bəraət verildi",
   "summary": "Əsgər ölümündə təqsirləndirilən hərbi hissənin tibb xidmətinin rəisi Emil Fərman barəsində olan hökmdən verilən apellyasiya şikayəti üzrə məhkəmə prosesi keçirilib. Prosesin nəticəsində ona bəraət verilib.",
@@ -19698,7 +19703,8 @@
   "source_title": "Əsgər ölümündə təqsirləndirilən tibb xidməti rəisinə bəraət verildi",
   "link": "https://oxu.az/kriminal/esger-olumunde-teqsirlendirilen-tibb-xidmeti-reisine-beraet-verildi",
   "sensitive": true,
-  "card_id": 3504
+  "card_id": 3504,
+  "card_sent": true
  },
  {
   "id": "20261204-175534-02",
@@ -19706,7 +19712,12 @@
   "created": "2026-12-04T13:55:34.071181+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAINtGsSyyQYeQK7quje8G0vaQW0hnCAAALeImsb9SaYSLwD6E4g4tkrAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Azərbaycan və Albaniya ombudsmanları görüşüb",
   "summary": "Beynəlxalq tədbir çərçivəsində Azərbaycan və Albaniya ombudsmanları görüş keçiriblər. Tərəflər əməkdaşlığın genişləndirilməsi və təcrübə mübadiləsi məsələlərini müzakirə ediblər.",
@@ -19728,7 +19739,8 @@
   "source_title": "Встретились омбудсмены Азербайджана и Албании",
   "link": "https://haqqin.az/newsarchive/400314",
   "sensitive": false,
-  "card_id": 3505
+  "card_id": 3505,
+  "card_sent": true
  },
  {
   "id": "20261204-175534-03",
@@ -19736,7 +19748,12 @@
   "created": "2026-12-04T13:55:34.071181+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAINs2sSyvuVlmLcytRrkF40JuQVFCT2AALcImsb9SaYSPsBVb0GglTYAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Ödənişli avtomagistrallardan istifadə haqqını SMS və ya proqramla ödəmək mümkün olacaq",
   "summary": "Milli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında “Avtomobil yolları haqqında” qanuna dəyişiklik müzakirə edilib. Layihəyə əsasən, ödənişli yollardan istifadə haqqı SMS, xüsusi proqram və ya məntəqələr vasitəsilə ödəniləcək.",
@@ -19757,6 +19774,7 @@
   "source_title": "Ödənişli yollarda SMS-lə ödəniş etmək mümkün olacaq",
   "link": "https://publika.az/news/sosial/651590.html",
   "sensitive": false,
-  "card_id": 3506
+  "card_id": 3506,
+  "card_sent": true
  }
 ]
