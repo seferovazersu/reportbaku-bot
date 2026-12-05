@@ -19158,5 +19158,31 @@
   "id": "20261206-002021-03-s",
   "kind": "story",
   "image": "posts/20261206-002021-03-s.jpg"
+ },
+ {
+  "id": "20261206-003020-u",
+  "kind": "news",
+  "created": "2026-12-05T20:30:20.375936+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇮🇷🇺🇸 SEPAH ABŞ-a məxsus 1,5 milyon dollarlıq pilotsuz dəniz aparatını ələ keçirdiyini açıqlayıb.\n\nAparat ABŞ-ın F-16 qırıcısının qəzaya uğramasından sonra pilotun axtarışı əməliyyatında istifadə olunurdu.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIPaGsUdFvx5CUlZ0mHpg42WhG89Fa7AALnqQAClDaoSNsnbmosVlRQPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇮🇷🇺🇸 SEPAH ABŞ-a məxsus 1,5 milyon dollarlıq pilotsuz dəniz aparatını ələ keçirdiyini açıq",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇮🇷🇺🇸 SEPAH ABŞ-a məxsus 1,5 milyon dollarlıq pilotsuz dəniz aparatını ələ keçirdiyini açıqlayıb.\n\nAparat ABŞ-ın F-16 qır",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
