@@ -1,42 +1,42 @@
 [
   {
-    "source": "Haqqin.az",
-    "title": "Казнили Хасана",
-    "snippet": "Казнь американского военного психиатра Нидала Хасана, совершившего массовое убийство на базе Форт-Худ в штате Техас в 2009 году, состоялась в США. Об этом сообщила Армия (сухопутные войска) США....",
+    "source": "Baku TV",
+    "title": "“Qısaqapanma olur, yağış hər yeri isladır” | Bina sakinlərinin başına oyun açan problem - Baku TV",
+    "snippet": "Baku TV – Azərbaycan xəbərləri, son xəbərlər, son dəqiqə xəbərləri və gündəmin ən aktual hadisələri. Siyasət, iqtisadiyyat, dünya xəbərləri, kriminal xəbərlər, sosial hadisələr, idman, hava proqnozu, xüsusi reportajlar, müsahibələr və canlı yayımlar – bir sözlə, Azərbaycanda və dünyada baş verən...",
     "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/400430",
-    "published": "2026-12-05T19:59:00+00:00"
-  },
-  {
-    "source": "Trend.az",
-    "title": "“Winter Fairytale” – qış nağılı davam edir (FOTO)",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://az.trend.az/azerbaijan/sports/4254473.html",
-    "published": "2026-12-05T19:54:00+00:00"
-  },
-  {
-    "source": "Sia.az",
-    "title": "Bu dəfə \"Vnukovo\" aeroportu da dayandı...",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://sesqazeti.az/news/world/1378828.html",
-    "published": "2026-12-05T19:50:00+00:00"
-  },
-  {
-    "source": "Qafqazinfo",
-    "title": "“YouTube” süni intellektlə hazırlanan musiqilərə görə ödənişi dayandıracaq",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/youtube-suni-intellektle-hazirlanan-musiqilere-gore-odenisi-dayandiracaq-530916",
-    "published": "2026-12-05T14:30:00+00:00"
+    "link": "https://baku.tv/cemiyyet/qisaqapanma-olur-yagis-her-yeri-isladir-bina-sakinlerinin-basina-oyun-acan-problem-baku-tv",
+    "published": "2026-12-05T14:44:13+00:00"
   },
   {
     "source": "Oxu.az",
-    "title": "Bakı dairəvi yolunda yük avtomobilinin aşması tıxaca səbəb oldu - Video",
-    "snippet": "Paytaxt ərazisində yol-nəqliyyat hadisəsi baş verib.",
+    "title": "Bakı Metropoliteni yeni stansiyalarla bağlı tenderlər elan edəcək",
+    "snippet": "Gələn il Bakı Metropoliteni tərəfindən yeni tenderlər elan ediləcək.",
     "needs_fulltext": true,
-    "link": "https://oxu.az/hadise/bakida-yuk-masini-asib-video",
-    "published": "2026-12-05T16:40:00+00:00"
+    "link": "https://oxu.az/cemiyyet/baki-metropoliteni-yeni-stansiyalarla-bagli-tenderler-elan-edecek",
+    "published": "2026-12-05T15:00:00+00:00"
+  },
+  {
+    "source": "Xəzər Xəbər",
+    "title": "Ağsu-Çaparlı-Göylər avtomobil yolu bərbad vəziyyətdə - VİDEO",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://xezerxeber.az/az/veb-tv/agsu-caparli-goyler-avtomobil-yolu-berbad-veziyyetde-vi-deo",
+    "published": "2026-12-05T17:55:00+00:00"
+  },
+  {
+    "source": "Day.az",
+    "title": "В Музее современного искусства открылась персональная выставка Эльшана Караджи «Они говорят о нас»",
+    "snippet": "В Музее современного искусства открылась персональная выставка художника Эльшана Караджи под названием \"Они говорят о нас\". Как передает Day.Az со ссылкой на АЗЕРТАДЖ, в церемонии открытия выставки принял участие помощник Президента Азербайджанской Республики, исполнительный директор Фонда Гейдара Алиева Анар Алакбаров.",
+    "needs_fulltext": false,
+    "link": "https://news.day.az/culture/1879563.html",
+    "published": "2026-12-05T20:09:00+00:00"
+  },
+  {
+    "source": "Qafqazinfo",
+    "title": "Yollarda duman var",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://www.qafqazinfo.az/news/detail/yollarda-duman-var-530868",
+    "published": "2026-12-05T05:11:00+00:00"
   }
 ]
