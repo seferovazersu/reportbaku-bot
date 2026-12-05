@@ -6339,7 +6339,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 102,
+  "count": 103,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18904,14 +18904,14 @@
  },
  {
   "created": "2026-12-05T06:55:59.000129+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Pərviz Qasımov İstanbuldakı görüntülər və yeni layihələr barədə açıqlama verdi",
   "summary": "Müğənni Pərviz Qasımov İstanbulda çəkilən görüntüləri ilə bağlı danışıb. O, Türkiyə və Azərbaycanda gündəm olacaq yeni layihələrə start verdiklərini bildirib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Pərviz Qasımov İstanbuldakı görüntülər və yeni layihələr barədə açıqlama verdi\n\nMüğənni Pərviz Qasımov İstanbuldakı görüntüləri və gələcək planları barədə açıqlama verib. Sənətçi həm qardaş Türkiyədə, həm də Azərbaycanda müzakirələrə səbəb olacaq yeni layihələrə başladığını qeyd edib. O, komanda üzvlərinə, o cümlədən rejissora, ssenaristə, operatora və tərəf müqabilinə minnətdarlığını bildirib. İfaçı prosesin əziyyətli keçdiyini vurğulayaraq məşq etməli olduğunu söyləyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #PərvizQasımov #İstanbul",
+  "caption": "Pərviz Qasımov İstanbuldakı görüntülər və yeni layihələr barədə açıqlama verdi\n\nMüğənni Pərviz Qasımov İstanbuldakı görüntüləri və gələcək planları barədə açıqlama verib. Sənətçi həm qardaş Türkiyədə, həm də Azərbaycanda müzakirələrə səbəb olacaq yeni layihələrə başladığını qeyd edib. O, komanda üzvlərinə, o cümlədən rejissora, ssenaristə, operatora və tərəf müqabilinə minnətdarlığını bildirib. İfaçı prosesin əziyyətli keçdiyini vurğulayaraq məşq etməli olduğunu söyləyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/260\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #PərvizQasımov #İstanbul",
   "tg_caption": "🎭 Müğənni Pərviz Qasımov İstanbulda çəkilən görüntüləri və yeni layihələri haqqında danışıb.\n\nSənətçi həm Türkiyədə, həm də Azərbaycanda gündəm olacaq layihələrə start verdiklərini açıqlayıb. O, görülən işlərin əziyyətli olduğunu qeyd edərək komanda üzvlərinə təşəkkür edib. Prosesdə zəhməti olan rejissora, ssenaristə, operatora və tərəf müqabilinə minnətdarlığını bildirib. İfaçı çətin yolda hamıya uğurlar arzulayıb və məşq etməli olduğunu qeyd edərək açıqlamasını yekunlaşdırıb.",
   "id": "20261205-105340-u-r",
   "kind": "reel",
@@ -18925,7 +18925,11 @@
   ],
   "cover": "20261205-105340-u-r.jpg",
   "src_video_file_id": "BAACAgIAAxkBAAIOUWsTtM-p4ZR29unQHPLKnYQLIroNAALRoQAC9SagSIWMLupIhLEgPQQ",
-  "voice_idx": 2
+  "voice_idx": 2,
+  "tg_link": "https://t.me/reportbaku_news/260",
+  "published_at": "2026-12-05T07:25:09.793987+00:00",
+  "instagram_id": "17883737139555946",
+  "permalink": "https://www.instagram.com/reel/DgjvInqMPYX/"
  },
  {
   "created": "2026-12-05T06:55:59.000129+00:00",
