@@ -3306,7 +3306,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 126,
+  "count": 127,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -17990,14 +17990,14 @@
  },
  {
   "created": "2026-12-05T18:16:32.811014+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ermənistan Təhlükəsizlik Şurasının katibi Gəncədən paylaşım edib",
   "summary": "Ermənistan Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncə şəhərindən sosial şəbəkələrdə paylaşım edib. Bu barədə məlumat açıqlanıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ermənistan Təhlükəsizlik Şurasının katibi Gəncədən paylaşım edib\n\nErmənistan Təhlükəsizlik Şurasının katibi Alen Simonyan tərəfindən Gəncə şəhərindən paylaşım edilib. Məlumata əsasən, o, səfər çərçivəsində həmin ərazidən görüntülər və məlumatlar paylaşıb. Hazırda bununla bağlı əlavə təfərrüatlar açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #AlenSimonyan #Xəbərlər",
+  "caption": "Ermənistan Təhlükəsizlik Şurasının katibi Gəncədən paylaşım edib\n\nErmənistan Təhlükəsizlik Şurasının katibi Alen Simonyan tərəfindən Gəncə şəhərindən paylaşım edilib. Məlumata əsasən, o, səfər çərçivəsində həmin ərazidən görüntülər və məlumatlar paylaşıb. Hazırda bununla bağlı əlavə təfərrüatlar açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/283\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #AlenSimonyan #Xəbərlər",
   "tg_caption": "🚨 Ermənistan Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncə şəhərindən paylaşım edib. Yayılan məlumatlara görə, o, Gəncədən müəyyən paylaşımlar edərək ictimaiyyətin diqqətini çəkib. Hələlik səfərin və ya paylaşımın detalları barədə əlavə rəsmi açıqlama verilməyib. Proseslərin gedişatı izlənilir.",
   "id": "20261205-221607-u-r",
   "kind": "reel",
@@ -18010,11 +18010,15 @@
    }
   ],
   "cover": "20261205-221607-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIPBWsUVLzhgKkME5bQdSDxVFzysfYEAAJ8qAAClDaoSApJV03CCy4HPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIPBWsUVLzhgKkME5bQdSDxVFzysfYEAAJ8qAAClDaoSApJV03CCy4HPQQ",
+  "tg_link": "https://t.me/reportbaku_news/283",
+  "published_at": "2026-12-05T18:18:54.876407+00:00",
+  "instagram_id": "18113695355462120",
+  "permalink": "https://www.instagram.com/reel/Dgk59NNJSMt/"
  },
  {
   "created": "2026-12-05T18:16:32.811014+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ermənistan Təhlükəsizlik Şurasının katibi Gəncədən paylaşım edib",
   "summary": "Ermənistan Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncə şəhərindən sosial şəbəkələrdə paylaşım edib. Bu barədə məlumat açıqlanıb.",
@@ -18025,6 +18029,9 @@
   "tg_caption": "🚨 Ermənistan Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncə şəhərindən paylaşım edib. Yayılan məlumatlara görə, o, Gəncədən müəyyən paylaşımlar edərək ictimaiyyətin diqqətini çəkib. Hələlik səfərin və ya paylaşımın detalları barədə əlavə rəsmi açıqlama verilməyib. Proseslərin gedişatı izlənilir.",
   "id": "20261205-221607-u-s",
   "kind": "story",
-  "image": "posts/20261205-221607-u-s.jpg"
+  "image": "posts/20261205-221607-u-s.jpg",
+  "published_at": "2026-12-05T18:19:07.165655+00:00",
+  "instagram_id": "17961021501272250",
+  "permalink": ""
  }
 ]
