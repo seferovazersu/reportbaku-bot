@@ -3306,7 +3306,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 127,
+  "count": 128,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18169,14 +18169,14 @@
  },
  {
   "created": "2026-12-05T18:33:04.174290+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Abbas Əraqçı Müctəba Xameneinin ictimaiyyətdə görünməmə səbəbini açıqlayıb",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı bildirib ki, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmır. O, liderin ölkədəki vəziyyətə nəzarət etdiyini və məruzələri dinlədiyini qeyd edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Abbas Əraqçı Müctəba Xameneinin ictimaiyyətdə görünməmə səbəbini açıqlayıb\n\nİranın xarici işlər naziri Abbas Əraqçı ölkə rəhbərliyi ilə bağlı açıqlama verib. O, Dohada keçirilən forumda bildirib ki, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmır.\n\nBununla belə, nazir qeyd edib ki, Ali lider ölkədəki vəziyyətə tam nəzarət edir. O, məruzələri dinləyərək müvafiq göstərişlər verir.\n\nƏraqçı əlavə edib ki, onunla əlaqə saxlanılır, lakin nazir özü onunla şəxsən görüşmədiyini vurğulayıb.\n\nMənbə: oxu.az\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüctəbaXamenei #AbbasƏraqçı #İran",
+  "caption": "Abbas Əraqçı Müctəba Xameneinin ictimaiyyətdə görünməmə səbəbini açıqlayıb\n\nİranın xarici işlər naziri Abbas Əraqçı ölkə rəhbərliyi ilə bağlı açıqlama verib. O, Dohada keçirilən forumda bildirib ki, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmır.\n\nBununla belə, nazir qeyd edib ki, Ali lider ölkədəki vəziyyətə tam nəzarət edir. O, məruzələri dinləyərək müvafiq göstərişlər verir.\n\nƏraqçı əlavə edib ki, onunla əlaqə saxlanılır, lakin nazir özü onunla şəxsən görüşmədiyini vurğulayıb.\n\nMənbə: oxu.az\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/285\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüctəbaXamenei #AbbasƏraqçı #İran",
   "tg_caption": "🏛 İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbərliyinin fəaliyyəti barədə məlumat verib. Onun sözlərinə görə, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmır.\n\nNazir Dohada keçirilən forumda bildirib ki, buna baxmayaraq, ölkədəki vəziyyətə tam nəzarət olunur. Ali liderlə mütəmadi əlaqə saxlanılır, o, təqdim olunan məruzələri dinləyir və müvafiq göstərişlər verir.\n\nƏraqçı əlavə edib ki, Ali liderlə birbaşa təmasda olmasa da, onunla əlaqəli şəkildə işlərin idarə olunduğunu təsdiqləyib. Verilən məlumata görə, rəsmi şəxslər tərəfindən həmin proseslər davam etdirilir.",
   "custom_source": "Mənbə: oxu.az",
   "id": "20261205-223237-u-r",
@@ -18189,11 +18189,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-223237-u-r.jpg"
+  "cover": "20261205-223237-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/285",
+  "published_at": "2026-12-05T18:34:57.940208+00:00",
+  "instagram_id": "18095217464705360",
+  "permalink": "https://www.instagram.com/reel/Dgk7ybNzdbO/"
  },
  {
   "created": "2026-12-05T18:33:04.174290+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Abbas Əraqçı Müctəba Xameneinin ictimaiyyətdə görünməmə səbəbini açıqlayıb",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı bildirib ki, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmır. O, liderin ölkədəki vəziyyətə nəzarət etdiyini və məruzələri dinlədiyini qeyd edib.",
@@ -18205,6 +18209,9 @@
   "custom_source": "Mənbə: oxu.az",
   "id": "20261205-223237-u-s",
   "kind": "story",
-  "image": "posts/20261205-223237-u-s.jpg"
+  "image": "posts/20261205-223237-u-s.jpg",
+  "published_at": "2026-12-05T18:35:07.691808+00:00",
+  "instagram_id": "18138343903663106",
+  "permalink": ""
  }
 ]
