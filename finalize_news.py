@@ -277,7 +277,9 @@ def build_for(e, pending):
             pending.append(reel)
             rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
             if reel.get("src_video_file_id"):
-                rows = [[{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
+                rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
+                        [{"text": "🎬 Diktor girişi + orijinal", "callback_data": "reeli:%s" % rid}],
+                        [{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
                         [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
                          {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
             with open(out, "rb") as f:
@@ -365,12 +367,53 @@ def rebuild_voice(r, pending):
                 files={"video": f})
 
 
+def rebuild_mode(r, pending):
+    """Reels-i 'zəif orijinal + diktor' və ya 'diktor girişi + orijinal' rejimi ilə yenidən hazırlayır."""
+    folder = INCOMING / r["id"]
+    folder.mkdir(parents=True, exist_ok=True)
+    info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
+                         data={"file_id": r["src_video_file_id"]}, timeout=60).json().get("result")
+    if not info:
+        raise RuntimeError("Video Telegram-dan alınmadı (20 MB-dan böyük ola bilər)")
+    src = folder / "src.mp4"
+    src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
+    out = VIDEOS_DIR / r["video"]
+    vo = r.get("voiceover", "") or r.get("headline", "")
+    mode = r.get("rebuild_mode")
+    if mode == "intro_orig":
+        sents = re.split(r"(?<=[.!?])\s+", vo.strip())
+        vo = " ".join(sents[:2])          # diktor yalnız qısa giriş deyir
+        audio_mode = "intro_orig"
+        label = "🎬 DİKTOR GİRİŞİ + ORİJİNAL"
+    else:
+        audio_mode = "mix"
+        label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
+    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
+                     voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
+                     audio_mode=audio_mode)
+    if not res:
+        raise RuntimeError("Rejim üzrə video hazırlanmadı")
+    r["status"] = "pending"
+    with open(out, "rb") as fh:
+        tg_post("sendVideo", {"caption": ("%s (%d san.)\n\n%s" % (label, round(res["duration"]), r["headline"]))[:900],
+                              "supports_streaming": "true", "width": VW, "height": VH,
+                              "reply_markup": json.dumps({"inline_keyboard": share_rows(r["id"], "post")})},
+                files={"video": fh})
+
+
 def main():
     if not PENDING_FILE.exists():
         print("pending.json yoxdur.")
         return
     pending = cleanup(json.loads(PENDING_FILE.read_text(encoding="utf-8")))
     todo = [p for p in pending if p.get("kind") == "news" and p.get("status") == "building"]
+    for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_mode"]:
+        try:
+            rebuild_mode(r, pending)
+        except Exception as ex:
+            r["status"] = "pending"
+            notify("⚠️ Rejim üzrə hazırlanmadı: %s" % str(ex)[:200])
+        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_voice"]:
         print("Başqa səslə yenidən hazırlanır:", r["headline"])
         try:

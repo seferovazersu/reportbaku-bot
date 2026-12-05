@@ -825,6 +825,16 @@ def main():
             answer(cq, "Qeyd edildi.")
             finish_message(cq, "✋ MANUAL PAYLAŞILDI (sistem təkrar paylaşmayacaq)")
             continue
+        if action in ("reelm", "reeli"):
+            if kind != "reel" or not post.get("src_video_file_id"):
+                answer(cq, "Bu Reels üçün bu seçim yoxdur.")
+                continue
+            post["rebuild_mode"] = "mix" if action == "reelm" else "intro_orig"
+            post["status"] = "rebuild_mode"
+            save(pending)
+            answer(cq, "Hazırlanır...")
+            finish_message(cq, "⏳ YENİ REJİM İLƏ HAZIRLANIR... (bir neçə dəqiqə)")
+            continue
         if action == "reelo":
             if kind != "reel" or not post.get("src_video_file_id"):
                 answer(cq, "Bu Reels üçün orijinal səs seçimi yoxdur.")

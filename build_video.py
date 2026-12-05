@@ -343,10 +343,45 @@ def add_music(path):
     return False
 
 
+def mix_original(out, src, vol=0.12):
+    """Diktor səsinin altına videonun öz səsini çox zəif (vol) qarışdırır."""
+    tmp = str(Path(out).with_name("mix_tmp.mp4"))
+    flt = "[1:a]volume=%s[o];[0:a][o]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]" % vol
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-i", str(src), "-filter_complex", flt,
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", tmp])
+    if r.returncode == 0 and Path(tmp).exists():
+        os.replace(tmp, out)
+        return True
+    return False
+
+
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     headline, summary = headline.strip(), (summary or "").strip()
+    if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
+        src = inset["path"]
+        seg_a = str(Path(out).with_name("seg_a.mp4"))
+        seg_b = str(Path(out).with_name("seg_b.mp4"))
+        ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True)
+        rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
+                        voiceover="", inset=inset, audio_from=src, skip_brand=True)
+        if not ra or not rb:
+            return None
+        lst = str(Path(out).with_name("seg_list.txt"))
+        Path(lst).write_text("file '%s'\nfile '%s'\n" % (Path(seg_a).resolve(), Path(seg_b).resolve()), encoding="utf-8")
+        ok = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                             "-c", "copy", str(out)]).returncode == 0
+        for tmp in (seg_a, seg_b, lst):
+            try:
+                os.remove(tmp)
+            except OSError:
+                pass
+        if not ok:
+            return None
+        add_intro(out, at_end=True)
+        return {"duration": ra["duration"] + rb["duration"] + 1.0, "model": ra["model"], "words": ra["words"]}
     script = (voiceover or "").strip() or (headline.rstrip(".") + ". " + summary)
     script = expand_abbreviations(script)
     lead, tail = LEAD, TAIL
@@ -480,9 +515,12 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     if proc.returncode != 0:
         print("  ffmpeg xətası")
         return None
-    add_intro(out, at_end=True)
-    if not audio_from:              # orijinal səsli videolara fon tonu əlavə olunmur
-        add_music(out)
+    if not skip_brand:
+        add_intro(out, at_end=True)
+        if audio_mode == "mix" and inset and inset.get("kind") == "video":
+            mix_original(out, inset["path"])
+        elif not audio_from:          # orijinal səsli videolara fon tonu əlavə olunmur
+            add_music(out)
     return {"duration": total + 1.0, "model": model, "words": len(script.split())}
 
 
