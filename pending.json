@@ -5212,7 +5212,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 112,
+  "count": 115,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18748,14 +18748,14 @@
  },
  {
   "created": "2026-12-05T10:32:30.599557+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Heydər Əliyev prospektində mübahisə edən sürücü cərimələndi",
   "summary": "Bakıda yolun hərəkət hissəsində avtomobili saxlayaraq mübahisə edən sürücü məsuliyyətə cəlb edilib. Araşdırma nəticəsində onun barəsində qanunamüvafiq tədbir görülüb.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/hadise/masini-saxlayib-yolun-ortasinda-mubahise-eden-sirket-rehberi-cerime-olundu",
   "sensitive": true,
-  "caption": "Heydər Əliyev prospektində mübahisə edən sürücü cərimələndi\n\nPaytaxtda yol hərəkəti qaydalarını pozaraq təhlükə yaradan sürücü barəsində tədbir görülüb. Dekabrın 3-də Heydər Əliyev prospektində \"Mercedes\" markalı avtomobilin sürücüsü nəqliyyat vasitəsini yolun hərəkət hissəsində saxlayaraq digər sürücü ilə mübahisə edib. Sosial şəbəkələrdə yayılmış videogörüntülərlə bağlı aparılan araşdırma zamanı həmin şəxsin hərəkətləri müəyyənləşdirilib. Bu əməllər sıxlığın yaranmasına və qəza riskinə səbəb olub. Qayda pozuntusuna yol verən şəxsin özəl şirkətlərdən birinin rəhbəri olduğu bildilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolPolisi #YolHərəkəti",
+  "caption": "Heydər Əliyev prospektində mübahisə edən sürücü cərimələndi\n\nPaytaxtda yol hərəkəti qaydalarını pozaraq təhlükə yaradan sürücü barəsində tədbir görülüb. Dekabrın 3-də Heydər Əliyev prospektində \"Mercedes\" markalı avtomobilin sürücüsü nəqliyyat vasitəsini yolun hərəkət hissəsində saxlayaraq digər sürücü ilə mübahisə edib. Sosial şəbəkələrdə yayılmış videogörüntülərlə bağlı aparılan araşdırma zamanı həmin şəxsin hərəkətləri müəyyənləşdirilib. Bu əməllər sıxlığın yaranmasına və qəza riskinə səbəb olub. Qayda pozuntusuna yol verən şəxsin özəl şirkətlərdən birinin rəhbəri olduğu bildilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/270\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolPolisi #YolHərəkəti",
   "tg_caption": "🚨 Bakıda yolun hərəkət hissəsində avtomobili saxlюaraq mübahisə edən və sıxlıq yaradan sürücü məsuliyyətə cəlb edilib.\n\nDekabrın 3-də Heydər Əliyev prospektində \"Mercedes\" markalı maşının sürücüsünün yol hərəkəti qaydalarını pozması ilə bağlı yayılan videogörüntülər araşdırılıb. Bakı Şəhər Dövlət Yol Polisi İdarəsinin bölmə rəisi Toğrul Nəsirlinin bildirdiyinə görə, sürücü sağ zolaq boş olduğu halda sol zolaqla hərəkət edib, manevr, dayanma və durma qaydalarını pozub. Bu hərəkətlər yolda sıxlığın yaranmasına və qəza təhlükəsinə real zəmin yaradıb.\n\nAparılan araşdırmanın nəticəsində həmin şəxs müəyyən edilib və barəsində İnzibati Xətalar Məcəlləsinin müvafiq maddələrinə uyğun olaraq tədbir görülüb. Qeyd edək ki, inzibati məsuliyyətə cəlb olunan sürücünün özəl şirkətlərdən birinin rəhbəri olduğu bildirilib. Yol polisi sürücülərə qaydalara ciddi riayət etməyi və digərlərinin təhlükəsiz hərəkətinə maneə yaratmamağı tövsiyə edib.",
   "id": "20261205-142954-01-r",
   "kind": "reel",
@@ -18767,11 +18767,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-142954-01-r.jpg"
+  "cover": "20261205-142954-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/270",
+  "published_at": "2026-12-05T10:35:06.028460+00:00",
+  "instagram_id": "18240665860320511",
+  "permalink": "https://www.instagram.com/reel/DgkE32hhYvh/"
  },
  {
   "created": "2026-12-05T10:32:30.599557+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Heydər Əliyev prospektində mübahisə edən sürücü cərimələndi",
   "summary": "Bakıda yolun hərəkət hissəsində avtomobili saxlayaraq mübahisə edən sürücü məsuliyyətə cəlb edilib. Araşdırma nəticəsində onun barəsində qanunamüvafiq tədbir görülüb.",
@@ -18782,7 +18786,10 @@
   "tg_caption": "🚨 Bakıda yolun hərəkət hissəsində avtomobili saxlюaraq mübahisə edən və sıxlıq yaradan sürücü məsuliyyətə cəlb edilib.\n\nDekabrın 3-də Heydər Əliyev prospektində \"Mercedes\" markalı maşının sürücüsünün yol hərəkəti qaydalarını pozması ilə bağlı yayılan videogörüntülər araşdırılıb. Bakı Şəhər Dövlət Yol Polisi İdarəsinin bölmə rəisi Toğrul Nəsirlinin bildirdiyinə görə, sürücü sağ zolaq boş olduğu halda sol zolaqla hərəkət edib, manevr, dayanma və durma qaydalarını pozub. Bu hərəkətlər yolda sıxlığın yaranmasına və qəza təhlükəsinə real zəmin yaradıb.\n\nAparılan araşdırmanın nəticəsində həmin şəxs müəyyən edilib və barəsində İnzibati Xətalar Məcəlləsinin müvafiq maddələrinə uyğun olaraq tədbir görülüb. Qeyd edək ki, inzibati məsuliyyətə cəlb olunan sürücünün özəl şirkətlərdən birinin rəhbəri olduğu bildirilib. Yol polisi sürücülərə qaydalara ciddi riayət etməyi və digərlərinin təhlükəsiz hərəkətinə maneə yaratmamağı tövsiyə edib.",
   "id": "20261205-142954-01-s",
   "kind": "story",
-  "image": "posts/20261205-142954-01-s.jpg"
+  "image": "posts/20261205-142954-01-s.jpg",
+  "published_at": "2026-12-05T10:35:17.780147+00:00",
+  "instagram_id": "18425320729158793",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T10:32:55.452135+00:00",
@@ -18801,14 +18808,14 @@
  },
  {
   "created": "2026-12-05T10:32:55.452135+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Darina Ervin Mayamidəki restorana qeyri-adi geyimdə gəlib",
   "summary": "Rusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib. O, həmin görüntüləri sosial şəbəkə hesabında paylaşıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/magazin2/651675.html",
   "sensitive": false,
-  "caption": "Darina Ervin Mayamidəki restorana qeyri-adi geyimdə gəlib\n\nRusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib. O, yarıçılpaq görünən geyimini uzunboğaz çəkmələr və dəbli aksessuarlarla tamamlayıb. Ervin həmin görüntüləri sosial şəbəkə hesabında paylaşıb. Şoumenin həyat yoldaşı bu yaxınlarda sosial mediaya geri qayıdıb. O, yenidən yeriməyi öyrəndiyini və bu səbəbdən əyləncəli paylaşımlar etməyə vaxtının olmadığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #DarinaErvin #AleksandrSekalon #Mayami #şoubiznes",
+  "caption": "Darina Ervin Mayamidəki restorana qeyri-adi geyimdə gəlib\n\nRusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib. O, yarıçılpaq görünən geyimini uzunboğaz çəkmələr və dəbli aksessuarlarla tamamlayıb. Ervin həmin görüntüləri sosial şəbəkə hesabında paylaşıb. Şoumenin həyat yoldaşı bu yaxınlarda sosial mediaya geri qayıdıb. O, yenidən yeriməyi öyrəndiyini və bu səbəbdən əyləncəli paylaşımlar etməyə vaxtının olmadığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/271\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #DarinaErvin #AleksandrSekalon #Mayami #şoubiznes",
   "tg_caption": "🎭 Rusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib.\n\nO, yarıçılpaq görünən geyimini uzunboğaz çəkmələr və dəbli aksessuarlarla tamamlayıb. Ervin həmin görüntüləri sosial şəbəkə hesabında paylaşıb. Şoumenin həyat yoldaşı bu yaxınlarda sosial mediaya geri qayıdıb. Ervin yenidən yeriməyi öyrəndiyini və bu səbəbdən əyləncəli paylaşımlar etməyə vaxtının olmadığını etiraf edib.\n\nQeyd edək ki, 2026-cı ilin may ayında sənətçi uğursuz masaj prosedurundan sonra əlil arabasına məhkum olmuşdu. Onun sözlərinə görə, masajçıdan ehtiyatlı olmağı xahiş etsə də, o, onurğaya güclü təzyiq göstərib. Nəticədə fəqərəarası yırtıq onurğa sinirini sıxıb və onun ayağını güclü keyidib. Ervin müalicə üçün Moskvaya uçub və orada əməliyyat olunub. Cərrahi müdaxilədən cəmi bir neçə gün sonra isə o, hündürdaban ayaqqabıda qırmızı xalçaya çıxmışdı.",
   "id": "20261205-142954-02-r",
   "kind": "reel",
@@ -18820,11 +18827,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-142954-02-r.jpg"
+  "cover": "20261205-142954-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/271",
+  "published_at": "2026-12-05T10:36:01.947598+00:00",
+  "instagram_id": "18083427044388903",
+  "permalink": "https://www.instagram.com/reel/DgkE-SCh8CK/"
  },
  {
   "created": "2026-12-05T10:32:55.452135+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Darina Ervin Mayamidəki restorana qeyri-adi geyimdə gəlib",
   "summary": "Rusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib. O, həmin görüntüləri sosial şəbəkə hesabında paylaşıb.",
@@ -18835,7 +18846,10 @@
   "tg_caption": "🎭 Rusiyalı məşhur prodüser Aleksandr Sekalonun həyat yoldaşı Darina Ervin Mayamidə yerləşən restoranlardan birinə qeyri-adi geyimdə gəlib.\n\nO, yarıçılpaq görünən geyimini uzunboğaz çəkmələr və dəbli aksessuarlarla tamamlayıb. Ervin həmin görüntüləri sosial şəbəkə hesabında paylaşıb. Şoumenin həyat yoldaşı bu yaxınlarda sosial mediaya geri qayıdıb. Ervin yenidən yeriməyi öyrəndiyini və bu səbəbdən əyləncəli paylaşımlar etməyə vaxtının olmadığını etiraf edib.\n\nQeyd edək ki, 2026-cı ilin may ayında sənətçi uğursuz masaj prosedurundan sonra əlil arabasına məhkum olmuşdu. Onun sözlərinə görə, masajçıdan ehtiyatlı olmağı xahiş etsə də, o, onurğaya güclü təzyiq göstərib. Nəticədə fəqərəarası yırtıq onurğa sinirini sıxıb və onun ayağını güclü keyidib. Ervin müalicə üçün Moskvaya uçub və orada əməliyyat olunub. Cərrahi müdaxilədən cəmi bir neçə gün sonra isə o, hündürdaban ayaqqabıda qırmızı xalçaya çıxmışdı.",
   "id": "20261205-142954-02-s",
   "kind": "story",
-  "image": "posts/20261205-142954-02-s.jpg"
+  "image": "posts/20261205-142954-02-s.jpg",
+  "published_at": "2026-12-05T10:36:24.104944+00:00",
+  "instagram_id": "18427667821156701",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T10:33:22.501021+00:00",
@@ -18854,14 +18868,14 @@
  },
  {
   "created": "2026-12-05T10:33:22.501021+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda avtobusda cibgirlik edən şəxs saxlanıldı",
   "summary": "Sumqayıtda sərnişin avtobusunda vətəndaşların çantalarını oğurlayan şəxs polis tərəfindən saxlanılıb. Araşdırma zamanı onun mağazaların birindən də oğurluq etdiyi müəyyənləşdirilib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/cibgirlik-ederken-saxlanildi",
   "sensitive": true,
-  "caption": "Sumqayıtda avtobusda cibgirlik edən şəxs saxlanıldı\n\nSumqayıt şəhərində sərnişin avtobusunda cibgirlik edən şəxs müəyyən edilərək saxlanılıb. İki zərərçəkən polisə müraciət edərək avtobusda olarkən içərisində pul, bank kartları və şəxsi sənədləri olan çantalarının oğurlandığını bildirib. Araşdırmalar zamanı onun həmçinin şəhər ərazisindəki mağazaların birindən də oğurluq etdiyi məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #DİN #polis #oğurluq",
+  "caption": "Sumqayıtda avtobusda cibgirlik edən şəxs saxlanıldı\n\nSumqayıt şəhərində sərnişin avtobusunda cibgirlik edən şəxs müəyyən edilərək saxlanılıb. İki zərərçəkən polisə müraciət edərək avtobusda olarkən içərisində pul, bank kartları və şəxsi sənədləri olan çantalarının oğurlandığını bildirib. Araşdırmalar zamanı onun həmçinin şəhər ərazisindəki mağazaların birindən də oğurluq etdiyi məlum olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/272\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #DİN #polis #oğurluq",
   "tg_caption": "🚨 Sumqayıtda sərnişin avtobusunda oğurluq edən şəxs saxlanılıb. Şəhər sakinləri olan iki zərərçəkən polisə müraciət edərək avtobusda olarkən pul, bank kartları və şəxsi sənədləri olan çantalarının oğurlandığını bildiriblər.\n\nDaxili İşlər Nazirliyinin yaydığı məlumata əsasən, polis əməkdaşlarının həyata keçirdiyi əməliyyat tədbirləri nəticəsində cinayəti törədən şəxs müəyyənləşdirilib. Əməli törədən əvvəllər məhkum olunmuş 36 yaşlı E.Nəsirov saxlanılaraq istintaqa cəlb olunub.\n\nAparılan araşdırmalar nəticəsində onun təkcə avtobusda deyil, həmçinin şəhər ərazisindəki mağazaların birindən də oğurluq etdiyi üzə çıxıb. Faktla bağlı araşdırmalar davam etdirilir.",
   "id": "20261205-142954-03-r",
   "kind": "reel",
@@ -18873,11 +18887,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-142954-03-r.jpg"
+  "cover": "20261205-142954-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/272",
+  "published_at": "2026-12-05T10:37:35.993588+00:00",
+  "instagram_id": "18105601241549694",
+  "permalink": "https://www.instagram.com/reel/DgkFKgKztEc/"
  },
  {
   "created": "2026-12-05T10:33:22.501021+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda avtobusda cibgirlik edən şəxs saxlanıldı",
   "summary": "Sumqayıtda sərnişin avtobusunda vətəndaşların çantalarını oğurlayan şəxs polis tərəfindən saxlanılıb. Araşdırma zamanı onun mağazaların birindən də oğurluq etdiyi müəyyənləşdirilib.",
@@ -18888,6 +18906,9 @@
   "tg_caption": "🚨 Sumqayıtda sərnişin avtobusunda oğurluq edən şəxs saxlanılıb. Şəhər sakinləri olan iki zərərçəkən polisə müraciət edərək avtobusda olarkən pul, bank kartları və şəxsi sənədləri olan çantalarının oğurlandığını bildiriblər.\n\nDaxili İşlər Nazirliyinin yaydığı məlumata əsasən, polis əməkdaşlarının həyata keçirdiyi əməliyyat tədbirləri nəticəsində cinayəti törədən şəxs müəyyənləşdirilib. Əməli törədən əvvəllər məhkum olunmuş 36 yaşlı E.Nəsirov saxlanılaraq istintaqa cəlb olunub.\n\nAparılan araşdırmalar nəticəsində onun təkcə avtobusda deyil, həmçinin şəhər ərazisindəki mağazaların birindən də oğurluq etdiyi üzə çıxıb. Faktla bağlı araşdırmalar davam etdirilir.",
   "id": "20261205-142954-03-s",
   "kind": "story",
-  "image": "posts/20261205-142954-03-s.jpg"
+  "image": "posts/20261205-142954-03-s.jpg",
+  "published_at": "2026-12-05T10:37:55.204548+00:00",
+  "instagram_id": "17989400454105256",
+  "permalink": ""
  }
 ]
