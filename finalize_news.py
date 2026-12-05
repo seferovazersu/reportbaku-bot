@@ -192,6 +192,8 @@ def build_for(e, pending):
     if e.get("custom"):
         ms = re.search(r"mənbə\s*[:\-]\s*(.+)", e.get("raw_text", ""), re.IGNORECASE)
         e["custom_source"] = ("Mənbə: " + ms.group(1).strip()[:120]) if ms else ""
+    if e.get("show_source") and e.get("source_note"):
+        e["custom_source"] = e["source_note"]
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
@@ -201,7 +203,7 @@ def build_for(e, pending):
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                     "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                     "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                    "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", "")}
+                    "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", "")}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     extra_photos = photos[1:] if photos else []
     items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]

@@ -426,7 +426,10 @@ def publish_telegram_channel(post):
     if not chan or post.get("kind") == "story":
         return ""
     base = post.get("tg_caption") or post.get("headline") or ""
-    cap = scrub_sources(base)[:1000]
+    cap = scrub_sources(base)
+    if post.get("custom_source"):
+        cap = cap + "\n\n" + post["custom_source"]
+    cap = cap[:1000]
     msg_id = None
     try:
         if post.get("kind") == "carousel":
@@ -807,6 +810,15 @@ def main():
             continue
 
         kind = post.get("kind", "post")
+        if action == "src":
+            if kind != "news" or post.get("status") != "awaiting_media":
+                answer(cq, "Bu düymə yalnız yeni xəbər kartında işləyir.")
+                continue
+            post["show_source"] = True
+            save(pending)
+            answer(cq, "Mənbə əlavə olunacaq.")
+            finish_message(cq, "📎 MƏNBƏLİ: mənbə Instagram və Telegram mətnində yazılacaq. Media göndərib ✅ Hazırla basın.")
+            continue
         if action == "manual":
             post["status"] = "manual_done"
             save(pending)
