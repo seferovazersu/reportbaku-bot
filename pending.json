@@ -3306,7 +3306,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 119,
+  "count": 122,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -17503,14 +17503,14 @@
  },
  {
   "created": "2026-12-05T17:01:36.037532+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabunçu rayonunda ata və qızı dəm qazından boğularaq ölüb",
   "summary": "Paytaxtın Sabunçu rayonunda 64 yaşlı ata və 30 yaşlı qızı dəm qazından zəhərlənərək həyatlarını itiriblər. İlkin ehtimala görə, bədbəxt hadisə evdəki qaz sobası səbəbindən baş verib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/dem-qazindan-bogulan-genc-qiza-korpelikden-atasi-baxirmis-vi-deo",
   "sensitive": true,
-  "caption": "Sabunçu rayonunda ata və qızı dəm qazından boğularaq ölüb\n\nPaytaxtın Sabunçu rayonunun Ramanı qəsəbəsində bədbəxt hadisə qeydə alınıb. Ötən gün səhər saatlarında 9-cu Mədən ərazisindəki fərdi yaşayış evlərində 64 yaşlı Arzuman Nəsibov və 30 yaşlı qızı Heyran Nəsibova dəm qazından boğularaq ölüblər. İşə gəlmədiyindən narahat olan həmkarları onların evinə gəliblər və faciənin üstü açılıb. Qonşuların sözlərinə görə, həmin ərazidəki evlərin əksəriyyətində qaz sobalarından istifadə olunur və ilkin ehtimala görə, zəhərlənmə də məhz bundan qaynaqlanıb. Faktla bağlı rayon prokurorluğunda araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabunçu #Ramanı #dəm_qazı #faciə",
+  "caption": "Sabunçu rayonunda ata və qızı dəm qazından boğularaq ölüb\n\nPaytaxtın Sabunçu rayonunun Ramanı qəsəbəsində bədbəxt hadisə qeydə alınıb. Ötən gün səhər saatlarında 9-cu Mədən ərazisindəki fərdi yaşayış evlərində 64 yaşlı Arzuman Nəsibov və 30 yaşlı qızı Heyran Nəsibova dəm qazından boğularaq ölüblər. İşə gəlmədiyindən narahat olan həmkarları onların evinə gəliblər və faciənin üstü açılıb. Qonşuların sözlərinə görə, həmin ərazidəki evlərin əksəriyyətində qaz sobalarından istifadə olunur və ilkin ehtimala görə, zəhərlənmə də məhz bundan qaynaqlanıb. Faktla bağlı rayon prokurorluğunda araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/277\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabunçu #Ramanı #dəm_qazı #faciə",
   "tg_caption": "🚨 Bakıda ata və qızının dəm qazından boğularaq ölməsi ilə nəticələnən bədbəxt hadisə baş verib.\n\nHadisə paytaxtın Sabunçu rayonu Ramanı qəsəbəsinin 9-cu Mədən ərazisindəki fərdi yaşayış evində qeydə alınıb. Ötən gün saat 11 radələrində 64 yaşlı Arzuman Nəsibov və qızı, 30 yaşlı Heyran Nəsibova yaşadıqları evdə dəm qazından boğularaq ölüblər.\n\nMəlumata görə, Heyran Nəsibovanın işə gəlməməsindən narahat olan iş yoldaşları dərhal onun evinə yollanıblar. Qonşuların sözlərinə görə, ərazidəki evlərin əksəriyyətində qaz sobalarından istifadə edilir və ilkin ehtimala görə, faciə də məhz buna görə baş verib. Hadisə ilə əlaqədar rayon prokurorluğunda araşdırma aparılır.",
   "id": "20261205-205934-01-r",
   "kind": "reel",
@@ -17522,11 +17522,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-205934-01-r.jpg"
+  "cover": "20261205-205934-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/277",
+  "published_at": "2026-12-05T17:19:09.656698+00:00",
+  "instagram_id": "18118721015012224",
+  "permalink": "https://www.instagram.com/reel/DgkzHNANULb/"
  },
  {
   "created": "2026-12-05T17:01:36.037532+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabunçu rayonunda ata və qızı dəm qazından boğularaq ölüb",
   "summary": "Paytaxtın Sabunçu rayonunda 64 yaşlı ata və 30 yaşlı qızı dəm qazından zəhərlənərək həyatlarını itiriblər. İlkin ehtimala görə, bədbəxt hadisə evdəki qaz sobası səbəbindən baş verib.",
@@ -17537,7 +17541,10 @@
   "tg_caption": "🚨 Bakıda ata və qızının dəm qazından boğularaq ölməsi ilə nəticələnən bədbəxt hadisə baş verib.\n\nHadisə paytaxtın Sabunçu rayonu Ramanı qəsəbəsinin 9-cu Mədən ərazisindəki fərdi yaşayış evində qeydə alınıb. Ötən gün saat 11 radələrində 64 yaşlı Arzuman Nəsibov və qızı, 30 yaşlı Heyran Nəsibova yaşadıqları evdə dəm qazından boğularaq ölüblər.\n\nMəlumata görə, Heyran Nəsibovanın işə gəlməməsindən narahat olan iş yoldaşları dərhal onun evinə yollanıblar. Qonşuların sözlərinə görə, ərazidəki evlərin əksəriyyətində qaz sobalarından istifadə edilir və ilkin ehtimala görə, faciə də məhz buna görə baş verib. Hadisə ilə əlaqədar rayon prokurorluğunda araşdırma aparılır.",
   "id": "20261205-205934-01-s",
   "kind": "story",
-  "image": "posts/20261205-205934-01-s.jpg"
+  "image": "posts/20261205-205934-01-s.jpg",
+  "published_at": "2026-12-05T17:19:25.652693+00:00",
+  "instagram_id": "18142586836730145",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T17:02:22.289204+00:00",
@@ -17556,14 +17563,14 @@
  },
  {
   "created": "2026-12-05T17:02:22.289204+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azeri Light neftinin qiyməti azaldı",
   "summary": "Dünya bazarında Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. \"Azeri Light\" markalı neftin bir bareli 105,99 ABŞ dollarına düşüb.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568134/azeri-light-neftinin-qiymeti-azaldi.html",
   "sensitive": false,
-  "caption": "Azeri Light neftinin qiyməti azaldı\n\nDünya bazarında \"Azeri Light\" markalı Azərbaycan neftinin 1 barelinin qiyməti 0,18 ABŞ dolları və ya 0,17 % azalaraq 105,99 ABŞ dolları təşkil edib. Türkiyənin Ceyhan limanında FOB bazasında isə bu markalı neftin bir barelinin qiyməti 0,27 ABŞ dolları və ya 0,27 % azalaraq 100 ABŞ dollarına enib. Qeyd edək ki, Azərbaycanın builki dövlət büdcəsində bir barel neftin orta qiyməti 65 ABŞ dollarından hesablanıb. Xatırladaq ki, \"Azeri Light\" neftinin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları, maksimal qiyməti isə 2008-ci ilin iyulunda 149,66 ABŞ dolları olaraq qeydə alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #AzeriLight #neft #bazar",
+  "caption": "Azeri Light neftinin qiyməti azaldı\n\nDünya bazarında \"Azeri Light\" markalı Azərbaycan neftinin 1 barelinin qiyməti 0,18 ABŞ dolları və ya 0,17 % azalaraq 105,99 ABŞ dolları təşkil edib. Türkiyənin Ceyhan limanında FOB bazasında isə bu markalı neftin bir barelinin qiyməti 0,27 ABŞ dolları və ya 0,27 % azalaraq 100 ABŞ dollarına enib. Qeyd edək ki, Azərbaycanın builki dövlət büdcəsində bir barel neftin orta qiyməti 65 ABŞ dollarından hesablanıb. Xatırladaq ki, \"Azeri Light\" neftinin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları, maksimal qiyməti isə 2008-ci ilin iyulunda 149,66 ABŞ dolları olaraq qeydə alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/278\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #AzeriLight #neft #bazar",
   "tg_caption": "💰 Dünya bazarında \"Azeri Light\" markalı Azərbaycan neftinin 1 barelinin qiyməti 0,18 ABŞ dolları və ya 0,17 % azalaraq 105,99 ABŞ dolları təşkil edib.\n\nTürkiyənin Ceyhan limanında FOB bazasında \"Azeri Light\" markalı Azərbaycan neftinin bir barelinin qiyməti 0,27 ABŞ dolları və ya 0,27 % azalaraq 100 ABŞ dollarına düşüb. Xatırladaq ki, Azərbaycanın builki dövlət büdcəsində bir barel neftin orta qiyməti 65 ABŞ dollarından hesablanıb.\n\nBundan əlavə, \"Azeri Light\" neftinin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları təşkil edibsə, maksimal qiyməti 2008-ci ilin iyulunda 149,66 ABŞ dolları səviyyəsində qeydə alınıb.",
   "id": "20261205-205934-02-r",
   "kind": "reel",
@@ -17575,11 +17582,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-205934-02-r.jpg"
+  "cover": "20261205-205934-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/278",
+  "published_at": "2026-12-05T17:20:07.156119+00:00",
+  "instagram_id": "18141166796500263",
+  "permalink": "https://www.instagram.com/reel/DgkzOKxh6tO/"
  },
  {
   "created": "2026-12-05T17:02:22.289204+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azeri Light neftinin qiyməti azaldı",
   "summary": "Dünya bazarında Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. \"Azeri Light\" markalı neftin bir bareli 105,99 ABŞ dollarına düşüb.",
@@ -17590,7 +17601,10 @@
   "tg_caption": "💰 Dünya bazarında \"Azeri Light\" markalı Azərbaycan neftinin 1 barelinin qiyməti 0,18 ABŞ dolları və ya 0,17 % azalaraq 105,99 ABŞ dolları təşkil edib.\n\nTürkiyənin Ceyhan limanında FOB bazasında \"Azeri Light\" markalı Azərbaycan neftinin bir barelinin qiyməti 0,27 ABŞ dolları və ya 0,27 % azalaraq 100 ABŞ dollarına düşüb. Xatırladaq ki, Azərbaycanın builki dövlət büdcəsində bir barel neftin orta qiyməti 65 ABŞ dollarından hesablanıb.\n\nBundan əlavə, \"Azeri Light\" neftinin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları təşkil edibsə, maksimal qiyməti 2008-ci ilin iyulunda 149,66 ABŞ dolları səviyyəsində qeydə alınıb.",
   "id": "20261205-205934-02-s",
   "kind": "story",
-  "image": "posts/20261205-205934-02-s.jpg"
+  "image": "posts/20261205-205934-02-s.jpg",
+  "published_at": "2026-12-05T17:20:16.730193+00:00",
+  "instagram_id": "18166597789498106",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T17:03:00.216324+00:00",
@@ -17609,14 +17623,14 @@
  },
  {
   "created": "2026-12-05T17:03:00.216324+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukrayna cəbhədə yerüstü robot missiyalarının sayını dörd dəfə artırıb",
   "summary": "Ukrayna cəbhədə yerüstü robotların tətbiqini dörd dəfə artıraraq 31 mindən çox missiya həyata keçirib. Rusiya ordusunun itkiləri isə noyabr ayında 68 min nəfərə çatıb.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1378809.html",
   "sensitive": true,
-  "caption": "Ukrayna cəbhədə yerüstü robot missiyalarının sayını dörd dəfə artırıb\n\nUkrayna cəbhədə yerüstü pilotsuz nəqliyyat vasitələrinin köməyi ilə həyata keçirilən əməliyyatların miqyasını dörd dəfə böyüdüb. Həmin aparatlar əsasən döyüş sursatı və ərzağın ön mövqelərə daşınması, həmçinin yaralıların təxliyyəsi üçün istifadə olunur. Eyni zamanda, Rusiya qüvvələrinin döyüş meydanındakı itkilərinin artdığı bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #cəbhə #robot #müharibə",
+  "caption": "Ukrayna cəbhədə yerüstü robot missiyalarının sayını dörd dəfə artırıb\n\nUkrayna cəbhədə yerüstü pilotsuz nəqliyyat vasitələrinin köməyi ilə həyata keçirilən əməliyyatların miqyasını dörd dəfə böyüdüb. Həmin aparatlar əsasən döyüş sursatı və ərzağın ön mövqelərə daşınması, həmçinin yaralıların təxliyyəsi üçün istifadə olunur. Eyni zamanda, Rusiya qüvvələrinin döyüş meydanındakı itkilərinin artdığı bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/279\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #cəbhə #robot #müharibə",
   "tg_caption": "🤖 Ukrayna cəbhədə yerüstü robotların istifadə sahəsini və missiyaların sayını dörd dəfə artırıb. Müdafiə Nazirliyinin açıqlamasına əsasən, pilotsuz yerüstü nəqliyyat vasitələrinin icra etdiyi tapşırıqlar yanvarda 7500-ə yaxın olduğu halda, oktyabrda 31 000-i ötüb.\n\nCihazlar əsasən ərzaq və sursatların ön xəttə çatdırılması, habelə yaralıların təhlükəli zonalardan çıxarılması məqsədilə işə salınır. Agentlik məlumat verir ki, iyul ayına kimi 22 mindən çox yer robotunun tədarükü üçün müqavilələr bağlanılıb. Ölkə rəhbərliyi ordunun ildə 50 min belə qurğu ilə təmin olunması istiqamətində işlər görür.\n\nDigər tərəfdən, Rusiya qüvvələrinin hərbi itkilərinin artdığı qeyd olunur. Noyabr ayında aylıq itkilərin 68 min nəfərə çatdığı bildirilib.",
   "id": "20261205-205934-03-r",
   "kind": "reel",
@@ -17628,11 +17642,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-205934-03-r.jpg"
+  "cover": "20261205-205934-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/279",
+  "published_at": "2026-12-05T17:21:22.030030+00:00",
+  "instagram_id": "18156692515550651",
+  "permalink": "https://www.instagram.com/reel/DgkzXUkOS1G/"
  },
  {
   "created": "2026-12-05T17:03:00.216324+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukrayna cəbhədə yerüstü robot missiyalarının sayını dörd dəfə artırıb",
   "summary": "Ukrayna cəbhədə yerüstü robotların tətbiqini dörd dəfə artıraraq 31 mindən çox missiya həyata keçirib. Rusiya ordusunun itkiləri isə noyabr ayında 68 min nəfərə çatıb.",
@@ -17643,6 +17661,9 @@
   "tg_caption": "🤖 Ukrayna cəbhədə yerüstü robotların istifadə sahəsini və missiyaların sayını dörd dəfə artırıb. Müdafiə Nazirliyinin açıqlamasına əsasən, pilotsuz yerüstü nəqliyyat vasitələrinin icra etdiyi tapşırıqlar yanvarda 7500-ə yaxın olduğu halda, oktyabrda 31 000-i ötüb.\n\nCihazlar əsasən ərzaq və sursatların ön xəttə çatdırılması, habelə yaralıların təhlükəli zonalardan çıxarılması məqsədilə işə salınır. Agentlik məlumat verir ki, iyul ayına kimi 22 mindən çox yer robotunun tədarükü üçün müqavilələr bağlanılıb. Ölkə rəhbərliyi ordunun ildə 50 min belə qurğu ilə təmin olunması istiqamətində işlər görür.\n\nDigər tərəfdən, Rusiya qüvvələrinin hərbi itkilərinin artdığı qeyd olunur. Noyabr ayında aylıq itkilərin 68 min nəfərə çatdığı bildirilib.",
   "id": "20261205-205934-03-s",
   "kind": "story",
-  "image": "posts/20261205-205934-03-s.jpg"
+  "image": "posts/20261205-205934-03-s.jpg",
+  "published_at": "2026-12-05T17:21:31.258505+00:00",
+  "instagram_id": "18103509872439070",
+  "permalink": ""
  }
 ]
