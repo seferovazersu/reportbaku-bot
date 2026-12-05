@@ -6339,7 +6339,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 100,
+  "count": 101,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18588,14 +18588,14 @@
  },
  {
   "created": "2026-12-05T05:36:23.229583+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda obyektdə yanğın baş verib",
   "summary": "Nərimanov rayonunda yerləşən obyektdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələri əraziyə cəlb olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda obyektdə yanğın baş verib\n\nBakı şəhərinin Nərimanov rayonu ərazisindəki obyektdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə daxil olan məlumatla əlaqədar dərhal hadisə yerinə qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb olunub. Hazırda yanğının söndürülməsi istiqamətində zəruri əməliyyat tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın",
+  "caption": "Bakıda obyektdə yanğın baş verib\n\nBakı şəhərinin Nərimanov rayonu ərazisindəki obyektdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə daxil olan məlumatla əlaqədar dərhal hadisə yerinə qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb olunub. Hazırda yanğının söndürülməsi istiqamətində zəruri əməliyyat tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/258\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın",
   "tg_caption": "🚨 Bakı şəhərinin Nərimanov rayonunda yerləşən obyektdə yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə obyektdə yanğın olması barədə məlumat daxil olub. Məlumatla əlaqədar dərhal əraziyə FHN-in Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb edilib.\n\nHazırda qurumun qüvvələri tərəfindən yanğının söndürülməsi istiqamətində müvafiq əməliyyat davam etdirilir.",
   "id": "20261205-093153-u-r",
   "kind": "reel",
@@ -18609,7 +18609,11 @@
   ],
   "cover": "20261205-093153-u-r.jpg",
   "rebuild_target": "both",
-  "original_audio": true
+  "original_audio": true,
+  "tg_link": "https://t.me/reportbaku_news/258",
+  "published_at": "2026-12-05T06:00:25.327792+00:00",
+  "instagram_id": "18237352384336282",
+  "permalink": "https://www.instagram.com/reel/DgjlbUiqnaB/"
  },
  {
   "created": "2026-12-05T05:36:23.229583+00:00",
