@@ -18826,7 +18826,8 @@
    }
   ],
   "cover": "20261205-103912-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIOSmsTsVJBSc8hFTJMtEcxDx9KwwpWAAK2oQAC9SagSPmBoizphT52PQQ"
+  "rebuild_target": "both",
+  "original_audio": true
  },
  {
   "created": "2026-12-05T06:39:57.572998+00:00",
