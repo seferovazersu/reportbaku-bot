@@ -4068,7 +4068,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 115,
+  "count": 116,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -17771,14 +17771,9 @@
   "id": "20261205-174448-01",
   "kind": "news",
   "created": "2026-12-05T13:44:48.770242+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIOvGsUFYK7FEbN9RZ9ra6xBHiXnaa7AAILI2sblDagSPtNFrzGAAHlBQEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı",
   "summary": "SEPAH-ın məlumatına görə, ABŞ-ın F-16 qırıcısı başqa bir F-16-dan atılan raketlə vurulub. Hadisənin ABŞ ordusunda əməliyyat xətası nəticəsində baş verdiyi bildirilib.",
@@ -17802,7 +17797,8 @@
   "link": "https://xezerxeber.az/az/dunya/sepah-abs-in-f-16-qiricisinin-nece-vuruldugunu-aciqladi",
   "sensitive": true,
   "card_id": 3769,
-  "card_sent": true
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261205-174448-02",
@@ -17838,7 +17834,7 @@
   "id": "20261205-174448-03",
   "kind": "news",
   "created": "2026-12-05T13:44:48.770242+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -17860,7 +17856,8 @@
   "source_title": "Bitkoinin qiyməti kəskin ucuzlaşıb",
   "link": "https://news.day.az/azerinews/1879524.html",
   "sensitive": false,
-  "card_id": 3771
+  "card_id": 3771,
+  "raw_text": ""
  },
  {
   "created": "2026-12-05T13:46:10.993469+00:00",
@@ -17879,25 +17876,29 @@
  },
  {
   "created": "2026-12-05T13:46:10.993469+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda qiymətli metalların həftəlik qiymətləri açıqlandı",
   "summary": "Noyabrın 30-dan dekabrın 4-dək Azərbaycanda qızıl, gümüş və platinin qiymətində ucuzlaşma, palladiumun qiymətində isə artım qeydə alınıb. Mərkəzi Bankın məlumatlarına əsasən, həftəlik orta qiymətlərdə isə əksər metallar üzrə artım müşahidə olunub.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/business/4254341.html",
   "sensitive": false,
-  "caption": "Azərbaycanda qiymətli metalların həftəlik qiymətləri açıqlandı\n\nAzərbaycan Mərkəzi Bankının məlumatları əsasında noyabrın 30-dan dekabrın 4-dək olan dövr üçün qiymətli metallar bazarının həftəlik icmalı açıqlanıb. Qeyd olunan müddətdə ölkədə qızılın bir troya unsiyasının qiyməti 3.944 manat və ya 0.06 faiz azalsa da, həftəlik orta qiymət 76.1413 manat artaraq 6202.9787 manat təşkil edib. Eyni dövrdə gümüşün qiyməti 0.3091 manat, platinin qiyməti isə 51.1105 manat ucuzlaşıb. Bununla yanaşı, palladiumun bir troya unsiyasının qiyməti 62.05 manat və ya 4.03 faiz artım göstərərək 1569.8667 manata çatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qiymətlimetallar #qızıl #gümüş #merkezibank",
+  "caption": "Azərbaycanda qiymətli metalların həftəlik qiymətləri açıqlandı\n\nAzərbaycan Mərkəzi Bankının məlumatları əsasında noyabrın 30-dan dekabrın 4-dək olan dövr üçün qiymətli metallar bazarının həftəlik icmalı açıqlanıb. Qeyd olunan müddətdə ölkədə qızılın bir troya unsiyasının qiyməti 3.944 manat və ya 0.06 faiz azalsa da, həftəlik orta qiymət 76.1413 manat artaraq 6202.9787 manat təşkil edib. Eyni dövrdə gümüşün qiyməti 0.3091 manat, platinin qiyməti isə 51.1105 manat ucuzlaşıb. Bununla yanaşı, palladiumun bir troya unsiyasının qiyməti 62.05 manat və ya 4.03 faiz artım göstərərək 1569.8667 manata çatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/273\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qiymətlimetallar #qızıl #gümüş #merkezibank",
   "tg_caption": "💰 Azərbaycanda qiymətli metallar bazarının həftəlik göstəriciləri məlum olub. \n\nNoyabrın 30-dan dekabrın 4-dək Mərkəzi Bankın məlumatları əsasında aparılan hesablamalara görə, ölkədə qızılın bir troya unsiyasının qiyməti 3.944 manat azalsa da, həftəlik orta qiymət əvvəlki həftə ilə müqayisədə 76.1413 manat artaraq 6202.9787 manata yüksəlib. \n\nHəftə ərzində gümüşün bir troya unsiyasının qiyməti 0.3091 manat ucuzlaşıb, orta qiyməti isə 75.0562 manat təşkil edib. Platinin bir troya unsiyasının qiyməti 51.1105 manat azalaraq, həftəlik orta qiyməti 2269.6513 manata bərabər olub. Palladium isə həftə ərzində bahalaşan qiymətli metal olub və onun bir troya unsiyasının qiyməti 62.05 manat artaraq 1569.8667 manata çatıb.",
   "id": "20261205-174448-02-r",
   "kind": "reel",
   "video": "20261205-174448-02-r.mp4",
   "voiceover": "Azərbaycanda qiymətli metalların həftəlik qiymətləri açıqlandı. Noyabrın otuzundan dekabrın dördünədək ölkədə qızıl, gümüş və platinin qiymətində azalma, palladiumun qiymətində isə artım qeydə alınıb. Mərkəzi Bankın məlumatına əsasən, həftəlik orta qiymətlərdə əksər metallar üzrə artım müşahidə olunub.",
   "media_fids": [],
-  "cover": "20261205-174448-02-r.jpg"
+  "cover": "20261205-174448-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/273",
+  "published_at": "2026-12-05T13:48:41.460299+00:00",
+  "instagram_id": "18115384721236822",
+  "permalink": "https://www.instagram.com/reel/DgkbB6es8jT/"
  },
  {
   "created": "2026-12-05T13:46:10.993469+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda qiymətli metalların həftəlik qiymətləri açıqlandı",
   "summary": "Noyabrın 30-dan dekabrın 4-dək Azərbaycanda qızıl, gümüş və platinin qiymətində ucuzlaşma, palladiumun qiymətində isə artım qeydə alınıb. Mərkəzi Bankın məlumatlarına əsasən, həftəlik orta qiymətlərdə isə əksər metallar üzrə artım müşahidə olunub.",
@@ -17908,6 +17909,62 @@
   "tg_caption": "💰 Azərbaycanda qiymətli metallar bazarının həftəlik göstəriciləri məlum olub. \n\nNoyabrın 30-dan dekabrın 4-dək Mərkəzi Bankın məlumatları əsasında aparılan hesablamalara görə, ölkədə qızılın bir troya unsiyasının qiyməti 3.944 manat azalsa da, həftəlik orta qiymət əvvəlki həftə ilə müqayisədə 76.1413 manat artaraq 6202.9787 manata yüksəlib. \n\nHəftə ərzində gümüşün bir troya unsiyasının qiyməti 0.3091 manat ucuzlaşıb, orta qiyməti isə 75.0562 manat təşkil edib. Platinin bir troya unsiyasının qiyməti 51.1105 manat azalaraq, həftəlik orta qiyməti 2269.6513 manata bərabər olub. Palladium isə həftə ərzində bahalaşan qiymətli metal olub və onun bir troya unsiyasının qiyməti 62.05 manat artaraq 1569.8667 manata çatıb.",
   "id": "20261205-174448-02-s",
   "kind": "story",
-  "image": "posts/20261205-174448-02-s.jpg"
+  "image": "posts/20261205-174448-02-s.jpg",
+  "published_at": "2026-12-05T13:48:51.317466+00:00",
+  "instagram_id": "18085427456373251",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-05T13:48:52.804687+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı",
+  "summary": "SEPAH-ın məlumatına görə, ABŞ-ın F-16 qırıcısı başqa bir F-16-dan atılan raketlə vurulub. Hadisənin ABŞ ordusunda əməliyyat xətası nəticəsində baş verdiyi bildirilib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/dunya/sepah-abs-in-f-16-qiricisinin-nece-vuruldugunu-aciqladi",
+  "sensitive": true,
+  "caption": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı\n\nSEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsinin səbəblərini açıqlayıb. Araşdırmalar hadisənin CENTCOM-un komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya səbəbindən meydana gəldiyini göstərir. Bildirilib ki, ABŞ ordusu rəhbərlik sistemlərindəki nasazlıqlar üzündən öz qırıcısını səhvən hədəfə alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #SEPAH #ABŞ #F16 #HörmüzBoğazı",
+  "tg_caption": "🚨 SEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsi ilə bağlı açıqlama yayıb. Qurumun yaydığı məlumata əsasən, Amerika qırıcısı başqa bir ABŞ F-16 təyyarəsindən atılan raketin hədəfə dəyməsi nəticəsində vurulub.\n\nİranın hava hücumundan müdafiə sistemlərindən əldə edilən texniki və kəşfiyyat məlumatlarının araşdırılması hadisənin ABŞ Mərkəzi Komandanlığının (CENTCOM) komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya nəticəsində baş verdiyini göstərir. Qərargah qeyd edib ki, ABŞ ordusu rəhbərlik və idarəetmə sistemlərindəki nasazlıq səbəbindən öz döyüş təyyarəsini səhvən vura bilib. Açıqlamada bu hadisənin ABŞ ordusunda və komandanlığında ciddi qarışıqlığın göstəricisi olduğu vurğulanıb.",
+  "id": "20261205-174448-01-p",
+  "kind": "post",
+  "image": "posts/20261205-174448-01-p.jpg"
+ },
+ {
+  "created": "2026-12-05T13:48:52.804687+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı",
+  "summary": "SEPAH-ın məlumatına görə, ABŞ-ın F-16 qırıcısı başqa bir F-16-dan atılan raketlə vurulub. Hadisənin ABŞ ordusunda əməliyyat xətası nəticəsində baş verdiyi bildirilib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/dunya/sepah-abs-in-f-16-qiricisinin-nece-vuruldugunu-aciqladi",
+  "sensitive": true,
+  "caption": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı\n\nSEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsinin səbəblərini açıqlayıb. Araşdırmalar hadisənin CENTCOM-un komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya səbəbindən meydana gəldiyini göstərir. Bildirilib ki, ABŞ ordusu rəhbərlik sistemlərindəki nasazlıqlar üzündən öz qırıcısını səhvən hədəfə alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #SEPAH #ABŞ #F16 #HörmüzBoğazı",
+  "tg_caption": "🚨 SEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsi ilə bağlı açıqlama yayıb. Qurumun yaydığı məlumata əsasən, Amerika qırıcısı başqa bir ABŞ F-16 təyyarəsindən atılan raketin hədəfə dəyməsi nəticəsində vurulub.\n\nİranın hava hücumundan müdafiə sistemlərindən əldə edilən texniki və kəşfiyyat məlumatlarının araşdırılması hadisənin ABŞ Mərkəzi Komandanlığının (CENTCOM) komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya nəticəsində baş verdiyini göstərir. Qərargah qeyd edib ki, ABŞ ordusu rəhbərlik və idarəetmə sistemlərindəki nasazlıq səbəbindən öz döyüş təyyarəsini səhvən vura bilib. Açıqlamada bu hadisənin ABŞ ordusunda və komandanlığında ciddi qarışıqlığın göstəricisi olduğu vurğulanıb.",
+  "id": "20261205-174448-01-r",
+  "kind": "reel",
+  "video": "20261205-174448-01-r.mp4",
+  "voiceover": "SEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqlayıb. Bildirilib ki, təyyarə Hörmüz boğazı ərazisində digər ABŞ F-16 qırıcısından atılan raket nəticəsində düşüb. Hadisənin əməliyyat xətası səbəbindən baş verdiyi qeyd olunub.",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIOvGsUFYK7FEbN9RZ9ra6xBHiXnaa7AAILI2sblDagSPtNFrzGAAHlBQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261205-174448-01-r.jpg"
+ },
+ {
+  "created": "2026-12-05T13:48:52.804687+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı",
+  "summary": "SEPAH-ın məlumatına görə, ABŞ-ın F-16 qırıcısı başqa bir F-16-dan atılan raketlə vurulub. Hadisənin ABŞ ordusunda əməliyyat xətası nəticəsində baş verdiyi bildirilib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/dunya/sepah-abs-in-f-16-qiricisinin-nece-vuruldugunu-aciqladi",
+  "sensitive": true,
+  "caption": "SEPAH ABŞ-ın F-16 qırıcısının necə vurulduğunu açıqladı\n\nSEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsinin səbəblərini açıqlayıb. Araşdırmalar hadisənin CENTCOM-un komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya səbəbindən meydana gəldiyini göstərir. Bildirilib ki, ABŞ ordusu rəhbərlik sistemlərindəki nasazlıqlar üzündən öz qırıcısını səhvən hədəfə alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #SEPAH #ABŞ #F16 #HörmüzBoğazı",
+  "tg_caption": "🚨 SEPAH-ın Xatəm əl-Ənbiya Mərkəzi Qərargahı ABŞ-a məxsus F-16 qırıcısının Hörmüz boğazı ərazisində düşməsi ilə bağlı açıqlama yayıb. Qurumun yaydığı məlumata əsasən, Amerika qırıcısı başqa bir ABŞ F-16 təyyarəsindən atılan raketin hədəfə dəyməsi nəticəsində vurulub.\n\nİranın hava hücumundan müdafiə sistemlərindən əldə edilən texniki və kəşfiyyat məlumatlarının araşdırılması hadisənin ABŞ Mərkəzi Komandanlığının (CENTCOM) komanda mərkəzində baş verən ciddi əməliyyat xətası və yanlış identifikasiya nəticəsində baş verdiyini göstərir. Qərargah qeyd edib ki, ABŞ ordusu rəhbərlik və idarəetmə sistemlərindəki nasazlıq səbəbindən öz döyüş təyyarəsini səhvən vura bilib. Açıqlamada bu hadisənin ABŞ ordusunda və komandanlığında ciddi qarışıqlığın göstəricisi olduğu vurğulanıb.",
+  "id": "20261205-174448-01-s",
+  "kind": "story",
+  "image": "posts/20261205-174448-01-s.jpg"
  }
 ]
