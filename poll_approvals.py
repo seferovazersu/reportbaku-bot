@@ -309,12 +309,16 @@ def handle_message(m, pending, by_id, touched):
 
 
 def kb_rows(id_, vids):
-    """Xəbər düymələri: mənbəli/mənbəsiz, orijinal səs (videoda), ləğv."""
+    """Xəbər düymələri: mənbəli/mənbəsiz; videoda orijinal, diktor girişi, zəif orijinal variantları."""
     rows = [[{"text": "✅ Hazırla", "callback_data": "build:" + id_},
              {"text": "📎 Mənbəli hazırla", "callback_data": "buildsrc:" + id_}]]
     if vids:
-        rows.append([{"text": "🔊 Orijinal səslə", "callback_data": "buildo:" + id_},
-                     {"text": "🔊📎 Orijinal + mənbəli", "callback_data": "buildosrc:" + id_}])
+        rows.append([{"text": "🔊 Orijinal", "callback_data": "buildo:" + id_},
+                     {"text": "🔊📎 Orijinal mənbəli", "callback_data": "buildosrc:" + id_}])
+        rows.append([{"text": "🎬 Diktor girişi + orijinal", "callback_data": "buildi:" + id_},
+                     {"text": "🎬📎 Diktor girişi mənbəli", "callback_data": "buildisrc:" + id_}])
+        rows.append([{"text": "🔉 Zəif orijinal + diktor", "callback_data": "buildm:" + id_},
+                     {"text": "🔉📎 Zəif orijinal mənbəli", "callback_data": "buildmsrc:" + id_}])
     rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + id_}])
     return rows
 
@@ -344,9 +348,16 @@ def handle_news_action(cq, action, e, pending):
         answer(cq, "Mənbə əlavə olunacaq.")
         finish_message(cq, "📎 MƏNBƏLİ: mənbə Instagram və Telegram mətnində yazılacaq. Media göndərib ✅ Hazırla basın.")
         return
-    if action in ("buildsrc", "buildosrc"):
-        e["show_source"] = True
-        action = "build" if action == "buildsrc" else "buildo"
+    MODE_ACTIONS = {"buildsrc": (None, True), "buildosrc": ("orig", True),
+                    "buildi": ("intro_orig", False), "buildisrc": ("intro_orig", True),
+                    "buildm": ("mix", False), "buildmsrc": ("mix", True)}
+    if action in MODE_ACTIONS:
+        mode, src = MODE_ACTIONS[action]
+        e["show_source"] = src
+        e["build_mode"] = mode
+        if mode == "orig":
+            e["original_audio"] = True
+        action = "build"
     if action == "del":
         e["status"] = "cancelled"
         cleanup_media(e)

@@ -39,8 +39,12 @@ def send_card(e, n=1, total=1):
     markup = {"inline_keyboard": [
         [{"text": "✅ Hazırla", "callback_data": "build:" + e["id"]},
          {"text": "📎 Mənbəli hazırla", "callback_data": "buildsrc:" + e["id"]}],
-        [{"text": "🔊 Orijinal səslə", "callback_data": "buildo:" + e["id"]},
-         {"text": "🔊📎 Orijinal + mənbəli", "callback_data": "buildosrc:" + e["id"]}],
+        [{"text": "🔊 Orijinal", "callback_data": "buildo:" + e["id"]},
+         {"text": "🔊📎 Orijinal mənbəli", "callback_data": "buildosrc:" + e["id"]}],
+        [{"text": "🎬 Diktor girişi + orijinal", "callback_data": "buildi:" + e["id"]},
+         {"text": "🎬📎 Diktor girişi mənbəli", "callback_data": "buildisrc:" + e["id"]}],
+        [{"text": "🔉 Zəif orijinal + diktor", "callback_data": "buildm:" + e["id"]},
+         {"text": "🔉📎 Zəif orijinal mənbəli", "callback_data": "buildmsrc:" + e["id"]}],
         [{"text": "⏭ Mediasız hazırla", "callback_data": "skip:" + e["id"]},
          {"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}],
     ]}

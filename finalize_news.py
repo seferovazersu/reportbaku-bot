@@ -259,9 +259,17 @@ def build_for(e, pending):
             inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
         elif photos:
             inset = {"path": photos[0], "kind": "photo", "credit": "", "keyword": "xəbərin şəkli"}
+        bm = e.get("build_mode")
+        vo_use = e.get("voiceover", "")
+        amode = None
+        if video and bm in ("intro_orig", "mix") and not e.get("original_audio"):
+            amode = bm
+            if bm == "intro_orig":
+                sents = re.split(r"(?<=[.!?])\s+", vo_use.strip())
+                vo_use = " ".join(sents[:2])
         res = make_video(e["category"], e["headline"], e["summary"], "", str(out),
-                         highlight=e.get("highlight", []), voiceover=e.get("voiceover", ""), inset=inset,
-                         audio_from=video if (e.get("original_audio") and video) else None)
+                         highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
+                         audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
         if not res:
             notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
         else:
