@@ -3066,7 +3066,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 131,
+  "count": 134,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19319,14 +19319,14 @@
  },
  {
   "created": "2026-12-05T23:13:59.077583+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kvant kompüterlərin istifadəsi kriptovalyutalara mənfi təsir göstərə bilər",
   "summary": "Texnologiyaların dəyişməsi və gələcəkdə kvant kompüterlərin işə düşməsi kriptovalyutalara mənfi təsir göstərə bilər. Bu amil rəqəmsal aktivlərin dayanıqlılığı ilə bağlı problemlər yarada və likvidliyini azalda bilər.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/iqtisadiyyat/qiymet-enisi-investorlarin-inami-kriptovalyuta-bazarinda-hansi-riskler-movcuddur-video",
   "sensitive": false,
-  "caption": "Kvant kompüterlərin istifadəsi kriptovalyutalara mənfi təsir göstərə bilər\n\nKriptovalyuta bazarında mövcud risklər və gələcək gözləntilər müzakirə olunur. Əldə edilən məlumatlara görə, gələcəkdə kvant kompüterlərin istifadəyə verilməsi rəqəmsal valyutalara mənfi təsir göstərə bilər. Xüsusilə bu texnologiya aktivlərin dayanıqlılığı ilə bağlı müəyyən problemlər yarada bilər. Mütəxəssislərin qiymətləndirməsinə əsasən, həmin amillər fonunda kriptovalyutaların, o cümlədən \"Bitcoin\"in likvidliyinin azalması ehtimal olunur. Əvvəllər rəqəmsal aktivlərin yüksək likvidliyi və dayanıqlılığı onlara kənar müdaxilə imkanlarını məhdudlaşdırırdı. Lakin texnologiyaların dəyişməsi bazardakı riskləri yenidən gündəmə gətirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #kriptovalyuta #bitcoin #texnologiya",
+  "caption": "Kvant kompüterlərin istifadəsi kriptovalyutalara mənfi təsir göstərə bilər\n\nKriptovalyuta bazarında mövcud risklər və gələcək gözləntilər müzakirə olunur. Əldə edilən məlumatlara görə, gələcəkdə kvant kompüterlərin istifadəyə verilməsi rəqəmsal valyutalara mənfi təsir göstərə bilər. Xüsusilə bu texnologiya aktivlərin dayanıqlılığı ilə bağlı müəyyən problemlər yarada bilər. Mütəxəssislərin qiymətləndirməsinə əsasən, həmin amillər fonunda kriptovalyutaların, o cümlədən \"Bitcoin\"in likvidliyinin azalması ehtimal olunur. Əvvəllər rəqəmsal aktivlərin yüksək likvidliyi və dayanıqlılığı onlara kənar müdaxilə imkanlarını məhdudlaşdırırdı. Lakin texnologiyaların dəyişməsi bazardakı riskləri yenidən gündəmə gətirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/290\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #kriptovalyuta #bitcoin #texnologiya",
   "tg_caption": "💰 Kvant kompüterlərin istifadəyə verilməsi kriptovalyutalara mənfi təsir göstərə bilər. Texnologiyaların dəyişməsi rəqəmsal aktivlərin dayanıqlılığı ilə bağlı müəyyən problemlərin yaranmasına səbəb ola bilər.\n\nƏldə edilən məlumatlara görə, bu faktorlar səbəbindən kriptovalyutaların, xüsusilə də \"Bitcoin\"in likvidliyinin azala biləcəyi ehtimal olunur. Qeyd olunur ki, əvvəllər rəqəmsal valyutaların yüksək likvidliyi və dayanıqlılığı onlara müdaxilə imkanlarını məhdudlaşdırırdı. Lakin yeni texnoloji inkişaflar bazarda yeni risklərin formalaşmasına gətirib çıxara bilər.",
   "custom_source": "",
   "id": "20261206-030926-01-r",
@@ -19340,11 +19340,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-030926-01-r.jpg"
+  "cover": "20261206-030926-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/290",
+  "published_at": "2026-12-05T23:28:01.731705+00:00",
+  "instagram_id": "17979665939938809",
+  "permalink": "https://www.instagram.com/reel/DgldU6Ohpbm/"
  },
  {
   "created": "2026-12-05T23:13:59.077583+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kvant kompüterlərin istifadəsi kriptovalyutalara mənfi təsir göstərə bilər",
   "summary": "Texnologiyaların dəyişməsi və gələcəkdə kvant kompüterlərin işə düşməsi kriptovalyutalara mənfi təsir göstərə bilər. Bu amil rəqəmsal aktivlərin dayanıqlılığı ilə bağlı problemlər yarada və likvidliyini azalda bilər.",
@@ -19356,7 +19360,10 @@
   "custom_source": "",
   "id": "20261206-030926-01-s",
   "kind": "story",
-  "image": "posts/20261206-030926-01-s.jpg"
+  "image": "posts/20261206-030926-01-s.jpg",
+  "published_at": "2026-12-05T23:28:20.106471+00:00",
+  "instagram_id": "18112813241352823",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T23:15:10.189366+00:00",
@@ -19376,14 +19383,14 @@
  },
  {
   "created": "2026-12-05T23:15:10.189366+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İran XİN rəhbəri: ABŞ ilə diplomatiya və razılaşma yolu açıqdır",
   "summary": "İranın xarici işlər naziri Abbas Əraqçi ABŞ ilə danışıqlar imkanının hələ də qaldığını bildirib. O, Vaşinqtonun danışıqlarda ciddi olmalı olduğunu vurğulayıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/asia/iran-xin-rehberi-abs-ile-diplomatiya-ve-razilasma-yolu-hele-de-aciqdir-1020078",
   "sensitive": false,
-  "caption": "İran XİN rəhbəri: ABŞ ilə diplomatiya və razılaşma yolu açıqdır\n\nİranın xarici işlər naziri Abbas Əraqçi Qətərdə keçirilən 24-cü Doha Forumunda çıxışı zamanı ABŞ ilə danışıqlar və razılaşma imkanının hələ də mövcud olduğunu bildirib. O qeyd edib ki, bunun üçün Vaşinqton administrasiyası danışıqlarda ciddi olduğunu nümayiş etdirməlidir. Nazir əlavə edib ki, İran ABŞ ilə problemlərin həlli üçün təklifini təqdim edib və yekun razılaşmaya nail olmaq üçün diplomatiya prosesinə yenidən başlamağa hazırdır. Onun sözlərinə görə, tərəflər arasındakı əsas problem etimadsızlıqdır və İran mümkün müharibəyə hazır olsa da, diplomatiyaya üstünlük verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #ABŞ #Diplomatiya #DohaForum",
+  "caption": "İran XİN rəhbəri: ABŞ ilə diplomatiya və razılaşma yolu açıqdır\n\nİranın xarici işlər naziri Abbas Əraqçi Qətərdə keçirilən 24-cü Doha Forumunda çıxışı zamanı ABŞ ilə danışıqlar və razılaşma imkanının hələ də mövcud olduğunu bildirib. O qeyd edib ki, bunun üçün Vaşinqton administrasiyası danışıqlarda ciddi olduğunu nümayiş etdirməlidir. Nazir əlavə edib ki, İran ABŞ ilə problemlərin həlli üçün təklifini təqdim edib və yekun razılaşmaya nail olmaq üçün diplomatiya prosesinə yenidən başlamağa hazırdır. Onun sözlərinə görə, tərəflər arasındakı əsas problem etimadsızlıqdır və İran mümkün müharibəyə hazır olsa da, diplomatiyaya üstünlük verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/291\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #ABŞ #Diplomatiya #DohaForum",
   "tg_caption": "🏛 İranın xarici işlər naziri Abbas Əraqçi Qətərdə keçirilən 24-cü Doha Forumundakı çıxışında ABŞ ilə danışıqlar və razılaşma imkanının hələ də mövcud olduğunu bildirib.\n\nO qeyd edib ki, bunun üçün Vaşinqton administrasiyası danışıqlarda ciddi olduğunu nümayiş etdirməlidir. Əraqçi İranın ABŞ ilə problemlərin həlli üçün təklifini təqdim etdiyini və yekun razılaşmaya nail olmaq məqsədilə diplomatiya prosesinə yenidən başlamağa hazır olduğunu vurğulayıb. Nazir əvvəlki danışıqların razılaşmalarla nəticələnsə də, Vaşinqtonun həmin razılaşmaları pozduğunu iddia edərək 2015-ci ildə imzalanmış nüvə sazişini nümunə göstərib. Onun sözlərinə görə, tərəflər arasında əsas problem etimadsızlıqdır. Əraqçi İranın mümkün müharibəyə hazır olsa da, diplomatiyaya daha çox üstünlük verdiyini diqqətə çatdırıb.",
   "custom_source": "",
   "id": "20261206-030926-02-r",
@@ -19397,11 +19404,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-030926-02-r.jpg"
+  "cover": "20261206-030926-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/291",
+  "published_at": "2026-12-05T23:29:00.643104+00:00",
+  "instagram_id": "18119797259113546",
+  "permalink": "https://www.instagram.com/reel/DgldcK9hGhL/"
  },
  {
   "created": "2026-12-05T23:15:10.189366+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İran XİN rəhbəri: ABŞ ilə diplomatiya və razılaşma yolu açıqdır",
   "summary": "İranın xarici işlər naziri Abbas Əraqçi ABŞ ilə danışıqlar imkanının hələ də qaldığını bildirib. O, Vaşinqtonun danışıqlarda ciddi olmalı olduğunu vurğulayıb.",
@@ -19413,7 +19424,10 @@
   "custom_source": "",
   "id": "20261206-030926-02-s",
   "kind": "story",
-  "image": "posts/20261206-030926-02-s.jpg"
+  "image": "posts/20261206-030926-02-s.jpg",
+  "published_at": "2026-12-05T23:29:17.837362+00:00",
+  "instagram_id": "18138014569671040",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T23:16:23.874367+00:00",
@@ -19433,14 +19447,14 @@
  },
  {
   "created": "2026-12-05T23:16:23.874367+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakıda Atatürk və Pişəvəri parkları birləşdirilir",
   "summary": "\"Gənclik\" metrosunun yaxınlığında yerləşən parkların birləşdirilməsi işləri davam edir. Sakinlər ərazidə piyada zonasının yaradılmasını müsbət qiymətləndirirlər.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/sakinler-birlesdirilen-parklar-barede-ne-dusunur-vi-deo",
   "sensitive": false,
-  "caption": "Bakıda Atatürk və Pişəvəri parkları birləşdirilir\n\n\"Gənclik\" metrostansiyasının şimal çıxışında, Atatürk parkının girişinə bitişik meydanda tikinti-bərpa işləri sürətlə həyata keçirilir. Bu çərçivədə Atatürk və Pişəvəri parklarının birləşdirilməsi nəzərdə tutulur. Ərazidə yerə tamet döşənir, beton işləri görülür və dəmir çardaqlar qurulur. aparılan yenidənqurma tədbirləri paytaxt sakinlərinin də rəğbətini qazanıb. Vətəndaşlar xüsusilə bu hissədə piyada zonasının yaradılmasının istirahət üçün daha əlverişli olduğunu bildirirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Park #Gənclik",
+  "caption": "Bakıda Atatürk və Pişəvəri parkları birləşdirilir\n\n\"Gənclik\" metrostansiyasının şimal çıxışında, Atatürk parkının girişinə bitişik meydanda tikinti-bərpa işləri sürətlə həyata keçirilir. Bu çərçivədə Atatürk və Pişəvəri parklarının birləşdirilməsi nəzərdə tutulur. Ərazidə yerə tamet döşənir, beton işləri görülür və dəmir çardaqlar qurulur. aparılan yenidənqurma tədbirləri paytaxt sakinlərinin də rəğbətini qazanıb. Vətəndaşlar xüsusilə bu hissədə piyada zonasının yaradılmasının istirahət üçün daha əlverişli olduğunu bildirirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/292\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Park #Gənclik",
   "tg_caption": "🌳 Bakıda Atatürk və Pişəvəri parkları birləşdirilir\n\n\"Gənclik\" metrostansiyasının şimal çıxışında və Atatürk parkının girişinə bitişik meydanda abadlıq və quruculuq işləri sürətlə davam etdirilir. Aparılan tədbirlər nəticəsində Atatürk və Pişəvəri parkları bir-birinə birləşdirilir.\n\nƏrazidə həyata keçirilən layihə çərçivəsində yerə tamet döşənir, betonlanma aparılır və dəmir çardaqlar quraşdırılır. Görülən işlər paytaxt sakinlərinin də ürəyincə olub. Sakinlər xüsusən bu ərazidə piyada zonasının yaradılmasının istirahət üçün daha məqsəduyğundur olduğunu qeyd edirlər.",
   "custom_source": "",
   "id": "20261206-030926-03-r",
@@ -19454,11 +19468,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-030926-03-r.jpg"
+  "cover": "20261206-030926-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/292",
+  "published_at": "2026-12-05T23:30:25.416323+00:00",
+  "instagram_id": "18114186056217509",
+  "permalink": "https://www.instagram.com/reel/DgldmQ2zXCC/"
  },
  {
   "created": "2026-12-05T23:16:23.874367+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakıda Atatürk və Pişəvəri parkları birləşdirilir",
   "summary": "\"Gənclik\" metrosunun yaxınlığında yerləşən parkların birləşdirilməsi işləri davam edir. Sakinlər ərazidə piyada zonasının yaradılmasını müsbət qiymətləndirirlər.",
@@ -19470,6 +19488,9 @@
   "custom_source": "",
   "id": "20261206-030926-03-s",
   "kind": "story",
-  "image": "posts/20261206-030926-03-s.jpg"
+  "image": "posts/20261206-030926-03-s.jpg",
+  "published_at": "2026-12-05T23:30:44.378483+00:00",
+  "instagram_id": "18162876061511374",
+  "permalink": ""
  }
 ]
