@@ -3066,7 +3066,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 130,
+  "count": 131,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19156,14 +19156,14 @@
  },
  {
   "created": "2026-12-05T22:14:21.485701+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Astarada hazırlıq kursundan qayıdan şagirdi avtomobil vurub",
   "summary": "Astaranın Çayoba kəndində avtomobilin vurduğu 2009-cu il təvəllüdlü şagird xəstəxanaya yerləşdirilib. Həkimlər yeniyetmənin vəziyyətinin ağır olduğunu bildirirlər.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Astarada hazırlıq kursundan qayıdan şagirdi avtomobil vurub\n\nAstaranın Çayoba kəndində yol-nəqliyyat hadisəsi baş verib. Hazırlıq kursundan qayıdan 2009-cu il təvəllüdlü şagirdi avtomobil vurub.\n\nQəza nəticəsində xəsarət alan yeniyetmə Lənkəran Rayon Mərkəzi Xəstəxanasına çatdırılıb. Tibb müəssisəsindən verilən məlumata görə, onun vəziyyəti ağır olaraq qalır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Astara #YolQəzası #Xəbərlər",
+  "caption": "Astarada hazırlıq kursundan qayıdan şagirdi avtomobil vurub\n\nAstaranın Çayoba kəndində yol-nəqliyyat hadisəsi baş verib. Hazırlıq kursundan qayıdan 2009-cu il təvəllüdlü şagirdi avtomobil vurub.\n\nQəza nəticəsində xəsarət alan yeniyetmə Lənkəran Rayon Mərkəzi Xəstəxanasına çatdırılıb. Tibb müəssisəsindən verilən məlumata görə, onun vəziyyəti ağır olaraq qalır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/289\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Astara #YolQəzası #Xəbərlər",
   "tg_caption": "🚨 Astaranın Çayoba kəndində piyadanın vurulması ilə nəticələnən yol qəzası qeydə alınıb. Hazırlıq kursundan evə qayıdan 2009-cu il təvəllüdlى şagirdi \"Niva\" markalı avtomobil vurub.\n\nHadisə yerindən dərhal xəstəxanaya çatdırılan yeniyetmə Lənkəran Rayon Mərkəzi Xəstəxanasına yerləşdirilib. Həkimlərin müayinəsi zamanı onun vəziyyətinin ağır olduğu qiymətləndirilib. Hazırda xəstəxana tərəfindən müalicə tədbirləri davam etdirilir.",
   "custom_source": "",
   "id": "20261206-021350-u-r",
@@ -19178,11 +19178,15 @@
    }
   ],
   "cover": "20261206-021350-u-r.jpg",
-  "voice_idx": 2
+  "voice_idx": 2,
+  "tg_link": "https://t.me/reportbaku_news/289",
+  "published_at": "2026-12-05T22:34:55.731593+00:00",
+  "instagram_id": "18026401337724158",
+  "permalink": "https://www.instagram.com/reel/DglXP6EpWnX/"
  },
  {
   "created": "2026-12-05T22:14:21.485701+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Astarada hazırlıq kursundan qayıdan şagirdi avtomobil vurub",
   "summary": "Astaranın Çayoba kəndində avtomobilin vurduğu 2009-cu il təvəllüdlü şagird xəstəxanaya yerləşdirilib. Həkimlər yeniyetmənin vəziyyətinin ağır olduğunu bildirirlər.",
@@ -19194,6 +19198,9 @@
   "custom_source": "",
   "id": "20261206-021350-u-s",
   "kind": "story",
-  "image": "posts/20261206-021350-u-s.jpg"
+  "image": "posts/20261206-021350-u-s.jpg",
+  "published_at": "2026-12-05T22:35:14.986228+00:00",
+  "instagram_id": "18015619742998943",
+  "permalink": ""
  }
 ]
