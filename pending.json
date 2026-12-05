@@ -19242,11 +19242,12 @@
    }
   ],
   "cover": "20261206-003020-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIPaGsUdFvx5CUlZ0mHpg42WhG89Fa7AALnqQAClDaoSNsnbmosVlRQPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIPaGsUdFvx5CUlZ0mHpg42WhG89Fa7AALnqQAClDaoSNsnbmosVlRQPQQ",
+  "rebuild_mode": "intro_orig"
  },
  {
   "created": "2026-12-05T20:30:51.005739+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "SEPAH ABŞ-a məxsus pilotsuz dəniz aparatını ələ keçirdi",
   "summary": "İran İslam İnqilabı Keşikçiləri Korpusu ABŞ-a məxsus pilotsuz dəniz aparatını ələ keçirdiyini açıqlayıb. Aparat ABŞ qırıcısının qəzasından sonra aparılan axtarış əməliyyatına cəlb olunmuşdu.",
@@ -19258,6 +19259,9 @@
   "custom_source": "",
   "id": "20261206-003020-u-s",
   "kind": "story",
-  "image": "posts/20261206-003020-u-s.jpg"
+  "image": "posts/20261206-003020-u-s.jpg",
+  "published_at": "2026-12-05T20:35:02.695592+00:00",
+  "instagram_id": "17982453006150809",
+  "permalink": ""
  }
 ]
