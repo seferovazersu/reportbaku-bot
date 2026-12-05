@@ -356,7 +356,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     headline, summary = headline.strip(), (summary or "").strip()
     if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
@@ -364,7 +364,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True)
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0)
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
                         voiceover="", inset=inset, audio_from=src, skip_brand=True)
         if not ra or not rb:
@@ -399,7 +399,10 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     pcm, rate, model = got
     speech = len(pcm) / 2 / rate
     total = lead + speech + tail
-    if inset and inset.get("kind") == "video" and not audio_from:
+    if min_total and total < min_total:
+        total = min_total
+        tail = total - lead - speech
+    if inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
         vd = probe_duration(inset["path"])
         if vd:
             total = max(total, min(vd, 40.0))          # video səs bitəndən sonra da öz müddəti qədər davam etsin

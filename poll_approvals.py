@@ -308,17 +308,23 @@ def handle_message(m, pending, by_id, touched):
     touched.setdefault("entries", {})[entry["id"]] = entry
 
 
+def kb_rows(id_, vids):
+    """Xəbər düymələri: mənbəli/mənbəsiz, orijinal səs (videoda), ləğv."""
+    rows = [[{"text": "✅ Hazırla", "callback_data": "build:" + id_},
+             {"text": "📎 Mənbəli hazırla", "callback_data": "buildsrc:" + id_}]]
+    if vids:
+        rows.append([{"text": "🔊 Orijinal səslə", "callback_data": "buildo:" + id_},
+                     {"text": "🔊📎 Orijinal + mənbəli", "callback_data": "buildosrc:" + id_}])
+    rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + id_}])
+    return rows
+
+
 def send_touch_messages(touched):
     """Media əlavə olunan hər xəbər üçün düymələrlə mesaj: ✅ Hazırla, 🔊 Orijinal səslə (videoda), ❌ Ləğv et."""
     for e in (touched.get("entries") or {}).values():
         n = len(e["media"])
         vids = sum(1 for m in e["media"] if m["type"] == "video")
-        rows = [[{"text": "✅ Hazırla", "callback_data": "build:" + e["id"]}]]
-        if vids:
-            rows[0].append({"text": "🔊 Orijinal səslə", "callback_data": "buildo:" + e["id"]})
-        if not e.get("custom"):
-            rows.append([{"text": "⏭ Mediasız", "callback_data": "skip:" + e["id"]}])
-        rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}])
+        rows = kb_rows(e["id"], vids)
         head = "📝 Sizin xəbəriniz qəbul edildi:\n\n%s\n\n" % e["raw_text"][:400] if (e.get("custom") and not e.get("card_sent")) else ""
         e["card_sent"] = True
         try:
@@ -332,6 +338,15 @@ def handle_news_action(cq, action, e, pending):
     if e["status"] != "awaiting_media":
         answer(cq, "Bu xəbər artıq: " + e["status"])
         return
+    if action == "src":
+        e["show_source"] = True
+        save(pending)
+        answer(cq, "Mənbə əlavə olunacaq.")
+        finish_message(cq, "📎 MƏNBƏLİ: mənbə Instagram və Telegram mətnində yazılacaq. Media göndərib ✅ Hazırla basın.")
+        return
+    if action in ("buildsrc", "buildosrc"):
+        e["show_source"] = True
+        action = "build" if action == "buildsrc" else "buildo"
     if action == "del":
         e["status"] = "cancelled"
         cleanup_media(e)
