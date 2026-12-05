@@ -18802,7 +18802,7 @@
  },
  {
   "created": "2026-12-05T07:39:52.161418+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yol polisi səfərə hazırlaşan sürücülərə müraciət etdi",
   "summary": "Baş Dövlət Yol Polisi İdarəsi əlverişsiz hava şəraiti ilə əlaqədar sürücülərə xəbərdarlıq edib. Səfərə çıxan şəxslərdən diqqətli olmaq və təhlükəsizlik qaydalarına əməl etmək tələb olunub.",
@@ -18813,7 +18813,10 @@
   "tg_caption": "🚨 Baş Dövlət Yol Polisi İdarəsi ölkə ərazisindəki əlverişsiz hava şəraiti fonunda sürücülərə xəbərdarlıq edib. \n\nHəftəsonu respublika yollarında hərəkət intensivliyinin artacağı gözlənilir. Mövcud hava şəraiti isə yollarda qəza riskini artırır. Gecə və səhər saatlarında dumanlı, yağışlı hava görünüş məsafəsini məhdudlaşdıraraq hərəkəti çətinləşdirir.\n\nQurum şəxsi avtomobil, eləcə də yük və sərnişin daşıma fəaliyyəti ilə məşğul olan sürücüləri diqqətli olmağa çağırıb. Səfərə çıxanlara günün işıqlı vaxtına üstünlük vermək, sürət həddini tənzimləmək, nasaz avtomobillərlə yola çıxmamaq tövsiyə olunur. Dağlıq bölgələrə üz tutan sürücülərin isə qarın yarada biləcəyi təhlükələrə qarşı daha hazırlıqlı olması vacibdir.",
   "id": "20261205-113411-02-s",
   "kind": "story",
-  "image": "posts/20261205-113411-02-s.jpg"
+  "image": "posts/20261205-113411-02-s.jpg",
+  "published_at": "2026-12-05T07:51:23.437028+00:00",
+  "instagram_id": "18119298089040266",
+  "permalink": ""
  },
  {
   "created": "2026-12-05T07:40:36.002451+00:00",
@@ -18859,7 +18862,7 @@
  },
  {
   "created": "2026-12-05T07:40:36.002451+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Elmlər Akademiyası metrostansiyasının əsas çıxışında təmir aparılır",
   "summary": "Bakı metropoliteninin Elmlər Akademiyası stansiyasının əsas çıxışında pəncərələr yenilənir. Təhlükəsizlik məqsədilə çıxışın qapılarından biri müvəqqəti bağlanıb.",
@@ -18870,6 +18873,9 @@
   "tg_caption": "🚇 Bakı metropoliteninin \"Elmlər Akademiyası\" stansiyasının əsas çıxışında təmir işlərinə başlanılıb.\n\n\"Bakı Metropoliteni\" QSC-dən bildirilib ki, aparılan yeniləmə işləri çərçivəsində stansiyanın pəncərələri yenilənir. Təhlükəsizliyin təmin edilməsi məqsədilə əsas çıxışın qapılarından biri müvəqqəti olaraq bağlanıb. Qurum əsas çıxışın ümumilikdə sərnişinlərin istifadəsi üçün açıq qaldığını qeyd edib. Hazırda ərazidə təmir prosesi davam edir.",
   "id": "20261205-113411-03-s",
   "kind": "story",
-  "image": "posts/20261205-113411-03-s.jpg"
+  "image": "posts/20261205-113411-03-s.jpg",
+  "published_at": "2026-12-05T07:51:09.475094+00:00",
+  "instagram_id": "18082331003425696",
+  "permalink": ""
  }
 ]
