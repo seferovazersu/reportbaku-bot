@@ -5998,7 +5998,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 105,
+  "count": 106,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18832,14 +18832,14 @@
  },
  {
   "created": "2026-12-05T07:40:36.002451+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Elmlər Akademiyası metrostansiyasının əsas çıxışında təmir aparılır",
   "summary": "Bakı metropoliteninin Elmlər Akademiyası stansiyasının əsas çıxışında pəncərələr yenilənir. Təhlükəsizlik məqsədilə çıxışın qapılarından biri müvəqqəti bağlanıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1879438.html",
   "sensitive": false,
-  "caption": "Elmlər Akademiyası metrostansiyasının əsas çıxışında təmir aparılır\n\nBakı metropoliteninin \"Elmlər Akademiyası\" stansiyasının əsas çıxışında təmir işləri həyata keçirilir. Aparılan yeniləmə çərçivəsində ərazidə pəncərələr dəyişdirilir. Qurumdan verilən məlumata görə, təhlükəsizlik tədbirləri ilə əlaqədar olaraq əsas çıxışın qapılarından biri müvəqqəti olaraq bağlanıb. Buna baxmayaraq, stansiyanın əsas çıxışı sərnişinlərin istifadəsi üçün açıq qalmağa davam edir. Hazırda ərazidə bərpa və təmir prosesi davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ElmlərAkademiyası #BakıMetropoliteni #Metropoliten",
+  "caption": "Elmlər Akademiyası metrostansiyasının əsas çıxışında təmir aparılır\n\nBakı metropoliteninin \"Elmlər Akademiyası\" stansiyasının əsas çıxışında təmir işləri həyata keçirilir. Aparılan yeniləmə çərçivəsində ərazidə pəncərələr dəyişdirilir. Qurumdan verilən məlumata görə, təhlükəsizlik tədbirləri ilə əlaqədar olaraq əsas çıxışın qapılarından biri müvəqqəti olaraq bağlanıb. Buna baxmayaraq, stansiyanın əsas çıxışı sərnişinlərin istifadəsi üçün açıq qalmağa davam edir. Hazırda ərazidə bərpa və təmir prosesi davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/263\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ElmlərAkademiyası #BakıMetropoliteni #Metropoliten",
   "tg_caption": "🚇 Bakı metropoliteninin \"Elmlər Akademiyası\" stansiyasının əsas çıxışında təmir işlərinə başlanılıb.\n\n\"Bakı Metropoliteni\" QSC-dən bildirilib ki, aparılan yeniləmə işləri çərçivəsində stansiyanın pəncərələri yenilənir. Təhlükəsizliyin təmin edilməsi məqsədilə əsas çıxışın qapılarından biri müvəqqəti olaraq bağlanıb. Qurum əsas çıxışın ümumilikdə sərnişinlərin istifadəsi üçün açıq qaldığını qeyd edib. Hazırda ərazidə təmir prosesi davam edir.",
   "id": "20261205-113411-03-r",
   "kind": "reel",
@@ -18851,7 +18851,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261205-113411-03-r.jpg"
+  "cover": "20261205-113411-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/263",
+  "published_at": "2026-12-05T07:50:44.697824+00:00",
+  "instagram_id": "17962528407266412",
+  "permalink": "https://www.instagram.com/reel/DgjyD5zhywH/"
  },
  {
   "created": "2026-12-05T07:40:36.002451+00:00",
