@@ -79,8 +79,14 @@ PROMPT = (
     "klikbeyt və şişirdilmiş ifadə olmasın. Mövzuya uyğun 1-3 emoji (🏛 siyasət, 🚗 nəqliyyat, 🌦 hava, "
     "⚽️ idman, 💰 iqtisadiyyat, 🏥 sağlamlıq, 🚨 təcili). Mənbə adı, agentlik adı, link və "
     "'məlumatına görə', 'xəbər verir' kimi ifadələr yazma. Sitat varsa, sözbəsöz saxla.\n\n"
+    "21. mood: xəbərin mövzusuna uyğun səsləndirmə hissi, yalnız bunlardan biri: neytral, təəccüblü, sevincli, "
+    "narahat, üzgün, ehtiyatlı, həyəcanlı, peşiman, qorxulu. Bədbəxt hadisədə üzgün və ya narahat, uğurda sevincli, "
+    "gözlənilməz faktda təəccüblü seçin. Adi məlumatda neytral.\n"
+    "22. DİL: yalnız Azərbaycan ədəbi dilində yaz. Türkiyə türkcəsinə xas sözləri işlətmə (ancak, çünkü, ama, şimdi, "
+    "değil, hükümet, belediye, vatandaş, açıklama və s.). Azərbaycan qarşılığını yaz (ancaq, çünki, amma, indi, deyil, "
+    "hökumət, bələdiyyə, vətəndaş, açıqlama).\n"
     'Cavabı yalnız JSON formatında ver: {"skip": false, "category": "...", '
-    '"headline": "...", "summary": "...", "caption": "...", "tg_caption": "...", "voiceover": "...", '
+    '"headline": "...", "summary": "...", "caption": "...", "tg_caption": "...", "voiceover": "...", "mood": "neytral", '
     '"visual_keywords": ["..."], "hashtags": ["#..."], "highlight": ["..."], "sensitive": false}'
 )
 # -----------------------------------------
@@ -247,6 +253,7 @@ def main():
             "caption_text": caption_text or summary,
             "voiceover": str(res.get("voiceover", "")).strip()[:1100],
             "tg_caption": str(res.get("tg_caption", "")).strip()[:950],
+            "mood": str(res.get("mood", "neytral")).strip().lower(),
             "hashtags": [h.strip() for h in (res.get("hashtags") or []) if isinstance(h, str) and h.strip().startswith("#")][:5],
             "image_url": item.get("image_url"),
             "source_title": item.get("title", ""),

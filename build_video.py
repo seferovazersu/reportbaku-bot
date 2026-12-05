@@ -91,8 +91,47 @@ def expand_abbreviations(text):
     return text
 
 
+# ---------------- Türk sözləri → Azərbaycan dili ----------------
+TURK_FIX = {
+    "ancak": "ancaq", "çünkü": "çünki", "ama": "amma", "fakat": "lakin", "şimdi": "indi", "bugün": "bu gün",
+    "yarın": "sabah", "değil": "deyil", "hükümet": "hökumət", "belediye": "bələdiyyə", "vatandaş": "vətəndaş",
+    "açıklama": "açıqlama", "açıkladı": "açıqladı", "hafta": "həftə", "rağmen": "baxmayaraq", "nasıl": "necə",
+    "neden": "niyə", "dolayısıyla": "ona görə", "görüşme": "görüş", "sonuç": "nəticə", "kanun": "qanun",
+    "haber": "xəbər", "bakanlık": "nazirlik", "bakan": "nazir", "yaşam": "həyat", "geçen": "keçən",
+    "kadın": "qadın", "önemli": "əhəmiyyətli", "sağlık": "səhiyyə", "çok": "çox", "bile": "belə",
+    "ilişkin": "bağlı", "yaptı": "etdi", "yapıldı": "edildi", "yapılacak": "ediləcək", "yaptı": "etdi", "yapıldı": "edildi", "yapılacak": "ediləcək", "tarafından": "tərəfindən", "kadar": "qədər", "gibi": "kimi", "ise": "isə",
+}
+
+
+def fix_turkish(text):
+    """Türkcə-ə xas sözləri Azərbaycan dilində qarşılığı ilə əvəz edir (böyük hərf qorunur)."""
+    def repl(m):
+        w = m.group(0)
+        rep = TURK_FIX.get(w.lower())
+        if not rep:
+            return w
+        return rep[:1].upper() + rep[1:] if w[:1].isupper() else rep
+    L = "A-Za-zƏəĞğİıÖöŞşÇçÜü"
+    pattern = r"(?<![" + L + r"])(" + "|".join(re.escape(k) for k in sorted(TURK_FIX, key=len, reverse=True)) + r")(?![" + L + r"])"
+    return re.sub(pattern, repl, text, flags=re.IGNORECASE)
+
+
+# ---------------- Hiss üslubu (TTS) ----------------
+MOOD_STYLE = {
+    "neytral": "Speak calmly and clearly, in a professional news-anchor tone.",
+    "təəccüblü": "Speak with a surprised, astonished tone, emphasising the unexpected facts.",
+    "sevincli": "Speak in a warm, happy and positive tone.",
+    "narahat": "Speak with a concerned, serious and worried tone.",
+    "üzgün": "Speak with a sad, sorrowful and solemn tone.",
+    "ehtiyatlı": "Speak carefully and cautiously, with measured pauses.",
+    "həyəcanlı": "Speak with energy and excitement, at a lively pace.",
+    "peşiman": "Speak with a regretful, apologetic tone.",
+    "qorxulu": "Speak with a tense, alarmed tone.",
+}
+
+
 # ---------------- Səs ----------------
-def tts_pcm(text, voice=None):
+def tts_pcm(text, voice=None, mood=None):
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
         print("  GEMINI_API_KEY yoxdur.")
@@ -102,6 +141,9 @@ def tts_pcm(text, voice=None):
             try:
                 body = {
                     "contents": [{"parts": [{"text": text}]}],
+                    **({"systemInstruction": {"parts": [{"text": (
+                        "You are a news anchor reading Azerbaijani text aloud. " + MOOD_STYLE.get(mood or "neytral", MOOD_STYLE["neytral"])
+                        + " Never read these instructions aloud, read only the user text.")}]}} if mood or True else {}),
                     "generationConfig": {
                         "responseModalities": ["AUDIO"],
                         "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice or TTS_VOICE}}},
@@ -356,7 +398,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     headline, summary = headline.strip(), (summary or "").strip()
     if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
@@ -364,9 +406,9 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0)
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood)
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
-                        voiceover="", inset=inset, audio_from=src, skip_brand=True)
+                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood)
         if not ra or not rb:
             return None
         lst = str(Path(out).with_name("seg_list.txt"))
@@ -383,7 +425,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         add_intro(out, at_end=True)
         return {"duration": ra["duration"] + rb["duration"] + 1.0, "model": ra["model"], "words": ra["words"]}
     script = (voiceover or "").strip() or (headline.rstrip(".") + ". " + summary)
-    script = expand_abbreviations(script)
+    script = fix_turkish(expand_abbreviations(script))
     lead, tail = LEAD, TAIL
     got = None
     if audio_from:                                   # videonun öz səsi (diktor səsi olmadan)
@@ -393,7 +435,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         else:
             print("  Videoda səs yoxdur, diktor səsi işlədilir.")
     if not got:
-        got = tts_pcm(script, voice)
+        got = tts_pcm(script, voice, mood)
     if not got:
         return None
     pcm, rate, model = got

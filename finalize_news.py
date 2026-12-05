@@ -267,13 +267,13 @@ def build_for(e, pending):
             if bm == "intro_orig":
                 sents = re.split(r"(?<=[.!?])\s+", vo_use.strip())
                 vo_use = " ".join(sents[:2])
-        res = make_video(e["category"], e["headline"], e["summary"], "", str(out),
+        res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"),
                          highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                          audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
         if not res:
             notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
         else:
-            reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""))
+            reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""), mood=e.get("mood", "neytral"))
             reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]
             cover = VIDEOS_DIR / (rid + ".jpg")
             if photo:
@@ -326,7 +326,7 @@ def rebuild_original(r, pending):
     src = folder / "src.mp4"
     src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_from=str(src))
     if not res:
@@ -368,7 +368,7 @@ def rebuild_voice(r, pending):
         path, typ = ordered[0]
         inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
     if not res:
         raise RuntimeError("Başqa səslə video hazırlanmadı")
@@ -401,7 +401,7 @@ def rebuild_mode(r, pending):
     else:
         audio_mode = "mix"
         label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_mode=audio_mode)
     if not res:
