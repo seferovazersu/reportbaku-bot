@@ -190,8 +190,15 @@ def build_for(e, pending):
     POSTS_DIR.mkdir(exist_ok=True)
     VIDEOS_DIR.mkdir(exist_ok=True)
     if e.get("custom"):
-        ms = re.search(r"mənbə\s*[:\-]\s*(.+)", e.get("raw_text", ""), re.IGNORECASE)
-        e["custom_source"] = ("Mənbə: " + ms.group(1).strip()[:120]) if ms else ""
+        raw_t = e.get("raw_text", "")
+        src = None
+        ms = re.search(r"mənbə\s*[:\-]\s*(.+)", raw_t, re.IGNORECASE)
+        if ms:
+            src = ms.group(1).strip()
+        elif re.search(r"istinad|mənbə|mənbədən", raw_t, re.IGNORECASE):
+            md = re.search(r"\b([\w-]+\.(?:az|com|tv|info|org|net))\b", raw_t, re.IGNORECASE)
+            src = md.group(1) if md else None
+        e["custom_source"] = ("Mənbə: " + src[:120]) if src else ""
     if e.get("show_source") and e.get("source_note"):
         e["custom_source"] = e["source_note"]
     caption = build_caption(e)
