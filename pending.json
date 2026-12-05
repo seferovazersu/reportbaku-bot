@@ -18629,5 +18629,31 @@
   "id": "20261205-093153-u-s",
   "kind": "story",
   "image": "posts/20261205-093153-u-s.jpg"
+ },
+ {
+  "id": "20261205-100757-u",
+  "kind": "news",
+  "created": "2026-12-05T06:07:57.772745+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📝 Instagram-da görünəcək mətn:\n\nPərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama\n\nÖlkə gündəmində müzakirələrə səbəb olan xanəndə Pərviz Qasımovun İstanbuldakı görüntüləri ilə bağlı həyat yoldaşı Firuzə Məmmədova açıqlama yayıb. Firuzə Məmmədova bildirib ki, şəxsi həyatı ilə bağlı qərarları sosial şəbəkələrin və ictimai təzyiqin təsiri altında vermir. O, ailəsində baş verənləri ictimaiyyətə izah etmək məcburiyyətində olmadığını vurğulayıb. Ən həssas məqamın övladının psixoloji rahatlığı olduğunu qeyd edən Firuzə Məmmədova hər kəsən şəxsi həyata və məxfiliyə hörmətlə yanaşmağı xahiş edib.\nMənbə publik.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIOQWsTqhbnkRlXJSHTMLKjgXYJwYLsAAJ6oQAC9SagSEhBdWJT9vwHPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📝 Instagram-da görünəcək mətn:\n\nPərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yo",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📝 Instagram-da görünəcək mətn:\n\nPərviz Qasımovun İstanbuldakı görüntülərilə bağlı həyat yoldaşından açıqlama\n\nÖlkə gündə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
