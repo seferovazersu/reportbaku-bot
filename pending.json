@@ -18119,5 +18119,31 @@
   "id": "20261205-222615-u-s",
   "kind": "story",
   "image": "posts/20261205-222615-u-s.jpg"
+ },
+ {
+  "id": "20261205-223237-u",
+  "kind": "news",
+  "created": "2026-12-05T18:32:37.867100+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️⚡️ Müctəba Xameneinin ictimaiyyətdə görünməməsinin səbəbi açıqlanıb\n\nİranın xarici işlər naziri Abbas Əraqçı bildirib ki, Ali lider Müctəba Xamenei təhlükəsizlik səbəbindən ictimaiyyət qarşısına çıxmasa da, ölkədəki vəziyyətə nəzarət edir.\n\nReportbaku oxu.az'a istinadən xəbər verir ki, Əraqçı Dohada keçirilən forumda ali liderlə əlaqənin olduğunu, onun məruzələri dinləyərək müvafiq göstərişlər verdiyini bildirib.\n\nNazir onunla şəxsən görüşmədiyini də qeyd edib.\nMənbə oxu.az",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIPDGsUVyO7FUdog4OUGZvMt6EjzRsFAAJiImsblDaoSO4D5LIHP7LbAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️⚡️ Müctəba Xameneinin ictimaiyyətdə görünməməsinin səbəbi açıqlanıb\n\nİranın xarici işlər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️⚡️ Müctəba Xameneinin ictimaiyyətdə görünməməsinin səbəbi açıqlanıb\n\nİranın xarici işlər naziri Abbas Əraqçı bildirib ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
