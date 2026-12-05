@@ -443,7 +443,8 @@ def publish_telegram_channel(post):
     base = post.get("tg_caption") or post.get("headline") or ""
     cap = scrub_sources(base)
     if post.get("custom_source"):
-        cap = cap + "\n\n" + post["custom_source"]
+        src_name = post["custom_source"].replace("Mənbə:", "").strip()
+        cap = cap + "\n\nReportBaku, %s xəbərinə istinadən." % src_name
     cap = cap[:1000]
     msg_id = None
     try:

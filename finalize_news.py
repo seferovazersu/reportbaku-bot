@@ -201,6 +201,11 @@ def build_for(e, pending):
         e["custom_source"] = ("Mənbə: " + src[:120]) if src else ""
     if e.get("show_source") and e.get("source_note"):
         e["custom_source"] = e["source_note"]
+    if e.get("custom_source"):
+        src_name = e["custom_source"].replace("Mənbə:", "").strip()
+        phrase = "ReportBaku, %s xəbərinə istinadən." % src_name
+        if not e.get("voiceover", "").startswith("ReportBaku,"):
+            e["voiceover"] = phrase + " " + e.get("voiceover", "")
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---

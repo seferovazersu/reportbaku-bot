@@ -119,13 +119,21 @@ CTAS = ["Bu sizə necə təsir edəcək? Şərhdə yazın.",
         "Bu xəbəri yadda saxlayın."]
 
 
+def source_line(d):
+    """Mənbəli xəbərdə: 'ReportBaku, X xəbərinə istinadən.' cümləsi."""
+    cs = d.get("custom_source", "")
+    if not cs:
+        return ""
+    return "ReportBaku, %s xəbərinə istinadən." % cs.replace("Mənbə:", "").strip()
+
+
 def build_caption(d, credit=""):
     """Instagram-da görünəcək mətn: başlıq, ətraflı yazı, mənbə, foto krediti, heştaqlar."""
     body = d.get("caption_text") or d["summary"]
     chan = os.environ.get("TELEGRAM_CHANNEL_ID", "")
     tg_line = ("📲 Ətraflı və tam xəbər: t.me/%s" % chan.lstrip("@")) if chan.startswith("@") else ""
     keep = (lambda x: x) if d.get("custom") else scrub_src      # öz yazdığınız mətn təmizlənmir
-    parts = [scrub_src(d["headline"]), keep(body), d.get("custom_source", ""),
+    parts = [scrub_src(d["headline"]), keep(body), source_line(d),
              "📍 Bakı", tg_line,
              ("Foto: " + credit) if credit else "", build_hashtags(d)]
     return "\n\n".join(p for p in parts if p)
