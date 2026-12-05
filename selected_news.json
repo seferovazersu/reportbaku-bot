@@ -1,42 +1,42 @@
 [
   {
-    "source": "Publika",
+    "source": "Baku TV",
+    "title": "“Çox şişirdilmiş qiymətdir” | Vətəndaş tikdiyi evə niyə elektrik xətti çəkdirə bilmir? - Baku TV",
+    "snippet": "Baku TV – Azərbaycan xəbərləri, son xəbərlər, son dəqiqə xəbərləri və gündəmin ən aktual hadisələri. Siyasət, iqtisadiyyat, dünya xəbərləri, kriminal xəbərlər, sosial hadisələr, idman, hava proqnozu, xüsusi reportajlar, müsahibələr və canlı yayımlar – bir sözlə, Azərbaycanda və dünyada baş verən...",
+    "needs_fulltext": false,
+    "link": "https://baku.tv/cemiyyet/cox-sisirdilmis-qiymetdir-vetendas-tikdiyi-eve-niye-elektrik-xetti-cekdire-bilmir-baku-tv",
+    "published": "2026-12-05T17:08:34+00:00"
+  },
+  {
+    "source": "Oxu.az",
+    "title": "Yüzlərlə sakin problemlə üz-üzə qalıb: \"Dəfələrlə müraciət etmişik\" - Video",
+    "snippet": "Gəncə şəhərinin Yeni Gəncə qəsəbəsində yerləşən 7, 8 və 9 saylı binaların sakinləri dam örtüklərinin dəyişdirilməsi zamanı novdanların nasaz quraşdırılmasının ciddi problemlərə səbəb olduğunu bildirirlər.",
+    "needs_fulltext": false,
+    "link": "https://oxu.az/cemiyyet/yuzlerle-sakin-problemle-uz-uze-qalib-defelerle-muraciet-etmisik-video",
+    "published": "2026-12-05T17:24:00+00:00"
+  },
+  {
+    "source": "Trend.az",
     "title": "Sürücülərin diqqətinə: Yollarda görünüş məhdudlaşacaq",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://publika.az/news/ekologiya2/651721.html",
-    "published": "2026-12-05T15:24:00+00:00"
-  },
-  {
-    "source": "Xəzər Xəbər",
-    "title": "Dəm qazından boğulan gənc qıza körpəlikdən atası baxırmış - VİDEO",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/veb-tv/dem-qazindan-bogulan-genc-qiza-korpelikden-atasi-baxirmis-vi-deo",
-    "published": "2026-12-05T16:55:00+00:00"
-  },
-  {
-    "source": "Qafqazinfo",
-    "title": "Heyran və atasının ölümündən ilk iş yoldaşları xəbərdar olub",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/heyran-ve-atasinin-olumunden-ilk-is-yoldaslari-xeberdar-olub-video-530925",
-    "published": "2026-12-05T17:12:00+00:00"
+    "link": "https://az.trend.az/azerbaijan/society/4254439.html",
+    "published": "2026-12-05T13:50:00+00:00"
   },
   {
     "source": "Metbuat.az",
-    "title": "“Azeri Light” neftinin qiyməti azaldı",
-    "snippet": "Dünya bazarında \"Azeri Light\" markalı Azərbaycan neftinin 1 barelinin qiyməti 0,18 ABŞ dolları və ya 0,17 % azalaraq 105,99 ABŞ dolları təşkil edib.Metbuat.az xəbər verir ki, bu barədə neft bazarındakı mənbə məlumat verib.Türkiyənin Ceyhan limanında FOB bazasında \"Azeri Light\" markalı Azərbaycan nef...",
+    "title": "“Çelsi” “Liverpul”u darmadağın etdi",
+    "snippet": "İngiltərə Premyer Liqasının XIV turunda turun mərkəzi qarşılaşması keçirilib.Metbuat.az xəbər verir ki, “Çelsi” doğma meydanda “Liverpul”u 3:0 hesabı ilə məğlub edib.London təmsilçisinin qollarını Moyses Kaysedo, Emanuel Emeqa və Estevao vurublar.Qonaqların futbolçusu Bredli Barkola 60-cı dəqiqədə i...",
     "needs_fulltext": false,
-    "link": "https://metbuat.az/news/1568134/azeri-light-neftinin-qiymeti-azaldi.html",
-    "published": "2026-12-05T05:42:00+00:00"
+    "link": "https://metbuat.az/news/1568152/celsi-liverpul-u-darmadagin-etdi.html",
+    "published": "2026-12-05T16:19:00+00:00"
   },
   {
-    "source": "Sia.az",
-    "title": "Ukrayna cəbhədə yerüstü robot missiyalarının sayını dörd dəfə artırıb...",
-    "snippet": "Onların əksəriyyəti maddi-texniki təchizat və yaralıların təxliyyəsi ilə məşğuldur...",
+    "source": "Day.az",
+    "title": "Внезапный провал памяти у главы NVIDIA",
+    "snippet": "Два комитета Палаты представителей США, на вопросы которых глава Nvidia Дженсен Хуанг отвечал за закрытыми дверьми во вторник, 1 декабря, опубликовали расшифровку его показаний. За почти 12 часов Хуанг сказал \"я не знаю\" 122 раза, а \"я не помню\" - 138 раз. Day.az предоставляет материал со ссылкой на Русскую Службу BBC:",
     "needs_fulltext": false,
-    "link": "https://sia.az/az/news/world/1378809.html",
-    "published": "2026-12-05T16:49:00+00:00"
+    "link": "https://news.day.az/world/1879559.html",
+    "published": "2026-12-05T17:33:55+00:00"
   }
 ]
