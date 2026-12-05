@@ -152,6 +152,11 @@ def tts_pcm(text, voice=None, mood=None):
                 r = requests.post(
                     "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model,
                     json=body, headers={"x-goog-api-key": API_KEY}, timeout=150)
+                if r.status_code == 400 and "systemInstruction" in body:
+                    body.pop("systemInstruction")          # model təlimatı qəbul etmədi: təlimatsız təkrar
+                    r = requests.post(
+                        "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model,
+                        json=body, headers={"x-goog-api-key": API_KEY}, timeout=150)
                 if r.status_code in (429, 500, 503) and attempt == 0:
                     print("  %s məşğuldur (HTTP %s), gözləyirəm..." % (model, r.status_code))
                     time.sleep(20)
