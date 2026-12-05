@@ -17934,5 +17934,31 @@
   "published_at": "2026-12-05T18:12:28.411794+00:00",
   "instagram_id": "18202008097392230",
   "permalink": ""
+ },
+ {
+  "id": "20261205-221607-u",
+  "kind": "news",
+  "created": "2026-12-05T18:16:07.728196+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ermənistan Respublikası Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncədən paylaşım edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIPBWsUVLzhgKkME5bQdSDxVFzysfYEAAJ8qAAClDaoSApJV03CCy4HPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ermənistan Respublikası Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncədən paylaşım edi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ermənistan Respublikası Təhlükəsizlik Şurasının katibi Alen Simonyan Gəncədən paylaşım edib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
