@@ -278,6 +278,8 @@ def build_for(e, pending):
             if bm == "intro_orig":
                 sents = re.split(r"(?<=[.!?])\s+", vo_use.strip())
                 vo_use = " ".join(sents[:2])
+        import build_video as _BV
+        _BV.TTS_PURPOSE = "reel"
         res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"),
                          highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                          audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
@@ -356,6 +358,8 @@ VOICES = _load_voices()
 
 def rebuild_voice(r, pending):
     """Reels-i başqa diktor səsi ilə yenidən hazırlayır, yüklənmiş media eyni pəncərədə qalır."""
+    import build_video as _BV
+    _BV.TTS_PURPOSE = "başqa səs"
     voice = VOICES[int(r.get("voice_idx", 1)) % len(VOICES)]
     folder = INCOMING / r["id"]
     folder.mkdir(parents=True, exist_ok=True)
@@ -394,6 +398,8 @@ def rebuild_voice(r, pending):
 
 def rebuild_mode(r, pending):
     """Reels-i 'zəif orijinal + diktor' və ya 'diktor girişi + orijinal' rejimi ilə yenidən hazırlayır."""
+    import build_video as _BV
+    _BV.TTS_PURPOSE = "rejim"
     folder = INCOMING / r["id"]
     folder.mkdir(parents=True, exist_ok=True)
     info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
@@ -424,6 +430,29 @@ def rebuild_mode(r, pending):
                               "supports_streaming": "true", "width": VW, "height": VH,
                               "reply_markup": json.dumps({"inline_keyboard": share_rows(r["id"], "post")})},
                 files={"video": fh})
+
+
+def sync_tts(pending):
+    """Səs sorğu sayğacını pending.json-dakı meta-tts qeydinə yazır və 80%/100%-də Telegram-a xəbərdarlıq göndərir."""
+    import build_video as BV
+    meta = next((x for x in pending if x.get("kind") == "meta" and x.get("id") == "meta-tts"), None)
+    if meta is None:
+        meta = {"id": "meta-tts", "kind": "meta", "status": "ok", "created": datetime.now(timezone.utc).isoformat()}
+        pending.append(meta)
+    if BV.TTS_STATS.get("date") and meta.get("date") != BV.TTS_STATS["date"]:
+        meta.update({"date": BV.TTS_STATS["date"], "warn80": False, "warn100": False})
+    meta["count"] = BV.TTS_STATS.get("count", 0)
+    meta["by"] = dict(BV.TTS_STATS.get("by", {}))
+    meta["limit"] = BV.TTS_DAILY_LIMIT
+    pct = meta["count"] / max(1, BV.TTS_DAILY_LIMIT)
+    by_txt = ", ".join("%s %d" % (k, v) for k, v in meta["by"].items()) or "yoxdur"
+    if pct >= 0.8 and not meta.get("warn80") and pct < 1:
+        meta["warn80"] = True
+        notify("⚠️ Səs sorğu limitinin 80%%-i işlədilib (%d/%d). İstifadə: %s" % (meta["count"], meta["limit"], by_txt))
+    if pct >= 1 and not meta.get("warn100"):
+        meta["warn100"] = True
+        notify("🛑 Gündəlik səs limiti doldu (%d/%d). Bundan sonra Reels səssiz hazırlanacaq. İstifadə: %s"
+               % (meta["count"], meta["limit"], by_txt))
 
 
 def main():
@@ -468,6 +497,7 @@ def main():
             e["status"] = "failed"
             print("  XƏTA:", str(ex)[:200])
             notify("⚠️ Xəbər hazırlanmadı: %s\n%s" % (e["headline"][:80], str(ex)[:200]))
+        sync_tts(pending)
         PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(2)
 

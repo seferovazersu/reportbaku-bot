@@ -132,10 +132,29 @@ MOOD_STYLE = {
 
 # ---------------- Səs ----------------
 TTS_LAST_ERROR = ""
+TTS_DAILY_LIMIT = int(os.getenv("TTS_DAILY_LIMIT", "80"))   # gündə ən çox səs sorğusu (sayğac)
+TTS_STATS = {"date": "", "count": 0, "by": {}}              # gündəlik sayğac (pending.json-a yazılır)
+TTS_PURPOSE = "digər"                                       # hansı işə aid sorğu (finalize təyin edir)
+
+
+def _tts_count():
+    """Bu gün üçün sayğacı yoxlayır/sıfırlayır, sorğu sayını 1 artırır. Limit dolubsa False."""
+    from datetime import datetime, timedelta, timezone
+    today = (datetime.now(timezone.utc) + timedelta(hours=4)).date().isoformat()
+    if TTS_STATS.get("date") != today:
+        TTS_STATS.update({"date": today, "count": 0, "by": {}})
+    if TTS_STATS["count"] >= TTS_DAILY_LIMIT:
+        return False
+    TTS_STATS["count"] += 1
+    TTS_STATS["by"][TTS_PURPOSE] = TTS_STATS["by"].get(TTS_PURPOSE, 0) + 1
+    return True
 
 
 def tts_pcm(text, voice=None, mood=None):
     global TTS_LAST_ERROR
+    if not _tts_count():
+        TTS_LAST_ERROR = "429 gündəlik sayğac limiti dolub"
+        return None
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
         print("  GEMINI_API_KEY yoxdur.")
