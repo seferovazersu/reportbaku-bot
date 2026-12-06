@@ -2150,7 +2150,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 147,
+  "count": 149,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20460,14 +20460,14 @@
  },
  {
   "created": "2026-12-06T18:38:09.765032+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsraildə İran kəşfiyyatı ilə əlaqəli altı şübhəli şəxs saxlanılıb",
   "summary": "İsrail hüquq-mühafizə orqanları İran xüsusi xidmət orqanları ilə əlaqədə şübhəli bilinən şəxsləri yaxalayıb. Saxlanılanların ölkə ərazisindəki müxtəlif obyektlərin fotoşəkillərini çəkdikləri bildirilib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1378898.html",
   "sensitive": true,
-  "caption": "İsraildə İran kəşfiyyatı ilə əlaqəli altı şübhəli şəxs saxlanılıb\n\nİsrail Ümumi Təhlükəsizlik Xidməti və polis qurumu tərəfindən həyata keçirilən əməliyyat nəticəsində İran kəşfiyyatı ilə əlaqədə şübhəli bilinən altı vətəndaş saxlanılıb. Açıqlamaya əsasən, şübhəli şəxslərdən beş nəfəri 2026-cı ilin oktyabr və noyabr aylarında İran xüsusi xidmət orqanlarının nümayəndələri ilə əlaqə qurublar. Məlumata görə, onlar kriptovalyuta vasitəsilə maliyyə mükafatı qarşılığında müxtəlif tapşırıqlar yerinə yetiriblər. Xüsusilə həmin şəxslərin Aşdod, Netanya və Eylat şəhərlərində yerləşən obyektlərin fotolarını çəkdikləri müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #İran #ŞABAK",
+  "caption": "İsraildə İran kəşfiyyatı ilə əlaqəli altı şübhəli şəxs saxlanılıb\n\nİsrail Ümumi Təhlükəsizlik Xidməti və polis qurumu tərəfindən həyata keçirilən əməliyyat nəticəsində İran kəşfiyyatı ilə əlaqədə şübhəli bilinən altı vətəndaş saxlanılıb. Açıqlamaya əsasən, şübhəli şəxslərdən beş nəfəri 2026-cı ilin oktyabr və noyabr aylarında İran xüsusi xidmət orqanlarının nümayəndələri ilə əlaqə qurublar. Məlumata görə, onlar kriptovalyuta vasitəsilə maliyyə mükafatı qarşılığında müxtəlif tapşırıqlar yerinə yetiriblər. Xüsusilə həmin şəxslərin Aşdod, Netanya və Eylat şəhərlərində yerləşən obyektlərin fotolarını çəkdikləri müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/309\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #İran #ŞABAK",
   "tg_caption": "🚨 İsraildə İran kəşfiyyatı ilə əlaqədə şübhəli bilinən altı vətəndaş saxlanılıb. \n\nİsrail Ümumi Təhlükəsizlik Xidməti və polisin yaydığı bəyanata görə, əməliyyat nəticəsində İran xüsusi xidmət orqanları ilə əməkdaşlıq etdiyi ehtimal olunan şəxslər yaxalanıb. Araşdırma zamanı məlum olub ki, şübhəli şəxslərdən beş nəfəri 2026-cı ilin oktyabr və noyabr aylarında İran nümayəndələri ilə əlaqə saxlayıb. \n\nOnlar kriptovalyuta ilə verilən pul mükafatı qarşılığında müxtəlif tapşırıqlar icra ediblər. İstintaq materiallarına əsasən, bu şəxslər ölkənin Aşdod, Netanya və Eylat şəhərlərində yerləşən obyektlərin fotoşəkillərini çəkərək qarşı tərəfə ötürüblər.",
   "custom_source": "",
   "id": "20261206-223353-01-r",
@@ -20481,11 +20481,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-223353-01-r.jpg"
+  "cover": "20261206-223353-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/309",
+  "published_at": "2026-12-06T18:42:55.409111+00:00",
+  "instagram_id": "18204311977381905",
+  "permalink": "https://www.instagram.com/reel/DgnhfB7i9ag/"
  },
  {
   "created": "2026-12-06T18:38:09.765032+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsraildə İran kəşfiyyatı ilə əlaqəli altı şübhəli şəxs saxlanılıb",
   "summary": "İsrail hüquq-mühafizə orqanları İran xüsusi xidmət orqanları ilə əlaqədə şübhəli bilinən şəxsləri yaxalayıb. Saxlanılanların ölkə ərazisindəki müxtəlif obyektlərin fotoşəkillərini çəkdikləri bildirilib.",
@@ -20497,7 +20501,10 @@
   "custom_source": "",
   "id": "20261206-223353-01-s",
   "kind": "story",
-  "image": "posts/20261206-223353-01-s.jpg"
+  "image": "posts/20261206-223353-01-s.jpg",
+  "published_at": "2026-12-06T18:43:14.944327+00:00",
+  "instagram_id": "18046539245843094",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T18:38:42.047984+00:00",
@@ -20517,14 +20524,14 @@
  },
  {
   "created": "2026-12-06T18:38:42.047984+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Azərbaycanın Avro-2028-in seçmə mərhələsindəki rəqibləri bəlli olub",
   "summary": "Azərbaycan yığması Avropa çempionatının seçmə mərhələsində I qrupda mübarizə aparacaq. Komandanın rəqibləri Türkiyə, Slovakiya, San-Marino və digər seçmə cütünün məğlubu olacaq.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124565933",
   "sensitive": false,
-  "caption": "Azərbaycanın Avro-2028-in seçmə mərhələsindəki rəqibləri bəlli olub\n\nAzərbaycan milli komandası 2028-ci il Avropa çempionatının seçmə mərhələsindəki rəqiblərini öyrənib. Yığmamız turnirin seçmə mərhələsində I qrupda yer alıb. Komandamızın qrupdakı rəqibləri Türkiyə, Slovakiya, San-Marino kollektivləri, həmçinin Belçika və Almaniya cütlüyünün məğlub tərəfi olacaq. Qarşıdakı oyunlarda milli komandamız bu rəqiblərlə mübarizə aparacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Avro2028 #Futbol #MilliKomanda",
+  "caption": "Azərbaycanın Avro-2028-in seçmə mərhələsindəki rəqibləri bəlli olub\n\nAzərbaycan milli komandası 2028-ci il Avropa çempionatının seçmə mərhələsindəki rəqiblərini öyrənib. Yığmamız turnirin seçmə mərhələsində I qrupda yer alıb. Komandamızın qrupdakı rəqibləri Türkiyə, Slovakiya, San-Marino kollektivləri, həmçinin Belçika və Almaniya cütlüyünün məğlub tərəfi olacaq. Qarşıdakı oyunlarda milli komandamız bu rəqiblərlə mübarizə aparacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/310\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Avro2028 #Futbol #MilliKomanda",
   "tg_caption": "⚽️ Azərbaycan milli komandasının 2028-ci il Avropa çempionatının seçmə mərhələsindəki rəqibləri müəyyənləşib.\n\nYığmamız turnirin seçmə mərhələsində I qrupa düşüb. Qrup çərçivəsində komandamız Türkiyə, Slovakiya və San-Marino yığmaları ilə yanaşı, Belçika və Almaniya qarşıdurmasında məğlub olan tərəflə də üz-üzə gələcək. Seçmə mərhələ oyunlarının təqvimi və hazırlıq prosesi ilə bağlı qarşıdakı günlərdə əlavə məlumatların açıqlanması gözlənilir.",
   "custom_source": "",
   "id": "20261206-223353-02-r",
@@ -20538,11 +20545,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-223353-02-r.jpg"
+  "cover": "20261206-223353-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/310",
+  "published_at": "2026-12-06T18:43:52.521594+00:00",
+  "instagram_id": "17902747044399204",
+  "permalink": "https://www.instagram.com/reel/DgnhnUoKdWE/"
  },
  {
   "created": "2026-12-06T18:38:42.047984+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Azərbaycanın Avro-2028-in seçmə mərhələsindəki rəqibləri bəlli olub",
   "summary": "Azərbaycan yığması Avropa çempionatının seçmə mərhələsində I qrupda mübarizə aparacaq. Komandanın rəqibləri Türkiyə, Slovakiya, San-Marino və digər seçmə cütünün məğlubu olacaq.",
@@ -20554,7 +20565,10 @@
   "custom_source": "",
   "id": "20261206-223353-02-s",
   "kind": "story",
-  "image": "posts/20261206-223353-02-s.jpg"
+  "image": "posts/20261206-223353-02-s.jpg",
+  "published_at": "2026-12-06T18:44:10.279329+00:00",
+  "instagram_id": "17984000535139722",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T18:39:06.656587+00:00",
