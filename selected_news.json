@@ -1,42 +1,43 @@
 [
   {
-    "source": "Minval.az",
-    "title": "Снег накрыл десятки районов Азербайджана",
-    "snippet": "Снегопады охватили ряд районов Азербайджана, а в Баку и на Абшеронском полуострове зафиксировали почти месячную норму осадков, сообщили в Национальной службе гидрометеорологии. Снег идет в...",
+    "image_url": "https://cdn4.telesco.pe/file/hIyRV9JBYgyB-XzvzhOX0ob2_incvYLTicQshxwYUvG8eduulK_lYSTLt9wkNgaPMM8ANgheny4uQ0oHwXFq0GPuHGFJOK0s5ZYNRCpifawBSRRSyfQTvoBpdzwaFdAP4niC4NFiJtZQ9l8e7eIcbFYTbncfpPYwSFTm73Kfp-4bhlvkvgud7VpoqxxfhpB_EjKNkInR9KgBDaWvgtHbQh1c-VU75Z90fB263f_9zsJ_eoRC4Fi8hop8puhoXpPLW8XXXYcnvfOl8ZNJT6rVcy4bPjRI2b3OC0yqWJFmzxQx54F5j2_m0YH-Mgk4PrGqBDAGhpv5ya_jgLkiK5EafQ.jpg",
+    "source": "Daxili İşlər Nazirliyi",
+    "title": "📞 📡 Rabitə və informasiya texnologiyaları sahəsinin əməkdaşlarını peşə bayramları münasibətilə təbrik edir, fəaliyyətlərində uğurlar arzulayırıq.",
+    "snippet": "📞 📡 Rabitə və informasiya texnologiyaları sahəsinin əməkdaşlarını peşə bayramları münasibətilə təbrik edir, fəaliyyətlərində uğurlar arzulayırıq. #RİNN #6Dekabr #PeşəBayramı #PolisAzərbaycan",
     "needs_fulltext": false,
-    "link": "https://minval.az/news/124565886",
-    "published": "2026-12-06T07:21:07+00:00"
+    "link": "https://t.me/polisazerbaycan/7142",
+    "published": "2026-12-06T06:54:42+00:00"
   },
   {
-    "source": "Xəzər Xəbər",
-    "title": "Qarın hündürlüyü 38 santimetrə çatıb - FAKTİKİ HAVA",
+    "source": "APA",
+    "title": "Masallıda mebel sexində yanğın baş verib - VİDEO",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/cemiyyet/qarin-hundurluyu-38-santimetre-catib-fakti-ki-hava",
-    "published": "2026-12-06T06:49:00+00:00"
+    "link": "https://apa.az/incident/masallida-mebel-sexinde-yangin-bas-verib-video-1020204",
+    "published": "2026-12-06T13:33:14+00:00"
+  },
+  {
+    "source": "Publika",
+    "title": "İran qriplə mübarizə apara bilmir: Yoluxma yüksək həddə çatdı",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://publika.az/news/region/651820.html",
+    "published": "2026-12-06T12:29:00+00:00"
+  },
+  {
+    "source": "Day.az",
+    "title": "Yeni həftənin ən şanslı bürcləri bəlli oldu",
+    "snippet": "Yeni həftə bəzi bürclər üçün uğurlu başlanğıclar, xoş xəbərlər və gözlənilməz imkanlarla yadda qala bilər. Milli.Az xəbər verir ki, Astroloji proqnozlara əsasən, xüsusilə bir neçə bürcün nümayəndələri həm iş, həm maliyyə, həm də şəxsi münasibətlər sahəsində əlverişli dəyişikliklərlə qarşılaşa bilərlər. Qoç",
+    "needs_fulltext": false,
+    "link": "https://news.day.az/azerinews/1879650.html",
+    "published": "2026-12-06T13:37:00+00:00"
   },
   {
     "source": "Qafqazinfo",
-    "title": "Əfsanəvi müğənni ölümündən 67 il sonra əfv edildi",
+    "title": "Hava onlar üçün əlverişsiz olacaq",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/efsanevi-mugenni-olumunden-67-il-sonra-efv-edildi-530944",
-    "published": "2026-12-06T07:35:00+00:00"
-  },
-  {
-    "source": "Sia.az",
-    "title": "Bu gün Azərbaycan Premyer Liqasında daha 2 oyun keçiriləcək",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://sesqazeti.az/news/sport/1378845.html",
-    "published": "2026-12-06T07:00:00+00:00"
-  },
-  {
-    "source": "Oxu.az",
-    "title": "Yeni il yaxınlaşır: Dükanlarda bəzək əşyalarının qiymətləri - Video",
-    "snippet": "Yeni il yaxınlaşdıqca evlərdə bayram hazırlıqları da başlayıb.",
-    "needs_fulltext": true,
-    "link": "https://oxu.az/cemiyyet/yeni-il-yaxinlasir-dukanlarda-bezek-esyalarinin-qiymetleri-video",
-    "published": "2026-12-06T07:24:00+00:00"
+    "link": "https://www.qafqazinfo.az/news/detail/hava-onlar-ucun-elverissiz-olacaq-530958",
+    "published": "2026-12-06T11:42:00+00:00"
   }
 ]
