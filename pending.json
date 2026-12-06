@@ -20044,7 +20044,7 @@
   "id": "20261206-215051-01",
   "kind": "news",
   "created": "2026-12-06T17:50:51.438081+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -20068,13 +20068,15 @@
   "source_title": "Binəqədidə nizamsız parklanma sakinlərin kabusuna çevrilib - Video",
   "link": "https://oxu.az/cemiyyet/bineqedide-nizamsiz-parklanma-sakinlerin-kabusuna-cevrilib-video",
   "sensitive": false,
-  "card_id": 4100
+  "card_id": 4100,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261206-215051-02",
   "kind": "news",
   "created": "2026-12-06T17:50:51.438081+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -20097,13 +20099,15 @@
   "source_title": "Супруга главы Минобороны Японии сбила сына и охранника",
   "link": "https://minval.az/news/124565929",
   "sensitive": true,
-  "card_id": 4101
+  "card_id": 4101,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261206-215051-03",
   "kind": "news",
   "created": "2026-12-06T17:50:51.438081+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -20128,6 +20132,193 @@
   "source_title": "Qarajlar fantastik qiymətə - Tələbat artır, qiymət yüksəlir/VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/qarajlar-fantastik-qiymete-telebat-artir-qiymet-yukselir-vi-deo",
   "sensitive": false,
-  "card_id": 4102
+  "card_id": 4102,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-06T17:57:11.486142+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib",
+  "summary": "Binəqədi qəsəbəsinin mərkəzində avtomobillərin səliqəsiz saxlanılması narazılıq yaradıb. Problemin Gülməmməd Ramazanov küçəsində müşahidə olunduğu bildirilir.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/bineqedide-nizamsiz-parklanma-sakinlerin-kabusuna-cevrilib-video",
+  "sensitive": false,
+  "caption": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib\n\nBinəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması yerli sakinlərin gündəlik hərəkətini çətinləşdirib. Vətəndaşlar mövcud vəziyyətdən ciddi narahatlıq keçirirlər. Söhbət Gülməmməd Ramazanov küçəsindən gedir. Həmin ərazidə maşınların qeyri-qaydada saxlanılması piyadaların və digər nəqliyyat vasitələrinin hərəkətinə maneə törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binəqədi #parklanma #nəqliyyat",
+  "tg_caption": "🚗 Binəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması sakinlərin hərəkətini çətinləşdirib.\n\nNarazılığa səbəb olan hal Gülməmməd Ramazanov küçəsində qeydə alınıb. Ərazidə nəqliyyat vasitələrinin pərakəndə şəkildə saxlanılması həm piyadaların, həm də sürücülərin hərəkətinə ciddi maneələr törədir. Sakinlər bu problemin aradan qaldırılmasını gözləyirlər.",
+  "custom_source": "",
+  "id": "20261206-215051-01-p",
+  "kind": "post",
+  "image": "posts/20261206-215051-01-p.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:11.486142+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib",
+  "summary": "Binəqədi qəsəbəsinin mərkəzində avtomobillərin səliqəsiz saxlanılması narazılıq yaradıb. Problemin Gülməmməd Ramazanov küçəsində müşahidə olunduğu bildirilir.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/bineqedide-nizamsiz-parklanma-sakinlerin-kabusuna-cevrilib-video",
+  "sensitive": false,
+  "caption": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib\n\nBinəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması yerli sakinlərin gündəlik hərəkətini çətinləşdirib. Vətəndaşlar mövcud vəziyyətdən ciddi narahatlıq keçirirlər. Söhbət Gülməmməd Ramazanov küçəsindən gedir. Həmin ərazidə maşınların qeyri-qaydada saxlanılması piyadaların və digər nəqliyyat vasitələrinin hərəkətinə maneə törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binəqədi #parklanma #nəqliyyat",
+  "tg_caption": "🚗 Binəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması sakinlərin hərəkətini çətinləşdirib.\n\nNarazılığa səbəb olan hal Gülməmməd Ramazanov küçəsində qeydə alınıb. Ərazidə nəqliyyat vasitələrinin pərakəndə şəkildə saxlanılması həm piyadaların, həm də sürücülərin hərəkətinə ciddi maneələr törədir. Sakinlər bu problemin aradan qaldırılmasını gözləyirlər.",
+  "custom_source": "",
+  "id": "20261206-215051-01-r",
+  "kind": "reel",
+  "video": "20261206-215051-01-r.mp4",
+  "voiceover": "Binəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması sakinlərin hərəkətini çətinləşdirib. Problem Gülməmməd Ramazanov küçəsində qeydə alınıb.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQB2sVoYuffKu3Ojso9qAcUb2Dx22DAAKSKGsblDawSALKvX6pQwLEAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261206-215051-01-r.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:11.486142+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib",
+  "summary": "Binəqədi qəsəbəsinin mərkəzində avtomobillərin səliqəsiz saxlanılması narazılıq yaradıb. Problemin Gülməmməd Ramazanov küçəsində müşahidə olunduğu bildirilir.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/bineqedide-nizamsiz-parklanma-sakinlerin-kabusuna-cevrilib-video",
+  "sensitive": false,
+  "caption": "Binəqədidə nizamsız parklanma sakinlərin hərəkətini çətinləşdirib\n\nBinəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması yerli sakinlərin gündəlik hərəkətini çətinləşdirib. Vətəndaşlar mövcud vəziyyətdən ciddi narahatlıq keçirirlər. Söhbət Gülməmməd Ramazanov küçəsindən gedir. Həmin ərazidə maşınların qeyri-qaydada saxlanılması piyadaların və digər nəqliyyat vasitələrinin hərəkətinə maneə törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Binəqədi #parklanma #nəqliyyat",
+  "tg_caption": "🚗 Binəqədi qəsəbəsinin mərkəzində avtomobillərin nizamsız parklanması sakinlərin hərəkətini çətinləşdirib.\n\nNarazılığa səbəb olan hal Gülməmməd Ramazanov küçəsində qeydə alınıb. Ərazidə nəqliyyat vasitələrinin pərakəndə şəkildə saxlanılması həm piyadaların, həm də sürücülərin hərəkətinə ciddi maneələr törədir. Sakinlər bu problemin aradan qaldırılmasını gözləyirlər.",
+  "custom_source": "",
+  "id": "20261206-215051-01-s",
+  "kind": "story",
+  "image": "posts/20261206-215051-01-s.jpg"
+ },
+ {
+  "id": "meta-tts",
+  "kind": "meta",
+  "status": "ok",
+  "created": "2026-12-06T17:57:26.353548+00:00",
+  "date": "2026-12-06",
+  "warn80": false,
+  "warn100": false,
+  "count": 5,
+  "by": {
+   "reel": 5
+  },
+  "limit": 30
+ },
+ {
+  "created": "2026-12-06T17:57:29.232912+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub",
+  "summary": "Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokio şəhərində yerləşən supermarketin dayanacağında idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Hadisə nəticəsində xəsarət alan şəxslərə zəruri tibbi yardım göstərilib.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565929",
+  "sensitive": true,
+  "caption": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub\n\nYaponiyada diqqətçəkən yol-nəqliyyat hadisəsi qeydə alınıb. Müdafiə nazirinin həyat yoldaşı paytaxt Tokioda yerləşən supermarketin dayanacağında avtomobili idarə edərkən altı yaşlı oğlunu və mühafizəçisini vurub. Yayılan məlumatlara görə, qəza zamanı hər iki şəxs xəsarət alıb. Hadisənin başvermə səbəbləri ilə bağlı araşdırmalara başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yaponiya #Tokio #Qəza",
+  "tg_caption": "🚨 Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokioda avtomobil qəzası törədib. \n\nTokio şəhərindəki supermarketlərdən birinin dayanacağında baş verən hadisə zamanı nazirin həyat yoldaşı idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Qəza nəticəsində xəsarət alan hər iki şəxsə dərhal zəruri tibbi yardım göstərilib. Hadisə ilə bağlı təfərrüatlar araşdırılır.",
+  "custom_source": "",
+  "id": "20261206-215051-02-p",
+  "kind": "post",
+  "image": "posts/20261206-215051-02-p.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:29.232912+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub",
+  "summary": "Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokio şəhərində yerləşən supermarketin dayanacağında idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Hadisə nəticəsində xəsarət alan şəxslərə zəruri tibbi yardım göstərilib.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565929",
+  "sensitive": true,
+  "caption": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub\n\nYaponiyada diqqətçəkən yol-nəqliyyat hadisəsi qeydə alınıb. Müdafiə nazirinin həyat yoldaşı paytaxt Tokioda yerləşən supermarketin dayanacağında avtomobili idarə edərkən altı yaşlı oğlunu və mühafizəçisini vurub. Yayılan məlumatlara görə, qəza zamanı hər iki şəxs xəsarət alıb. Hadisənin başvermə səbəbləri ilə bağlı araşdırmalara başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yaponiya #Tokio #Qəza",
+  "tg_caption": "🚨 Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokioda avtomobil qəzası törədib. \n\nTokio şəhərindəki supermarketlərdən birinin dayanacağında baş verən hadisə zamanı nazirin həyat yoldaşı idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Qəza nəticəsində xəsarət alan hər iki şəxsə dərhal zəruri tibbi yardım göstərilib. Hadisə ilə bağlı təfərrüatlar araşdırılır.",
+  "custom_source": "",
+  "id": "20261206-215051-02-r",
+  "kind": "reel",
+  "video": "20261206-215051-02-r.mp4",
+  "voiceover": "Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokioda avtomobil qəzası törədib. O, supermarketin dayanacağında idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Hadisə nəticəsində xəsarət alan şəxslərə tibbi yardım göstərilib.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQCGsVoaVQZkoP5my1HQiOVpLJo6s4AAKVKGsblDawSEuQlrjz53r_AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261206-215051-02-r.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:29.232912+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub",
+  "summary": "Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokio şəhərində yerləşən supermarketin dayanacağında idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Hadisə nəticəsində xəsarət alan şəxslərə zəruri tibbi yardım göstərilib.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124565929",
+  "sensitive": true,
+  "caption": "Yaponiyanın müdafiə nazirinin həyat yoldaşı avtomobillə oğlunu və mühafizəçisini vurub\n\nYaponiyada diqqətçəkən yol-nəqliyyat hadisəsi qeydə alınıb. Müdafiə nazirinin həyat yoldaşı paytaxt Tokioda yerləşən supermarketin dayanacağında avtomobili idarə edərkən altı yaşlı oğlunu və mühafizəçisini vurub. Yayılan məlumatlara görə, qəza zamanı hər iki şəxs xəsarət alıb. Hadisənin başvermə səbəbləri ilə bağlı araşdırmalara başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yaponiya #Tokio #Qəza",
+  "tg_caption": "🚨 Yaponiyanın müdafiə nazirinin həyat yoldaşı Tokioda avtomobil qəzası törədib. \n\nTokio şəhərindəki supermarketlərdən birinin dayanacağında baş verən hadisə zamanı nazirin həyat yoldaşı idarə etdiyi avtomobillə altı yaşlı oğlunu və mühafizəçisini vurub. Qəza nəticəsində xəsarət alan hər iki şəxsə dərhal zəruri tibbi yardım göstərilib. Hadisə ilə bağlı təfərrüatlar araşdırılır.",
+  "custom_source": "",
+  "id": "20261206-215051-02-s",
+  "kind": "story",
+  "image": "posts/20261206-215051-02-s.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:57.377158+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir",
+  "summary": "Bakıda avtomobil sayının artması və parklanma yerlərinin çatışmazlığı qarajlara tələbatı artırıb. Elan saytlarında qarajların qiyməti 10-150 min manat arasında dəyişir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/qarajlar-fantastik-qiymete-telebat-artir-qiymet-yukselir-vi-deo",
+  "sensitive": false,
+  "caption": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir\n\nBakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı fonunda qarajlara olan maraq getdikcə artır. Elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10 ilə 150 min manat arasında dəyişir. Əmlak eksperti Firdovsi Xəlilov bildirib ki, satış və icarə qiymətləri obyektin yerləşdiyi ərazidən, sahəsindən, sənədlərindən və tikilinin növündən asılı olaraq ciddi şəkildə fərqlənir. Bəzi hallarda qarajlar yalnız avtomobil saxlamaq üçün deyil, həm də investisiya obyekti kimi dəyərləndirilir. Eyni zamanda, bəzi elanlarda bu məkanların anbar, avtoyuma və ya avtoservis kimi müxtəlif kommersiya məqsədləri üçün də nəzərdə tutulduğu müşahidə olunur. Daha yüksək qiymətli təkliflərə də bazarda rast gəlinir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qaraj #əmlak #investisiya",
+  "tg_caption": "💰 Bakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı qarajlara olan tələbatı əhəmiyyətli dərəcədə yüksəldib. Hazırda elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10-150 min manat arasında dəyişir.\n\nƏmlak eksperti Firdovsi Xəlilov qeyd edib ki, satış və icarə qiymətləri obyektin yerləşdiyi əraziyə, sahəsinə, sənədlərinə və tikilinin növünə görə ciddi şəkildə fərqlənir. Mütəxəssisin sözlərinə görə, artıq qarajlar təkcə avtomobillərin saxlanılması üçün deyil, həm də daşınmaz əmlak bazarında investisiya obyekti kimi qiymətləndirilir.\n\nBundan başqa, bəzi elanlarda qarajların anbar, avtoyuma və ya avtoservis kimi kommersiya məqsədləri üçün də istifadə olunduğu və daha yüksək qiymətli təkliflərin də mövcud olduğu qeyd edilir.",
+  "custom_source": "",
+  "id": "20261206-215051-03-p",
+  "kind": "post",
+  "image": "posts/20261206-215051-03-p.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:57.377158+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir",
+  "summary": "Bakıda avtomobil sayının artması və parklanma yerlərinin çatışmazlığı qarajlara tələbatı artırıb. Elan saytlarında qarajların qiyməti 10-150 min manat arasında dəyişir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/qarajlar-fantastik-qiymete-telebat-artir-qiymet-yukselir-vi-deo",
+  "sensitive": false,
+  "caption": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir\n\nBakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı fonunda qarajlara olan maraq getdikcə artır. Elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10 ilə 150 min manat arasında dəyişir. Əmlak eksperti Firdovsi Xəlilov bildirib ki, satış və icarə qiymətləri obyektin yerləşdiyi ərazidən, sahəsindən, sənədlərindən və tikilinin növündən asılı olaraq ciddi şəkildə fərqlənir. Bəzi hallarda qarajlar yalnız avtomobil saxlamaq üçün deyil, həm də investisiya obyekti kimi dəyərləndirilir. Eyni zamanda, bəzi elanlarda bu məkanların anbar, avtoyuma və ya avtoservis kimi müxtəlif kommersiya məqsədləri üçün də nəzərdə tutulduğu müşahidə olunur. Daha yüksək qiymətli təkliflərə də bazarda rast gəlinir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qaraj #əmlak #investisiya",
+  "tg_caption": "💰 Bakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı qarajlara olan tələbatı əhəmiyyətli dərəcədə yüksəldib. Hazırda elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10-150 min manat arasında dəyişir.\n\nƏmlak eksperti Firdovsi Xəlilov qeyd edib ki, satış və icarə qiymətləri obyektin yerləşdiyi əraziyə, sahəsinə, sənədlərinə və tikilinin növünə görə ciddi şəkildə fərqlənir. Mütəxəssisin sözlərinə görə, artıq qarajlar təkcə avtomobillərin saxlanılması üçün deyil, həm də daşınmaz əmlak bazarında investisiya obyekti kimi qiymətləndirilir.\n\nBundan başqa, bəzi elanlarda qarajların anbar, avtoyuma və ya avtoservis kimi kommersiya məqsədləri üçün də istifadə olunduğu və daha yüksək qiymətli təkliflərin də mövcud olduğu qeyd edilir.",
+  "custom_source": "",
+  "id": "20261206-215051-03-r",
+  "kind": "reel",
+  "video": "20261206-215051-03-r.mp4",
+  "voiceover": "Bakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı qarajlara olan tələbatı artırıb. Elan saytlarında qarajların qiyməti 10 ilə 150 min manat arasında dəyişir. Ekspertlər bildirirlər ki, bu məkanlar artıq həm də investisiya obyekti kimi qiymətləndirilir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQCWsVocODpjyEYS3PaaPfY2HWCj2pAAKWKGsblDawSInZvKCZIfp8AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261206-215051-03-r.jpg"
+ },
+ {
+  "created": "2026-12-06T17:57:57.377158+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir",
+  "summary": "Bakıda avtomobil sayının artması və parklanma yerlərinin çatışmazlığı qarajlara tələbatı artırıb. Elan saytlarında qarajların qiyməti 10-150 min manat arasında dəyişir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/qarajlar-fantastik-qiymete-telebat-artir-qiymet-yukselir-vi-deo",
+  "sensitive": false,
+  "caption": "Bakıda qarajların qiyməti 10-150 min manat arasında dəyişir\n\nBakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı fonunda qarajlara olan maraq getdikcə artır. Elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10 ilə 150 min manat arasında dəyişir. Əmlak eksperti Firdovsi Xəlilov bildirib ki, satış və icarə qiymətləri obyektin yerləşdiyi ərazidən, sahəsindən, sənədlərindən və tikilinin növündən asılı olaraq ciddi şəkildə fərqlənir. Bəzi hallarda qarajlar yalnız avtomobil saxlamaq üçün deyil, həm də investisiya obyekti kimi dəyərləndirilir. Eyni zamanda, bəzi elanlarda bu məkanların anbar, avtoyuma və ya avtoservis kimi müxtəlif kommersiya məqsədləri üçün də nəzərdə tutulduğu müşahidə olunur. Daha yüksək qiymətli təkliflərə də bazarda rast gəlinir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qaraj #əmlak #investisiya",
+  "tg_caption": "💰 Bakıda avtomobillərin sayının artması və parklanma yerlərinin çatışmazlığı qarajlara olan tələbatı əhəmiyyətli dərəcədə yüksəldib. Hazırda elan saytlarında ev qiymətinə təklif olunan qarajların qiyməti 10-150 min manat arasında dəyişir.\n\nƏmlak eksperti Firdovsi Xəlilov qeyd edib ki, satış və icarə qiymətləri obyektin yerləşdiyi əraziyə, sahəsinə, sənədlərinə və tikilinin növünə görə ciddi şəkildə fərqlənir. Mütəxəssisin sözlərinə görə, artıq qarajlar təkcə avtomobillərin saxlanılması üçün deyil, həm də daşınmaz əmlak bazarında investisiya obyekti kimi qiymətləndirilir.\n\nBundan başqa, bəzi elanlarda qarajların anbar, avtoyuma və ya avtoservis kimi kommersiya məqsədləri üçün də istifadə olunduğu və daha yüksək qiymətli təkliflərin də mövcud olduğu qeyd edilir.",
+  "custom_source": "",
+  "id": "20261206-215051-03-s",
+  "kind": "story",
+  "image": "posts/20261206-215051-03-s.jpg"
  }
 ]
