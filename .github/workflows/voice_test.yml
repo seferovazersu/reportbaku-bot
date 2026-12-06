@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "reportbaku-bot"
           git config user.email "bot@users.noreply.github.com"
-          if [ -e voices_ok.json ]; then git add voices_ok.json; fi
+          for f in voices_ok.json voices_tested.json; do if [ -e $f ]; then git add $f; fi; done
           git diff --staged --quiet || git commit -m "ses yoxlanisi"
           git pull --rebase --autostash
           git push
