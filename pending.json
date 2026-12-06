@@ -20841,5 +20841,31 @@
   "published_at": "2026-12-06T20:05:39.135660+00:00",
   "instagram_id": "18132543910879816",
   "permalink": ""
+ },
+ {
+  "id": "20261207-002550-u",
+  "kind": "news",
+  "created": "2026-12-06T20:25:50.258372+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Azərbaycanın dövlət kanalı AzTV adını və formatını dəyişib:\n\n● 8 dekabrdan etibarən kanalın adı AzTV1 olacaq.\n\n● Kanal 24 saatlıq xəbər formatına keçid edəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQQmsVxHe2wysI2p7_sXfFa1AybYwOAAKsJ2sbyd6pSAyrW1HZgE1rAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Azərbaycanın dövlət kanalı AzTV adını və formatını dəyişib:\n\n● 8 dekabrdan etibarən kana",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Azərbaycanın dövlət kanalı AzTV adını və formatını dəyişib:\n\n● 8 dekabrdan etibarən kanalın adı AzTV1 olacaq.\n\n● Kanal",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
