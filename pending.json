@@ -19543,5 +19543,31 @@
   "published_at": "2026-12-06T06:24:08.390109+00:00",
   "instagram_id": "18115821596193337",
   "permalink": ""
+ },
+ {
+  "id": "20261206-104233-u",
+  "kind": "news",
+  "created": "2026-12-06T06:42:33.399994+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIPqGsVA6e9q8Zls44i1XqJV8rYprTfAAIWrAAClDaoSKYLxpnVk2coPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
