@@ -20208,9 +20208,9 @@
   "date": "2026-12-06",
   "warn80": false,
   "warn100": false,
-  "count": 6,
+  "count": 2,
   "by": {
-   "reel": 6
+   "reel": 2
   },
   "limit": 30
  },
@@ -20645,26 +20645,99 @@
   "id": "20261206-235505-u",
   "kind": "news",
   "created": "2026-12-06T19:55:05.230764+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağır.\n\nƏn yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda 8 santimetrdir.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
+  "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
+  "caption_text": "Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.",
+  "voiceover": "Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq ərazilərinə qar yağıb. Ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13 santimetrdir.",
+  "hashtags": [
+   "#HavaŞəraiti",
+   "#Qar",
+   "#Azərbaycan",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "Azərbaycanda",
+   "qar",
+   "dağlıq ərazilərə"
+  ],
+  "source_note": "",
+  "source_title": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "tg_caption": "🌦 Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağıb. Ərazi üzrə qar örtüyünün hündürlüyü fərqlidir.\n\nƏn yüksək qar örtüyü Əlibəydə 38 santimetrdir. Sarıbaşda 28 santimetr, Kəlbəcərdə 13 santimetr, Gədəbəydə 12 santimetr, Laçın və Şahdağda isə 8 santimetr qar qeydə alınıb. Respublika ərazisində hava şəraitinin qeyri-sabit keçməsi davam edir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-06T19:55:58.472177+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
+  "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HavaŞəraiti #Qar #Xəbərlər",
+  "tg_caption": "🌦 Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağıb. Ərazi üzrə qar örtüyünün hündürlüyü fərqlidir.\n\nƏn yüksək qar örtüyü Əlibəydə 38 santimetrdir. Sarıbaşda 28 santimetr, Kəlbəcərdə 13 santimetr, Gədəbəydə 12 santimetr, Laçın və Şahdağda isə 8 santimetr qar qeydə alınıb. Respublika ərazisində hava şəraitinin qeyri-sabit keçməsi davam edir.",
+  "custom_source": "",
+  "id": "20261206-235505-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261206-235505-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261206-235505-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-06T19:55:58.472177+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
+  "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HavaŞəraiti #Qar #Xəbərlər",
+  "tg_caption": "🌦 Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağıb. Ərazi üzrə qar örtüyünün hündürlüyü fərqlidir.\n\nƏn yüksək qar örtüyü Əlibəydə 38 santimetrdir. Sarıbaşda 28 santimetr, Kəlbəcərdə 13 santimetr, Gədəbəydə 12 santimetr, Laçın və Şahdağda isə 8 santimetr qar qeydə alınıb. Respublika ərazisində hava şəraitinin qeyri-sabit keçməsi davam edir.",
+  "custom_source": "",
+  "id": "20261206-235505-u-r",
+  "kind": "reel",
+  "video": "20261206-235505-u-r.mp4",
+  "voiceover": "Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq ərazilərinə qar yağıb. Ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13 santimetrdir.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIQNGsVvV_7ZCxEr83X03bMP4BXEamyAAK3swAClDawSDQi2khkxyPMPQQ",
     "type": "video"
    }
   ],
+  "cover": "20261206-235505-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIQNGsVvV_7ZCxEr83X03bMP4BXEamyAAK3swAClDawSDQi2khkxyPMPQQ"
+ },
+ {
+  "created": "2026-12-06T19:55:58.472177+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
+  "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
   "source_note": "",
-  "source_title": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HavaŞəraiti #Qar #Xəbərlər",
+  "tg_caption": "🌦 Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağıb. Ərazi üzrə qar örtüyünün hündürlüyü fərqlidir.\n\nƏn yüksək qar örtüyü Əlibəydə 38 santimetrdir. Sarıbaşda 28 santimetr, Kəlbəcərdə 13 santimetr, Gədəbəydə 12 santimetr, Laçın və Şahdağda isə 8 santimetr qar qeydə alınıb. Respublika ərazisində hava şəraitinin qeyri-sabit keçməsi davam edir.",
+  "custom_source": "",
+  "id": "20261206-235505-u-s",
+  "kind": "story",
+  "image": "posts/20261206-235505-u-s.jpg"
  }
 ]
