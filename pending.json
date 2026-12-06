@@ -20208,9 +20208,9 @@
   "date": "2026-12-07",
   "warn80": false,
   "warn100": false,
-  "count": 2,
+  "count": 1,
   "by": {
-   "reel": 2
+   "reel": 1
   },
   "limit": 30
  },
@@ -21035,26 +21035,98 @@
   "id": "20261207-004948-u",
   "kind": "news",
   "created": "2026-12-06T20:49:48.921354+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var",
+  "summary": "Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus avtomobillərə çırpılıb. Qəza nəticəsində xəsarət alanların olduğu bildirilib.",
+  "caption_text": "Türkiyədə qeydə alınan yol qəzasında avtobus minik avtomobillərinə çırpılıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu açıqlanıb. Əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Araşdırmalar davam etdirilir.",
+  "voiceover": "Türkiyədə avtobus avtomobillərə çırpılıb. Qəza nəticəsində yaralananlar var. Hadisə yerinə aidiyyəti qurumlar cəlb olunub.",
+  "hashtags": [
+   "#Türkiyə",
+   "#qəza",
+   "#avtobus",
+   "#xeberler"
+  ],
+  "highlight": [
+   "Türkiyədə",
+   "avtobus"
+  ],
+  "source_note": "",
+  "source_title": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "tg_caption": "🚨 Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus bir neçə avtomobilə çırpılıb. Qəza nəticəsində xəsarət alan şəxslərin olduğu qeyd edilib. Hadisə yerinə aidiyyəti qurumların nümayəndələri gəlib. Faktla bağlı müvafiq araşdırmalar aparılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-06T20:50:16.981412+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var",
+  "summary": "Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus avtomobillərə çırpılıb. Qəza nəticəsində xəsarət alanların olduğu bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var\n\nTürkiyədə qeydə alınan yol qəzasında avtobus minik avtomobillərinə çırpılıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu açıqlanıb. Əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #qəza #avtobus #xeberler",
+  "tg_caption": "🚨 Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus bir neçə avtomobilə çırpılıb. Qəza nəticəsində xəsarət alan şəxslərin olduğu qeyd edilib. Hadisə yerinə aidiyyəti qurumların nümayəndələri gəlib. Faktla bağlı müvafiq araşdırmalar aparılır.",
+  "custom_source": "",
+  "id": "20261207-004948-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261207-004948-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261207-004948-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-06T20:50:16.981412+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var",
+  "summary": "Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus avtomobillərə çırpılıb. Qəza nəticəsində xəsarət alanların olduğu bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var\n\nTürkiyədə qeydə alınan yol qəzasında avtobus minik avtomobillərinə çırpılıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu açıqlanıb. Əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #qəza #avtobus #xeberler",
+  "tg_caption": "🚨 Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus bir neçə avtomobilə çırpılıb. Qəza nəticəsində xəsarət alan şəxslərin olduğu qeyd edilib. Hadisə yerinə aidiyyəti qurumların nümayəndələri gəlib. Faktla bağlı müvafiq araşdırmalar aparılır.",
+  "custom_source": "",
+  "id": "20261207-004948-u-r",
+  "kind": "reel",
+  "video": "20261207-004948-u-r.mp4",
+  "voiceover": "Türkiyədə avtobus avtomobillərə çırpılıb. Qəza nəticəsində yaralananlar var. Hadisə yerinə aidiyyəti qurumlar cəlb olunub.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIQT2sVykd8fCqB03r6EkkJ7YEAAQczfQAC_a0AAsneqUgsVCVkoJMWnT0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261207-004948-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIQT2sVykd8fCqB03r6EkkJ7YEAAQczfQAC_a0AAsneqUgsVCVkoJMWnT0E"
+ },
+ {
+  "created": "2026-12-06T20:50:16.981412+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var",
+  "summary": "Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus avtomobillərə çırpılıb. Qəza nəticəsində xəsarət alanların olduğu bildirilib.",
   "source_note": "",
-  "source_title": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Türkiyədə avtobus avtomobillərə çırpıldı və yaralananlar var\n\nTürkiyədə qeydə alınan yol qəzasında avtobus minik avtomobillərinə çırpılıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu açıqlanıb. Əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #qəza #avtobus #xeberler",
+  "tg_caption": "🚨 Türkiyədə baş verən yol nəqliyyat hadisəsində avtobus bir neçə avtomobilə çırpılıb. Qəza nəticəsində xəsarət alan şəxslərin olduğu qeyd edilib. Hadisə yerinə aidiyyəti qurumların nümayəndələri gəlib. Faktla bağlı müvafiq araşdırmalar aparılır.",
+  "custom_source": "",
+  "id": "20261207-004948-u-s",
+  "kind": "story",
+  "image": "posts/20261207-004948-u-s.jpg"
  }
 ]
