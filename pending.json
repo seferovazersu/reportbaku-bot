@@ -20739,5 +20739,31 @@
   "id": "20261206-235505-u-s",
   "kind": "story",
   "image": "posts/20261206-235505-u-s.jpg"
+ },
+ {
+  "id": "20261207-000058-u",
+  "kind": "news",
+  "created": "2026-12-06T20:00:58.303972+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🏥 Qocalmanı ən çox sürətləndirən qida açıqlandı - Dərini və damarları belə zədələyir\n\nTibb elmləri namizədi, kardioloq Tatyana Maşina qocalmanı ən çox sürətləndirən qidanı açıqlayıb.\n\nHəkim həmin məhsulun şəkər olduğunu bildirib.\n\n\"Şəkər təkcə çəkiyə və dişlərə təsir etmir. Qida rasionunda onun normadan artıq olması qlikasiya prosesini sürətləndirə bilər. Bu, orqanizmdə qlükozanın normal səviyyəsində belə baş verən və toxumaların qocalmasını tezləşdirən təbii prosesdir”, – deyə mütəxəssis xəbərdarlıq edib.\n\nKardioloqun sözlərinə görə, bəzi qlikasiya məhsulları kollagen lifləri arasında əlavə birləşmələr yaradır ki, bu da dərinin elastikliyini itirməsinə səbəb olur. Bundan əlavə, qlükoza səviyyəsinin uzun müddət yüksək qalması arteriyaların elastikliyinə mənfi təsir göstərir və onları sərtləşdirir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQOmsVvvrCPqjF3rhSFWloyXjVUZNNAAI9KWsblDawSIYJ7zM8tRBKAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🏥 Qocalmanı ən çox sürətləndirən qida açıqlandı - Dərini və damarları belə zədələyir\n\nTibb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🏥 Qocalmanı ən çox sürətləndirən qida açıqlandı - Dərini və damarları belə zədələyir\n\nTibb elmləri namizədi, kardioloq T",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
