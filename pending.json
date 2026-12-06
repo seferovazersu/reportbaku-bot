@@ -19548,26 +19548,100 @@
   "id": "20261206-104233-u",
   "kind": "news",
   "created": "2026-12-06T06:42:33.399994+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi",
+  "summary": "Paytaxtı bölgələrlə birləşdirən magistral yolda qarın yağması nəqliyyatın hərəkətində çətinliklər yaradıb. Ərazidə meteoroloji şəraitlə əlaqədar vəziyyət diqqətdə saxlanılır.",
+  "caption_text": "Bakı-Şamaxı avtomobil yolunda müşahidə olunan güclü qar nəqliyyat vasitələrinin hərəkətini çətinləşdirib. Əlverişsiz hava şəraiti səbəbindən sürücülərə yollarda ehtiyatlı olmaları tövsiyə edilir.\n\nQarın yağması magistral yolun müəyyən hissələrində gediş-gəlişi ləngidib. Aidiyyəti qurumlar yollarda təhlükəsizliyin təmin edilməsi istiqamətində tədbirlər görürlər.",
+  "voiceover": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi. Əlverişsiz hava şəraiti magistralda nəqliyyatın hərəkətində maneələr yaradıb. Sürücülərdən yollarda diqqətli olmaları xahiş olunur.",
+  "hashtags": [
+   "#BakiSamaxi",
+   "#Qar",
+   "#Yol",
+   "#Xeber"
+  ],
+  "highlight": [
+   "Bakı-Şamaxı",
+   "qar"
+  ],
+  "source_note": "",
+  "source_title": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "show_source": false,
+  "build_mode": "mix",
+  "tg_caption": "🚨 Bakı-Şamaxı avtomobil yolunda qeydə alınan güclü qar nəqliyyatın hərəkətini çətinləşdirib. Əlverişsiz hava şəraitinin magistral yolun müəyyən hissələrində yaratdığı maneələr sürücülər üçün əlavə çətinliklər törədib.\n\nMeteoroloji durumla əlaqədar olaraq yollarda təhlükəsizliyin qorunması məqsədilə müvafiq tədbirlər həyata keçirilir. Sürücülərdən sürət həddinə riayət etmələri və diqqətli olmaları tələb olunur. Vəziyyət nəzarət altında saxlanılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-06T06:43:06.469944+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi",
+  "summary": "Paytaxtı bölgələrlə birləşdirən magistral yolda qarın yağması nəqliyyatın hərəkətində çətinliklər yaradıb. Ərazidə meteoroloji şəraitlə əlaqədar vəziyyət diqqətdə saxlanılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi\n\nBakı-Şamaxı avtomobil yolunda müşahidə olunan güclü qar nəqliyyat vasitələrinin hərəkətini çətinləşdirib. Əlverişsiz hava şəraiti səbəbindən sürücülərə yollarda ehtiyatlı olmaları tövsiyə edilir.\n\nQarın yağması magistral yolun müəyyən hissələrində gediş-gəlişi ləngidib. Aidiyyəti qurumlar yollarda təhlükəsizliyin təmin edilməsi istiqamətində tədbirlər görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakiSamaxi #Qar #Yol #Xeber",
+  "tg_caption": "🚨 Bakı-Şamaxı avtomobil yolunda qeydə alınan güclü qar nəqliyyatın hərəkətini çətinləşdirib. Əlverişsiz hava şəraitinin magistral yolun müəyyən hissələrində yaratdığı maneələr sürücülər üçün əlavə çətinliklər törədib.\n\nMeteoroloji durumla əlaqədar olaraq yollarda təhlükəsizliyin qorunması məqsədilə müvafiq tədbirlər həyata keçirilir. Sürücülərdən sürət həddinə riayət etmələri və diqqətli olmaları tələb olunur. Vəziyyət nəzarət altında saxlanılır.",
+  "custom_source": "",
+  "id": "20261206-104233-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261206-104233-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261206-104233-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-06T06:43:06.469944+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi",
+  "summary": "Paytaxtı bölgələrlə birləşdirən magistral yolda qarın yağması nəqliyyatın hərəkətində çətinliklər yaradıb. Ərazidə meteoroloji şəraitlə əlaqədar vəziyyət diqqətdə saxlanılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi\n\nBakı-Şamaxı avtomobil yolunda müşahidə olunan güclü qar nəqliyyat vasitələrinin hərəkətini çətinləşdirib. Əlverişsiz hava şəraiti səbəbindən sürücülərə yollarda ehtiyatlı olmaları tövsiyə edilir.\n\nQarın yağması magistral yolun müəyyən hissələrində gediş-gəlişi ləngidib. Aidiyyəti qurumlar yollarda təhlükəsizliyin təmin edilməsi istiqamətində tədbirlər görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakiSamaxi #Qar #Yol #Xeber",
+  "tg_caption": "🚨 Bakı-Şamaxı avtomobil yolunda qeydə alınan güclü qar nəqliyyatın hərəkətini çətinləşdirib. Əlverişsiz hava şəraitinin magistral yolun müəyyən hissələrində yaratdığı maneələr sürücülər üçün əlavə çətinliklər törədib.\n\nMeteoroloji durumla əlaqədar olaraq yollarda təhlükəsizliyin qorunması məqsədilə müvafiq tədbirlər həyata keçirilir. Sürücülərdən sürət həddinə riayət etmələri və diqqətli olmaları tələb olunur. Vəziyyət nəzarət altında saxlanılır.",
+  "custom_source": "",
+  "id": "20261206-104233-u-r",
+  "kind": "reel",
+  "video": "20261206-104233-u-r.mp4",
+  "voiceover": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi. Əlverişsiz hava şəraiti magistralda nəqliyyatın hərəkətində maneələr yaradıb. Sürücülərdən yollarda diqqətli olmaları xahiş olunur.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIPqGsVA6e9q8Zls44i1XqJV8rYprTfAAIWrAAClDaoSKYLxpnVk2coPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261206-104233-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIPqGsVA6e9q8Zls44i1XqJV8rYprTfAAIWrAAClDaoSKYLxpnVk2coPQQ"
+ },
+ {
+  "created": "2026-12-06T06:43:06.469944+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi",
+  "summary": "Paytaxtı bölgələrlə birləşdirən magistral yolda qarın yağması nəqliyyatın hərəkətində çətinliklər yaradıb. Ərazidə meteoroloji şəraitlə əlaqədar vəziyyət diqqətdə saxlanılır.",
   "source_note": "",
-  "source_title": "⚡️Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi.",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Güclü qar Bakı-Şamaxı yolunda hərəkəti çətinləşdirdi\n\nBakı-Şamaxı avtomobil yolunda müşahidə olunan güclü qar nəqliyyat vasitələrinin hərəkətini çətinləşdirib. Əlverişsiz hava şəraiti səbəbindən sürücülərə yollarda ehtiyatlı olmaları tövsiyə edilir.\n\nQarın yağması magistral yolun müəyyən hissələrində gediş-gəlişi ləngidib. Aidiyyəti qurumlar yollarda təhlükəsizliyin təmin edilməsi istiqamətində tədbirlər görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakiSamaxi #Qar #Yol #Xeber",
+  "tg_caption": "🚨 Bakı-Şamaxı avtomobil yolunda qeydə alınan güclü qar nəqliyyatın hərəkətini çətinləşdirib. Əlverişsiz hava şəraitinin magistral yolun müəyyən hissələrində yaratdığı maneələr sürücülər üçün əlavə çətinliklər törədib.\n\nMeteoroloji durumla əlaqədar olaraq yollarda təhlükəsizliyin qorunması məqsədilə müvafiq tədbirlər həyata keçirilir. Sürücülərdən sürət həddinə riayət etmələri və diqqətli olmaları tələb olunur. Vəziyyət nəzarət altında saxlanılır.",
+  "custom_source": "",
+  "id": "20261206-104233-u-s",
+  "kind": "story",
+  "image": "posts/20261206-104233-u-s.jpg"
  }
 ]
