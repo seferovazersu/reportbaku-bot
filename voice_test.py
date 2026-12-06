@@ -32,14 +32,33 @@ def test(voice):
         return False, type(e).__name__
 
 
+def load(name, default):
+    try:
+        return json.load(open(name, encoding="utf-8"))
+    except Exception:
+        return default
+
+
 def main():
-    ok, bad = [], []
-    for v in VOICES:
+    ok = load("voices_ok.json", [])
+    tested = load("voices_tested.json", [])
+    todo = [x for x in VOICES if x not in tested][:10]        # gündə ən çox 10 yeni səs (limit)
+    bad = []
+    if not todo:
+        print("Bütün səslər artıq yoxlanılıb.")
+        return
+    for v in todo:
         good, why = test(v)
-        (ok if good else bad).append(v if good else "%s (%s)" % (v, why))
-        time.sleep(6)
+        tested.append(v)
+        if good:
+            ok.append(v)
+        else:
+            bad.append("%s (%s)" % (v, why))
+        time.sleep(22)                                        # dəqiqədə 3 sorğu limiti üçün
     json.dump(ok, open("voices_ok.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    msg = "🎙 SƏS YOXLANIŞI\n\n✅ İşləyənlər (%d):\n%s\n\n❌ İşləməyənlər (%d):\n%s" % (
+    json.dump(tested, open("voices_tested.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    msg = "🎙 SƏS YOXLANIŞI (%d/%d yoxlanıb)\n\n✅ İşləyənlər (%d):\n%s\n\n❌ İşləməyənlər (%d):\n%s" % (
+        len(tested), len(VOICES), 
         len(ok), ", ".join(ok) or "yoxdur", len(bad), "\n".join(bad) or "yoxdur")
     if TG and CHAT:
         requests.post("https://api.telegram.org/bot%s/sendMessage" % TG,
