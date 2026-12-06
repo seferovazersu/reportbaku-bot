@@ -2661,7 +2661,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 136,
+  "count": 137,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19582,19 +19582,23 @@
  },
  {
   "created": "2026-12-06T10:03:24.503149+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanın bəzi bölgələrində qarın hündürlüyü 38 santimetrə çatıb",
   "summary": "Ölkə ərazisində müşahidə olunan qeyri-sabit və yağıntılı hava şəraiti ilə əlaqədar bir sıra rayonlara qar yağıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, Əlibəydə qar örtüyünün hündürlüyü 38 santimetrə çatıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/qarin-hundurluyu-38-santimetre-catib-fakti-ki-hava",
   "sensitive": false,
-  "caption": "Azərbaycanın bəzi bölgələrində qarın hündürlüyü 38 santimetrə çatıb\n\nAzərbaycan ərazisində qeyri-sabit, yağıntılı və küləkli hava şəraiti davam edir. Milli Hidrometeorologiya Xidmətinin açıqlamasına görə, Şahbuz, Daşkəsən, Gədəbəy, Şahdağ, Quba, Qusar, Şamaxı, Laçın, Şuşa və digər rayonlarda qar yağması qeydə alınıb. Məlumata əsasən, qar örtüyünün hündürlüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12 santimetr təşkil edib. Bakıda və Abşeron yarımadasında düşən yağıntının miqdarı 29 millimetr olub ki, bu da aylıq normanın 98 faizini təşkil edir. Həmçinin bəzi ərazilərdə şimal-qərb küləyi əsir. Küləyin maksimal sürəti Neftçalada 20, Bakıda və Abşeron yarımadasında isə 19 metr/saniyəyə çatıb.\n\nReportBaku, Xəzər Xəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #qar #qarişıq",
+  "caption": "Azərbaycanın bəzi bölgələrində qarın hündürlüyü 38 santimetrə çatıb\n\nAzərbaycan ərazisində qeyri-sabit, yağıntılı və küləkli hava şəraiti davam edir. Milli Hidrometeorologiya Xidmətinin açıqlamasına görə, Şahbuz, Daşkəsən, Gədəbəy, Şahdağ, Quba, Qusar, Şamaxı, Laçın, Şuşa və digər rayonlarda qar yağması qeydə alınıb. Məlumata əsasən, qar örtüyünün hündürlüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12 santimetr təşkil edib. Bakıda və Abşeron yarımadasında düşən yağıntının miqdarı 29 millimetr olub ki, bu da aylıq normanın 98 faizini təşkil edir. Həmçinin bəzi ərazilərdə şimal-qərb küləyi əsir. Küləyin maksimal sürəti Neftçalada 20, Bakıda və Abşeron yarımadasında isə 19 metr/saniyəyə çatıb.\n\nReportBaku, Xəzər Xəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/296\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #qar #qarişıq",
   "tg_caption": "🌦 Azərbaycanda müşahidə olunan qeyri-sabit hava şəraiti ilə əlaqədar bir sıra bölgələrə qar yağıb.\n\nMilli Hidrometeorologiya Xidmətinin dekabrın 6-na olan məlumatına görə, Şahbuz, Daşkəsən, Gədəbəy, Göygöl, Şahdağ, Quba, Qusar, Qrız, Xınalıq, Oğuz, Xızı, Qobustan, Əlibəydə, Sarıbaşda, Xaltan, Şamaxı, Kişçayda, Yardımlı, Lerik, Laçın, Qubadlı, Şuşa, Xankəndi, Xocalı və Füzulidə qar yağması qeydə alınıb.\n\nQar örtüyünün hündürlüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın, Xızı və Şahdağda 8, Qubadlı, Kişçay, Qrız və Daşkəsəndə 6, Şuşa və Xınalıqda 4, Qobustan və Xaltanda 3, Şahbuz, Qusar, Quba, Xankəndi və Füzulidə 1 sm təşkil edir.\n\nDüşən yağıntının miqdarı Bakıda və Abşeron yarımadasında 29 millimetr olmaqla aylıq normanın 98 faizinə çatıb. Lənkəranda 15, Astara və Şirvanda 10, Neftçalada 9, Sabirabadda 7, Biləsuvar, Beyləqan və İmişlidə 5, Balakəndə 4, Zərdabda 3, Tovuz, Şəmkir, Ordubad, Ağdam və Kürdəmirdə 2, Gəncə",
   "custom_source": "Mənbə: Xəzər Xəbər",
   "id": "20261206-113835-01-p",
   "kind": "post",
-  "image": "posts/20261206-113835-01-p.jpg"
+  "image": "posts/20261206-113835-01-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/296",
+  "published_at": "2026-12-06T10:06:18.183934+00:00",
+  "instagram_id": "17958005010319509",
+  "permalink": "https://www.instagram.com/p/DgmmZ9bDJ7F/"
  },
  {
   "created": "2026-12-06T10:03:24.503149+00:00",
@@ -19623,7 +19627,7 @@
  },
  {
   "created": "2026-12-06T10:03:24.503149+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanın bəzi bölgələrində qarın hündürlüyü 38 santimetrə çatıb",
   "summary": "Ölkə ərazisində müşahidə olunan qeyri-sabit və yağıntılı hava şəraiti ilə əlaqədar bir sıra rayonlara qar yağıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, Əlibəydə qar örtüyünün hündürlüyü 38 santimetrə çatıb.",
@@ -19635,7 +19639,10 @@
   "custom_source": "Mənbə: Xəzər Xəbər",
   "id": "20261206-113835-01-s",
   "kind": "story",
-  "image": "posts/20261206-113835-01-s.jpg"
+  "image": "posts/20261206-113835-01-s.jpg",
+  "published_at": "2026-12-06T10:06:34.052799+00:00",
+  "instagram_id": "17987318243903057",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T10:04:03.939891+00:00",
