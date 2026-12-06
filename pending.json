@@ -2150,7 +2150,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 149,
+  "count": 151,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20700,14 +20700,14 @@
  },
  {
   "created": "2026-12-06T19:55:58.472177+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
   "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HavaŞəraiti #Qar #Xəbərlər",
+  "caption": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur. Ölkənin dağlıq və dağətəyi rayonlarında, o cümlədən Şahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa və Xankəndidə qar yağıb.\n\nMövcud məlumata əsasən, ən yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda isə 8 santimetr təşkil edir. Sinoptiklərin qeyd etdiyi kimi, ölkə ərazisində qeyri-sabit şərait davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/311\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HavaŞəraiti #Qar #Xəbərlər",
   "tg_caption": "🌦 Azərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağıb. Ərazi üzrə qar örtüyünün hündürlüyü fərqlidir.\n\nƏn yüksək qar örtüyü Əlibəydə 38 santimetrdir. Sarıbaşda 28 santimetr, Kəlbəcərdə 13 santimetr, Gədəbəydə 12 santimetr, Laçın və Şahdağda isə 8 santimetr qar qeydə alınıb. Respublika ərazisində hava şəraitinin qeyri-sabit keçməsi davam edir.",
   "custom_source": "",
   "id": "20261206-235505-u-r",
@@ -20722,11 +20722,15 @@
    }
   ],
   "cover": "20261206-235505-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIQNGsVvV_7ZCxEr83X03bMP4BXEamyAAK3swAClDawSDQi2khkxyPMPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIQNGsVvV_7ZCxEr83X03bMP4BXEamyAAK3swAClDawSDQi2khkxyPMPQQ",
+  "tg_link": "https://t.me/reportbaku_news/311",
+  "published_at": "2026-12-06T20:04:26.312700+00:00",
+  "instagram_id": "18293083624295626",
+  "permalink": "https://www.instagram.com/reel/Dgnq0mOKyNQ/"
  },
  {
   "created": "2026-12-06T19:55:58.472177+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda qeyri-sabit hava şəraiti müşahidə olunur, dağlıq ərazilərə qar yağır",
   "summary": "Respublika ərazisində yağıntılı və küləkli hava şəraiti hökm sürür. Müxtəlif dağlıq rayonlarda qarın hündürlüyü qeydə alınıb.",
@@ -20738,7 +20742,10 @@
   "custom_source": "",
   "id": "20261206-235505-u-s",
   "kind": "story",
-  "image": "posts/20261206-235505-u-s.jpg"
+  "image": "posts/20261206-235505-u-s.jpg",
+  "published_at": "2026-12-06T20:04:36.924850+00:00",
+  "instagram_id": "17982684615152960",
+  "permalink": ""
  },
  {
   "id": "20261207-000058-u",
@@ -20789,14 +20796,14 @@
  },
  {
   "created": "2026-12-06T20:01:16.766795+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Qocalmanı ən çox sürətləndirən qida açıqlandı",
   "summary": "Kardioloq Tatyana Maşina qocalmanı sürətləndirən əsas qidanın şəkər olduğunu bildirib. Həkimin sözlərinə görə, normadan artıq şəkər qlikasiya prosesini sürətləndirərək dərinin elastikliyini itirməsinə və arteriyaların sərtləşməsinə səbəb olur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Qocalmanı ən çox sürətləndirən qida açıqlandı\n\nTibb elmləri namizədi, kardioloq Tatyana Maşina qocalmanı ən çox sürətləndirən qidanın şəkər olduğunu açıqlayıb. Həkim həmin məhsulun orqanizmə mənfi təsirləri barədə xəbərdarlıq edib.\n\nMütəxəssisin sözlərinə görə, rasionda şəkərin normadan çox olması qlikasiya prosesini sürətləndirir. Bu proses toxumaların qocalmasını tezləşdirir. Qlikasiya məhsulları kollagen lifləri arasında əlavə birləşmələr yaradaraq dərinin elastikliyini itirməsinə gətirib çıxarır.\n\nEyni zamanda, qlükoza səviyyəsinin uzun müddət yüksək qalması arteriyaların elastikliyinə mənfi təsir göstərir və onları sərtləşdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #qida #tibb #kardioloq #şəkər",
+  "caption": "Qocalmanı ən çox sürətləndirən qida açıqlandı\n\nTibb elmləri namizədi, kardioloq Tatyana Maşina qocalmanı ən çox sürətləndirən qidanın şəkər olduğunu açıqlayıb. Həkim həmin məhsulun orqanizmə mənfi təsirləri barədə xəbərdarlıq edib.\n\nMütəxəssisin sözlərinə görə, rasionda şəkərin normadan çox olması qlikasiya prosesini sürətləndirir. Bu proses toxumaların qocalmasını tezləşdirir. Qlikasiya məhsulları kollagen lifləri arasında əlavə birləşmələr yaradaraq dərinin elastikliyini itirməsinə gətirib çıxarır.\n\nEyni zamanda, qlükoza səviyyəsinin uzun müddət yüksək qalması arteriyaların elastikliyinə mənfi təsir göstərir və onları sərtləşdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/312\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #qida #tibb #kardioloq #şəkər",
   "tg_caption": "🏥 Kardioloq Tatyana Maşina insan ორqanizmində qocalmanı ən çox sürətləndirən qidanın şəkər olduğunu açıqlayıb. Mütəxəssis həmin məhsulun təkcə çəkiyə və dişlərə deyil, həm də ümumi sağlamlığa mənfi təsir etdiyini bildirib.\n\nQida rasionunda şəkərin normadan artıq olması qlikasiya prosesini sürətləndirə bilər. Bu, orqanizmdə qlükozanın normal səviyyəsində belə baş verən və toxumaların qocalmasını tezləşdirən təbii prosesdir. Kardioloqun sözlərinə görə, bəzi qlikasiya məhsulları kollagen lifləri arasında əlavə birləşmələr yaradır ki, bu da dərinin elastikliyini itirməsinə səbəb olur.\n\nBundan başqa, qlükoza səviyyəsinin uzun müddət yüksək qalması arteriyaların elastikliyinə mənfi təsir göstərir və onları sərtləşdirir.",
   "custom_source": "",
   "id": "20261207-000058-u-r",
@@ -20810,11 +20817,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-000058-u-r.jpg"
+  "cover": "20261207-000058-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/312",
+  "published_at": "2026-12-06T20:05:21.263657+00:00",
+  "instagram_id": "17937187458420611",
+  "permalink": "https://www.instagram.com/reel/Dgnq7K2iNCx/"
  },
  {
   "created": "2026-12-06T20:01:16.766795+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Qocalmanı ən çox sürətləndirən qida açıqlandı",
   "summary": "Kardioloq Tatyana Maşina qocalmanı sürətləndirən əsas qidanın şəkər olduğunu bildirib. Həkimin sözlərinə görə, normadan artıq şəkər qlikasiya prosesini sürətləndirərək dərinin elastikliyini itirməsinə və arteriyaların sərtləşməsinə səbəb olur.",
@@ -20826,6 +20837,9 @@
   "custom_source": "",
   "id": "20261207-000058-u-s",
   "kind": "story",
-  "image": "posts/20261207-000058-u-s.jpg"
+  "image": "posts/20261207-000058-u-s.jpg",
+  "published_at": "2026-12-06T20:05:39.135660+00:00",
+  "instagram_id": "18132543910879816",
+  "permalink": ""
  }
 ]
