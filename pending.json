@@ -20640,5 +20640,31 @@
   "published_at": "2026-12-06T19:51:54.795860+00:00",
   "instagram_id": "18140089678659343",
   "permalink": ""
+ },
+ {
+  "id": "20261206-235505-u",
+  "kind": "news",
+  "created": "2026-12-06T19:55:05.230764+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ, Quba, Qusar, Qrız, Xınalıq, Daşkəsən, Gədəbəy, Laçın, Kəlbəcər, Şuşa, Xankəndi və digər dağlıq ərazilərə qar yağır.\n\nƏn yüksək qar örtüyü Əlibəydə 38, Sarıbaşda 28, Kəlbəcərdə 13, Gədəbəydə 12, Laçın və Şahdağda 8 santimetrdir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIQNGsVvV_7ZCxEr83X03bMP4BXEamyAAK3swAClDawSDQi2khkxyPMPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❄️ Azərbaycanda qar və yağış yağır\n\nAzərbaycanda qeyri-sabit, yağıntılı və küləkli hava şəraiti müşahidə olunur.\n\nŞahdağ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
