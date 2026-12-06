@@ -2150,7 +2150,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 143,
+  "count": 144,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19937,14 +19937,14 @@
  },
  {
   "created": "2026-12-06T15:35:08.842296+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "\"Fənərbağça\" Romelu Lukaku ilə yollarını ayırmağı planlaşdırır",
   "summary": "\"Fənərbağça\" gözlənilən performansı göstərməyən Romelu Lukaku ilə yollarını ayırmaq niyyətindədir. İstanbul təmsilçisi 33 yaşlı belçikalı hücumçunun komandada qalmasını artıq xərc hesab edir.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/sports/4254540.html",
   "sensitive": false,
-  "caption": "\"Fənərbağça\" Romelu Lukaku ilə yollarını ayırmağı planlaşdırır\n\n\"Fənərbağça\" klubu heyətində dəyişikliklər etməyə hazırlaşır. İstanbul təmsilçisi belçikalı hücumçu Romelu Lukaku ilə yollarını ayırmağı planlaşdırır. Klub rəhbərliyi 33 yaşlı futbolçudan gözlənilən performansı əldə edə bilmədiyi üçün onun komandada qalmasını artıq xərc kimi qiymətləndirir. Komandadakı ən yüksək ödənişli forvardlardan biri olan Lukakunun mövsümün sonuna qədər müqaviləsi mövcuddur. Türkiyə nəhəngi bu ayrılıqdan sonra heyətini başqa oyunçu ilə gücləndirmək istəyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Fənərbağça #RomeluLukaku #Futbol #İdman",
+  "caption": "\"Fənərbağça\" Romelu Lukaku ilə yollarını ayırmağı planlaşdırır\n\n\"Fənərbağça\" klubu heyətində dəyişikliklər etməyə hazırlaşır. İstanbul təmsilçisi belçikalı hücumçu Romelu Lukaku ilə yollarını ayırmağı planlaşdırır. Klub rəhbərliyi 33 yaşlı futbolçudan gözlənilən performansı əldə edə bilmədiyi üçün onun komandada qalmasını artıq xərc kimi qiymətləndirir. Komandadakı ən yüksək ödənişli forvardlardan biri olan Lukakunun mövsümün sonuna qədər müqaviləsi mövcuddur. Türkiyə nəhəngi bu ayrılıqdan sonra heyətini başqa oyunçu ilə gücləndirmək istəyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/303\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Fənərbağça #RomeluLukaku #Futbol #İdman",
   "tg_caption": "⚽️ \"Fənərbağça\" klubu belçikalı hücumçusu Romelu Lukaku ilə yollarını ayırmağı planlaşdırır.\n\nİstanbul təmsilçisi 33 yaşlı forvarddan gözlənilən performansı ala bilmədiyi üçün onun komandada qalmasını artıq xərc hesab edir. Qeyd olunan məqamlardan biri də odur ki, Lukaku komandadakı ən yüksək ödənişli hücumçulardan biridir. Türkiyə təmsilçisi futbolçu ilə yollarını ayırdıqdan sonra başqa oyunçu ilə heyətini gücləndirmək niyyətindədir. Xatırladaq ki, təcrübəli oyunçunun klubla müqavilə müddəti cari mövsümün sonuna qədər nəzərdə tutulub.",
   "custom_source": "",
   "id": "20261206-191751-02-r",
@@ -19958,11 +19958,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-191751-02-r.jpg"
+  "cover": "20261206-191751-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/303",
+  "published_at": "2026-12-06T15:37:09.029661+00:00",
+  "instagram_id": "17960968917270422",
+  "permalink": "https://www.instagram.com/reel/DgnMPQPg_NA/"
  },
  {
   "created": "2026-12-06T15:35:08.842296+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "\"Fənərbağça\" Romelu Lukaku ilə yollarını ayırmağı planlaşdırır",
   "summary": "\"Fənərbağça\" gözlənilən performansı göstərməyən Romelu Lukaku ilə yollarını ayırmaq niyyətindədir. İstanbul təmsilçisi 33 yaşlı belçikalı hücumçunun komandada qalmasını artıq xərc hesab edir.",
@@ -19974,7 +19978,10 @@
   "custom_source": "",
   "id": "20261206-191751-02-s",
   "kind": "story",
-  "image": "posts/20261206-191751-02-s.jpg"
+  "image": "posts/20261206-191751-02-s.jpg",
+  "published_at": "2026-12-06T15:37:26.043562+00:00",
+  "instagram_id": "17893319781478879",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T15:35:28.816212+00:00",
