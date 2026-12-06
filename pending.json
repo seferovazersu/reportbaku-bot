@@ -20619,11 +20619,12 @@
    }
   ],
   "cover": "20261206-223353-03-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIQIWsVqzpcOw5HLcHTPVKYiUDIe7M0AAK9sgAClDawSDsm_sUXBTx-PQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIQIWsVqzpcOw5HLcHTPVKYiUDIe7M0AAK9sgAClDawSDsm_sUXBTx-PQQ",
+  "rebuild_mode": "intro_orig"
  },
  {
   "created": "2026-12-06T18:39:06.656587+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Biləcəridə aramsız yağış yolları su altında qoydu",
   "summary": "Biləcəridə fasiləsiz yağan yağış səbəbindən məhəllədaxili yolları su basıb. Yaranan əlverişsiz şərait qəsəbə sakinlərinin hərəkətini xeyli çətinləşdirib.",
@@ -20635,6 +20636,9 @@
   "custom_source": "Mənbə: Qafqazinfo",
   "id": "20261206-223353-03-s",
   "kind": "story",
-  "image": "posts/20261206-223353-03-s.jpg"
+  "image": "posts/20261206-223353-03-s.jpg",
+  "published_at": "2026-12-06T19:51:54.795860+00:00",
+  "instagram_id": "18140089678659343",
+  "permalink": ""
  }
 ]
