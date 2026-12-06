@@ -2829,7 +2829,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 134,
+  "count": 135,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19397,11 +19397,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-100644-01-r.jpg"
+  "cover": "20261206-100644-01-r.jpg",
+  "voice_idx": 2
  },
  {
   "created": "2026-12-06T06:17:18.431043+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Lavrov Makron və Bernhemin açıqlamalarını təxribat adlandırdı",
   "summary": "Rusiya xarici işlər naziri Sergey Lavrov Fransa və Böyük Britaniya liderlərinin bəyanatlarını təxribat kimi qiymətləndirib. O bildirib ki, həmin ölkələr Ukrayna münaqişəsinin sülh yolu ilə həllində maraqlı deyillər.",
@@ -19413,7 +19414,10 @@
   "custom_source": "Mənbə: APA",
   "id": "20261206-100644-01-s",
   "kind": "story",
-  "image": "posts/20261206-100644-01-s.jpg"
+  "image": "posts/20261206-100644-01-s.jpg",
+  "published_at": "2026-12-06T06:21:53.850053+00:00",
+  "instagram_id": "18123961699999872",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T06:18:23.957638+00:00",
@@ -19433,14 +19437,14 @@
  },
  {
   "created": "2026-12-06T06:18:23.957638+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakıda və Abşeron yarımadasında yağış sulu qara çevriləcək",
   "summary": "Bakıda və Abşeron yarımadasında hava şəraitinin arabir yağıntılı olacağı gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına görə, dekabrın 6-da yağıntının intensivləşəcəyi və yağışın sulu qarla qarışıq yağacağı ehtimal olunur.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/event/1378842.html",
   "sensitive": false,
-  "caption": "Bakıda və Abşeron yarımadasında yağış sulu qara çevriləcək\n\nBakı və Abşeron yarımadasında hava şəraitinin dəyişəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, bölgədə arabir yağıntılı hava şəraiti müşahidə olunacaq. Dekabrın 6-da yarımadanın ayrı-ayrı ərazilərində yağıntıların intensivləşəcəyi proqnozlaşdırılır. Sinoptiklər həmin gün yağışın sulu qarla qarışıq yağacağı ehtimalının olduğunu bildiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Abşeron #HavaProqnozu",
+  "caption": "Bakıda və Abşeron yarımadasında yağış sulu qara çevriləcək\n\nBakı və Abşeron yarımadasında hava şəraitinin dəyişəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, bölgədə arabir yağıntılı hava şəraiti müşahidə olunacaq. Dekabrın 6-da yarımadanın ayrı-ayrı ərazilərində yağıntıların intensivləşəcəyi proqnozlaşdırılır. Sinoptiklər həmin gün yağışın sulu qarla qarışıq yağacağı ehtimalının olduğunu bildiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/294\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Abşeron #HavaProqnozu",
   "tg_caption": "🌦 Bakı və Abşeron yarımadasında hava şəraitinin arabir yağıntılı olacağı proqnozlaşdırılır.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına görə, dekabrın 6-da yarımadanın ayrı-ayrı yerlərində yağıntıların intensivləşəcəyi gözlənilir. Mütəxəssislər bildiriblər ki, bu zaman yağışın sulu qarla qarışıq yağacağı ehtimalı var.\n\nVətəndaşlardan hava şəraitinin dəyişməsini nəzərə almaları xahiş olunur.",
   "custom_source": "",
   "id": "20261206-100644-02-r",
@@ -19454,11 +19458,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-100644-02-r.jpg"
+  "cover": "20261206-100644-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/294",
+  "published_at": "2026-12-06T06:23:30.060130+00:00",
+  "instagram_id": "18136406732495574",
+  "permalink": "https://www.instagram.com/reel/DgmM34NBwqY/"
  },
  {
   "created": "2026-12-06T06:18:23.957638+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakıda və Abşeron yarımadasında yağış sulu qara çevriləcək",
   "summary": "Bakıda və Abşeron yarımadasında hava şəraitinin arabir yağıntılı olacağı gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına görə, dekabrın 6-da yağıntının intensivləşəcəyi və yağışın sulu qarla qarışıq yağacağı ehtimal olunur.",
@@ -19470,7 +19478,10 @@
   "custom_source": "",
   "id": "20261206-100644-02-s",
   "kind": "story",
-  "image": "posts/20261206-100644-02-s.jpg"
+  "image": "posts/20261206-100644-02-s.jpg",
+  "published_at": "2026-12-06T06:23:50.036866+00:00",
+  "instagram_id": "17882360286566546",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T06:19:49.990630+00:00",
@@ -19511,11 +19522,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-100644-03-r.jpg"
+  "cover": "20261206-100644-03-r.jpg",
+  "voice_idx": 2
  },
  {
   "created": "2026-12-06T06:19:49.990630+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Astarada məktəblilər 20 gündür soyuq sinif otaqlarında dərs keçirlər",
   "summary": "Astara rayonunda yerləşən məktəblərdən birində istilik problemi yaranıb. İddialara görə, şagirdlər 20 gündür soyuq sinif otaqlarında dərs keçirlər.",
@@ -19527,6 +19539,9 @@
   "custom_source": "",
   "id": "20261206-100644-03-s",
   "kind": "story",
-  "image": "posts/20261206-100644-03-s.jpg"
+  "image": "posts/20261206-100644-03-s.jpg",
+  "published_at": "2026-12-06T06:24:08.390109+00:00",
+  "instagram_id": "18115821596193337",
+  "permalink": ""
  }
 ]
