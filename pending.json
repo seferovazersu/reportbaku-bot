@@ -2288,7 +2288,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 139,
+  "count": 142,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19512,14 +19512,14 @@
  },
  {
   "created": "2026-12-06T14:12:45.064159+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Masallıda mebel sexində yanğın baş verib",
   "summary": "Masallı rayonunun Kosagül kəndində yerləşən mebel sexində yanğın baş verib. Fövqəladə Hallar Nazirliyinin qüvvələri tərəfindən alov söndürülüb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/masallida-mebel-sexinde-yangin-bas-verib-video-1020204",
   "sensitive": true,
-  "caption": "Masallıda mebel sexində yanğın baş verib\n\nMasallı rayonunun Kosagül kəndində yerləşən mebel sexində yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Baş verən hadisə nəticəsində ümumi sahəsi 2500 kvadratmetr olan istehsalat sexlərinin boyama hissəsində boyalar, mebel materialları və yanar konstruksiyalar 400 kvadratmetr sahədə yanıb. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində alovun digər sahələrə yayılmasının qarşısı alınıb və yanğın tam söndürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masallı #FHN #yanğın",
+  "caption": "Masallıda mebel sexində yanğın baş verib\n\nMasallı rayonunun Kosagül kəndində yerləşən mebel sexində yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub. Baş verən hadisə nəticəsində ümumi sahəsi 2500 kvadratmetr olan istehsalat sexlərinin boyama hissəsində boyalar, mebel materialları və yanar konstruksiyalar 400 kvadratmetr sahədə yanıb. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində alovun digər sahələrə yayılmasının qarşısı alınıb və yanğın tam söndürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/299\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masallı #FHN #yanğın",
   "tg_caption": "🚨 Masallı rayonunun Kosagül kəndində yerləşən mebel sexində yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin məlumatına əsasən, hadisə yerinə Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb olunub. Ümumi sahəsi 2500 kvadratmetr olan istehsalat sexlərinin boyama hissəsində boyalar, mebel materialları və yanar konstruksiyalar 400 kvadratmetr sahədə yanıb.\n\nYanğınsöndürənlərin çevik müdaxiləsi sayəsində alovun digər sahələrə keçməsinin qarşısı alınıb və yanğın söndürülüb.",
   "custom_source": "",
   "id": "20261206-173904-01-r",
@@ -19533,11 +19533,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-173904-01-r.jpg"
+  "cover": "20261206-173904-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/299",
+  "published_at": "2026-12-06T14:15:51.049992+00:00",
+  "instagram_id": "17884921911651905",
+  "permalink": "https://www.instagram.com/reel/DgnC7snALif/"
  },
  {
   "created": "2026-12-06T14:12:45.064159+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Masallıda mebel sexində yanğın baş verib",
   "summary": "Masallı rayonunun Kosagül kəndində yerləşən mebel sexində yanğın baş verib. Fövqəladə Hallar Nazirliyinin qüvvələri tərəfindən alov söndürülüb.",
@@ -19549,7 +19553,10 @@
   "custom_source": "",
   "id": "20261206-173904-01-s",
   "kind": "story",
-  "image": "posts/20261206-173904-01-s.jpg"
+  "image": "posts/20261206-173904-01-s.jpg",
+  "published_at": "2026-12-06T14:16:10.228917+00:00",
+  "instagram_id": "17921199084535762",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T14:13:08.255532+00:00",
@@ -19569,14 +19576,14 @@
  },
  {
   "created": "2026-12-06T14:13:08.255532+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "İranda qripə yoluxma göstəricisi xəbərdarlıq həddini keçib",
   "summary": "İranın bütün vilayətlərində qripə yoluxma göstəricisi xəbərdarlıq həddini ötüb. Səhiyyə Nazirliyi testlərin müsbət nəticələrinin payının 44,8 faizə çatdığını bildirib.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/region/651820.html",
   "sensitive": true,
-  "caption": "İranda qripə yoluxma göstəricisi xəbərdarlıq həddini keçib\n\nİranın 31 vilayətinin hamısında qripə yoluxma göstəricisi xəbərdarlıq həddini keçib. Bildirilib ki, ambulator və stasionar xəstələr arasında qripə yoluxma göstəricisi müvafiq olaraq 26,7 və 56,7 faiz təşkil edir. COVID-19 üzrə müsbət testlərin payı isə aşağı səviyyədə qalaraq 2,1 faiz təşkil edib. Qeyd edək ki, ölkənin bütün vilayətlərinin məktəbləri distant təhsilə keçib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #İran #qrip #SəhiyyəNazirliyi #saglamliq",
+  "caption": "İranda qripə yoluxma göstəricisi xəbərdarlıq həddini keçib\n\nİranın 31 vilayətinin hamısında qripə yoluxma göstəricisi xəbərdarlıq həddini keçib. Bildirilib ki, ambulator və stasionar xəstələr arasında qripə yoluxma göstəricisi müvafiq olaraq 26,7 və 56,7 faiz təşkil edir. COVID-19 üzrə müsbət testlərin payı isə aşağı səviyyədə qalaraq 2,1 faiz təşkil edib. Qeyd edək ki, ölkənin bütün vilayətlərinin məktəbləri distant təhsilə keçib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/300\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #İran #qrip #SəhiyyəNazirliyi #saglamliq",
   "tg_caption": "🏥 İranın 31 vilayətinin hamısında qripə yoluxma göstəricisi xəbərdarlıq həddini keçib.\n\nSəhiyyə Nazirliyinin Yoluxucu Xəstəliklərin İdarə Edilməsi Mərkəzinin yaydığı məlumata görə, qrip testlərinin müsbət nəticələrinin payı yüksək xəbərdarlıq həddini ötüb. Hazırda bu göstərici 44,8 faizə çatıb. Ambulator və stasionar xəstələr arasında qripə yoluxma göstəricisi müvafiq olaraq 26,7 və 56,7 faiz təşkil edir. COVID-19 üzrə müsbət testlərin payı isə aşağı səviyyədə qalaraq 2,1 faiz təşkil edib. Eyni zamanda, İranın bütün vilayətlərinin məktəblərində tədris distant formaya keçirilib.",
   "custom_source": "",
   "id": "20261206-173904-02-r",
@@ -19590,11 +19597,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-173904-02-r.jpg"
+  "cover": "20261206-173904-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/300",
+  "published_at": "2026-12-06T14:16:47.549904+00:00",
+  "instagram_id": "17978121765179416",
+  "permalink": "https://www.instagram.com/reel/DgnDCyfMfwL/"
  },
  {
   "created": "2026-12-06T14:13:08.255532+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "İranda qripə yoluxma göstəricisi xəbərdarlıq həddini keçib",
   "summary": "İranın bütün vilayətlərində qripə yoluxma göstəricisi xəbərdarlıq həddini ötüb. Səhiyyə Nazirliyi testlərin müsbət nəticələrinin payının 44,8 faizə çatdığını bildirib.",
@@ -19606,7 +19617,10 @@
   "custom_source": "",
   "id": "20261206-173904-02-s",
   "kind": "story",
-  "image": "posts/20261206-173904-02-s.jpg"
+  "image": "posts/20261206-173904-02-s.jpg",
+  "published_at": "2026-12-06T14:16:57.360961+00:00",
+  "instagram_id": "17907841644611843",
+  "permalink": ""
  },
  {
   "created": "2026-12-06T14:13:26.339053+00:00",
@@ -19626,14 +19640,14 @@
  },
  {
   "created": "2026-12-06T14:13:26.339053+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yeni həftənin ən şanslı bürcləri bəlli oldu",
   "summary": "Astroloji proqnozlara görə, yeni həftə bir neçə bürc üçün iş, maliyyə və şəxsi münasibətlərdə əlverişli dəyişikliklərlə yadda qala bilər. Xüsusilə Qoç, Şir, Tərəzi, Oxatan və Buğa bürcləri üçün yeni imkanlar və uğurlu fürsətlər gözlənilir.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1879650.html",
   "sensitive": false,
-  "caption": "Yeni həftənin ən şanslı bürcləri bəlli oldu\n\nYeni həftənin astroloji proqnozu bəzi bürclər üçün uğurlu başlanğıclar və gözlənilməz imkanlar vəd edir. Xüsusilə bir neçə bürcün nümayəndələri həm iş, həm də maliyyə və şəxsi həyatlarında əlverişli dəyişikliklərlə qarşılaşa bilərlər. Proqnozlara əsasən, Qoçlar iş həyatında təşəbbüslər və yeni qərarlar dövrünə qədəm qoyur. Şirləri karyera sahəsində irəliləyiş və maddi fürsətlər gözləyir. Tərəzi bürcləri isə şəxsi münasibətlərdə müsbət dəyişikliklər və harmoniya yaşaya bilərlər. Oxatanlar səyahət, təhsil və iş planlarında irəliləyiş əldə edə bilərlər. Buğalar isə maliyyə məsələlərində gözlənilməz gəlir və ya yeni qazanc mənbəyi ilə qarşılaşa bilərlər. Uğurlu nəticələr əldə etmək üçün yaranan fürsətləri düzgün dəyərləndirmək vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #bürclər #astrologiya #horoskop #yenihəftə",
+  "caption": "Yeni həftənin ən şanslı bürcləri bəlli oldu\n\nYeni həftənin astroloji proqnozu bəzi bürclər üçün uğurlu başlanğıclar və gözlənilməz imkanlar vəd edir. Xüsusilə bir neçə bürcün nümayəndələri həm iş, həm də maliyyə və şəxsi həyatlarında əlverişli dəyişikliklərlə qarşılaşa bilərlər. Proqnozlara əsasən, Qoçlar iş həyatında təşəbbüslər və yeni qərarlar dövrünə qədəm qoyur. Şirləri karyera sahəsində irəliləyiş və maddi fürsətlər gözləyir. Tərəzi bürcləri isə şəxsi münasibətlərdə müsbət dəyişikliklər və harmoniya yaşaya bilərlər. Oxatanlar səyahət, təhsil və iş planlarında irəliləyiş əldə edə bilərlər. Buğalar isə maliyyə məsələlərində gözlənilməz gəlir və ya yeni qazanc mənbəyi ilə qarşılaşa bilərlər. Uğurlu nəticələr əldə etmək üçün yaranan fürsətləri düzgün dəyərləndirmək vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/301\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #bürclər #astrologiya #horoskop #yenihəftə",
   "tg_caption": "🔮 Yeni həftənin astroloji proqnozuna görə, bəzi bürclər üçün iş, maliyyə və şəxsi münasibətlər sahəsində uğurlu dəyişikliklər dövrü başlayır.\n\nAstrologiya sahəsində edilən şərhlərə əsasən, həftə ərzində xüsusi şans əldə edə biləcək bürclər və gözlənilən yeniliklər:\n\n• Qoç: İş həyatında yeni qərarlar, gözlənilən xəbərlər və təxirə salınmış planların həyata keçməsi.\n• Şir: Karyera irəliləyişi, yeni əməkdaşlıqlar və maddi baxımdan sevindirici fürsətlər.\n• Tərəzi: Şəxsi münasibətlərdə müsbət dəyişikliklər, subaylar üçün yeni tanışlıqlar, ailəlilər üçün isə harmoniya.\n• Oxatan: Səyahət, təhsil və iş planlarında irəliləyiş, yeni imkanlar.\n• Buğa: Maliyyə məsələlərində əlverişli dövr, gözlənilməz gəlir və ya iş təklifləri.\n\nMütəxəssislər qeyd edirlər ki, qarşıya çıxan fürsətləri düzgün qiymətləndirmək və dəqiq qərarlar vermək bu dövrdə uğurun əsas şərtidir.",
   "custom_source": "",
   "id": "20261206-173904-03-r",
@@ -19647,11 +19661,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261206-173904-03-r.jpg"
+  "cover": "20261206-173904-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/301",
+  "published_at": "2026-12-06T14:17:36.322884+00:00",
+  "instagram_id": "18138427774673447",
+  "permalink": "https://www.instagram.com/reel/DgnDIngh-wK/"
  },
  {
   "created": "2026-12-06T14:13:26.339053+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yeni həftənin ən şanslı bürcləri bəlli oldu",
   "summary": "Astroloji proqnozlara görə, yeni həftə bir neçə bürc üçün iş, maliyyə və şəxsi münasibətlərdə əlverişli dəyişikliklərlə yadda qala bilər. Xüsusilə Qoç, Şir, Tərəzi, Oxatan və Buğa bürcləri üçün yeni imkanlar və uğurlu fürsətlər gözlənilir.",
@@ -19663,6 +19681,9 @@
   "custom_source": "",
   "id": "20261206-173904-03-s",
   "kind": "story",
-  "image": "posts/20261206-173904-03-s.jpg"
+  "image": "posts/20261206-173904-03-s.jpg",
+  "published_at": "2026-12-06T14:17:51.754781+00:00",
+  "instagram_id": "17920961517494192",
+  "permalink": ""
  }
 ]
