@@ -19859,7 +19859,12 @@
   "created": "2026-12-06T15:17:51.466685+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIP9msVfW9xsfqYz1uV7T_l9I5rjU2HAAJfJ2sblDawSE6YdZgAAQWxaQEAAwIAA3cAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "\"Fənərbağça\" Romelu Lukaku ilə yollarını ayırmağı planlaşdırır",
   "summary": "\"Fənərbağça\" gözlənilən performansı göstərməyən Romelu Lukaku ilə yollarını ayırmaq niyyətindədir. İstanbul təmsilçisi 33 yaşlı belçikalı hücumçunun komandada qalmasını artıq xərc hesab edir.",
@@ -19882,7 +19887,8 @@
   "source_title": "\"Fənərbağça\" hücumçusu ilə yollarını ayırmaq istəyir",
   "link": "https://az.trend.az/azerbaijan/sports/4254540.html",
   "sensitive": false,
-  "card_id": 4084
+  "card_id": 4084,
+  "card_sent": true
  },
  {
   "id": "20261206-191751-03",
@@ -19890,7 +19896,12 @@
   "created": "2026-12-06T15:17:51.466685+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIP92sVfYMacQsXVppCuAuBq7c4dzjIAAJgJ2sblDawSEF922p1mJ43AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Astarada avtomobil piyadanı vuraraq öldürüb",
   "summary": "Astara rayonunun Maşxan kəndi ərazisində ağır yol nəqliyyat hadisəsi qeydə alınıb. Minik avtomobilinin vurduğu piyada xəstəxanada həkimlərin müdaxiləsinə baxmayaraq dünyasını dəyişib.",
@@ -19913,6 +19924,7 @@
   "source_title": "Astarada ağır yol qəzası baş verib",
   "link": "https://xezerxeber.az/az/region/astarada-agir-yol-qezasi-bas-verib",
   "sensitive": true,
-  "card_id": 4085
+  "card_id": 4085,
+  "card_sent": true
  }
 ]
