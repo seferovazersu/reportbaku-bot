@@ -2150,7 +2150,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 152,
+  "count": 153,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20985,14 +20985,14 @@
  },
  {
   "created": "2026-12-06T20:29:53.631332+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Adanada itkin düşən dağçılar tapıldı",
   "summary": "Adanada itkin düşən 36 nəfər xilasetmə qruplarının əməliyyatı nəticəsində sağ-salamat tapılıb. İlkin qiymətləndirmələrə görə, həmin şəxslərin sağlamlıq vəziyyəti yaxşıdır.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Adanada itkin düşən dağçılar tapıldı\n\nAdanada dağda itkin düşən şəxslərin axtarışları uğurla yekunlaşıb. Aparılan tədbirlər nəticəsində təhlükəsiz əraziyə köçürülən vətəndaşların vəziyyətinin normal olduğu bildirilib.\n\nİçişleri Naziri Mustafa Çiftçi açıqlamasında bildirib:\n\n\"36 vatandaşımız, ekiplerimiz tarafından yürütülen titiz çalışmalar neticesinde sağ salim bulundu ve güvenli bir bölgeye alındı.\"\n\n\"Çok şükür, ilk tespitlere göre vatandaşlarımızın sağlık durumları iyi.\"\n\nƏməliyyat zamanı qruplar koordinasiyalı şəkildə fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Adana #dağçılar",
+  "caption": "Adanada itkin düşən dağçılar tapıldı\n\nAdanada dağda itkin düşən şəxslərin axtarışları uğurla yekunlaşıb. Aparılan tədbirlər nəticəsində təhlükəsiz əraziyə köçürülən vətəndaşların vəziyyətinin normal olduğu bildirilib.\n\nİçişleri Naziri Mustafa Çiftçi açıqlamasında bildirib:\n\n\"36 vatandaşımız, ekiplerimiz tarafından yürütülen titiz çalışmalar neticesinde sağ salim bulundu ve güvenli bir bölgeye alındı.\"\n\n\"Çok şükür, ilk tespitlere göre vatandaşlarımızın sağlık durumları iyi.\"\n\nƏməliyyat zamanı qruplar koordinasiyalı şəkildə fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/314\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Adana #dağçılar",
   "tg_caption": "🚨 Adanada dağlıq ərazidə itkin düşən dağçılar axtarış-xilasetmə tədbirləri nəticəsində tapılıb. Xilasedicilərin həyata keçirdiyi intensiv əməliyyat sayəsində 36 vətəndaş sağ-salamat şəkildə təhlükəsiz zonaya köçürülüb.\n\nİçişleri Naziri Mustafa Çiftçi məsələ ilə bağlı açıqlamasında qeyd edib:\n\n\"36 vatandaşımız, ekiplerimiz tarafından yürütülen titiz çalışmalar neticesinde sağ salim bulundu ve güvenli bir bölgeye alındı.\"\n\n\"Çok şükür, ilk tespitlere göre vatandaşlarımızın sağlık durumları iyi.\"\n\nİlkin tibbi vəziyyət qiymətləndirmələrinə əsasən xilas edilənlərin səhhətində hər hansı problem aşkar olunmayıb.",
   "custom_source": "",
   "id": "20261207-002900-u-r",
@@ -21006,11 +21006,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-002900-u-r.jpg"
+  "cover": "20261207-002900-u-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/314",
+  "published_at": "2026-12-06T20:33:47.672969+00:00",
+  "instagram_id": "18085718417414913",
+  "permalink": "https://www.instagram.com/reel/DgnuLqcyqWD/"
  },
  {
   "created": "2026-12-06T20:29:53.631332+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Adanada itkin düşən dağçılar tapıldı",
   "summary": "Adanada itkin düşən 36 nəfər xilasetmə qruplarının əməliyyatı nəticəsində sağ-salamat tapılıb. İlkin qiymətləndirmələrə görə, həmin şəxslərin sağlamlıq vəziyyəti yaxşıdır.",
@@ -21022,6 +21026,9 @@
   "custom_source": "",
   "id": "20261207-002900-u-s",
   "kind": "story",
-  "image": "posts/20261207-002900-u-s.jpg"
+  "image": "posts/20261207-002900-u-s.jpg",
+  "published_at": "2026-12-06T20:34:06.447633+00:00",
+  "instagram_id": "18123076253053196",
+  "permalink": ""
  }
 ]
