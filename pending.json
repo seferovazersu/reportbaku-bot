@@ -2150,7 +2150,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 151,
+  "count": 152,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20875,19 +20875,23 @@
  },
  {
   "created": "2026-12-06T20:26:24.573183+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanın dövlət kanalı AzTV adını və formatını dəyişib",
   "summary": "Azərbaycanın dövlət kanalı AzTV adını dəyişərək AzTV1 edir. Kanal dekabrın 8-dən etibarən 24 saatlıq xəbər formatında fəaliyyət göstərəcək.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanın dövlət kanalı adını və formatını dəyişib\n\nAzərbaycanın dövlət televiziya kanalı adını və yayım formatını yeniləyir. 8 dekabrdan etibarən kanalın adı AzTV1 olaraq dəyişdiriləcək.\n\nEyni zamanda, yayım quruluşunda da dəyişiklik edilərək 24 saatlıq fasiləsiz xəbər formatına keçid ediləcək. Bu yeniliklərlə əlaqədar digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AzTV #AzTV1 #Televiziya",
+  "caption": "Azərbaycanın dövlət kanalı adını və formatını dəyişib\n\nAzərbaycanın dövlət televiziya kanalı adını və yayım formatını yeniləyir. 8 dekabrdan etibarən kanalın adı AzTV1 olaraq dəyişdiriləcək.\n\nEyni zamanda, yayım quruluşunda da dəyişiklik edilərək 24 saatlıq fasiləsiz xəbər formatına keçid ediləcək. Bu yeniliklərlə əlaqədar digər təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/313\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AzTV #AzTV1 #Televiziya",
   "tg_caption": "🏛 Azərbaycanın dövlət televiziya kanalı adını və yayım formatını dəyişdirmək qərarına gəlib. Əldə olunan məlumata əsasən, dekabrın 8-dən etibarən kanalın adı AzTV1 olaraq fəaliyyət göstərəcək.\n\nYeniliklər çərçivəsində telekanal tamamilə yeni yayım modelinə keçid edir. Belə ki, kanal 24 saatlıq fasiləsiz xəbər formatında yayımlanacaq. Qarşıdakı dövrdə bu istiqamətdə görüləcək digər işlər barədə əlavə məlumatların verilməsi gözlənilir.",
   "custom_source": "",
   "id": "20261207-002550-u-p",
   "kind": "post",
-  "image": "posts/20261207-002550-u-p.jpg"
+  "image": "posts/20261207-002550-u-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/313",
+  "published_at": "2026-12-06T20:27:57.334979+00:00",
+  "instagram_id": "18114001885901020",
+  "permalink": "https://www.instagram.com/p/DgntjHBE20f/"
  },
  {
   "created": "2026-12-06T20:26:24.573183+00:00",
@@ -20916,7 +20920,7 @@
  },
  {
   "created": "2026-12-06T20:26:24.573183+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanın dövlət kanalı AzTV adını və formatını dəyişib",
   "summary": "Azərbaycanın dövlət kanalı AzTV adını dəyişərək AzTV1 edir. Kanal dekabrın 8-dən etibarən 24 saatlıq xəbər formatında fəaliyyət göstərəcək.",
@@ -20928,6 +20932,9 @@
   "custom_source": "",
   "id": "20261207-002550-u-s",
   "kind": "story",
-  "image": "posts/20261207-002550-u-s.jpg"
+  "image": "posts/20261207-002550-u-s.jpg",
+  "published_at": "2026-12-06T20:28:11.644457+00:00",
+  "instagram_id": "18111822161258114",
+  "permalink": ""
  }
 ]
