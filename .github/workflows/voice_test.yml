@@ -1,0 +1,35 @@
+name: Ses yoxlanisi
+
+# Bütün Gemini səslərini yoxlayır, işləyənləri saxlayır. Əl ilə işə salınır.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Səsləri yoxla
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install requests
+          python voice_test.py
+      - name: Nəticəni saxla
+        if: always()
+        run: |
+          git config user.name "reportbaku-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if [ -e voices_ok.json ]; then git add voices_ok.json; fi
+          git diff --staged --quiet || git commit -m "ses yoxlanisi"
+          git pull --rebase --autostash
+          git push
