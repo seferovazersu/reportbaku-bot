@@ -21030,5 +21030,31 @@
   "published_at": "2026-12-06T20:34:06.447633+00:00",
   "instagram_id": "18123076253053196",
   "permalink": ""
+ },
+ {
+  "id": "20261207-004948-u",
+  "kind": "news",
+  "created": "2026-12-06T20:49:48.921354+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIQT2sVykd8fCqB03r6EkkJ7YEAAQczfQAC_a0AAsneqUgsVCVkoJMWnT0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️❗️Türkiyədə avtobus avtomobillərə çırpıldı: Yaralananlar var.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
