@@ -131,6 +131,9 @@ MOOD_STYLE = {
 
 
 # ---------------- Səs ----------------
+TTS_LAST_ERROR = ""
+
+
 def tts_pcm(text, voice=None, mood=None):
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
@@ -162,15 +165,20 @@ def tts_pcm(text, voice=None, mood=None):
                     time.sleep(20)
                     continue
                 if not r.ok:
-                    print("  %s: HTTP %s %s" % (model, r.status_code, r.text[:120].replace("\n", " ")))
+                    global TTS_LAST_ERROR
+                    TTS_LAST_ERROR = "%s HTTP %s: %s" % (model, r.status_code, r.text[:160].replace("\n", " "))
+                    print("  " + TTS_LAST_ERROR)
                     break
                 part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
                 pcm = base64.b64decode(part["data"])
                 m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
                 return pcm, int(m.group(1)) if m else 24000, model
             except Exception as e:
+                global TTS_LAST_ERROR2
                 print("  %s: xəta %s" % (model, type(e).__name__))
                 break
+    if voice and voice != TTS_VOICE:          # seçilən səs işləmədi: defolt səslə təkrar
+        return tts_pcm(text, TTS_VOICE, mood)
     return None
 
 

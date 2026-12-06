@@ -32,6 +32,17 @@ TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 VARIANTS = ["overlay", "panel"]
 
 
+def _load_voices():
+    """Yoxlanılmış işləyən səslər (voices_ok.json); fayl yoxdursa defolt siyahı."""
+    try:
+        v = json.load(open("voices_ok.json", encoding="utf-8"))
+        if v:
+            return v
+    except Exception:
+        pass
+    return ["Kore", "Charon"]
+
+
 # ---------------- Telegram ----------------
 def tg_post(method, data, files=None):
     if not (TG_TOKEN and TG_CHAT):
@@ -340,7 +351,7 @@ def rebuild_original(r, pending):
                               "reply_markup": buttons("🎬 Reels paylaş", "reel", r["id"])}, files={"video": f})
 
 
-VOICES = ["Kore", "Charon", "Puck", "Leda"]
+VOICES = _load_voices()
 
 
 def rebuild_voice(r, pending):
@@ -371,7 +382,8 @@ def rebuild_voice(r, pending):
     res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
     if not res:
-        raise RuntimeError("Başqa səslə video hazırlanmadı")
+        import build_video as BV
+        raise RuntimeError("Başqa səslə video hazırlanmadı. Səbəb: " + (BV.TTS_LAST_ERROR or "məlum deyil")[:300])
     r["status"] = "pending"
     with open(out, "rb") as f:
         tg_post("sendVideo", {"caption": ("🔁 REELS (SƏS: %s, %d san.)\n\n%s" % (voice, round(res["duration"]), r["headline"]))[:900],
