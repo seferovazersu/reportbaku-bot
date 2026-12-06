@@ -135,6 +135,7 @@ TTS_LAST_ERROR = ""
 
 
 def tts_pcm(text, voice=None, mood=None):
+    global TTS_LAST_ERROR
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
         print("  GEMINI_API_KEY yoxdur.")
@@ -160,12 +161,15 @@ def tts_pcm(text, voice=None, mood=None):
                     r = requests.post(
                         "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model,
                         json=body, headers={"x-goog-api-key": API_KEY}, timeout=150)
-                if r.status_code in (429, 500, 503) and attempt == 0:
+                if r.status_code == 429:
+                    TTS_LAST_ERROR = "%s HTTP 429: səs limiti bitib" % model
+                    print("  " + TTS_LAST_ERROR)
+                    return None                       # limit: heç bir cəhd və ya başqa model yoxdur
+                if r.status_code in (500, 503) and attempt == 0:
                     print("  %s məşğuldur (HTTP %s), gözləyirəm..." % (model, r.status_code))
                     time.sleep(20)
                     continue
                 if not r.ok:
-                    global TTS_LAST_ERROR
                     TTS_LAST_ERROR = "%s HTTP %s: %s" % (model, r.status_code, r.text[:160].replace("\n", " "))
                     print("  " + TTS_LAST_ERROR)
                     break
@@ -174,10 +178,9 @@ def tts_pcm(text, voice=None, mood=None):
                 m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
                 return pcm, int(m.group(1)) if m else 24000, model
             except Exception as e:
-                global TTS_LAST_ERROR2
                 print("  %s: xəta %s" % (model, type(e).__name__))
                 break
-    if voice and voice != TTS_VOICE:          # seçilən səs işləmədi: defolt səslə təkrar
+    if voice and voice != TTS_VOICE and "429" not in TTS_LAST_ERROR:   # seçilən səs işləmədi: defolt səslə təkrar
         return tts_pcm(text, TTS_VOICE, mood)
     return None
 
@@ -449,6 +452,10 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             print("  Videoda səs yoxdur, diktor səsi işlədilir.")
     if not got:
         got = tts_pcm(script, voice, mood)
+    if not got and "429" in TTS_LAST_ERROR:
+        # Səs limiti bitib: səssiz (yalnız mətn və şəkil) Reels hazırlanır
+        est = max(6.0, len(script.split()) / 2.3)
+        got = (b"\x00\x00" * int(24000 * est), 24000, "səs limiti bitib (səssiz)")
     if not got:
         return None
     pcm, rate, model = got
