@@ -181,6 +181,13 @@ def download_media(e):
         m["file"] = str(path)
 
 
+def _pick_voice(seed):
+    """Hər Reels üçün işləyən səslərdən biri (ID-yə görə sabit, müxtəlif səslər)."""
+    import hashlib
+    voices = _load_voices()
+    return voices[int(hashlib.md5(seed.encode("utf-8")).hexdigest(), 16) % len(voices)]
+
+
 def build_for(e, pending):
     download_media(e)
     if e.get("custom") and not e.get("summary"):
@@ -280,7 +287,7 @@ def build_for(e, pending):
                 vo_use = " ".join(sents[:2])
         import build_video as _BV
         _BV.TTS_PURPOSE = "reel"
-        res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"),
+        res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                          highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                          audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
         if not res:
@@ -443,7 +450,7 @@ def sync_tts(pending):
         meta.update({"date": BV.TTS_STATS["date"], "warn80": False, "warn100": False})
     meta["count"] = BV.TTS_STATS.get("count", 0)
     meta["by"] = dict(BV.TTS_STATS.get("by", {}))
-    meta["limit"] = BV.TTS_DAILY_LIMIT
+    meta["limit"] = BV.TTS_DAILY_LIMIT * len(BV.TTS_MODELS)
     pct = meta["count"] / max(1, BV.TTS_DAILY_LIMIT)
     by_txt = ", ".join("%s %d" % (k, v) for k, v in meta["by"].items()) or "yoxdur"
     if pct >= 0.8 and not meta.get("warn80") and pct < 1:

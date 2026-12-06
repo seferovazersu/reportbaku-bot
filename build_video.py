@@ -132,34 +132,36 @@ MOOD_STYLE = {
 
 # ---------------- Səs ----------------
 TTS_LAST_ERROR = ""
-TTS_DAILY_LIMIT = int(os.getenv("TTS_DAILY_LIMIT", "80"))   # gündə ən çox səs sorğusu (sayğac)
+TTS_DAILY_LIMIT = int(os.getenv("TTS_DAILY_LIMIT", "10"))   # HƏR model üçün gündə limit (Google: 10/gün)
 TTS_STATS = {"date": "", "count": 0, "by": {}}              # gündəlik sayğac (pending.json-a yazılır)
 TTS_PURPOSE = "digər"                                       # hansı işə aid sorğu (finalize təyin edir)
 
 
-def _tts_count():
-    """Bu gün üçün sayğacı yoxlayır/sıfırlayır, sorğu sayını 1 artırır. Limit dolubsa False."""
+def _tts_count(model="default"):
+    """Model üzrə gündəlik sayğac. Limit dolubsa False, deyilsə sorğunu sayır."""
     from datetime import datetime, timedelta, timezone
     today = (datetime.now(timezone.utc) + timedelta(hours=4)).date().isoformat()
     if TTS_STATS.get("date") != today:
-        TTS_STATS.update({"date": today, "count": 0, "by": {}})
-    if TTS_STATS["count"] >= TTS_DAILY_LIMIT:
+        TTS_STATS.update({"date": today, "count": 0, "by": {}, "models": {}})
+    used = TTS_STATS.setdefault("models", {}).get(model, 0)
+    if used >= TTS_DAILY_LIMIT:
         return False
-    TTS_STATS["count"] += 1
+    TTS_STATS["models"][model] = used + 1
+    TTS_STATS["count"] = TTS_STATS.get("count", 0) + 1
     TTS_STATS["by"][TTS_PURPOSE] = TTS_STATS["by"].get(TTS_PURPOSE, 0) + 1
     return True
 
 
 def tts_pcm(text, voice=None, mood=None):
     global TTS_LAST_ERROR
-    if not _tts_count():
-        TTS_LAST_ERROR = "429 gündəlik sayğac limiti dolub"
-        return None
     """Mətni səsləndirir. (pcm_bayt, nümunə_tezliyi, model) qaytarır, alınmasa None."""
     if not API_KEY:
         print("  GEMINI_API_KEY yoxdur.")
         return None
     for model in TTS_MODELS:
+        if not _tts_count(model):
+            TTS_LAST_ERROR = "429 %s gündəlik limit dolub" % model
+            continue
         for attempt in range(2):
             try:
                 body = {
@@ -183,7 +185,7 @@ def tts_pcm(text, voice=None, mood=None):
                 if r.status_code == 429:
                     TTS_LAST_ERROR = "%s HTTP 429: səs limiti bitib" % model
                     print("  " + TTS_LAST_ERROR)
-                    return None                       # limit: heç bir cəhd və ya başqa model yoxdur
+                    break                             # bu model limitdədir: növbəti modelə keçir
                 if r.status_code in (500, 503) and attempt == 0:
                     print("  %s məşğuldur (HTTP %s), gözləyirəm..." % (model, r.status_code))
                     time.sleep(20)
@@ -199,6 +201,8 @@ def tts_pcm(text, voice=None, mood=None):
             except Exception as e:
                 print("  %s: xəta %s" % (model, type(e).__name__))
                 break
+    if "429" not in TTS_LAST_ERROR and not voice:
+        pass
     if voice and voice != TTS_VOICE and "429" not in TTS_LAST_ERROR:   # seçilən səs işləmədi: defolt səslə təkrar
         return tts_pcm(text, TTS_VOICE, mood)
     return None
