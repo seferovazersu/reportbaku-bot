@@ -19978,5 +19978,31 @@
   "published_at": "2026-12-07T18:29:05.943869+00:00",
   "instagram_id": "18144170014626731",
   "permalink": ""
+ },
+ {
+  "id": "20261207-223323-u",
+  "kind": "news",
+  "created": "2026-12-07T18:33:23.267253+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işlərinin 70 %-i tamamlanıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIRKWsW-8xXeBKlQOlv6-revC7aPtY5AAKgswACyd65SGh7CqKvauHFPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işləri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işlərinin 70 %-i tamamlanıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
