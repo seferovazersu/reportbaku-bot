@@ -59,11 +59,24 @@ def tg_post(method, data, files=None):
         return False
 
 
+def share_src_rows(id_):
+    """Paylaşım: hər ikisində / Instagram / Telegram, hər biri mənbəli və mənbəsiz."""
+    return [[{"text": "✅ Hər ikisində", "callback_data": "both:" + id_},
+             {"text": "📎 Mənbə ilə hər ikisində", "callback_data": "bothsrc:" + id_}],
+            [{"text": "📷 Yalnız Instagram", "callback_data": "ig:" + id_},
+             {"text": "📷📎 Instagram mənbə ilə", "callback_data": "igsrc:" + id_}],
+            [{"text": "📣 Yalnız Telegram", "callback_data": "tg:" + id_},
+             {"text": "📣📎 Telegram mənbə ilə", "callback_data": "tgsrc:" + id_}],
+            [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+
+
 def share_rows(id_, kind="post"):
     """Paylaşım düymələri: hər ikisində / yalnız Instagram / yalnız Telegram / ləğv et."""
     if kind == "story":
         return [[{"text": "📷 Instagram-da paylaş", "callback_data": "ig:" + id_}],
                 [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+    if kind == "post":
+        return share_src_rows(id_)
     return [[{"text": "✅ Hər ikisində", "callback_data": "both:" + id_}],
             [{"text": "📷 Yalnız Instagram", "callback_data": "ig:" + id_},
              {"text": "📣 Yalnız Telegram", "callback_data": "tg:" + id_}],
@@ -224,7 +237,7 @@ def build_for(e, pending):
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", "")}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
@@ -234,7 +247,7 @@ def build_for(e, pending):
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", "")}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
         extra_photos = photos[1:] if photos else []
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
@@ -320,7 +333,7 @@ def build_for(e, pending):
                 with open(out, "rb") as f:
                     tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
                                           "supports_streaming": "true", "width": VW, "height": VH,
-                                          "reply_markup": json.dumps({"inline_keyboard": rows})}, files={"video": f})
+                                          "reply_markup": json.dumps({"inline_keyboard": share_src_rows(rid)})}, files={"video": f})
     if e.get("want_post", True):
         # --- 3) Story (9:16 şəkil: media tam ekran + başlıq) ---
         sid = base + "-s"

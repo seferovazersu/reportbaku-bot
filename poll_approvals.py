@@ -471,6 +471,8 @@ def publish_telegram_channel(post):
     if post.get("custom_source"):
         src_name = post["custom_source"].replace("Mənbə:", "").strip()
         cap = cap + "\n\nReportBaku, %s xəbərinə istinadən." % src_name
+    elif post.get("with_source") and post.get("src_name"):
+        cap = cap + "\n\nMənbə: " + post["src_name"]
     cap = cap[:1000]
     msg_id = None
     try:
@@ -616,6 +618,10 @@ def run_publish(post, kind, pending, msg, channel=True):
                                      "📲 Ətraflı və tam xəbər: " + post["tg_link"], post["caption"], count=1)
         else:
             post["caption"] += "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"]
+    if post.get("with_source") and post.get("src_name") and post.get("caption"):
+        ln = "Mənbə: " + post["src_name"]
+        if ln not in post["caption"]:
+            post["caption"] += "\n\n" + ln
     result = publish(post)
     err_text = str(result.get("error", ""))
     if not result["ok"] and ("2207042" in err_text or "too many actions" in err_text):
@@ -830,6 +836,10 @@ def main():
 
         action, _, post_id = (cq.get("data") or "").partition(":")
         post_id, _, extra = post_id.partition(":")
+        with_src = False
+        if action in ("bothsrc", "igsrc", "tgsrc"):
+            with_src = True
+            action = action[:-3]
         post = by_id.get(post_id)
         print("Düymə: %s %s" % (action, post_id))
         if not post:
@@ -916,6 +926,8 @@ def main():
             finish_message(cq, "⏱ VAXTI KEÇİB (%d saatdan çox)" % MAX_AGE_HOURS)
             continue
         answer(cq, "Paylaşılır...")
+        post["with_source"] = with_src
+        save(pending)
         run_share(post, kind, target, pending, slim_msg(cq))
 
     # emal olunmuş düymələri Telegram-dan silmək üçün təsdiqləyirik
