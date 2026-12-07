@@ -5,7 +5,7 @@
   },
   "Oxu.az": {
     "url": "https://oxu.az/feed",
-    "state": "OK (154 təzə xəbər, HTTP 200)"
+    "state": "OK (157 təzə xəbər, HTTP 200)"
   },
   "Publika": {
     "url": "https://publika.az/rss/",
@@ -29,7 +29,7 @@
   },
   "Qafqazinfo": {
     "url": "https://qafqazinfo.az/rss",
-    "state": "OK (94 təzə xəbər, HTTP 200)"
+    "state": "OK (100 təzə xəbər, HTTP 200)"
   },
   "Xəzər Xəbər": {
     "url": "https://xezerxeber.az/rss",
@@ -49,10 +49,10 @@
   },
   "Baku TV": {
     "url": "https://baku.tv/rss",
-    "state": "OK (68 təzə xəbər, HTTP 200)"
+    "state": "OK (69 təzə xəbər, HTTP 200)"
   },
   "Daxili İşlər Nazirliyi": {
     "url": "https://t.me/s/polisazerbaycan",
-    "state": "OK (3 təzə xəbər, Telegram kanalı)"
+    "state": "OK (4 təzə xəbər, Telegram kanalı)"
   }
 }
