@@ -17783,9 +17783,9 @@
   "date": "2026-12-07",
   "warn80": true,
   "warn100": false,
-  "count": 3,
+  "count": 1,
   "by": {
-   "reel": 3
+   "reel": 1
   },
   "limit": 30
  },
@@ -20100,26 +20100,61 @@
   "id": "20261207-121953-u",
   "kind": "news",
   "created": "2026-12-07T08:19:53.670933+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "194 nömrəli marşrutun avtobusları yenilənir\n\n▪️\"Qobu Park\" yaşayış kompleksini metronun \"20 Yanvar\" stansiyası (Müzəffər Həsənov küçəsi) ilə əlaqələndirən avtobusları yenilənir.\n\n▪️Avtobuslarda ödəniş nağdsız qaydadadır. Gedişhaqqı 0,7 AZN müəyyən edilib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "194 nömrəli marşrut xətti üzrə avtobuslar yenilənir",
+  "summary": "Qobu Park yaşayış kompleksini 20 Yanvar metro stansiyası ilə birləşdirən marşrut xəttində avtobuslar dəyişdirilir. Ödənişlər nağdsız həyata keçirilir və gediş haqqı 0,7 manat təşkil edir.",
+  "caption_text": "Qobu Park yaşayış kompleksini metronun 20 Yanvar stansiyası ilə əlaqələndirən 194 nömrəli marşrut xəttində avtobuslar yenilənir.\n\nYenilənən avtobuslarda ödənişlər nağdsız qaydada aparılır. Xətt üzrə gediş haqqı 0,7 AZN müəyyən edilib.\n\nSərnişinlərin rahatlığının təmin edilməsi istiqamətində zəruri addımlar atılır.",
+  "voiceover": "194 nömrəli marşrut xətti üzrə avtobuslar yenilənir. Qobu Park yaşayış kompleksini 20 Yanvar metro stansiyası ilə əlaqələndirən marşrutda ödənişlər nağdsız həyata keçirilir. Gediş haqqı 0,7 AZN müəyyən edilib.",
+  "hashtags": [
+   "#avtobus",
+   "#194marşrut",
+   "#ictimainəqliyyat",
+   "#Bakı"
+  ],
+  "highlight": [
+   "194 nömrəli marşrut",
+   "avtobuslar",
+   "yenilənir"
+  ],
+  "source_note": "",
+  "source_title": "194 nömrəli marşrutun avtobusları yenilənir\n\n▪️\"Qobu Park\" yaşayış kompleksini metronun \"20 Yanvar\" stansiyası (Müzəffər",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚌 Qobu Park yaşayış kompleksini metronun \"20 Yanvar\" stansiyası ilə əlaqələndirən 194 nömrəli marşrut xəttində avtobuslar yenilənir.\n\nSərnişinlərin daşınmasını həyata keçirən nəqliyyat vasitələri müasir tələblərə uyğun olaraq dəyişdirilir. Yeni avtobuslarda ödənişlər tam şəkildə nağdsız qaydada həyata keçirilir. Xətt üzrə gedişhaqqı 0,7 AZN müəyyən edilib.\n\nGörülən tədbirlər sakinlərin paytaxt mərkəzi ilə nəqliyyat əlaqəsini daha rahat və təhlükəsiz şəkildə təmin etməyə xidmət edir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T08:20:40.464396+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "194 nömrəli marşrut xətti üzrə avtobuslar yenilənir",
+  "summary": "Qobu Park yaşayış kompleksini 20 Yanvar metro stansiyası ilə birləşdirən marşrut xəttində avtobuslar dəyişdirilir. Ödənişlər nağdsız həyata keçirilir və gediş haqqı 0,7 manat təşkil edir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "194 nömrəli marşrut xətti üzrə avtobuslar yenilənir\n\nQobu Park yaşayış kompleksini metronun 20 Yanvar stansiyası ilə əlaqələndirən 194 nömrəli marşrut xəttində avtobuslar yenilənir.\n\nYenilənən avtobuslarda ödənişlər nağdsız qaydada aparılır. Xətt üzrə gediş haqqı 0,7 AZN müəyyən edilib.\n\nSərnişinlərin rahatlığının təmin edilməsi istiqamətində zəruri addımlar atılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #avtobus #194marşrut #ictimainəqliyyat",
+  "tg_caption": "🚌 Qobu Park yaşayış kompleksini metronun \"20 Yanvar\" stansiyası ilə əlaqələndirən 194 nömrəli marşrut xəttində avtobuslar yenilənir.\n\nSərnişinlərin daşınmasını həyata keçirən nəqliyyat vasitələri müasir tələblərə uyğun olaraq dəyişdirilir. Yeni avtobuslarda ödənişlər tam şəkildə nağdsız qaydada həyata keçirilir. Xətt üzrə gedişhaqqı 0,7 AZN müəyyən edilib.\n\nGörülən tədbirlər sakinlərin paytaxt mərkəzi ilə nəqliyyat əlaqəsini daha rahat və təhlükəsiz şəkildə təmin etməyə xidmət edir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261207-121953-u-r",
+  "kind": "reel",
+  "video": "20261207-121953-u-r.mp4",
+  "voiceover": "194 nömrəli marşrut xətti üzrə avtobuslar yenilənir. Qobu Park yaşayış kompleksini 20 Yanvar metro stansiyası ilə əlaqələndirən marşrutda ödənişlər nağdsız həyata keçirilir. Gediş haqqı 0,7 AZN müəyyən edilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIQy2sWa-5qn0LUEogBwlP-kq80ew1dAAKRIGsbyd6xSBYvyHWppZ69AQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "194 nömrəli marşrutun avtobusları yenilənir\n\n▪️\"Qobu Park\" yaşayış kompleksini metronun \"2",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "194 nömrəli marşrutun avtobusları yenilənir\n\n▪️\"Qobu Park\" yaşayış kompleksini metronun \"20 Yanvar\" stansiyası (Müzəffər",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261207-121953-u-r.jpg"
  }
 ]
