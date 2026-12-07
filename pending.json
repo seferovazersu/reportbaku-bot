@@ -19960,7 +19960,7 @@
  },
  {
   "created": "2026-12-07T18:27:42.160477+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda şirkət direktoru xəstəlikdən vəfat edib",
   "summary": "\"Status Group\" memarlıq və dizayn şirkətinin direktoru Günel Həsənzadə 41 yaşında dünyasını dəyişib. Onun uzun müddətdir xərçəng xəstəliyindən əziyyət çəkdiyi bildirilib.",
@@ -19973,6 +19973,10 @@
   "src_name": "",
   "id": "20261207-220409-u-s",
   "kind": "story",
-  "image": "posts/20261207-220409-u-s.jpg"
+  "image": "posts/20261207-220409-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T18:29:05.943869+00:00",
+  "instagram_id": "18144170014626731",
+  "permalink": ""
  }
 ]
