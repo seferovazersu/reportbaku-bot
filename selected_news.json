@@ -1,42 +1,42 @@
 [
   {
-    "source": "Publika",
-    "title": "Bakıda 18 yolda tıxac yarandı",
+    "source": "Day.az",
+    "title": "В Азербайджане за неделю произошло свыше 130 пожаров",
+    "snippet": "Министерство по чрезвычайным ситуациям Азербайджана продолжает работу по обеспечению безопасности населения и защите территорий от чрезвычайных ситуаций природного и техногенного характера.",
+    "needs_fulltext": false,
+    "link": "https://news.day.az/society/1879712.html",
+    "published": "2026-12-07T05:46:00+00:00"
+  },
+  {
+    "source": "Sia.az",
+    "title": "FHN: Ötən həftə 130 yanğın baş verib",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://publika.az/news/neqliyyat/651875.html",
-    "published": "2026-12-07T04:37:00+00:00"
+    "link": "https://sia.az/az/news/event/1378933.html",
+    "published": "2026-12-07T05:28:00+00:00"
   },
   {
     "source": "Qafqazinfo",
-    "title": "“Range Rover” dəfələrlə aşdı",
+    "title": "Bakıda həkimin öldüyü dəhşətli qəzanın",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://www.qafqazinfo.az/news/detail/range-rover-defelerle-asdi-video-530994",
-    "published": "2026-12-07T05:21:00+00:00"
+    "link": "https://www.qafqazinfo.az/news/detail/bakida-hekimin-olduyu-dehsetli-qezanin-anbaan-goruntuleri-530995",
+    "published": "2026-12-07T05:36:00+00:00"
   },
   {
-    "source": "Day.az",
-    "title": "Bir neçə dəqiqəyə stressdən qurtulmağın yolları",
-    "snippet": "Gündəlik həyatın gərginliyi, iş yükü və davamlı narahatlıq insan orqanizminə mənfi təsir göstərir. Düzgün nəfəs texnikaları vasitəsilə isə cəmi bir neçə dəqiqə ərzində stressi azaltmaq və bədəni sakitləşdirmək mümkündür.",
+    "source": "Minval.az",
+    "title": "Белый дом направил $300 млн от TikTok на проекты Трампа",
+    "snippet": "Администрация президента США Дональда Трампа использовала более $300 млн, полученных в качестве компенсаций от TikTok и других ответчиков по федеральным искам, для финансирования проектов президента...",
     "needs_fulltext": false,
-    "link": "https://news.day.az/azerinews/1879661.html",
-    "published": "2026-12-07T00:20:00+00:00"
+    "link": "https://minval.az/news/124565950",
+    "published": "2026-12-07T05:39:38+00:00"
   },
   {
-    "source": "Haqqin.az",
-    "title": "«Сильные мира сего» готовятся к апокалипсису",
-    "snippet": "Богатейшие люди мира готовятся к глобальной катастрофе и строят роскошные бункеры, пишет Bild. По данным издания, компании, занимающиеся строительством элитных бункеров, на протяжении нескольких лет о...",
+    "source": "Metbuat.az",
+    "title": "Həftəsonu 4 piyada yol qəzasında ölüb",
+    "snippet": "Həftəsonu baş verən yol-nəqliyyat hadisəsi zamanı 4 piyada həyatını itirib, 2-si xəsarət alıb.Metbuat.az xəbər verir ki, bu barədə Baş Dövlət Yol Polisi İdarəsindən məlumat verilib.Bildirilib ki, dekabrın 7-si saat 02:30 radələrində paytaxtın Nəsimi rayonu ərazisində Seymur Xəlilovun idarə etdiyi \"G...",
     "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/400508",
-    "published": "2026-12-06T22:24:08+00:00"
-  },
-  {
-    "source": "Xəzər Xəbər",
-    "title": "Qar yağır, nəqliyyatın hərəkəti çətinləşir - VİDEO",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/veb-tv/qar-yagir-neqliyyatin-hereketi-cetinlesir-vi-deo",
-    "published": "2026-12-06T16:12:00+00:00"
+    "link": "https://metbuat.az/news/1568195/heftesonu-4-piyada-yol-qezasinda-olub.html",
+    "published": "2026-12-07T05:33:00+00:00"
   }
 ]
