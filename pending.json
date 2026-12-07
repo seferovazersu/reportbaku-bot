@@ -19983,26 +19983,59 @@
   "id": "20261207-223323-u",
   "kind": "news",
   "created": "2026-12-07T18:33:23.267253+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işlərinin 70 %-i tamamlanıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Cəfər Cabbarlı–Nizami mənzilində yeni tunelin qazıntı işlərinin 70 faizi yekunlaşıb",
+  "summary": "Cəfər Cabbarlı–Nizami mənzilində yeni birləşdirici tunelin tikintisi davam edir. Qazıntı işlərinin 70 faizi artıq tamamlanıb.",
+  "caption_text": "Bakı metropolitenində aparılan tikinti işləri çərçivəsində \"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin inşası davam etdirilir. Əldə olunan son məlumata əsasən, bu istiqamətdə həyata keçirilən qazıntı işlərinin 70 faizi yerinə yetirilib. Layihənin icrası qrafikə uyğun şəkildə həyata olunur.",
+  "voiceover": "Cəfər Cabbarlı–Nizami mənzilində yeni birləşdirici tunelin tikintisi davam edir. Qazıntı işlərinin 70 faizi artıq tamamlanıb.",
+  "hashtags": [
+   "#BakıMetropoliteni",
+   "#TunelTikintisi",
+   "#Nəqliyyat"
+  ],
+  "highlight": [
+   "Cəfər Cabbarlı–Nizami"
+  ],
+  "source_note": "",
+  "source_title": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işlərinin 70 %-i tamamlanıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚇 \"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi mərhələli şəkildə davam etdirilir. Aparılan işlər çərçivəsində qazıntı prosesinin 70 faizi tamamilə başa çatdırılıb. Tikinti işləri müəyyən olunmuş plan üzrə irəliləyir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T18:34:24.623448+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Cəfər Cabbarlı–Nizami mənzilində yeni tunelin qazıntı işlərinin 70 faizi yekunlaşıb",
+  "summary": "Cəfər Cabbarlı–Nizami mənzilində yeni birləşdirici tunelin tikintisi davam edir. Qazıntı işlərinin 70 faizi artıq tamamlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cəfər Cabbarlı–Nizami mənzilində yeni tunelin qazıntı işlərinin 70 faizi yekunlaşıb\n\nBakı metropolitenində aparılan tikinti işləri çərçivəsində \"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin inşası davam etdirilir. Əldə olunan son məlumata əsasən, bu istiqamətdə həyata keçirilən qazıntı işlərinin 70 faizi yerinə yetirilib. Layihənin icrası qrafikə uyğun şəkildə həyata olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıMetropoliteni #TunelTikintisi #Nəqliyyat",
+  "tg_caption": "🚇 \"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi mərhələli şəkildə davam etdirilir. Aparılan işlər çərçivəsində qazıntı prosesinin 70 faizi tamamilə başa çatdırılıb. Tikinti işləri müəyyən olunmuş plan üzrə irəliləyir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261207-223323-u-r",
+  "kind": "reel",
+  "video": "20261207-223323-u-r.mp4",
+  "voiceover": "Cəfər Cabbarlı–Nizami mənzilində yeni birləşdirici tunelin tikintisi davam edir. Qazıntı işlərinin 70 faizi artıq tamamlanıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIRKWsW-8xXeBKlQOlv6-revC7aPtY5AAKgswACyd65SGh7CqKvauHFPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işləri",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "\"Cəfər Cabbarlı–Nizami\" mənzilində yeni birləşdirici tunelin tikintisi üzrə qazıntı işlərinin 70 %-i tamamlanıb.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261207-223323-u-r.jpg"
  }
 ]
