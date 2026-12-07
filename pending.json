@@ -18855,7 +18855,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 13,
+  "count": 15,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20022,24 +20022,29 @@
  },
  {
   "created": "2026-12-07T17:15:09.726772+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Məryəm Əlizadə: Teatr layihələri irsimizin gənclərə çatdırılmasına xidmət edir",
   "summary": "Teatrşünas Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin əhəmiyyətindən danışıb. O, layihənin teatr irsinin gənc nəslə ötürülməsində mühüm rol oynadığını bildirib.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/meryem_elizade_bu_cur_layiheler_teatr_irsimizin_genc_nesle_chatdirilmasina_xidmet_edir-4541160",
   "sensitive": false,
-  "caption": "Məryəm Əlizadə: Teatr layihələri irsimizin gənclərə çatdırılmasına xidmət edir\n\nTeatrşünas, Əməkdar incəsənət xadimi Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin teatr irsinin gənc nəslə çatdırılmasındakı rolundan danışıb. O qeyd edib ki, Akademik Milli Dram Teatrının bu cür təşəbbüslərlə çıxış etməsi sevindiricidir və layihə çərçivəsində keçirilən konfranslar mühüm töhfə verir. Məryəm Əlizadənin sözlərinə görə, layihənin əsas məqsədi Azərbaycan aktyor sənətinin genetik kodlarını üzə çıxarmaq və bu irsi gənc aktyorlar ilə rejissorlara ötürməkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MəryəmƏlizadə #TeatrYaddaşımız #AzərbaycanTeatrı",
+  "caption": "Məryəm Əlizadə: Teatr layihələri irsimizin gənclərə çatdırılmasına xidmət edir\n\nTeatrşünas, Əməkdar incəsənət xadimi Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin teatr irsinin gənc nəslə çatdırılmasındakı rolundan danışıb. O qeyd edib ki, Akademik Milli Dram Teatrının bu cür təşəbbüslərlə çıxış etməsi sevindiricidir və layihə çərçivəsində keçirilən konfranslar mühüm töhfə verir. Məryəm Əlizadənin sözlərinə görə, layihənin əsas məqsədi Azərbaycan aktyor sənətinin genetik kodlarını üzə çıxarmaq və bu irsi gənc aktyorlar ilə rejissorlara ötürməkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/345\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MəryəmƏlizadə #TeatrYaddaşımız #AzərbaycanTeatrı",
   "tg_caption": "🎭 Teatrşünas, Əməkdar incəsənət xadimi Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin teatr irsinin gənc nəslə çatdırılmasında mühüm rol oynadığını bildirib.\n\nO qeyd edib ki, Akademik Milli Dram Teatrının belə layihələrlə çıxış etməsi sevindiricidir və böyük sənətkarlar səhnədə yad edilərək yubileyləri qeyd olunur. Görkəmli teatr xadimlərinin həyat və yaradıcılığını gənc nəslə çatdırmağın müxtəlif yolları mövcuddur.\n\n\"Sidqi Ruhulla və Azərbaycan milli teatrı: ənənə və müasirlik\" mövzusunda təşkil olunan elmi-praktik konfrans da bu istiqamətdə atılan addımlardandır. Yubiley tədbirləri, tamaşalar, sərgilər və sənədli filmlər sənətkarları tanıtmağa və onların irsini yaşatmağa xidmət edir. Layihənin əsas məqsədi isə Azərbaycan aktyor sənətinin genetik kodlarını üzə çıxarmaq, bu irsi gənc aktyor və rejissorlara, həmçinin bütövlükdə teatr ictimaiyyətinə ötürməkdir.",
   "custom_source": "",
   "src_name": "AZƏRTAC",
   "id": "20261207-202823-01-p",
   "kind": "post",
-  "image": "posts/20261207-202823-01-p.jpg"
+  "image": "posts/20261207-202823-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/345",
+  "published_at": "2026-12-07T17:17:19.204179+00:00",
+  "instagram_id": "17893702905652935",
+  "permalink": "https://www.instagram.com/p/Dgp8ik-HfiB/"
  },
  {
   "created": "2026-12-07T17:15:09.726772+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Məryəm Əlizadə: Teatr layihələri irsimizin gənclərə çatdırılmasına xidmət edir",
   "summary": "Teatrşünas Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin əhəmiyyətindən danışıb. O, layihənin teatr irsinin gənc nəslə ötürülməsində mühüm rol oynadığını bildirib.",
@@ -20052,18 +20057,22 @@
   "src_name": "AZƏRTAC",
   "id": "20261207-202823-01-s",
   "kind": "story",
-  "image": "posts/20261207-202823-01-s.jpg"
+  "image": "posts/20261207-202823-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T17:17:30.318866+00:00",
+  "instagram_id": "18025754105954744",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T17:15:14.853781+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın bir sıra küçə və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi şəhərin müxtəlif istiqamətlərində yaranan vəziyyətlə bağlı məlumat yayıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/neqliyyat/652000.html",
   "sensitive": false,
-  "caption": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakı şəhərinin bir sıra mərkəzi küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, paytaxtın müxtəlif istiqamətlərində, o cümlədən Tbilisi prospektində, Ziya Bünyadov prospektində və digər əsas yollarda sıxlıq müşahidə olunur. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Nəqliyyat #YolSıxlığı #NİİM",
+  "caption": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakı şəhərinin bir sıra mərkəzi küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata əsasən, paytaxtın müxtəlif istiqamətlərində, o cümlədən Tbilisi prospektində, Ziya Bünyadov prospektində və digər əsas yollarda sıxlıq müşahidə olunur. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/346\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Nəqliyyat #YolSıxlığı #NİİM",
   "tg_caption": "🚗 Paytaxtın bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, Tbilisi prospekti, Ziya Bünyadov prospekti, Atatürk prospekti, Yusif Səfərov küçəsi, eləcə də Bakı-Sumqayıt şosesi və digər əsas istiqamətlərdə avtomobillərin hərəkətində sıxlıq yaranıb. Sürücülərdən hərəkət istiqamətlərinə uyğun olaraq alternativ yollardan istifadə etmələri tövsiyə olunur.",
   "custom_source": "",
   "src_name": "Publika",
@@ -20078,6 +20087,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-202823-02-r.jpg"
+  "cover": "20261207-202823-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/346",
+  "published_at": "2026-12-07T17:18:24.025399+00:00",
+  "instagram_id": "18101749415446531",
+  "permalink": "https://www.instagram.com/reel/Dgp8nN4tcHJ/"
  }
 ]
