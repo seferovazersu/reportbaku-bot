@@ -248,6 +248,20 @@ def handle_message(m, pending, by_id, touched):
     """Sizin göndərdiyiniz şəkil/video: ya yeni (özünüzün) xəbər, ya da gözləyən xəbərə əlavə olunur."""
     if str((m.get("from") or {}).get("id")) != str(TG_CHAT):
         return
+    au = m.get("audio") or m.get("voice")
+    if au:
+        target = next((x for x in pending if x.get("kind") == "news" and x.get("await_user_audio")), None)
+        if target is not None:
+            target["user_audio_fid"] = au["file_id"]
+            target["await_user_audio"] = False
+            target["status"] = "building"
+            target["want_post"], target["want_reel"] = False, True
+            target["build_mode"] = None
+            target["silent_video"] = False
+            target["original_audio"] = False
+            save(pending)
+            notify("🎙 Səs alındı. Reels hazırlanır.")
+            return
     media = message_media(m)
     text = (m.get("caption") or m.get("text") or "").strip()
     if not media:
@@ -344,6 +358,22 @@ def handle_news_action(cq, action, e, pending):
     MODE_ACTIONS = {"buildsrc": (None, True), "buildosrc": ("orig", True),
                     "buildi": ("intro_orig", False), "buildisrc": ("intro_orig", True),
                     "buildm": ("mix", False), "buildmsrc": ("mix", True)}
+    if action == "achoice_orig":
+        e["original_audio"] = True
+        e["build_mode"] = None
+        e["want_post"], e["want_reel"] = False, True
+        action = "build"
+    elif action == "achoice_silent":
+        e["silent_video"] = True
+        e["build_mode"] = None
+        e["want_post"], e["want_reel"] = False, True
+        action = "build"
+    elif action == "achoice_user":
+        e["await_user_audio"] = True
+        save(pending)
+        answer(cq, "Səs faylını göndərin.")
+        notify("🎙 Səs faylını (mp3/ogg) və ya səsli mesajı göndərin. Musiqi və ya danışıq ola bilər.")
+        return
     if action == "photo":
         e["want_post"], e["want_reel"] = True, False
         action = "build"

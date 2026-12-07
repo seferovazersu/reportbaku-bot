@@ -292,6 +292,17 @@ def build_for(e, pending):
                 inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
             elif photos:
                 inset = {"path": photos[0], "kind": "photo", "credit": "", "keyword": "xəbərin şəkli"}
+            ua_path = None
+            if e.get("user_audio_fid"):
+                try:
+                    uinfo = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
+                                          data={"file_id": e["user_audio_fid"]}, timeout=60).json().get("result")
+                    ua_path = str(INCOMING / e["id"] / "user_audio.ogg")
+                    (INCOMING / e["id"]).mkdir(parents=True, exist_ok=True)
+                    open(ua_path, "wb").write(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, uinfo["file_path"]), timeout=180).content)
+                except Exception as ex:
+                    print("  Səs faylı yüklənmədi:", str(ex)[:100])
+                    ua_path = None
             bm = e.get("build_mode")
             vo_use = e.get("voiceover", "")
             amode = None
@@ -304,9 +315,20 @@ def build_for(e, pending):
             _BV.TTS_PURPOSE = "reel"
             res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
-                             audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
+                             audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")))
             if not res:
-                notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
+                import build_video as _BV2
+                if "429" in (_BV2.TTS_LAST_ERROR or "") and not e.get("silent_video") and not ua_path and not e.get("original_audio"):
+                    e["status"] = "awaiting_media"
+                    kb = {"inline_keyboard": [
+                        [{"text": "🔊 Orijinal səslə paylaş", "callback_data": "achoice_orig:" + e["id"]}],
+                        [{"text": "🔇 Səssiz paylaş", "callback_data": "achoice_silent:" + e["id"]}],
+                        [{"text": "🎙 Öz səsimi əlavə edim", "callback_data": "achoice_user:" + e["id"]}],
+                        [{"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}]]}
+                    tg_post("sendMessage", {"text": "⚠️ Səs limiti bitib, diktor səsi yoxdur.\nNecə paylaşaq?\n\n%s" % e["headline"][:200],
+                                            "reply_markup": json.dumps(kb)})
+                else:
+                    notify("⚠️ Reels hazırlanmadı: %s" % ((_BV2.TTS_LAST_ERROR or "səs xətası")[:200]))
             else:
                 reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""), mood=e.get("mood", "neytral"))
                 reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]

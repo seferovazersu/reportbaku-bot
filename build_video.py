@@ -437,7 +437,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     headline, summary = headline.strip(), (summary or "").strip()
     if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
@@ -445,7 +445,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood)
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig")
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
                         voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood)
         if not ra or not rb:
@@ -473,8 +473,13 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             got, lead, tail = (pcm0, 24000, "original səs"), 0.0, 0.4
         else:
             print("  Videoda səs yoxdur, diktor səsi işlədilir.")
+    if silent and not got:
+        est = max(6.0, len(script.split()) / 2.3)
+        got = (b"\x00\x00" * int(24000 * est), 24000, "səssiz")
     if not got:
         got = tts_pcm(script, voice, mood)
+    if not got and "429" in TTS_LAST_ERROR and audio_mode in ("mix", "intro_orig") and inset and inset.get("kind") == "video":
+        return None          # diktor səsi olmadan bu rejim hazırlanmır (orijinal səs yanlış çıxmasın)
     if not got and "429" in TTS_LAST_ERROR:
         # Səs limiti bitib: səssiz (yalnız mətn və şəkil) Reels hazırlanır
         est = max(6.0, len(script.split()) / 2.3)
