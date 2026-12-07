@@ -612,8 +612,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         add_intro(out, at_end=True)
         if audio_mode == "mix" and inset and inset.get("kind") == "video":
             mix_original(out, inset["path"])
-        elif not audio_from:          # orijinal səsli videolara fon tonu əlavə olunmur
-            add_music(out)
+        # fon tonu söndürülüb (uğultu kimi səslənirdi); real musiqi faylı ilə yenidən qurula bilər
     return {"duration": total + 1.0, "model": model, "words": len(script.split())}
 
 

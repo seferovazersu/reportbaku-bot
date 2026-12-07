@@ -326,8 +326,7 @@ def kb_rows(id_, vids):
     """Xəbər düymələri: foto post və ya Reels seçimi, mənbə və ləğv."""
     return [[{"text": "🖼 Foto post", "callback_data": "photo:" + id_},
              {"text": "🎬 Reels", "callback_data": "reelq:" + id_}],
-            [{"text": "📎 Mənbə (aç/bağla)", "callback_data": "src:" + id_},
-             {"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+            [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
 
 
 def send_touch_messages(touched):

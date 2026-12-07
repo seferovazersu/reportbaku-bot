@@ -39,8 +39,7 @@ def send_card(e, n=1, total=1):
     markup = {"inline_keyboard": [
         [{"text": "🖼 Foto post", "callback_data": "photo:" + e["id"]},
          {"text": "🎬 Reels", "callback_data": "reelq:" + e["id"]}],
-        [{"text": "📎 Mənbə (aç/bağla)", "callback_data": "src:" + e["id"]},
-         {"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}],
+        [{"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}],
     ]}
     r = requests.post("https://api.telegram.org/bot%s/sendMessage" % TG_TOKEN,
                       data={"chat_id": TG_CHAT, "text": card_text(e, n, total)[:4000],
