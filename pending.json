@@ -16122,10 +16122,8 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19884,26 +19882,61 @@
   "id": "20261208-002915-u",
   "kind": "news",
   "created": "2026-12-07T20:29:15.702606+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qubada iki avtomobil toqquşub, xəsarət alan var",
+  "summary": "Quba rayonunda iki nəqliyyat vasitəsinin toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində xəsarət alan şəxs qeydə alınıb.",
+  "caption_text": "Quba rayonunda avtoqəza baş verib. Rayon ərazisində iki avtomobilin toqquşması nəticəsində xəsarət alan şəxs olduğu bildirilib. Faktla bağlı müvafiq araşdırmalar aparılır. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.",
+  "voiceover": "Qubada iki avtomobilin toqquşması ilə nəticələnən yol qəzası baş verib. Hadisə nəticəsində bir nəfər xəsarət alıb. Faktla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Quba",
+   "#YolQəzası",
+   "#Hadisə",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Qubada",
+   "iki avtomobil"
+  ],
+  "source_note": "",
+  "source_title": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Quba rayonunda iki avtomobilin toqquşması ilə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. Qəza nəticəsində bir nəfər xəsarət alıb. Əraziyə təcili yardım və digər aidiyyəti qurumların əməkdaşları gəlib. Qəzanın başvermə səbəbləri ilə bağlı araşdırma aparılır. Sürücülərdən yollarda diqqətli olmaları və hərəkət qaydalarına riayət etmələri xahiş olunur.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T20:29:58.003326+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qubada iki avtomobil toqquşub, xəsarət alan var",
+  "summary": "Quba rayonunda iki nəqliyyat vasitəsinin toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində xəsarət alan şəxs qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qubada iki avtomobil toqquşub, xəsarət alan var\n\nQuba rayonunda avtoqəza baş verib. Rayon ərazisində iki avtomobilin toqquşması nəticəsində xəsarət alan şəxs olduğu bildirilib. Faktla bağlı müvafiq araşdırmalar aparılır. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #YolQəzası",
+  "tg_caption": "🚨 Quba rayonunda iki avtomobilin toqquşması ilə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. Qəza nəticəsində bir nəfər xəsarət alıb. Əraziyə təcili yardım və digər aidiyyəti qurumların əməkdaşları gəlib. Qəzanın başvermə səbəbləri ilə bağlı araşdırma aparılır. Sürücülərdən yollarda diqqətli olmaları və hərəkət qaydalarına riayət etmələri xahiş olunur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-002915-u-r",
+  "kind": "reel",
+  "video": "20261208-002915-u-r.mp4",
+  "voiceover": "Qubada iki avtomobilin toqquşması ilə nəticələnən yol qəzası baş verib. Hadisə nəticəsində bir nəfər xəsarət alıb. Faktla bağlı araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIRPWsXFux-0803_ruRmDCJU62zycPnAAJttAACyd65SH85sl9DgDyEPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261208-002915-u-r.jpg"
  }
 ]
