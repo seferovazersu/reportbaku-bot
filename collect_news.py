@@ -87,19 +87,27 @@ def practical_score(title):
     return sum(1 for w in PRACTICAL_WORDS if w in t)
 
 
+STOPWORDS = set("""və ilə bir bu o da də üçün haqqında olub olan olaraq edib edilib ki və ya ən çox
+hər yeni son daha bəri gün gündə dedi bildirib qeyd açıqlayıb xəbər yazır xəbərə görə məlumat
+yer ərazi azərbaycan bakı ölkə ölkədə şəhər şəhərdə""".split())
+
+
 def _stems(text):
-    """Mənalı sözlərin ilk 4 hərfi (Azərbaycan dilində şəkilçilər uzun olur, kökü müqayisə edirik)."""
+    """Mənalı sözlərin ilk 4 hərfi (şəkilçilər kənarda, ümumi sözlər çıxarılır)."""
     words = re.findall(r"[\w]+", text.lower())
-    return {w[:4] for w in words if len(w) >= 4}
+    return {w[:4] for w in words if len(w) >= 4 and w not in STOPWORDS}
 
 
 def is_similar(a, b):
-    """İki başlıq eyni hadisədən bəhs edirsə True: hərf oxşarlığı və ya ortaq söz köklərinin çoxluğu."""
+    """İki başlıq eyni hadisədən bəhs edirsə True (hərf oxşarlığı, ortaq köklər, Jaccard)."""
     if difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio() >= SIMILARITY:
         return True
     sa, sb = _stems(a), _stems(b)
     common = sa & sb
-    return len(common) >= 3 and len(common) / float(min(len(sa), len(sb)) or 1) >= 0.4
+    if len(common) < 2:
+        return False
+    jacc = len(common) / float(len(sa | sb) or 1)
+    return len(common) >= 3 and (jacc >= 0.25 or len(common) / float(min(len(sa), len(sb)) or 1) >= 0.4)
 
 
 def recent_titles(hours=72):
