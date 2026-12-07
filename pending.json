@@ -19869,7 +19869,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 3,
+  "count": 4,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20101,24 +20101,29 @@
  },
  {
   "created": "2026-12-07T08:53:10.931010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib",
   "summary": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad olunub. Bu barədə məlumat açıqlanıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib\n\nCeyhun Rzayev Azərbaycan Respublikasının Minatəmizləmə Agentliyinin (ANAMA) sədrinin müavini vəzifəsindən azad edilib. Bu barədə müvafiq məlumat verilib. Hazırda bu vəzifəyə yeni təyinatın olub-olmaması ilə bağlı əlavə məlumat mövcud deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ANAMA #CeyhunRzayev #KadrDəyişikliyi #Xəbərlər",
+  "caption": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib\n\nCeyhun Rzayev Azərbaycan Respublikasının Minatəmizləmə Agentliyinin (ANAMA) sədrinin müavini vəzifəsindən azad edilib. Bu barədə müvafiq məlumat verilib. Hazırda bu vəzifəyə yeni təyinatın olub-olmaması ilə bağlı əlavə məlumat mövcud deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/333\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ANAMA #CeyhunRzayev #KadrDəyişikliyi #Xəbərlər",
   "tg_caption": "🏛 Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib. Məlumatda bildirilir ki, o, tutduğu vəzifədən kənarlaşdırılıb. Qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı hələlik digər təfərrüatlar açıqlanmayıb. Yaxın vaxtlarda aidiyyəti qurumlar tərəfindən əlavə açıqlamanın verilməsi gözlənilir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261207-123704-u-p",
   "kind": "post",
-  "image": "posts/20261207-123704-u-p.jpg"
+  "image": "posts/20261207-123704-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/333",
+  "published_at": "2026-12-07T08:53:54.378050+00:00",
+  "instagram_id": "17884868625627822",
+  "permalink": "https://www.instagram.com/p/DgpC65BlnS5/"
  },
  {
   "created": "2026-12-07T08:53:10.931010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib",
   "summary": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad olunub. Bu barədə məlumat açıqlanıb.",
@@ -20131,6 +20136,10 @@
   "src_name": "",
   "id": "20261207-123704-u-s",
   "kind": "story",
-  "image": "posts/20261207-123704-u-s.jpg"
+  "image": "posts/20261207-123704-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T08:54:10.393083+00:00",
+  "instagram_id": "18109818047377279",
+  "permalink": ""
  }
 ]
