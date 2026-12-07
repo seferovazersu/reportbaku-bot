@@ -272,7 +272,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 163,
+  "count": 167,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20300,23 +20300,27 @@
  },
  {
   "created": "2026-12-07T06:00:07.379848+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Azərbaycanda bir həftə ərzində 130-dan çox yanğın baş verib",
   "summary": "Fövqəladə Hallar Nazirliyinin xətti ilə ötən həftə ərzində 130 yanğın hadisəsi qeydə alınıb. Həyata keçirilən xilasetmə əməliyyatları nəticəsində 36 nəfər xilas edilib, 4 nəfərin isə meyiti tapılıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/society/1879712.html",
   "sensitive": true,
-  "caption": "Azərbaycanda bir həftə ərzində 130-dan çox yanğın baş verib\n\nAzərbaycanda ötən həftə ərzində baş verən fövqəladə hallarla bağlı statistika açıqlanıb. Fövqəladə Hallar Nazirliyinin \"112\" qaynar xəttinə daxil olan müraciətlər əsasında qurumun qurumları 130 yanğın çıxışına müdaxilə edib. Bundan əlavə, köməksiz vəziyyətdə qalan şəxslərin xilas edilməsi üçün 28, yol-nəqliyyat hadisələri ilə əlaqədar isə 4 xilasetmə əməliyyatı həyata keçirilib. Görülən operativ tədbirlər sayəsində yanğınların qarşısı vaxtında alınaraq insanların həyatı qorunub. Ümumilikdə həftə ərzində FHN əməkdaşları 12-si uşaq olmaqla 36 nəfəri xilas ediblər. Həmçinin müxtelif hadisələr zamanı həyatını itirən 4 nəfərin meyiti aşkarlanaraq aidiyyəti üzrə təhvil verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın #Xilasetmə #FövqəladəHaldar",
+  "caption": "Azərbaycanda bir həftə ərzində 130-dan çox yanğın baş verib\n\nAzərbaycanda ötən həftə ərzində baş verən fövqəladə hallarla bağlı statistika açıqlanıb. Fövqəladə Hallar Nazirliyinin \"112\" qaynar xəttinə daxil olan müraciətlər əsasında qurumun qurumları 130 yanğın çıxışına müdaxilə edib. Bundan əlavə, köməksiz vəziyyətdə qalan şəxslərin xilas edilməsi üçün 28, yol-nəqliyyat hadisələri ilə əlaqədar isə 4 xilasetmə əməliyyatı həyata keçirilib. Görülən operativ tədbirlər sayəsində yanğınların qarşısı vaxtında alınaraq insanların həyatı qorunub. Ümumilikdə həftə ərzində FHN əməkdaşları 12-si uşaq olmaqla 36 nəfəri xilas ediblər. Həmçinin müxtelif hadisələr zamanı həyatını itirən 4 nəfərin meyiti aşkarlanaraq aidiyyəti üzrə təhvil verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/326\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın #Xilasetmə #FövqəladəHaldar",
   "tg_caption": "🚨 Fövqəladə Hallar Nazirliyi ötən həftə ölkə ərazisində baş verən hadisələrlə bağlı statistik məlumatları açıqlayıb.\n\nQurumun “112” qaynar xəttinə daxil olan müraciətlər əsasında nazirliyin qüvvələri tərəfindən 130 yanğın hadisəsinə çıxış edilib. Həmçinin köməksiz vəziyyətdə qalan vətəndaşlarla bağlı 28 və yol-nəqliyyat qəzaları ilə əlaqədar 4 xilasetmə əməliyyatı yerinə yetirilib.\n\nOperativ tədbirlər nəticəsində yanğınlar vaxtında söndürülüb və insanların həyatı xilas edilib. Ümumilikdə həftə ərzində FHN əməkdaşları 12-si uşaq olmaqla 36 nəfəri xilas ediblər.\n\nBununla yanaşı, müxtəlif insidentlər nəticəsində 4 nəfərin meyiti tapılaraq aidiyyəti üzrə təhvil verilib. Nazirlik əhalinin təhlükəsizliyinin təmin olunması istiqamətində işləri davam etdirir.",
   "custom_source": "",
   "id": "20261207-094941-01-p",
   "kind": "post",
-  "image": "posts/20261207-094941-01-p.jpg"
+  "image": "posts/20261207-094941-01-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/326",
+  "published_at": "2026-12-07T06:02:46.692987+00:00",
+  "instagram_id": "18108103100022378",
+  "permalink": "https://www.instagram.com/p/DgovV9Wjijs/"
  },
  {
   "created": "2026-12-07T06:00:07.379848+00:00",
-  "status": "pending",
+  "status": "check",
   "category": "HADİSƏ",
   "headline": "Azərbaycanda bir həftə ərzində 130-dan çox yanğın baş verib",
   "summary": "Fövqəladə Hallar Nazirliyinin xətti ilə ötən həftə ərzində 130 yanğın hadisəsi qeydə alınıb. Həyata keçirilən xilasetmə əməliyyatları nəticəsində 36 nəfər xilas edilib, 4 nəfərin isə meyiti tapılıb.",
@@ -20332,23 +20336,27 @@
  },
  {
   "created": "2026-12-07T06:00:13.622811+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ağ Ev TikTok-dan alınan vəsaiti Donald Trampın layihələrinə yönləndirib",
   "summary": "ABŞ administrasiyası federal iddialar üzrə TikTok-dan əldə edilən kompensasiya vəsaitini xərcləyib. 300 milyon dollardan çox məbləğ prezidentin layihələrinin maliyyələşdirilməsinə sərf olunub.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124565950",
   "sensitive": false,
-  "caption": "Ağ Ev TikTok-dan alınan vəsaiti Donald Trampın layihələrinə yönləndirib\n\nABŞ administrasiyası federal iddialar çərçivəsində TikTok və digər cavabdehlərdən alınan kompensasiya ödənişlərindən istifadə edib. Məlumata görə, 300 milyon dollardan artıq vəsait birbaşa prezident Donald Trampın layihələrinin maliyyələşdirilməsinə yönəldilib. Bu maliyyə axını federal səviyyədə həyata keçirilən tədbirlər çərçivəsində reallaşdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #TikTok #DonaldTramp #AğEv",
+  "caption": "Ağ Ev TikTok-dan alınan vəsaiti Donald Trampın layihələrinə yönləndirib\n\nABŞ administrasiyası federal iddialar çərçivəsində TikTok və digər cavabdehlərdən alınan kompensasiya ödənişlərindən istifadə edib. Məlumata görə, 300 milyon dollardan artıq vəsait birbaşa prezident Donald Trampın layihələrinin maliyyələşdirilməsinə yönəldilib. Bu maliyyə axını federal səviyyədə həyata keçirilən tədbirlər çərçivəsində reallaşdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/327\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #TikTok #DonaldTramp #AğEv",
   "tg_caption": "🏛 ABŞ administrasiyası federal iddialar üzrə TikTok və digər cavabdehlərdən əldə olunan kompensasiya vəsaitlərinin istiqamətini dəyişib.\n\nMəlumata görə, 300 milyon dollardan çox məbləğ birbaşa prezident Donald Trampın layihələrinin maliyyələşdirilməsinə sərf olunub. Sözügedən vəsaitlər məhkəmə çəkişmələri və federal iddialar nəticəsində əldə edilən ödənişlər hesabına formalaşıb.",
   "custom_source": "",
   "id": "20261207-094941-04-p",
   "kind": "post",
-  "image": "posts/20261207-094941-04-p.jpg"
+  "image": "posts/20261207-094941-04-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/327",
+  "published_at": "2026-12-07T06:03:12.098783+00:00",
+  "instagram_id": "17910315372606203",
+  "permalink": "https://www.instagram.com/p/DgovYmiIFYD/"
  },
  {
   "created": "2026-12-07T06:00:13.622811+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ağ Ev TikTok-dan alınan vəsaiti Donald Trampın layihələrinə yönləndirib",
   "summary": "ABŞ administrasiyası federal iddialar üzrə TikTok-dan əldə edilən kompensasiya vəsaitini xərcləyib. 300 milyon dollardan çox məbləğ prezidentin layihələrinin maliyyələşdirilməsinə sərf olunub.",
@@ -20360,27 +20368,34 @@
   "custom_source": "",
   "id": "20261207-094941-04-s",
   "kind": "story",
-  "image": "posts/20261207-094941-04-s.jpg"
+  "image": "posts/20261207-094941-04-s.jpg",
+  "published_at": "2026-12-07T06:03:22.628684+00:00",
+  "instagram_id": "17961511464295267",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T06:00:19.980565+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Həftəsonu baş verən yol qəzalarında 4 piyada ölüb",
   "summary": "Həftəsonu qeydə alınan yol qəzalarında 4 piyada həyatını itirib, 2 nəfər isə xəsarət alıb. Hadisələrin bütün ölümlə nəticələnən halları piyadavurma ilə bağlı olub və sutkanın qaranlıq vaxtı baş verib.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568195/heftesonu-4-piyada-yol-qezasinda-olub.html",
   "sensitive": true,
-  "caption": "Həftəsonu baş verən yol qəzalarında 4 piyada ölüb\n\nHəftəsonu ölkə ərazisində baş verən yol-nəqliyyat hadisələri zamanı 4 piyada həyatını itirib, 2 nəfər isə xəsarət alıb. Baş Dövlət Yol Polisi İdarəsindən verilən məlumata görə, ölümlə nəticələnən hadisələrin hamısı piyadavurma ilə əlaqədar olub və sutkanın qaranlıq saatlarında qeydə alınıb. Paytaxtın Nəsimi və Xəzər rayonlarında, eləcə də Astara və Tərtərdə baş verən faciələr, Quba və Abşerondakı xəsarət halları sürücülərlə yanaşı piyadaların da təhlükəsizlik qaydalarına əməl etməməsi səbəbindən yaranıb. Yol Polisi sürücülərə və piyadalara müraciət edərək qaydalara ciddi riayət etməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolQəzası #Piyada #BaşDYP #Xəbərlər",
+  "caption": "Həftəsonu baş verən yol qəzalarında 4 piyada ölüb\n\nHəftəsonu ölkə ərazisində baş verən yol-nəqliyyat hadisələri zamanı 4 piyada həyatını itirib, 2 nəfər isə xəsarət alıb. Baş Dövlət Yol Polisi İdarəsindən verilən məlumata görə, ölümlə nəticələnən hadisələrin hamısı piyadavurma ilə əlaqədar olub və sutkanın qaranlıq saatlarında qeydə alınıb. Paytaxtın Nəsimi və Xəzər rayonlarında, eləcə də Astara və Tərtərdə baş verən faciələr, Quba və Abşerondakı xəsarət halları sürücülərlə yanaşı piyadaların da təhlükəsizlik qaydalarına əməl etməməsi səbəbindən yaranıb. Yol Polisi sürücülərə və piyadalara müraciət edərək qaydalara ciddi riayət etməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/328\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolQəzası #Piyada #BaşDYP #Xəbərlər",
   "tg_caption": "🚨 Həftəsonu qeydə alınan ağır yol-nəqliyyat hadisələri zamanı 4 piyada həyatını itirib, 2 nəfər xəsarət alıb. Baş Dövlət Yol Polisi İdarəsinin məlumatına əsasən, ölümlə nəticələnən bütün qəzalar piyadavurma ilə bağlı olub və sutkanın qaranlıq vaxtında baş verib. Paytaxtın Nəsimi və Xəzər rayonları ilə yanaşı, Astara, Tərtər, Quba və Abşeron rayonlarındakı qəzalarda həm sürücülərin, həm də piyadaların təhlükəsizlik qaydalarına riayət etməməsi acı sonluqla nəticələnib. Mütəxəssislər və qurum nümayəndələri piyadaların üzərinə düşən ən mühüm vəzifənin yolu yalnız müəyyən olunmuş keçidlərdən, qaydalara tam əməl edərək keçmək olduğunu xatırladırlar. Qaydaların pozulması həm fərdin, həm də digər hərəkət iştirakçılarının taleyini təhlükə altına atır.",
   "custom_source": "",
   "id": "20261207-094941-05-p",
   "kind": "post",
-  "image": "posts/20261207-094941-05-p.jpg"
+  "image": "posts/20261207-094941-05-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/328",
+  "published_at": "2026-12-07T06:03:40.271313+00:00",
+  "instagram_id": "18514709242097186",
+  "permalink": "https://www.instagram.com/p/DgovcA5IFa4/"
  },
  {
   "created": "2026-12-07T06:00:19.980565+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Həftəsonu baş verən yol qəzalarında 4 piyada ölüb",
   "summary": "Həftəsonu qeydə alınan yol qəzalarında 4 piyada həyatını itirib, 2 nəfər isə xəsarət alıb. Hadisələrin bütün ölümlə nəticələnən halları piyadavurma ilə bağlı olub və sutkanın qaranlıq vaxtı baş verib.",
@@ -20392,18 +20407,21 @@
   "custom_source": "",
   "id": "20261207-094941-05-s",
   "kind": "story",
-  "image": "posts/20261207-094941-05-s.jpg"
+  "image": "posts/20261207-094941-05-s.jpg",
+  "published_at": "2026-12-07T06:03:56.529218+00:00",
+  "instagram_id": "17973496349965838",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T06:00:55.469127+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb",
   "summary": "Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən yol-nəqliyyat hadisəsinin görüntüləri yayımlanıb. Araşdırma zamanı məlum olub ki, piyada qırmızı işıqda yolu keçib.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/bakida-hekimin-olduyu-dehsetli-qezanin-anbaan-goruntuleri-530995",
   "sensitive": true,
-  "caption": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb\n\nBaş Dövlət Yol Polisi İdarəsi Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən ağır yol-nəqliyyat hadisəsinin görüntülərini paylaşıb. Qəza gecə saat 02:30 radələrində Nəsimi rayonu ərazisindəki Bakıxanov küçəsində qeydə alınıb. Sürücünün idarə etdiyi avtomobil yolu keçən piyadanı vurub. Yayılan kadrlardan məlum olub ki, həkim işıqforun piyadalar üçün qırmızı, avtomobillər üçün isə yaşıl işığında yolu keçib. Xəstəxanaya yerləşdirilsə də, onun həyatını xilas etmək mümkün olmayıb. Qurum ötən həftəsonu ölümlə nəticələnən qəzaların hamısının piyadavurma ilə bağlı və sutkanın qaranlıq vaxtı baş verdiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DYP #YolQəzası #Xəbərlər",
+  "caption": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb\n\nBaş Dövlət Yol Polisi İdarəsi Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən ağır yol-nəqliyyat hadisəsinin görüntülərini paylaşıb. Qəza gecə saat 02:30 radələrində Nəsimi rayonu ərazisindəki Bakıxanov küçəsində qeydə alınıb. Sürücünün idarə etdiyi avtomobil yolu keçən piyadanı vurub. Yayılan kadrlardan məlum olub ki, həkim işıqforun piyadalar üçün qırmızı, avtomobillər üçün isə yaşıl işığında yolu keçib. Xəstəxanaya yerləşdirilsə də, onun həyatını xilas etmək mümkün olmayıb. Qurum ötən həftəsonu ölümlə nəticələnən qəzaların hamısının piyadavurma ilə bağlı və sutkanın qaranlıq vaxtı baş verdiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/329\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DYP #YolQəzası #Xəbərlər",
   "tg_caption": "🚨 Baş Dövlət Yol Polisi İdarəsi Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən yol-nəqliyyat hadisəsinin videogörüntülərini yayıb.\n\nHadisə gecə saat 02:30 radələrində Nəsimi rayonu ərazisində baş verib. Görüntülərdən məlum olub ki, İ.Mahalov Bakıxanov küçəsində işıqforun piyadalar üçün qırmızı, avtomobillər üçün yaşıl işığında yolu keçib. Seymur Xəlilovun idarə etdiyi \"Gelly\" markalı avtomobil piyadanı vurub. Xəstəxanaya çatdırılmasına baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.\n\nQurumdan bildirilib ki, ötən həftəsonu ölümlə nəticələnən 4 yol-nəqliyyat hadisəsinin hamısı piyadavurma ilə əlaqədar olub və qaranlıq vaxt qeydə alınıb. Paytaxtın Xəzər, Nəsimi, həmçinin Astara, Tərtər, Quba və Abşeron rayonlarındakı hadisələr zamanı sürücülərlə yanaşı, piyadaların da təhlükəsizlik qaydalarına əməl etməməsinin acı sonluq yaratdığı vurğulanıb.",
   "custom_source": "",
   "id": "20261207-094941-03-r",
@@ -20418,6 +20436,10 @@
    }
   ],
   "cover": "20261207-094941-03-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIQqWsWSv4zAkWYXcr5Vj1L0A_qOZYuAAIbswACyd6xSJHmbOcLKG8ZPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIQqWsWSv4zAkWYXcr5Vj1L0A_qOZYuAAIbswACyd6xSJHmbOcLKG8ZPQQ",
+  "tg_link": "https://t.me/reportbaku_news/329",
+  "published_at": "2026-12-07T06:04:45.778551+00:00",
+  "instagram_id": "17998655925095966",
+  "permalink": "https://www.instagram.com/reel/DgovhLrBDRV/"
  }
 ]
