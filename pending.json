@@ -17329,8 +17329,10 @@
   "date": "2026-12-07",
   "warn80": true,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -19509,7 +19511,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 6,
+  "count": 8,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19856,14 +19858,9 @@
   "id": "20261207-140202-03",
   "kind": "news",
   "created": "2026-12-07T10:02:02.684061+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIQ3GsWiMTMreRng31ATi-XFASyFJ0eAAJHIWsbyd6xSNHUpHYQqG6HAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Nargilə dairəsində yeni yolötürücü tikiləcək",
   "summary": "Bakıda Nargilə dairəsi yaxınlığında yeni yolötürücü inşa ediləcək. Layihə 8 Noyabr prospektindən Ramiz Quliyev küçəsinə birbaşa keçid yaradacaq. Tikinti işləri Dövlət Proqramı çərçivəsində həyata keçiriləcək.",
@@ -19885,7 +19882,11 @@
   "link": "https://metbuat.az/news/1568207/nargile-dairesinde-yeni-yoloturucu-tikilecek.html",
   "sensitive": false,
   "card_id": 4311,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261207-140202-04",
@@ -20044,24 +20045,29 @@
  },
  {
   "created": "2026-12-07T10:23:55.348731+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb",
   "summary": "Sabah Bakıda və Abşeron yarımadasında hava şəraitinin arabir yağıntılı olacağı, axşam sulu qarla qarışıq yağacağı gözlənilir. Rayonlarda isə sulu qar və dağlıq ərazilərdə qar yaçağı, yolların buz bağlayacağı ehtimal olunur.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/qar-yagacaq-yollar-buz-baglayacaq-proqnoz",
   "sensitive": false,
-  "caption": "Azərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb\n\nAzərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, sabah Bakıda və Abşeron yarımadasında hava şəraitinin bəzi yerlərdə arabir yağıntılı olacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensivləşəcəyi, axşam yarımadanın bəzi yerlərində yağışın sulu qarla qarışıq yağma ehtimalı var. Şimal-şərq küləyi arabir güclənən şimal-qərb küləyi ilə əvəz olunacaq. Havanın temperaturu gecə 4-6, gündüz 6-8 dərəcə isti olacaq. Azərbaycanın rayonlarında isə havanın arabir yağıntılı olacağı, bəzi yerlərdə sulu qar, dağlıq və dağətəyi rayonlarda qar yağacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensiv və güclü olacağı ehtimalı var. Bəzi yerlərdə arabir duman olacaq, qərb küləyi bəzi yerlərdə güclənəcək. Havanın temperaturu gecə 0-4, gündüz 4-7 dərəcə isti, dağlarda gecə 4-8, yüksək dağlıq ərazilərdə 8-13, gündüz isə 2-4 dərəcə şaxta olacaq. Gecə və səhər bəzi dağlıq rayonlarda yolların buz bağlayacağı ehtimalı var.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #proqnoz #qar #yağış",
+  "caption": "Azərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb\n\nAzərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, sabah Bakıda və Abşeron yarımadasında hava şəraitinin bəzi yerlərdə arabir yağıntılı olacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensivləşəcəyi, axşam yarımadanın bəzi yerlərində yağışın sulu qarla qarışıq yağma ehtimalı var. Şimal-şərq küləyi arabir güclənən şimal-qərb küləyi ilə əvəz olunacaq. Havanın temperaturu gecə 4-6, gündüz 6-8 dərəcə isti olacaq. Azərbaycanın rayonlarında isə havanın arabir yağıntılı olacağı, bəzi yerlərdə sulu qar, dağlıq və dağətəyi rayonlarda qar yağacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensiv və güclü olacağı ehtimalı var. Bəzi yerlərdə arabir duman olacaq, qərb küləyi bəzi yerlərdə güclənəcək. Havanın temperaturu gecə 0-4, gündüz 4-7 dərəcə isti, dağlarda gecə 4-8, yüksək dağlıq ərazilərdə 8-13, gündüz isə 2-4 dərəcə şaxta olacaq. Gecə və səhər bəzi dağlıq rayonlarda yolların buz bağlayacağı ehtimalı var.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/336\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #proqnoz #qar #yağış",
   "tg_caption": "🌦 Azərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına əsasən, sabah Bakıda və Abşeron yarımadasında hava şəraitinin bəzi yerlərdə arabir yağıntılı olacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensivləşəcəyi, axşam yarımadanın bəzi yerlərində yağışın sulu qarla qarışıq yağma ehtimalı var. Şimal-şərq küləyi arabir güclənən şimal-qərb küləyi ilə əvəz olunacaq. Havanın temperaturu gecə 4-6, gündüz 6-8 dərəcə isti olacaq. Atmosfer təzyiqi 758 mm civə sütunu, nisbi rütubət 75-85 faiz təşkil edəcək.\n\nAzərbaycanın rayonlarında isə havanın arabir yağıntılı olacağı, bəzi yerlərdə sulu qar, dağlıq və dağətəyi rayonlarda qar yağacağı gözlənilir. Yağıntının ayrı-ayrı yerlərdə intensiv və güclü olacağı ehtimalı var. Bəzi yerlərdə arabir duman olacaq, qərb küləyi bəzi yerlərdə güclənəcək. Havanın temperaturu gecə 0-4, gündüz 4-7 dərəcə isti, dağlarda gecə 4-8, yüksək dağlıq ərazilərdə 8-",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
   "id": "20261207-140202-04-p",
   "kind": "post",
-  "image": "posts/20261207-140202-04-p.jpg"
+  "image": "posts/20261207-140202-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/336",
+  "published_at": "2026-12-07T10:45:23.104989+00:00",
+  "instagram_id": "18096770513660157",
+  "permalink": "https://www.instagram.com/p/DgpPrO7Gl2V/"
  },
  {
   "created": "2026-12-07T10:23:55.348731+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda dekabrın 8-də gözlənilən hava şəraiti açıqlanıb",
   "summary": "Sabah Bakıda və Abşeron yarımadasında hava şəraitinin arabir yağıntılı olacağı, axşam sulu qarla qarışıq yağacağı gözlənilir. Rayonlarda isə sulu qar və dağlıq ərazilərdə qar yaçağı, yolların buz bağlayacağı ehtimal olunur.",
@@ -20074,28 +20080,37 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261207-140202-04-s",
   "kind": "story",
-  "image": "posts/20261207-140202-04-s.jpg"
+  "image": "posts/20261207-140202-04-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T10:45:39.248968+00:00",
+  "instagram_id": "18102182762687929",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T10:24:00.840197+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İranın nüvə hüququndan hansı formada istifadə etməsi özünə aiddir",
   "summary": "İran Xarici İşlər Nazirliyinin mətbuat katibi ölkənin nüvə hüququndan necə istifadə etməsinin özünə aid olduğunu bildirib. O qeyd edib ki, zənginləşdirmə İranın hüququnun ayrılmaz hissəsidir.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4254746.html",
   "sensitive": false,
-  "caption": "İranın nüvə hüququndan hansı formada istifadə etməsi özünə aiddir\n\nİran Xarici İşlər Nazirliyinin mətbuat katibi Tehranda keçirilən mətbuat konfransında ölkəsinin nüvə hüququndan hansı formada istifadə etməsinin özünə aid olduğunu bildirib. Onun sözlərinə görə, 1970-ci ildə Nüvə Silahlarının Yayılmamasına dair Sazişə üzv olduqdan sonra zənginləşdirmə İranın hüququnun ayrılmaz hissəsi kimi tanınıb. Bəqai əlavə edib ki, NPT müqaviləsində onun ölçüsü və yaxud faizinə toxunulmayıb. Əsas məqam bir ölkənin nüvə enerjisindən dinc məqsədlər üçün istifadə etməsinə əminlik yaratmasıdır. Xatırladaq ki, BMT Baş katibi Antonio Quterreş Doha Dialoq Forumunda İranın 3,67 faizlik uranı zənginləşdirməsinin rəsmən tanınmasını istəyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Nüvə #BMT #XİN",
+  "caption": "İranın nüvə hüququndan hansı formada istifadə etməsi özünə aiddir\n\nİran Xarici İşlər Nazirliyinin mətbuat katibi Tehranda keçirilən mətbuat konfransında ölkəsinin nüvə hüququndan hansı formada istifadə etməsinin özünə aid olduğunu bildirib. Onun sözlərinə görə, 1970-ci ildə Nüvə Silahlarının Yayılmamasına dair Sazişə üzv olduqdan sonra zənginləşdirmə İranın hüququnun ayrılmaz hissəsi kimi tanınıb. Bəqai əlavə edib ki, NPT müqaviləsində onun ölçüsü və yaxud faizinə toxunulmayıb. Əsas məqam bir ölkənin nüvə enerjisindən dinc məqsədlər üçün istifadə etməsinə əminlik yaratmasıdır. Xatırladaq ki, BMT Baş katibi Antonio Quterreş Doha Dialoq Forumunda İranın 3,67 faizlik uranı zənginləşdirməsinin rəsmən tanınmasını istəyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/337\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Nüvə #BMT #XİN",
   "tg_caption": "🏛 İranın nüvə hüququndan hansı formada istifadə etməsi özünə aiddir\n\nİran Xarici İşlər Nazirliyinin mətbuat katibi Tehranda keçirilən mətbuat konfransında ölkənin nüvə hüququndan necə istifadə etməsinin özünə aid olduğunu açıqlayıb. Nümayəndə qeyd edib ki, 1970-ci ildə Nüvə Silahlarının Yayılmamasına dair Sazişə (NPT müqaviləsi) üzv olunduqdan sonra zənginləşdirmə İranın hüququnun ayrılmaz hissəsi olaraq tanınıb.\n\nBəqai bildirib ki, NPT müqaviləsində onun ölçüsü və yaxud faizinə heç toxunulmayıb. Onun sözlərinə görə, önəmli olan məqam bir ölkənin nüvə enerjisindən dinc məqsədlər üçün istifadə etməsinə əminlik yaranmasıdır.\n\nXatırladaq ki, son günlər BMT Baş katibi Antonio Quterreş Doha Dialoq Forumunda İranın 3,67 faizlik uranı zənginləşdirməsinin rəsmən tanınmasını istəyib. Eyni zamanda, İranda 400 kiloqramdan çox 60 faizlik zənginləşdirilmiş uranın mövcud olduğu bildirilir.",
   "custom_source": "",
   "src_name": "Trend.az",
   "id": "20261207-140202-05-p",
   "kind": "post",
-  "image": "posts/20261207-140202-05-p.jpg"
+  "image": "posts/20261207-140202-05-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/337",
+  "published_at": "2026-12-07T10:45:57.389605+00:00",
+  "instagram_id": "18086042174715443",
+  "permalink": "https://www.instagram.com/p/DgpPveGmkbe/"
  },
  {
   "created": "2026-12-07T10:24:00.840197+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İranın nüvə hüququndan hansı formada istifadə etməsi özünə aiddir",
   "summary": "İran Xarici İşlər Nazirliyinin mətbuat katibi ölkənin nüvə hüququndan necə istifadə etməsinin özünə aid olduğunu bildirib. O qeyd edib ki, zənginləşdirmə İranın hüququnun ayrılmaz hissəsidir.",
@@ -20108,6 +20123,36 @@
   "src_name": "Trend.az",
   "id": "20261207-140202-05-s",
   "kind": "story",
-  "image": "posts/20261207-140202-05-s.jpg"
+  "image": "posts/20261207-140202-05-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T10:46:08.069709+00:00",
+  "instagram_id": "18156870517549416",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-07T10:46:10.787133+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Nargilə dairəsində yeni yolötürücü tikiləcək",
+  "summary": "Bakıda Nargilə dairəsi yaxınlığında yeni yolötürücü inşa ediləcək. Layihə 8 Noyabr prospektindən Ramiz Quliyev küçəsinə birbaşa keçid yaradacaq. Tikinti işləri Dövlət Proqramı çərçivəsində həyata keçiriləcək.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568207/nargile-dairesinde-yeni-yoloturucu-tikilecek.html",
+  "sensitive": false,
+  "caption": "Nargilə dairəsində yeni yolötürücü tikiləcək\n\nBakının Nargilə dairəsi kimi tanınan ərazisində nəqliyyat infrastrukturunun təkmilləşdirilməsi istiqamətində yeni layihəyə start verilir. Azərbaycan Avtomobil Yolları Dövlət Agentliyindən verilən məlumata görə, 8 Noyabr prospektindən Ramiz Quliyev küçəsinə birbaşa keçidi təmin edəcək yeni yolötürücü inşa olunacaq. Uzunluğu 135 metr olan üçaşırımlı bu qurğunun tikintisi müvafiq Dövlət Proqramı çərçivəsində nəzərdə tutulub. Mövcud vəziyyətdə sürücülər yarımdairəvi dönmə hissəsindən istifadə etməli olurlar ki, bu da pik saatlarda ərazidə sıxlıq yaradır. Yeni yolötürücü nəqliyyat axınlarının ayrılmasına və qovşağın yükünün azalmasına xidmət edəcək. Həmçinin Qədir Məmmədov küçəsinin infrastrukturu yenilənəcək və Cavanşir küçəsi ilə əlaqə bərpa edilərək alternativ marşrut yaradılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Nargilədairəsi #Yolötürücü #AAYDA #BakıNəqliyyat",
+  "tg_caption": "🚗 Bakıda Nargilə dairəsində yeni yolötürücü tikiləcək\n\nBakıda Nargilə dairəsi kimi tanınan ərazidə 8 Noyabr prospektindən Ramiz Quliyev küçəsinə birbaşa keçidi təmin edəcək yeni yolötürücü inşa ediləcək. Azərbaycan Avtomobil Yolları Dövlət Agentliyindən bildirilib ki, uzunluğu 135 metr olan üçaşırımlı yolötürücünün tikintisi \"Bakı şəhərində və ətraf ərazilərdə nəqliyyat infrastrukturunun təkmilləşdirilməsinə dair 2025–2030-cu illər üçün Dövlət Proqramı\" çərçivəsində nəzərdə tutulub.\n\nHazırda 8 Noyabr prospektindən Ramiz Quliyev küçəsinə getmək üçün sürücülər yarımdairəvi dönmə hissəsindən istifadə edir və əsas axına qoşulmaq üçün gözləməli olurlar. Bu nöqtədə yerli və tranzit nəqliyyat axınlarının birləşməsi pik saatlarda sıxlığı artırır. Yeni yolötürücü birbaşa keçid yaradacaq, nəqliyyat axınlarının ayrılmasına və qovşağın yükünün azalmasına imkan verəcək.\n\nLayihə çərçivəsində Qədir Məmmədov küçəsinin yol infrastrukturu yenilənəcək və ",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261207-140202-03-r",
+  "kind": "reel",
+  "video": "20261207-140202-03-r.mp4",
+  "voiceover": "Bakıda Nargilə dairəsi yaxınlığında yeni yolötürücü tikiləcək. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına görə, uzunluğu 135 metr olan üçaşırımlı qurğu 8 Noyabr prospektindən Ramiz Quliyev küçəsinə birbaşa keçid yaradacaq. Layihə nəqliyyat sıxlığının azaldılmasına və alternativ marşrutların yaradılmasına xidmət edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIQ3GsWiMTMreRng31ATi-XFASyFJ0eAAJHIWsbyd6xSNHUpHYQqG6HAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261207-140202-03-r.jpg"
  }
 ]
