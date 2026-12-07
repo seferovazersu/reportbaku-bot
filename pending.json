@@ -20055,7 +20055,12 @@
   "created": "2026-12-07T16:28:23.527833+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRGmsW4atlWL-CqsQEfKQFUFmCXYXcAAJqJGsbyd6xSHTKNLP0G3WZAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "MƏDƏNİYYƏT",
   "headline": "Məryəm Əlizadə: Teatr layihələri irsimizin gənclərə çatdırılmasına xidmət edir",
   "summary": "Teatrşünas Məryəm Əlizadə \"Teatr yaddaşımız\" layihəsinin əhəmiyyətindən danışıb. O, layihənin teatr irsinin gənc nəslə ötürülməsində mühüm rol oynadığını bildirib.",
@@ -20077,7 +20082,8 @@
   "source_title": "Məryəm Əlizadə: Bu cür layihələr teatr irsimizin gənc nəslə çatdırılmasına xidmət edir",
   "link": "https://azertag.az/xeber/meryem_elizade_bu_cur_layiheler_teatr_irsimizin_genc_nesle_chatdirilmasina_xidmet_edir-4541160",
   "sensitive": false,
-  "card_id": 4376
+  "card_id": 4376,
+  "card_sent": true
  },
  {
   "id": "20261207-202823-02",
@@ -20085,7 +20091,12 @@
   "created": "2026-12-07T16:28:23.527833+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRG2sW4cXkhS0nn4dLH1tyYL6TSaJBAAJrJGsbyd6xSILN5tgwpeHHAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın bir sıra küçə və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi şəhərin müxtəlif istiqamətlərində yaranan vəziyyətlə bağlı məlumat yayıb.",
@@ -20104,6 +20115,7 @@
   "source_title": "Bakıda axşam tıxacı: 27 yol keçilməz oldu",
   "link": "https://publika.az/news/neqliyyat/652000.html",
   "sensitive": false,
-  "card_id": 4377
+  "card_id": 4377,
+  "card_sent": true
  }
 ]
