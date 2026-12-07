@@ -918,7 +918,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 154,
+  "count": 156,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20018,14 +20018,14 @@
  },
  {
   "created": "2026-12-07T03:48:43.025803+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Siqaret çəkmək qripə yoluxma riskini 3,7 dəfə artırır",
   "summary": "Honkonq Universitetinin alimləri siqaret çəkməyin qripə yoluxma riskinə təsirini araşdırıblar. Tədqiqatın nəticələrinə görə, 50 yaşdan yuxarı siqaret çəkənlərdə yoluxma ehtimalı digərləri ilə müqayisədə 3,7 dəfə çoxdur.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/saghlamliq/651868.html",
   "sensitive": true,
-  "caption": "Siqaret çəkmək qripə yoluxma riskini 3,7 dəfə artırır\n\nSiqaret çəkmək tənəffüs yolu xəstəliklərinə, xüsusilə də qripə yoluxma riskini əhəmiyyətli dərəcədə artıra bilər. Honkonq Universitetinin apardığı elmi araşdırma nəticəsində məlum olub ki, 50 yaşdan yuxarı siqaret çəkən şəxslərin ailə üzvlərindən biri qripə yoluxduqda, həmin şəxslərin A virusuna yoluxma ehtimalı siqareti tərgitmiş və ya heç vaxt çəkməmiş yaşıdları ilə müqayisədə 3,7 dəfə yüksəkdir. Tədqiqatçılar 2006-2017-ci illərdə ailə üzvlərində qrip təsdiqlənmiş 635 ailənin məlumatlarını təhlil ediblər. Xəstələrlə təmasda olan şəxslər doqquz günədək müşahidə olunub və təkrar müayinələrdən keçiblər. Alimlərin fikrincə, yaşla əlaqədar immun sistemində baş verən dəyişikliklər tütün tüstüsünün mənfi təsirini gücləndirə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #qrip #siqaret #saglamliq #arastirma",
+  "caption": "Siqaret çəkmək qripə yoluxma riskini 3,7 dəfə artırır\n\nSiqaret çəkmək tənəffüs yolu xəstəliklərinə, xüsusilə də qripə yoluxma riskini əhəmiyyətli dərəcədə artıra bilər. Honkonq Universitetinin apardığı elmi araşdırma nəticəsində məlum olub ki, 50 yaşdan yuxarı siqaret çəkən şəxslərin ailə üzvlərindən biri qripə yoluxduqda, həmin şəxslərin A virusuna yoluxma ehtimalı siqareti tərgitmiş və ya heç vaxt çəkməmiş yaşıdları ilə müqayisədə 3,7 dəfə yüksəkdir. Tədqiqatçılar 2006-2017-ci illərdə ailə üzvlərində qrip təsdiqlənmiş 635 ailənin məlumatlarını təhlil ediblər. Xəstələrlə təmasda olan şəxslər doqquz günədək müşahidə olunub və təkrar müayinələrdən keçiblər. Alimlərin fikrincə, yaşla əlaqədar immun sistemində baş verən dəyişikliklər tütün tüstüsünün mənfi təsirini gücləndirə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/316\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #qrip #siqaret #saglamliq #arastirma",
   "tg_caption": "🚬 Honkonq Universitetinin alimləri siqaret çəkməyin qripə yoluxma riskinə təsirini araşdırıblar. Tədqiqatın nəticələrinə əsasən, 50 yaşdan yuxarı siqaret çəkən şəxslərin ailə üzvlərindən biri qripə yoluxduqda, onların da virusa yoluxma ehtimalı siqareti tərgitmiş və ya heç vaxt çəkməmiş yaşıdları ilə müqayisədə 3,7 dəfə çoxdur.\n\nMütəxəssislər 2006–2017-ci illərdə Honkonqda ailə üzvlərində qripin laborator müayinələrlə təsdiqləndiyi 635 ailə üzrə toplanmış məlumatları təhlil ediblər. Xəstə ilə eyni evdə yaşayan və təmasda olan şəxslər doqquz günədək müşahidə olunub, həmçinin təkrar müayinələr üçün burun və boğaz yaxmaları götürülüb. \n\nAlimlər ehtimal edirlər ki, yaşla əlaqədar immun sistemində yaranan təbii dəyişikliklər tütün tüstüsünün tənəffüs yollarının müdafiə mexanizmlərinə mənfi təsirini gücləndirə bilər. Lakin araşdırma zamanı iştirakçıların gündə neçə siqaret çəkdikləri barədə tam məlumat əldə olunmadığı üçün siqaret sayının ris",
   "custom_source": "",
   "id": "20261207-074314-01-r",
@@ -20039,11 +20039,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-074314-01-r.jpg"
+  "cover": "20261207-074314-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/316",
+  "published_at": "2026-12-07T03:52:26.251304+00:00",
+  "instagram_id": "18119697335522534",
+  "permalink": "https://www.instagram.com/reel/DgogZDqvkqy/"
  },
  {
   "created": "2026-12-07T03:48:43.025803+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Siqaret çəkmək qripə yoluxma riskini 3,7 dəfə artırır",
   "summary": "Honkonq Universitetinin alimləri siqaret çəkməyin qripə yoluxma riskinə təsirini araşdırıblar. Tədqiqatın nəticələrinə görə, 50 yaşdan yuxarı siqaret çəkənlərdə yoluxma ehtimalı digərləri ilə müqayisədə 3,7 dəfə çoxdur.",
@@ -20055,7 +20059,10 @@
   "custom_source": "",
   "id": "20261207-074314-01-s",
   "kind": "story",
-  "image": "posts/20261207-074314-01-s.jpg"
+  "image": "posts/20261207-074314-01-s.jpg",
+  "published_at": "2026-12-07T03:52:37.664263+00:00",
+  "instagram_id": "18144957169627271",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T03:49:15.231199+00:00",
@@ -20075,14 +20082,14 @@
  },
  {
   "created": "2026-12-07T03:49:15.231199+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şəmkirdə uşaq tir tüfəngindən açılan atəşlə qardaşını yaralayıb",
   "summary": "Şəmkir rayonunda on yaşlı uşaq babasına məxsus tir tüfəngindən ehtiyatsızlıqdan atəş açaraq səkkiz yaşlı qardaşına xəsarət yetirib. Yaralanan azyaşlı xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
   "source_note": "Mənbə: Daxili İşlər Nazirliyi",
   "link": "https://t.me/polisazerbaycan/7143",
   "sensitive": true,
-  "caption": "Şəmkirdə uşaq tir tüfəngindən açılan atəşlə qardaşını yaralayıb\n\nŞəmkir rayonunda silahın ehtiyatsız saxlanılması ağır nəticəyə səbəb olub. Dekabrın 6-da saat 18 radələrində on yaşlı uşaq babasına məxsus tir tüfəngindən ehtiyatsızlıqdan atəş açaraq səkkiz yaşlı qardaşına xəsarət yetirib. Hadisədən sonra azyaşlı dərhal xəstəxanaya çatdırılıb. Polis əməkdaşları tərəfindən tir tüfəngi götürülüb və araşdırma başladılıb. Mütəxəssislər valideynlərə və silah sahiblərinə xəbərdarlıq edərək bildirirlər ki, silahlar uşaqların əli çatmayan kilidli yerlərdə saxlanılmalıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəmkir #DİN #Xəbərlər",
+  "caption": "Şəmkirdə uşaq tir tüfəngindən açılan atəşlə qardaşını yaralayıb\n\nŞəmkir rayonunda silahın ehtiyatsız saxlanılması ağır nəticəyə səbəb olub. Dekabrın 6-da saat 18 radələrində on yaşlı uşaq babasına məxsus tir tüfəngindən ehtiyatsızlıqdan atəş açaraq səkkiz yaşlı qardaşına xəsarət yetirib. Hadisədən sonra azyaşlı dərhal xəstəxanaya çatdırılıb. Polis əməkdaşları tərəfindən tir tüfəngi götürülüb və araşdırma başladılıb. Mütəxəssislər valideynlərə və silah sahiblərinə xəbərdarlıq edərək bildirirlər ki, silahlar uşaqların əli çatmayan kilidli yerlərdə saxlanılmalıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/317\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəmkir #DİN #Xəbərlər",
   "tg_caption": "🚨 Şəmkir rayonunda silahın ehtiyatsız saxlanılması səbəbindən bədbəxt hadisə baş verib.\n\nDekabrın 6-da saat 18 radələrində on yaşlı uşaq babasına məxsus tir tüfəngindən ehtiyatsızlıqdan atəş açaraq səkkiz yaşlı qardaşına xəsarət yetirib. Hadisədən dərhal sonra azyaşlı xəstəxanaya yerləşdirilib. Polis tərəfindən hadisə yerindəki tir tüfəngi götürülüb və araşdırma aparılır.\n\nDaxili İşlər Nazirliyi valideynlərə və silah sahiblərinə müraciət edərək təhlükəsizlik qaydalarına riayət etməyə çağırıb. Bildirilib ki, silahlar boş vəziyyətdə, uşaqların əli çatmayan kilidli yerlərdə və seyflərdə saxlanılmalıdır. Bir anlıq diqqətsizlik uşaqların həyat və sağlamlığı üçün ciddi təhlükə yarada bilər.",
   "custom_source": "",
   "id": "20261207-074314-02-r",
@@ -20096,11 +20103,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-074314-02-r.jpg"
+  "cover": "20261207-074314-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/317",
+  "published_at": "2026-12-07T03:53:18.770264+00:00",
+  "instagram_id": "18164646415500348",
+  "permalink": "https://www.instagram.com/reel/DgogezvsrXy/"
  },
  {
   "created": "2026-12-07T03:49:15.231199+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şəmkirdə uşaq tir tüfəngindən açılan atəşlə qardaşını yaralayıb",
   "summary": "Şəmkir rayonunda on yaşlı uşaq babasına məxsus tir tüfəngindən ehtiyatsızlıqdan atəş açaraq səkkiz yaşlı qardaşına xəsarət yetirib. Yaralanan azyaşlı xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
@@ -20112,7 +20123,10 @@
   "custom_source": "",
   "id": "20261207-074314-02-s",
   "kind": "story",
-  "image": "posts/20261207-074314-02-s.jpg"
+  "image": "posts/20261207-074314-02-s.jpg",
+  "published_at": "2026-12-07T03:53:29.867251+00:00",
+  "instagram_id": "18145725007712610",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T03:49:37.211265+00:00",
