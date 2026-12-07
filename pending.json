@@ -19948,26 +19948,61 @@
   "id": "20261208-003603-u",
   "kind": "news",
   "created": "2026-12-07T20:36:03.014745+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı.\nMənbə TRT Haber",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb",
+  "summary": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Hadisə ilə bağlı əlavə təfərrüatlar açıqlanmayıb.",
+  "caption_text": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma hərəkət iştirakçıları üçün çətinliklər yaradıb. Sürücülərin ehtiyatsızlığı və yolların təmizlənməməsi səbəbindən qəza qeydə alınıb. Hadisə yerinə aid digər detallar hələ ki məlum deyil.",
+  "voiceover": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində avtomobillər qəzaya uğrayıb. Sürücülər qarlı yolda hərəkət edərkən çətinliklərlə üzləşiblər. Hadisə nəticəsində dəyən ziyan və xəsarət alanlar barədə məlumat verilməyib.",
+  "hashtags": [
+   "#İstanbul",
+   "#qəza",
+   "#qaryağışı",
+   "#dünyaxəbərləri"
+  ],
+  "highlight": [
+   "İstanbul",
+   "qəza"
+  ],
+  "source_note": "",
+  "source_title": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı.\nMənbə TRT Haber",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma yollarda hərəkəti çətinləşdirib. Sürücülər sürüşkən yolda irəliləməyə çalışarkən idarəetməni itiriblər. Hadisə ilə bağlı xəsarət alanlar barədə hələ ki rəsmi məlumat verilməyib. Aidiyyəti qurumlar tərəfindən yollarda təmizləmə və duzlama işləri həyata keçirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T20:36:43.189576+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb",
+  "summary": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Hadisə ilə bağlı əlavə təfərrüatlar açıqlanmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb\n\nİstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma hərəkət iştirakçıları üçün çətinliklər yaradıb. Sürücülərin ehtiyatsızlığı və yolların təmizlənməməsi səbəbindən qəza qeydə alınıb. Hadisə yerinə aid digər detallar hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #qəza #qaryağışı #dünyaxəbərləri",
+  "tg_caption": "🚨 İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma yollarda hərəkəti çətinləşdirib. Sürücülər sürüşkən yolda irəliləməyə çalışarkən idarəetməni itiriblər. Hadisə ilə bağlı xəsarət alanlar barədə hələ ki rəsmi məlumat verilməyib. Aidiyyəti qurumlar tərəfindən yollarda təmizləmə və duzlama işləri həyata keçirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-003603-u-r",
+  "kind": "reel",
+  "video": "20261208-003603-u-r.mp4",
+  "voiceover": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində avtomobillər qəzaya uğrayıb. Sürücülər qarlı yolda hərəkət edərkən çətinliklərlə üzləşiblər. Hadisə nəticəsində dəyən ziyan və xəsarət alanlar barədə məlumat verilməyib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIRQmsXGGoDzdrrkGNbMx6Czjdd8ntKAAJztAACyd65SB0VTratwoALPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı.\nMənbə TRT Haber",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261208-003603-u-r.jpg"
  }
 ]
