@@ -18302,7 +18302,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 20,
+  "count": 21,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19915,14 +19915,14 @@
  },
  {
   "created": "2026-12-07T20:29:58.003326+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qubada iki avtomobil toqquşub, xəsarət alan var",
   "summary": "Quba rayonunda iki nəqliyyat vasitəsinin toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində xəsarət alan şəxs qeydə alınıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Qubada iki avtomobil toqquşub, xəsarət alan var\n\nQuba rayonunda avtoqəza baş verib. Rayon ərazisində iki avtomobilin toqquşması nəticəsində xəsarət alan şəxs olduğu bildirilib. Faktla bağlı müvafiq araşdırmalar aparılır. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #YolQəzası",
+  "caption": "Qubada iki avtomobil toqquşub, xəsarət alan var\n\nQuba rayonunda avtoqəza baş verib. Rayon ərazisində iki avtomobilin toqquşması nəticəsində xəsarət alan şəxs olduğu bildirilib. Faktla bağlı müvafiq araşdırmalar aparılır. Hadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/353\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #YolQəzası",
   "tg_caption": "🚨 Quba rayonunda iki avtomobilin toqquşması ilə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. Qəza nəticəsində bir nəfər xəsarət alıb. Əraziyə təcili yardım və digər aidiyyəti qurumların əməkdaşları gəlib. Qəzanın başvermə səbəbləri ilə bağlı araşdırma aparılır. Sürücülərdən yollarda diqqətli olmaları və hərəkət qaydalarına riayət etmələri xahiş olunur.",
   "custom_source": "",
   "src_name": "",
@@ -19937,6 +19937,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261208-002915-u-r.jpg"
+  "cover": "20261208-002915-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/353",
+  "published_at": "2026-12-07T20:32:10.287867+00:00",
+  "instagram_id": "18157375546538192",
+  "permalink": "https://www.instagram.com/reel/DgqSyn1x9Au/"
  }
 ]
