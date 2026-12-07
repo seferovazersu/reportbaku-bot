@@ -918,7 +918,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 156,
+  "count": 157,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -20146,14 +20146,14 @@
  },
  {
   "created": "2026-12-07T03:49:37.211265+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Hizbullah tərəfdarları Beyrut hava limanına gedən yolu bağlayıb",
   "summary": "Hizbullah tərəfdarları Beyrut hava limanı istiqamətindəki avtomobil yolunu bağlayıblar. Hadisə yerinə ordu qüvvələri cəlb olunub, qarşıdurmalarda yaralanan hərbçi və jandarmların sayı 113 nəfərə çatıb.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1378916.html",
   "sensitive": true,
-  "caption": "Hizbullah tərəfdarları Beyrut hava limanına gedən yolu bağlayıb\n\n\"Hizbullah\" tərəfdarları Beyrutun cənubunda yerləşən Rəfiq Həriri adına beynəlxalq hava limanına aparan avtomobil yolunu bağlayıblar. Etirazçılar tikinti tullantıları və qum daşıyan azı 20 yük maşınından istifadə edərək yolda torpaq səddi yaradıblar. Həmçinin Kamil Şamun adına Olimpiya stadionunun yaxınlığındakı avtomobil yolunun bir hissəsinin də bağlandığı bildirilib. Baş verənlərdən sonra əraziyə ordu xüsusi təyinatlıları və buldozerlər göndərilib. Livandakı qarşıdurmalar zamanı xəsarət alan hərbçi və jandarmların ümumi sayı 113-ə çatıb. Prezident Cozef Aun tərəfləri fikir ayrılıqlarını dialoq yolu ilə həll etməyə və gərginliyi artıran addımlardan çəkinməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Hizbullah #Beyrut #Livan",
+  "caption": "Hizbullah tərəfdarları Beyrut hava limanına gedən yolu bağlayıb\n\n\"Hizbullah\" tərəfdarları Beyrutun cənubunda yerləşən Rəfiq Həriri adına beynəlxalq hava limanına aparan avtomobil yolunu bağlayıblar. Etirazçılar tikinti tullantıları və qum daşıyan azı 20 yük maşınından istifadə edərək yolda torpaq səddi yaradıblar. Həmçinin Kamil Şamun adına Olimpiya stadionunun yaxınlığındakı avtomobil yolunun bir hissəsinin də bağlandığı bildirilib. Baş verənlərdən sonra əraziyə ordu xüsusi təyinatlıları və buldozerlər göndərilib. Livandakı qarşıdurmalar zamanı xəsarət alan hərbçi və jandarmların ümumi sayı 113-ə çatıb. Prezident Cozef Aun tərəfləri fikir ayrılıqlarını dialoq yolu ilə həll etməyə və gərginliyi artıran addımlardan çəkinməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/319\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Hizbullah #Beyrut #Livan",
   "tg_caption": "🚨 \"Hizbullah\" tərəfdarları Beyrutun cənubundakı Rəfiq Həriri adına beynəlxalq hava limanına gedən avtomobil yolunu bağlayıblar. Etirazçılar tikinti tullantıları və qum daşıyan azı 20 yük maşınından istifadə edərək yolda torpaq səddi yaradıblar. Eyni zamanda Kamil Şamun adına Olimpiya stadionunun yaxınlığındakı avtomobil yolunun bir hissəsinin də keçidi bağlanıb.\n\nYaranmış vəziyyətlə əlaqədar əraziyə ordu xüsusi təyinatlıları və buldozerlər göndərilib. Livanda baş verən qarşıdurmalar zamanı yaralanan hərbçi və jandarmların sayı 113 nəfərə çatıb. Prezident Cozef Aun tərəfləri fikir ayrılıqlarını dialoq yolu ilə həll etməyə və gərginliyi artıran addımlardan çəkinməyə çağırıb.",
   "custom_source": "",
   "id": "20261207-074314-03-r",
@@ -20167,11 +20167,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-074314-03-r.jpg"
+  "cover": "20261207-074314-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/319",
+  "published_at": "2026-12-07T04:08:43.748645+00:00",
+  "instagram_id": "18122575640061086",
+  "permalink": "https://www.instagram.com/reel/DgoiPjlBCcJ/"
  },
  {
   "created": "2026-12-07T03:49:37.211265+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Hizbullah tərəfdarları Beyrut hava limanına gedən yolu bağlayıb",
   "summary": "Hizbullah tərəfdarları Beyrut hava limanı istiqamətindəki avtomobil yolunu bağlayıblar. Hadisə yerinə ordu qüvvələri cəlb olunub, qarşıdurmalarda yaralanan hərbçi və jandarmların sayı 113 nəfərə çatıb.",
@@ -20183,6 +20187,9 @@
   "custom_source": "",
   "id": "20261207-074314-03-s",
   "kind": "story",
-  "image": "posts/20261207-074314-03-s.jpg"
+  "image": "posts/20261207-074314-03-s.jpg",
+  "published_at": "2026-12-07T04:09:01.377467+00:00",
+  "instagram_id": "17990769207122115",
+  "permalink": ""
  }
 ]
