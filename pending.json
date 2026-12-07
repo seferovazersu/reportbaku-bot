@@ -19801,7 +19801,7 @@
  },
  {
   "created": "2026-12-07T20:14:14.291790+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Delta Telekom-un baş direktoru Ramazan Vəliyev vəzifəsindən azad edilib",
   "summary": "Azərbaycanın əsas provayderlərindən olan Delta Telekom şirkətində rəhbərlik dəyişib. Baş direktor Ramazan Vəliyev və bir neçə rəhbər şəxs işdən çıxarılıb.",
@@ -19814,6 +19814,10 @@
   "src_name": "",
   "id": "20261208-001340-u-s",
   "kind": "story",
-  "image": "posts/20261208-001340-u-s.jpg"
+  "image": "posts/20261208-001340-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T20:16:20.401875+00:00",
+  "instagram_id": "18366149188218170",
+  "permalink": ""
  }
 ]
