@@ -525,7 +525,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 157,
+  "count": 160,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -19915,14 +19915,14 @@
  },
  {
   "created": "2026-12-07T04:26:07.951837+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Türkiyənin 30 vilayətində əlverişli olmayan hava şəraiti səbəbindən dərslər dayandırıldı",
   "summary": "Türkiyədə əlverişsiz hava şəraiti ilə əlaqədar dekabrın 7-də 30 vilayətdə məktəblərdə tədris bir günlük dayandırılıb. Bəzi vilayətlərdə isə həssas qrupdan olan dövlət işçiləri inzibati məzuniyyətə buraxılıblar.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/region/651873.html",
   "sensitive": false,
-  "caption": "Türkiyənin 30 vilayətində əlverişli olmayan hava şəraiti səbəbindən dərslər dayandırıldı\n\nTürkiyədə əlverişsiz hava şəraiti ilə əlaqədar 30 vilayətdə məktəblərdə dərslər dayandırılıb. Meteoroloji qiymətləndirmələrə əsasən, bəzi bölgələrdə güclü qar yağacağı gözlənilir. Daxili işlər naziri Mustafa Çiftçi hava şəraiti səbəbindən 11 vilayətin bütün ərazisində, digər 19 vilayətin isə bəzi rayonlarında tədrisin bir günlük təxirə salındığını açıqlayıb. Bayburt, Düzcə, Ərzurum, Gümüşhanə, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğdə və Sivasda bütün məktəblərdə dərslər keçirilməyəcək. Bundan əlavə, bəzi vilayətlərdə dövlət qurumlarında çalışan müharibə veteranları, əlillər, hamilə qadınlar və xroniki xəstəliklərdən əziyyət çəkən əməkdaşlar inzibati məzuniyyətə göndəriliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Türkiyə #qar #təhsil #hava",
+  "caption": "Türkiyənin 30 vilayətində əlverişli olmayan hava şəraiti səbəbindən dərslər dayandırıldı\n\nTürkiyədə əlverişsiz hava şəraiti ilə əlaqədar 30 vilayətdə məktəblərdə dərslər dayandırılıb. Meteoroloji qiymətləndirmələrə əsasən, bəzi bölgələrdə güclü qar yağacağı gözlənilir. Daxili işlər naziri Mustafa Çiftçi hava şəraiti səbəbindən 11 vilayətin bütün ərazisində, digər 19 vilayətin isə bəzi rayonlarında tədrisin bir günlük təxirə salındığını açıqlayıb. Bayburt, Düzcə, Ərzurum, Gümüşhanə, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğdə və Sivasda bütün məktəblərdə dərslər keçirilməyəcək. Bundan əlavə, bəzi vilayətlərdə dövlət qurumlarında çalışan müharibə veteranları, əlillər, hamilə qadınlar və xroniki xəstəliklərdən əziyyət çəkən əməkdaşlar inzibati məzuniyyətə göndəriliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/320\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Türkiyə #qar #təhsil #hava",
   "tg_caption": "❄️ Türkiyədə əlverişsiz hava şəraiti səbəbindən dekabrın 7-də 30 vilayətdə məktəblərdə dərslər bir günlük dayandırılıb. Meteoroloji qiymətləndirmələrə görə, ölkə ərazisində güclü qar yağacağı gözlənilir.\n\nTürkiyənin daxili işlər naziri Mustafa Çiftçi hava şəraiti ilə əlaqədar 11 vilayətin bütün ərazisində, digər 19 vilayətin isə yalnız bəzi rayonlarında tədrisin təxirə salındığını açıqlayıb. Bayburt, Düzcə, Ərzurum, Gümüşhanə, Karaman, Kırşehir, Kocaeli, Malatya, Nevşehir, Niğdə və Sivasda bütün məktəblər bağlı olacaq.\n\nAdana, Adıyaman, Afyonqarahisar, Bitlis, Bolu, Çanaqqala, Elazığ, Giresun, Kahramanmaraş, Kastamonu, Kayseri, Konya, Mersin, Ordu, Sakarya, Samsun, Sinop, Tokat və Yozqat vilayətlərinin isə yalnız müəyyən rayonlarında dərslər keçirilməyəcək.\n\nHəmçinin bəzi vilayətlərdə dövlət qurumlarında çalışan müharibə veteranları, əlillər, hamilə qadınlar, xroniki xəstəliyi olanlar və uşaq bağçalarına, reabilitasiya mərkəzlərinə gedə",
   "custom_source": "",
   "id": "20261207-082341-01-r",
@@ -19936,11 +19936,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-082341-01-r.jpg"
+  "cover": "20261207-082341-01-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/320",
+  "published_at": "2026-12-07T04:29:25.824433+00:00",
+  "instagram_id": "18118821185166530",
+  "permalink": "https://www.instagram.com/reel/DgoknH_uZLa/"
  },
  {
   "created": "2026-12-07T04:26:07.951837+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Türkiyənin 30 vilayətində əlverişli olmayan hava şəraiti səbəbindən dərslər dayandırıldı",
   "summary": "Türkiyədə əlverişsiz hava şəraiti ilə əlaqədar dekabrın 7-də 30 vilayətdə məktəblərdə tədris bir günlük dayandırılıb. Bəzi vilayətlərdə isə həssas qrupdan olan dövlət işçiləri inzibati məzuniyyətə buraxılıblar.",
@@ -19952,7 +19956,10 @@
   "custom_source": "",
   "id": "20261207-082341-01-s",
   "kind": "story",
-  "image": "posts/20261207-082341-01-s.jpg"
+  "image": "posts/20261207-082341-01-s.jpg",
+  "published_at": "2026-12-07T04:29:40.174797+00:00",
+  "instagram_id": "18114710783194480",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T04:26:37.126748+00:00",
@@ -19972,14 +19979,14 @@
  },
  {
   "created": "2026-12-07T04:26:37.126748+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rusiya imperatorunun şəxsi samovarı Nyu-Yorkda hərraca çıxarılır",
   "summary": "Rusiya imperatoru III Aleksandra məxsus şəxsi samovar və qədim sənət əsərləri Nyu-Yorkda hərraca çıxarılır. Satışa çıxarılan əşyalar arasında XVII əsrə aid Vladimir Məryəm Ana ikonası da yer alır.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/dunya/rusiya-imperatorunun-sexsi-samovari-nyu-yorkda-fantastik-qiymete-satisa-cixarilir-foto",
   "sensitive": false,
-  "caption": "Rusiya imperatorunun şəxsi samovarı Nyu-Yorkda hərraca çıxarılır\n\nRusiya imperatoru III Aleksandra məxsus şəxsi samovar Nyu-Yorkda hərraca çıxarılır. Hərrac zamanı imperatora aid bu unikal əşya ilə yanaşı, digər qiymətli sənət nümunələri də təqdim olunacaq. Tədbirdə nümayiş olunacaq nadir əsərlər sırasında XVII əsrə aid edilən Vladimir Məryəm Ana ikonası da var. Qədim əşyaların kolleksiyaçılar tərəfindən böyük maraqla qarşılanacağı gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Hərrac #NyuYork #TarixiƏşya",
+  "caption": "Rusiya imperatorunun şəxsi samovarı Nyu-Yorkda hərraca çıxarılır\n\nRusiya imperatoru III Aleksandra məxsus şəxsi samovar Nyu-Yorkda hərraca çıxarılır. Hərrac zamanı imperatora aid bu unikal əşya ilə yanaşı, digər qiymətli sənət nümunələri də təqdim olunacaq. Tədbirdə nümayiş olunacaq nadir əsərlər sırasında XVII əsrə aid edilən Vladimir Məryəm Ana ikonası da var. Qədim əşyaların kolleksiyaçılar tərəfindən böyük maraqla qarşılanacağı gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/321\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Hərrac #NyuYork #TarixiƏşya",
   "tg_caption": "🏛 Rusiya imperatoru III Aleksandra məxsus şəxsi samovar Nyu-Yorkda hərraca çıxarılır. Nüfuzlu satış zamanı müxtəlif qədim sənət əsərləri də alıcılara təqdim olunacaq.\n\nEksponatlar arasında xüsusi diqqət çəkən nadir nümunələrdən biri də XVII əsrə aid edilən Vladimir Məryəm Ana ikonasıdır. Tarixi əhəmiyyət daşıyan bu əşyaların hərracda yüksək qiymətə satılacağı ehtimal edilir. Kolleksiyaçılar üçün nəzərdə tutulan bu satış dünya incəsənət ictimaiyyətinin diqqət mərkəzindədir.",
   "custom_source": "",
   "id": "20261207-082341-02-r",
@@ -19993,11 +20000,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-082341-02-r.jpg"
+  "cover": "20261207-082341-02-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/321",
+  "published_at": "2026-12-07T04:31:18.353562+00:00",
+  "instagram_id": "18025003661728175",
+  "permalink": "https://www.instagram.com/reel/Dgok1Rrhs9n/"
  },
  {
   "created": "2026-12-07T04:26:37.126748+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rusiya imperatorunun şəxsi samovarı Nyu-Yorkda hərraca çıxarılır",
   "summary": "Rusiya imperatoru III Aleksandra məxsus şəxsi samovar və qədim sənət əsərləri Nyu-Yorkda hərraca çıxarılır. Satışa çıxarılan əşyalar arasında XVII əsrə aid Vladimir Məryəm Ana ikonası da yer alır.",
@@ -20009,7 +20020,10 @@
   "custom_source": "",
   "id": "20261207-082341-02-s",
   "kind": "story",
-  "image": "posts/20261207-082341-02-s.jpg"
+  "image": "posts/20261207-082341-02-s.jpg",
+  "published_at": "2026-12-07T04:31:29.100811+00:00",
+  "instagram_id": "18021108860987138",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T04:27:03.453192+00:00",
@@ -20029,14 +20043,14 @@
  },
  {
   "created": "2026-12-07T04:27:03.453192+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ Ədliyyə Nazirliyinin təyyarəsi Moskvaya uçub",
   "summary": "ABŞ Ədliyyə Nazirliyinə məxsus təyyarə Riqa şəhərindən Moskvaya uçuş həyata keçirib. Rusiya paytaxtında bir saatdan bir qədər çox qalan hava gəmisi yenidən Latviyaya qayıdıb.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124565936",
   "sensitive": false,
-  "caption": "ABŞ Ədliyyə Nazirliyinin təyyarəsi Moskvaya uçub\n\nABŞ Ədliyyə Nazirliyinə məxsus Boeing 757-200 markalı təyyarə Riqa şəhərindən Rusiyanın paytaxtı Moskvaya səfər edib. Bundan sonra təyyarə yenidən Latviya istiqamətində geri qayıdıb. Uçuşun səbəbləri və detalları barədə hələ ki rəsmi açıqlama verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Moskva #Riqa #Latviya",
+  "caption": "ABŞ Ədliyyə Nazirliyinin təyyarəsi Moskvaya uçub\n\nABŞ Ədliyyə Nazirliyinə məxsus Boeing 757-200 markalı təyyarə Riqa şəhərindən Rusiyanın paytaxtı Moskvaya səfər edib. Bundan sonra təyyarə yenidən Latviya istiqamətində geri qayıdıb. Uçuşun səbəbləri və detalları barədə hələ ki rəsmi açıqlama verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/322\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Moskva #Riqa #Latviya",
   "tg_caption": "✈️ ABŞ Ədliyyə Nazirliyinə məxsus Boeing 757-200 markalı təyyarə Riqa şəhərindən Moskvaya uçub. \n\nReuters agentliyinin məlumatına əsasən, hava gəmisi Rusiya paytaxtında bir saatdan bir qədər çox qalıb və daha sonra Latviyaya geri dönüb. Sözügedən uçuşun hansı məqsədlə həyata keçirildiyi h hələ ki açıqlanmır. Hadisə beynəlxalq KİV-lərin diqqətini çəkib, lakin rəsmi qurumlar tərəfindən hələlik əlavə təfərrüat verilməyib.",
   "custom_source": "",
   "id": "20261207-082341-03-r",
@@ -20050,11 +20064,15 @@
     "type": "photo"
    }
   ],
-  "cover": "20261207-082341-03-r.jpg"
+  "cover": "20261207-082341-03-r.jpg",
+  "tg_link": "https://t.me/reportbaku_news/322",
+  "published_at": "2026-12-07T04:32:11.539065+00:00",
+  "instagram_id": "18201840466358798",
+  "permalink": "https://www.instagram.com/reel/Dgok7RChkLa/"
  },
  {
   "created": "2026-12-07T04:27:03.453192+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ Ədliyyə Nazirliyinin təyyarəsi Moskvaya uçub",
   "summary": "ABŞ Ədliyyə Nazirliyinə məxsus təyyarə Riqa şəhərindən Moskvaya uçuş həyata keçirib. Rusiya paytaxtında bir saatdan bir qədər çox qalan hava gəmisi yenidən Latviyaya qayıdıb.",
@@ -20066,6 +20084,9 @@
   "custom_source": "",
   "id": "20261207-082341-03-s",
   "kind": "story",
-  "image": "posts/20261207-082341-03-s.jpg"
+  "image": "posts/20261207-082341-03-s.jpg",
+  "published_at": "2026-12-07T04:32:28.844796+00:00",
+  "instagram_id": "18158307364496443",
+  "permalink": ""
  }
 ]
