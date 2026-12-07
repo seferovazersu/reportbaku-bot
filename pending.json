@@ -19943,5 +19943,31 @@
   "published_at": "2026-12-07T20:32:10.287867+00:00",
   "instagram_id": "18157375546538192",
   "permalink": "https://www.instagram.com/reel/DgqSyn1x9Au/"
+ },
+ {
+  "id": "20261208-003603-u",
+  "kind": "news",
+  "created": "2026-12-07T20:36:03.014745+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı.\nMənbə TRT Haber",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIRQmsXGGoDzdrrkGNbMx6Czjdd8ntKAAJztAACyd65SB0VTratwoALPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İstanbul'da kar yağışının ardından kayganlaşan yolda ilerlemeye çalışan araçlar kaza yaptı.\nMənbə TRT Haber",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
