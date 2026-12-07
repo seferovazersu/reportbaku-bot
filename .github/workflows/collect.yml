@@ -1,6 +1,6 @@
 name: Xeber topla
 
-# Yalnız əl ilə işə salınır (Actions -> Run workflow). Hər dəfə YALNIZ 1 xəbər tapıb Telegram-a "xəbər kartı"
+# Yalnız əl ilə işə salınır (Actions -> Run workflow). Hər dəfə 3 xəbər tapıb Telegram-a "xəbər kartı"
 # kimi göndərir. Şəkil/video göndərib "Hazırla" basandan sonra qalanını "Duymeleri yoxla" iş axını edir.
 on:
   workflow_dispatch:
@@ -40,7 +40,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          ANNOUNCE_COUNT: "3"
+          ANNOUNCE_COUNT: "5"
         run: python announce_news.py
 
       - name: Nəticəni repoda saxla
