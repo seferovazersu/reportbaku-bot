@@ -18397,7 +18397,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 17,
+  "count": 18,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19809,14 +19809,14 @@
  },
  {
   "created": "2026-12-07T19:08:44.800672+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Müğənni Slava appendisit səbəbindən təcili xəstəxanaya yerləşdirilib",
   "summary": "Rusiyalı ifaçı Slava səhhətində yaranan problemlə əlaqədar xəstəxanaya aparılıb. O, əməliyyat olunacağını və qarşıdakı tədbirlərin təxirə salındığını bildirib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Müğənni Slava appendisit səbəbindən təcili xəstəxanaya yerləşdirilib\n\nRusiyalı müğənni Slava (Anastasiya Slanevskaya) appendisitin kəskinləşməsi səbəbi ilə təcili olaraq xəstəxanaya yerləşdirilib. Sənətçi bu barədə özünün Telegram kanalındakı paylaşımında məlumat verib.\n\nOnun sözlərinə görə, yaxın vaxtlarda cərrahiyyə əməliyyatı həyata keçiriləcək. Səhhətində yaranan problemlə əlaqədar olaraq bütün konsertləri, çəkilişləri və televiziya proqramları təxirə salınıb.\n\nİfaçı ağrılara baxmayaraq dörd gün səhnəyə çıxmağa davam etdiyini, yalnız bundan sonra həkimə müraciət etdiyini qeyd edib. O, pərəstişkarlarından dəstək gözlədiyini bildirərək ruhdan düşməməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Slava #müğənni #xəstəxana #şoubiznes",
+  "caption": "Müğənni Slava appendisit səbəbindən təcili xəstəxanaya yerləşdirilib\n\nRusiyalı müğənni Slava (Anastasiya Slanevskaya) appendisitin kəskinləşməsi səbəbi ilə təcili olaraq xəstəxanaya yerləşdirilib. Sənətçi bu barədə özünün Telegram kanalındakı paylaşımında məlumat verib.\n\nOnun sözlərinə görə, yaxın vaxtlarda cərrahiyyə əməliyyatı həyata keçiriləcək. Səhhətində yaranan problemlə əlaqədar olaraq bütün konsertləri, çəkilişləri və televiziya proqramları təxirə salınıb.\n\nİfaçı ağrılara baxmayaraq dörd gün səhnəyə çıxmağa davam etdiyini, yalnız bundan sonra həkimə müraciət etdiyini qeyd edib. O, pərəstişkarlarından dəstək gözlədiyini bildirərək ruhdan düşməməyə çağırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/350\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Slava #müğənni #xəstəxana #şoubiznes",
   "tg_caption": "🚨 Rusiyalı müğənni Slava (Anastasiya Slanevskaya) appendisitin kəskinləşməsi səbəbindən təcili olaraq xəstəxana həkimlərinə müraciət edib və tibb müəssisəsinə yerləşdirilib. Sənətçi bu barədə özünün Telegram kanalında məlumat yayıb.\n\nOnun sözlərinə görə, yaxın vaxtlarda cərrahiyyə əməliyyatı keçirəcək. Səhhətindəki problemlər səbəbindən planlaşdırılan konsertləri, çəkilişləri və televiziya proqramları təxirə salınıb. Müğənni ağrılara baxmayaraq dörd gün səhnəyə çıxdığını, yalnız bundan sonra həkimə müraciət etdiyini diqqətə çatdırıb. Sonda o, pərəstişkarlarından dəstək istəyərək ruhdan düşməməyə çağırıb.",
   "custom_source": "",
   "src_name": "",
@@ -19831,6 +19831,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261207-225138-u-r.jpg"
+  "cover": "20261207-225138-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/350",
+  "published_at": "2026-12-07T20:06:31.549767+00:00",
+  "instagram_id": "18031762790933588",
+  "permalink": "https://www.instagram.com/reel/DgqP2yAN6n7/"
  }
 ]
