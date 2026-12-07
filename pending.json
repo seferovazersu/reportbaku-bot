@@ -19879,5 +19879,31 @@
   "published_at": "2026-12-07T20:25:50.463696+00:00",
   "instagram_id": "18086659874357338",
   "permalink": "https://www.instagram.com/reel/DgqSC_aIZJY/"
+ },
+ {
+  "id": "20261208-002915-u",
+  "kind": "news",
+  "created": "2026-12-07T20:29:15.702606+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIRPWsXFux-0803_ruRmDCJU62zycPnAAJttAACyd65SH85sl9DgDyEPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qubada iki avtomobil toqquşub, xəsarət alan var.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
