@@ -18950,7 +18950,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 12,
+  "count": 13,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20008,24 +20008,29 @@
  },
  {
   "created": "2026-12-07T14:37:36.125469+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib",
   "summary": "Ədliyyə naziri Fərid Əhmədova ali xüsusi rütbə təqdim olunub. Ona II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib\n\nAzərbaycan Respublikasının ədliyyə nazirinə yeni ali xüsusi rütbə verilib.\n\nƏldə olunan məlumata əsasən, ədliyyə naziri Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri ali xüsusi rütbəsi verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #FəridƏhmədov #ƏdliyyəNazirliyi #XüsusiRütbə",
+  "caption": "Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib\n\nAzərbaycan Respublikasının ədliyyə nazirinə yeni ali xüsusi rütbə verilib.\n\nƏldə olunan məlumata əsasən, ədliyyə naziri Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri ali xüsusi rütbəsi verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/344\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #FəridƏhmədov #ƏdliyyəNazirliyi #XüsusiRütbə",
   "tg_caption": "🏛 Ədliyyə naziri Fərid Əhmədova ali xüsusi rütbə verilib.\n\nPaylaşılan rəsmi məlumata əsasən, Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri ali xüsusi rütbəsi təqdim olunub. Bu barədə müvafiq qərar qəbul edilib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261207-182724-u-p",
   "kind": "post",
-  "image": "posts/20261207-182724-u-p.jpg"
+  "image": "posts/20261207-182724-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/344",
+  "published_at": "2026-12-07T14:45:29.521391+00:00",
+  "instagram_id": "18573140947077731",
+  "permalink": "https://www.instagram.com/p/DgprKrpGjrr/"
  },
  {
   "created": "2026-12-07T14:37:36.125469+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Fərid Əhmədova II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib",
   "summary": "Ədliyyə naziri Fərid Əhmədova ali xüsusi rütbə təqdim olunub. Ona II dərəcəli dövlət ədliyyə müşaviri rütbəsi verilib.",
@@ -20038,6 +20043,10 @@
   "src_name": "",
   "id": "20261207-182724-u-s",
   "kind": "story",
-  "image": "posts/20261207-182724-u-s.jpg"
+  "image": "posts/20261207-182724-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T14:45:45.367216+00:00",
+  "instagram_id": "18122017480807307",
+  "permalink": ""
  }
 ]
