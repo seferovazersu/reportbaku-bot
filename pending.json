@@ -16119,11 +16119,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-06T17:57:26.353548+00:00",
-  "date": "2026-12-07",
-  "warn80": true,
+  "date": "2026-12-08",
+  "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -19824,26 +19826,53 @@
   "id": "20261208-002214-u",
   "kind": "news",
   "created": "2026-12-07T20:22:14.191038+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIROGsXFUpdzhcu1BhkkiLllZgJOmazAAJltAACyd65SMPD1AwwJTLHPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələlə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsin",
+  "summary": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "caption_text": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "voiceover": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hac",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T20:23:46.333493+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsin",
+  "summary": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsin\n\nAzərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-002214-u-r",
+  "kind": "reel",
+  "video": "20261208-002214-u-r.mp4",
+  "voiceover": "Azərbaycan Prezidentinin köməkçisi - Prezident Administrasiyasının Xarici siyasət məsələləri şöbəsinin müdiri Hikmət Hacıyev Şuşa ilə bağlı paylaşım edib.\n\nHikmət Hacıyev \"X\" sosial şəbəkə hesabındakı paylaşımında yazıb:\n\n\"Şuşa bütün fəsillərdə gözəldir\".",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIROGsXFUpdzhcu1BhkkiLllZgJOmazAAJltAACyd65SMPD1AwwJTLHPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261208-002214-u-r.jpg"
  }
 ]
