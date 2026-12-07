@@ -18302,7 +18302,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 21,
+  "count": 22,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19981,14 +19981,14 @@
  },
  {
   "created": "2026-12-07T20:36:43.189576+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb",
   "summary": "İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Hadisə ilə bağlı əlavə təfərrüatlar açıqlanmayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb\n\nİstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma hərəkət iştirakçıları üçün çətinliklər yaradıb. Sürücülərin ehtiyatsızlığı və yolların təmizlənməməsi səbəbindən qəza qeydə alınıb. Hadisə yerinə aid digər detallar hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #qəza #qaryağışı #dünyaxəbərləri",
+  "caption": "İstanbulda qarlı yolda avtomobillər qəzaya uğrayıb\n\nİstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma hərəkət iştirakçıları üçün çətinliklər yaradıb. Sürücülərin ehtiyatsızlığı və yolların təmizlənməməsi səbəbindən qəza qeydə alınıb. Hadisə yerinə aid digər detallar hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/354\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #qəza #qaryağışı #dünyaxəbərləri",
   "tg_caption": "🚨 İstanbulda qar yağışından sonra yolların sürüşkən olması nəticəsində nəqliyyat vasitələri qəza törədib. Qarın yaratdığı əlverişsiz hava şəraiti və buzlanma yollarda hərəkəti çətinləşdirib. Sürücülər sürüşkən yolda irəliləməyə çalışarkən idarəetməni itiriblər. Hadisə ilə bağlı xəsarət alanlar barədə hələ ki rəsmi məlumat verilməyib. Aidiyyəti qurumlar tərəfindən yollarda təmizləmə və duzlama işləri həyata keçirilir.",
   "custom_source": "",
   "src_name": "",
@@ -20003,6 +20003,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261208-003603-u-r.jpg"
+  "cover": "20261208-003603-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/354",
+  "published_at": "2026-12-07T20:38:14.916596+00:00",
+  "instagram_id": "18129751055312652",
+  "permalink": "https://www.instagram.com/reel/DgqTfA0g5mT/"
  }
 ]
