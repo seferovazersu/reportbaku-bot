@@ -19509,7 +19509,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 4,
+  "count": 6,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19958,24 +19958,29 @@
  },
  {
   "created": "2026-12-07T10:23:44.124024+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Cozef Şumunov: ABŞ ilə strateji tərəfdaşlıq Azərbaycan üçün yeni imkanlar açır",
   "summary": "Azərbaycan ilə ABŞ arasında Hərtərəfli Strateji Tərəfdaşlıq haqqında Xartiyanın imzalanması ikitərəfli əlaqələrdə mühüm mərhələdir. Ekspert Cozef Şumunovun sözlərinə görə, bu proses müdafiə, texnologiya və regional bağlantı sahəsində əməkdaşlığı genişləndirir.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/cozef_sumunov_abs_ile_strateji_terefdasliq_azerbaycan_uchun_mudafie_texnologiya_ve_regional_baglanti_imkanlarini_genislendirir-4540362",
   "sensitive": false,
-  "caption": "Cozef Şumunov: ABŞ ilə strateji tərəfdaşlıq Azərbaycan üçün yeni imkanlar açır\n\nAzərbaycan və ABŞ münasibətlərinin Hərtərəfli Strateji Tərəfdaşlıq səviyyəsinə yüksəldilməsi ikitərəfli əlaqələrdə yeni mərhələnin başlanğıcı kimi dəyərləndirilir. Prezident İlham Əliyevin ABŞ lideri Donald Trampın dəvəti ilə Vaşinqtona işgüzar səfəri və imzalanan sənədlər iki ölkə arasında əməkdaşlığın inkişafına təkan verir. Topçubaşov Mərkəzinin tədqiqatçısı Cozef Şumunov bildirib ki, Ağ Evdə imzalanan Xartiya və əldə olunan razılaşmalar ölkəmizin beynəlxalq mövqeyini möhkəmləndirir. Sənəddə regional təhlükəsizlik öhdəlikləri, ticarət məsələləri, eləcə də Orta Dəhliz və TRIPP layihəsinin inkişafı əksini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #StratejiTərəfdaşlıq",
+  "caption": "Cozef Şumunov: ABŞ ilə strateji tərəfdaşlıq Azərbaycan üçün yeni imkanlar açır\n\nAzərbaycan və ABŞ münasibətlərinin Hərtərəfli Strateji Tərəfdaşlıq səviyyəsinə yüksəldilməsi ikitərəfli əlaqələrdə yeni mərhələnin başlanğıcı kimi dəyərləndirilir. Prezident İlham Əliyevin ABŞ lideri Donald Trampın dəvəti ilə Vaşinqtona işgüzar səfəri və imzalanan sənədlər iki ölkə arasında əməkdaşlığın inkişafına təkan verir. Topçubaşov Mərkəzinin tədqiqatçısı Cozef Şumunov bildirib ki, Ağ Evdə imzalanan Xartiya və əldə olunan razılaşmalar ölkəmizin beynəlxalq mövqeyini möhkəmləndirir. Sənəddə regional təhlükəsizlik öhdəlikləri, ticarət məsələləri, eləcə də Orta Dəhliz və TRIPP layihəsinin inkişafı əksini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/334\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #StratejiTərəfdaşlıq",
   "tg_caption": "🏛 Azərbaycan ilə ABŞ arasında münasibətlərin Hərtərəfli Strateji Tərəfdaşlıq səviyyəsinə yüksəldilməsi ikitərəfli əlaqələrdə yeni mərhələnin başlanğıcıdır.\n\nPrezident İlham Əliyevin ABŞ Prezidenti Donald Trampın dəvəti ilə Vaşinqtona işgüzar səfəri çərçivəsində Xartiya imzalanıb. Topçubaşov Mərkəzinin tədqiqatçısı Cozef Şumunov qeyd edib ki, bu proseslər Azərbaycanın beynəlxalq mövqeyinin möhkəmləndirilməsi, müdafiə və iqtisadi əməkdaşlığın genişləndirilməsi üçün yeni imkanlar yaradır. Sənəddə regional təhlükəsizlik öhdəlikləri, ticarət, Orta Dəhliz və TRIPP layihəsinin inkişafı mühüm yer tutur. Həmçinin iqtisadi investisiyalar, super intellekt və rəqəmsal infrastruktur sahəsində birgə layihələrin həyata keçirilməsi nəzərdə tutulur.",
   "custom_source": "",
   "src_name": "AZƏRTAC",
   "id": "20261207-140202-01-p",
   "kind": "post",
-  "image": "posts/20261207-140202-01-p.jpg"
+  "image": "posts/20261207-140202-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/334",
+  "published_at": "2026-12-07T10:28:41.531794+00:00",
+  "instagram_id": "18149895883591334",
+  "permalink": "https://www.instagram.com/p/DgpNxwpGjg_/"
  },
  {
   "created": "2026-12-07T10:23:44.124024+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Cozef Şumunov: ABŞ ilə strateji tərəfdaşlıq Azərbaycan üçün yeni imkanlar açır",
   "summary": "Azərbaycan ilə ABŞ arasında Hərtərəfli Strateji Tərəfdaşlıq haqqında Xartiyanın imzalanması ikitərəfli əlaqələrdə mühüm mərhələdir. Ekspert Cozef Şumunovun sözlərinə görə, bu proses müdafiə, texnologiya və regional bağlantı sahəsində əməkdaşlığı genişləndirir.",
@@ -19988,28 +19993,37 @@
   "src_name": "AZƏRTAC",
   "id": "20261207-140202-01-s",
   "kind": "story",
-  "image": "posts/20261207-140202-01-s.jpg"
+  "image": "posts/20261207-140202-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T10:28:59.012211+00:00",
+  "instagram_id": "18136342537817078",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T10:23:49.789942+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Moldova MDB qarşısında olan borcunu ödəyəcək",
   "summary": "Moldova MDB qarşısındakı borc məbləği dəqiqləşdirildikdən sonra ödəniş edəcək. Ölkənin xarici işlər naziri Mixay Popşoy bildirib ki, məqsəd qurumdan borclu ayrılmamaqdır.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/400546",
   "sensitive": false,
-  "caption": "Moldova MDB qarşısında olan borcunu ödəyəcək\n\nMoldova MDB qarşısında yaranan borcunu məbləğ dəqiqləşdirildikdən sonra ödəyəcək. Ölkənin baş nazir müavini və xarici işlər naziri Mixay Popşoy bildirib ki, qurumun Katibliyindən son cavab gözlənilir. Popşoy qeyd edib ki, yekun məbləğ məlum olduqdan və tərəflər bunu razılaşdırdıqdan sonra borc ödniləcək. Onun sözlərinə görə, əsas məqsəd təşkilatdan hər hansı borc və hüquqi çətinlik qalmadan ayrılmaqdır. Qeyd edək ki, MDB-nin baş katibi Sergey Lebedev daha əvvəl Moldovanın bir neçə milyon dollar borcu olduğunu açıqlamışdı. Moldova tərəfi isə borcun təxminən 100 min dollar təşkil etdiyini bildirib. Fərq ölkənin uzun müddətdir təşkilatın işində iştirak etməməsi ilə əlaqədardır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Moldova #MDB",
+  "caption": "Moldova MDB qarşısında olan borcunu ödəyəcək\n\nMoldova MDB qarşısında yaranan borcunu məbləğ dəqiqləşdirildikdən sonra ödəyəcək. Ölkənin baş nazir müavini və xarici işlər naziri Mixay Popşoy bildirib ki, qurumun Katibliyindən son cavab gözlənilir. Popşoy qeyd edib ki, yekun məbləğ məlum olduqdan və tərəflər bunu razılaşdırdıqdan sonra borc ödniləcək. Onun sözlərinə görə, əsas məqsəd təşkilatdan hər hansı borc və hüquqi çətinlik qalmadan ayrılmaqdır. Qeyd edək ki, MDB-nin baş katibi Sergey Lebedev daha əvvəl Moldovanın bir neçə milyon dollar borcu olduğunu açıqlamışdı. Moldova tərəfi isə borcun təxminən 100 min dollar təşkil etdiyini bildirib. Fərq ölkənin uzun müddətdir təşkilatın işində iştirak etməməsi ilə əlaqədardır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/335\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Moldova #MDB",
   "tg_caption": "🏛 Moldova MDB qarşısında olan borcunu məbləğ tam dəqiqləşdirildikdən sonra ödəyəcək.\n\nÖlkənin baş nazir müavini və xarici işlər naziri Mixay Popşoy bildirib ki, qurumun Katibliyi ilə aparılan müzakirələrdən sonra yekun cavab gözlənilir. \"Comoq, bizə bu borcu ödəmək lazım gələcək ki, təşkilatdan heç bir borc və hüquqi çətinlik olmadan çıxaq\", - deyə nazir qeyd edib.\n\nBir müddət əvvəl Mədəniyyət və digər sahələr üzrə MDB-nin baş katibi Sergey Lebedev Moldovanın bir neçə milyon dollar məbləğində borc yığdığını bəyan etmişdi. Moldovalı nazir isə borcun təqribən 100 min dollar həcmində olduğunu bildirib. Rəsmi Kişinyovun hesablamalarındakı fərq illərdir təşkilatın işində iştirak etməməsi və həmin dövrün ödənişini nəzərdə tutmaması ilə izah olunur.\n\nXatırladaq ki, 2020-ci ildə prezident seçkilərində Mayya Sandunun qələbəsindən sonra Moldovanın xarici siyasət kursu Avropaya inteqrasiya istiqamətində dəyişib. 2026-cı ilin aprelində ölkə MDB-nin",
   "custom_source": "",
   "src_name": "Haqqin.az",
   "id": "20261207-140202-02-p",
   "kind": "post",
-  "image": "posts/20261207-140202-02-p.jpg"
+  "image": "posts/20261207-140202-02-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/335",
+  "published_at": "2026-12-07T10:29:10.000763+00:00",
+  "instagram_id": "17959589421270798",
+  "permalink": "https://www.instagram.com/p/DgpN1TBmkxy/"
  },
  {
   "created": "2026-12-07T10:23:49.789942+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Moldova MDB qarşısında olan borcunu ödəyəcək",
   "summary": "Moldova MDB qarşısındakı borc məbləği dəqiqləşdirildikdən sonra ödəniş edəcək. Ölkənin xarici işlər naziri Mixay Popşoy bildirib ki, məqsəd qurumdan borclu ayrılmamaqdır.",
@@ -20022,7 +20036,11 @@
   "src_name": "Haqqin.az",
   "id": "20261207-140202-02-s",
   "kind": "story",
-  "image": "posts/20261207-140202-02-s.jpg"
+  "image": "posts/20261207-140202-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-07T10:29:18.763263+00:00",
+  "instagram_id": "18135026734702452",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T10:23:55.348731+00:00",
