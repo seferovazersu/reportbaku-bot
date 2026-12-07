@@ -18330,8 +18330,10 @@
   "date": "2026-12-07",
   "warn80": true,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -20197,14 +20199,9 @@
   "id": "20261207-094941-03",
   "kind": "news",
   "created": "2026-12-07T05:49:41.387409+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIQqWsWSv4zAkWYXcr5Vj1L0A_qOZYuAAIbswACyd6xSJHmbOcLKG8ZPQQ",
-    "type": "video"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb",
   "summary": "Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən yol-nəqliyyat hadisəsinin görüntüləri yayımlanıb. Araşdırma zamanı məlum olub ki, piyada qırmızı işıqda yolu keçib.",
@@ -20226,7 +20223,11 @@
   "link": "https://www.qafqazinfo.az/news/detail/bakida-hekimin-olduyu-dehsetli-qezanin-anbaan-goruntuleri-530995",
   "sensitive": true,
   "card_id": 4261,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261207-094941-04",
@@ -20392,5 +20393,31 @@
   "id": "20261207-094941-05-s",
   "kind": "story",
   "image": "posts/20261207-094941-05-s.jpg"
+ },
+ {
+  "created": "2026-12-07T06:00:55.469127+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb",
+  "summary": "Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən yol-nəqliyyat hadisəsinin görüntüləri yayımlanıb. Araşdırma zamanı məlum olub ki, piyada qırmızı işıqda yolu keçib.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/bakida-hekimin-olduyu-dehsetli-qezanin-anbaan-goruntuleri-530995",
+  "sensitive": true,
+  "caption": "Baş DYP İdarəsi tanınmış həkimin ölümü ilə nəticələnən qəzanın görüntülərini yayıb\n\nBaş Dövlət Yol Polisi İdarəsi Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən ağır yol-nəqliyyat hadisəsinin görüntülərini paylaşıb. Qəza gecə saat 02:30 radələrində Nəsimi rayonu ərazisindəki Bakıxanov küçəsində qeydə alınıb. Sürücünün idarə etdiyi avtomobil yolu keçən piyadanı vurub. Yayılan kadrlardan məlum olub ki, həkim işıqforun piyadalar üçün qırmızı, avtomobillər üçün isə yaşıl işığında yolu keçib. Xəstəxanaya yerləşdirilsə də, onun həyatını xilas etmək mümkün olmayıb. Qurum ötən həftəsonu ölümlə nəticələnən qəzaların hamısının piyadavurma ilə bağlı və sutkanın qaranlıq vaxtı baş verdiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DYP #YolQəzası #Xəbərlər",
+  "tg_caption": "🚨 Baş Dövlət Yol Polisi İdarəsi Bakıda tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən yol-nəqliyyat hadisəsinin videogörüntülərini yayıb.\n\nHadisə gecə saat 02:30 radələrində Nəsimi rayonu ərazisində baş verib. Görüntülərdən məlum olub ki, İ.Mahalov Bakıxanov küçəsində işıqforun piyadalar üçün qırmızı, avtomobillər üçün yaşıl işığında yolu keçib. Seymur Xəlilovun idarə etdiyi \"Gelly\" markalı avtomobil piyadanı vurub. Xəstəxanaya çatdırılmasına baxmayaraq, onun həyatını xilas etmək mümkün olmayıb.\n\nQurumdan bildirilib ki, ötən həftəsonu ölümlə nəticələnən 4 yol-nəqliyyat hadisəsinin hamısı piyadavurma ilə əlaqədar olub və qaranlıq vaxt qeydə alınıb. Paytaxtın Xəzər, Nəsimi, həmçinin Astara, Tərtər, Quba və Abşeron rayonlarındakı hadisələr zamanı sürücülərlə yanaşı, piyadaların da təhlükəsizlik qaydalarına əməl etməməsinin acı sonluq yaratdığı vurğulanıb.",
+  "custom_source": "",
+  "id": "20261207-094941-03-r",
+  "kind": "reel",
+  "video": "20261207-094941-03-r.mp4",
+  "voiceover": "Baş DYP İdarəsi tanınmış həkim İslam Mahalovun ölümü ilə nəticələnən qəzanın görüntülərini yayıb. Görüntülərdən məlum olub ki, həkim Bakıxanov küçəsində işıqforun qırmızı işığında yolu keçib. Gecə saatlarında baş verən hadisə zamanı avtomobil piyadanı vurub. Xəstəxanaya yerləşdirilən həkimin həyatını xilas etmək mümkün olmayıb.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIQqWsWSv4zAkWYXcr5Vj1L0A_qOZYuAAIbswACyd6xSJHmbOcLKG8ZPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261207-094941-03-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIQqWsWSv4zAkWYXcr5Vj1L0A_qOZYuAAIbswACyd6xSJHmbOcLKG8ZPQQ"
  }
 ]
