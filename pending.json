@@ -525,7 +525,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 160,
+  "count": 163,
   "created": "2026-11-30T06:23:59.969721+00:00"
  },
  {
@@ -18583,8 +18583,10 @@
   "date": "2026-12-07",
   "warn80": true,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -20124,12 +20126,13 @@
   "id": "20261207-093224-02",
   "kind": "news",
   "created": "2026-12-07T05:32:24.805592+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": false,
   "media": [
    {
     "file_id": "AgACAgIAAxkBAAIQjmsWRWTrDrWWmIv70KILHznNZm9DAALLH2sbyd6xSNJhF3hbt9KFAQADAgADeQADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20261207-093224-02/1.jpg"
    }
   ],
   "category": "HADİSƏ",
@@ -20154,7 +20157,10 @@
   "link": "https://www.qafqazinfo.az/news/detail/range-rover-defelerle-asdi-video-530994",
   "sensitive": true,
   "card_id": 4233,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  },
  {
   "id": "20261207-093224-03",
@@ -20263,23 +20269,27 @@
  },
  {
   "created": "2026-12-07T05:37:14.056949+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi şəhərin müxtəlif istiqamətlərində yollarda tıxac yarandığını açıqlayıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/neqliyyat/651875.html",
   "sensitive": false,
-  "caption": "Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakının bir sıra əsas yollarında nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Xüsusilə Bakı-Sumqayıt şosesi, Ziya Bünyadov, Heydər Əliyev və Tbilisi prospektləri, eləcə də digər əsas istiqamətlərdə sıxlıq müşahidə olunur. Sürücülərdən yollarda diqqətli olmaları və hərəkət istiqamətlərinə uyğun alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #tıxac #NİİM #nəqliyyat",
+  "caption": "Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakının bir sıra əsas yollarında nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Xüsusilə Bakı-Sumqayıt şosesi, Ziya Bünyadov, Heydər Əliyev və Tbilisi prospektləri, eləcə də digər əsas istiqamətlərdə sıxlıq müşahidə olunur. Sürücülərdən yollarda diqqətli olmaları və hərəkət istiqamətlərinə uyğun alternativ marşrutlardan istifadə etmələri tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/323\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #tıxac #NİİM #nəqliyyat",
   "tg_caption": "🚗 Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzi paytaxt yollarındakı cari vəziyyətlə bağlı məlumat yayıb. Bildirilib ki, şəhərin müxtəlif istiqamətlərində, o cümlədən Bakı-Sumqayıt şosesi, Binəqədi şosesi, Ziya Bünyadov, Heydər Əliyev, Tbilisi və 8 Noyabr prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur.\n\nHəmçinin Alı Mustafaev, Əbdülvahab Salamzadə, Yusif Səfərov, Afiyəddin Cəlilov, Üzeyir Hacıbəyli, Neftçilər, Rəşid Behbudov və Xətai prospekti ilə küçələrdə də nəqliyyatın hərəkətində ləngimələr qeydə alınıb. Sürücülərdən yollarda maksimum diqqətli olmaları xahiş olunur.",
   "custom_source": "",
   "id": "20261207-093224-01-p",
   "kind": "post",
-  "image": "posts/20261207-093224-01-p.jpg"
+  "image": "posts/20261207-093224-01-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/323",
+  "published_at": "2026-12-07T05:38:17.561800+00:00",
+  "instagram_id": "18137512984754069",
+  "permalink": "https://www.instagram.com/p/DgosiRXDYvV/"
  },
  {
   "created": "2026-12-07T05:37:14.056949+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın əsas küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi şəhərin müxtəlif istiqamətlərində yollarda tıxac yarandığını açıqlayıb.",
@@ -20291,27 +20301,34 @@
   "custom_source": "",
   "id": "20261207-093224-01-s",
   "kind": "story",
-  "image": "posts/20261207-093224-01-s.jpg"
+  "image": "posts/20261207-093224-01-s.jpg",
+  "published_at": "2026-12-07T05:38:36.664036+00:00",
+  "instagram_id": "18135501271691998",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T05:37:26.028012+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Dünyanın varlı şəxsləri qlobal fəlakətlərə qarşı sığınacaqlar tikdirirlər",
   "summary": "Məlumata görə, dünyanın ən varlı insanları qlobal fəlakət ehtimalına qarşı xüsusi bunkirlər hazırlayırlar. Onlar arasında Mark Zukerberq, Sem Altman və digər tanınmış simalar yer alırlar.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/400508",
   "sensitive": false,
-  "caption": "Dünyanın varlı şəxsləri qlobal fəlakətlərə qarşı sığınacaqlar tikdirirlər\n\nDünyanın varlı insanları qlobal fəlakət ehtimalına qarşı xüsusi sığınacaqlar tikdirirlər. Məsələn, Mark Zukerberq Havayda nəhəng şəxsi kompleks, o cümlədən ərzaq ehtiyatı və muxtar enerjisi olan bunkir inşa etdirir. OpenAI şirkətinin rəhbəri Sem Altman isə qlobal fövqəladə vəziyyət zamanı Yeni Zelandiyaya getməyi planlaşdırır. Bəzi milyarderlər isə yerüstü sığınacaqlar əvəzinə kosmosun mənimsənilməsinə üstünlük verirlər. İlon Mask və Ceff Bezos bəşəriyyətin gələcək xilasını Marsda və kosmosda yaşayış məskənlərinin yaradılmasında görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Milyarderlər #Texnologiya #Xəbərlər",
+  "caption": "Dünyanın varlı şəxsləri qlobal fəlakətlərə qarşı sığınacaqlar tikdirirlər\n\nDünyanın varlı insanları qlobal fəlakət ehtimalına qarşı xüsusi sığınacaqlar tikdirirlər. Məsələn, Mark Zukerberq Havayda nəhəng şəxsi kompleks, o cümlədən ərzaq ehtiyatı və muxtar enerjisi olan bunkir inşa etdirir. OpenAI şirkətinin rəhbəri Sem Altman isə qlobal fövqəladə vəziyyət zamanı Yeni Zelandiyaya getməyi planlaşdırır. Bəzi milyarderlər isə yerüstü sığınacaqlar əvəzinə kosmosun mənimsənilməsinə üstünlük verirlər. İlon Mask və Ceff Bezos bəşəriyyətin gələcək xilasını Marsda və kosmosda yaşayış məskənlərinin yaradılmasında görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/324\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Milyarderlər #Texnologiya #Xəbərlər",
   "tg_caption": "🌍 Dünyanın ən varlı insanları qlobal fəlakət ehtimalına qarşı xüsusi bunkirlər və sığınacaqlar hazırlayırlar.\n\nBild nəşrinin məlumatına görə, elit bunkirlərin tikintisi ilə məşğul olan şirkətlər son illərdə artan müştəri axını müşahidə edirlər. Xüsusilə, Mark Zukerberq Havayda dəyəri 300 milyon dollar olan nəhəng şəxsi kompleks inşa etdirir. Bu malikanənin tərkibində ərzaq ehtiyatı və müstəqil enerji təchizatı olan bunkir də yerləşir.\n\nBundan başqa, OpenAI-ın rəhbəri Sem Altman Kaliforniyada torpaq sahəsinə sahibdir və qlobal fövqəladə hal baş verdiyi təqdirdə Yeni Zelandiyaya uçmaq barədə razılaşmaları mövcuddur. LinkedIn saytının həmtəsisçisi Rid Hoffman bildirir ki, Silikon vadisinin milyarderlərinin yarıdan çoxunun qlobal fəlakət zamanı yaşamaq üçün təhlükəsiz yerləri var.\n\nTesla və SpaceX şirkətlərinin rəhbəri İlon Mask isə fərqli yanaşma sərgiləyərək bəşəriyyətin uzunmüddətli sağ qalmasını kosmosun öyrənilməsi ilə əlaqələndirir. A",
   "custom_source": "",
   "id": "20261207-093224-04-p",
   "kind": "post",
-  "image": "posts/20261207-093224-04-p.jpg"
+  "image": "posts/20261207-093224-04-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/324",
+  "published_at": "2026-12-07T05:38:54.484995+00:00",
+  "instagram_id": "18090756074313290",
+  "permalink": "https://www.instagram.com/p/DgosmrbDUee/"
  },
  {
   "created": "2026-12-07T05:37:26.028012+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Dünyanın varlı şəxsləri qlobal fəlakətlərə qarşı sığınacaqlar tikdirirlər",
   "summary": "Məlumata görə, dünyanın ən varlı insanları qlobal fəlakət ehtimalına qarşı xüsusi bunkirlər hazırlayırlar. Onlar arasında Mark Zukerberq, Sem Altman və digər tanınmış simalar yer alırlar.",
@@ -20323,27 +20340,34 @@
   "custom_source": "",
   "id": "20261207-093224-04-s",
   "kind": "story",
-  "image": "posts/20261207-093224-04-s.jpg"
+  "image": "posts/20261207-093224-04-s.jpg",
+  "published_at": "2026-12-07T05:39:09.785377+00:00",
+  "instagram_id": "17917451133488633",
+  "permalink": ""
  },
  {
   "created": "2026-12-07T05:37:31.657332+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bölgələrə qar yağıb, nəqliyyatın hərəkətində çətinliklər yaranıb",
   "summary": "Ölkənin şimal-qərb bölgəsinə və İsmayıllı rayonunun dağlıq kəndlərinə qar yağıb. Güclü yağıntı səbəbindən Bakı-Şamaxı avtomobil yolunda hərəkət çətinləşib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/qar-yagir-neqliyyatin-hereketi-cetinlesir-vi-deo",
   "sensitive": false,
-  "caption": "Bölgələrə qar yağıb, nəqliyyatın hərəkətində çətinliklər yaranıb\n\nAzərbaycanda müşahidə olunan qeyri-sabit hava şəraiti fonunda bölgələrə qar, Bakıya isə sulu qar yağıb. Şəki rayonunun bir sıra kəndlərində intensiv qar qeydə alınıb və bəzi yerlərdə qarın hündürlüyü 10 santimetri ötüb. Eyni zamanda İsmayıllı rayonunun dağlıq əraziləri də qarla örtülüb. Güclü yağıntı Bakı-Şamaxı avtomobil yolunda sürücülər üçün çətinliklər yaradıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, bəzi rayonlarda qar örtüyünün hündürlüyü 40 santimetrə çatıb. Sinoptiklər aran rayonlarında havanın 8 dərəcəyədək isti, dağlıq ərazilərdə isə 5 dərəcəyədək şaxta olacağını proqnozlaşdırırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qar #hava #şəki",
+  "caption": "Bölgələrə qar yağıb, nəqliyyatın hərəkətində çətinliklər yaranıb\n\nAzərbaycanda müşahidə olunan qeyri-sabit hava şəraiti fonunda bölgələrə qar, Bakıya isə sulu qar yağıb. Şəki rayonunun bir sıra kəndlərində intensiv qar qeydə alınıb və bəzi yerlərdə qarın hündürlüyü 10 santimetri ötüb. Eyni zamanda İsmayıllı rayonunun dağlıq əraziləri də qarla örtülüb. Güclü yağıntı Bakı-Şamaxı avtomobil yolunda sürücülər üçün çətinliklər yaradıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, bəzi rayonlarda qar örtüyünün hündürlüyü 40 santimetrə çatıb. Sinoptiklər aran rayonlarında havanın 8 dərəcəyədək isti, dağlıq ərazilərdə isə 5 dərəcəyədək şaxta olacağını proqnozlaşdırırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/325\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qar #hava #şəki",
   "tg_caption": "❄️ Ölkə ərazisində müşahidə olunan qeyri-sabit hava şəraiti ilə əlaqədar bölgələrə qar yağışına səbəb olub, Bakıda isə sulu qar qeydə alınıb.\n\nŞəki rayonunun Kiş, Baş Göynük, Şin, Qumux və Baş Layısqı kəndlərində intensiv qar yağması nəticəsində hündürlük 10 santimetrdən çox olub. İsmayıllı rayonunun Girdiman çayından yuxarıda yerləşən kəndləri də qarla örtülüb. Əlverişsiz hava şərati səbəbindən Bakı-Şamaxı avtomobil yolunda nəqliyyatın hərəkətində çətinliklər yaranıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına görə, bəzi rayonlarda qar örtüyünün hündürlüyü 40 santimetrə çatıb. Sinoptiklər aran rayonlarında havanın maksimal temperaturunun 8 dərəcəyədək isti, dağlıq ərazilərdə isə 5 dərəcəyədək şaxta olacağını bildiriblər.",
   "custom_source": "",
   "id": "20261207-093224-05-p",
   "kind": "post",
-  "image": "posts/20261207-093224-05-p.jpg"
+  "image": "posts/20261207-093224-05-p.jpg",
+  "tg_link": "https://t.me/reportbaku_news/325",
+  "published_at": "2026-12-07T05:39:25.812882+00:00",
+  "instagram_id": "18350432455260491",
+  "permalink": "https://www.instagram.com/p/DgosqgvjcHw/"
  },
  {
   "created": "2026-12-07T05:37:31.657332+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bölgələrə qar yağıb, nəqliyyatın hərəkətində çətinliklər yaranıb",
   "summary": "Ölkənin şimal-qərb bölgəsinə və İsmayıllı rayonunun dağlıq kəndlərinə qar yağıb. Güclü yağıntı səbəbindən Bakı-Şamaxı avtomobil yolunda hərəkət çətinləşib.",
@@ -20355,6 +20379,9 @@
   "custom_source": "",
   "id": "20261207-093224-05-s",
   "kind": "story",
-  "image": "posts/20261207-093224-05-s.jpg"
+  "image": "posts/20261207-093224-05-s.jpg",
+  "published_at": "2026-12-07T05:39:43.126923+00:00",
+  "instagram_id": "18091694969510293",
+  "permalink": ""
  }
 ]
