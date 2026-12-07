@@ -1,99 +1,5 @@
 [
  {
-  "id": "20261130-123146-01",
-  "kind": "news",
-  "created": "2026-11-30T08:31:46.727020+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "İDMAN",
-  "headline": "Dünyaca məşhur tennisçi Mariya Şarapova Bakıya gəlib",
-  "summary": "Mariya Şarapova Bakıda keçirilən INMerge İnnovasiya Sammitinin spikerləri sırasındadır. O, sosial şəbəkə hesabında paytaxtımızdan foto yayımlayıb.",
-  "caption_text": "Dünyaca məşhur tennisçi, sahibkar və investor Mariya Şarapova Bakıya səfər edib. İdmançı bu barədə sosial şəbəkə hesabındakı paylaşımında bildirib və paytaxtımızdan foto yayımlayıb. \n\nMariya Şarapova noyabrın 30-dan dekabrın 1-dək Bakıda təşkil olunan INMerge İnnovasiya Sammitinin spikerləri arasında yer alır. Karyerası ərzində beş dəfə “Böyük Dəbilqə” turnirlərinin qalibi olan idmançı, həmçinin Olimpiya Oyunlarının gümüş mükafatçısı və dünya reytinqinin keçmiş lideridir.",
-  "tg_caption": "🎾 Dünyaca məşhur tennisçi, sahibkar və investor Mariya Şarapova Bakıya gəlib. O, bu barədə sosial şəbəkə hesabında paylaşım edərək paytaxtımızdan foto yayımlayıb.\n\nQeyd edək ki, Mariya Şarapova noyabrın 30-dan dekabrın 1-dək Bakıda keçirilən INMerge İnnovasiya Sammitinin spikerləri arasındadır. Karyerası ərzində beş dəfə “Böyük Dəbilqə” turnirlərinin qalibi olan tennisçi, həmçinin 2012-ci il Olimpiya Oyunlarının gümüş mükafatçısı olub və dünya reytinqinin birinci pilləsində qərarlaşıb. İdman karyerasını başa vurduqdan sonra sahibkarlıq və investisiya fəaliyyəti ilə məşğul olan Şarapova “Moncler” şirkətinin direktorlar şurasının üzvüdür.",
-  "voiceover": "Dünyaca məşhur tennisçi Mariya Şarapova Bakıya gəlib. O, sosial şəbəkə hesabında paytaxtımızdan foto paylaşıb. Şarapova Bakıda keçirilən INMerge İnnovasiya Sammitinin spikerləri arasındadır.",
-  "hashtags": [
-   "#MariyaŞarapova",
-   "#Bakı",
-   "#INMerge",
-   "#Tennis"
-  ],
-  "highlight": [
-   "Mariya Şarapova",
-   "Bakı"
-  ],
-  "source_note": "Mənbə: Xəzər Xəbər",
-  "source_title": "Mariya Şarapova Bakıdadır",
-  "link": "https://xezerxeber.az/az/gundem/mariya-sarapova-bakidadir",
-  "sensitive": false,
-  "card_id": 2633,
-  "card_sent": true,
-  "raw_text": ""
- },
- {
-  "id": "20261130-123146-02",
-  "kind": "news",
-  "created": "2026-11-30T08:31:46.727020+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "İDMAN",
-  "headline": "Mariya Şarapova Bakıdakı tədbirdə investisiya təcrübəsindən danışıb",
-  "summary": "Dünyanın keçmiş birinci raketkası Mariya Şarapova Bakıda keçirilən tədbirdə ilk uğurlu sərmayə təcrübəsini bölüşüb. O, ABŞ-nin Supergoop şirkətinə yatırdığı investisiyadan söz açıb.",
-  "caption_text": "Dünyanın keçmiş birinci raketkası Mariya Şarapova Bakı səfəri çərçivəsində investisiya təcrübəsindən danışıb.\n\nO, ilk sərmayə qoyuluşunun uğurlu alındığını bildirərək, ABŞ-nin Supergoop şirkətinə yatırdığı vəsaitlə bağlı məlumat verib. İdmançı bu sahədə qazandığı təcrübəni ictimaiyyətlə bölüşüb.",
-  "tg_caption": "🎾 Dünyanın keçmiş birinci raketkası Mariya Şarapova Bakıdakı səfəri zamanı investisiya təcrübəsindən danışıb.\n\nO, ilk sərmayə təcrübəsinin kifayət qədər uğurlu olduğunu bildirib. Sabiq tennisçi ABŞ-nin Supergoop şirkətinə yatırdığı investisiyalar barədə ətraflı məlumat verib.",
-  "voiceover": "Dünyanın keçmiş birinci raketkası Mariya Şarapova Bakıda investisiya təcrübəsindən danışıb. O, ABŞ-nin Supergoop şirkətinə yatırdığı ilk uğurlu sərmayəsindən söz açıb.",
-  "hashtags": [
-   "#MariyaŞarapova",
-   "#Tennis",
-   "#İnvestisiya",
-   "#Bakı"
-  ],
-  "highlight": [
-   "Mariya Şarapova",
-   "Bakı"
-  ],
-  "source_note": "Mənbə: Minval.az",
-  "source_title": "Шарапова рассказала в Баку, как заработала на инвестициях",
-  "link": "https://minval.az/news/124564931",
-  "sensitive": false,
-  "card_id": 2634,
-  "card_sent": true,
-  "raw_text": ""
- },
- {
-  "id": "20261130-123146-03",
-  "kind": "news",
-  "created": "2026-11-30T08:31:46.727020+00:00",
-  "status": "built",
-  "custom": false,
-  "media": [],
-  "category": "SİYASƏT",
-  "headline": "Türkmənistan parlamentində Azərbaycanla müdafiə sahəsində saziş müzakirə olunub",
-  "summary": "Türkmənistan parlamentində Azərbaycanla müdafiə sahəsində əməkdaşlıq memorandumunun ratifikasiyası müzakirə edilib. Sənədin təsdiqi Xəzər regionunda mehriban qonşuluq münasibətlərinin möhkəmlənməsinə töhfə verəcək.",
-  "caption_text": "Türkmənistan parlamentinin VII çağırışının XIV iclasında Azərbaycan Hökuməti ilə müdafiə sahəsində əməkdaşlıq haqqında Anlaşma Memorandumunun ratifikasiyası barədə qanun layihəsinə baxılıb. Müzakirələrdə ölkənin hərbi və hüquq-mühafizə orqanlarının, nazirliklərin və digər dövlət qurumlarının nümayəndələri də iştirak ediblər.\n\nTürkmənistan hökumətinin mətbuat xidmətinin məlumatına görə, memorandumun ratifikasiyası Xəzər regionunda mehriban qonşuluq münasibətlərinin daha da möhkəmlənməsinə töhfə verəcək. Qeyd edək ki, sözügedən sənəd 2026-cı il iyunun 22-də Bakıda imzalanıb. Avqustun 21-də isə Azərbaycan Prezidenti İlham Əliyev sənədin təsdiq edilməsi haqqında fərman imzalayıb.",
-  "tg_caption": "🏛 Türkmənistan parlamentində Azərbaycanla müdafiə sahəsində əməkdaşlıq haqqında Anlaşma Memorandumunun ratifikasiyası barədə qanun layihəsinə baxılıb.\n\nMəsləhətləşmələr Türkmənistan Məclisinin VII çağırışının XIV iclası çərçivəsində reallaşıb. İclasda hərbi və hüquq-mühafizə strukturlarının, həmçinin nazirliklərin təmsilçiləri də qatılıblar. Rəsmi açıqlamaya əsasən, sənədin ratifikasiyası Xəzər regionunda mehriban qonşuluq əlaqələrinin daha da güclənməsinə xidmət edəcək.\n\nXatırladaq ki, müvafiq memorandum 2026-cı il iyunun 22-də Bakı şəhərində imzalanıb. Avqustun 21-də isə Azərbaycan Prezidenti İlham Əliyev sənədin təsdiqlənməsi ilə bağlı fərman imzalayıb. Fərmana əsasən, sənəd qüvvəyə mindikdən sonra onun müddəalarının icrası Müdafiə Nazirliyinə, Türkmənistan tərəfinə lazımi prosedurların başa çatması barədə məlumat verilməsi isə Xarici İşlər Nazirliyinə tapşirilib.\n\nQanun layihəsinin parlamentdə müzakirəsi hökumətlərarası sazişin qüvv",
-  "voiceover": "Türkmənistan parlamentində Azərbaycanla müdafiə sahəsində əməkdaşlıq memorandumunun ratifikasiyası müzakirə olunub. Məsələ Məclisin iclasında hərbi və dövlət qurumlarının nümayəndələrinin iştirakı ilə baxılıb. Sənədin təsdiqinin Xəzər regionunda qonşuluq münasibətlərini möhkəmləndirəcəyi bildirilir.",
-  "hashtags": [
-   "#Azərbaycan",
-   "#Türkmənistan",
-   "#Müdafiə",
-   "#Siyasət",
-   "#Xəzər"
-  ],
-  "highlight": [
-   "Türkmənistan parlamentində",
-   "Azərbaycanla müdafiə sahəsində"
-  ],
-  "source_note": "Mənbə: Trend.az",
-  "source_title": "Türkmənistan parlamentində Azərbaycanla müdafiə sahəsində əməkdaşlıq haqda memorandumun ratifikasiyası barədə qanun layihəsinə baxılıb",
-  "link": "https://az.trend.az/azerbaijan/politics/4252109.html",
-  "sensitive": false,
-  "card_id": 2635,
-  "card_sent": true,
-  "raw_text": ""
- },
- {
   "created": "2026-11-30T09:03:15.968163+00:00",
   "status": "pending",
   "category": "İDMAN",
@@ -17783,10 +17689,8 @@
   "date": "2026-12-07",
   "warn80": true,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -20166,26 +20070,67 @@
   "id": "20261207-123704-u",
   "kind": "news",
   "created": "2026-12-07T08:37:04.939195+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❗️❗️Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIQ0GsWb-qK6Juyp-jSLl21-Mr5prhWAAKiIGsbyd6xSAgbqHWvQBIWAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "❗️❗️Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib",
+  "summary": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad olunub. Bu barədə məlumat açıqlanıb.",
+  "caption_text": "Ceyhun Rzayev Azərbaycan Respublikasının Minatəmizləmə Agentliyinin (ANAMA) sədrinin müavini vəzifəsindən azad edilib. Bu barədə müvafiq məlumat verilib. Hazırda bu vəzifəyə yeni təyinatın olub-olmaması ilə bağlı əlavə məlumat mövcud deyil.",
+  "voiceover": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib. Bu barədə rəsmi məlumat yayılıb. Dəyişikliyin səbəbləri hələ ki açıqlanmır.",
+  "hashtags": [
+   "#ANAMA",
+   "#CeyhunRzayev",
+   "#KadrDəyişikliyi",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "Ceyhun Rzayev",
+   "ANAMA"
+  ],
   "source_note": "",
   "source_title": "❗️❗️Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib. Məlumatda bildirilir ki, o, tutduğu vəzifədən kənarlaşdırılıb. Qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı hələlik digər təfərrüatlar açıqlanmayıb. Yaxın vaxtlarda aidiyyəti qurumlar tərəfindən əlavə açıqlamanın verilməsi gözlənilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-07T08:53:10.931010+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib",
+  "summary": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad olunub. Bu barədə məlumat açıqlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib\n\nCeyhun Rzayev Azərbaycan Respublikasının Minatəmizləmə Agentliyinin (ANAMA) sədrinin müavini vəzifəsindən azad edilib. Bu barədə müvafiq məlumat verilib. Hazırda bu vəzifəyə yeni təyinatın olub-olmaması ilə bağlı əlavə məlumat mövcud deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ANAMA #CeyhunRzayev #KadrDəyişikliyi #Xəbərlər",
+  "tg_caption": "🏛 Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib. Məlumatda bildirilir ki, o, tutduğu vəzifədən kənarlaşdırılıb. Qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı hələlik digər təfərrüatlar açıqlanmayıb. Yaxın vaxtlarda aidiyyəti qurumlar tərəfindən əlavə açıqlamanın verilməsi gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261207-123704-u-p",
+  "kind": "post",
+  "image": "posts/20261207-123704-u-p.jpg"
+ },
+ {
+  "created": "2026-12-07T08:53:10.931010+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib",
+  "summary": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad olunub. Bu barədə məlumat açıqlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib\n\nCeyhun Rzayev Azərbaycan Respublikasının Minatəmizləmə Agentliyinin (ANAMA) sədrinin müavini vəzifəsindən azad edilib. Bu barədə müvafiq məlumat verilib. Hazırda bu vəzifəyə yeni təyinatın olub-olmaması ilə bağlı əlavə məlumat mövcud deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ANAMA #CeyhunRzayev #KadrDəyişikliyi #Xəbərlər",
+  "tg_caption": "🏛 Ceyhun Rzayev ANAMA sədrinin müavini vəzifəsindən azad edilib. Məlumatda bildirilir ki, o, tutduğu vəzifədən kənarlaşdırılıb. Qurumun rəhbərliyində baş verən bu dəyişikliklə bağlı hələlik digər təfərrüatlar açıqlanmayıb. Yaxın vaxtlarda aidiyyəti qurumlar tərəfindən əlavə açıqlamanın verilməsi gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261207-123704-u-s",
+  "kind": "story",
+  "image": "posts/20261207-123704-u-s.jpg"
  }
 ]
