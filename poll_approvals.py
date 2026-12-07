@@ -309,18 +309,11 @@ def handle_message(m, pending, by_id, touched):
 
 
 def kb_rows(id_, vids):
-    """Xəbər düymələri: mənbəli/mənbəsiz; videoda orijinal, diktor girişi, zəif orijinal variantları."""
-    rows = [[{"text": "✅ Hazırla", "callback_data": "build:" + id_},
-             {"text": "📎 Mənbəli hazırla", "callback_data": "buildsrc:" + id_}]]
-    if vids:
-        rows.append([{"text": "🔊 Orijinal", "callback_data": "buildo:" + id_},
-                     {"text": "🔊📎 Orijinal mənbəli", "callback_data": "buildosrc:" + id_}])
-        rows.append([{"text": "🎬 Diktor girişi + orijinal", "callback_data": "buildi:" + id_},
-                     {"text": "🎬📎 Diktor girişi mənbəli", "callback_data": "buildisrc:" + id_}])
-        rows.append([{"text": "🔉 Zəif orijinal + diktor", "callback_data": "buildm:" + id_},
-                     {"text": "🔉📎 Zəif orijinal mənbəli", "callback_data": "buildmsrc:" + id_}])
-    rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + id_}])
-    return rows
+    """Xəbər düymələri: foto post və ya Reels seçimi, mənbə və ləğv."""
+    return [[{"text": "🖼 Foto post", "callback_data": "photo:" + id_},
+             {"text": "🎬 Reels", "callback_data": "reelq:" + id_}],
+            [{"text": "📎 Mənbə (aç/bağla)", "callback_data": "src:" + id_},
+             {"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
 
 
 def send_touch_messages(touched):
@@ -351,6 +344,28 @@ def handle_news_action(cq, action, e, pending):
     MODE_ACTIONS = {"buildsrc": (None, True), "buildosrc": ("orig", True),
                     "buildi": ("intro_orig", False), "buildisrc": ("intro_orig", True),
                     "buildm": ("mix", False), "buildmsrc": ("mix", True)}
+    if action == "photo":
+        e["want_post"], e["want_reel"] = True, False
+        action = "build"
+    if action == "reelq":
+        src = "ON" if e.get("show_source") else "OFF"
+        kb = {"inline_keyboard": [
+            [{"text": "🗣 Diktor", "callback_data": "rmdiktor:" + e["id"]}],
+            [{"text": "🔊 Orijinal səs", "callback_data": "rmorig:" + e["id"]}],
+            [{"text": "🎬 Diktor girişi + orijinal", "callback_data": "rmintro:" + e["id"]}],
+            [{"text": "🔉 Zəif orijinal + diktor", "callback_data": "rmmix:" + e["id"]}],
+            [{"text": "❌ Ləğv et", "callback_data": "del:" + e["id"]}],
+        ]}
+        tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb),
+                           "text": "🎬 Reels necə paylaşılsın?\nXəbər: %s\nMənbə: %s (📎 düyməsi ilə dəyişin)" % (e["headline"][:120], src)})
+        answer(cq, "Seçin.")
+        return
+    if action in ("rmdiktor", "rmorig", "rmintro", "rmmix"):
+        e["want_post"], e["want_reel"] = False, True
+        e["build_mode"] = {"rmdiktor": None, "rmorig": "orig", "rmintro": "intro_orig", "rmmix": "mix"}[action]
+        if action == "rmorig":
+            e["original_audio"] = True
+        action = "build"
     if action in MODE_ACTIONS:
         mode, src = MODE_ACTIONS[action]
         e["show_source"] = src
@@ -373,7 +388,7 @@ def handle_news_action(cq, action, e, pending):
             return
         e["original_audio"] = True
         action = "build"
-    if action == "build" and not e["media"] and not e.get("custom"):
+    if False:   # media olmadan da (Bakı fonu ilə) hazırlamaq olur
         answer(cq, "Əvvəl şəkil/video göndərin, ya da ⏭ Mediasız hazırla basın.")
         return
     if action == "skip":

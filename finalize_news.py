@@ -226,110 +226,113 @@ def build_for(e, pending):
             e["voiceover"] = phrase + " " + e.get("voiceover", "")
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
-    # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
-    img_path = POSTS_DIR / (base + "-p.jpg")
-    make_post(photo, e["category"], e["headline"], e["summary"], str(img_path), variant=variant,
-              highlight=e.get("highlight", []), source_note="")
-    entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
-                    "category": e["category"], "headline": e["headline"], "summary": e["summary"],
-                    "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                    "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", "")}
-    warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
-    extra_photos = photos[1:] if photos else []
-    items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
-    for n, ph in enumerate(extra_photos, 2):
-        pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
-        if photo_45(ph, pth):
-            items.append({"type": "image", "path": str(pth).replace("\\", "/")})
-    for n, vd in enumerate(videos, 1):
-        name = "%s-k%d.mp4" % (base, n)
-        if transcode_carousel(vd, VIDEOS_DIR / name):
-            items.append({"type": "video", "file": name})
-    items = items[:10]
-    if len(items) > 1:
-        kid = base + "-k"
-        pending.append(dict(entry_common, id=kid, kind="carousel", items=items))
-        with open(img_path, "rb") as f:
-            tg_post("sendPhoto", {"caption": (warn + "📚 KARUSEL (%d slayd: 1-ci slayd bu, qalanları sizin media)\n\n%s" % (len(items), e["headline"]))[:900],
-                                  "reply_markup": buttons("✅ Karusel paylaş", "pub", kid)}, files={"photo": f})
-    else:
-        pid = base + "-p"
-        pending.append(dict(entry_common, id=pid, kind="post", image=str(img_path).replace("\\", "/")))
-        with open(img_path, "rb") as f:
-            tg_post("sendPhoto", {"caption": (warn + "🖼 FOTO POST\n\n" + e["headline"])[:900],
-                                  "reply_markup": buttons("✅ Paylaş", "pub", pid)}, files={"photo": f})
-    notify("📝 Instagram-da görünəcək mətn:\n\n" + caption)
-
-    # --- 2) Reels ---
-    if e["sensitive"] and not (photos or video):
-        notify("ℹ️ Həssas mövzu və media yoxdur: bu xəbər üçün Reels hazırlanmadı.")
-    else:
-        rid = base + "-r"
-        out = VIDEOS_DIR / (rid + ".mp4")
-        inset = None
-        ordered = [(m["file"], m["type"]) for m in e.get("media", []) if m.get("file") and Path(m["file"]).exists()]
-        mont = INCOMING / e["id"] / "montage.mp4"
-        if e.get("original_audio") and video:
-            inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
-        elif len(ordered) >= 2 and montage(ordered, mont):
-            inset = {"path": str(mont), "kind": "video", "credit": "", "keyword": "xəbərin mediası (ardıcıl)"}
-        elif video:
-            inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
-        elif photos:
-            inset = {"path": photos[0], "kind": "photo", "credit": "", "keyword": "xəbərin şəkli"}
-        bm = e.get("build_mode")
-        vo_use = e.get("voiceover", "")
-        amode = None
-        if video and bm in ("intro_orig", "mix") and not e.get("original_audio"):
-            amode = bm
-            if bm == "intro_orig":
-                sents = re.split(r"(?<=[.!?])\s+", vo_use.strip())
-                vo_use = " ".join(sents[:2])
-        import build_video as _BV
-        _BV.TTS_PURPOSE = "reel"
-        res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
-                         highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
-                         audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
-        if not res:
-            notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
+    if e.get("want_post", True):
+        # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
+        img_path = POSTS_DIR / (base + "-p.jpg")
+        make_post(photo, e["category"], e["headline"], e["summary"], str(img_path), variant=variant,
+                  highlight=e.get("highlight", []), source_note="")
+        entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
+                        "category": e["category"], "headline": e["headline"], "summary": e["summary"],
+                        "source_note": e.get("source_note", ""), "link": e.get("link", ""),
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", "")}
+        warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
+        extra_photos = photos[1:] if photos else []
+        items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
+        for n, ph in enumerate(extra_photos, 2):
+            pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
+            if photo_45(ph, pth):
+                items.append({"type": "image", "path": str(pth).replace("\\", "/")})
+        for n, vd in enumerate(videos, 1):
+            name = "%s-k%d.mp4" % (base, n)
+            if transcode_carousel(vd, VIDEOS_DIR / name):
+                items.append({"type": "video", "file": name})
+        items = items[:10]
+        if len(items) > 1:
+            kid = base + "-k"
+            pending.append(dict(entry_common, id=kid, kind="carousel", items=items))
+            with open(img_path, "rb") as f:
+                tg_post("sendPhoto", {"caption": (warn + "📚 KARUSEL (%d slayd: 1-ci slayd bu, qalanları sizin media)\n\n%s" % (len(items), e["headline"]))[:900],
+                                      "reply_markup": buttons("✅ Karusel paylaş", "pub", kid)}, files={"photo": f})
         else:
-            reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""), mood=e.get("mood", "neytral"))
-            reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]
-            cover = VIDEOS_DIR / (rid + ".jpg")
-            if photo:
-                try:
-                    make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []))
+            pid = base + "-p"
+            pending.append(dict(entry_common, id=pid, kind="post", image=str(img_path).replace("\\", "/")))
+            with open(img_path, "rb") as f:
+                tg_post("sendPhoto", {"caption": (warn + "🖼 FOTO POST\n\n" + e["headline"])[:900],
+                                      "reply_markup": buttons("✅ Paylaş", "pub", pid)}, files={"photo": f})
+        notify("📝 Instagram-da görünəcək mətn:\n\n" + caption)
+
+    if e.get("want_reel", True):
+        # --- 2) Reels ---
+        if e["sensitive"] and not (photos or video):
+            notify("ℹ️ Həssas mövzu və media yoxdur: bu xəbər üçün Reels hazırlanmadı.")
+        else:
+            rid = base + "-r"
+            out = VIDEOS_DIR / (rid + ".mp4")
+            inset = None
+            ordered = [(m["file"], m["type"]) for m in e.get("media", []) if m.get("file") and Path(m["file"]).exists()]
+            mont = INCOMING / e["id"] / "montage.mp4"
+            if e.get("original_audio") and video:
+                inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
+            elif len(ordered) >= 2 and montage(ordered, mont):
+                inset = {"path": str(mont), "kind": "video", "credit": "", "keyword": "xəbərin mediası (ardıcıl)"}
+            elif video:
+                inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
+            elif photos:
+                inset = {"path": photos[0], "kind": "photo", "credit": "", "keyword": "xəbərin şəkli"}
+            bm = e.get("build_mode")
+            vo_use = e.get("voiceover", "")
+            amode = None
+            if video and bm in ("intro_orig", "mix") and not e.get("original_audio"):
+                amode = bm
+                if bm == "intro_orig":
+                    sents = re.split(r"(?<=[.!?])\s+", vo_use.strip())
+                    vo_use = " ".join(sents[:2])
+            import build_video as _BV
+            _BV.TTS_PURPOSE = "reel"
+            res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
+                             highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
+                             audio_from=video if (e.get("original_audio") and video) else None, audio_mode=amode)
+            if not res:
+                notify("⚠️ Reels videosu hazırlanmadı (səs xətası və ya limit). Foto post hazırdır.")
+            else:
+                reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""), mood=e.get("mood", "neytral"))
+                reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]
+                cover = VIDEOS_DIR / (rid + ".jpg")
+                if photo:
+                    try:
+                        make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []))
+                        reel["cover"] = cover.name
+                    except Exception as ex:
+                        print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])
+                if not reel.get("cover") and extract_frame(out, cover, 3):
                     reel["cover"] = cover.name
-                except Exception as ex:
-                    print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])
-            if not reel.get("cover") and extract_frame(out, cover, 3):
-                reel["cover"] = cover.name
-            vid_fid = next((m.get("file_id") for m in e.get("media", []) if m.get("type") == "video" and m.get("file_id")), None)
-            if vid_fid and not e.get("original_audio"):
-                reel["src_video_file_id"] = vid_fid
-            pending.append(reel)
-            rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
-            if reel.get("src_video_file_id"):
-                rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
-                        [{"text": "🎬 Diktor girişi + orijinal", "callback_data": "reeli:%s" % rid}],
-                        [{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
-                        [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
-                         {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
-            with open(out, "rb") as f:
-                tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
-                                      "supports_streaming": "true", "width": VW, "height": VH,
-                                      "reply_markup": json.dumps({"inline_keyboard": rows})}, files={"video": f})
-    # --- 3) Story (9:16 şəkil: media tam ekran + başlıq) ---
-    sid = base + "-s"
-    story_img = POSTS_DIR / (sid + ".jpg")
-    try:
-        make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
-        pending.append(dict(entry_common, id=sid, kind="story", image=str(story_img).replace("\\", "/")))
-        with open(story_img, "rb") as f:
-            tg_post("sendPhoto", {"caption": (warn + "📲 STORY (24 saat)\n\n" + e["headline"])[:900],
-                                  "reply_markup": buttons("📲 Story paylaş", "story", sid)}, files={"photo": f})
-    except Exception as ex:
-        print("  Story hazırlanmadı:", str(ex)[:100])
+                vid_fid = next((m.get("file_id") for m in e.get("media", []) if m.get("type") == "video" and m.get("file_id")), None)
+                if vid_fid and not e.get("original_audio"):
+                    reel["src_video_file_id"] = vid_fid
+                pending.append(reel)
+                rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
+                if reel.get("src_video_file_id"):
+                    rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
+                            [{"text": "🎬 Diktor girişi + orijinal", "callback_data": "reeli:%s" % rid}],
+                            [{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
+                            [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
+                             {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
+                with open(out, "rb") as f:
+                    tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
+                                          "supports_streaming": "true", "width": VW, "height": VH,
+                                          "reply_markup": json.dumps({"inline_keyboard": rows})}, files={"video": f})
+    if e.get("want_post", True):
+        # --- 3) Story (9:16 şəkil: media tam ekran + başlıq) ---
+        sid = base + "-s"
+        story_img = POSTS_DIR / (sid + ".jpg")
+        try:
+            make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+            pending.append(dict(entry_common, id=sid, kind="story", image=str(story_img).replace("\\", "/")))
+            with open(story_img, "rb") as f:
+                tg_post("sendPhoto", {"caption": (warn + "📲 STORY (24 saat)\n\n" + e["headline"])[:900],
+                                      "reply_markup": buttons("📲 Story paylaş", "story", sid)}, files={"photo": f})
+        except Exception as ex:
+            print("  Story hazırlanmadı:", str(ex)[:100])
     e["status"] = "built"
     e["raw_text"] = ""          # repo açıqdır: göndərdiyiniz xam mətn və fayl yolları saxlanılmır
     e["media"] = []
