@@ -20724,5 +20724,31 @@
   "published_at": "2026-12-08T12:49:08.889226+00:00",
   "instagram_id": "18136124521783420",
   "permalink": "https://www.instagram.com/reel/DgsCmBaBiCw/"
+ },
+ {
+  "id": "20261208-165035-u",
+  "kind": "news",
+  "created": "2026-12-08T12:50:35.315502+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Zaqatalaya qar yağır. Mənzərə görənləri heyrətə gətirib.\nMənbə Apa",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIR3msX_NfQXUNjaCtnV6lWUzFr4uE6AALtsQAC86LASEdZa4EuI33WPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Zaqatalaya qar yağır. Mənzərə görənləri heyrətə gətirib.\nMənbə Apa",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Zaqatalaya qar yağır. Mənzərə görənləri heyrətə gətirib.\nMənbə Apa",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
