@@ -17127,7 +17127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 47,
+  "count": 48,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20991,14 +20991,14 @@
  },
  {
   "created": "2026-12-08T13:53:37.201226+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Sürücülərdən alternativ yollardan istifadə etmələri tövsiyə edilir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb\n\nPaytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı qeydə alınıb. Xüsusilə Niyazi küçəsi, Bakı-Sumqayıt şosesi, Yusif Səfərov və Üzeyir Hacıbəyli küçələrində avtomobillərin hərəkətində ləngimələr yaranıb.\n\nBundan başqa, Tbilisi və Ziya Bünyadov prospektlərində, həmçinin Əbdülvahab Salamzadə, Koroğlu Rəhimov və digər küçələrdə də sıxlıq müşahidə olunur. Sürücülərin yollarda qəza və tıxaclarla qarşılaşmamaları üçün hərəkət istiqamətlərini öncədən planlaşdırmaları vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıYolları #Nəqliyyat #Tıxac",
+  "caption": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb\n\nPaytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı qeydə alınıb. Xüsusilə Niyazi küçəsi, Bakı-Sumqayıt şosesi, Yusif Səfərov və Üzeyir Hacıbəyli küçələrində avtomobillərin hərəkətində ləngimələr yaranıb.\n\nBundan başqa, Tbilisi və Ziya Bünyadov prospektlərində, həmçinin Əbdülvahab Salamzadə, Koroğlu Rəhimov və digər küçələrdə də sıxlıq müşahidə olunur. Sürücülərin yollarda qəza və tıxaclarla qarşılaşmamaları üçün hərəkət istiqamətlərini öncədən planlaşdırmaları vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/380\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıYolları #Nəqliyyat #Tıxac",
   "tg_caption": "🚗 Paytaxtın bir sıra mərkəzi küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur.\n\nMövcud vəziyyətə əsasən, Niyazi küçəsi “Azneft” dairəsi istiqamətində, Bakı-Sumqayıt şosesi isə həm “Xırdalan” dairəsi, həm də “20 Yanvar” metro stansiyası istiqamətində sıxlıqla üzləşib. Eyni problemlər Yusif Səfərov və Üzeyir Hacıbəyli küçələrində də qeydə alınıb.\n\nBundan əlavə, Tbilisi və Ziya Bünyadov prospektlərində, Əbdülvahab Salamzadə, Koroğlu Rəhimov, Afiyəddin Cəlilov, 8 Noyabr prospekti, Bakıxanov küçəsi, Fətəli xan Xoyski prospekti, Dənizkənarı küçə, 28 May və Alı Mustafayev küçələrində də avtomobillərin hərəkətində ləngimələr və sıxlıq müəyyən edilib. Neftçilər prospekti və Heydər Əliyev prospektinin köməkçi yolunda da nəqliyyatın axını çətinləşib.",
   "custom_source": "",
   "src_name": "",
@@ -21013,11 +21013,16 @@
     "type": "image",
     "path": "posts/20261208-175310-u-c2.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/380",
+  "published_at": "2026-12-08T13:56:08.024444+00:00",
+  "instagram_id": "18432961939147383",
+  "permalink": "https://www.instagram.com/p/DgsKTHykTeB/"
  },
  {
   "created": "2026-12-08T13:53:37.201226+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində nəqliyyat vasitələrinin hərəkətində sıxlıq müşahidə olunur. Sürücülərdən alternativ yollardan istifadə etmələri tövsiyə edilir.",
@@ -21030,6 +21035,10 @@
   "src_name": "",
   "id": "20261208-175310-u-s",
   "kind": "story",
-  "image": "posts/20261208-175310-u-s.jpg"
+  "image": "posts/20261208-175310-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T13:56:24.779084+00:00",
+  "instagram_id": "18101488955648232",
+  "permalink": ""
  }
 ]
