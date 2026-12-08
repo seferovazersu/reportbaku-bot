@@ -264,6 +264,13 @@ def handle_message(m, pending, by_id, touched):
             return
     media = message_media(m)
     text = (m.get("caption") or m.get("text") or "").strip()
+    if media and m.get("reply_to_message"):
+        rid_card = (m.get("reply_to_message") or {}).get("message_id")
+        busy = next((x for x in pending if x.get("kind") == "news" and x.get("card_id") == rid_card
+                     and x.get("status") in ("building", "built")), None)
+        if busy is not None:
+            notify("⚠️ Bu xəbər artıq hazırlanır, bu media ona çatmadı. Mediani əvvəl göndərin, sonra düyməyə basın.")
+            return
     if not media:
         if text and not text.startswith("/") and len(text) >= 40:
             entry = new_custom_entry(text)
@@ -372,6 +379,15 @@ def handle_news_action(cq, action, e, pending):
         save(pending)
         answer(cq, "Səs faylını göndərin.")
         notify("🎙 Səs faylını (mp3/ogg) və ya səsli mesajı göndərin. Musiqi və ya danışıq ola bilər.")
+        return
+    if action == "nomedia":
+        e["nomedia_ok"] = True
+        save(pending)
+        answer(cq, "Mediasız seçildi. İndi Foto və ya Reels seçin.")
+        return
+    if action in ("build", "photo", "reelq") and not e.get("media") and not e.get("custom") \
+            and not e.get("nomedia_ok") and action != "reelq":
+        answer(cq, "Əvvəl şəkil/video göndərin (karta REPLY edərək), sonra düyməyə basın. Media istəmirsinizsə ⏭ Mediasız basın.")
         return
     if action == "photo":
         e["want_post"], e["want_reel"] = True, False
