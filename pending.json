@@ -17564,7 +17564,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 27,
+  "count": 28,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19860,24 +19860,29 @@
  },
  {
   "created": "2026-12-08T05:51:34.122683+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rusiyalı reper Navai Moldovaya buraxılmayıb və konserti ləğv edilib",
   "summary": "Rusiyalı az əsilli reper Navai Moldovaya buraxılmayıb. Dekabrın 8-də Kişinyovda baş tutmalı olan konsert təxirə salınıb.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124566109",
   "sensitive": false,
-  "caption": "Rusiyalı reper Navai Moldovaya buraxılmayıb və konserti ləğv edilib\n\nRusiyalı az əsilli reper Navai Moldovaya buraxılmayıb. Onun dekabrın 8-də Kişinyov şəhərində planlaşdırılan konserti ləğv olunub. Sənətçinin ölkəyə girişinə icazə verilmədiyindən çıxışı baş tutmayıb. Hadisə ilə bağlı digər təfərrüatlar hələlik açıqlanmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Navai #Moldova #Kişinyov #Konsert",
+  "caption": "Rusiyalı reper Navai Moldovaya buraxılmayıb və konserti ləğv edilib\n\nRusiyalı az əsilli reper Navai Moldovaya buraxılmayıb. Onun dekabrın 8-də Kişinyov şəhərində planlaşdırılan konserti ləğv olunub. Sənətçinin ölkəyə girişinə icazə verilmədiyindən çıxışı baş tutmayıb. Hadisə ilə bağlı digər təfərrüatlar hələlik açıqlanmır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/361\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Navai #Moldova #Kişinyov #Konsert",
   "tg_caption": "🎵 Rusiyalı az əsilli reper Navai Moldovaya buraxılmayıb və onun dekabrın 8-də Kişinyov şəhərində keçirilməsi nəzərdə tutulan konserti ləğv edilib. Sənətçinin ölkə ərazisinə daxil olmasına icazə verilmədiyindən musiqili tədbir baş tutmayıb. Təşkilatçılar və rəsmi qurumlar tərəfindən qərarın səbəbləri barədə əlavə məlumat verilməyib.",
   "custom_source": "",
   "src_name": "Minval.az",
   "id": "20261208-094645-01-p",
   "kind": "post",
-  "image": "posts/20261208-094645-01-p.jpg"
+  "image": "posts/20261208-094645-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/361",
+  "published_at": "2026-12-08T05:52:26.455665+00:00",
+  "instagram_id": "17921680776541250",
+  "permalink": "https://www.instagram.com/p/DgrS8nvkbGF/"
  },
  {
   "created": "2026-12-08T05:51:34.122683+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rusiyalı reper Navai Moldovaya buraxılmayıb və konserti ləğv edilib",
   "summary": "Rusiyalı az əsilli reper Navai Moldovaya buraxılmayıb. Dekabrın 8-də Kişinyovda baş tutmalı olan konsert təxirə salınıb.",
@@ -19890,6 +19895,10 @@
   "src_name": "Minval.az",
   "id": "20261208-094645-01-s",
   "kind": "story",
-  "image": "posts/20261208-094645-01-s.jpg"
+  "image": "posts/20261208-094645-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T05:52:37.999637+00:00",
+  "instagram_id": "18151612963565914",
+  "permalink": ""
  }
 ]
