@@ -19778,14 +19778,9 @@
   "id": "20261208-073642-02",
   "kind": "news",
   "created": "2026-12-08T03:36:42.945186+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRTGsXe4WSAlifBi6cj6wTcvk_PSF8AAJaJWsbyd65SKKl1L77g4fOAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İDMAN",
   "headline": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom",
   "summary": "Azərbaycan millisinin baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvimimiz barədə danışıb. O, həmçinin avropa futbolundakı simpatiyalarından və “PŞJ” klubunun oyunundan bəhs edib.",
@@ -19805,20 +19800,18 @@
   "link": "https://haqqin.az/newsarchive/400592",
   "sensitive": false,
   "card_id": 4424,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "raw_text": ""
  },
  {
   "id": "20261208-073642-03",
   "kind": "news",
   "created": "2026-12-08T03:36:42.945186+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRTWsXe5KRAn8HlVNQw2CFMNEHbuuRAAJbJWsbyd65SLm95TThNasHAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü",
   "summary": "London birjasında Brent markalı neftin qiyməti noyabrın 25-dən bəri ilk dəfə 90 dollardan aşağı düşüb. WTI markalı neftin dəyərində də azalma qeydə alınıb.",
@@ -19841,7 +19834,10 @@
   "link": "https://az.trend.az/business/4254953.html",
   "sensitive": false,
   "card_id": 4425,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "raw_text": ""
  },
  {
   "id": "20261208-073642-04",
@@ -19910,5 +19906,73 @@
   "id": "20261208-073642-01-s",
   "kind": "story",
   "image": "posts/20261208-073642-01-s.jpg"
+ },
+ {
+  "created": "2026-12-08T03:43:10.899698+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom",
+  "summary": "Azərbaycan millisinin baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvimimiz barədə danışıb. O, həmçinin avropa futbolundakı simpatiyalarından və “PŞJ” klubunun oyunundan bəhs edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/400592",
+  "sensitive": false,
+  "caption": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom\n\nOnun sözlərinə görə, qrupumuzda Türkiyə, Slovakiya, San-Marino və Belçika və ya Almaniya cütlüyünün məğlubu yer alıb. Baş məşqçi mart ayında San-Marino ilə ev matçıyla başlamanın və Slovakiyaya səfər etmənin pis təqvim olmadığını bildirib. Müsahibədə həmçinin beynəlxalq futbolla bağlı digər məqamlara da toxunulub, İspaniya futbolunun sistemi və “PŞJ” klubunun son nəticələri müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #AyxanAbbasov #AzərbaycanMillisi #Avro2028 #İdman",
+  "tg_caption": "⚽️ Azərbaycan milli komandasının baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvim haqqında fikirlərini bölüşüb.\n\nMilli komandamız seçmə mərhələdə Türkiyə, Slovakiya, San-Marino və Belçika ilə Almaniya arasında keçiriləcək oyunun məğlubiyyət tərəfi ilə mübarizə aparacaq. Baş məşqçi mart ayında San-Marino ilə evdə start götürməyin və ardınca Slovakiyaya səfər etmənin əlverişli təqvim olduğunu qeyd edib.\n\nİyun ayında isə yığmamızı ağır qarşılaşmalar gözləyir: evdə Belçika və ya Almaniya ilə oyun, daha sonra Türkiyəyə səfər. Ayxan Abbasov çətin qrafikə baxmayaraq, komandanın öhdəsindən gələcəyinə inandığını ifadə edib.\n\nMüsahibədə həmçinin İspaniya futbolunun sistemi və son illərdə fransız klubu “PŞJ”-nin nümayiş etdirdiyi oyun tərzi də müzakirə olunub.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261208-073642-02-p",
+  "kind": "post",
+  "image": "posts/20261208-073642-02-p.jpg"
+ },
+ {
+  "created": "2026-12-08T03:43:10.899698+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom",
+  "summary": "Azərbaycan millisinin baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvimimiz barədə danışıb. O, həmçinin avropa futbolundakı simpatiyalarından və “PŞJ” klubunun oyunundan bəhs edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/400592",
+  "sensitive": false,
+  "caption": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom\n\nOnun sözlərinə görə, qrupumuzda Türkiyə, Slovakiya, San-Marino və Belçika və ya Almaniya cütlüyünün məğlubu yer alıb. Baş məşqçi mart ayında San-Marino ilə ev matçıyla başlamanın və Slovakiyaya səfər etmənin pis təqvim olmadığını bildirib. Müsahibədə həmçinin beynəlxalq futbolla bağlı digər məqamlara da toxunulub, İspaniya futbolunun sistemi və “PŞJ” klubunun son nəticələri müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #AyxanAbbasov #AzərbaycanMillisi #Avro2028 #İdman",
+  "tg_caption": "⚽️ Azərbaycan milli komandasının baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvim haqqında fikirlərini bölüşüb.\n\nMilli komandamız seçmə mərhələdə Türkiyə, Slovakiya, San-Marino və Belçika ilə Almaniya arasında keçiriləcək oyunun məğlubiyyət tərəfi ilə mübarizə aparacaq. Baş məşqçi mart ayında San-Marino ilə evdə start götürməyin və ardınca Slovakiyaya səfər etmənin əlverişli təqvim olduğunu qeyd edib.\n\nİyun ayında isə yığmamızı ağır qarşılaşmalar gözləyir: evdə Belçika və ya Almaniya ilə oyun, daha sonra Türkiyəyə səfər. Ayxan Abbasov çətin qrafikə baxmayaraq, komandanın öhdəsindən gələcəyinə inandığını ifadə edib.\n\nMüsahibədə həmçinin İspaniya futbolunun sistemi və son illərdə fransız klubu “PŞJ”-nin nümayiş etdirdiyi oyun tərzi də müzakirə olunub.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261208-073642-02-s",
+  "kind": "story",
+  "image": "posts/20261208-073642-02-s.jpg"
+ },
+ {
+  "created": "2026-12-08T03:43:15.837300+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü",
+  "summary": "London birjasında Brent markalı neftin qiyməti noyabrın 25-dən bəri ilk dəfə 90 dollardan aşağı düşüb. WTI markalı neftin dəyərində də azalma qeydə alınıb.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/business/4254953.html",
+  "sensitive": false,
+  "caption": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü\n\nLondonun ICE birjasında hərrac məlumatlarına əsasən, Brent markalı neftin yanvar fyuçersləri 2026-cı il noyabrın 25-dən sonra ilk dəfə bir barel üçün 90 dollardan aşağı enib. Bakı vaxtı ilə saat 23:29-da Brent markasının qiyməti 1,99 faiz azalaraq 89,81 dollar təşkil edib. Saat 23:39-da isə ucuzlaşma sürətlənərək 2,14 faiz olub və qiymət 89,67 dollara düşüb. Eyni dövrdə WTI markalı neftin fyuçersləri də 2,14 faiz ucuzlaşaraq bir barel üçün 81,37 dollara bərabər olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #neft #brent #birja",
+  "tg_caption": "💰 Londonun ICE birjasında hərracların məlumatına görə, \"Brent\" markalı neftin yanvar fyuçerslərinin qiyməti 2026-cı il noyabrın 25-dən bəri ilk dəfə bir barel üçün 90 dollardan aşağı düşüb.\n\nBakı vaxtı ilə saat 23:29-a olan göstəriciyə əsasən, neftin qiyməti 1,99 faiz azalaraq 89,81 dollar təşkil edib. Bir qədər sonra, saat 23:39-da ucuzlaşma sürətlənərək 2,14 faizə çatıb və bir barel üçün 89,67 dollar olub. Eyni zamanda, WTI markalı neftin yanvar ayı üzrə çatdırılma fyuçersləri də 2,14 faiz ucuzlaşaraq bir barel üçün 81,37 dollara enib.",
+  "custom_source": "",
+  "src_name": "Trend.az",
+  "id": "20261208-073642-03-p",
+  "kind": "post",
+  "image": "posts/20261208-073642-03-p.jpg"
+ },
+ {
+  "created": "2026-12-08T03:43:15.837300+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü",
+  "summary": "London birjasında Brent markalı neftin qiyməti noyabrın 25-dən bəri ilk dəfə 90 dollardan aşağı düşüb. WTI markalı neftin dəyərində də azalma qeydə alınıb.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/business/4254953.html",
+  "sensitive": false,
+  "caption": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü\n\nLondonun ICE birjasında hərrac məlumatlarına əsasən, Brent markalı neftin yanvar fyuçersləri 2026-cı il noyabrın 25-dən sonra ilk dəfə bir barel üçün 90 dollardan aşağı enib. Bakı vaxtı ilə saat 23:29-da Brent markasının qiyməti 1,99 faiz azalaraq 89,81 dollar təşkil edib. Saat 23:39-da isə ucuzlaşma sürətlənərək 2,14 faiz olub və qiymət 89,67 dollara düşüb. Eyni dövrdə WTI markalı neftin fyuçersləri də 2,14 faiz ucuzlaşaraq bir barel üçün 81,37 dollara bərabər olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #neft #brent #birja",
+  "tg_caption": "💰 Londonun ICE birjasında hərracların məlumatına görə, \"Brent\" markalı neftin yanvar fyuçerslərinin qiyməti 2026-cı il noyabrın 25-dən bəri ilk dəfə bir barel üçün 90 dollardan aşağı düşüb.\n\nBakı vaxtı ilə saat 23:29-a olan göstəriciyə əsasən, neftin qiyməti 1,99 faiz azalaraq 89,81 dollar təşkil edib. Bir qədər sonra, saat 23:39-da ucuzlaşma sürətlənərək 2,14 faizə çatıb və bir barel üçün 89,67 dollar olub. Eyni zamanda, WTI markalı neftin yanvar ayı üzrə çatdırılma fyuçersləri də 2,14 faiz ucuzlaşaraq bir barel üçün 81,37 dollara enib.",
+  "custom_source": "",
+  "src_name": "Trend.az",
+  "id": "20261208-073642-03-s",
+  "kind": "story",
+  "image": "posts/20261208-073642-03-s.jpg"
  }
 ]
