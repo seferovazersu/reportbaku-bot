@@ -869,6 +869,22 @@ def main():
         if action in ("bothsrc", "igsrc", "tgsrc"):
             with_src = True
             action = action[:-3]
+        if action in ("reelall", "photoall"):
+            batch = [x for x in pending if x.get("kind") == "news" and x.get("status") == "awaiting_media"
+                     and x.get("id", "").startswith(post_id + "-")]
+            for x in batch:
+                if action == "reelall":
+                    x["want_post"], x["want_reel"] = False, True
+                    x["build_mode"] = None
+                else:
+                    x["want_post"], x["want_reel"] = True, False
+                x["status"] = "building"
+            save(pending)
+            answer(cq, "%d xəbər hazırlanacaq." % len(batch))
+            if batch:
+                notify("⏳ %d xəbər hazırlanır (%s). Nəticə bir neçə dəqiqəyə gələcək." % (
+                    len(batch), "Reels" if action == "reelall" else "foto post"))
+            continue
         post = by_id.get(post_id)
         print("Düymə: %s %s" % (action, post_id))
         if not post:

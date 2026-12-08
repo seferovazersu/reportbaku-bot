@@ -93,6 +93,14 @@ def main():
         pending.append(entry)
         print("Xəbər kartı göndərildi:", entry["headline"])
     PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+    if chosen and TG_TOKEN and TG_CHAT:
+        kb = {"inline_keyboard": [
+            [{"text": "🎬 Hamısını Reels et (diktor)", "callback_data": "reelall:" + stamp}],
+            [{"text": "🖼 Hamısını foto post", "callback_data": "photoall:" + stamp}],
+        ]}
+        requests.post("https://api.telegram.org/bot%s/sendMessage" % TG_TOKEN,
+                      data={"chat_id": TG_CHAT, "text": "📦 %d xəbər hazırdır. Hamısına eyni formada bir düymə ilə:" % len(chosen),
+                            "reply_markup": json.dumps(kb)}, timeout=60)
 
 
 if __name__ == "__main__":
