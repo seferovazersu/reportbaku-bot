@@ -17475,7 +17475,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 30,
+  "count": 32,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20042,7 +20042,7 @@
  },
  {
   "created": "2026-12-08T06:47:23.844226+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakı metropoliteni noyabr ayında 15,7 milyondan çox sərnişin daşıyıb",
   "summary": "Ötən ay \"Bakı Metropoliteni\" QSC-nin xidmətindən 15 milyon 705 min 473 nəfər sərnişin istifadə edib. Bu göstərici oktyabr ayı ilə müqayisədə 4,4 faiz, ötən ilin eyni dövrü ilə müqayisədə isə 13,8 faiz artım deməkdir.",
@@ -20055,28 +20055,37 @@
   "src_name": "Sia.az",
   "id": "20261208-103729-01-s",
   "kind": "story",
-  "image": "posts/20261208-103729-01-s.jpg"
+  "image": "posts/20261208-103729-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T06:51:28.043237+00:00",
+  "instagram_id": "17933855472432285",
+  "permalink": ""
  },
  {
   "created": "2026-12-08T06:47:30.045148+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Masazırda qazılan küçə bir ildir təmir olunmur",
   "summary": "Abşeron rayonunun Masazır qəsəbəsində bir il əvvəl qazılan küçə hələ də bərpa edilməyib. Yaranan vəziyyət sürücülər və sakinlərin ciddi narazılığına səbəb olub.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/masazirda-yol-problemi-vi-deo",
   "sensitive": false,
-  "caption": "Masazırda qazılan küçə bir ildir təmir olunmur\n\nAbşeron rayonunun Masazır qəsəbəsində bir il əvvəl qazılan küçə hələ də təmir olunmayıb. Mövcud vəziyyət həm avtomobil sürücüləri, həm də ərazidə yaşayan və gündəlik olaraq bu yoldan istifadə edən piyadalar üçün ciddi çətinliklər yaradır. Yolun bərpa edilməməsi sakinlər və sürücülərin haqlı narazılığına səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masazır #YolProblemi #Abşeron",
+  "caption": "Masazırda qazılan küçə bir ildir təmir olunmur\n\nAbşeron rayonunun Masazır qəsəbəsində bir il əvvəl qazılan küçə hələ də təmir olunmayıb. Mövcud vəziyyət həm avtomobil sürücüləri, həm də ərazidə yaşayan və gündəlik olaraq bu yoldan istifadə edən piyadalar üçün ciddi çətinliklər yaradır. Yolun bərpa edilməməsi sakinlər və sürücülərin haqlı narazılığına səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/364\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masazır #YolProblemi #Abşeron\n\nMənbə: Xəzər Xəbər",
   "tg_caption": "🚨 Masazır qəsəbəsində bir il əvvəl qazılan küçənin hələ də təmir olunmaması sakinlərin və sürücülərin narazılığına səbəb olub.\n\nAbşeron rayonunun Masazır qəsəbəsindən yayılan görüntülərdə yolun bərbad vəziyyətdə qaldığı görünür. Bir il öncə qazıntı işləri aparılan ərazi hələ də əvvəlki halına qaytarılmayıb. Mövcud vəziyyət həm nəqliyyat vasitələri sürücüləri, həm də ərazidən istifadə edən piyadalar üçün ciddi çətinliklər törədir.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
   "id": "20261208-103729-02-p",
   "kind": "post",
-  "image": "posts/20261208-103729-02-p.jpg"
+  "image": "posts/20261208-103729-02-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/364",
+  "published_at": "2026-12-08T06:51:46.802522+00:00",
+  "instagram_id": "17902557399611951",
+  "permalink": "https://www.instagram.com/p/DgrZvI0GqGv/"
  },
  {
   "created": "2026-12-08T06:47:30.045148+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Masazırda qazılan küçə bir ildir təmir olunmur",
   "summary": "Abşeron rayonunun Masazır qəsəbəsində bir il əvvəl qazılan küçə hələ də bərpa edilməyib. Yaranan vəziyyət sürücülər və sakinlərin ciddi narazılığına səbəb olub.",
@@ -20089,24 +20098,33 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261208-103729-02-s",
   "kind": "story",
-  "image": "posts/20261208-103729-02-s.jpg"
+  "image": "posts/20261208-103729-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T06:52:04.560515+00:00",
+  "instagram_id": "18058279904593701",
+  "permalink": ""
  },
  {
   "created": "2026-12-08T06:47:36.070797+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda ekoloji qiymətləndirici attestatı imtahanının ödənişli olması təklif edilir",
   "summary": "Azərbaycanda ekoloji qiymətləndirici kimi çalışmaq istəyən şəxslərin ixtisas attestatı üçün fərdi qaydada müraciət etməsinə imkan yaradılması nəzərdə tutulur. Bununla yanaşı, imtahanda iştirakın ödənişli olması təklif olunur.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/azerbaycanda-ixtisas-attestati-ucun-imtahan-odenisli-olacaq",
   "sensitive": false,
-  "caption": "Azərbaycanda ekoloji qiymətləndirici attestatı imtahanının ödənişli olması təklif edilir\n\nAzərbaycanda ekoloji qiymətləndirici kimi fəaliyyət göstərmək istəyən şəxslər üçün yeni imkanlar və şərtlər müzakirə olunur. Təklifə əsasən, mütəxəssislərin ixtisas attestatı almaq üçün fərdi qaydada müraciət etməsinə şərait yaradılması planlaşdırılır. Eyni zamanda, bu istiqamətdө keçiriləcək imtahanlarda iştirakın ödənişli əsaslarla həyata keçirilməsi təklif edilir. Yeniliklərin tətbiqi sahə üzrə mütəxəssis hazırlığı prosesinin təkmilləşdirilməsinə xidmət edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ekologiya #attestat",
+  "caption": "Azərbaycanda ekoloji qiymətləndirici attestatı imtahanının ödənişli olması təklif edilir\n\nAzərbaycanda ekoloji qiymətləndirici kimi fəaliyyət göstərmək istəyən şəxslər üçün yeni imkanlar və şərtlər müzakirə olunur. Təklifə əsasən, mütəxəssislərin ixtisas attestatı almaq üçün fərdi qaydada müraciət etməsinə şərait yaradılması planlaşdırılır. Eyni zamanda, bu istiqamətdө keçiriləcək imtahanlarda iştirakın ödənişli əsaslarla həyata keçirilməsi təklif edilir. Yeniliklərin tətbiqi sahə üzrə mütəxəssis hazırlığı prosesinin təkmilləşdirilməsinə xidmət edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/365\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ekologiya #attestat",
   "tg_caption": "💰 Azərbaycanda ekoloji qiymətləndirici kimi çalışmaq istəyən şəxslərin ixtisas attestatı alması üçün yeni qaydaların tətbiqi təklif olunur. \n\nMəlumata görə, namizədlərə attestat üçün fərdi qaydada müraciət etməyə imkan yaradılması nəzərdə tutulur. Bununla yanaşı, ixtisaslaşdırılmış imtahanda iştirakın ödənişli olması təklif edilir. Təklif olunan dəyişikliklər ekoloji qiymətləndirmə sahəsində şəffaflığın və peşəkarlığın artırılması məqsədi daşıyır. Yaxın gələcəkdə bu qaydaların rəsmi olaraq tətbiq olunması gözlənilir.",
   "custom_source": "",
   "src_name": "Oxu.az",
   "id": "20261208-103729-04-p",
   "kind": "post",
-  "image": "posts/20261208-103729-04-p.jpg"
+  "image": "posts/20261208-103729-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/365",
+  "published_at": "2026-12-08T06:52:17.524908+00:00",
+  "instagram_id": "18116782229335169",
+  "permalink": "https://www.instagram.com/p/DgrZzl5msUv/"
  },
  {
   "created": "2026-12-08T06:47:36.070797+00:00",
