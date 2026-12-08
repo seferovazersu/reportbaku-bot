@@ -14683,8 +14683,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -20909,14 +20911,9 @@
   "id": "20261208-211932-03",
   "kind": "news",
   "created": "2026-12-08T17:19:32.752295+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAISDGsYPJZF0zshpsKUUfPv_XbR2VccAALzJWsb86LASEXkwpvpVfSkAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "TEXNOLOGİYA",
   "headline": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər",
   "summary": "Beynəlxalq alimlər qrupunun apardığı laboratoriya təcrübələri göstərib ki, susuzlaşmış tardiqradlar müvafiq qorunma şəraitində Marsda min ildən artıq qala bilər. Mikroskopik onurğasızlar su çatışmazlığı zamanı maddələr mübadiləsini dayandıraraq ekstremal şəraitə dözürlər.",
@@ -20939,7 +20936,11 @@
   "link": "https://publika.az/news/dunya/652169.html",
   "sensitive": false,
   "card_id": 4616,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-08T17:22:54.977148+00:00",
@@ -21026,5 +21027,31 @@
   "published_at": "2026-12-08T17:24:24.280398+00:00",
   "instagram_id": "18082406426449435",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-08T17:25:02.245832+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər",
+  "summary": "Beynəlxalq alimlər qrupunun apardığı laboratoriya təcrübələri göstərib ki, susuzlaşmış tardiqradlar müvafiq qorunma şəraitində Marsda min ildən artıq qala bilər. Mikroskopik onurğasızlar su çatışmazlığı zamanı maddələr mübadiləsini dayandıraraq ekstremal şəraitə dözürlər.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/dunya/652169.html",
+  "sensitive": false,
+  "caption": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər\n\nMikroskopik onurğasızlar olan tardiqradlar üzərində aparılan laboratoriya təcrübələrinin nəticələri açıqlanıb. Alimlərin qiymətləndirməsinə görə, ultrabənövşəyi şüalardan etibarlı şəkildə qorunduqları təqdirdə, susuzlaşmış tardiqradlar Marsda min ildən çox yaşaya bilərlər. Su çatışmazlığı zamanı bu canlılar ətraflarını bədənlərinə çəkərək nəmliklərinin böyük hissəsini itirirlər və maddələr mübadiləsini demək olar ki, tamamilə dayandırırlar. Bu vəziyyətdə aktiv həyat sürən canlılar üçün ölümcül olan şəraitə dözməyi bacaran canlılar, yenidən su ilə təmas etdikdən sonra hərəkət etməyə başlayırlar. Tədqiqat zamanı təxminən 6 min susuzlaşmış tardiqrad müxtəlif şəraitdə, o cümlədən Mars torpağını təqlid edən mineral qarışıqda və seyrək Mars atmosferində müşahidə edilib. Nəticələr göstərib ki, canlılar ən çox şüalanma ilə mineral qarışığının birlikdə təsirindən zərər görüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Mars #Tardiqrad #Elm #Kosmos",
+  "tg_caption": "🔬 Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər\n\nBeynəlxalq alimlər qrupunun laboratoriya təcrübələrinin nəticələrinə əsasən, susuzlaşmış tardiqradlar müvafiq qorunma şəraitində Marsda min ildən artıq qala bilər. \"Su ayıları\" kimi də tanınan mikroskopik onurğasızlar su çatışmazlığı zamanı maddələr mübadiləsini demək olar ki, tamamilə dayandıraraq aktiv həyat sürən canlılar üçün ölümcül olan şəraitə dözə bilirlər.\n\nTədqiqatçılar təxminən 6 min susuzlaşmış tardiqradı 28 gün ərzində müxtəlif şəraitdə müşahidə ediblər. Nümunələrin bir qismi Yer kürəsinin qumuna, digərləri isə Mars torpağını təqlid edən mineral qarışığa yerləşdirilib. Həmçinin karbon qazının üstünlük təşkil etdiyi seyrək Mars atmosferi modelləşdirilib.\n\nMəlum olub ki, modelləşdirilmiş atmosfer sağ qalan tardiqradların sayını əhəmiyyətli dərəcədə azaltmayıb, canlılar ən çox şüalanma və mineral qarışığının birgə təsirindən zərər görüblər. A",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261208-211932-03-r",
+  "kind": "reel",
+  "video": "20261208-211932-03-r.mp4",
+  "voiceover": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqları təqdirdə Marsda min ildən çox yaşaya bilərlər. Beynəlxalq alimlər qrupunun apardığı laboratoriya təcrübələri bu nəticəyə gəlməyə əsas verib. Su çatışmazlığı zamanı maddələr mübadiləsini dayandıran mikroskopik onurğasızlar ekstremal şəraitə dözmək qabiliyyətinə malikdirlər.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAISDGsYPJZF0zshpsKUUfPv_XbR2VccAALzJWsb86LASEXkwpvpVfSkAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-211932-03-r.jpg"
  }
 ]
