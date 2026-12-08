@@ -17218,7 +17218,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 41,
+  "count": 42,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20471,27 +20471,28 @@
   "id": "20261208-152318-u",
   "kind": "news",
   "created": "2026-12-08T11:23:18.705023+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIRxGsX6DrUE_CD6mEPyXaoe3Mq0IMiAAJJtAAC86K4SIrrNWi39wk7PQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəs",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur",
+  "summary": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək",
+  "caption_text": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
+  "voiceover": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yol",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
+  "custom_source": ""
  },
  {
   "id": "20261208-152320-u",
@@ -20555,24 +20556,29 @@
  },
  {
   "created": "2026-12-08T11:24:20.972769+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib",
   "summary": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri və müavini barəsində hökm elan olunub. Məhkəmənin qərarı ilə Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib\n\nAzərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və partiya sədrinin müavini Məmməd İbrahimin məhkəmə prosesi başa çatıb. Bakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nQəbuledilmiş məhkəmə hökmünə əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Partiya sədrinin müavini Məmməd İbrahimə isə 15 il həbs cəzası təyin olunub.\n\nReportBaku, \"Unikal\" xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ƏliKərimli #Məmmədİbrahim #AXCP #Məhkəmə",
+  "caption": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib\n\nAzərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və partiya sədrinin müavini Məmməd İbrahimin məhkəmə prosesi başa çatıb. Bakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nQəbuledilmiş məhkəmə hökmünə əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Partiya sədrinin müavini Məmməd İbrahimə isə 15 il həbs cəzası təyin olunub.\n\nReportBaku, \"Unikal\" xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/375\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ƏliKərimli #Məmmədİbrahim #AXCP #Məhkəmə",
   "tg_caption": "🚨 Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və müavini Məmməd İbrahimin işi üzrə məhkəmə prosesi yekunlaşıb. Keçirilən sonuncu iclasda hər iki təqsirləndirilən şəxsə hökm oxunub. Məhkəmənin qərarına əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Məmməd İbrahimə isə 15 il həbs cəzası verilib. Bununla da partiya rəhbərlərinin məhkəməsi başa çatıb.",
   "custom_source": "Mənbə: \"Unikal\"",
   "src_name": "\"Unikal\"",
   "id": "20261208-152320-u-p",
   "kind": "post",
-  "image": "posts/20261208-152320-u-p.jpg"
+  "image": "posts/20261208-152320-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/375",
+  "published_at": "2026-12-08T11:25:01.194108+00:00",
+  "instagram_id": "18122037014133737",
+  "permalink": "https://www.instagram.com/p/Dgr5AOjjJXu/"
  },
  {
   "created": "2026-12-08T11:24:20.972769+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib",
   "summary": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri və müavini barəsində hökm elan olunub. Məhkəmənin qərarı ilə Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib.",
@@ -20585,6 +20591,36 @@
   "src_name": "\"Unikal\"",
   "id": "20261208-152320-u-s",
   "kind": "story",
-  "image": "posts/20261208-152320-u-s.jpg"
+  "image": "posts/20261208-152320-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T11:25:20.964217+00:00",
+  "instagram_id": "18243219181319229",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-08T11:26:31.852821+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur",
+  "summary": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur\n\n🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-152318-u-r",
+  "kind": "reel",
+  "video": "20261208-152318-u-r.mp4",
+  "voiceover": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək dəyişikliklərlə ətraflı tanış olmaq üçün videomuzu diqqətlə və sona qədər izləyin. 📹\nMənbə AYNA",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIRxGsX6DrUE_CD6mEPyXaoe3Mq0IMiAAJJtAAC86K4SIrrNWi39wk7PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261208-152318-u-r.jpg"
  }
 ]
