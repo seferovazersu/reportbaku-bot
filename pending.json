@@ -15293,10 +15293,8 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -20178,26 +20176,68 @@
   "id": "20261208-110305-u",
   "kind": "news",
   "created": "2026-12-08T07:03:05.106327+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "=🚨 Bakının Suraxanı rayonu, Əmircan qəsəbəsində yol-nəqliyyat hadisəsi baş verib. Tofiq Bayram küçəsində Əmrahov Nahid Mahmud oğlunun idarə etdiyi “Toyota Prius” avtomobili piyadanı — Şahmarov Elnur Əlif oğlunu vurub. Nəticədə piyada aldığı xəsarətlərdən hadisə yerində ölüb. Faktla bağlı cinayət işi açılıb və istintaq aparılır. N.Əmrahov şübhəli şəxs kimi saxlanılıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRmmsXq6LpTyiqh-1lii5p3BgTBMn2AALeJWsbyd65SB8OkWPVTTV7AQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda piyandanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib",
+  "summary": "Suraxanı rayonunun Əmircan qəsəbəsində \"Toyota Prius\" markalı avtomobil piyadanı vurub. Nəticədə piyada hadisə yerində həyatını itirib, sürücü isə şübhəli şəxs qismində saxlanılıb.",
+  "caption_text": "Bakının Suraxanı rayonu, Əmircan qəsəbəsində ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Tofiq Bayram küçəsində hərəkətdə olan \"Toyota Prius\" markalı avtomobil piyadanı vurub.\n\nAlınan xəsarətlər nəticəsində piyada hadisə yerində ölüb. Faktla əlaqədar cinayət işi başlanıb və istintaq tədbirləri həyata keçirilir. Avtomobilin sürücüsü şübhəli şəxs qismində saxlanılıb.",
+  "voiceover": "Bakıda piyadanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib. Suraxanı rayonunun Əmircan qəsəbəsində avtomobil piyadanı vurub. Nəticədə piyada aldığı xəsarətlərdən hadisə yerində ölüb. Sürücü şübhəli şəxs qismində saxlanılıb, faktla bağlı cinayət işi açılıb.",
+  "hashtags": [
+   "#Bakı",
+   "#Suraxanı",
+   "#YolQəzası",
+   "#Hadisə",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "=🚨 Bakının Suraxanı rayonu, Əmircan qəsəbəsində yol-nəqliyyat hadisəsi baş verib. Tofiq Ba",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bakıda",
+   "ölümünə"
+  ],
   "source_note": "",
   "source_title": "=🚨 Bakının Suraxanı rayonu, Əmircan qəsəbəsində yol-nəqliyyat hadisəsi baş verib. Tofiq Bayram küçəsində Əmrahov Nahid M",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Bakının Suraxanı rayonunun Əmircan qəsəbəsində ölümlə nəticələnən ağır yol-nəqliyyat hadisəsi baş verib. Tofiq Bayram küçəsində \"Toyota Prius\" markalı avtomobilin iştirakı ilə qəza qeydə alınıb.\n\nNəqliyyat vasitəsinin vurduğu piyada aldığı ağır xəsarətlərdən hadisə yerində dünyasını dəyişib. Qəza ilə əlaqədar dərhal cinayət işi açılıb və hüquq-mühafizə orqanları tərəfindən istintaq aparılır.\n\nAvtomobilin sürücüsü hadisəzdən sonra şübhəli şəxs qismində saxlanılaraq istintaqa cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-08T07:03:59.011620+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda piyandanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib",
+  "summary": "Suraxanı rayonunun Əmircan qəsəbəsində \"Toyota Prius\" markalı avtomobil piyadanı vurub. Nəticədə piyada hadisə yerində həyatını itirib, sürücü isə şübhəli şəxs qismində saxlanılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda piyandanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib\n\nBakının Suraxanı rayonu, Əmircan qəsəbəsində ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Tofiq Bayram küçəsində hərəkətdə olan \"Toyota Prius\" markalı avtomobil piyadanı vurub.\n\nAlınan xəsarətlər nəticəsində piyada hadisə yerində ölüb. Faktla əlaqədar cinayət işi başlanıb və istintaq tədbirləri həyata keçirilir. Avtomobilin sürücüsü şübhəli şəxs qismində saxlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Suraxanı #YolQəzası",
+  "tg_caption": "🚨 Bakının Suraxanı rayonunun Əmircan qəsəbəsində ölümlə nəticələnən ağır yol-nəqliyyat hadisəsi baş verib. Tofiq Bayram küçəsində \"Toyota Prius\" markalı avtomobilin iştirakı ilə qəza qeydə alınıb.\n\nNəqliyyat vasitəsinin vurduğu piyada aldığı ağır xəsarətlərdən hadisə yerində dünyasını dəyişib. Qəza ilə əlaqədar dərhal cinayət işi açılıb və hüquq-mühafizə orqanları tərəfindən istintaq aparılır.\n\nAvtomobilin sürücüsü hadisəzdən sonra şübhəli şəxs qismində saxlanılaraq istintaqa cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-110305-u-p",
+  "kind": "post",
+  "image": "posts/20261208-110305-u-p.jpg"
+ },
+ {
+  "created": "2026-12-08T07:03:59.011620+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda piyandanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib",
+  "summary": "Suraxanı rayonunun Əmircan qəsəbəsində \"Toyota Prius\" markalı avtomobil piyadanı vurub. Nəticədə piyada hadisə yerində həyatını itirib, sürücü isə şübhəli şəxs qismində saxlanılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda piyandanın ölümünə səbəb olan yol-nəqliyyat hadisəsi baş verib\n\nBakının Suraxanı rayonu, Əmircan qəsəbəsində ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Tofiq Bayram küçəsində hərəkətdə olan \"Toyota Prius\" markalı avtomobil piyadanı vurub.\n\nAlınan xəsarətlər nəticəsində piyada hadisə yerində ölüb. Faktla əlaqədar cinayət işi başlanıb və istintaq tədbirləri həyata keçirilir. Avtomobilin sürücüsü şübhəli şəxs qismində saxlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Suraxanı #YolQəzası",
+  "tg_caption": "🚨 Bakının Suraxanı rayonunun Əmircan qəsəbəsində ölümlə nəticələnən ağır yol-nəqliyyat hadisəsi baş verib. Tofiq Bayram küçəsində \"Toyota Prius\" markalı avtomobilin iştirakı ilə qəza qeydə alınıb.\n\nNəqliyyat vasitəsinin vurduğu piyada aldığı ağır xəsarətlərdən hadisə yerində dünyasını dəyişib. Qəza ilə əlaqədar dərhal cinayət işi açılıb və hüquq-mühafizə orqanları tərəfindən istintaq aparılır.\n\nAvtomobilin sürücüsü hadisəzdən sonra şübhəli şəxs qismində saxlanılaraq istintaqa cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-110305-u-s",
+  "kind": "story",
+  "image": "posts/20261208-110305-u-s.jpg"
  }
 ]
