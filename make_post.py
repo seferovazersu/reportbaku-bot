@@ -382,6 +382,20 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     return img
 
 
+import unicodedata as _ud
+
+
+def clean_text(text):
+    """Şriftdə olmayan emoji və simvolları çıxarır (qutu / NOGLYPH yazısı çıxmasın)."""
+    out = []
+    for ch in text or "":
+        cat = _ud.category(ch)
+        if cat in ("So", "Sk", "Cs", "Co", "Cn") or ord(ch) in (0xFE0F, 0x200D):
+            continue
+        out.append(ch)
+    return " ".join("".join(out).split())
+
+
 def fit_photo(path, size):
     """Foto kəsilmədən sığdırılır; boş yerlər onun bulanıq surəti ilə dolur."""
     from PIL import ImageFilter
@@ -438,6 +452,7 @@ def baku_today():
 
 def make_post(photo, category, headline, summary, out, variant="overlay",
               highlight=None, source_note="", date=None):
+    headline, summary = clean_text(headline), clean_text(summary)
     date = date or baku_today()
     category = az_upper(category) if category else ""
     if photo and os.path.exists(photo):
