@@ -18032,7 +18032,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 22,
+  "count": 23,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19875,20 +19875,25 @@
  },
  {
   "created": "2026-12-08T03:42:51.992591+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Niderlandda futbolçular arasında virus yayılıb, matç təxirə salınıb",
   "summary": "Komanda üzvləri arasında yoluxucu virusun yayılması səbəbindən Niderland Futbol Çempionatının qarşılaşması ləğv olunub. Matçın yeni tarixi hələlik açıqlanmayıb.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/oyuncular-namelum-virusa-yoluxdular-oyun-texire-salindi-531106",
   "sensitive": false,
-  "caption": "Niderlandda futbolçular arasında virus yayılıb, matç təxirə salınıb\n\nNiderland Futbol Çempionatında keçirilməli olan “Ekselsior” – “ADO Den Haaq” matçı komandaların heyətində yayılan yoluxucu virus səbəbindən təxirə salınıb. Oyunçular və texniki heyət üzvləri arasında mənbəyi hələlik açıqlanmayan infeksiyanın yayılması klublarda narahatlıq yaradıb. Klub həkimlərinin tövsiyəsindən sonra “Ekselsior”un müraciətini nəzərə alan Niderland Futbol Federasiyası qarşılaşmanın ləğv edilməsinə qərar verib. Klubdan verilən açıqlamada futbolçularla yanaşı əməkdaşların da xəstələndiyi bildirilib, lakin adlar açıqlanmayıb. Matçın keçiriləcəyi yeni tarix daha sonra elan olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Niderland #Eredivisie #futbol #virus",
+  "caption": "Niderlandda futbolçular arasında virus yayılıb, matç təxirə salınıb\n\nNiderland Futbol Çempionatında keçirilməli olan “Ekselsior” – “ADO Den Haaq” matçı komandaların heyətində yayılan yoluxucu virus səbəbindən təxirə salınıb. Oyunçular və texniki heyət üzvləri arasında mənbəyi hələlik açıqlanmayan infeksiyanın yayılması klublarda narahatlıq yaradıb. Klub həkimlərinin tövsiyəsindən sonra “Ekselsior”un müraciətini nəzərə alan Niderland Futbol Federasiyası qarşılaşmanın ləğv edilməsinə qərar verib. Klubdan verilən açıqlamada futbolçularla yanaşı əməkdaşların da xəstələndiyi bildirilib, lakin adlar açıqlanmayıb. Matçın keçiriləcəyi yeni tarix daha sonra elan olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/355\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Niderland #Eredivisie #futbol #virus",
   "tg_caption": "⚽️ Niderland Futbol Çempionatında komandaların heyətində yayılan yoluxucu virus səbəbindən “Ekselsior” – “ADO Den Haaq” qarşılaşması təxirə salınıb. Oyunçular və texniki heyət üzvləri arasında mənbəyi hələlik açıqlanmayan infeksiyanın yayılması klublarda narahatlıq yaratdı.\n\nKlub həkimlərinin tövsiyəsindən sonra “Ekselsior”un oyunla bağlı müraciətini nəzərə alan Niderland Futbol Federasiyası matçın ləğv edilməsinə qərar verib. Klubun açıqlamasına görə, futbolçularla yanaşı əməkdaşlar da xəstəliyə yoluxub və virusun gedişatı hələ tam bəlli deyil. Hər iki klub yoluxan şəxslərin adlarını gizli saxlayıb. Liqa rəhbərliyi qarşılaşmanın keçiriləcəyi yeni tarixin daha sonra elan olunacağını bildirib. Xatırladaq ki, əvvəlki illərdə də Niderland futbolunda oxşar səbəblərdən oyunların təxirə salınması halları qeydə alınmışdı.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
   "id": "20261208-073642-01-p",
   "kind": "post",
-  "image": "posts/20261208-073642-01-p.jpg"
+  "image": "posts/20261208-073642-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/355",
+  "published_at": "2026-12-08T03:44:00.189446+00:00",
+  "instagram_id": "17992141593090003",
+  "permalink": "https://www.instagram.com/p/DgrEQJvDpub/"
  },
  {
   "created": "2026-12-08T03:42:51.992591+00:00",
