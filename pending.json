@@ -15384,8 +15384,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 4,
+  "by": {
+   "reel": 4
+  },
   "limit": 30
  },
  {
@@ -19546,14 +19548,9 @@
   "id": "20261208-091157-01",
   "kind": "news",
   "created": "2026-12-08T05:11:57.290237+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRY2sXk6nlu_i1J3LAYqtmX7oMv33iAAKAJWsbyd65SMb7WVKSfxa0AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Moskvada bloqer yol polisinin üç xidməti avtomobilini yandırıb",
   "summary": "Moskvada \"Avilina\" təxəllüsü ilə tanınan rusiyalı bloqer Avelina Melnik yol polisinə məxsus üç xidməti avtomobili yandırıb. Bildirilib ki, hadisə telefon fırıldaqçılarının göstərişi ilə həyata keçirilib.",
@@ -19576,7 +19573,11 @@
   "link": "https://oxu.az/dunya/moskvada-bloqer-yol-polisinin-uc-xidmeti-avtomobilini-yandirib",
   "sensitive": true,
   "card_id": 4447,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261208-091157-02",
@@ -19650,14 +19651,9 @@
   "id": "20261208-091157-04",
   "kind": "news",
   "created": "2026-12-08T05:11:57.290237+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRZmsXlCoByYKcxFRBydNjIHc_hweuAAKDJWsbyd65SPhWQCg2uC9cAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "TEXNOLOGİYA",
   "headline": "NASA yeni kosmik teleskopun ilk unikal şəkillərini nümayiş etdirib",
   "summary": "NASA-nın yeni kosmik teleskopu ilk müşahidə nöqtəsinə çataraq kainatın strukturu və digər planetlərdə həyatın mövcudluğu ilə bağlı tədqiqatlara başlayıb. \"Nэнси Грейс Роман\" adlı aparat geniş panoramik şəkillər çəkmək imkanına malikdir.",
@@ -19681,7 +19677,11 @@
   "link": "https://haqqin.az/newsarchive/400620",
   "sensitive": false,
   "card_id": 4450,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-08T05:23:51.825618+00:00",
@@ -19750,5 +19750,57 @@
   "id": "20261208-091157-03-s",
   "kind": "story",
   "image": "posts/20261208-091157-03-s.jpg"
+ },
+ {
+  "created": "2026-12-08T05:24:23.039696+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Moskvada bloqer yol polisinin üç xidməti avtomobilini yandırıb",
+  "summary": "Moskvada \"Avilina\" təxəllüsü ilə tanınan rusiyalı bloqer Avelina Melnik yol polisinə məxsus üç xidməti avtomobili yandırıb. Bildirilib ki, hadisə telefon fırıldaqçılarının göstərişi ilə həyata keçirilib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/moskvada-bloqer-yol-polisinin-uc-xidmeti-avtomobilini-yandirib",
+  "sensitive": true,
+  "caption": "Moskvada bloqer yol polisinin üç xidməti avtomobilini yandırıb\n\nMoskvada qeyri-adi hadisə baş verib. \"Avilina\" təxəllüsü ilə tanınan rusiyalı bloqer Avelina Melnik Dövlət Yol Hərəkəti Təhlükəsizliyi Müfəttişliyinə məxsus üç xidməti avtomobili yandırıb. Məlumata görə, həmin şəxs bu əməli telefon fırıldaqçılarının göstərişi ilə törədib. Hüquq-mühafizə orqanları tərəfindən araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Moskva #Polis",
+  "tg_caption": "🚨 Moskvada \"Avilina\" təxəllüsü ilə tanınan rusiyalı bloqer Avelina Melnik tərəfindən hüquqazèdd əməl törədilib.\n\nBildirilib ki, o, telefon fırıldaqçılarının göstərişi əsasında Dövlət Yol Hərəkəti Təhlükəsizliyi Müfəttişliyinə məxsus üç xidməti avtomobili yandırıb. Faktla bağlı müvafiq araşdırmalar aparılır.",
+  "custom_source": "",
+  "src_name": "Oxu.az",
+  "id": "20261208-091157-01-r",
+  "kind": "reel",
+  "video": "20261208-091157-01-r.mp4",
+  "voiceover": "Moskvada \"Avilina\" təxəllüslü bloqer Avelina Melnik yol polisinə məxsus üç xidməti avtomobili yandırıb. Bildirilib ki, həmin şəxs bu əməli telefon fırıldaqçılarının göstərişi ilə həyata keçirib.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRY2sXk6nlu_i1J3LAYqtmX7oMv33iAAKAJWsbyd65SMb7WVKSfxa0AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-091157-01-r.jpg"
+ },
+ {
+  "created": "2026-12-08T05:24:40.482906+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "NASA yeni kosmik teleskopun ilk unikal şəkillərini nümayiş etdirib",
+  "summary": "NASA-nın yeni kosmik teleskopu ilk müşahidə nöqtəsinə çataraq kainatın strukturu və digər planetlərdə həyatın mövcudluğu ilə bağlı tədqiqatlara başlayıb. \"Nэнси Грейс Роман\" adlı aparat geniş panoramik şəkillər çəkmək imkanına malikdir.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/400620",
+  "sensitive": false,
+  "caption": "NASA yeni kosmik teleskopun ilk unikal şəkillərini nümayiş etdirib\n\nNASA kainatın sirrlərini açmaq üçün yeni kosmik teleskop vasitəsilə çəkilən ilk unikal fotoşəkilləri təqdim edib. Beşillik missiyaya başlayan aparat artıq ilk müşahidə nöqtəsinə çatıb. Alimlər bu cihazın köməyi ilə kainatın niyə genişləndiyini və Günəş sistemindən kənarda həyatın olub-olmadığını öyrənməyə çalışacaqlar. \"Нэнси Грейс Роман\" adlı kosmik teleskop avqustun 30-da Florida ştatındakı Kennedi adına Kosmos Mərkəzindən \"SpaceX\" şirkətinin \"Falcon Heavy\" raketi ilə orbitə buraxılıb. Yeni rəsədxana \"Habbl\" və \"Ceyms Uəbb\" teleskopları ilə müqayisədə yüz dəfə daha geniş baxış sahəsinə malikdir. İnfragümməz diapazonda işləyən aparat kosmik toz buludlarının arxasında gizlənən obyektləri aşkar etməyə imkan verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #NASA #Kainat #Kosmos #Elm",
+  "tg_caption": "🔭 NASA yeni güclü kosmik teleskopun vasitəsilə çəkilmiş ilk unikal kosmos şəkillərini nümayiş etdirib.\n\nBeşillik missiyanın başlanmasından yüz gün sonra aparat ilk müşahidə nöqtəsinə çatıb. Alimlər bu teleskop vasitəsilə kainatın genişlənmə səbəblərini öyrənməyi və Günəş sistemindən kənarda yerləşən naməlum planetlərdə həyatın olub-olmadığını araşdırmağı hədəfləyirlər.\n\n\"Нэнси Грейс Роман\" adlı yeni kosmik rəsədxana avqustun 30-da Florida ştatındakı Kennedi adına Kosmos Mərkəzindən \"SpaceX\" şirkətinin \"Falcon Heavy\" raketi ilə orbitə çıxarılıb. Aparatın baxış sahəsi \"Habbl\" və \"Ceyms Uəbb\" teleskoplarından yüz dəfə daha genişdir. İki metr yarımlıq əsas güzgüyə malik olan teleskop infraqırmızı diapazonda müşahidələr apararaq kosmik toz buludlarının arxasındakı obyektləri üzə çıxarır.\n\nKosmik tədqiqatlar mütəxəssisi Ben Dreyer bildirib: \"Думаю, мы подошли к тому моменту, когда еще при нашей жизни, возможно, удастся обнаружить какую-либо ф",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261208-091157-04-r",
+  "kind": "reel",
+  "video": "20261208-091157-04-r.mp4",
+  "voiceover": "NASA yeni kosmik teleskopun vasitəsilə çəkilən ilk unikal şəkilləri təqdim edib. \"Нэнси Грейс Роман\" adlı aparat ilk müşahidə nöqtəsinə çatıb. Alimlər bu cihaz vasitəsilə kainatın genişlənmə səbəblərini və digər planetlərdə həyatın olub-olmadığını araşdıracaqlar. Yeni rəsədxana \"Habbl\" və \"Ceyms Uəbb\" teleskoplarından yüz dəfə daha geniş baxış sahəsinə malikdir.",
+  "mood": "təəccüblü",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRZmsXlCoByYKcxFRBydNjIHc_hweuAAKDJWsbyd65SPhWQCg2uC9cAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-091157-04-r.jpg"
  }
 ]
