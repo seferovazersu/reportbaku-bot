@@ -17475,7 +17475,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 32,
+  "count": 33,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20145,14 +20145,14 @@
  },
  {
   "created": "2026-12-08T06:50:05.069165+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək",
   "summary": "Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və Prezidentin Fərmanı vətəndaş cəmiyyətinin sistemli təşkilinə xidmət edir. Bu yeniliklər QHT sektorunda şəffaflığın, peşəkarlığın və ictimai etimadın artmasına töhfə verəcək.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/yeni_qanunvericilik_deyisiklikleri_qht_sektorunda_seffafligin_ve_ictimai_etimadin_mohkemlenmesine_xidmet_edecek____serh-4541463",
   "sensitive": false,
-  "caption": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək\n\nQeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və onların tətbiqi barədə Prezidentin imzaladığı Fərman vətəndaş cəmiyyəti institutlarının işinin daha sistemli qurulmasına şərait yaradır. Beynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qaydalar QHT sektorunun aydın hüquqi çərçivədə təşkilinə, ixtisaslaşmanın və peşəkarlığın artmasına xidmət edir. Sənədə əsasən, ictimai birliklər fəaliyyət istiqamətlərinə görə təsnifləşdirilir, fondlar isə ictimai faydalı və xeyriyyə fondları kimi müəyyənləşdirilir. Eyni zamanda maliyyə şəffaflığının gücləndirilməsi, illik hesabatların təsdiqi və daxili nəzarət mexanizmlərinin tətbiqi nəzərdə tutulur ki, bu da donor vəsaitlərindən səmərəli istifadəyə imkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #QHT #Qanunvericilik #Prezident #VətəndaşCəmiyyəti",
+  "caption": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək\n\nQeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və onların tətbiqi barədə Prezidentin imzaladığı Fərman vətəndaş cəmiyyəti institutlarının işinin daha sistemli qurulmasına şərait yaradır. Beynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qaydalar QHT sektorunun aydın hüquqi çərçivədə təşkilinə, ixtisaslaşmanın və peşəkarlığın artmasına xidmət edir. Sənədə əsasən, ictimai birliklər fəaliyyət istiqamətlərinə görə təsnifləşdirilir, fondlar isə ictimai faydalı və xeyriyyə fondları kimi müəyyənləşdirilir. Eyni zamanda maliyyə şəffaflığının gücləndirilməsi, illik hesabatların təsdiqi və daxili nəzarət mexanizmlərinin tətbiqi nəzərdə tutulur ki, bu da donor vəsaitlərindən səmərəli istifadəyə imkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/366\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #QHT #Qanunvericilik #Prezident #VətəndaşCəmiyyəti",
   "tg_caption": "🏛 Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdə edilmiş dəyişikliklər və onların tətbiqi barədə Prezident İlham Əliyevin imzaladığı Fərman vətəndaş cəmiyyəti institutlarının işinin daha sistemli təşkili baxımından mühüm əhəmiyyət daşıyır.\n\nBeynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qanunvericilik dəyişiklikləri QHT sektorunun fəaliyyətinin daha aydın hüquqi çərçivədə təşkilinə, ixtisaslaşmanın və peşəkarlığın artırılmasına xidmət edir. Dəyişikliklərə əsasən, ictimai birliklər fəaliyyət istiqamətlərinə uyğun təsnifləşdirilir, fondlar isə ictimai faydalı və xeyriyyə fondları kimi müəyyənləşdirilir. \n\nHəmçinin maliyyə şəffaflığının gücləndirilməsi, illik maliyyə hesabatlarının təsdiqi və daxili nəzarət mexanizmlərinin tətbiqi mühüm yeniliklər sırasındadır. Bu tələblər təşkilatların ictimai məsuliyyətini artırmaqla yanaşı, resurslardan daha səmərəli istifadə mədəniyyətinin forma",
   "custom_source": "",
   "src_name": "AZƏRTAC",
@@ -20167,6 +20167,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261208-103729-03-r.jpg"
+  "cover": "20261208-103729-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/366",
+  "published_at": "2026-12-08T07:01:41.965830+00:00",
+  "instagram_id": "18037618292886063",
+  "permalink": "https://www.instagram.com/reel/Dgra1VPzmbL/"
  }
 ]
