@@ -20729,7 +20729,7 @@
   "id": "20261208-165035-u",
   "kind": "news",
   "created": "2026-12-08T12:50:35.315502+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Zaqatalaya qar yağır. Mənzərə görənləri heyrətə gətirib.\nMənbə Apa",
   "media": [
@@ -20749,6 +20749,10 @@
   "source_title": "Zaqatalaya qar yağır. Mənzərə görənləri heyrətə gətirib.\nMənbə Apa",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
