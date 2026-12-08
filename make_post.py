@@ -382,9 +382,25 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     return img
 
 
+def fit_photo(path, size):
+    """Foto kəsilmədən sığdırılır; boş yerlər onun bulanıq surəti ilə dolur."""
+    from PIL import ImageFilter
+    img = Image.open(path).convert("RGB")
+    w, h = size
+    bgc = cover(img, size).filter(ImageFilter.GaussianBlur(26))
+    bgc = Image.blend(bgc, Image.new("RGB", size, NAVY_DEEP), 0.35)
+    fg = img.copy()
+    fg.thumbnail(size, Image.LANCZOS)
+    bgc.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
+    return bgc
+
+
 def _panel(photo, category, headline, summary, highlight, source_note, date):
     photo_h = 700
-    top = background(photo, (W, photo_h), base_y=photo_h - 4)
+    if photo and os.path.exists(photo):
+        top = fit_photo(photo, (W, photo_h))            # foto tam görünsün (kəsilmir)
+    else:
+        top = background(photo, (W, photo_h), base_y=photo_h - 4)
     top = darken(top, gradient_mask((W, photo_h), 0, 260, 0.62, 0.0))
     img = Image.new("RGB", (W, H), NAVY)
     img.paste(top, (0, 0))
@@ -424,6 +440,8 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
               highlight=None, source_note="", date=None):
     date = date or baku_today()
     category = az_upper(category) if category else ""
+    if photo and os.path.exists(photo):
+        variant = "panel"                                # real foto varsa: tam görünən panel şablonu
     builder = _panel if variant == "panel" else _overlay
     img = builder(photo, category, headline.strip(), summary.strip(),
                   highlight or [], source_note, date)
