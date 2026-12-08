@@ -17218,7 +17218,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 42,
+  "count": 43,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20599,7 +20599,7 @@
  },
  {
   "created": "2026-12-08T11:26:31.852821+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur",
   "summary": "🛣️ Mirzə Qədim İrəvani küçəsində yol hərəkəti yenidən təşkil olunur.\n\n✅ Dəyişiklik nəticəsində M.Q.İrəvani küçəsində yolun buraxıcılıq qabiliyyəti 30% artacaq. Bu da Yusif Səfərov küçəsi və ətraf ərazilərdə hərəkət sıxlığının azalmasına ciddi təsir göstərəcək.\n\nHəyata keçiriləcək",
@@ -20621,6 +20621,10 @@
     "type": "video"
    }
   ],
-  "cover": "20261208-152318-u-r.jpg"
+  "cover": "20261208-152318-u-r.jpg",
+  "with_source": true,
+  "published_at": "2026-12-08T11:34:48.813074+00:00",
+  "instagram_id": "18151263160585274",
+  "permalink": "https://www.instagram.com/reel/Dgr6DaNNRmP/"
  }
 ]
