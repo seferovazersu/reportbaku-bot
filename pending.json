@@ -14683,8 +14683,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -21127,26 +21129,62 @@
   "id": "20261208-215454-u",
   "kind": "news",
   "created": "2026-12-08T17:54:54.266333+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Türkiyənin Radio və Televiziya Ali Şurası (RTÜK) müzakirələrə səbəb olan \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başlayıb.\n\nRTÜK araşdırmanın 6112 saylı qanun çərçivəsində aparıldığını, milli-mənəvi dəyərlərin, ailə institutunun, eləcə də uşaq və gənclərin qorunmasının əsas prioritetlərdən olduğunu bildirib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı",
+  "summary": "Türkiyənin Radio və Televiziya Ali Şurası müzakirələrə səbəb olan ekran işi ilə əlaqədar yoxlamalara başlayıb. Qurum araşdırmanın müvafiq qanun çərçivəsində aparıldığını açıqlayıb.",
+  "caption_text": "Türkiyənin Radio və Televiziya Ali Şurası geniş müzakirələrə səbəb olan \"Susuz Yaz\" serialı ətrafında araşdırmalara başlayıb. Yoxlamaların 6112 saylı qanun çərçivəsində həyata keçirildiyi qeyd edilib.\n\nQurumdan bildirilib ki, milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunması əsas prioritetlər sırasındadır. Eyni zamanda uşaqların və gənclərin hüquqlarının müdafiəsi də diqqət mərkəzində saxlanılır.",
+  "voiceover": "Türkiyənin Radio və Televiziya Ali Şurası müzakirələrə səbəb olan \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başlayıb. Qurum yoxlamaların 6112 saylı qanun çərçivəsində aparıldığını bildirib. Açqlamada milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunmasının əsas prioritet olduğu qeyd edilib.",
+  "hashtags": [
+   "#RTÜK",
+   "#SusuzYaz",
+   "#Türkiyə",
+   "#Serial",
+   "#Mədəniyyət"
+  ],
+  "highlight": [
+   "RTÜK",
+   "\"Susuz Yaz\""
+  ],
+  "source_note": "",
+  "source_title": "Türkiyənin Radio və Televiziya Ali Şurası (RTÜK) müzakirələrə səbəb olan \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başla",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🎬 Türkiyənin Radio və Televiziya Ali Şurası cəmiyyətdə müzakirələrə yol açan \"Susuz Yaz\" serialı ilə əlaqədar araşdırmalara başlayıb.\n\nQurum tərəfindən aparılan yoxlamaların 6112 sayli qanun çərçivəsində həyata keçirildiyi bildirilib. Açıqlamada vurğulanıb ki, milli-mənəvi dəyərlərin və ailə institutunun qorunması təşkilatın əsas prinsiplərindəndir.\n\nEyni zamanda uşaqların və gənclərin mənəvi inkişafının qorunması da prioritet vəzifələr arasında yer alır. Araşdırmanın nəticələri ilə bağlı əlavə məlumatın verilməsi gözlənilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-08T18:17:50.467349+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı",
+  "summary": "Türkiyənin Radio və Televiziya Ali Şurası müzakirələrə səbəb olan ekran işi ilə əlaqədar yoxlamalara başlayıb. Qurum araşdırmanın müvafiq qanun çərçivəsində aparıldığını açıqlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı\n\nTürkiyənin Radio və Televiziya Ali Şurası geniş müzakirələrə səbəb olan \"Susuz Yaz\" serialı ətrafında araşdırmalara başlayıb. Yoxlamaların 6112 saylı qanun çərçivəsində həyata keçirildiyi qeyd edilib.\n\nQurumdan bildirilib ki, milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunması əsas prioritetlər sırasındadır. Eyni zamanda uşaqların və gənclərin hüquqlarının müdafiəsi də diqqət mərkəzində saxlanılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #RTÜK #SusuzYaz #Türkiyə #Serial",
+  "tg_caption": "🎬 Türkiyənin Radio və Televiziya Ali Şurası cəmiyyətdə müzakirələrə yol açan \"Susuz Yaz\" serialı ilə əlaqədar araşdırmalara başlayıb.\n\nQurum tərəfindən aparılan yoxlamaların 6112 sayli qanun çərçivəsində həyata keçirildiyi bildirilib. Açıqlamada vurğulanıb ki, milli-mənəvi dəyərlərin və ailə institutunun qorunması təşkilatın əsas prinsiplərindəndir.\n\nEyni zamanda uşaqların və gənclərin mənəvi inkişafının qorunması da prioritet vəzifələr arasında yer alır. Araşdırmanın nəticələri ilə bağlı əlavə məlumatın verilməsi gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-215454-u-r",
+  "kind": "reel",
+  "video": "20261208-215454-u-r.mp4",
+  "voiceover": "Türkiyənin Radio və Televiziya Ali Şurası müzakirələrə səbəb olan \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başlayıb. Qurum yoxlamaların 6112 saylı qanun çərçivəsində aparıldığını bildirib. Açqlamada milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunmasının əsas prioritet olduğu qeyd edilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAISHGsYQ_xOs7OrsUHr6jaev2z4qe9YAAI2Jmsb86LASErgKnBXLF1bAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Türkiyənin Radio və Televiziya Ali Şurası (RTÜK) müzakirələrə səbəb olan \"Susuz Yaz\" seria",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Türkiyənin Radio və Televiziya Ali Şurası (RTÜK) müzakirələrə səbəb olan \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başla",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261208-215454-u-r.jpg"
  }
 ]
