@@ -15293,8 +15293,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 5,
+  "by": {
+   "reel": 5
+  },
   "limit": 30
  },
  {
@@ -20320,7 +20322,7 @@
   "id": "20261208-123203-01",
   "kind": "news",
   "created": "2026-12-08T08:32:03.901784+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -20344,13 +20346,18 @@
   "source_title": "Azercell объявил победителей конкурса социальных проектов по поддержке женщин",
   "link": "https://haqqin.az/newsarchive/400651",
   "sensitive": false,
-  "card_id": 4516
+  "card_id": 4516,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261208-123203-02",
   "kind": "news",
   "created": "2026-12-08T08:32:03.901784+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -20375,13 +20382,18 @@
   "source_title": "Azərbaycan və Çin hərbi hava qüvvələri arasında əməkdaşlıq müzakirə olundu",
   "link": "https://metbuat.az/news/1568276/azerbaycan-ve-cin-herbi-hava-quvveleri-arasinda-emekdasliq-m.html",
   "sensitive": false,
-  "card_id": 4517
+  "card_id": 4517,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261208-123203-03",
   "kind": "news",
   "created": "2026-12-08T08:32:03.901784+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "MƏDƏNİYYƏT",
@@ -20404,13 +20416,18 @@
   "source_title": "“Yarım əsrlik sənətkar ömrünün Karmeni” – III Beynəlxalq Opera Festivalının möhtəşəm bağlanış konserti keçirildi",
   "link": "https://sesqazeti.az/news/culture/1379153.html",
   "sensitive": false,
-  "card_id": 4518
+  "card_id": 4518,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261208-123203-04",
   "kind": "news",
   "created": "2026-12-08T08:32:03.901784+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -20435,13 +20452,18 @@
   "source_title": "Təhsil eksperti: Məktəb proqramları ilə qəbul imtahanları arasında uyğunluq təmin edilməlidir",
   "link": "https://apa.az/science-and-education/tehsil-eksperti-mekteb-proqramlari-ile-qebul-imtahanlari-arasinda-uygunluq-temin-edilmelidir-1020670",
   "sensitive": false,
-  "card_id": 4519
+  "card_id": 4519,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261208-123203-05",
   "kind": "news",
   "created": "2026-12-08T08:32:03.901784+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -20465,6 +20487,141 @@
   "source_title": "Qanun pozuntusuna yol verən şəxs universitetdən xaric edilib",
   "link": "https://news.day.az/azerinews/1879981.html",
   "sensitive": false,
-  "card_id": 4520
+  "card_id": 4520,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-08T08:35:15.423584+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azercell qadınların dəstəklənməsi üzrə sosial layihələr müsabiqəsinin qaliblərini açıqlayıb",
+  "summary": "Azercell qadınların sosial və iqtisadi imkanlarının genişləndirilməsi məqsədilə keçirilən illik müsabiqənin nəticələrini elan edib. Dördüncü dəfə təşkil olunan proqram çərçivəsində dörd layihə qalib olub.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/400651",
+  "sensitive": false,
+  "caption": "Azercell qadınların dəstəklənməsi üzrə sosial layihələr müsabiqəsinin qaliblərini açıqlayıb\n\nAzercell tərəfindən qadınların dəstəklənməsinə həsr olunan illik sosial layihələr müsabiqəsinin yekunları vurğulanıb. Bu il müsabiqəyə daxil olan müraciətlər arasından yeddi finalçı seçilib və onlardan dördü qalib elan edilib. Təşəbbüslər regionlarda qadınların iqtisadi imkanlarının artırılmasına, rəqəmsal bacarıqların və sahibkarlığın inkişafına yönəlib. Qalib layihələr Neftçala, Cəlilabad, Şəki və Zaqatala rayonlarını əhatə edəcək. Qeyd olunan hər bir layihəyə şirkət tərəfindən yeddi min manatadək maliyyə dəstəyi veriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Azercell #SosialLayihə #Qadınlarınİmkanları #Regionlar",
+  "tg_caption": "🏛 Azercell qadınların dəstəklənməsi üzrə sosial layihələr müsabiqəsinin qaliblərini açıqlayıb.\n\nDördüncü ildir ki keçirilən təşəbbüs qadınların iqtisadi müstəqilliyinə və ictimai fəallığına töhfə verməyi hədəfləyir. Ekspert heyəti daxil olan müraciətlər əsasında dörd qalib layihə müəyyənləşdirib. Seçilən təşəbbüslər Neftçala, Cəlilabad, Şəki və Zaqatala regionlarında həyata keçiriləcək. Layihələr çərçivəsində qadınlara rəqəmsal alətlər, sahibkarlıq bacarıqları, kənd təsərrüfatında innovasiyalar və uşaqların rəqəmsal inkişafı sahələrində təlimlər keçiriləcək. Hər bir layihənin icrasına yeddi min manatadək maliyyə ayırılacaq.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261208-123203-01-r",
+  "kind": "reel",
+  "video": "20261208-123203-01-r.mp4",
+  "voiceover": "Azercell qadınların dəstəklənməsi üzrə sosial layihələr müsabiqəsinin nəticələrini açıqlayıb. Dördüncü dəfə keçirilən proqramda dörd layihə qalib olub. Təşəbbüslər müxtəlif regionlarda qadınların rəqəmsal və sahibkarlıq bacarıqlarının artırılmasına xidmət edir. Qalib layihələrin hər birinə yeddi min manatadək vəsait ayrılacaq.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRqmsXwNDyxFGbPFL-ykHaBN21s1_FAAJFJmsbyd65SAud-XYSKkcKAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-123203-01-r.jpg"
+ },
+ {
+  "created": "2026-12-08T08:35:46.944941+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Azərbaycan və Çin hərbi hava qüvvələri əməkdaşlığı müzakirə edib",
+  "summary": "Azərbaycan nümayəndə heyəti Çində səfərdədir. Səfər çərçivəsində hərbi və hərbi-texniki sahədə əməkdaşlığın perspektivləri nəzərdən keçirilib.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568276/azerbaycan-ve-cin-herbi-hava-quvveleri-arasinda-emekdasliq-m.html",
+  "sensitive": false,
+  "caption": "Azərbaycan və Çin hərbi hava qüvvələri əməkdaşlığı müzakirə edib\n\nAzərbaycan müdafiə nazirinin müavini – Hərbi Hava Qüvvələrinin komandanı general-leytenant Namiq İslamzadənin rəhbərlik etdiyi nümayəndə heyəti Çinə səfər edib. Səfər 16-cı Çin Beynəlxalq Aviasiya və Aerokosmik Sərgisində iştirak etmək məqsədi ilə baş tutub. Görüşdə tərəflər iki ölkənin hərbi hava qüvvələri arasında hərbi və hərbi-texniki əməkdaşlığın cari vəziyyətini və inkişaf istiqamətlərini müzakirə ediblər. Sərgidə müxtəlif ölkələrin müdafiə sənayesi yenilikləri də nümayiş olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Çin #HərbiƏməkdaşlıq #MüdafiəNazirliyi",
+  "tg_caption": "🏛 Azərbaycan nümayəndə heyəti Çində səfərdədir. Müdafiə nazirinin müavini – Hərbi Hava Qüvvələrinin komandanı general-leytenant Namiq İslamzadə 16-cı Çin Beynəlxalq Aviasiya və Aerokosmik Sərgisində iştirak edir.\n\nCuhai şəhərində baş tutan səfər zamanı general-leytenant Namiq İslamzadə Çin Xalq Azadlıq Ordusının Hərbi Hava Qüvvələrinin komandanı general-polkovnik Van Qan ilə görüşüb. Tərəflər Azərbaycan və Çin hərbi hava qüvvələri arasında hərbi və hərbi-texniki sahədə əməkdaşlığın mövcud vəziyyətini, həmçinin inkişaf perspektivlərini müzakirə ediblər.\n\nQeyd edək ki, dünyanın 100-dən çox ölkəsi və beynəlxalq təşkilatın qatıldığı sərgidə 50-yə yaxın ölkədən 1100-dən artıq müdafiə sənayesi şirkəti təmsil olunub. Tədbirdə müxtəlif texnika, təyyarələr, tanklar, hərbi dəniz sistemləri, süni intellekt əsaslı idarəetmə texnologiyaları və antidron vasitələri nümayiş etdirilib.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261208-123203-02-r",
+  "kind": "reel",
+  "video": "20261208-123203-02-r.mp4",
+  "voiceover": "Azərbaycan hərbi hava qüvvələrinin komandanı Çində səfərdədir. Səfər çərçivəsində hərbi və hərbi-texniki əməkdaşlığın inkişaf perspektivləri müzakirə olunub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRq2sXwOZFPlLBNSN7MzT_7RxyLYXUAAJGJmsbyd65SEbMNrl38zT8AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-123203-02-r.jpg"
+ },
+ {
+  "created": "2026-12-08T08:36:07.116037+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "III Beynəlxalq Opera Festivalı başa çatdı",
+  "summary": "Heydər Əliyev Sarayında III Beynəlxalq Opera Festivalının bağlanış konserti keçirilib. Gecə Xalq artisti Fidan Hacıyevanın yubileyinə və 30 illik səhnə fəaliyyətinə həsr olunub.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/culture/1379153.html",
+  "sensitive": false,
+  "caption": "III Beynəlxalq Opera Festivalı başa çatdı\n\nHeydər Əliyev Sarayında III Beynəlxalq Opera Festivalının bağlanış mərasimi baş tutub. “Yarım əsrlik sənətkar ömrünün Karmeni” adlı qala gecəsi Xalq artisti Fidan Hacıyevanın yubileyinə və səhnə fəaliyyətinin 30 illiyinə həsr olunub. Tədbirdə tanınmış mədəniyyət və incəsənət xadimləri, eləcə də Niyazi adına Dövlət Simfonik Orkestri iştirak edib. Konsertdə müxtəlif musiqi nömrələri, rəqs kompozisiyaları və xüsusi trio çıxışları təqdim olunub. Həmçinin şəhid övladlarından ibarət “Qəhrəman övladları” uşaq xorunun ifası gecəyə xüsusi rəng qatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #OperaFestivalı #FidanHacıyeva",
+  "tg_caption": "🎵 Heydər Əliyev Sarayında III Beynəlxalq Opera Festivalının təntənəli bağlanış konserti keçirilib. \"Yarım əsrlik sənətkar ömrünün Karmeni\" adlı qala gecəsi Xalq artisti Fidan Hacıyevanın yubileyinə və səhnə fəaliyyətinin 30 illiyinə həsr olunub.\n\nMusiqi və səhnə sənətini birləşdirən tədbirdə xalq artisti Yalçın Adıgözəlovun rəhbərliyi ilə Niyazi adına Dövlət Simfonik Orkestri solistləri müşayiət edib. Gecədə tanınmış incəsənət xadimləri iştirak edib, müxtəlif musiqi kollektivləri və xor qrupları çıxış göstərib.\n\nTədbirin xüsusi məqamlarından biri Fidan Hacıyevanın xalq artisti Salman Qəmbərov və gitaraçı Cavid Bakı ilə birlikdə təqdim etdiyi trio çıxışı olub. Eyni zamanda, \"Qəhrəman övladları\" uşaq xoru \"Şuşam mənim\" mahnısını səsləndirib.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261208-123203-03-r",
+  "kind": "reel",
+  "video": "20261208-123203-03-r.mp4",
+  "voiceover": "Heydər Əliyev Sarayında III Beynəlxalq Opera Festivalının bağlanış konserti keçirilib. Qala gecəsi Xalq artisti Fidan Hacıyevanın yubileyinə və 30 illik səhnə fəaliyyətinə həsr olunub. Tədbirdə simfonik orkestr, tanınmış solistlər və uşaq xorları çıxış ediblər.",
+  "mood": "sevincli",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRrGsXwPQ1xAABzF2MR8iZeOf4jfZC6gACRyZrG8neuUiHy5UEWwo69wEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-123203-03-r.jpg"
+ },
+ {
+  "created": "2026-12-08T08:36:36.007596+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Məktəb proqramları ilə qəbul imtahanları arasında uyğunluq təmin edilməlidir",
+  "summary": "Təhsil eksperti Əmrah Həsənli məktəb proqramları ilə qəbul imtahanları arasında uyğunluğun təmin edilməsinin vacibliyini bildirib. Onun sözlərinə görə, imtahanlarda açıq tipli və arqumentasiya tələb edən tapşırıqların sayı artırılmalıdır.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/science-and-education/tehsil-eksperti-mekteb-proqramlari-ile-qebul-imtahanlari-arasinda-uygunluq-temin-edilmelidir-1020670",
+  "sensitive": false,
+  "caption": "Məktəb proqramları ilə qəbul imtahanları arasında uyğunluq təmin edilməlidir\n\nTəhsil eksperti Əmrah Həsənli məktəb proqramları ilə qəbul imtahanları arasında uyğunluğun təmin edilməli olduğunu bildirib. O qeyd edib ki, DİM-in test sistemi şəffaflığı təmin etsə də, imtahanlar şagirdlərin düşünmə və təhlil bacarıqlarını da ölçməlidir. Buna görə də açıq tipli, problem həlli və arqumentasiya tələb edən tapşırıqların sayı artırılmalıdır. Ekspert hesab edir ki, məktəb proqramları ilə imtahanlar arasındakı uyğunsuzluq valideynlərin repetitora güvənməsinə səbəb olur. İmtahanlar real anlama bacarığını ölçəcəyi təqdirdə məktəbin rolu artacaq. Həmçinin xarici dil üzrə şifahi nitqin qiymətləndirilməsi və beynəlxalq imtahan nəticələrinin alternativ imkan kimi nəzərə alınması mümkündür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #təhsil #imtahan #DİM #məktəb",
+  "tg_caption": "📚 Təhsil eksperti Əmrah Həsənli məktəb proqramları ilə qəbul imtahanları arasında uyğunluğun təmin edilməsinin vacibliyini bildirib. O qeyd edib ki, Dövlət İmtahan Mərkəzinin test sistemi qəbulda şəffaflığı təmin etsə də, imtahanların şagirdlərin düşünmə, təhlil və fikirlərini ifadə etmə bacarıqlarını da ölçməsi vacibdir.\n\nBildirilib ki, imtahanlarda açıq tipli, problem həlli və arqumentasiya tələb edən tapşırıqların sayı mərhələli şəkildə artırılmalıdır. Xarici dil üzrə isə şifahi nitq aydın meyarlar əsasında mütləq qiymətləndirilməlidir. Məktəb proqramları ilə imtahanlar arasındakı uyğunsuzluq səbəbindən valideynlər məktəbə yox, repetitora güvənirlər. İmtahanlar test texnikasından uzaqlaşıb real anlama bacarığını ölçəcəyi təqdirdə repetitorluq bazarı kiçiləcək və məktəbin rolu artacaq.\n\nEkspert əlavə edib ki, IELTS və TOEFL nəticələrinin müəyyən baldan yuxarı olduqda xarici dil balına ekvivalent kimi tanınması, SAT imtahanının isə ing",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261208-123203-04-r",
+  "kind": "reel",
+  "video": "20261208-123203-04-r.mp4",
+  "voiceover": "Təhsil eksperti Əmrah Həsənli məktəb proqramları ilə qəbul imtahanları arasında uyğunluğun təmin edilməli olduğunu bildirib. O qeyd edib ki, imtahanlarda açıq tipli və arqumentasiya tələb edən tapşırıqların sayı artırılmalıdır. Məktəb proqramları ilə imtahanlar arasındakı uyğunsuzluq repetitorluq bazarının böyüməsinə səbəb olur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRrWsXwQWeVg1ydvlfU5p5O3OttHHhAAJIJmsbyd65SN8wAVy7qoaNAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-123203-04-r.jpg"
+ },
+ {
+  "created": "2026-12-08T08:37:07.328941+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "İmtahanda qayda pozuntusuna yol verən şəxs universitetdən xaric edilib",
+  "summary": "Dövlət İmtahan Mərkəzi imtahanlarda qanunsuz vasitələrdən istifadə halları ilə bağlı açıqlama yayıb. Qayda pozuntusuna görə bir nəfərin ali təhsil müəssisəsindən xaric edildiyi bildirilib.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1879981.html",
+  "sensitive": false,
+  "caption": "İmtahanda qayda pozuntusuna yol verən şəxs universitetdən xaric edilib\n\nÖtən il keçirilən buraxılış və qəbul imtahanlarında qanunsuz texniki vasitələrdən istifadə halları ilə bağlı məlumat açıqlanıb. İstintaq zamanı müəyyən edilən digər iki nəfər isə heç bir təhsil müəssisəsinə qəbul olunmayıb. Qayda pozuntusuna yol verən bir nəfərin isə ali məktəbə qəbul olmasına baxmayaraq, əlavə əmrlə təhsil ocağından xaric edildiyi bildirilib. Qurumdan qeyd edilib ki, belə hallar biliyin obyektiv qiymətləndirilməsi prinsiplərinə ziddir və vətəndaşların etibarından sui-istifadə halları yaradır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİM #imtahan #təhsil #universitet",
+  "tg_caption": "🏛 Dövlət İmtahan Mərkəzi imtahanlarda qanunsuz texniki vasitələrdən istifadə halları ilə bağlı məlumat yayıb.\n\nÖtən il keçirilən imtahanlarda nəticələri şübhəli bilinən 9 nəfərin balı əvvəlcədən ləğv olunub və elan edilməyib. İstintaqla müəyyənləşən digər iki nəfər isə heç bir ali və ya orta ixtisas təhsili müəssisəsinə qəbul ola bilməyib. Qayda pozuntusuna yol verən bir nəfər ali məktəbə qəbul edilsə də, əlavə əmrlə universitetdən xaric olunub.\n\n Qurum bəzi şəxslərin vətəndaşların ali təhsil almaq istəyindən sui-istifadə edərək onlara qanunsuz yollarla köməklik göstərəcəkləri vədi verdiklərini vurğulayıb. Bildirilib ki, bu cür hallar bərabər imkanlar prinsipinə ziddir və vətəndaşların hüquqi məsuliyyətlə üzləşməsinə səbəb olur.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261208-123203-05-r",
+  "kind": "reel",
+  "video": "20261208-123203-05-r.mp4",
+  "voiceover": "İmtahanda qanunsuz texniki vasitələrdən istifadə edən şəxs universitetdən xaric edilib. Dövlət İmtahan Mərkəzindən verilən məlumata görə, nəticələri şübhəli olan doqquz nəfərin balı əvvəlcədən ləğv olunub. İstintaqla müəyyən edilən digər iki nəfər heç bir təhsil müəssisəsinə qəbul olunmayıb, qayda pozuntusuna yol verən bir nəfər isə ali məktəbdən xaric edilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRrmsXwRbfm4hVG0YDeHxgBXtJEfHuAAJJJmsbyd65SEFrWCAXFNaZAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-123203-05-r.jpg"
  }
 ]
