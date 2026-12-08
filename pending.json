@@ -21273,5 +21273,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261209-021834-u",
+  "kind": "news",
+  "created": "2026-12-08T22:18:34.891694+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "=🌍 Yaxın vaxtlarda ABŞ, Ukrayna, “E5” qrupu, Aİ və NATO-nun hərbi nümayəndələri Brüsseldə toplaşacaq. Onlar müharibədən sonrakı təhlükəsizlik tədbirlərini müzakirə edəcəklər. ABŞ prezidentinin xüsusi elçisi Cared Kuşner bildirib ki, bu görüş hərbçilər səviyyəsində keçiriləcək və mürəkkəb diplomatik, hərbi və iqtisadi məsələləri vahid çərçivədə birləşdirmək üçün başladılan geniş danışıqlar prosesinin tərkib hissəsidir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAISKmsYdZwLtyoIPhdjE7Pf7XYYaJ3rAAJaJ2sb86LASG9CSxNBOYLxAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "=🌍 Yaxın vaxtlarda ABŞ, Ukrayna, “E5” qrupu, Aİ və NATO-nun hərbi nümayəndələri Brüsseldə ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "=🌍 Yaxın vaxtlarda ABŞ, Ukrayna, “E5” qrupu, Aİ və NATO-nun hərbi nümayəndələri Brüsseldə toplaşacaq. Onlar müharibədən ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
