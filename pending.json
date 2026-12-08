@@ -17473,7 +17473,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 34,
+  "count": 35,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20287,14 +20287,14 @@
  },
  {
   "created": "2026-12-08T07:07:50.926084+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda sürət yarışı təşkil edən sürücülər məhkəmə qərarı ilə həbs olunub",
   "summary": "Paytaxtda avtomobillərlə sürət yarışı keçirən sürücülər saxlanılıb. Məhkəmənin qərarı ilə onların hər ikisi inzibati qaydada həbs edilib və 1 il müddətinə sürücülük hüququndan məhrum olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda sürət yarışı təşkil edən sürücülər məhkəmə qərarı ilə həbs olunub\n\nBakıda yollarda sürət yarışı keçirən sürücülər hüquq-mühafizə orqanları tərəfindən saxlanılıb.\n\n“Lexus” və “GWM ORA” markalı avtomobillərin sürücülərinin barəsində məhkəmə tərəfindən müvafiq qərar qəbul olunub. Məhkəmənin qərarına əsasən, həmin sürücülər inzibati qaydada həbs edilib.\n\nEyni zamanda, hər iki şəxs 1 il müddətinə sürücülük hüququndan məhrum edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolHərəkəti #Həbs #Xəbərlər",
+  "caption": "Bakıda sürət yarışı təşkil edən sürücülər məhkəmə qərarı ilə həbs olunub\n\nBakıda yollarda sürət yarışı keçirən sürücülər hüquq-mühafizə orqanları tərəfindən saxlanılıb.\n\n“Lexus” və “GWM ORA” markalı avtomobillərin sürücülərinin barəsində məhkəmə tərəfindən müvafiq qərar qəbul olunub. Məhkəmənin qərarına əsasən, həmin sürücülər inzibati qaydada həbs edilib.\n\nEyni zamanda, hər iki şəxs 1 il müddətinə sürücülük hüququndan məhrum edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/368\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolHərəkəti #Həbs #Xəbərlər",
   "tg_caption": "🚨 Bakıda yollarda sürət yarışı təşkil edən sürücülər məsuliyyətə cəlb olunublar.\n\nPaytaxt ərazisində “Lexus” və “GWM ORA” markalı avtomobillərin sürücüləri idarə etdikləri nəqliyyat vasitələri ilə sürət yarışı keçirdikləri üçün saxlanılıblar. Aparılan araşdırmalardan sonra onların barəsində müvafiq tədbirlər görülüb.\n\nMəhkəmənin qərarı ilə hər iki sürücü inzibati qaydada həbs olunub. Bununla yanaşı, qərara əsasən onlar 1 il müddətinə sürücülük hüququndan məhrum ediliblər.",
   "custom_source": "",
   "src_name": "",
@@ -20309,6 +20309,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261208-110624-u-r.jpg"
+  "cover": "20261208-110624-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/368",
+  "published_at": "2026-12-08T07:09:48.951900+00:00",
+  "instagram_id": "18063559133584470",
+  "permalink": "https://www.instagram.com/reel/DgrbwnLBx7h/"
  }
 ]
