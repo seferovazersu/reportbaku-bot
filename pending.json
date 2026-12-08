@@ -15852,8 +15852,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -19843,14 +19845,9 @@
   "id": "20261208-073642-04",
   "kind": "news",
   "created": "2026-12-08T03:36:42.945186+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRTmsXe6VbrsZqjwyRFJNHBmU8gMX7AAJcJWsbyd65SHeqXC8T86SaAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "Zelenski siyasətdə əsl dostu olmadığını və həyat yoldaşını göstərdiyini bildirib",
   "summary": "Ukrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və amerikalı həmkarı Donald Trampın da bu sırada olmadığını bildirib. O, əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu qeyd edib.",
@@ -19871,7 +19868,11 @@
   "link": "https://sia.az/az/news/world/1379111.html",
   "sensitive": false,
   "card_id": 4426,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-08T03:42:51.992591+00:00",
@@ -19979,5 +19980,31 @@
   "id": "20261208-073642-03-s",
   "kind": "story",
   "image": "posts/20261208-073642-03-s.jpg"
+ },
+ {
+  "created": "2026-12-08T03:47:04.686930+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Zelenski siyasətdə əsl dostu olmadığını və həyat yoldaşını göstərdiyini bildirib",
+  "summary": "Ukrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və amerikalı həmkarı Donald Trampın da bu sırada olmadığını bildirib. O, əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu qeyd edib.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/world/1379111.html",
+  "sensitive": false,
+  "caption": "Zelenski siyasətdə əsl dostu olmadığını və həyat yoldaşını göstərdiyini bildirib\n\nUkrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və bu sırada amerikalı həmkarı Donald Trampın da istisna olmadığını bildirib. KİV-ə müsahibəsində dövlət başçısına ünvanlanan Donald Trampı özünə dost hesab edib-etməməsi ilə bağlı suala o, \"Xeyr, onun dost olduğuna əmin deyiləm. Qulaq asın, mən kimə dost deməyimə çox diqqət yetirirəm\" cavabını verib. Prezident əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Zelenski #Ukrayna #Siyasət",
+  "tg_caption": "🌐 Ukrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və bu sırada amerikalı həmkarı Donald Trampın da istisna olmadığını bildirib.\n\nMüsahibə zamanı dövlət başçısına Donald Trampı özünə dost hesab edib-etməməsi sualı ünvanlanıb. O, cavabında \"Xeyr, onun dost olduğuna əmin deyiləm. Qulaq asın, mən kimə dost deməyimə çox diqqət yetirirəm\" ifadələrini işlədib.\n\nPrezident həmçinin əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu qeyd edib. 🇺🇦",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261208-073642-04-r",
+  "kind": "reel",
+  "video": "20261208-073642-04-r.mp4",
+  "voiceover": "Ukrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və Donald Trampın da bu sırada olmadığını bildirib. Dövlət başçısı əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu qeyd edib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRTmsXe6VbrsZqjwyRFJNHBmU8gMX7AAJcJWsbyd65SHeqXC8T86SaAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-073642-04-r.jpg"
  }
 ]
