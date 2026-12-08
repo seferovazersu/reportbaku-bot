@@ -20657,5 +20657,31 @@
   "id": "20261208-155701-u-s",
   "kind": "story",
   "image": "posts/20261208-155701-u-s.jpg"
+ },
+ {
+  "id": "20261208-164604-u",
+  "kind": "news",
+  "created": "2026-12-08T12:46:04.234893+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yaponiyada tufan zamanı şimşək səmanı effektli şəkildə bənövșəyi rəngə boyayıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIR2WsX-_LFUjYuDyhBa6Hau5b1Wz81AALksQAC86LASEdwn4ueCMZ9PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yaponiyada tufan zamanı şimşək səmanı effektli şəkildə bənövșəyi rəngə boyayıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yaponiyada tufan zamanı şimşək səmanı effektli şəkildə bənövșəyi rəngə boyayıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
