@@ -16865,7 +16865,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 51,
+  "count": 52,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21030,14 +21030,14 @@
  },
  {
   "created": "2026-12-08T17:25:02.245832+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər",
   "summary": "Beynəlxalq alimlər qrupunun apardığı laboratoriya təcrübələri göstərib ki, susuzlaşmış tardiqradlar müvafiq qorunma şəraitində Marsda min ildən artıq qala bilər. Mikroskopik onurğasızlar su çatışmazlığı zamanı maddələr mübadiləsini dayandıraraq ekstremal şəraitə dözürlər.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/652169.html",
   "sensitive": false,
-  "caption": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər\n\nMikroskopik onurğasızlar olan tardiqradlar üzərində aparılan laboratoriya təcrübələrinin nəticələri açıqlanıb. Alimlərin qiymətləndirməsinə görə, ultrabənövşəyi şüalardan etibarlı şəkildə qorunduqları təqdirdə, susuzlaşmış tardiqradlar Marsda min ildən çox yaşaya bilərlər. Su çatışmazlığı zamanı bu canlılar ətraflarını bədənlərinə çəkərək nəmliklərinin böyük hissəsini itirirlər və maddələr mübadiləsini demək olar ki, tamamilə dayandırırlar. Bu vəziyyətdə aktiv həyat sürən canlılar üçün ölümcül olan şəraitə dözməyi bacaran canlılar, yenidən su ilə təmas etdikdən sonra hərəkət etməyə başlayırlar. Tədqiqat zamanı təxminən 6 min susuzlaşmış tardiqrad müxtəlif şəraitdə, o cümlədən Mars torpağını təqlid edən mineral qarışıqda və seyrək Mars atmosferində müşahidə edilib. Nəticələr göstərib ki, canlılar ən çox şüalanma ilə mineral qarışığının birlikdə təsirindən zərər görüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Mars #Tardiqrad #Elm #Kosmos",
+  "caption": "Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər\n\nMikroskopik onurğasızlar olan tardiqradlar üzərində aparılan laboratoriya təcrübələrinin nəticələri açıqlanıb. Alimlərin qiymətləndirməsinə görə, ultrabənövşəyi şüalardan etibarlı şəkildə qorunduqları təqdirdə, susuzlaşmış tardiqradlar Marsda min ildən çox yaşaya bilərlər. Su çatışmazlığı zamanı bu canlılar ətraflarını bədənlərinə çəkərək nəmliklərinin böyük hissəsini itirirlər və maddələr mübadiləsini demək olar ki, tamamilə dayandırırlar. Bu vəziyyətdə aktiv həyat sürən canlılar üçün ölümcül olan şəraitə dözməyi bacaran canlılar, yenidən su ilə təmas etdikdən sonra hərəkət etməyə başlayırlar. Tədqiqat zamanı təxminən 6 min susuzlaşmış tardiqrad müxtəlif şəraitdə, o cümlədən Mars torpağını təqlid edən mineral qarışıqda və seyrək Mars atmosferində müşahidə edilib. Nəticələr göstərib ki, canlılar ən çox şüalanma ilə mineral qarışığının birlikdə təsirindən zərər görüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/385\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Mars #Tardiqrad #Elm #Kosmos",
   "tg_caption": "🔬 Tardiqradlar ultrabənövşəyi şüalardan qorunduqda Marsda min ildən çox yaşaya bilər\n\nBeynəlxalq alimlər qrupunun laboratoriya təcrübələrinin nəticələrinə əsasən, susuzlaşmış tardiqradlar müvafiq qorunma şəraitində Marsda min ildən artıq qala bilər. \"Su ayıları\" kimi də tanınan mikroskopik onurğasızlar su çatışmazlığı zamanı maddələr mübadiləsini demək olar ki, tamamilə dayandıraraq aktiv həyat sürən canlılar üçün ölümcül olan şəraitə dözə bilirlər.\n\nTədqiqatçılar təxminən 6 min susuzlaşmış tardiqradı 28 gün ərzində müxtəlif şəraitdə müşahidə ediblər. Nümunələrin bir qismi Yer kürəsinin qumuna, digərləri isə Mars torpağını təqlid edən mineral qarışığa yerləşdirilib. Həmçinin karbon qazının üstünlük təşkil etdiyi seyrək Mars atmosferi modelləşdirilib.\n\nMəlum olub ki, modelləşdirilmiş atmosfer sağ qalan tardiqradların sayını əhəmiyyətli dərəcədə azaltmayıb, canlılar ən çox şüalanma və mineral qarışığının birgə təsirindən zərər görüblər. A",
   "custom_source": "",
   "src_name": "Publika",
@@ -21052,6 +21052,37 @@
     "type": "photo"
    }
   ],
-  "cover": "20261208-211932-03-r.jpg"
+  "cover": "20261208-211932-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/385",
+  "published_at": "2026-12-08T17:37:55.648120+00:00",
+  "instagram_id": "18142040857635329",
+  "permalink": "https://www.instagram.com/reel/DgsjpVFOoGz/"
+ },
+ {
+  "id": "20261208-213713-u",
+  "kind": "news",
+  "created": "2026-12-08T17:37:13.515864+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə aşıb.\nPolis və FHN əməkdaşları deformasiyaya uğramış avtomobildə sıxılmış vəziyyətdə qalan sürücünü xilas ediblər.\nXəsarət alan sürücü xəstəxanaya yerləşdirilib. Faktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAISGGsYQAYqsZwJXAQoGtNP0tr6biSJAAJCtQAC86LASAxpCAafJBNGPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə aşıb.\nPolis və FHN əməkdaşları",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
