@@ -21008,7 +21008,7 @@
  },
  {
   "created": "2026-12-08T17:23:00.264779+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Belarusda Rusiyanın TOP CLEAN məhsulu tərkibindəki metanol səbəbindən qadağan edildi",
   "summary": "Belarusda Rusiyada istehsal olunan TOP CLEAN -30°C şüşə yuyan mayenin satışı qadağan edilib. Qadağaya səbəb məhsulun tərkibində metanolun miqdarının icazə verilən həddən artıq olmasıdır.",
@@ -21021,6 +21021,10 @@
   "src_name": "Sia.az",
   "id": "20261208-211932-02-s",
   "kind": "story",
-  "image": "posts/20261208-211932-02-s.jpg"
+  "image": "posts/20261208-211932-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T17:24:24.280398+00:00",
+  "instagram_id": "18082406426449435",
+  "permalink": ""
  }
 ]
