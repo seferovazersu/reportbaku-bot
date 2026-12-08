@@ -16865,7 +16865,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 53,
+  "count": 54,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21163,14 +21163,14 @@
  },
  {
   "created": "2026-12-08T18:17:50.467349+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı",
   "summary": "Türkiyənin Radio və Televiziya Ali Şurası müzakirələrə səbəb olan ekran işi ilə əlaqədar yoxlamalara başlayıb. Qurum araşdırmanın müvafiq qanun çərçivəsində aparıldığını açıqlayıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı\n\nTürkiyənin Radio və Televiziya Ali Şurası geniş müzakirələrə səbəb olan \"Susuz Yaz\" serialı ətrafında araşdırmalara başlayıb. Yoxlamaların 6112 saylı qanun çərçivəsində həyata keçirildiyi qeyd edilib.\n\nQurumdan bildirilib ki, milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunması əsas prioritetlər sırasındadır. Eyni zamanda uşaqların və gənclərin hüquqlarının müdafiəsi də diqqət mərkəzində saxlanılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #RTÜK #SusuzYaz #Türkiyə #Serial",
+  "caption": "RTÜK \"Susuz Yaz\" serialı ilə bağlı araşdırmaya başladı\n\nTürkiyənin Radio və Televiziya Ali Şurası geniş müzakirələrə səbəb olan \"Susuz Yaz\" serialı ətrafında araşdırmalara başlayıb. Yoxlamaların 6112 saylı qanun çərçivəsində həyata keçirildiyi qeyd edilib.\n\nQurumdan bildirilib ki, milli və mənəvi dəyərlərin, eləcə də ailə institutunun qorunması əsas prioritetlər sırasındadır. Eyni zamanda uşaqların və gənclərin hüquqlarının müdafiəsi də diqqət mərkəzində saxlanılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/387\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #RTÜK #SusuzYaz #Türkiyə #Serial",
   "tg_caption": "🎬 Türkiyənin Radio və Televiziya Ali Şurası cəmiyyətdə müzakirələrə yol açan \"Susuz Yaz\" serialı ilə əlaqədar araşdırmalara başlayıb.\n\nQurum tərəfindən aparılan yoxlamaların 6112 sayli qanun çərçivəsində həyata keçirildiyi bildirilib. Açıqlamada vurğulanıb ki, milli-mənəvi dəyərlərin və ailə institutunun qorunması təşkilatın əsas prinsiplərindəndir.\n\nEyni zamanda uşaqların və gənclərin mənəvi inkişafının qorunması da prioritet vəzifələr arasında yer alır. Araşdırmanın nəticələri ilə bağlı əlavə məlumatın verilməsi gözlənilir.",
   "custom_source": "",
   "src_name": "",
@@ -21185,6 +21185,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261208-215454-u-r.jpg"
+  "cover": "20261208-215454-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/387",
+  "published_at": "2026-12-08T18:19:46.050062+00:00",
+  "instagram_id": "17875855020645215",
+  "permalink": "https://www.instagram.com/reel/DgsobY1sH2t/"
  }
 ]
