@@ -21191,5 +21191,31 @@
   "published_at": "2026-12-08T18:19:46.050062+00:00",
   "instagram_id": "17875855020645215",
   "permalink": "https://www.instagram.com/reel/DgsobY1sH2t/"
+ },
+ {
+  "id": "20261208-224105-u",
+  "kind": "news",
+  "created": "2026-12-08T18:41:05.407731+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "AzTV-nin yeni formata keçid anı. Həmin görüntüləri sizə təqdim edirik.\nMənbə AZTV",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAISI2sYTst40wZVXEoj4PTW8YvfrUwQAAIEtgAC86LASCHHOw_YnG1zPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "AzTV-nin yeni formata keçid anı. Həmin görüntüləri sizə təqdim edirik.\nMənbə AZTV",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "AzTV-nin yeni formata keçid anı. Həmin görüntüləri sizə təqdim edirik.\nMənbə AZTV",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
