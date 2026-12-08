@@ -20016,7 +20016,12 @@
   "created": "2026-12-08T03:36:42.945186+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRS2sXe3D1gAABfAelxIXiuBbUTO206gACWSVrG8neuUhfmfuLOPMIqgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "Niderlandda futbolçular arasında virus yayılıb, matç təxirə salınıb",
   "summary": "Komanda üzvləri arasında yoluxucu virusun yayılması səbəbindən Niderland Futbol Çempionatının qarşılaşması ləğv olunub. Matçın yeni tarixi hələlik açıqlanmayıb.",
@@ -20038,7 +20043,8 @@
   "source_title": "Oyunçular naməlum virusa yoluxdular",
   "link": "https://www.qafqazinfo.az/news/detail/oyuncular-namelum-virusa-yoluxdular-oyun-texire-salindi-531106",
   "sensitive": false,
-  "card_id": 4423
+  "card_id": 4423,
+  "card_sent": true
  },
  {
   "id": "20261208-073642-02",
@@ -20046,7 +20052,12 @@
   "created": "2026-12-08T03:36:42.945186+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRTGsXe4WSAlifBi6cj6wTcvk_PSF8AAJaJWsbyd65SKKl1L77g4fOAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "Aykhan Abbasov: Fanat \"PŞJ\", matchi s Turtsiey, otnosheniya s Dambrauskasom",
   "summary": "Azərbaycan millisinin baş məşqçisi Ayxan Abbasov AVRO-2028-in seçmə mərhələsindəki rəqiblərimiz və təqvimimiz barədə danışıb. O, həmçinin avropa futbolundakı simpatiyalarından və “PŞJ” klubunun oyunundan bəhs edib.",
@@ -20065,7 +20076,8 @@
   "source_title": "Айхан Аббасов: фанат «ПСЖ», матчи с Турцией, отношения с Дамбраускасом, удар по нашему футболу",
   "link": "https://haqqin.az/newsarchive/400592",
   "sensitive": false,
-  "card_id": 4424
+  "card_id": 4424,
+  "card_sent": true
  },
  {
   "id": "20261208-073642-03",
@@ -20073,7 +20085,12 @@
   "created": "2026-12-08T03:36:42.945186+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRTWsXe5KRAn8HlVNQw2CFMNEHbuuRAAJbJWsbyd65SLm95TThNasHAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Brent markalı neftin qiyməti 90 dollardan aşağı düşdü",
   "summary": "London birjasında Brent markalı neftin qiyməti noyabrın 25-dən bəri ilk dəfə 90 dollardan aşağı düşüb. WTI markalı neftin dəyərində də azalma qeydə alınıb.",
@@ -20095,7 +20112,8 @@
   "source_title": "\"Brent\" markalı neftin qiyməti 90 dollardan aşağı düşdü",
   "link": "https://az.trend.az/business/4254953.html",
   "sensitive": false,
-  "card_id": 4425
+  "card_id": 4425,
+  "card_sent": true
  },
  {
   "id": "20261208-073642-04",
@@ -20103,7 +20121,12 @@
   "created": "2026-12-08T03:36:42.945186+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRTmsXe6VbrsZqjwyRFJNHBmU8gMX7AAJcJWsbyd65SHeqXC8T86SaAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Zelenski siyasətdə əsl dostu olmadığını və həyat yoldaşını göstərdiyini bildirib",
   "summary": "Ukrayna prezidenti Vladimir Zelenski siyasətdə əsl dostlar görmədiyini və amerikalı həmkarı Donald Trampın da bu sırada olmadığını bildirib. O, əsl dostunun həyat yoldaşı Yelena Zelenska olduğunu qeyd edib.",
@@ -20123,6 +20146,7 @@
   "source_title": "Zelenskinin dediyinə görə, onun əsl dostu həyat yoldaşı Yelenadır...",
   "link": "https://sia.az/az/news/world/1379111.html",
   "sensitive": false,
-  "card_id": 4426
+  "card_id": 4426,
+  "card_sent": true
  }
 ]
