@@ -21247,5 +21247,31 @@
   "published_at": "2026-12-08T18:44:23.864147+00:00",
   "instagram_id": "18157720525527776",
   "permalink": "https://www.instagram.com/reel/DgsrPWHuuMl/"
+ },
+ {
+  "id": "20261209-004449-u",
+  "kind": "news",
+  "created": "2026-12-08T20:44:49.701881+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zərbələr endirib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAISKGsYa_v16s5w13uZgZ5OSMDVdNP4AAICuAAC86LASGBRWucclZ5sPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zərbələr endirib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
