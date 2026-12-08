@@ -14683,10 +14683,8 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -21063,26 +21061,61 @@
   "id": "20261208-213713-u",
   "kind": "news",
   "created": "2026-12-08T17:37:13.515864+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə aşıb.\nPolis və FHN əməkdaşları deformasiyaya uğramış avtomobildə sıxılmış vəziyyətdə qalan sürücünü xilas ediblər.\nXəsarət alan sürücü xəstəxanaya yerləşdirilib. Faktla bağlı araşdırma aparılır.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Yasamalda avtomobil dərəyə aşıb, sürücü xilas edilib",
+  "summary": "Yasamalda Kənar Dairəvi yolda idarəetmədən çıxan avtomobil dərəyə aşıb. Polis və FHN əməkdaşları sürücünü deformasiyaya uğramış nəqliyyat vasitəsindən çıxararaq xəstəxanaya çatdırıblar.",
+  "caption_text": "Yasamal rayonunda yerləşən Kənar Dairəvi yolda yol-nəqliyyat hadisəsi qeydə alınıb. \"Kia Sorento\" markalı avtomobil idarəetmədən çıxaraq dərəyə yuvarlanıb və nəticədə nəqliyyat vasitəsi deformasiyaya uğrayıb.\n\nHadisə yerinə dərhal Fövqəladə Hallar Nazirliyinin və polisin əməkdaşları cəlb olunublar. Aparılan xilasetmə əməliyyatı zamanı avtomobildə sıxılmış vəziyyətdə qalan sürücü azad edilib.\n\nXəsarət alan sürücü xəstəxanaya yerləşdirilib. Faktla əlaqədar müvafiq araşdırmalara başlanılıb.",
+  "voiceover": "Yasamalda \"Kia Sorento\" markalı avtomobil Kənar Dairəvi yolda dərəyə aşıb. Polis və FHN əməkdaşları deformasiyaya uğrayan nəqliyyat vasitəsində sıxılan sürücünü xilas ediblər. Xəsarət alan sürücü xəstəxanaya yerləşdirilib, faktla bağlı araşdırma davam edir.",
+  "hashtags": [
+   "#Yasamal",
+   "#Qəza",
+   "#FHN",
+   "#Xəbər",
+   "#Bakı"
+  ],
+  "highlight": [
+   "Yasamalda"
+  ],
+  "source_note": "",
+  "source_title": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə aşıb.\nPolis və FHN əməkdaşları",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Yasamal rayonunda Kənar Dairəvi yolda ağır yol qəzası baş verib. \"Kia Sorento\" markalı avtomobil idarəetmədən çıxaraq dərəyə aşıb və nəticədə nəqliyyat vasitəsi deformasiyaya uğrayıb.\n\nHadisə yerinə gələn Fövqəladə Hallar Nazirliyi və polis əməkdaşları xilasetmə işləri həyata keçiriblər. Sıxılmış vəziyyətdə qalan sürücü mütəxəssislər tərəfindən avtomobildən çıxarılıb.\n\nAlınmış xəsarətlərlə xəstəxanaya yerləşdirilən sürücünün vəziyyəti barədə hələ ki məlumat verilmir. Qəzanın başvermə səbəbləri ilə bağlı araşdırma aparılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-08T17:53:26.654139+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yasamalda avtomobil dərəyə aşıb, sürücü xilas edilib",
+  "summary": "Yasamalda Kənar Dairəvi yolda idarəetmədən çıxan avtomobil dərəyə aşıb. Polis və FHN əməkdaşları sürücünü deformasiyaya uğramış nəqliyyat vasitəsindən çıxararaq xəstəxanaya çatdırıblar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Yasamalda avtomobil dərəyə aşıb, sürücü xilas edilib\n\nYasamal rayonunda yerləşən Kənar Dairəvi yolda yol-nəqliyyat hadisəsi qeydə alınıb. \"Kia Sorento\" markalı avtomobil idarəetmədən çıxaraq dərəyə yuvarlanıb və nəticədə nəqliyyat vasitəsi deformasiyaya uğrayıb.\n\nHadisə yerinə dərhal Fövqəladə Hallar Nazirliyinin və polisin əməkdaşları cəlb olunublar. Aparılan xilasetmə əməliyyatı zamanı avtomobildə sıxılmış vəziyyətdə qalan sürücü azad edilib.\n\nXəsarət alan sürücü xəstəxanaya yerləşdirilib. Faktla əlaqədar müvafiq araşdırmalara başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yasamal #Qəza #FHN",
+  "tg_caption": "🚨 Yasamal rayonunda Kənar Dairəvi yolda ağır yol qəzası baş verib. \"Kia Sorento\" markalı avtomobil idarəetmədən çıxaraq dərəyə aşıb və nəticədə nəqliyyat vasitəsi deformasiyaya uğrayıb.\n\nHadisə yerinə gələn Fövqəladə Hallar Nazirliyi və polis əməkdaşları xilasetmə işləri həyata keçiriblər. Sıxılmış vəziyyətdə qalan sürücü mütəxəssislər tərəfindən avtomobildən çıxarılıb.\n\nAlınmış xəsarətlərlə xəstəxanaya yerləşdirilən sürücünün vəziyyəti barədə hələ ki məlumat verilmir. Qəzanın başvermə səbəbləri ilə bağlı araşdırma aparılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261208-213713-u-r",
+  "kind": "reel",
+  "video": "20261208-213713-u-r.mp4",
+  "voiceover": "Yasamalda \"Kia Sorento\" markalı avtomobil Kənar Dairəvi yolda dərəyə aşıb. Polis və FHN əməkdaşları deformasiyaya uğrayan nəqliyyat vasitəsində sıxılan sürücünü xilas ediblər. Xəsarət alan sürücü xəstəxanaya yerləşdirilib, faktla bağlı araşdırma davam edir.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAISGGsYQAYqsZwJXAQoGtNP0tr6biSJAAJCtQAC86LASAxpCAafJBNGPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Yasamalda “Kia Sorento” markalı avtomobil Kənar Dairəvi yolda idarəetmədən çıxaraq dərəyə aşıb.\nPolis və FHN əməkdaşları",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261208-213713-u-r.jpg"
  }
 ]
