@@ -20804,7 +20804,7 @@
  },
  {
   "created": "2026-12-08T13:04:02.273420+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "❗️ Kafedə pivə içib, pulunu ödəmədi – Ofisiant qadını döydü Bakının Qala qəsəbəsində yerləşən",
   "summary": "❗️ Kafedə pivə içib, pulunu ödəmədi – Ofisiant qadını döydü\n\nBakının Qala qəsəbəsində yerləşən kafedə bir kişi 20 manatlıq hesabı ödəmədən getmək istəyib.\n\n📌 Ofisiant qadın ona mobil telefonunu girov qoymağı təklif edib. Bundan əsəbiləşən kişi qadını təhqir edib, saçından tutaraq",
@@ -20817,6 +20817,10 @@
   "src_name": "",
   "id": "20261208-170232-u-s",
   "kind": "story",
-  "image": "posts/20261208-170232-u-s.jpg"
+  "image": "posts/20261208-170232-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T13:06:02.716132+00:00",
+  "instagram_id": "18084497834547117",
+  "permalink": ""
  }
 ]
