@@ -20522,26 +20522,69 @@
   "id": "20261208-152320-u",
   "kind": "news",
   "created": "2026-12-08T11:23:20.735441+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️⚡️⚡️ Əli Kərimliyə 17 il həbs cəzası verildi\n\nAzərbaycan Xalq Cəbhəsi Partiyasının (AXCP) sədri Əli Kərimli və müavini Məmməd İbrahimin məhkəməsi yekunlaşıb.\n\nBakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nHökmə əsasən, Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum ediliblər.\n\nMənbə: \"Unikal\"",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRxmsX6IaaJgFr1CTvR0Ckcw-CSro4AALzI2sb86K4SKa1NPEkYNdBAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib",
+  "summary": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri və müavini barəsində hökm elan olunub. Məhkəmənin qərarı ilə Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib.",
+  "caption_text": "Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və partiya sədrinin müavini Məmməd İbrahimin məhkəmə prosesi başa çatıb. Bakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nQəbuledilmiş məhkəmə hökmünə əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Partiya sədrinin müavini Məmməd İbrahimə isə 15 il həbs cəzası təyin olunub.",
+  "voiceover": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və müavini Məmməd İbrahimin məhkəməsi yekunlaşıb. Hökmə əsasən, Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum ediliblər.",
+  "hashtags": [
+   "#ƏliKərimli",
+   "#Məmmədİbrahim",
+   "#AXCP",
+   "#Məhkəmə",
+   "#Xəbərlər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️⚡️⚡️ Əli Kərimliyə 17 il həbs cəzası verildi\n\nAzərbaycan Xalq Cəbhəsi Partiyasının (AXCP",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Əli Kərimli",
+   "17 il",
+   "Məmməd İbrahim"
+  ],
   "source_note": "",
   "source_title": "⚡️⚡️⚡️ Əli Kərimliyə 17 il həbs cəzası verildi\n\nAzərbaycan Xalq Cəbhəsi Partiyasının (AXCP) sədri Əli Kərimli və müavini",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və müavini Məmməd İbrahimin işi üzrə məhkəmə prosesi yekunlaşıb. Keçirilən sonuncu iclasda hər iki təqsirləndirilən şəxsə hökm oxunub. Məhkəmənin qərarına əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Məmməd İbrahimə isə 15 il həbs cəzası verilib. Bununla da partiya rəhbərlərinin məhkəməsi başa çatıb.",
+  "custom_source": "Mənbə: \"Unikal\""
+ },
+ {
+  "created": "2026-12-08T11:24:20.972769+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib",
+  "summary": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri və müavini barəsində hökm elan olunub. Məhkəmənin qərarı ilə Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib\n\nAzərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və partiya sədrinin müavini Məmməd İbrahimin məhkəmə prosesi başa çatıb. Bakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nQəbuledilmiş məhkəmə hökmünə əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Partiya sədrinin müavini Məmməd İbrahimə isə 15 il həbs cəzası təyin olunub.\n\nReportBaku, \"Unikal\" xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ƏliKərimli #Məmmədİbrahim #AXCP #Məhkəmə",
+  "tg_caption": "🚨 Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və müavini Məmməd İbrahimin işi üzrə məhkəmə prosesi yekunlaşıb. Keçirilən sonuncu iclasda hər iki təqsirləndirilən şəxsə hökm oxunub. Məhkəmənin qərarına əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Məmməd İbrahimə isə 15 il həbs cəzası verilib. Bununla da partiya rəhbərlərinin məhkəməsi başa çatıb.",
+  "custom_source": "Mənbə: \"Unikal\"",
+  "src_name": "\"Unikal\"",
+  "id": "20261208-152320-u-p",
+  "kind": "post",
+  "image": "posts/20261208-152320-u-p.jpg"
+ },
+ {
+  "created": "2026-12-08T11:24:20.972769+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib",
+  "summary": "Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri və müavini barəsində hökm elan olunub. Məhkəmənin qərarı ilə Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Əli Kərimli 17 il, Məmməd İbrahim isə 15 il müddətinə azadlıqdan məhrum edilib\n\nAzərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və partiya sədrinin müavini Məmməd İbrahimin məhkəmə prosesi başa çatıb. Bakı Ağır Cinayətlər Məhkəməsində keçirilən iclasda hər iki təqsirləndirilən şəxsə hökm oxunub.\n\nQəbuledilmiş məhkəmə hökmünə əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Partiya sədrinin müavini Məmməd İbrahimə isə 15 il həbs cəzası təyin olunub.\n\nReportBaku, \"Unikal\" xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ƏliKərimli #Məmmədİbrahim #AXCP #Məhkəmə",
+  "tg_caption": "🚨 Bakı Ağır Cinayətlər Məhkəməsində Azərbaycan Xalq Cəbhəsi Partiyasının sədri Əli Kərimli və müavini Məmməd İbrahimin işi üzrə məhkəmə prosesi yekunlaşıb. Keçirilən sonuncu iclasda hər iki təqsirləndirilən şəxsə hökm oxunub. Məhkəmənin qərarına əsasən, Əli Kərimli 17 il müddətinə azadlıqdan məhrum edilib. Məmməd İbrahimə isə 15 il həbs cəzası verilib. Bununla da partiya rəhbərlərinin məhkəməsi başa çatıb.",
+  "custom_source": "Mənbə: \"Unikal\"",
+  "src_name": "\"Unikal\"",
+  "id": "20261208-152320-u-s",
+  "kind": "story",
+  "image": "posts/20261208-152320-u-s.jpg"
  }
 ]
