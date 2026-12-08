@@ -15293,8 +15293,10 @@
   "date": "2026-12-08",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -17473,7 +17475,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 29,
+  "count": 30,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19950,14 +19952,9 @@
   "id": "20261208-103729-03",
   "kind": "news",
   "created": "2026-12-08T06:37:29.656573+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIRiGsXp6eu9vaNLZ6c1H05DZoCD4UGAAK-JWsbyd65SA11tbQQZahdAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək",
   "summary": "Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və Prezidentin Fərmanı vətəndaş cəmiyyətinin sistemli təşkilinə xidmət edir. Bu yeniliklər QHT sektorunda şəffaflığın, peşəkarlığın və ictimai etimadın artmasına töhfə verəcək.",
@@ -19981,7 +19978,11 @@
   "link": "https://azertag.az/xeber/yeni_qanunvericilik_deyisiklikleri_qht_sektorunda_seffafligin_ve_ictimai_etimadin_mohkemlenmesine_xidmet_edecek____serh-4541463",
   "sensitive": false,
   "card_id": 4483,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261208-103729-04",
@@ -20019,20 +20020,25 @@
  },
  {
   "created": "2026-12-08T06:47:23.844226+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakı metropoliteni noyabr ayında 15,7 milyondan çox sərnişin daşıyıb",
   "summary": "Ötən ay \"Bakı Metropoliteni\" QSC-nin xidmətindən 15 milyon 705 min 473 nəfər sərnişin istifadə edib. Bu göstərici oktyabr ayı ilə müqayisədə 4,4 faiz, ötən ilin eyni dövrü ilə müqayisədə isə 13,8 faiz artım deməkdir.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/economy/1379135.html",
   "sensitive": false,
-  "caption": "Bakı metropoliteni noyabr ayında 15,7 milyondan çox sərnişin daşıyıb\n\nÖtən ay \"Bakı Metropoliteni\" QSC-nin xidmətindən 15 milyon 705 min 473 nəfər sərnişin istifadə edib. Girişi hazırda ödənişsiz olan \"Xocəsən\" və \"Avtovağzal\" stansiyalarından isə noyabrda ümumilikdə 580 min 726 sərnişin daxil olub. Bu göstərici oktyabr ayı ilə müqayisədə 4,4 faiz, ötən ilin eyni dövrü ilə müqayisədə isə 13,8 faiz artım deməkdir. Statistikaya əsasən, 1 milyon 544 min 883 sərnişinlə \"28 May\" stansiyası ayın lideri olub. Ay ərzində ən çox sərnişin sayı isə noyabrın 27-də qeydə alınıb və bu rəqəm 610 min 954 nəfər təşkil edib. Həmçinin NFC və QR bilet vasitəsilə ümumilikdə 8 milyon 222 min 921 ödəniş həyata keçirilib ki, bu da ümumi ödənişli sərnişinlərin 56,1 faizini əhatə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #metro #sərnişin",
+  "caption": "Bakı metropoliteni noyabr ayında 15,7 milyondan çox sərnişin daşıyıb\n\nÖtən ay \"Bakı Metropoliteni\" QSC-nin xidmətindən 15 milyon 705 min 473 nəfər sərnişin istifadə edib. Girişi hazırda ödənişsiz olan \"Xocəsən\" və \"Avtovağzal\" stansiyalarından isə noyabrda ümumilikdə 580 min 726 sərnişin daxil olub. Bu göstərici oktyabr ayı ilə müqayisədə 4,4 faiz, ötən ilin eyni dövrü ilə müqayisədə isə 13,8 faiz artım deməkdir. Statistikaya əsasən, 1 milyon 544 min 883 sərnişinlə \"28 May\" stansiyası ayın lideri olub. Ay ərzində ən çox sərnişin sayı isə noyabrın 27-də qeydə alınıb və bu rəqəm 610 min 954 nəfər təşkil edib. Həmçinin NFC və QR bilet vasitəsilə ümumilikdə 8 milyon 222 min 921 ödəniş həyata keçirilib ki, bu da ümumi ödənişli sərnişinlərin 56,1 faizini əhatə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/363\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #metro #sərnişin",
   "tg_caption": "🚇 Ötən ay \"Bakı Metropoliteni\" QSC-nin xidmətindən 15 milyon 705 min 473 nəfər sərnişin istifadə edib.\n\nQۇرumdan verilən məlumata görə, girişi hazırda ödənişsiz olan \"Xocəsən\" və \"Avtovağzal\" stansiyalarından noyabrda ümumilikdə 580 min 726 sərnişin daxil olub. Bu göstərici oktyabr ayı ilə müqayisədə 4,4 faiz, ötən ilin eyni dövrü ilə müqayisədə isə 13,8 faiz artım deməkdir.\n\nStatistikaya görə, 1 milyon 544 min 883 sərnişinlə \"28 May\" stansiyası ayın lideri olub. Ayın ən çox sərnişini isə noyabrın 27-də (610 min 954 nəfər) qeydə alınıb. Eyni zamanda, NFC və QR bilet vasitəsilə ümumilikdə 8 milyon 222 min 921 ödəniş həyata keçirilib və bu göstərici ümumi ödənişli sərnişinlərin 56,1 faizini təşkil edib. \"Əlçatan metro\" xidmətindən ay ərzində yararlananların sayı isə 5,3 faiz artaraq 119 nəfər olub.",
   "custom_source": "",
   "src_name": "Sia.az",
   "id": "20261208-103729-01-p",
   "kind": "post",
-  "image": "posts/20261208-103729-01-p.jpg"
+  "image": "posts/20261208-103729-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/363",
+  "published_at": "2026-12-08T06:50:01.940782+00:00",
+  "instagram_id": "18002178576012958",
+  "permalink": "https://www.instagram.com/p/DgrZi9JmuRs/"
  },
  {
   "created": "2026-12-08T06:47:23.844226+00:00",
@@ -20118,5 +20124,31 @@
   "id": "20261208-103729-04-s",
   "kind": "story",
   "image": "posts/20261208-103729-04-s.jpg"
+ },
+ {
+  "created": "2026-12-08T06:50:05.069165+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək",
+  "summary": "Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və Prezidentin Fərmanı vətəndaş cəmiyyətinin sistemli təşkilinə xidmət edir. Bu yeniliklər QHT sektorunda şəffaflığın, peşəkarlığın və ictimai etimadın artmasına töhfə verəcək.",
+  "source_note": "Mənbə: AZƏRTAC",
+  "link": "https://azertag.az/xeber/yeni_qanunvericilik_deyisiklikleri_qht_sektorunda_seffafligin_ve_ictimai_etimadin_mohkemlenmesine_xidmet_edecek____serh-4541463",
+  "sensitive": false,
+  "caption": "Qanunvericilik dəyişiklikləri QHT sektorunda şəffaflığın möhkəmlənməsinə xidmət edəcək\n\nQeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və onların tətbiqi barədə Prezidentin imzaladığı Fərman vətəndaş cəmiyyəti institutlarının işinin daha sistemli qurulmasına şərait yaradır. Beynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qaydalar QHT sektorunun aydın hüquqi çərçivədə təşkilinə, ixtisaslaşmanın və peşəkarlığın artmasına xidmət edir. Sənədə əsasən, ictimai birliklər fəaliyyət istiqamətlərinə görə təsnifləşdirilir, fondlar isə ictimai faydalı və xeyriyyə fondları kimi müəyyənləşdirilir. Eyni zamanda maliyyə şəffaflığının gücləndirilməsi, illik hesabatların təsdiqi və daxili nəzarət mexanizmlərinin tətbiqi nəzərdə tutulur ki, bu da donor vəsaitlərindən səmərəli istifadəyə imkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #QHT #Qanunvericilik #Prezident #VətəndaşCəmiyyəti",
+  "tg_caption": "🏛 Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdə edilmiş dəyişikliklər və onların tətbiqi barədə Prezident İlham Əliyevin imzaladığı Fərman vətəndaş cəmiyyəti institutlarının işinin daha sistemli təşkili baxımından mühüm əhəmiyyət daşıyır.\n\nBeynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qanunvericilik dəyişiklikləri QHT sektorunun fəaliyyətinin daha aydın hüquqi çərçivədə təşkilinə, ixtisaslaşmanın və peşəkarlığın artırılmasına xidmət edir. Dəyişikliklərə əsasən, ictimai birliklər fəaliyyət istiqamətlərinə uyğun təsnifləşdirilir, fondlar isə ictimai faydalı və xeyriyyə fondları kimi müəyyənləşdirilir. \n\nHəmçinin maliyyə şəffaflığının gücləndirilməsi, illik maliyyə hesabatlarının təsdiqi və daxili nəzarət mexanizmlərinin tətbiqi mühüm yeniliklər sırasındadır. Bu tələblər təşkilatların ictimai məsuliyyətini artırmaqla yanaşı, resurslardan daha səmərəli istifadə mədəniyyətinin forma",
+  "custom_source": "",
+  "src_name": "AZƏRTAC",
+  "id": "20261208-103729-03-r",
+  "kind": "reel",
+  "video": "20261208-103729-03-r.mp4",
+  "voiceover": "Qeyri-hökumət təşkilatlarının fəaliyyətini tənzimləyən qanunvericilikdəki dəyişikliklər və Prezidentin Fərmanı vətəndaş cəmiyyətinin sistemli təşkilinə xidmət edir. Beynəlxalq Avrasiya Mətbuat Fondunun prezidenti Umud Mirzəyev bildirib ki, yeni qaydalar QHT sektorunda şəffaflığın, peşəkarlığın və ictimai etimadın artmasına töhfə verəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIRiGsXp6eu9vaNLZ6c1H05DZoCD4UGAAK-JWsbyd65SA11tbQQZahdAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261208-103729-03-r.jpg"
  }
 ]
