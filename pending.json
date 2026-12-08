@@ -17127,7 +17127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 43,
+  "count": 44,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20565,14 +20565,14 @@
  },
  {
   "created": "2026-12-08T11:44:02.955647+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu",
   "summary": "❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu\n\n❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu\n\n❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/376\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "❗️❗️Buzovnada yanından yük maşını keçən hasar uçdu",
   "custom_source": "",
   "src_name": "",
@@ -20587,6 +20587,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261208-154214-u-r.jpg"
+  "cover": "20261208-154214-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/376",
+  "published_at": "2026-12-08T11:46:20.651035+00:00",
+  "instagram_id": "18106030727368515",
+  "permalink": "https://www.instagram.com/reel/Dgr7ZRGJOhg/"
  }
 ]
