@@ -17218,7 +17218,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 40,
+  "count": 41,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20426,24 +20426,29 @@
  },
  {
   "created": "2026-12-08T10:31:27.260053+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Dövlət Məşğulluq Agentliyinin şöbə müdiri vəzifəsindən azad olunub",
   "summary": "Dövlət Məşğulluq Agentliyinin filial şöbəsinin müdiri vəzifəsindən çıxarılıb. İdarə Heyətinin sədri Hasil Abbasov müvafiq əmr imzalayıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Dövlət Məşğulluq Agentliyinin şöbə müdiri vəzifəsindən azad olunub\n\nDövlət Məşğulluq Agentliyinin Mərkəzi Mühasibatlıq və Təyinat filialının Mühasibat uçotu, təhlil və hesabatlıq şöbəsinin müdiri vəzifəsindən azad olunub. Bununla bağlı Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tabeliyində Dövlət Məşğulluq Agentliyinin İdarə Heyətinin sədri Hasil Abbasov müvafiq əmr imzalayıb. Əmrlə Əliyeva Aynur Ədalət qızı sözügedən vəzifədən çıxarılıb. Qeyd edək ki, o, bu vəzifəyə bu ilin oktyabrında təyin olunmuşdu.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DövlətMəşğulluqAgentliyi #Kadrİslahatı #Təyinat",
+  "caption": "Dövlət Məşğulluq Agentliyinin şöbə müdiri vəzifəsindən azad olunub\n\nDövlət Məşğulluq Agentliyinin Mərkəzi Mühasibatlıq və Təyinat filialının Mühasibat uçotu, təhlil və hesabatlıq şöbəsinin müdiri vəzifəsindən azad olunub. Bununla bağlı Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tabeliyində Dövlət Məşğulluq Agentliyinin İdarə Heyətinin sədri Hasil Abbasov müvafiq əmr imzalayıb. Əmrlə Əliyeva Aynur Ədalət qızı sözügedən vəzifədən çıxarılıb. Qeyd edək ki, o, bu vəzifəyə bu ilin oktyabrında təyin olunmuşdu.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/374\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DövlətMəşğulluqAgentliyi #Kadrİslahatı #Təyinat",
   "tg_caption": "🏛 Dövlət Məşğulluq Agentliyinin Mərkəzi Mühasibatlıq və Təyinat filialının Mühasibat uçotu, təhlil və hesabatlıq şöbəsinin müdiri vəzifəsindən azad olunub. Məsələ ilə əlaqədar olaraq Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tabeliyində Dövlət Məşğulluq Agentliyinin İdarə Heyətinin sədri Hasil Abbasov tərəfindən müvafiq əmr imzalanıb. İmzalanan əmrə əsasən, Əliyeva Aynur Ədalət qızı tutduğu postdan çıxarılıb. Xatırladaq ki, o, bu vəzifəyə cari ilin oktyabr ayında təyin edilmişdi.",
   "custom_source": "",
   "src_name": "",
   "id": "20261208-142922-u-p",
   "kind": "post",
-  "image": "posts/20261208-142922-u-p.jpg"
+  "image": "posts/20261208-142922-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/374",
+  "published_at": "2026-12-08T10:34:09.246538+00:00",
+  "instagram_id": "18241328683323839",
+  "permalink": "https://www.instagram.com/p/DgrzMkdm3V7/"
  },
  {
   "created": "2026-12-08T10:31:27.260053+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Dövlət Məşğulluq Agentliyinin şöbə müdiri vəzifəsindən azad olunub",
   "summary": "Dövlət Məşğulluq Agentliyinin filial şöbəsinin müdiri vəzifəsindən çıxarılıb. İdarə Heyətinin sədri Hasil Abbasov müvafiq əmr imzalayıb.",
@@ -20456,6 +20461,10 @@
   "src_name": "",
   "id": "20261208-142922-u-s",
   "kind": "story",
-  "image": "posts/20261208-142922-u-s.jpg"
+  "image": "posts/20261208-142922-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-08T10:34:18.865280+00:00",
+  "instagram_id": "18582999733076951",
+  "permalink": ""
  }
 ]
