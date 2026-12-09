@@ -14917,7 +14917,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 85,
+  "count": 86,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21733,24 +21733,29 @@
  },
  {
   "created": "2026-12-09T14:27:00.868891+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bərdədə mal əti adı ilə at əti satılmasının qarşısı alınıb",
   "summary": "Bərdə rayonunda aparılan nəzarət tədbirləri zamanı mal əti adı altında at əti satışı aşkarlanıb. 133 kiloqram at ətinin satışına imkan verilməyib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bərdədə mal əti adı ilə at əti satılmasının qarşısı alınıb\n\nAzərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin məlumatına əsasən, Bərdədə qanunsuz ət satışının qarşısı alınıb. Aparılan yoxlamalar zamanı 133 kiloqram at ətinin mal əti adı altında satılacağı müəyyən edilib.\n\nFaktla bağlı müvafiq tədbirlər görülərək həmin məhsulların bazara çıxarılmasına imkan verilməyib. Qida təhlükəsizliyinin qorunması məqsədilə nəzarət tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AQTA #Bərdə #QidaTəhlükəsizliyi #Xəbərlər",
+  "caption": "Bərdədə mal əti adı ilə at əti satılmasının qarşısı alınıb\n\nAzərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin məlumatına əsasən, Bərdədə qanunsuz ət satışının qarşısı alınıb. Aparılan yoxlamalar zamanı 133 kiloqram at ətinin mal əti adı altında satılacağı müəyyən edilib.\n\nFaktla bağlı müvafiq tədbirlər görülərək həmin məhsulların bazara çıxarılmasına imkan verilməyib. Qida təhlükəsizliyinin qorunması məqsədilə nəzarət tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/432\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AQTA #Bərdə #QidaTəhlükəsizliyi #Xəbərlər",
   "tg_caption": "🚨 Bərdə rayonunda aparılan nəzarət tədbirləri zamanı qanunsuzluq aşkarlanıb. Qida Təhlükəsizliyi Agentliyinin məlumatına görə, bölgədə mal əti adı altında at əti satılmasının qarşısı alınıb.\n\nYoxlamalar nəticəsində ümumilikdə 133 kiloqram at əti aşkarlanıb. Təhlükəli və keyfiyyətsiz qida məhsullarının istehlakçılara çatdırılmasının qarşısı dərhal alınıb. Agentlik tərəfindən qida təhlükəsizliyinin təmin olunması istiqamətində nəzarət tədbirləri davam etdirilir. Vətəndaşlardan qida məhsulları alarkən diqqətli olmaları və şübhəli hallar müşahidə edildikdə müvafiq qurumlara məlumat vermələri xahiş olunur.",
   "custom_source": "",
   "src_name": "",
   "id": "20261209-182520-u-p",
   "kind": "post",
-  "image": "posts/20261209-182520-u-p.jpg"
+  "image": "posts/20261209-182520-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/432",
+  "published_at": "2026-12-09T14:27:39.617472+00:00",
+  "instagram_id": "18030154889924358",
+  "permalink": "https://www.instagram.com/p/Dguys0qjz15/"
  },
  {
   "created": "2026-12-09T14:27:00.868891+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bərdədə mal əti adı ilə at əti satılmasının qarşısı alınıb",
   "summary": "Bərdə rayonunda aparılan nəzarət tədbirləri zamanı mal əti adı altında at əti satışı aşkarlanıb. 133 kiloqram at ətinin satışına imkan verilməyib.",
@@ -21763,6 +21768,10 @@
   "src_name": "",
   "id": "20261209-182520-u-s",
   "kind": "story",
-  "image": "posts/20261209-182520-u-s.jpg"
+  "image": "posts/20261209-182520-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T14:27:56.057681+00:00",
+  "instagram_id": "17955327945094055",
+  "permalink": ""
  }
 ]
