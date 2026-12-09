@@ -21802,26 +21802,86 @@
   "id": "20261209-212250-u",
   "kind": "news",
   "created": "2026-12-09T17:22:50.773681+00:00",
+  "status": "built",
+  "custom": true,
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
+  "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti ilə əlaqədar müvafiq vəziyyət müşahidə olunur.",
+  "caption_text": "Qəbələ rayonunun dağlıq zonalarında qarın hündürlüyü artıb. Aparılan müşahidələrə əsasən, dağlıq ərazilərdə qar örtüyünün qalınlığı 35 ilə 50 santimetr arasında dəyişir. Bölgəyə düşən yağıntı qış mövsümünün təsirini daha da artırıb. Səlahiyyətli qurumlar vəziyyəti nəzarətdə saxlayır.",
+  "voiceover": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgədə qış mövsümü ilə əlaqədar qarın səviyyəsi artıb. Yağıntılarla bağlı vəziyyət diqqətdə saxlanılır.",
+  "hashtags": [
+   "#Qəbələ",
+   "#Qar",
+   "#Hava",
+   "#Azərbaycan"
+  ],
+  "highlight": [
+   "Qəbələ"
+  ],
+  "source_note": "",
+  "source_title": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🌦 Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb. Bölgənin dağlıq zonalarında qeydə alınan yağıntı nəticəsində ərazi qarla örtülüb. Qarın qalınlığı müxtəlif yerlərdə 35-50 santimetr təşkil edir. Qış mövsümünə uyğun olaraq bölgədə hava şəraiti sərtləşib. Aidiyyəti qurumlar vəziyyətlə bağlı tədbirlər görür.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261209-212443-u",
+  "kind": "news",
+  "created": "2026-12-09T17:24:43.041201+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "raw_text": "Bilecik'te direksiyon başında rahatsızlanan sürücü, kaldırımda çocuğuyla yürüyen anneye ve bir yayaya çarptı.\n\n▪️Çocuk kazadan yara almadan kurtuldu.\n\n▪️Kalp krizi geçirdiği belirlenen sürücü hastaneye kaldırıldı.\n\n▪️Yaralanan 2 yayanın sağlık durumu iyi.\nMənbə:TRT Haber",
   "media": [
    {
-    "file_id": "BAACAgIAAxkBAAIS_2sZjeROo3SBnpB6LRpI2shDs1YZAAL5tgAC86LISFT7JbhgKl81PQQ",
+    "file_id": "BAACAgIAAxkBAAITCGsZjtaxWe0HUIouzRDxhMDFh78aAAL_tgAC86LISBNHqdv8iay8PQQ",
     "type": "video"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "headline": "Bilecik'te direksiyon başında rahatsızlanan sürücü, kaldırımda çocuğuyla yürüyen anneye ve",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
-  "source_title": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "source_title": "Bilecik'te direksiyon başında rahatsızlanan sürücü, kaldırımda çocuğuyla yürüyen anneye ve bir yayaya çarptı.\n\n▪️Çocuk k",
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-09T17:24:49.770034+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
+  "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti ilə əlaqədar müvafiq vəziyyət müşahidə olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb\n\nQəbələ rayonunun dağlıq zonalarında qarın hündürlüyü artıb. Aparılan müşahidələrə əsasən, dağlıq ərazilərdə qar örtüyünün qalınlığı 35 ilə 50 santimetr arasında dəyişir. Bölgəyə düşən yağıntı qış mövsümünün təsirini daha da artırıb. Səlahiyyətli qurumlar vəziyyəti nəzarətdə saxlayır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Qar #Hava",
+  "tg_caption": "🌦 Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb. Bölgənin dağlıq zonalarında qeydə alınan yağıntı nəticəsində ərazi qarla örtülüb. Qarın qalınlığı müxtəlif yerlərdə 35-50 santimetr təşkil edir. Qış mövsümünə uyğun olaraq bölgədə hava şəraiti sərtləşib. Aidiyyəti qurumlar vəziyyətlə bağlı tədbirlər görür.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-212250-u-r",
+  "kind": "reel",
+  "video": "20261209-212250-u-r.mp4",
+  "voiceover": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgədə qış mövsümü ilə əlaqədar qarın səviyyəsi artıb. Yağıntılarla bağlı vəziyyət diqqətdə saxlanılır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIS_2sZjeROo3SBnpB6LRpI2shDs1YZAAL5tgAC86LISFT7JbhgKl81PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261209-212250-u-r.jpg"
  }
 ]
