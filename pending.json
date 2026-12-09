@@ -12854,9 +12854,9 @@
   "date": "2026-12-09",
   "warn80": false,
   "warn100": false,
-  "count": 4,
+  "count": 1,
   "by": {
-   "reel": 4
+   "reel": 1
   },
   "limit": 30
  },
@@ -21700,26 +21700,58 @@
   "id": "20261209-174503-u",
   "kind": "news",
   "created": "2026-12-09T13:45:03.438153+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "“Azərbaycan gözəli” müsabiqəsinin nəticəsi ləğv edildi\n\n“Azərbaycan gözəli-2026” müsabiqəsinin təşkilat komitəsi yarışmanın nəticələrini ləğv edib. Komitə ictimaiyyətdən üzr istəyib və növbəti müsabiqə barədə sonra məlumat verəcəyini bildirib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Azərbaycan gözəli müsabiqəsinin nəticələri ləğv edildi",
+  "summary": "Azərbaycan gözəli-2026 yarışmasının təşkilat komitəsi nəticələrin ləğv olunduğunu açıqlayıb. Qurum ictimaiyyətdən üzr istəyərək növbəti müsabiqə barədə əlavə məlumat veriləcəyini bildirib.",
+  "caption_text": "Azərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın nəticələrini ləğv etmək barədə qərar qəbul edib. Komitə yaranan vəziyyətlə əlaqədar ictimaiyyətdən üzr istəyib.\n\nQərarın təfərrüatları və səbəbləri hələlik açıqlanmayıb. Təşkilat komitəsindən bildirilib ki, növbəti müsabiqə haqqında məlumat sonradan ictimaiyyətə təqdim olunacaq.",
+  "voiceover": "Azərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın nəticələrini ləğv edib. Qurum ictimaiyyətdən üzr istəyib və növbəti müsabiqə barədə sonradan məlumat veriləcəyini açıqlayıb.",
+  "hashtags": [
+   "#AzərbaycanGözəli",
+   "#Müsabiqə",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "Azərbaycan gözəli"
+  ],
+  "source_note": "",
+  "source_title": "“Azərbaycan gözəli” müsabiqəsinin nəticəsi ləğv edildi\n\n“Azərbaycan gözəli-2026” müsabiqəsinin təşkilat komitəsi yarışma",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 Azərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın yekun nəticələrini ləğv edib. Baş tutan tədbirin nəticələri ləğv olunduqdan sonra qurum rəsmi olaraq ictimaiyyətdən üzr istəyib.\n\nKomitə hələ ki qərarın səbəbləri barədə ətraflı açıqlama verməyib. Bildirilib ki, növbəti müsabiqə ilə bağlı məlumat gələcəkdə ictimaiyyətə çatdırılacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-09T13:46:14.011279+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Azərbaycan gözəli müsabiqəsinin nəticələri ləğv edildi",
+  "summary": "Azərbaycan gözəli-2026 yarışmasının təşkilat komitəsi nəticələrin ləğv olunduğunu açıqlayıb. Qurum ictimaiyyətdən üzr istəyərək növbəti müsabiqə barədə əlavə məlumat veriləcəyini bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan gözəli müsabiqəsinin nəticələri ləğv edildi\n\nAzərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın nəticələrini ləğv etmək barədə qərar qəbul edib. Komitə yaranan vəziyyətlə əlaqədar ictimaiyyətdən üzr istəyib.\n\nQərarın təfərrüatları və səbəbləri hələlik açıqlanmayıb. Təşkilat komitəsindən bildirilib ki, növbəti müsabiqə haqqında məlumat sonradan ictimaiyyətə təqdim olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #AzərbaycanGözəli #Müsabiqə #Xəbərlər",
+  "tg_caption": "🏛 Azərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın yekun nəticələrini ləğv edib. Baş tutan tədbirin nəticələri ləğv olunduqdan sonra qurum rəsmi olaraq ictimaiyyətdən üzr istəyib.\n\nKomitə hələ ki qərarın səbəbləri barədə ətraflı açıqlama verməyib. Bildirilib ki, növbəti müsabiqə ilə bağlı məlumat gələcəkdə ictimaiyyətə çatdırılacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-174503-u-r",
+  "kind": "reel",
+  "video": "20261209-174503-u-r.mp4",
+  "voiceover": "Azərbaycan gözəli-2026 müsabiqəsinin təşkilat komitəsi yarışmanın nəticələrini ləğv edib. Qurum ictimaiyyətdən üzr istəyib və növbəti müsabiqə barədə sonradan məlumat veriləcəyini açıqlayıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIS8GsZWzbxEpIR6-WFDjOs7M5GuDdJAAKAJmsb86LISNT3u_3bPN0wAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "“Azərbaycan gözəli” müsabiqəsinin nəticəsi ləğv edildi\n\n“Azərbaycan gözəli-2026” müsabiqəs",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "“Azərbaycan gözəli” müsabiqəsinin nəticəsi ləğv edildi\n\n“Azərbaycan gözəli-2026” müsabiqəsinin təşkilat komitəsi yarışma",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261209-174503-u-r.jpg"
  }
 ]
