@@ -21773,5 +21773,31 @@
   "published_at": "2026-12-09T14:27:56.057681+00:00",
   "instagram_id": "17955327945094055",
   "permalink": ""
+ },
+ {
+  "id": "20261209-212119-u",
+  "kind": "news",
+  "created": "2026-12-09T17:21:19.727147+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIS_2sZjeROo3SBnpB6LRpI2shDs1YZAAL5tgAC86LISFT7JbhgKl81PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
