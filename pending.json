@@ -1,81 +1,5 @@
 [
  {
-  "id": "20261202-182731-u",
-  "kind": "news",
-  "created": "2026-12-02T14:27:31.879328+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "CƏMİYYƏT",
-  "headline": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur",
-  "summary": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "caption_text": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "voiceover": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true,
-  "tg_caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "custom_source": ""
- },
- {
-  "created": "2026-12-02T15:44:13.353141+00:00",
-  "status": "pending",
-  "category": "CƏMİYYƏT",
-  "headline": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur",
-  "summary": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur\n\n20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. İzləyici göndərib\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
-  "tg_caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "id": "20261202-182731-u-p",
-  "kind": "post",
-  "image": "posts/20261202-182731-u-p.jpg"
- },
- {
-  "created": "2026-12-02T15:44:13.353141+00:00",
-  "status": "pending",
-  "category": "CƏMİYYƏT",
-  "headline": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur",
-  "summary": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur\n\n20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. İzləyici göndərib\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
-  "tg_caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "id": "20261202-182731-u-r",
-  "kind": "reel",
-  "video": "20261202-182731-u-r.mp4",
-  "voiceover": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "media_fids": [
-   {
-    "file_id": "AgACAgIAAxkBAAIL62sQKpklKMGvmnRUIMTxXLprsh7wAALRKGsbl7iBSK0P6Uhdx81LAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
-  "cover": "20261202-182731-u-r.jpg"
- },
- {
-  "created": "2026-12-02T15:44:13.353141+00:00",
-  "status": "pending",
-  "category": "CƏMİYYƏT",
-  "headline": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur",
-  "summary": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur\n\n20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. İzləyici göndərib\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
-  "tg_caption": "20 yanvardan sumqayıt istiqamətində sıxlıq müşahidə olunur. \nİzləyici göndərib",
-  "id": "20261202-182731-u-s",
-  "kind": "story",
-  "image": "posts/20261202-182731-u-s.jpg"
- },
- {
   "id": "20261202-221226-01",
   "kind": "news",
   "created": "2026-12-02T18:12:26.010653+00:00",
@@ -21778,26 +21702,75 @@
   "id": "20261209-212119-u",
   "kind": "news",
   "created": "2026-12-09T17:21:19.727147+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIS_2sZjeROo3SBnpB6LRpI2shDs1YZAAL5tgAC86LISFT7JbhgKl81PQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
+  "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti müşahidə olunur.",
+  "caption_text": "Qəbələ rayonunun dağlıq zonalarında qarın hündürlüyü artıb. Aparılan müşahidələrə əsasən, həmin ərazilərdə qarın səviyyəsi 35 ilə 50 santimetr arasında dəyişir. Qış mövsümünün təsiri ilə dağlıq kəndlərdə və yüksəkliklərdə qar örtüyü qeydə alınıb. Əraziyə xeyli qar yağıb.",
+  "voiceover": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgənin yüksək hissələrində qış hava şəraiti müşahidə olunur. Əraziyə xeyli qar yağıb.",
+  "hashtags": [
+   "#Qəbələ",
+   "#Qar",
+   "#Hava",
+   "#Təbiət"
+  ],
+  "highlight": [
+   "Qəbələ"
+  ],
   "source_note": "",
   "source_title": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🌦 Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgənin yüksək dağlıq hissələrində qış hava şəraiti hökm sürür. Aparılan qeydiyyata görə, qar örtüyünün qalınlığı bəzi yerlərdə 35, bəzi yerlərdə isə 50 santimetr təşkil edir. Hazırda həmin istiqamətlərdə qarın yağması ilə əlaqədar qış mənzərəsi yaranıb. Mütəxəssislər bölgədəki hava şəraiti ilə bağlı məlumatları izləməyə davam edirlər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-09T17:21:55.460200+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
+  "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti müşahidə olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb\n\nQəbələ rayonunun dağlıq zonalarında qarın hündürlüyü artıb. Aparılan müşahidələrə əsasən, həmin ərazilərdə qarın səviyyəsi 35 ilə 50 santimetr arasında dəyişir. Qış mövsümünün təsiri ilə dağlıq kəndlərdə və yüksəkliklərdə qar örtüyü qeydə alınıb. Əraziyə xeyli qar yağıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Qar #Hava #Təbiət",
+  "tg_caption": "🌦 Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgənin yüksək dağlıq hissələrində qış hava şəraiti hökm sürür. Aparılan qeydiyyata görə, qar örtüyünün qalınlığı bəzi yerlərdə 35, bəzi yerlərdə isə 50 santimetr təşkil edir. Hazırda həmin istiqamətlərdə qarın yağması ilə əlaqədar qış mənzərəsi yaranıb. Mütəxəssislər bölgədəki hava şəraiti ilə bağlı məlumatları izləməyə davam edirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-212119-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261209-212119-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261209-212119-u-k1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-09T17:21:55.460200+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
+  "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti müşahidə olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb\n\nQəbələ rayonunun dağlıq zonalarında qarın hündürlüyü artıb. Aparılan müşahidələrə əsasən, həmin ərazilərdə qarın səviyyəsi 35 ilə 50 santimetr arasında dəyişir. Qış mövsümünün təsiri ilə dağlıq kəndlərdə və yüksəkliklərdə qar örtüyü qeydə alınıb. Əraziyə xeyli qar yağıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Qar #Hava #Təbiət",
+  "tg_caption": "🌦 Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb. Bölgənin yüksək dağlıq hissələrində qış hava şəraiti hökm sürür. Aparılan qeydiyyata görə, qar örtüyünün qalınlığı bəzi yerlərdə 35, bəzi yerlərdə isə 50 santimetr təşkil edir. Hazırda həmin istiqamətlərdə qarın yağması ilə əlaqədar qış mənzərəsi yaranıb. Mütəxəssislər bölgədəki hava şəraiti ilə bağlı məlumatları izləməyə davam edirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-212119-u-s",
+  "kind": "story",
+  "image": "posts/20261209-212119-u-s.jpg"
  }
 ]
