@@ -13745,10 +13745,8 @@
   "date": "2026-12-09",
   "warn80": false,
   "warn100": false,
-  "count": 4,
-  "by": {
-   "reel": 4
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -22036,26 +22034,61 @@
   "id": "20261209-130542-u",
   "kind": "news",
   "created": "2026-12-09T09:05:42.450776+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️ Elza Seyidcahan bu dəfə başına çanta qoydu \n\n🔹 Əməkdar artist Elza Seyidcahan bu dəfə saç düzümünü başındakı çəhrayı çanta ilə tamamlayıb.\n\n💬 Sənətçinin qeyri-adi görünüşü sosial şəbəkələrdə maraq doğurub. Çoxları onun bu fərqli stilinə artıq öyrəşdiklərini yazıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Elza Seyidcahan bu dəfə başına çanta qoydu",
+  "summary": "Əməkdar artist Elza Seyidcahan fərqli saç düzümü ilə diqqət çəkib. Sənətçi görünüşünü çəhrayı çanta vasitəsilə tamamlayıb.",
+  "caption_text": "Əməkdar artist Elza Seyidcahan növbəti dəfə qeyri-adi tərzi ilə gündəmə gəlib. Sənətçi saç düzümünü başındakı çəhrayı çanta ilə tamamlayıb. Onun bu fərqli görünüşü sosial şəbəkələrdə müzakirələrə səbəb olub. İzləyicilərin bir çoxu ifaçının bu cür qeyri-adi üslubuna artıq alışdıqlarını qeyd ediblər. Seyidcahanın hər zaman seçilən tərzi yenə də müzakirə obyektinə çevrilib.",
+  "voiceover": "Əməkdar artist Elza Seyidcahan növbəti dəfə fərqli tərzi ilə diqqət çəkib. İfaçı saç düzümünü başındakı çəhrayı çanta ilə tamamlayıb. Sənətçinin bu qeyri-adi görünüşü sosial şəbəkələrdə maraq doğurub.",
+  "hashtags": [
+   "#ElzaSeyidcahan",
+   "#şoubiznes",
+   "#mədəniyyət",
+   "#stil"
+  ],
+  "highlight": [
+   "Elza Seyidcahan",
+   "çanta"
+  ],
+  "source_note": "",
+  "source_title": "⚡️ Elza Seyidcahan bu dəfə başına çanta qoydu \n\n🔹 Əməkdar artist Elza Seyidcahan bu dəfə saç düzümünü başındakı çəhrayı ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Əməkdar artist Elza Seyidcahan növbəti dəfə fərqli və qeyri-adi tərzi ilə diqqət çəkib. İfaçı bu dəfə saç düzümünü başının üstünə qoyduğu çəhrayı çanta ilə tamamlayıb. Sənətçinin bu cür maraqlı görünüşü sosial şəbəkə istifadəçiləri tərəfindən müxtəlif reaksiyalarla qarşılanıb. Çoxsaylı izləyici onun bu cür qeyri-adi üslubuna artıq öyrəşdiklərini bildiriblər. Elza Seyidcahanın geyimləri və tərzi hər zaman olduğu kimi yenə də maraq doğurub. 🎭",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-09T09:06:22.065040+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Elza Seyidcahan bu dəfə başına çanta qoydu",
+  "summary": "Əməkdar artist Elza Seyidcahan fərqli saç düzümü ilə diqqət çəkib. Sənətçi görünüşünü çəhrayı çanta vasitəsilə tamamlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Elza Seyidcahan bu dəfə başına çanta qoydu\n\nƏməkdar artist Elza Seyidcahan növbəti dəfə qeyri-adi tərzi ilə gündəmə gəlib. Sənətçi saç düzümünü başındakı çəhrayı çanta ilə tamamlayıb. Onun bu fərqli görünüşü sosial şəbəkələrdə müzakirələrə səbəb olub. İzləyicilərin bir çoxu ifaçının bu cür qeyri-adi üslubuna artıq alışdıqlarını qeyd ediblər. Seyidcahanın hər zaman seçilən tərzi yenə də müzakirə obyektinə çevrilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #ElzaSeyidcahan #şoubiznes #stil",
+  "tg_caption": "Əməkdar artist Elza Seyidcahan növbəti dəfə fərqli və qeyri-adi tərzi ilə diqqət çəkib. İfaçı bu dəfə saç düzümünü başının üstünə qoyduğu çəhrayı çanta ilə tamamlayıb. Sənətçinin bu cür maraqlı görünüşü sosial şəbəkə istifadəçiləri tərəfindən müxtəlif reaksiyalarla qarşılanıb. Çoxsaylı izləyici onun bu cür qeyri-adi üslubuna artıq öyrəşdiklərini bildiriblər. Elza Seyidcahanın geyimləri və tərzi hər zaman olduğu kimi yenə də maraq doğurub. 🎭",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-130542-u-r",
+  "kind": "reel",
+  "video": "20261209-130542-u-r.mp4",
+  "voiceover": "Əməkdar artist Elza Seyidcahan növbəti dəfə fərqli tərzi ilə diqqət çəkib. İfaçı saç düzümünü başındakı çəhrayı çanta ilə tamamlayıb. Sənətçinin bu qeyri-adi görünüşü sosial şəbəkələrdə maraq doğurub.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAISwWsZGba6Wt27hob9YWuligMQbFbsAAIMsQAC86LISCK_5ZzXJCdrPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️ Elza Seyidcahan bu dəfə başına çanta qoydu \n\n🔹 Əməkdar artist Elza Seyidcahan bu dəfə s",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "⚡️ Elza Seyidcahan bu dəfə başına çanta qoydu \n\n🔹 Əməkdar artist Elza Seyidcahan bu dəfə saç düzümünü başındakı çəhrayı ",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261209-130542-u-r.jpg"
  }
 ]
