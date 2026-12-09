@@ -14843,7 +14843,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 88,
+  "count": 89,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21969,14 +21969,14 @@
  },
  {
   "created": "2026-12-09T17:32:31.229881+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur",
   "summary": "Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. O, kadr qıtlığı və məsuliyyət məsələsinə toxunaraq müraciət gözlədiklərini qeyd edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur\n\nBakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə mövcud vakant vəzifələrə marağın az olmasından danışıb. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində keçirilən sessiyada çıxış edən rektor müraciətlərin azlığına diqqət çəkib.\n\nO, Elmlər Akademiyasında çalışan əməkdaşların və digər şəxslərin kafedra müdiri və dekan kimi vəzifələrə niyə müraciət etmədikləri ilə bağlı sual qaldırıb. Məleykə Abbaszadə gözlədikləri miqdarda müraciət daxil olmadığını vurğulayaraq bunun səbəbləri ilə bağlı kadr qıtlığı və ya məsuliyyətdən çəkinmək ehtimalını qeyd edib.\n\nAzərbaycana köçərək Bakı Dövlət Universitetində çalışmaq arzusunda olan şəxslər sənədlərini təqdim edə bilərlər. Rektor bu cür müraciətləri məmnuniyyətlə qarşılayacaqlarını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BDU #MəleykəAbbaszadə #Universitet #Təhsil",
+  "caption": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur\n\nBakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə mövcud vakant vəzifələrə marağın az olmasından danışıb. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində keçirilən sessiyada çıxış edən rektor müraciətlərin azlığına diqqət çəkib.\n\nO, Elmlər Akademiyasında çalışan əməkdaşların və digər şəxslərin kafedra müdiri və dekan kimi vəzifələrə niyə müraciət etmədikləri ilə bağlı sual qaldırıb. Məleykə Abbaszadə gözlədikləri miqdarda müraciət daxil olmadığını vurğulayaraq bunun səbəbləri ilə bağlı kadr qıtlığı və ya məsuliyyətdən çəkinmək ehtimalını qeyd edib.\n\nAzərbaycana köçərək Bakı Dövlət Universitetində çalışmaq arzusunda olan şəxslər sənədlərini təqdim edə bilərlər. Rektor bu cür müraciətləri məmnuniyyətlə qarşılayacaqlarını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/435\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BDU #MəleykəAbbaszadə #Universitet #Təhsil",
   "tg_caption": "🏛 Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində təşkil olunan sessiyada çıxış edən rəhbər şəxs bu məsələ ilə bağlı çağırış edib.\n\nO, çıxışında kadrların niyə fəal olmadığından bəhs edərək aşağıdakı sözləri işlədib: “Burada xaricdən gələn iştirakçılar, qonaqlarla yanaşı, Elmlər Akademiyasında işləyən işçilər var. Niyə müraciət etmirlər? Nə üçün kafedra müdiri olmaq, ya da ali məktəbdə dekan vəzifəsini tutmaq istəmirlər? Mən gözləyirdim ki, bu gün elan verəcəyik, sabah bizə yüzlərlə müraciət olacaq. Təəssüf. Nə baş verir? Kadr qıtlığıdırmı, yoxsa kimsə məsuliyyəti öz üzərinə götürmək istəmir?”\n\nMəleykə Abbaszadə əlavə edib ki, ölkəyə köçərək Bakı Dövlət Universitetində işləmək istəyən mütəxəssislər sənədlərini təqdim etmək imkanına malikdirl",
   "custom_source": "",
   "src_name": "",
@@ -21991,6 +21991,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261209-212839-u-r.jpg"
+  "cover": "20261209-212839-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/435",
+  "published_at": "2026-12-09T18:11:20.331775+00:00",
+  "instagram_id": "18043640984839543",
+  "permalink": "https://www.instagram.com/reel/DgvMQeFiiVw/"
  }
 ]
