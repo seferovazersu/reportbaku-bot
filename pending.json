@@ -16135,7 +16135,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 71,
+  "count": 72,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21946,14 +21946,14 @@
  },
  {
   "created": "2026-12-09T07:03:38.440155+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir",
   "summary": "Daxili İşlər Nazirliyi piyada keçidlərinin mövcudluğunun təhlükəsizliyə tam zəmanət vermədiyini bildirib. Vətəndaşlar yollarda diqqətli olmağa çağırılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir\n\nDaxili İşlər Nazirliyi tərəfindən piyada təhlükəsizliyi ilə bağlı açıqlama verilib. Qurumdan bildirilib ki, piyada keçidinin mövcudluğu təhlükəsizliyə tam zəmanət vermir.\n\nMəlumata əsasən, yollarda hərəkət edərkən hər bir şəxs maksimum diqqətli olmalıdır. Qəzaların qarşısının alınması üçün qaydalara əməl etmək vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #PiyadaTəhlükəsizliyi #YolHərəkəti",
+  "caption": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir\n\nDaxili İşlər Nazirliyi tərəfindən piyada təhlükəsizliyi ilə bağlı açıqlama verilib. Qurumdan bildirilib ki, piyada keçidinin mövcudluğu təhlükəsizliyə tam zəmanət vermir.\n\nMəlumata əsasən, yollarda hərəkət edərkən hər bir şəxs maksimum diqqətli olmalıdır. Qəzaların qarşısının alınması üçün qaydalara əməl etmək vacibdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/418\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #PiyadaTəhlükəsizliyi #YolHərəkəti",
   "tg_caption": "🚨 Daxili İşlər Nazirliyi tərəfindən piyada təhlükəsizliyi ilə bağlı vacib açıqlama yayımlanıb. Qurumdan bildirilib ki, yollarda piyada keçidinin mövcud olması təhlükəsizliyə tam zəmanət vermir. \n\nStatistikalar və təhlillər göstərir ki, təkcə nişan və yol xətləri qəzalardan tam qoruya bilmir. Bu səbəbdən həm sürücülər, həm də piyadalar hərəkətdə olarkən diqqətli davranmalıdırlar. Qaydaların pozulması ağır nəticələrə səbəb ola bilər.",
   "custom_source": "",
   "src_name": "",
@@ -21968,6 +21968,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261209-105531-u-r.jpg"
+  "cover": "20261209-105531-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/418",
+  "published_at": "2026-12-09T07:05:49.545280+00:00",
+  "instagram_id": "18153333796569527",
+  "permalink": "https://www.instagram.com/reel/DguAGNAxLqo/"
  }
 ]
