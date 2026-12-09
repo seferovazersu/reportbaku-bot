@@ -16398,7 +16398,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 69,
+  "count": 70,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -22048,14 +22048,14 @@
  },
  {
   "created": "2026-12-09T06:45:12.590409+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda anbar binasında yanğın baş verib",
   "summary": "H.Z. Tağıyev qəsəbəsində yerləşən anbarın 300 kvadratmetrlik sahəsi yanıb. Yanğın söndürülüb və xəsarət alan yoxdur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Sumqayıtda anbar binasında yanğın baş verib\n\nSumqayıt şəhərində anbar binasında yanğın hadisəsi qeydə alınıb. H.Z. Tağıyev qəsəbəsində yerləşən obyektin 300 kvadratmetrlik ərazisi alovlanıb.\n\nHadisə yerinə cəlb olunan qüvvələr yanğının qarşısını alıb və alov tam söndürülüb. Hadisə nəticəsində xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #Yanğın #FHN",
+  "caption": "Sumqayıtda anbar binasında yanğın baş verib\n\nSumqayıt şəhərində anbar binasında yanğın hadisəsi qeydə alınıb. H.Z. Tağıyev qəsəbəsində yerləşən obyektin 300 kvadratmetrlik ərazisi alovlanıb.\n\nHadisə yerinə cəlb olunan qüvvələr yanğının qarşısını alıb və alov tam söndürülüb. Hadisə nəticəsində xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/416\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #Yanğın #FHN",
   "tg_caption": "🚨 Sumqayıt şəhərinin H.Z. Tağıyev qəsəbəsində yerləşən anbarda yanğın baş verib. Hadisə nəticəsində obyektin 300 kvadratmetrlik sahəsi yanıb.\n\nYanğından mühafizə bölmələri dərhal əraziyə cəlb olunub və qısa müddətdə alov söndürülüb. Aparılan əməliyyat nəticəsində yanğının əraziyə daha geniş yayılmasının qarşısı alınıb.\n\nİlkin məlumata görə, hadisə zamanı xəsarət alan olmayıb. Yanğının başvermə səbəbləri araşdırılır.",
   "custom_source": "",
   "src_name": "",
@@ -22070,6 +22070,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261209-101259-u-r.jpg"
+  "cover": "20261209-101259-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/416",
+  "published_at": "2026-12-09T06:48:01.081342+00:00",
+  "instagram_id": "18443736031176205",
+  "permalink": "https://www.instagram.com/reel/Dgt-CehhzQ1/"
  }
 ]
