@@ -14552,7 +14552,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 90,
+  "count": 93,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21893,14 +21893,14 @@
  },
  {
   "created": "2026-12-09T18:36:32.952239+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şamaxı, İsmayıllı və Şəkidə qar fəsadlar törөtdü",
   "summary": "Güclü qar nəticəsində Şamaxıda ağaclar yollara aşıb, İsmayıllıda elektrik enerjisinin verilişində fasilələr yaranıb. Şəkidə isə yük avtomobilləri yolda qalıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/qarli-havada-masinlar-yolda-qaldi-vi-deo",
   "sensitive": false,
-  "caption": "Şamaxı, İsmayıllı və Şəkidə qar fəsadlar törөtdü\n\nRespublikanın şimal bölgəsində güclü qar fəsadlara yol açıb. Şamaxıda ağacların qırılaraq yollara aşması nəticəsində qaz borusu və elektrik naqilləri zədələnib, qar örtüyünün hündürlüyü 10-15 santimetrə çatıb. İsmayıllı rayonunda isə işıq fasilələri qeydə alınıb, Muğanlı-İsmayıllı dolayında yolların təmizlənməsi üçün xüsusi texnika və canlı qüvvə cəlb olunub. Eyni zamanda, Şəkidə yağan qar və şaxtalı hava magistral yolda yük maşınlarının hərəkətini çətinləşdirib və onların yolda qalmasına səbəb olub. Aidiyyəti qurumların əməkdaşları ərazilərdə təmizləmə və bərpa işlərini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qar #Şamaxı #İsmayıllı #Şəki",
+  "caption": "Şamaxı, İsmayıllı və Şəkidə qar fəsadlar törөtdü\n\nRespublikanın şimal bölgəsində güclü qar fəsadlara yol açıb. Şamaxıda ağacların qırılaraq yollara aşması nəticəsində qaz borusu və elektrik naqilləri zədələnib, qar örtüyünün hündürlüyü 10-15 santimetrə çatıb. İsmayıllı rayonunda isə işıq fasilələri qeydə alınıb, Muğanlı-İsmayıllı dolayında yolların təmizlənməsi üçün xüsusi texnika və canlı qüvvə cəlb olunub. Eyni zamanda, Şəkidə yağan qar və şaxtalı hava magistral yolda yük maşınlarının hərəkətini çətinləşdirib və onların yolda qalmasına səbəb olub. Aidiyyəti qurumların əməkdaşları ərazilərdə təmizləmə və bərpa işlərini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/437\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #qar #Şamaxı #İsmayıllı #Şəki",
   "tg_caption": "❄️ Respublika ərazisində müşahidə olunan güclü qar bir sıra rayonlarda fəsadlar törədib. \n\nŞamaxıda axşam saatlarından başlayan qar səbəbindən ağaclar qırılaraq yollara aşıb, Gənclər küçəsində isə qaz borusu və elektrik naqilləri zədələnib. Rayonda qar örtüyünün hündürlüyü təxminən 10-15 santimetr təşkil edib. \n\nİsmayıllı rayon mərkəzində və bəzi kəndlərdə elektrik enerjisinin verilişində fasilələr yaranıb. Muğanlı-İsmayıllı dolayında hərəkətin bərpası məqsədilə əraziyə xüsusi texnika və canlı qüvvə çıxarılıb, yol təmizlənib. \"Azərişıq\" əməkdaşları ərazilərdə bərpa işlərinə başlayıb. \n\nŞəkidə də qarlı və şaxtalı hava səbəbindən magistral yolda yük avtomobillərinin qalması müşahidə olunub.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -21915,18 +21915,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261209-222223-01-r.jpg"
+  "cover": "20261209-222223-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/437",
+  "published_at": "2026-12-09T18:53:01.967287+00:00",
+  "instagram_id": "18068673827813850",
+  "permalink": "https://www.instagram.com/reel/DgvRCzgyUVW/"
  },
  {
   "created": "2026-12-09T18:36:57.014272+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Gürcüstan Hərbi Yolu yenidən açılıb",
   "summary": "Gürcüstan Hərbi Yolu yük maşınları istisna olmaqla, digər nəqliyyat vasitələri üçün açılıb. Yol əlverişsiz hava şəraiti səbəbindən iki gündən artıq bağlı qalıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/europe/gurcustan-herbi-yolu-yeniden-acilib-1021221",
   "sensitive": false,
-  "caption": "Gürcüstan Hərbi Yolu yenidən açılıb\n\nGürcüstan Hərbi Yolu nəqliyyatın hərəkəti üçün bərpa olunub. Xatırladaq ki, dekabrın 7-də qarlı hava şəraiti səbəbindən yolda hərəkət dayandırılmışdı. Gürcüstan Hərbi Yolu Rusiyanı Gürcüstan və Ermənistanla birləşdirən yeganə quru yolu hesab olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #GürcüstanHərbiYolu #Nəqliyyat #Yol",
+  "caption": "Gürcüstan Hərbi Yolu yenidən açılıb\n\nGürcüstan Hərbi Yolu nəqliyyatın hərəkəti üçün bərpa olunub. Xatırladaq ki, dekabrın 7-də qarlı hava şəraiti səbəbindən yolda hərəkət dayandırılmışdı. Gürcüstan Hərbi Yolu Rusiyanı Gürcüstan və Ermənistanla birləşdirən yeganə quru yolu hesab olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/438\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #GürcüstanHərbiYolu #Nəqliyyat #Yol",
   "tg_caption": "🚗 Gürcüstan Hərbi Yolu yük maşınları istisna olmaqla, bütün nəqliyyat vasitələri üçün yenidən açılıb.\n\nŞimali Osetiya Fövqəladə Hallar Nazirliyinin yaydığı məlumata əsasən, qarlı hava şəraiti səbəbindən iki gündən çox bağlı qalan yol artıq istismara verilib. Xatırladaq ki, dekabrın 7-də əlverişsiz hava şəraiti ilə əlaqədar olaraq yolda hərəkət dayandırılmışdı. Qeyd edək ki, Gürcüstan Hərbi Yolu Rusiyanı Gürcüstan və Ermənistanla birləşdirən yeganə quru yolu olaraq qalır.",
   "custom_source": "",
   "src_name": "APA",
@@ -21941,18 +21946,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261209-222223-03-r.jpg"
+  "cover": "20261209-222223-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/438",
+  "published_at": "2026-12-09T18:53:41.713294+00:00",
+  "instagram_id": "18131139790904785",
+  "permalink": "https://www.instagram.com/reel/DgvRHemBCUR/"
  },
  {
   "created": "2026-12-09T18:37:32.017617+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ali məktəblərə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi təklif olunur",
   "summary": "Təhsil eksperti Ramin Nurəliyev ali məktəblərə qəbul imtahanlarının sadələşdirilməsini və tək mərhələdə keçirilməsini təklif edib. Onun sözlərinə görə, mövcud yük abituriyentləri və valideynləri çətinliyə salır, həmçinin əzbərçiliyə səbəb olur.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/ali_mekteblere_qebul_imtahanlarinin_sadelesdirilmesi_ve_yeni_modelin_tetbiqi_teklif_olunur-4544706",
   "sensitive": false,
-  "caption": "Ali məktəblərə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi təklif olunur\n\nTəhsil eksperti Ramin Nurəliyev ali təhsil müəssisələrinə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi ilə bağlı təkliflər səsləndirib. Onun sözlərinə görə, hazırkı buraxılış və blok imtahanları sisteminin şagirdlər və valideynlər üçün ağır yük yaradır. Ekspert iki imtahanın birləşdirilərək qəbulun tək mərhələdə və 4 fənn üzrə həyata keçirilməsini təklif edib. Buraya buraxılış fənləri ilə yanaşı, hər ixtisas qrupuna uyğun 1 əsas fənnin daxil edilməsi nəzərdə tutulur. Eyni zamanda, rəqəmsal texnologiyalar dövründə əzbərçilikdən uzaqlaşaraq tətbiqə əsaslanan, məntiqi təfəkkürü və nitq bacarıqlarını yoxlayan beynəlxalq test modellərinə keçidin vacibliyi vurğulanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Dim #Təhsil #Abituriyent #İmtahan",
+  "caption": "Ali məktəblərə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi təklif olunur\n\nTəhsil eksperti Ramin Nurəliyev ali təhsil müəssisələrinə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi ilə bağlı təkliflər səsləndirib. Onun sözlərinə görə, hazırkı buraxılış və blok imtahanları sisteminin şagirdlər və valideynlər üçün ağır yük yaradır. Ekspert iki imtahanın birləşdirilərək qəbulun tək mərhələdə və 4 fənn üzrə həyata keçirilməsini təklif edib. Buraya buraxılış fənləri ilə yanaşı, hər ixtisas qrupuna uyğun 1 əsas fənnin daxil edilməsi nəzərdə tutulur. Eyni zamanda, rəqəmsal texnologiyalar dövründə əzbərçilikdən uzaqlaşaraq tətbiqə əsaslanan, məntiqi təfəkkürü və nitq bacarıqlarını yoxlayan beynəlxalq test modellərinə keçidin vacibliyi vurğulanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/439\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Dim #Təhsil #Abituriyent #İmtahan",
   "tg_caption": "📚 Ali məktəblərə qəbul imtahanlarının sadələşdirilməsi və yeni modelin tətbiqi təklif olunur.\n\nTəhsil eksperti Ramin Nurəliyevin məlumatına görə, mövcud buraxılış və blok imtahanları sistemi 5–11-ci siniflər üzrə 6–7 fənnin bütün mövzularını əhatə etdiyi üçün abituriyentlər və valideynlər üçün çətinlik yaradır. Bu yük şagirdlərin yorulmasına və qəbuldan sonra dərslərə laqeyd yanaşmasına səbəb olur.\n\nTəklifə əsasən, iki ayrı imtahan birləşdirilməli və qəbul tək mərhələdə, ümumilikdə 4 fənn üzrə keçirilməlidir. Buraxılış imtahanındakı Azərbaycan dili, riyaziyyat və xarici dilə əlavə olaraq, hər ixtisas qrupuna uyğun 1 əsas fənn daxil edilməlidir.\n\nMütəxəssis PISA nəticələrinə istinad edərək oxuma və yazma bacarıqlarındakı boşluqların əzbərçiliklə bağlı olduğunu qeyd edib. O, SAT və TOEFL kimi beynəlxalq imtahanların təcrübəsindən istifadə olunaraq məntiqi təfəkkürü, özünüifadəni və nitq bacarıqlarını yoxlayan yeni test modellərinə keçilmə",
   "custom_source": "",
   "src_name": "AZƏRTAC",
@@ -21967,6 +21977,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261209-222223-04-r.jpg"
+  "cover": "20261209-222223-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/439",
+  "published_at": "2026-12-09T18:54:23.688546+00:00",
+  "instagram_id": "18036022607878219",
+  "permalink": "https://www.instagram.com/reel/DgvRMWpNcbi/"
  }
 ]
