@@ -16398,7 +16398,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 65,
+  "count": 69,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21805,24 +21805,29 @@
  },
  {
   "created": "2026-12-09T06:08:51.398509+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Rusiya Dəmir Yolları Azərbaycandan keçməklə Ermənistana yük daşınmasına güzəşt tətbiq edib",
   "summary": "\"Rusiya Dəmir Yolları\" şirkəti Azərbaycan üzərindən Ermənistana daşınan yüklərin tariflərini 29,9 faizədək azaldıb. Güzəştli şərtlər gələn ilin noyabr ayının 30-dək qüvvədə olacaq.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/iqtisadiyyat/rusiya-demir-yollari-azerbaycandan-kecmekle-ermenistana-yuk-dasinmasi-tariflerini-azaldib",
   "sensitive": false,
-  "caption": "Rusiya Dəmir Yolları Azərbaycandan keçməklə Ermənistana yük daşınmasına güzəşt tətbiq edib\n\n\"Rusiya Dəmir Yolları\" şirkəti Azərbaycan ərazisindən tranzit keçməklə Ermənistana ixrac edilən yüklərin daşınmasına dair tariflərdə 29,9 faizədək endirim edib. Qərar Rusiya-Azərbaycan sərhədindəki \"Samur\" keçid məntəqəsindən vaqonlarla daşınan məhsullara şamil olunur. Ən yüksək endirimlər ağac emalı və sellüloz-kağız məmulatları, qara və əlvan metallar, maşın və avadanlıqlar, həmçinin plastik məmulatlar, pestisidlər və sintetik yuyucu vasitələr üçün nəzərdə tutulub. Yeni tarif qaydaları gələn il noyabrın 30-dək qüvvədə qalacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #RusiyaDəmirYolları #Ermənistan #YükDaşınması #İqtisadiyyat",
+  "caption": "Rusiya Dəmir Yolları Azərbaycandan keçməklə Ermənistana yük daşınmasına güzəşt tətbiq edib\n\n\"Rusiya Dəmir Yolları\" şirkəti Azərbaycan ərazisindən tranzit keçməklə Ermənistana ixrac edilən yüklərin daşınmasına dair tariflərdə 29,9 faizədək endirim edib. Qərar Rusiya-Azərbaycan sərhədindəki \"Samur\" keçid məntəqəsindən vaqonlarla daşınan məhsullara şamil olunur. Ən yüksək endirimlər ağac emalı və sellüloz-kağız məmulatları, qara və əlvan metallar, maşın və avadanlıqlar, həmçinin plastik məmulatlar, pestisidlər və sintetik yuyucu vasitələr üçün nəzərdə tutulub. Yeni tarif qaydaları gələn il noyabrın 30-dək qüvvədə qalacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/403\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #RusiyaDəmirYolları #Ermənistan #YükDaşınması #İqtisadiyyat",
   "tg_caption": "💰 \"Rusiya Dəmir Yolları\" şirkəti Azərbaycan ərazisindən tranzit keçməklə Ermənistana ixrac olunan yüklərin daşınmasına 29,9 faizədək güzəşt tətbiq edib.\n\nEndirimli tariflər Rusiya-Azərbaycan sərhədində yerləşən \"Samur\" dəmir yolu sərhəd-keçid məntəqəsindən vaqonlarla daşınan yüklərə şamil olunur. Şirkətin açıqlamasına görə, ən yüksək güzəşt ağac emalı məhsulları, sellüloz-kağız məmulatları, qara və əlvan metallar, maşın və avadanlıqlar, plastik məmulatlar, pestisidlər və sintetik yuyucu vasitələr üçün nəzərdə tutulub.\n\nQeyd olunan tarif güzəştləri gələn il noyabrın 30-dək qüvvədə olacaq.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
   "id": "20261209-100236-02-p",
   "kind": "post",
-  "image": "posts/20261209-100236-02-p.jpg"
+  "image": "posts/20261209-100236-02-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/403",
+  "published_at": "2026-12-09T06:10:07.630351+00:00",
+  "instagram_id": "18143189878779536",
+  "permalink": "https://www.instagram.com/p/Dgt5xsQDY8w/"
  },
  {
   "created": "2026-12-09T06:08:51.398509+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Rusiya Dəmir Yolları Azərbaycandan keçməklə Ermənistana yük daşınmasına güzəşt tətbiq edib",
   "summary": "\"Rusiya Dəmir Yolları\" şirkəti Azərbaycan üzərindən Ermənistana daşınan yüklərin tariflərini 29,9 faizədək azaldıb. Güzəştli şərtlər gələn ilin noyabr ayının 30-dək qüvvədə olacaq.",
@@ -21835,24 +21840,33 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261209-100236-02-s",
   "kind": "story",
-  "image": "posts/20261209-100236-02-s.jpg"
+  "image": "posts/20261209-100236-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T06:10:18.975966+00:00",
+  "instagram_id": "18123458060051012",
+  "permalink": ""
  },
  {
   "created": "2026-12-09T06:08:58.115684+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qaradağ icra başçısı Ələt qəsəbəsində sakinlərlə səyyar görüş keçirib",
   "summary": "Qaradağ Rayon İcra Hakimiyyətinin başçısı Natiq Əliyev Ələt qəsəbəsində sakinlərlə görüşüb. Tədbirdə vətəndaşların müraciətləri dinlənilib və qəsəbə ərazisinə baxış keçirilib.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/eletde-sakinlerle-novbeti-seyyar-gorus-fotolar-531262",
   "sensitive": false,
-  "caption": "Qaradağ icra başçısı Ələt qəsəbəsində sakinlərlə səyyar görüş keçirib\n\nQaradağ Rayon İcra Hakimiyyətinin başçısı Natiq Əliyev Ələt qəsəbəsində yerli sakinlөр ilə növbəti səyyar görüşdə olub. Təxminən 120 sakinin qatıldığı toplantıda vətəndaşların müxtəlif müraciətləri və təklifləri dinlənilib, qaldırılan məsələlərin həlli ilə bağlı tapşırıqlar verilib. Görüş zamanı əvvəlki müraciətlərin icra vəziyyəti barədə də məlumat verilib. Rəsmi şəxs tədbirdən sonra sakinlərin qaldırdığı bəzi məsələləri yerində araşdırmaq üçün qəsəbə ərazisinə baxış keçirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qaradağ #Ələt #SəyyarGörüş",
+  "caption": "Qaradağ icra başçısı Ələt qəsəbəsində sakinlərlə səyyar görüş keçirib\n\nQaradağ Rayon İcra Hakimiyyətinin başçısı Natiq Əliyev Ələt qəsəbəsində yerli sakinlөр ilə növbəti səyyar görüşdə olub. Təxminən 120 sakinin qatıldığı toplantıda vətəndaşların müxtəlif müraciətləri və təklifləri dinlənilib, qaldırılan məsələlərin həlli ilə bağlı tapşırıqlar verilib. Görüş zamanı əvvəlki müraciətlərin icra vəziyyəti barədə də məlumat verilib. Rəsmi şəxs tədbirdən sonra sakinlərin qaldırdığı bəzi məsələləri yerində araşdırmaq üçün qəsəbə ərazisinə baxış keçirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/404\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qaradağ #Ələt #SəyyarGörüş",
   "tg_caption": "🏛 Qaradağ Rayon İcra Hakimiyyətinin başçısı Natiq Əliyev Ələt qəsəbəsində növbəti səyyar görüşünü reallaşdırıb.\n\nDekabrın 8-də baş tutan tədbirdə 120-yə yaxın sakin iştirak edib. Görüş zamanı vətəndaşların müraciətləri və təklifləri dinlənilib, qaldırılan problemlərin həlli istiqamətində müvafiq tapşırıqlar verilib. Həmçinin əvvəlki görüşlərdə səsləndirilən müraciətlərin icra vəziyyəti müzakirə olunub.\n\nToplantı başa çatdıqdan sonra icra başçısı sakinlərin diqqətə çatdırdığı bir sıra məsələlərlə yerində tanış olmaq üçün qəsəbə ərazisinə baxış keçirib.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
   "id": "20261209-100236-03-p",
   "kind": "post",
-  "image": "posts/20261209-100236-03-p.jpg"
+  "image": "posts/20261209-100236-03-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/404",
+  "published_at": "2026-12-09T06:10:40.842356+00:00",
+  "instagram_id": "17999195942841221",
+  "permalink": "https://www.instagram.com/p/Dgt503uDfhz/"
  },
  {
   "created": "2026-12-09T06:08:58.115684+00:00",
@@ -21873,24 +21887,29 @@
  },
  {
   "created": "2026-12-09T06:09:04.731340+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib",
   "summary": "Qarlı hava şəraitilə əlaqədar olaraq Baş Dövlət Yol Polisi İdarəsi sürücülərə müraciət ünvanlayıb. Qurum bəzi bölgələrdə qar yağmasının müəyyən çətinliklər yaratdığını bildirib.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124566291",
   "sensitive": true,
-  "caption": "Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib\n\nQarlı hava şəraitinin müşahidə olunması ilə əlaqədar Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib. İdarədən bildirilib ki, respublikanın bəzi bölgələrində qeydə alınan yağıntılı və qarlı hava yollarda müəyyən çətinliklər yaradıb. Bu səbəbdən sürücülərdən daha diqqətli olmağı və təhlükəsizlik qaydalarına riayət etmələri xahiş olunur. Qış mövsümündə yollarda yarana biləcək risklərin qarşısını almaq məqsədilə hərəkət iştirakçılarından tələblərə ciddi yanaşmaları tövsiyə edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolPolisi #QarlıHava #Xəbərdarlıq #Sürücülər",
+  "caption": "Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib\n\nQarlı hava şəraitinin müşahidə olunması ilə əlaqədar Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib. İdarədən bildirilib ki, respublikanın bəzi bölgələrində qeydə alınan yağıntılı və qarlı hava yollarda müəyyən çətinliklər yaradıb. Bu səbəbdən sürücülərdən daha diqqətli olmağı və təhlükəsizlik qaydalarına riayət etmələri xahiş olunur. Qış mövsümündə yollarda yarana biləcək risklərin qarşısını almaq məqsədilə hərəkət iştirakçılarından tələblərə ciddi yanaşmaları tövsiyə edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/405\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #YolPolisi #QarlıHava #Xəbərdarlıq #Sürücülər",
   "tg_caption": "🚨 Baş Dövlət Yol Polisi İdarəsi qarlı hava şəraiti ilə əlaqədar sürücülərə xəbərdarlıq edib.\n\nRespublikanın bir sıra regionlarında müşahidə olunan qar yağması yollarda hərəkət şəraitini çətinləşdirib. Qurum mövcud vəziyyətlə bağlı sürücülərə müraciət edərək təhlükəsizlik qaydalarına əməl etməyin vacibliyini qeyd edib.\n\nSürücülərdən sürət həddinə riayət etmələri, ara məsafəsini saxlamaları və zərurət olmadıqca ehtiyatlı davranmaları xahiş olunur.",
   "custom_source": "",
   "src_name": "Minval.az",
   "id": "20261209-100236-04-p",
   "kind": "post",
-  "image": "posts/20261209-100236-04-p.jpg"
+  "image": "posts/20261209-100236-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/405",
+  "published_at": "2026-12-09T06:11:02.283704+00:00",
+  "instagram_id": "18024786776951545",
+  "permalink": "https://www.instagram.com/p/Dgt54U1jWlg/"
  },
  {
   "created": "2026-12-09T06:09:04.731340+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Baş Dövlət Yol Polisi İdarəsi sürücülərə xəbərdarlıq edib",
   "summary": "Qarlı hava şəraitilə əlaqədar olaraq Baş Dövlət Yol Polisi İdarəsi sürücülərə müraciət ünvanlayıb. Qurum bəzi bölgələrdə qar yağmasının müəyyən çətinliklər yaratdığını bildirib.",
@@ -21903,18 +21922,22 @@
   "src_name": "Minval.az",
   "id": "20261209-100236-04-s",
   "kind": "story",
-  "image": "posts/20261209-100236-04-s.jpg"
+  "image": "posts/20261209-100236-04-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T06:11:18.831235+00:00",
+  "instagram_id": "17932617306433142",
+  "permalink": ""
  },
  {
   "created": "2026-12-09T06:09:25.728481+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Hakimlər Polis Akademiyasının kursantlarına mühazirələr oxuyublar",
   "summary": "Polis Akademiyasında semestr ərzində hakimlər kursantlarla təcrübələrini bölüşüblər. Görüşlərdə məhkəmə icraatı və prosessual qaydalar müzakirə olunub.",
   "source_note": "Mənbə: Daxili İşlər Nazirliyi",
   "link": "https://t.me/polisazerbaycan/7157",
   "sensitive": false,
-  "caption": "Hakimlər Polis Akademiyasının kursantlarına mühazirələr oxuyublar\n\nPolis Akademiyasında tədris prosesi çərçivəsində maraqlı tədbirlər həyata keçirilib. Semestr ərzində bu ali təhsil müəssisəsinin qonağı olan hakimlər öz zəngin təcrübələrini kursantlarla bölüşüblər. Məşğələlər zamanı məhkəmə icraatının müxtəlif mərhələləri, cinayət işlərinə baxılmasının prosessual qaydaları və məhkəmə nəzarətinin həyata keçirilməsi mexanizmləri izah olunub. Eyni zamanda, məhkəmə qərarlarından şikayət verilməsi, cəzanın təyin edilməsinin hüquqi əsasları və təcrübədə qarşıya çıxan məsələlər ətraflı nəzərdən keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PolisAkademiyasi #DII #Mehkeme #Tehsil",
+  "caption": "Hakimlər Polis Akademiyasının kursantlarına mühazirələr oxuyublar\n\nPolis Akademiyasında tədris prosesi çərçivəsində maraqlı tədbirlər həyata keçirilib. Semestr ərzində bu ali təhsil müəssisəsinin qonağı olan hakimlər öz zəngin təcrübələrini kursantlarla bölüşüblər. Məşğələlər zamanı məhkəmə icraatının müxtəlif mərhələləri, cinayət işlərinə baxılmasının prosessual qaydaları və məhkəmə nəzarətinin həyata keçirilməsi mexanizmləri izah olunub. Eyni zamanda, məhkəmə qərarlarından şikayət verilməsi, cəzanın təyin edilməsinin hüquqi əsasları və təcrübədə qarşıya çıxan məsələlər ətraflı nəzərdən keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/406\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PolisAkademiyasi #DII #Mehkeme #Tehsil",
   "tg_caption": "🏛️ Polis Akademiyasında kursantlar üçün hakimlərin iştirakı ilə maarifləndirici görüşlər təşkil edilib.\n\nSemestr ərzində Akademiyanın qonağı olan hakimlər öz peşəkar təcrübələrini gələcək əməkdaşlarla bölüşüblər. Dərslər zamanı məhkəmə icraatının müxtəlif mərhələləri, cinayət işlərinə baxılmasının prosessual qaydaları və məhkəmə nəzarətinin həyata keçirilməsi mexanizmləri izah olunub.\n\nHəmçinin məhkəmə qərarlarından şikayət verilməsi, cəzanın təyin edilməsinin hüquqi əsasları, eləcə də məhkəmə təcrübəsində qarşıya çıxan aktual məsələlər barədə ətraflı məlumat verilib.",
   "custom_source": "",
   "src_name": "Daxili İşlər Nazirliyi",
@@ -21961,11 +21984,16 @@
     "type": "image",
     "path": "posts/20261209-100236-05-c10.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/406",
+  "published_at": "2026-12-09T06:12:36.203708+00:00",
+  "instagram_id": "18116515235269881",
+  "permalink": "https://www.instagram.com/p/Dgt6C9vjVIN/"
  },
  {
   "created": "2026-12-09T06:09:25.728481+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Hakimlər Polis Akademiyasının kursantlarına mühazirələr oxuyublar",
   "summary": "Polis Akademiyasında semestr ərzində hakimlər kursantlarla təcrübələrini bölüşüblər. Görüşlərdə məhkəmə icraatı və prosessual qaydalar müzakirə olunub.",
@@ -21978,6 +22006,10 @@
   "src_name": "Daxili İşlər Nazirliyi",
   "id": "20261209-100236-05-s",
   "kind": "story",
-  "image": "posts/20261209-100236-05-s.jpg"
+  "image": "posts/20261209-100236-05-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T06:12:45.897637+00:00",
+  "instagram_id": "17921981142540004",
+  "permalink": ""
  }
 ]
