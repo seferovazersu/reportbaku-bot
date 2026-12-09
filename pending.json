@@ -15034,7 +15034,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 84,
+  "count": 85,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21786,14 +21786,14 @@
  },
  {
   "created": "2026-12-09T14:00:56.268072+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini et",
   "summary": "🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini etiraf edib.\n\n“Biz həqiqətən də digər ölkələrin liderlərindən – nazirlərdən, baş nazirlərdən və prezidentlərdən hava hücumundan müdafiəmizin bir hissəsi kimi istifadə edirik. \n\nBu, d",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini et\n\n🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini etiraf edib.\n\n“Biz həqiqətən də digər ölkələrin liderlərindən – nazirlərdən, baş nazirlərdən və prezidentlərdən hava hücumundan müdafiəmizin bir hissəsi kimi istifadə edirik. \n\nBu, doğrudur. Məhz buna görə sizi Ukraynaya dəvət edirəm. Bağışlayın”, – deyə prezident Londonda bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini et\n\n🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini etiraf edib.\n\n“Biz həqiqətən də digər ölkələrin liderlərindən – nazirlərdən, baş nazirlərdən və prezidentlərdən hava hücumundan müdafiəmizin bir hissəsi kimi istifadə edirik. \n\nBu, doğrudur. Məhz buna görə sizi Ukraynaya dəvət edirəm. Bağışlayın”, – deyə prezident Londonda bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/431\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🇺🇦 Zelenski dünya liderlərindən Ukraynanın hava hücumundan müdafiə sistemi kimi istifadə etdiyini etiraf edib.\n\n“Biz həqiqətən də digər ölkələrin liderlərindən – nazirlərdən, baş nazirlərdən və prezidentlərdən hava hücumundan müdafiəmizin bir hissəsi kimi istifadə edirik. \n\nBu, doğrudur. Məhz buna görə sizi Ukraynaya dəvət edirəm. Bağışlayın”, – deyə prezident Londonda bildirib.",
   "custom_source": "",
   "src_name": "",
@@ -21808,6 +21808,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261209-175647-u-r.jpg"
+  "cover": "20261209-175647-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/431",
+  "published_at": "2026-12-09T14:10:18.204476+00:00",
+  "instagram_id": "17999554899117180",
+  "permalink": "https://www.instagram.com/reel/DguwrB8o-4Y/"
  }
 ]
