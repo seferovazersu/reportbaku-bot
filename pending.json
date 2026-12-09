@@ -15927,7 +15927,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 72,
+  "count": 73,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21910,14 +21910,14 @@
  },
  {
   "created": "2026-12-09T08:46:14.072464+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mayamidə sülh sazişinin imzalanacağı barədə iddialar təkzib edilib",
   "summary": "Ermənistan mediasında G20 sammiti çərçivəsində sülh müqaviləsinin imzalanacağı ilə bağlı yayılan iddialar həqiqətə uyğun deyil. Rəsmi Bakı yeni Konstitusiya qəbul olunmayanadək sazişin imzalanmasının mümkün olmadığını bildirir.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/mayamide-sulh-sazisinin-baglanacagi-ile-bagli-iddia-heqiqete-uygun-deyil-531284",
   "sensitive": false,
-  "caption": "Mayamidə sülh sazişinin imzalanacağı barədə iddialar təkzib edilib\n\nErmənistan mediasında dekabrın 14–15-də Mayamidə keçiriləcək G20 sammiti çərçivəsində iki ölkə arasında sülh müqaviləsinin imzalanması ehtimalına dair iddialar yayımlanıb. Etibarlı mənbələrdən əldə olunan məlumata əsasən, həmin informasiya həqiqəti əks etdirmir və sammitdə belə bir məsələ planlaşdırılmır. Azərbaycan tərəfi davamlı sülh üçün qarşılıqlı suverenlik, ərazi bütövlüyü və sərhədlərin toxunulmazlığının tanınmasını əsas şərt kimi irəli sürür. Rəsmi Bakı hesab edir ki, sülh sazişinin dayanıqlılığı üçün Ermənistan konstitusiyasında və digər qanunvericilik aktlarında Azərbaycana qarşı ərazi iddiaları aradan qaldırılmalıdır. Bu meyarlar nəzərə alınmaqla, yeni Konstitusiya qəbul olunmayanadək sülh müqaviləsinin imzalanması qeyri-mümkündür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Ermənistan #SülhSazişi #G20",
+  "caption": "Mayamidə sülh sazişinin imzalanacağı barədə iddialar təkzib edilib\n\nErmənistan mediasında dekabrın 14–15-də Mayamidə keçiriləcək G20 sammiti çərçivəsində iki ölkə arasında sülh müqaviləsinin imzalanması ehtimalına dair iddialar yayımlanıb. Etibarlı mənbələrdən əldə olunan məlumata əsasən, həmin informasiya həqiqəti əks etdirmir və sammitdə belə bir məsələ planlaşdırılmır. Azərbaycan tərəfi davamlı sülh üçün qarşılıqlı suverenlik, ərazi bütövlüyü və sərhədlərin toxunulmazlığının tanınmasını əsas şərt kimi irəli sürür. Rəsmi Bakı hesab edir ki, sülh sazişinin dayanıqlılığı üçün Ermənistan konstitusiyasında və digər qanunvericilik aktlarında Azərbaycana qarşı ərazi iddiaları aradan qaldırılmalıdır. Bu meyarlar nəzərə alınmaqla, yeni Konstitusiya qəbul olunmayanadək sülh müqaviləsinin imzalanması qeyri-mümkündür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/419\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Ermənistan #SülhSazişi #G20\n\nMənbə: Qafqazinfo",
   "tg_caption": "🏛 Mayamidə keçiriləcək G20 sammiti çərçivəsində Azərbaycan və Ermənistan arasında sülh müqaviləsinin imzalanacağı ilə bağlı Ermənistan mediasında yayılan iddialar həqiqətə uyğun deyil.\n\nƏldə olunan məlumata görə, tədbir çərçivəsində belə bir məsələ nəzərdə tutulmur və planlaşdırılmır. Azərbaycan tərəfi davamlı və etibarlı sülh sazişinin əldə olunması üçün qarşılıqlı suverenlik, ərazi bütövlüyü və sərhədlərin toxunulmazlığı prinsiplərinin açıq şəkildə tanınmasını tələb edir.\n\nEyni zamanda, rəsmi Bakı Ermənistan konstitusiyasında və digər qanunvericilik aktlarında mövcud olan Azərbaycana qarşı ərazi iddialarının aradan qaldırılmasını vacib hesab edir. Göstərilən meyarlar nəzərə alınmaqla, Ermənistanın yeni Konstitusiyası qəbul olunmayanadək iki ölkə arasında sülh müqaviləsinin imzalanması mümkün deyil.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -21932,7 +21932,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261209-121236-01-r.jpg"
+  "cover": "20261209-121236-01-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/419",
+  "published_at": "2026-12-09T08:49:42.327295+00:00",
+  "instagram_id": "18034425068857197",
+  "permalink": "https://www.instagram.com/reel/DguL_JgB1en/"
  },
  {
   "created": "2026-12-09T08:46:48.099536+00:00",
