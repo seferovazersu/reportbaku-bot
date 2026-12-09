@@ -21351,7 +21351,7 @@
  },
  {
   "created": "2026-12-09T04:27:49.616965+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi yollarında və şoselərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur. Sürücülərdən alternativ marşrutlardan istifadə etmələri tövsiyə olunur.",
@@ -21364,6 +21364,10 @@
   "src_name": "",
   "id": "20261209-082716-u-s",
   "kind": "story",
-  "image": "posts/20261209-082716-u-s.jpg"
+  "image": "posts/20261209-082716-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T04:28:58.349729+00:00",
+  "instagram_id": "18077599073509937",
+  "permalink": ""
  }
 ]
