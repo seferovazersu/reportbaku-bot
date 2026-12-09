@@ -15393,7 +15393,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 77,
+  "count": 78,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21600,24 +21600,29 @@
  },
  {
   "created": "2026-12-09T10:12:48.167472+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi 10 il həbs edildi",
   "summary": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi Raqif Abbasov və Eldəniz Qulamov 1 milyon manat mənimsəmədə təqsirli bilinərək 10 il müddətinə azadlıqdan məhrum ediliblər. Hər iki şəxs məhkəmə zalında həbs olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi 10 il həbs edildi\n\nBakı Gənclər və İdman Baş İdarəsinin sabiq rəisi Raqif Abbasov və Eldəniz Qulamov barəsində məhkəmə hökmü çıxarılıb.\n\nMəlumata əsasən, onlar 1 milyon manat mənimsəmədə təqsirli biliniblər. Aparılan araşdırmaların nəticəsində hər iki şəxsə 10 il azadlıqdan məhrumetmə cəzası verilib.\n\nMəhkəmə prosesindən sonra Raqif Abbasov və Eldəniz Qulamov zalda həbs olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Məhkəmə #Həbs",
+  "caption": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi 10 il həbs edildi\n\nBakı Gənclər və İdman Baş İdarəsinin sabiq rəisi Raqif Abbasov və Eldəniz Qulamov barəsində məhkəmə hökmü çıxarılıb.\n\nMəlumata əsasən, onlar 1 milyon manat mənimsəmədə təqsirli biliniblər. Aparılan araşdırmaların nəticəsində hər iki şəxsə 10 il azadlıqdan məhrumetmə cəzası verilib.\n\nMəhkəmə prosesindən sonra Raqif Abbasov və Eldəniz Qulamov zalda həbs olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/424\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Məhkəmə #Həbs",
   "tg_caption": "⚖️ Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi Raqif Abbasov və Eldəniz Qulamov məhkəmə hökmü ilə azadlıqdan məhrum ediliblər.\n\nAraşdırmalar zamanı onların 1 milyon manat mənimsəmədə təqsirli olduğu müəyyən edilib. Məhkəmənin qərarı ilə hər iki şəxsə 10 il müddətinə həbs cəzası verilib. Qərardan sonra təqsirləndirilən şəxslər məhkəmə zalındaca nəzarətə götürülərək həbs ediliblər. Hüquq-mühafizə orqanlarının və məhkəmənin qərarı ilə bağlı əlavə təfərrüatlar açıqlanmayıb.",
   "custom_source": "",
   "src_name": "",
   "id": "20261209-141040-u-p",
   "kind": "post",
-  "image": "posts/20261209-141040-u-p.jpg"
+  "image": "posts/20261209-141040-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/424",
+  "published_at": "2026-12-09T10:13:20.472688+00:00",
+  "instagram_id": "18123257242796305",
+  "permalink": "https://www.instagram.com/p/DguVm0ZmNm2/"
  },
  {
   "created": "2026-12-09T10:12:48.167472+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi 10 il həbs edildi",
   "summary": "Bakı Gənclər və İdman Baş İdarəsinin sabiq rəisi Raqif Abbasov və Eldəniz Qulamov 1 milyon manat mənimsəmədə təqsirli bilinərək 10 il müddətinə azadlıqdan məhrum ediliblər. Hər iki şəxs məhkəmə zalında həbs olunub.",
@@ -21630,6 +21635,10 @@
   "src_name": "",
   "id": "20261209-141040-u-s",
   "kind": "story",
-  "image": "posts/20261209-141040-u-s.jpg"
+  "image": "posts/20261209-141040-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T10:13:33.006089+00:00",
+  "instagram_id": "17882064537565834",
+  "permalink": ""
  }
 ]
