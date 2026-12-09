@@ -22078,5 +22078,31 @@
   "published_at": "2026-12-09T06:54:53.630086+00:00",
   "instagram_id": "18420951868089441",
   "permalink": "https://www.instagram.com/reel/Dgt-13Xidl9/"
+ },
+ {
+  "id": "20261209-105531-u",
+  "kind": "news",
+  "created": "2026-12-09T06:55:31.031460+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir.\nMənbə DİN",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAISoGsY-m5NsNfRub0zRG2NkWQ4A6OJAALirwAC86LISJhHoKKYDnQ-PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir.\nMənbə DİN",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir.\nMənbə DİN",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
