@@ -14125,10 +14125,8 @@
   "date": "2026-12-09",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -22024,7 +22022,7 @@
   "id": "20261209-105141-u",
   "kind": "news",
   "created": "2026-12-09T06:51:41.093607+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir\n\n🔗 Son xəbərlər  ℹ Bizimlə əlaqə",
   "media": [
@@ -22044,7 +22042,11 @@
   "source_title": "DİN: Piyada keçidinin olması təhlükəsizliyə tam zəmanət vermir\n\n🔗 Son xəbərlər  ℹ Bizimlə əlaqə",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2026-12-09T06:52:04.132376+00:00",
