@@ -21640,5 +21640,31 @@
   "published_at": "2026-12-09T10:13:33.006089+00:00",
   "instagram_id": "17882064537565834",
   "permalink": ""
+ },
+ {
+  "id": "20261209-155441-u",
+  "kind": "news",
+  "created": "2026-12-09T11:54:41.994403+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "\"Azərbaycan gözəli\" Məryəm Ələkbərova \"Superstar of the World\" beynəlxalq müsabiqəsinə qatılmaqdan imtina edib.\n\nO bu barədə özünün sosial şəbəkə hesabında paylaşım edib.\n\nM.Ələkbərova videomüraciət yayaraq bu gün Albaniyada keçiriləcək müsabiqədə iştirak etməkdən geri çəkildiyini bildirib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAISzGsZQVp3SKYE7Ke9jVwwPb0CH1DoAAIVswAC86LISGqW4JwNN8AQPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "\"Azərbaycan gözəli\" Məryəm Ələkbərova \"Superstar of the World\" beynəlxalq müsabiqəsinə qat",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "\"Azərbaycan gözəli\" Məryəm Ələkbərova \"Superstar of the World\" beynəlxalq müsabiqəsinə qatılmaqdan imtina edib.\n\nO bu ba",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
