@@ -14552,7 +14552,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 89,
+  "count": 90,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21850,24 +21850,29 @@
  },
  {
   "created": "2026-12-09T18:33:51.232511+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qubada sürüşmədən zərərçəkən sakinlərə evlərinin çıxarışı verilir",
   "summary": "Qubanın Aşağı Atuc kəndində torpaq sürüşməsindən zərər çəkən sakinlər üçün tikilən evlərin sənədləşdirilməsi məqsədilə səyyar xidmət təşkil olunub. Güləliz kəndində inşa edilən yaşayış sahələri üzrə mülkiyyət hüquqları rəsmiləşdirilir.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/society/4255715.html",
   "sensitive": false,
-  "caption": "Qubada sürüşmədən zərərçəkən sakinlərə evlərinin çıxarışı verilir\n\nQuba rayonunun Aşağı Atuc kəndində torpaq sürüşməsi səbəbindən evləri yararsız hala düşən sakinlər üçün yeni evlərin sənədləşdirilməsinə başlanılıb. Siyahıya alınan 189 evdən 125-i üzrə müraciət daxil olub və sakinlərə mülkiyyət sənədləri təqdim olunub. Tədbir təbii fəlakətlərin nəticələrinin aradan qaldırılması məqsədilə qəbul edilən fərman çərçivəsində icra olunur. Qurum yerli icra hakimiyyəti orqanlarının təqdim etdiyi siyahılar əsasında bu xidməti davam etdirəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Quba #Sürüşmə #ƏmlakMəsələləri #Çıxarış",
+  "caption": "Qubada sürüşmədən zərərçəkən sakinlərə evlərinin çıxarışı verilir\n\nQuba rayonunun Aşağı Atuc kəndində torpaq sürüşməsi səbəbindən evləri yararsız hala düşən sakinlər üçün yeni evlərin sənədləşdirilməsinə başlanılıb. Siyahıya alınan 189 evdən 125-i üzrə müraciət daxil olub və sakinlərə mülkiyyət sənədləri təqdim olunub. Tədbir təbii fəlakətlərin nəticələrinin aradan qaldırılması məqsədilə qəbul edilən fərman çərçivəsində icra olunur. Qurum yerli icra hakimiyyəti orqanlarının təqdim etdiyi siyahılar əsasında bu xidməti davam etdirəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/436\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Quba #Sürüşmə #ƏmlakMəsələləri #Çıxarış",
   "tg_caption": "🏠 Qubada sürüşmədən zərərçəkən sakinlərin evləri sənədləşdirilir\n\nQuba rayonunun Aşağı Atuc kəndində baş verən torpaq sürüşməsi nəticəsində evləri yararsız vəziyyətə düşən sakinlər üçün inşa edilən fərdi yaşayış evlərinin qeydiyyatı aparılır. Əmlak Məsələləri Dövlət Xidmətinin təşkil etdiyi səyyar qeydiyyat xidməti zamanı sakinlərə mülkiyyət sənədləri paylanılıb.\n\nHəmin evlər Güləliz kəndində dövlət büdcəsi hesabına 2012-ci ildə tikilib. Aşağı Atuc kəndi üzrə sənədləşdirmə üçün ümumilikdə 189 ev siyahıya alınıb və onlardan 125-i üzrə müraciət qəbul edilib.\n\nSəyyar xidmətlər ölkə başçısının müvafiq fərmanının icrası çərçivəsində həyata keçirilir. Fərmana əsasən, indiyədək respublika üzrə 3527 daşınmaz əmlakın mülkiyyət hüququ rəsmiləşdirilib. Qurum bu istiqamətdə işlərin davam etdiriləcəyini bildirib.",
   "custom_source": "",
   "src_name": "Trend.az",
   "id": "20261209-222223-02-p",
   "kind": "post",
-  "image": "posts/20261209-222223-02-p.jpg"
+  "image": "posts/20261209-222223-02-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/436",
+  "published_at": "2026-12-09T18:51:55.662333+00:00",
+  "instagram_id": "18121830683088620",
+  "permalink": "https://www.instagram.com/p/DgvQ8xZlwfO/"
  },
  {
   "created": "2026-12-09T18:33:51.232511+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qubada sürüşmədən zərərçəkən sakinlərə evlərinin çıxarışı verilir",
   "summary": "Qubanın Aşağı Atuc kəndində torpaq sürüşməsindən zərər çəkən sakinlər üçün tikilən evlərin sənədləşdirilməsi məqsədilə səyyar xidmət təşkil olunub. Güləliz kəndində inşa edilən yaşayış sahələri üzrə mülkiyyət hüquqları rəsmiləşdirilir.",
@@ -21880,7 +21885,11 @@
   "src_name": "Trend.az",
   "id": "20261209-222223-02-s",
   "kind": "story",
-  "image": "posts/20261209-222223-02-s.jpg"
+  "image": "posts/20261209-222223-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-09T18:52:11.898723+00:00",
+  "instagram_id": "18588153646079552",
+  "permalink": ""
  },
  {
   "created": "2026-12-09T18:36:32.952239+00:00",
