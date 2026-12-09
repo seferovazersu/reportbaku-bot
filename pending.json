@@ -21732,7 +21732,7 @@
  },
  {
   "created": "2026-12-09T17:21:55.460200+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
   "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti müşahidə olunur.",
@@ -21758,7 +21758,7 @@
  },
  {
   "created": "2026-12-09T17:21:55.460200+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 santimetrə çatıb",
   "summary": "Qəbələ rayonunun dağlıq hissəsində qarın səviyyəsi 35-50 santimetr təşkil edir. Bölgədə qış şəraiti müşahidə olunur.",
@@ -21772,5 +21772,56 @@
   "id": "20261209-212119-u-s",
   "kind": "story",
   "image": "posts/20261209-212119-u-s.jpg"
+ },
+ {
+  "id": "20261209-212250-u",
+  "kind": "news",
+  "created": "2026-12-09T17:22:50.375518+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində “Dünya Azərbaycan Alimlər Birliyi Universitet əməkdaşlığı: müzakirədən öhdəliyə, əlaqədən əməkdaşlığa” adlı sessiyada deyib.\n\nRektor bu vəzifələrə müraciət etmək istəyən şəxslərə bir daha çağırış edib:\n\n“Burada xaricdən gələn iştirakçılar, qonaqlarla yanaşı, Elmlər Akademiyasında işləyən işçilər var. Niyə müraciət etmirlər? Nə üçün kafedra müdiri olmaq, ya da ali məktəbdə dekan vəzifəsini tutmaq istəmirlər? Mən gözləyirdim ki, bu gün elan verəcəyik, sabah bizə yüzlərlə müraciət olacaq. Təəssüf. Nə baş verir? Kadr qıtlığıdırmı, yoxsa kimsə məsuliyyəti öz üzərinə götürmək istəmir?”\n\nMəleykə Abbaszadə əlavə edib ki, Azərbaycana köçərək Bakı Dövlət Universitetində işləmək istəyən şəxslər sənədlərini təqdim edə bilərlər. O, belə müraciətlərdən məmnun olacaqlarını vurğulayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITAWsZji7MG12JxSYZ47hErqEryL6CAAKZKGsb86LISGyXZTLgy9BhAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçiri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçirilən Xaricdə Yaşayan Azərbaycan",
+  "link": "",
+  "sensitive": false
+ },
+ {
+  "id": "20261209-212250-u",
+  "kind": "news",
+  "created": "2026-12-09T17:22:50.773681+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIS_2sZjeROo3SBnpB6LRpI2shDs1YZAAL5tgAC86LISFT7JbhgKl81PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qəbələnin dağlıq ərazilərində qarın hündürlüyü 35-50 sm-ə çatıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
