@@ -16452,7 +16452,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 61,
+  "count": 62,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21316,14 +21316,14 @@
  },
  {
   "created": "2026-12-09T04:27:49.616965+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb",
   "summary": "Paytaxtın bir sıra mərkəzi yollarında və şoselərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur. Sürücülərdən alternativ marşrutlardan istifadə etmələri tövsiyə olunur.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb\n\nPaytaxtın əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Aeroport şosesindən \"Koroğlu\" metro stansiyası istiqamətinə, Heydər Əliyev prospektinin əsas yolu ilə mərkəzə doğru, həmçinin Yusif Səfərov və Üzeyir Hacıbəyli küçələrində yollarda sıxlıq yaranıb.\n\nBununla yanaşı, Bakı-Sumqayıt şosesi \"20 Yanvar\" metro stansiyası istiqamətində, Alı Mustafayev və Ziya Bünyadov prospektlərində də nəqliyyatın hərəkətində çətinliklər müşahidə olunur. Tbilisi prospekti, 1-ci Göl kənarı yolu və Rəşid Behbudov küçəsində də nəqliyyat vasitələrinin axını ləngiyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #Nəqliyyat #Sıxlıq",
+  "caption": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb\n\nPaytaxtın əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq qeydə alınıb. Aeroport şosesindən \"Koroğlu\" metro stansiyası istiqamətinə, Heydər Əliyev prospektinin əsas yolu ilə mərkəzə doğru, həmçinin Yusif Səfərov və Üzeyir Hacıbəyli küçələrində yollarda sıxlıq yaranıb.\n\nBununla yanaşı, Bakı-Sumqayıt şosesi \"20 Yanvar\" metro stansiyası istiqamətində, Alı Mustafayev və Ziya Bünyadov prospektlərində də nəqliyyatın hərəkətində çətinliklər müşahidə olunur. Tbilisi prospekti, 1-ci Göl kənarı yolu və Rəşid Behbudov küçəsində də nəqliyyat vasitələrinin axını ləngiyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/397\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #Nəqliyyat #Sıxlıq",
   "tg_caption": "🚗 Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb. Mövcud vəziyyətə əsasən, Aeroport şosesi \"Koroğlu\" metro stansiyası istiqamətində, Heydər Əliyev prospektinin əsas yolu isə mərkəz istiqamətində sıxlıqla üzləşib.\n\nBundan başqa, Yusif Səfərov küçəsində və Üzeyir Hacıbəyli küçəsinin Azadlıq prospekti ilə kəsişməyə qədər olan hissəsində hərəkət çətinləşib. Bakı-Sumqayıt şosesi \"20 Yanvar\" metro stansiyası istiqamətində, Alı Mustafayev küçəsi Ziya Bünyadov prospekti istiqamətində nəqliyyat vasitələrinin axını ləngiyir.\n\nHəmçinin Ziya Bünyadov prospektinin Bakı Olimpiya Stadionunun qarşısından \"20 Yanvar\" metro stansiyası istiqamətində, Tbilisi prospektinin \"20 Yanvar\" metro stansiyasından mərkəzə doğru olan hissəsində, eləcə də 1-ci Göl kənarı yolu və Rəşid Behbudov küçəsində sıxlıq müşahidə olunur.",
   "custom_source": "",
   "src_name": "",
@@ -21342,7 +21342,12 @@
     "type": "image",
     "path": "posts/20261209-082716-u-c3.jpg"
    }
-  ]
+  ],
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/397",
+  "published_at": "2026-12-09T04:28:31.684329+00:00",
+  "instagram_id": "18120136175030487",
+  "permalink": "https://www.instagram.com/p/DgtuJt-jbAc/"
  },
  {
   "created": "2026-12-09T04:27:49.616965+00:00",
