@@ -140,6 +140,49 @@ def parse_json(raw):
     return json.loads(raw)
 
 
+PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
+QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
+
+
+def proofread_fields(res):
+    """Mətnləri korrektə edir: orfoqrafiya, qrammatika, leksika. Sitatlar (dırnaq içi) dəyişdirilmir."""
+    if not isinstance(res, dict) or res.get("skip"):
+        return res
+    fields = {k: str(res.get(k, "")) for k in PROOF_FIELDS if res.get(k)}
+    if not fields:
+        return res
+    prompt = (
+        "Sən Azərbaycan dili redaktorusan. Aşağıdakı JSON-dakı mətnləri korrektə et: orfoqrafiya, "
+        "durğu işarəsi, qrammatika və leksik (söz seçimi) səhvlərini düzəlt. Türkiyə türkcəsinə xas sözləri "
+        "Azərbaycan qarşılığı ilə əvəz et. Qaydalar: 1) Heç bir fakt, rəqəm, ad, tarix əlavə və ya dəyişdirmə. "
+        "2) Dırnaq içindəki (« », \" \", “ ”) sitatlara TOXUNMA, hər sözü eyni qalmalıdır, xüsusən dövlət başçısı, "
+        "nazir, rəsmi və ya lider sitatları. 3) Mənanı dəyişmə, məlumat çıxarma. 4) JSON açarlarını dəyişmə. "
+        "Yalnız JSON qaytar, eyni açarlarla.\n\n"
+    )
+    try:
+        body = {"contents": [{"parts": [{"text": prompt + json.dumps(fields, ensure_ascii=False)}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
+        url = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent"
+        req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                     headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            data = json.loads(r.read())
+        fixed = parse_json(data["candidates"][0]["content"]["parts"][0]["text"])
+    except Exception as e:
+        print("  Korrektə alınmadı, orijinal qalır:", str(e)[:100])
+        return res
+    for k, orig in fields.items():
+        new = fixed.get(k) if isinstance(fixed, dict) else None
+        if not isinstance(new, str) or not new.strip():
+            continue
+        quotes = [m.group(0) for m in re.finditer(r"[«\"“„].+?[»\"”“]", orig, re.DOTALL)]
+        if all(q in new for q in quotes):
+            res[k] = new.strip()
+        else:
+            print("  Sitat dəyişibmiş, bu sahə orijinal qalır: " + k)
+    return res
+
+
 def ask_gemini(item, text, previous):
     prompt = PROMPT
     if previous:
@@ -169,7 +212,7 @@ def ask_gemini(item, text, previous):
             with urllib.request.urlopen(req, timeout=90) as r:
                 data = json.loads(r.read())
             raw = data["candidates"][0]["content"]["parts"][0]["text"]
-            return parse_json(raw)
+            return proofread_fields(parse_json(raw))
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:200]
             if e.code in (429, 500, 503) and attempt < 2:
