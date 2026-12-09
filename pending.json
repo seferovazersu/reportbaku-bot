@@ -12661,8 +12661,10 @@
   "date": "2026-12-09",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -21904,27 +21906,35 @@
   "id": "20261209-212839-u",
   "kind": "news",
   "created": "2026-12-09T17:28:39.783957+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində “Dünya Azərbaycan Alimlər Birliyi Universitet əməkdaşlığı: müzakirədən öhdəliyə, əlaqədən əməkdaşlığa” adlı sessiyada deyib.\n\nRektor bu vəzifələrə müraciət etmək istəyən şəxslərə bir daha çağırış edib:\n\n“Burada xaricdən gələn iştirakçılar, qonaqlarla yanaşı, Elmlər Akademiyasında işləyən işçilər var. Niyə müraciət etmirlər? Nə üçün kafedra müdiri olmaq, ya da ali məktəbdə dekan vəzifəsini tutmaq istəmirlər? Mən gözləyirdim ki, bu gün elan verəcəyik, sabah bizə yüzlərlə müraciət olacaq. Təəssüf. Nə baş verir? Kadr qıtlığıdırmı, yoxsa kimsə məsuliyyəti öz üzərinə götürmək istəmir?”\n\nMəleykə Abbaszadə əlavə edib ki, Azərbaycana köçərək Bakı Dövlət Universitetində işləmək istəyən şəxslər sənədlərini təqdim edə bilərlər. O, belə müraciətlərdən məmnun olacaqlarını vurğulayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITAWsZji7MG12JxSYZ47hErqEryL6CAAKZKGsb86LISGyXZTLgy9BhAQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçiri",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur",
+  "summary": "Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. O, kadr qıtlığı və məsuliyyət məsələsinə toxunaraq müraciət gözlədiklərini qeyd edib.",
+  "caption_text": "Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə mövcud vakant vəzifələrə marağın az olmasından danışıb. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində keçirilən sessiyada çıxış edən rektor müraciətlərin azlığına diqqət çəkib.\n\nO, Elmlər Akademiyasında çalışan əməkdaşların və digər şəxslərin kafedra müdiri və dekan kimi vəzifələrə niyə müraciət etmədikləri ilə bağlı sual qaldırıb. Məleykə Abbaszadə gözlədikləri miqdarda müraciət daxil olmadığını vurğulayaraq bunun səbəbləri ilə bağlı kadr qıtlığı və ya məsuliyyətdən çəkinmək ehtimalını qeyd edib.\n\nAzərbaycana köçərək Bakı Dövlət Universitetində çalışmaq arzusunda olan şəxslər sənədlərini təqdim edə bilərlər. Rektor bu cür müraciətləri məmnuniyyətlə qarşılayacaqlarını bildirib.",
+  "voiceover": "Bakı Dövlət Universitetinin vakant vəzifələrinə müraciət edənlərin sayı azdır. Rektor Məleykə Abbaszadə Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumunda bildirib ki, kafedra müdiri və dekan postlarına maraq gözlədiklərindən aşağıdır. O, xaricdən gələnləri və akademiya işçilərini sənədlərini təqdim etməyə çağırıb.",
+  "hashtags": [
+   "#BDU",
+   "#MəleykəAbbaszadə",
+   "#Universitet",
+   "#Təhsil",
+   "#Kadr"
+  ],
+  "highlight": [
+   "BDU"
+  ],
   "source_note": "",
   "source_title": "BDU-da vakant vəzifələrə maraq azdır\n\nBunu BDU-nun rektoru Məleykə Abbaszadə Bakıda keçirilən Xaricdə Yaşayan Azərbaycan",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində təşkil olunan sessiyada çıxış edən rəhbər şəxs bu məsələ ilə bağlı çağırış edib.\n\nO, çıxışında kadrların niyə fəal olmadığından bəhs edərək aşağıdakı sözləri işlədib: “Burada xaricdən gələn iştirakçılar, qonaqlarla yanaşı, Elmlər Akademiyasında işləyən işçilər var. Niyə müraciət etmirlər? Nə üçün kafedra müdiri olmaq, ya da ali məktəbdə dekan vəzifəsini tutmaq istəmirlər? Mən gözləyirdim ki, bu gün elan verəcəyik, sabah bizə yüzlərlə müraciət olacaq. Təəssüf. Nə baş verir? Kadr qıtlığıdırmı, yoxsa kimsə məsuliyyəti öz üzərinə götürmək istəmir?”\n\nMəleykə Abbaszadə əlavə edib ki, ölkəyə köçərək Bakı Dövlət Universitetində işləmək istəyən mütəxəssislər sənədlərini təqdim etmək imkanına malikdirl",
+  "custom_source": ""
  },
  {
   "created": "2026-12-09T17:28:49.164472+00:00",
@@ -21956,5 +21966,31 @@
   "published_at": "2026-12-09T17:30:44.379169+00:00",
   "instagram_id": "18116223116315864",
   "permalink": "https://www.instagram.com/reel/DgvHnPTtXXJ/"
+ },
+ {
+  "created": "2026-12-09T17:32:31.229881+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur",
+  "summary": "Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. O, kadr qıtlığı və məsuliyyət məsələsinə toxunaraq müraciət gözlədiklərini qeyd edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "BDU-da vakant vəzifələrə müraciət edənlərin az olması narahatlıq doğurur\n\nBakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə mövcud vakant vəzifələrə marağın az olmasından danışıb. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində keçirilən sessiyada çıxış edən rektor müraciətlərin azlığına diqqət çəkib.\n\nO, Elmlər Akademiyasında çalışan əməkdaşların və digər şəxslərin kafedra müdiri və dekan kimi vəzifələrə niyə müraciət etmədikləri ilə bağlı sual qaldırıb. Məleykə Abbaszadə gözlədikləri miqdarda müraciət daxil olmadığını vurğulayaraq bunun səbəbləri ilə bağlı kadr qıtlığı və ya məsuliyyətdən çəkinmək ehtimalını qeyd edib.\n\nAzərbaycana köçərək Bakı Dövlət Universitetində çalışmaq arzusunda olan şəxslər sənədlərini təqdim edə bilərlər. Rektor bu cür müraciətləri məmnuniyyətlə qarşılayacaqlarını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BDU #MəleykəAbbaszadə #Universitet #Təhsil",
+  "tg_caption": "🏛 Bakı Dövlət Universitetinin rektoru Məleykə Abbaszadə ali məktəbdə boş qalan vəzifələrə marağın az olduğunu bildirib. Bakıda keçirilən Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumu çərçivəsində təşkil olunan sessiyada çıxış edən rəhbər şəxs bu məsələ ilə bağlı çağırış edib.\n\nO, çıxışında kadrların niyə fəal olmadığından bəhs edərək aşağıdakı sözləri işlədib: “Burada xaricdən gələn iştirakçılar, qonaqlarla yanaşı, Elmlər Akademiyasında işləyən işçilər var. Niyə müraciət etmirlər? Nə üçün kafedra müdiri olmaq, ya da ali məktəbdə dekan vəzifəsini tutmaq istəmirlər? Mən gözləyirdim ki, bu gün elan verəcəyik, sabah bizə yüzlərlə müraciət olacaq. Təəssüf. Nə baş verir? Kadr qıtlığıdırmı, yoxsa kimsə məsuliyyəti öz üzərinə götürmək istəmir?”\n\nMəleykə Abbaszadə əlavə edib ki, ölkəyə köçərək Bakı Dövlət Universitetində işləmək istəyən mütəxəssislər sənədlərini təqdim etmək imkanına malikdirl",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261209-212839-u-r",
+  "kind": "reel",
+  "video": "20261209-212839-u-r.mp4",
+  "voiceover": "Bakı Dövlət Universitetinin vakant vəzifələrinə müraciət edənlərin sayı azdır. Rektor Məleykə Abbaszadə Xaricdə Yaşayan Azərbaycanlı Alimlərin II Forumunda bildirib ki, kafedra müdiri və dekan postlarına maraq gözlədiklərindən aşağıdır. O, xaricdən gələnləri və akademiya işçilərini sənədlərini təqdim etməyə çağırıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITAWsZji7MG12JxSYZ47hErqEryL6CAAKZKGsb86LISGyXZTLgy9BhAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261209-212839-u-r.jpg"
  }
 ]
