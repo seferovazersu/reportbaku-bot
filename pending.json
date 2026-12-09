@@ -21436,5 +21436,31 @@
   "published_at": "2026-12-09T12:00:01.116887+00:00",
   "instagram_id": "18092188823286313",
   "permalink": "https://www.instagram.com/reel/DguhxbWihjG/"
+ },
+ {
+  "id": "20261209-160513-u",
+  "kind": "news",
+  "created": "2026-12-09T12:05:13.602685+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ötən günlərdə xanəndə Pərviz Qasımov-ın İstanbulda aktrisa Əsmər Rüstəmli ilə əl-ələ yayılan görüntüləri maraq doğurmuşdu. \n\n🔷Həmin görüntülərin ardından Pərviz Qasımov açıqlamasında aralarında şəxsi münasibət olmadığını, aktrisanın layihədə tərəf müqabili olduğunu və klipdə əl-ələ səhnələrinin ssenariyə daxil olduğunu deyib. O, fotoqraf yaxınlaşanda özünün deyil, aktrisanın çəkilməsini istədiyini və bunu qəbahət saymadığı üçün görüntüləri yerindəcə sildirmədiyini qeyd edib.\n\n🎶Bu gün Pərviz Qasımovun klipi yayımlanıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIS0WsZQ84cAnb6DyuxoVClqzGjSG-SAAIsswAC86LISBpnaaWxna2yPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ötən günlərdə xanəndə Pərviz Qasımov-ın İstanbulda aktrisa Əsmər Rüstəmli ilə əl-ələ yayıl",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ötən günlərdə xanəndə Pərviz Qasımov-ın İstanbulda aktrisa Əsmər Rüstəmli ilə əl-ələ yayılan görüntüləri maraq doğurmuşd",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
