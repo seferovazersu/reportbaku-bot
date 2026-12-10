@@ -9425,8 +9425,10 @@
   "date": "2026-12-10",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -20597,14 +20599,9 @@
   "id": "20261210-225926-01",
   "kind": "news",
   "created": "2026-12-10T18:59:26.805718+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITuWsa9wABPW4JbXe4q3EwH5-B6UC8vwACSSRrG4_Q2UhJ0H9tGM71JQEAAwIAA3gAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır",
   "summary": "Almaniya Aralıq dənizində yerləşən və Hörmüz boğazındakı mümkün əməliyyata hazırlanan iki hərbi gəmisini geri çağırır. Bu barədə DPA agentliyi məlumat yayıb.",
@@ -20627,20 +20624,19 @@
   "link": "https://minval.az/news/124566590",
   "sensitive": false,
   "card_id": 5044,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261210-225926-02",
   "kind": "news",
   "created": "2026-12-10T18:59:26.805718+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITumsa9w52sGQJDJ573oS8LcPFxhwbAAJKJGsbj9DZSKsCE8PsAbpXAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Polis dekabrın 9-da törədilən 38 cinayətin üstünü açıb",
   "summary": "Daxili İşlər Nazirliyinin məlumatına görə, dekabrın 9-da ölkə ərazisində həyata keçirilən tədbirlər nəticəsində 38 cinayət açılıb, həmçinin axtarışda olan 138 nəfər saxlanılıb. Eyni zamanda qanunsuz dövriyyədən narkotik vasitələr və odlu silahlar götirilib.",
@@ -20662,13 +20658,17 @@
   "link": "https://t.me/polisazerbaycan/7183",
   "sensitive": true,
   "card_id": 5045,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261210-225926-03",
   "kind": "news",
   "created": "2026-12-10T18:59:26.805718+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": false,
   "media": [
    {
@@ -20697,7 +20697,10 @@
   "link": "https://apa.az/infrastructure/yusif-seferov-ve-uzeyir-hacibeyli-kucelerinin-kesismesinde-komekci-yol-temire-baglanacaq-1021501",
   "sensitive": false,
   "card_id": 5046,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  },
  {
   "id": "20261210-225926-04",
@@ -20729,5 +20732,57 @@
   "link": "https://metbuat.az/news/1568465/bakida-sabah-bu-yol-bagli-olacaq.html",
   "sensitive": false,
   "card_id": 5047
+ },
+ {
+  "created": "2026-12-10T19:19:07.903428+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır",
+  "summary": "Almaniya Aralıq dənizində yerləşən və Hörmüz boğazındakı mümkün əməliyyata hazırlanan iki hərbi gəmisini geri çağırır. Bu barədə DPA agentliyi məlumat yayıb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124566590",
+  "sensitive": false,
+  "caption": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır\n\nAlmaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır. Sözügedən gəmilər Hörmüz boğazında ola biləcək minalardan təmizləmə əməliyyatına hazırlaşdırılırdı. Məlumata görə, hərbi gəmilərin geri çağırılması barədə qərar qəbul edilib. DPA agentliyinin yayımladığı məlumata əsasən, bu gəmilər potensial əməliyyat üçün bölgədə saxlanılırdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Almaniya #Hörmüz #Hərbigəmi",
+  "tg_caption": "⚓️ Almaniya Aralıq dənizində yerləşən iki hərbi gəmisini geri çağırır. Bu gəmilər Hörmüz boğazında həyata keçirilməsi ehtimal edilən minalardan təmizləmə əməliyyatına hazırlaşdırılmaq üçün bölgəyə göndərilmişdi.\n\nDPA agentliyinin məlumatına əsasən, gəmilərin geri çəkilməsi ilə bağlı addım atılıb. Hazırda proseslə bağlı əlavə təfərrüatlar açıqlanmır.",
+  "custom_source": "",
+  "src_name": "Minval.az",
+  "id": "20261210-225926-01-r",
+  "kind": "reel",
+  "video": "20261210-225926-01-r.mp4",
+  "voiceover": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır. Həmin gəmilər Hörmüz boğazında gözlənilən minalardan təmizləmə əməliyyatına hazırlaşdırılırdı. Bu barədə DPA agentliyi məlumat yaydı.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITuWsa9wABPW4JbXe4q3EwH5-B6UC8vwACSSRrG4_Q2UhJ0H9tGM71JQEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-225926-01-r.jpg"
+ },
+ {
+  "created": "2026-12-10T19:19:23.501237+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Polis dekabrın 9-da törədilən 38 cinayətin üstünü açıb",
+  "summary": "Daxili İşlər Nazirliyinin məlumatına görə, dekabrın 9-da ölkə ərazisində həyata keçirilən tədbirlər nəticəsində 38 cinayət açılıb, həmçinin axtarışda olan 138 nəfər saxlanılıb. Eyni zamanda qanunsuz dövriyyədən narkotik vasitələr və odlu silahlar götirilib.",
+  "source_note": "Mənbə: Daxili İşlər Nazirliyi",
+  "link": "https://t.me/polisazerbaycan/7183",
+  "sensitive": true,
+  "caption": "Polis dekabrın 9-da törədilən 38 cinayətin üstünü açıb\n\nDaxili İşlər Nazirliyi dekabrın 9-da ölkə üzrə keçirilən əməliyyat tədbirlərinin nəticələrini açıqlayıb. Qeyd olunub ki, hüquq-mühafizə orqanları tərəfindən 38 cinayətin açılması təmin edilib. Həmçinin müxtəlif cinayətlərdə şübhəli bilinən 38 nəfər saxlanılıb, axtarışda olan 138 şəxs isə yaxalanaraq aidiyyəti üzrə təhvil verilib. Onlardan 108-nin mülki-hüquqi borclarla bağlı axtarışda olduğu bildirilib. Bundan başqa, narkotik vasitələrin qanunsuz dövriyyəsi və silah-sursatın saxlanılması ilə bağlı faktlar aşkarlanıb. Ümumilikdə 1,2 kiloqram narkotik vasitə, həmçinin avtomat və tüfənglər qanunsuz dövriyyədən çıxarılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DİN #Polis #Xəbərlər #Əməliyyat",
+  "tg_caption": "🚨 Dekabrın 9-da polis əməkdaşları tərəfindən həyata keçirilən tədbirlər zamanı ölkə ərazisində 38 cinayətin açılması təmin edilib.\n\nDaxili İşlər Nazirliyinin məlumatına əsasən, açılan cinayətlərin 36-sı cari dövrə, 2-si isə əvvəlki illərə aiddir. Axtarışda olan 138 nəfər saxlanılıb ki, onların da 108-i mülki-hüquqi öhdəliklərlə əlaqədar axtarılanlardır. Həmçinin dələduzluq əməllərinə görə axtarışda olan 11 nəfər də yaxalanıb.\n\nƏməliyyat-axtarış tədbirləri nəticəsində itkin düşən 5 şəxs də tapılaraq ailələrinə qaytarılıb. Narkotiklərlə mübarizə tədbirləri çərçivəsində 17 fakt aşkarlanıb və ümumi çəkisi 1,2 kiloqram olan narkotik vasitə qanunsuz dövriyyədən çıxarılıb.\n\nHüquq-mühafizə orqanları tərəfindən aparılan yoxlamalar zamanı 4 qanunsuz silah-sursat faktı müəyyən edilib. Ümumilikdə 5 avtomat və 5 tüfəng aşkar edilərək götirilib.",
+  "custom_source": "",
+  "src_name": "Daxili İşlər Nazirliyi",
+  "id": "20261210-225926-02-r",
+  "kind": "reel",
+  "video": "20261210-225926-02-r.mp4",
+  "voiceover": "Dekabrın 9-da polis tərəfindən ölkə üzrə keçirilən tədbirlər nəticəsində 38 cinayət açılıb, 138 axtarışda olan şəxs saxlanılıb. Əməliyyatlar zamanı 1,2 kiloqram narkotik vasitə və xeyli sayda qanunsuz silah-sursat qanunsuz dövriyyədən çıxarılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITumsa9w52sGQJDJ573oS8LcPFxhwbAAJKJGsbj9DZSKsCE8PsAbpXAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-225926-02-r.jpg"
  }
 ]
