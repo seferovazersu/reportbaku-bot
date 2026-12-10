@@ -11266,7 +11266,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 119,
+  "count": 120,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20705,7 +20705,7 @@
  },
  {
   "created": "2026-12-10T21:02:20.487072+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Qadi Ezenkot İsrailin yeni baş naziri olub",
   "summary": "\"Yashar\" partiyasının lideri Gadi Eisenkot etimad səsverməsində qələbə qazanaraq İsrailin 15-ci baş naziri seçilib. O, səsvermədə 58 lehinə, 50 əleyhinə səs alıb.",
@@ -20727,6 +20727,10 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-005724-u-r.jpg"
+  "cover": "20261211-005724-u-r.jpg",
+  "with_source": true,
+  "published_at": "2026-12-10T21:04:37.588619+00:00",
+  "instagram_id": "18140718718728352",
+  "permalink": "https://www.instagram.com/reel/DgyE4gnO1Dn/"
  }
 ]
