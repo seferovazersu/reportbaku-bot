@@ -20599,7 +20599,12 @@
   "created": "2026-12-10T18:59:26.805718+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITuWsa9wABPW4JbXe4q3EwH5-B6UC8vwACSSRrG4_Q2UhJ0H9tGM71JQEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır",
   "summary": "Almaniya Aralıq dənizində yerləşən və Hörmüz boğazındakı mümkün əməliyyata hazırlanan iki hərbi gəmisini geri çağırır. Bu barədə DPA agentliyi məlumat yayıb.",
@@ -20621,7 +20626,8 @@
   "source_title": "Германия передумала разминировать Ормузский пролив",
   "link": "https://minval.az/news/124566590",
   "sensitive": false,
-  "card_id": 5044
+  "card_id": 5044,
+  "card_sent": true
  },
  {
   "id": "20261210-225926-02",
@@ -20629,7 +20635,12 @@
   "created": "2026-12-10T18:59:26.805718+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITumsa9w52sGQJDJ573oS8LcPFxhwbAAJKJGsbj9DZSKsCE8PsAbpXAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Polis dekabrın 9-da törədilən 38 cinayətin üstünü açıb",
   "summary": "Daxili İşlər Nazirliyinin məlumatına görə, dekabrın 9-da ölkə ərazisində həyata keçirilən tədbirlər nəticəsində 38 cinayət açılıb, həmçinin axtarışda olan 138 nəfər saxlanılıb. Eyni zamanda qanunsuz dövriyyədən narkotik vasitələr və odlu silahlar götirilib.",
@@ -20650,7 +20661,8 @@
   "source_title": "Dekabrın 9-da polis tərəfindən: - 38 cinayətin açılması təmin olunub (36-sı cari, 2-si əvvəlki dövrlərdən).",
   "link": "https://t.me/polisazerbaycan/7183",
   "sensitive": true,
-  "card_id": 5045
+  "card_id": 5045,
+  "card_sent": true
  },
  {
   "id": "20261210-225926-03",
@@ -20658,7 +20670,12 @@
   "created": "2026-12-10T18:59:26.805718+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITu2sa9yG4D9A7znHNXRQW1cTh6y1UAAJLJGsbj9DZSBZcb3LMhymKAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Bakıda küçələrin kəsişməsindəki köməkçi yol təmir səbəbindən bağlanacaq",
   "summary": "Bakıda Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yol təmir olunacaq. Dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək həmin hissədə nəqliyyatın hərəkəti məhdudlaşdırılacaq.",
@@ -20679,7 +20696,8 @@
   "source_title": "Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində köməkçi yol təmirə bağlanacaq",
   "link": "https://apa.az/infrastructure/yusif-seferov-ve-uzeyir-hacibeyli-kucelerinin-kesismesinde-komekci-yol-temire-baglanacaq-1021501",
   "sensitive": false,
-  "card_id": 5046
+  "card_id": 5046,
+  "card_sent": true
  },
  {
   "id": "20261210-225926-04",
