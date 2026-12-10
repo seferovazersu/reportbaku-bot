@@ -21240,5 +21240,31 @@
   "published_at": "2026-12-10T09:50:54.615602+00:00",
   "instagram_id": "18114062609258598",
   "permalink": "https://www.instagram.com/reel/Dgw3v9aBVva/"
+ },
+ {
+  "id": "20261210-135222-u",
+  "kind": "news",
+  "created": "2026-12-10T09:52:22.320979+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ermənistan parlamentinin binasında işıqlar kəsildi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAITc2sadk66oq6UtJMVVE-apr1uU8RlAAKvogACj9DZSDrS7Ewcu__JPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ermənistan parlamentinin binasında işıqlar kəsildi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ermənistan parlamentinin binasında işıqlar kəsildi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
