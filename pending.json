@@ -21179,26 +21179,61 @@
   "id": "20261210-115148-u",
   "kind": "news",
   "created": "2026-12-10T07:51:48.641992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❄️ Zaqatalada məktəblilərin qar sevinci\n\nZaqatalanın Sumaylı kənd məktəbinin şagirdləri qarın yağmasını böyük sevinclə qarşılayıblar.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Zaqatalada məktəblilər qarın yağmasını sevinclə qarşılayıblar",
+  "summary": "Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Bu barədə məlumat yayıb.",
+  "caption_text": "Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Qış mövsümünün gəlişi ilə əlaqədar qeydə alınan bu anlar şagirdlərdə xoş əhval-ruhiyyə yaradıb. Məktəblilər həyətdə qarın yağmasını izləyərək sevinc və həyəcanlarını bölüşüblər.",
+  "voiceover": "Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri qarın yağmasını böyük sevinclə qarşılayıblar. Qış fəslinin gəlişi ilə bağlı qeydə alınan anlar uşaqlarda xoş əhval-ruhiyyə yaradıb.",
+  "hashtags": [
+   "#Zaqatala",
+   "#Sumaylı",
+   "#qar",
+   "#məktəblilər"
+  ],
+  "highlight": [
+   "Zaqatalada",
+   "məktəblilər"
+  ],
+  "source_note": "",
+  "source_title": "❄️ Zaqatalada məktəblilərin qar sevinci\n\nZaqatalanın Sumaylı kənd məktəbinin şagirdləri qarın yağmasını böyük sevinclə q",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "❄️ Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Qış fəslinin gəlişi ilə əlaqədar qeydə alınan bu anlar uşaqlarda xüsusi əhval-ruhiyyə yaradıb. Şagirdlər məktəbin həyətində qarın yağmasını izləyərək sevinc və həyəcanlarını bölüşüblər. Qarın yağması kənddə uşaqlar üçün əsl qış əyləncəsinə çevrilib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-10T07:52:56.828635+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Zaqatalada məktəblilər qarın yağmasını sevinclə qarşılayıblar",
+  "summary": "Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Bu barədə məlumat yayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Zaqatalada məktəblilər qarın yağmasını sevinclə qarşılayıblar\n\nZaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Qış mövsümünün gəlişi ilə əlaqədar qeydə alınan bu anlar şagirdlərdə xoş əhval-ruhiyyə yaradıb. Məktəblilər həyətdə qarın yağmasını izləyərək sevinc və həyəcanlarını bölüşüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Zaqatala #Sumaylı #qar #məktəblilər",
+  "tg_caption": "❄️ Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri bölgəyə qar yağmasını böyük sevinclə qarşılayıblar. Qış fəslinin gəlişi ilə əlaqədar qeydə alınan bu anlar uşaqlarda xüsusi əhval-ruhiyyə yaradıb. Şagirdlər məktəbin həyətində qarın yağmasını izləyərək sevinc və həyəcanlarını bölüşüblər. Qarın yağması kənddə uşaqlar üçün əsl qış əyləncəsinə çevrilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261210-115148-u-r",
+  "kind": "reel",
+  "video": "20261210-115148-u-r.mp4",
+  "voiceover": "Zaqatala rayonunun Sumaylı kənd məktəbinin şagirdləri qarın yağmasını böyük sevinclə qarşılayıblar. Qış fəslinin gəlişi ilə bağlı qeydə alınan anlar uşaqlarda xoş əhval-ruhiyyə yaradıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAITbWsaWeE9WgABm9b8Sc7c0DYFjcfUEgACxqEAAo_Q2Uh8KE6s4CNpkz0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "❄️ Zaqatalada məktəblilərin qar sevinci\n\nZaqatalanın Sumaylı kənd məktəbinin şagirdləri qa",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "❄️ Zaqatalada məktəblilərin qar sevinci\n\nZaqatalanın Sumaylı kənd məktəbinin şagirdləri qarın yağmasını böyük sevinclə q",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261210-115148-u-r.jpg"
  }
 ]
