@@ -11376,8 +11376,10 @@
   "date": "2026-12-10",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 4,
+  "by": {
+   "reel": 4
+  },
   "limit": 30
  },
  {
@@ -21386,14 +21388,9 @@
   "id": "20261210-074805-01",
   "kind": "news",
   "created": "2026-12-10T03:48:05.835563+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITVWsaIZpS77E2lo-Yn0F_Fv3VYLm7AAJLH2sbj9DZSDdoD1jETFrZAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "İranda yanacaq qıtlığı səbəbindən dövlət qurumları bağlana bilər",
   "summary": "İran hakimiyyəti yanacaq çatışmazlığı fonunda dövlət və təhsil müəssisələrinin dekabrın 21-dək bağlanması imkanını nəzərdən keçirir. Bəzi əyalətlərdə artıq məktəb və universitetlərin bağlanması və ya distant təhsilə keçilməsi barədə qərarlar qəbul edilib.",
@@ -21415,20 +21412,19 @@
   "link": "https://publika.az/news/region/652369.html",
   "sensitive": false,
   "card_id": 4944,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261210-074805-02",
   "kind": "news",
   "created": "2026-12-10T03:48:05.835563+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITVmsaIfly-6hUJHGk_sego5o-rG1TAAJMH2sbj9DZSJK8hBpjqtHeAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "FED-in qərarından sonra qızılın qiymətində kəskin dəyişikliklər qeydə alınıb",
   "summary": "ABŞ Federal Ehtiyat Sisteminin qərarı fonunda birjada qızıl fyuçerslərinin qiymətində əvvəlcə artım, daha sonra isə eniş və yenidən bahalaşma müşahidə olunub. Qiymətlər müxtəlif saatlarda dəyişərək troya unsiyası üçün 3740 dollardan 3809 dollara qədər tərəddüd edib.",
@@ -21451,7 +21447,11 @@
   "link": "https://sia.az/az/news/economy/1379565.html",
   "sensitive": false,
   "card_id": 4945,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261210-074805-03",
@@ -21589,5 +21589,57 @@
   "id": "20261210-074805-04-s",
   "kind": "story",
   "image": "posts/20261210-074805-04-s.jpg"
+ },
+ {
+  "created": "2026-12-10T03:57:49.785847+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "İranda yanacaq qıtlığı səbəbindən dövlət qurumları bağlana bilər",
+  "summary": "İran hakimiyyəti yanacaq çatışmazlığı fonunda dövlət və təhsil müəssisələrinin dekabrın 21-dək bağlanması imkanını nəzərdən keçirir. Bəzi əyalətlərdə artıq məktəb və universitetlərin bağlanması və ya distant təhsilə keçilməsi barədə qərarlar qəbul edilib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/region/652369.html",
+  "sensitive": false,
+  "caption": "İranda yanacaq qıtlığı səbəbindən dövlət qurumları bağlana bilər\n\nİran hakimiyyəti yanacaq çatışmazlığı və ABŞ-nin dəniz blokadası fonunda yanacağa qənaət etmək məqsədilə əyalət qubernatorlarına dekabrın 21-dək dövlət müəssisələrinin, məktəblərin və universitetlərin bağlanması imkanını nəzərdən keçirməyə icazə verib. Müəssisələrin bağlanması ilə bağlı qərarlar Daxili İşlər Nazirliyi ilə razılaşdırılmalıdır. Semnan və Şimali Xorasan əyalətlərində artıq dekabrın 21-dək təhsil müəssisələrinin bağlanması barədə sərəncam verilib, Mazandaranda isə dərslər distant formata keçirilib. Ölkədə enerji istehlakının azaldılması zərurəti ilə əlaqədar tədbirlər görülür, Tehranda elektrik enerjisinin planlı kəsintiləri tətbiq olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Yanacaq #DünyaXəbərləri",
+  "tg_caption": "🌐 İranda yanacaq qıtlığı fonunda sərt qənaət tədbirləri tətbiq olunur.\n\nİran hakimiyyəti yanacaq çatışmazlığı və ABŞ-nin dəniz blokadası səbəbindən əyalət qubernatorlarına dekabrın 21-dək dövlət müəssisələrinin, məktəblərin və universitetlərin bağlanması imkanını nəzərdən keçirməyə icazə verib. Qərarlar Daxili İşlər Nazirliyi ilə razılaşdırılmaqla hava şəraitinin, qripin yayılmasının və enerji istehlakının azaldılması zərurətinin nəzərə alınması ilə qəbul ediləcək.\n\nSemnan və Şimali Xorasan əyalətlərində təhsil müəssisələrinin fəaliyyəti dayandırılıb, Mazandaranda isə dərslər distant formata keçirilib. Eyni zamanda Tehranda elektrik enerjisinin planlı kəsintiləri həyata keçirilir.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261210-074805-01-r",
+  "kind": "reel",
+  "video": "20261210-074805-01-r.mp4",
+  "voiceover": "İranda yanacaq çatışmazlığı səbəbindən dövlət qurumları və təhsil müəssisələri dekabrın 21-dək bağlana bilər. Hakimiyyət enerji istehlakını azaltmaq üçün əyalətlərdə müvafiq addımlar atır.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITVWsaIZpS77E2lo-Yn0F_Fv3VYLm7AAJLH2sbj9DZSDdoD1jETFrZAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-074805-01-r.jpg"
+ },
+ {
+  "created": "2026-12-10T03:58:11.951731+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "FED-in qərarından sonra qızılın qiymətində kəskin dəyişikliklər qeydə alınıb",
+  "summary": "ABŞ Federal Ehtiyat Sisteminin qərarı fonunda birjada qızıl fyuçerslərinin qiymətində əvvəlcə artım, daha sonra isə eniş və yenidən bahalaşma müşahidə olunub. Qiymətlər müxtəlif saatlarda dəyişərək troya unsiyası üçün 3740 dollardan 3809 dollara qədər tərəddüd edib.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/economy/1379565.html",
+  "sensitive": false,
+  "caption": "FED-in qərarından sonra qızılın qiymətində kəskin dəyişikliklər qeydə alınıb\n\nABŞ Federal Ehtiyat Sisteminin uçot dərəcəsi ilə bağlı qərarından sonra “Comex” birjasında qızıl fyuçerslərinin qiymətində kəskin dalğalanmalar yaşanıb. Qərardan əvvəl qızılın unsiyasının qiyməti 3807,3 dollara yüksəlsə də, açıqlamadan dərhal sonra azalma tendensiyası müşahidə olunub. Bakı vaxtı ilə saat 23:09-da qiymətlər 1,5 faiz ucuzlaşaraq 3740 dollara qədər geriləyib. Lakin qısa müddət sonra qiymətlər yenidən bərpa olunmağa başlayıb və saat 23:39-da 3809 dollara çatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #FED #qızıl #birja",
+  "tg_caption": "💰 ABŞ Federal Ehtiyat Sisteminin uçot dərəcəsini tənzimləmək qərarı dünya birjalarında qızılın qiymətinə ciddi təsir göstərib. “Comex” birjasında aparılan əməliyyatlar zamanı qızıl fyuçerslərinin dəyərində kəskin tərəddüdlər qeydə alınıb.\n\nMəlumata görə, qərarın elan olunmasından əvvəl qızılın troya unsiyasının qiyməti 3807,3 dollar təşkil edib. Açıqlamadan sonra isə qiymətlərdə eniş qeydə alınıb və saat 23:09-da göstərici 1,5 faiz azalaraq 3740 dollara düşüb. Bir müddət davam edən ucuzlaşmadan sonra bazar yenidən canlanıb və saat 23:39-da fyuçerslər bahalaşaraq 3809 dollara yüksəlib.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261210-074805-02-r",
+  "kind": "reel",
+  "video": "20261210-074805-02-r.mp4",
+  "voiceover": "ABŞ Federal Ehtiyat Sisteminin qərarından sonra birjada qızılın qiymətində kəskin dəyişikliklər olub. Qərardan əvvəl qızılın unsiyası 3807 dollara yüksəlsə də, daha sonra qiymət 3740 dollara qədər enib. Sonradan isə qiymətlər yenidən artaraq 3809 dollara çatıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITVmsaIfly-6hUJHGk_sego5o-rG1TAAJMH2sbj9DZSJK8hBpjqtHeAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-074805-02-r.jpg"
  }
 ]
