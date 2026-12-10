@@ -11605,7 +11605,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 113,
+  "count": 114,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20552,24 +20552,29 @@
  },
  {
   "created": "2026-12-10T18:40:21.174491+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?",
   "summary": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\nNoyabrın 26-da Şamaxı-Ağsu sərhədində qeydə alınan 4,3 maqnitudalı zəlzələdən sonra dünən, dekabrın 9-da eyni ərazidə 3,6 maqnitudalı zəlzələ baş verib.\n\nŞamaxının tarixən güclü zəlzələlərlə yadda qalmas",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\n🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\nNoyabrın 26-da Şamaxı-Ağsu sərhədində qeydə alınan 4,3 maqnitudalı zəlzələdən sonra dünən, dekabrın 9-da eyni ərazidə 3,6 maqnitudalı zəlzələ baş verib.\n\nŞamaxının tarixən güclü zəlzələlərlə yadda qalması və son vaxtlar rayonda hiss olunan yeraltı təkanların artması əhalini təşvişə salıb.\n\nMəsələ ilə bağlı Respublika Seysmoloji Xidmət Mərkəzinin baş direktoru Qurban Yetirmişlinin fikirlərini öyrənib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\n🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\nNoyabrın 26-da Şamaxı-Ağsu sərhədində qeydə alınan 4,3 maqnitudalı zəlzələdən sonra dünən, dekabrın 9-da eyni ərazidə 3,6 maqnitudalı zəlzələ baş verib.\n\nŞamaxının tarixən güclü zəlzələlərlə yadda qalması və son vaxtlar rayonda hiss olunan yeraltı təkanların artması əhalini təşvişə salıb.\n\nMəsələ ilə bağlı Respublika Seysmoloji Xidmət Mərkəzinin baş direktoru Qurban Yetirmişlinin fikirlərini öyrənib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/461\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\nNoyabrın 26-da Şamaxı-Ağsu sərhədində qeydə alınan 4,3 maqnitudalı zəlzələdən sonra dünən, dekabrın 9-da eyni ərazidə 3,6 maqnitudalı zəlzələ baş verib.\n\nŞamaxının tarixən güclü zəlzələlərlə yadda qalması və son vaxtlar rayonda hiss olunan yeraltı təkanların artması əhalini təşvişə salıb.\n\nMəsələ ilə bağlı Respublika Seysmoloji Xidmət Mərkəzinin baş direktoru Qurban Yetirmişlinin fikirlərini öyrənib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261210-223324-u-p",
   "kind": "post",
-  "image": "posts/20261210-223324-u-p.jpg"
+  "image": "posts/20261210-223324-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/461",
+  "published_at": "2026-12-10T18:41:06.436354+00:00",
+  "instagram_id": "18656347894045575",
+  "permalink": "https://www.instagram.com/p/Dgx0gLImhbP/"
  },
  {
   "created": "2026-12-10T18:40:21.174491+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?",
   "summary": "🚨 Şamaxıda dağıdıcı zəlzələ ehtimalı: Azərbaycanın baş seysmoloqu nə deyir?\n\nNoyabrın 26-da Şamaxı-Ağsu sərhədində qeydə alınan 4,3 maqnitudalı zəlzələdən sonra dünən, dekabrın 9-da eyni ərazidə 3,6 maqnitudalı zəlzələ baş verib.\n\nŞamaxının tarixən güclü zəlzələlərlə yadda qalmas",
@@ -20582,6 +20587,10 @@
   "src_name": "",
   "id": "20261210-223324-u-s",
   "kind": "story",
-  "image": "posts/20261210-223324-u-s.jpg"
+  "image": "posts/20261210-223324-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-10T18:41:22.954494+00:00",
+  "instagram_id": "18157180450535871",
+  "permalink": ""
  }
 ]
