@@ -9081,11 +9081,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-06T17:57:26.353548+00:00",
-  "date": "2026-12-10",
-  "warn80": true,
-  "warn100": true,
-  "count": 0,
-  "by": {},
+  "date": "2026-12-11",
+  "warn80": false,
+  "warn100": false,
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -20607,26 +20609,59 @@
   "id": "20261211-003757-u",
   "kind": "news",
   "created": "2026-12-10T20:37:57.848603+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi baş verib.\n\nOxu. Az \"Unikal\"a istinadən xəbər verir ki, ədliyyə naziri Fərid Əhmədovun əmri ilə xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə 32 yaşlı Sadiq Hüseynov təyin edilib.\n\nQeyd edək ki, S.Hüseynov daha əvvəl Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsində çalışıb.\nMənbə: oxu.az",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Penitensiar Xidmətdə yeni kadr təyinatı olub",
+  "summary": "Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi həyata keçirilib. Nazir Fərid Əhmədovun əmri ilə Sadiq Hüseynov rəis müavini təyin edilib.",
+  "caption_text": "Ədliyyə Nazirliyinin Penitensiar Xidmətində yeni kadr təyinatı baş tutub. Ədliyyə naziri Fərid Əhmədovun imzaladığı əmrə əsasən, 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə təyin edilib.\n\nQeyd edək ki, təyinat alan Sadiq Hüseynov bundan əvvəl Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsində çalışıb.",
+  "voiceover": "Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi olub. Nazir Fərid Əhmədovun əmri ilə 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini təyin edilib. O, bu vəzifədən əvvəl Maliyyə Təminatı İdarəsində çalışıb.",
+  "hashtags": [
+   "#PenitensiarXidmət",
+   "#ƏdliyyəNazirliyi",
+   "#KadrTəyinatı",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Penitensiar Xidmət"
+  ],
+  "source_note": "",
+  "source_title": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi həyata keçirilib.\n\nƏdliyyə naziri Fərid Əhmədovun müvafiq əmri ilə 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə təyin olunub.\n\nXatırladaq ki, Sadiq Hüseynov bu təyinatadək Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsini icra edib.",
+  "custom_source": "Mənbə: oxu.az"
+ },
+ {
+  "created": "2026-12-10T20:54:50.834740+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Penitensiar Xidmətdə yeni kadr təyinatı olub",
+  "summary": "Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi həyata keçirilib. Nazir Fərid Əhmədovun əmri ilə Sadiq Hüseynov rəis müavini təyin edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Penitensiar Xidmətdə yeni kadr təyinatı olub\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində yeni kadr təyinatı baş tutub. Ədliyyə naziri Fərid Əhmədovun imzaladığı əmrə əsasən, 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə təyin edilib.\n\nQeyd edək ki, təyinat alan Sadiq Hüseynov bundan əvvəl Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsində çalışıb.\n\nReportBaku, oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #PenitensiarXidmət #ƏdliyyəNazirliyi #KadrTəyinatı",
+  "tg_caption": "🏛 Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi həyata keçirilib.\n\nƏdliyyə naziri Fərid Əhmədovun müvafiq əmri ilə 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə təyin olunub.\n\nXatırladaq ki, Sadiq Hüseynov bu təyinatadək Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsini icra edib.",
+  "custom_source": "Mənbə: oxu.az",
+  "src_name": "oxu.az",
+  "id": "20261211-003757-u-r",
+  "kind": "reel",
+  "video": "20261211-003757-u-r.mp4",
+  "voiceover": "Ədliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi olub. Nazir Fərid Əhmədovun əmri ilə 32 yaşlı Sadiq Hüseynov xidmətin maliyyə işləri üzrə rəis müavini təyin edilib. O, bu vəzifədən əvvəl Maliyyə Təminatı İdarəsində çalışıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAITy2sbDXeVvJ0Ya1nOwL_bRpONhe2YAAIIH2sbj9DhSFWRW4nouz1UAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261211-003757-u-r.jpg"
  }
 ]
