@@ -12439,7 +12439,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 105,
+  "count": 106,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20719,14 +20719,14 @@
  },
  {
   "created": "2026-12-10T09:52:53.362998+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ermənistan parlamentinin binasında işıqlar kəsildi",
   "summary": "Ermənistan parlamentinin binasında elektrik enerjisinin verilişi dayandırılıb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ermənistan parlamentinin binasında işıqlar kəsildi\n\nErmənistan parlamentinin binasında elektrik enerjisinin verilişində fasilə yaranıb. Qanunverici orqanın yerləşdiyi binada işıqların kəsilməsi ilə əlaqədar hələlik əlavə məlumat verilməyib. Baş verən hadisənin səbəbləri hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #Parlament",
+  "caption": "Ermənistan parlamentinin binasında işıqlar kəsildi\n\nErmənistan parlamentinin binasında elektrik enerjisinin verilişində fasilə yaranıb. Qanunverici orqanın yerləşdiyi binada işıqların kəsilməsi ilə əlaqədar hələlik əlavə məlumat verilməyib. Baş verən hadisənin səbəbləri hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/453\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ermənistan #Parlament",
   "tg_caption": "🏛 Ermənistan parlamentinin binasında elektrik enerjisinin verilişi dayandırılıb. Qanunverici orqanın yerləşdiyi inzibati binada işıqların kəsilməsi ilə bağlı hələlik əlavə açıqlama verilməyib. Hadisənin hansı səbəbdən baş verdiyi hələ ki açıqlanmır. İşıqların nə vaxt bərpa olunacağı barədə məlumat yoxdur.",
   "custom_source": "",
   "src_name": "",
@@ -20741,6 +20741,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261210-135222-u-r.jpg"
+  "cover": "20261210-135222-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/453",
+  "published_at": "2026-12-10T09:54:28.606468+00:00",
+  "instagram_id": "18084186170468089",
+  "permalink": "https://www.instagram.com/reel/Dgw4MKQh0No/"
  }
 ]
