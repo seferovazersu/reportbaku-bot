@@ -10090,8 +10090,10 @@
   "date": "2026-12-10",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -20583,14 +20585,9 @@
   "id": "20261210-140319-01",
   "kind": "news",
   "created": "2026-12-10T10:03:19.680427+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITfWsaeaP0bdeYIcQp6r7KZZ5f5ogNAALRIGsbj9DZSOA5tNQxZz0rAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda kazino fəaliyyəti və 21 yaş məhdudiyyəti tətbiq olunur",
   "summary": "Milli Məclisin komitə iclasında kazinoların fəaliyyəti ilə bağlı dəyişikliklər müzakirə olunub. Qanunvericiliyə əsasən, 21 yaşına çatmayan şəxslərin bu oyunlarda iştirakı qadağan edilir.",
@@ -20613,7 +20610,11 @@
   "link": "https://haqqin.az/newsarchive/400892",
   "sensitive": false,
   "card_id": 4984,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261210-140319-02",
@@ -20690,14 +20691,9 @@
   "id": "20261210-140319-04",
   "kind": "news",
   "created": "2026-12-10T10:03:19.680427+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITg2saeg3NDG-_xTz6eCsM-G-I12_sAALZIGsbj9DZSByI4Mw4xdYSAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinə qadağa qoyulur",
   "summary": "Azərbaycanda kriptoaktivlərin rəsmi ödəniş vasitəsi kimi istifadəsi qadağan olunur. Mərkəzi Bankın nümayəndəsi bu qərarın risklərin yüksək olması ilə əlaqədar verildiyini bildirib.",
@@ -20717,7 +20713,11 @@
   "link": "https://apa.az/finance/azerbaycanda-kriptoaktivlerin-odenis-vasitesi-kimi-istifadesinin-qadagan-olunmasinia-aydinliq-getirilib-1021364",
   "sensitive": false,
   "card_id": 4987,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-10T10:09:35.591482+00:00",
@@ -20803,5 +20803,57 @@
   "id": "20261210-140319-03-s",
   "kind": "story",
   "image": "posts/20261210-140319-03-s.jpg"
+ },
+ {
+  "created": "2026-12-10T10:13:16.348249+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda kazino fəaliyyəti və 21 yaş məhdudiyyəti tətbiq olunur",
+  "summary": "Milli Məclisin komitə iclasında kazinoların fəaliyyəti ilə bağlı dəyişikliklər müzakirə olunub. Qanunvericiliyə əsasən, 21 yaşına çatmayan şəxslərin bu oyunlarda iştirakı qadağan edilir.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/400892",
+  "sensitive": false,
+  "caption": "Azərbaycanda kazino fəaliyyəti və 21 yaş məhdudiyyəti tətbiq olunur\n\nMilli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında kazinoların fəaliyyəti ilə bağlı qanunvericiliyə təklif olunan dəyişikliklər müzakirə edilib. Komitə sədri Azər Əmiraslanov bildirib ki, Azərbaycanda kazinoya əsaslanan iqtisadiyyat qurulmur və ölkənin əsas iqtisadi məqsədi qeyri-neft sektorunun, logistikanın, eləcə də innovativ iqtisadiyyatın inkişafıdır. Qeyd olunub ki, kazinoların fəaliyyəti yalnız süni adalarda və turizm məqsədləri ilə tənzimlənir, materikdə isə bu fəaliyyət qadağandır. Həmçinin 21 yaşından kiçik şəxslərin kazinolarda birbaşa və ya dolayi yolla iştirakına, eləcə də azyaşlıların həmin yerlərə daxil olmasına icazə verilməyəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #MilliMəclis #İqtisadiyyat #Qanunvericilik",
+  "tg_caption": "🏛 Azərbaycanda kazinoların fəaliyyətini tənzimləyən qanunvericiliyə dəyişikliklər müzakirə olunur.\n\nMilli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında çıxış edən komitə sədri Azər Əmiraslanov bildirib ki, ölkədə kazinoya əsaslanan iqtisadiyyat qurulmur və bu təşəbbüslər yalnız premium turizmin inkişafı məqsədi daşıyır. O qeyd edib ki, kazinolar yalnız süni adalarda fəaliyyət göstərə bilər və materikdə bu fəaliyyət qadağandır.\n\nTəklif olunan dəyişikliklərə əsasən, 21 yaşından kiçik şəxslərin kazinolarda təşkil olunan oyunlarda iştirakına və bu cür yerlərə daxil olmasına icazə verilməyəcək. Eyni zamanda, internet resurslarında onlayn kazino oyunlarının və onların reklamlarının yerləşdirilməsi qadağan edilir, operator və provayderlərin qarşısında müvafiq qabaqlayıcı tədbirlər görmək öhdəliyi qoyulur.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261210-140319-01-r",
+  "kind": "reel",
+  "video": "20261210-140319-01-r.mp4",
+  "voiceover": "Azərbaycanda kazinoların fəaliyyəti ilə bağlı sərt qaydalar tətbiq olunur. Milli Məclisdə müzakirə edilən dəyişikliklərə əsasən, 21 yaşından kiçik şəxslərin kazinolarda iştirakı qadağan edilir. Qeyd olunub ki, bu təşəbbüslər yalnız turizmin inkişafına xidmət edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITfWsaeaP0bdeYIcQp6r7KZZ5f5ogNAALRIGsbj9DZSOA5tNQxZz0rAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-140319-01-r.jpg"
+ },
+ {
+  "created": "2026-12-10T10:13:47.387807+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinə qadağa qoyulur",
+  "summary": "Azərbaycanda kriptoaktivlərin rəsmi ödəniş vasitəsi kimi istifadəsi qadağan olunur. Mərkəzi Bankın nümayəndəsi bu qərarın risklərin yüksək olması ilə əlaqədar verildiyini bildirib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/finance/azerbaycanda-kriptoaktivlerin-odenis-vasitesi-kimi-istifadesinin-qadagan-olunmasinia-aydinliq-getirilib-1021364",
+  "sensitive": false,
+  "caption": "Azərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinə qadağa qoyulur\n\nAzərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinin qadağan olunması ilə bağlı məsələyə aydınlıq gətirilib. Mərkəzi Bankın sədr müavini Vüsal Xəlilov Milli Məclisin komitə iclasında bu barədə danışıb. Onun sözlərinə görə, bəzi ölkələrdə kriptovalyutanın rəsmi ödəniş vasitəsi kimi qəbul edildiyi və ya istifadəsinə qadağa qoyulmadığı müşahidə olunur. Lakin Azərbaycan iqtisadiyyatında buna ehtiyac duyulmadığı və risklərin daha yüksək olduğu vurğulanıb. Məhz bu səbəbdən qanun layihəsində kriptoaktivlərin ödəniş vasitəsi kimi birbaşa qadağan olunması nəzərdə tutulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #kriptoaktiv #merkezibank #qanun",
+  "tg_caption": "💰 Azərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinin qadağan olunmasının səbəbləri açıqlanıb.\n\nMilli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasında “Kriptoaktivlər bazarı haqqında” qanun layihəsi müzakirə olunub.\n\nMərkəzi Bankın İdarə Heyətinin sədr müavini Vüsal Xəlilov bildirib ki, bəzi dövlətlərdə kriptovalyuta rəsmi ödəniş vasitəsi kimi tətbiq olunur və ya onun dövriyyəsinə birbaşa qadağa qoyulmur. Lakin qurum yerli iqtisadiyyatda buna ehtiyac görməyib və risklərin yüksək olmasını əsas götürüb. Qanun layihəsində məhz bu səbəbdən kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinin birbaşa qadağan edilməsi nəzərdə tutulub.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261210-140319-04-r",
+  "kind": "reel",
+  "video": "20261210-140319-04-r.mp4",
+  "voiceover": "Azərbaycanda kriptoaktivlərin ödəniş vasitəsi kimi istifadəsinə qadağa qoyulur. Mərkəzi Bankdan bildirilib ki, yerli iqtisadiyyatda buna ehtiyac yoxdur və risklər daha çoxdur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITg2saeg3NDG-_xTz6eCsM-G-I12_sAALZIGsbj9DZSByI4Mw4xdYSAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-140319-04-r.jpg"
  }
 ]
