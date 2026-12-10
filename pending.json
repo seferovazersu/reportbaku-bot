@@ -11920,7 +11920,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 108,
+  "count": 109,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20553,38 +20553,45 @@
   "id": "20261210-171945-u",
   "kind": "news",
   "created": "2026-12-10T13:19:45.546317+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "“TikTok”da qeyri-etik ifadələr işlədən daha bir nəfər TUTULDU\n\nCanlı yayım zamanı izləyicilərin ünvanına əxlaq normalarına zidd ifadələr səsləndirən N. Şirəliyev polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə o, inzibati qaydada həbs edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAITl2sapug7Ccf-XkPgYPCliD8dcKAKAALyIWsbj9DZSCUfOzaYWMCtAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "“TikTok”da qeyri-etik ifadələr işlədən daha bir nəfər TUTULDU\n\nCanlı yayım zamanı izləyici",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "TikTok-da qeyri-etik ifadələr işlədən şəxs saxlanılıb",
+  "summary": "Canlı yayımda əxlaq normalarına zidd ifadələr işlədən N. Şirəliyev polis tərəfindən saxlanılıb. Məhkəmənin qərarı ilə o, inzibati qaydada həbs olunub.",
+  "caption_text": "Sosial şəbəkələrdə qeyri-etik ifadələr işlədən şəxs barəsində hüquqi tədbir görülüb. \"TikTok\" platformasında açdığı canlı yayım zamanı izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirən N. Şirəliyev polis əməkdaşları tərəfindən saxlanılıb.\n\nMəhkəmənin qərarına əsasən, həmin şəxs inzibati qaydada həbs edilib. Hüquq-mühafizə orqanları tərəfindən bu kimi halların qarşısının alınması istiqamətində tədbirlər davam etdirilir.",
+  "voiceover": "TikTok-da canlı yayım zamanı qeyri-etik ifadələr işlədən şəxs saxlanılıb. N. Şirəliyev izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirdiyi üçün polis tərəfindən tutulub. Məhkəmənin qərarı ilə o, inzibati qaydada həbs edilib.",
+  "hashtags": [
+   "#TikTok",
+   "#Polis",
+   "#Həbs",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "TikTok"
+  ],
   "source_note": "",
   "source_title": "“TikTok”da qeyri-etik ifadələr işlədən daha bir nəfər TUTULDU\n\nCanlı yayım zamanı izləyicilərin ünvanına əxlaq normaları",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Sosial şəbəkələrdə qeyri-etik ifadələr işlədən şəxs barəsində hüquqi tədbir görülüb. \n\n\"TikTok\" platformasında açdığı canlı yayım zamanı izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirən N. Şirəliyev polis əməkdaşları tərəfindən saxlanılıb. Aparılan araşdırmalardan sonra məsələ məhkəməyə çıxarılıb.\n\nMəhkəmənin qərarına əsasən, həmin şəxs inzibati qaydada həbs edilib. Qanunvericiliyin tələblərinə zidd hərəkətlərə yol verən şəxslərin müəyyən edilərək məsuliyyətə cəlb olunması istiqamətində tədbirlər davam etdirilir.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-10T13:19:54.411981+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "\"Beniz\" ləqəbli tiktokerin cəzası qüvvədə saxlanıldı",
   "summary": "Hədə-qorxu ilə pul tələb etməkdə təqsirləndirilən Aybəniz Xəlilovanın apellyasiya şikayətinə baxılıb. Məhkəmə onun 10 il 3 aylıq həbs cəzasını dəyişdirməyib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "\"Beniz\" ləqəbli tiktokerin cəzası qüvvədə saxlanıldı\n\n\"Beniz\" ləqəbli tiktoker Aybəniz Xəlilovanın apellyasiya şikayəti üzrə məhkəmə prosesi başa çatıb. Bakı Apellyasiya Məhkəməsi birinci instansiya məhkəməsinin çıxardığı hökmü dəyişməz saxlayıb.\n\nİddiaya görə, tiktoker 836 min manat pul tələb etməkdə ittiham olunub. O, Cinayət Məcəlləsinin hədə-qorxu ilə tələb etmə və xuliqanlıq maddələri ilə məsuliyyətə cəlb edilib.\n\nNəticədə Xəlilovanın 10 il 3 aylıq həbs cəzası qüvvədə qalıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beniz #tiktoker #məhkəmə #xəbərlər",
+  "caption": "\"Beniz\" ləqəbli tiktokerin cəzası qüvvədə saxlanıldı\n\n\"Beniz\" ləqəbli tiktoker Aybəniz Xəlilovanın apellyasiya şikayəti üzrə məhkəmə prosesi başa çatıb. Bakı Apellyasiya Məhkəməsi birinci instansiya məhkəməsinin çıxardığı hökmü dəyişməz saxlayıb.\n\nİddiaya görə, tiktoker 836 min manat pul tələb etməkdə ittiham olunub. O, Cinayət Məcəlləsinin hədə-qorxu ilə tələb etmə və xuliqanlıq maddələri ilə məsuliyyətə cəlb edilib.\n\nNəticədə Xəlilovanın 10 il 3 aylıq həbs cəzası qüvvədə qalıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/456\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beniz #tiktoker #məhkəmə #xəbərlər",
   "tg_caption": "🚨 \"Beniz\" ləqəbli tiktoker Aybəniz Xəlilovanın apellyasiya şikayəti üzrə qərar verilib. Bakı Apellyasiya Məhkəməsi birinci instansiya məhkəməsinin hökmünü qüvvədə saxlayıb.\n\nİttihama görə, tiktoker hədə-qorxu ilə 836 min manat pul tələb etməkdə təqsirləndirilib. Ona qarşı Cinayət Məcəlləsinin hədə-qorxu ilə tələb etmə və xuliqanlıq maddələri irəli sürülüb.\n\nApellyasiya şikayətinin təmin edilməməsi ilə Xəlilovanın 10 il 3 aylıq həbs cəzası dəyişdirilməyib.",
   "custom_source": "",
   "src_name": "",
@@ -20599,6 +20606,37 @@
     "type": "photo"
    }
   ],
-  "cover": "20261210-171832-u-r.jpg"
+  "cover": "20261210-171832-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/456",
+  "published_at": "2026-12-10T13:22:11.164683+00:00",
+  "instagram_id": "17993753783871799",
+  "permalink": "https://www.instagram.com/reel/DgxP94sO6Gv/"
+ },
+ {
+  "created": "2026-12-10T13:23:24.742375+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "TikTok-da qeyri-etik ifadələr işlədən şəxs saxlanılıb",
+  "summary": "Canlı yayımda əxlaq normalarına zidd ifadələr işlədən N. Şirəliyev polis tərəfindən saxlanılıb. Məhkəmənin qərarı ilə o, inzibati qaydada həbs olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "TikTok-da qeyri-etik ifadələr işlədən şəxs saxlanılıb\n\nSosial şəbəkələrdə qeyri-etik ifadələr işlədən şəxs barəsində hüquqi tədbir görülüb. \"TikTok\" platformasında açdığı canlı yayım zamanı izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirən N. Şirəliyev polis əməkdaşları tərəfindən saxlanılıb.\n\nMəhkəmənin qərarına əsasən, həmin şəxs inzibati qaydada həbs edilib. Hüquq-mühafizə orqanları tərəfindən bu kimi halların qarşısının alınması istiqamətində tədbirlər davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TikTok #Polis #Həbs #Xəbərlər",
+  "tg_caption": "🚨 Sosial şəbəkələrdə qeyri-etik ifadələr işlədən şəxs barəsində hüquqi tədbir görülüb. \n\n\"TikTok\" platformasında açdığı canlı yayım zamanı izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirən N. Şirəliyev polis əməkdaşları tərəfindən saxlanılıb. Aparılan araşdırmalardan sonra məsələ məhkəməyə çıxarılıb.\n\nMəhkəmənin qərarına əsasən, həmin şəxs inzibati qaydada həbs edilib. Qanunvericiliyin tələblərinə zidd hərəkətlərə yol verən şəxslərin müəyyən edilərək məsuliyyətə cəlb olunması istiqamətində tədbirlər davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261210-171945-u-r",
+  "kind": "reel",
+  "video": "20261210-171945-u-r.mp4",
+  "voiceover": "TikTok-da canlı yayım zamanı qeyri-etik ifadələr işlədən şəxs saxlanılıb. N. Şirəliyev izləyicilərin ünvanına əxlaq normalarına zidd sözlər səsləndirdiyi üçün polis tərəfindən tutulub. Məhkəmənin qərarı ilə o, inzibati qaydada həbs edilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAITl2sapug7Ccf-XkPgYPCliD8dcKAKAALyIWsbj9DZSCUfOzaYWMCtAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261210-171945-u-r.jpg"
  }
 ]
