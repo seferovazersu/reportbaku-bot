@@ -13736,7 +13736,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 94,
+  "count": 95,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -21414,14 +21414,14 @@
  },
  {
   "created": "2026-12-10T02:59:12.246623+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İranda məktəblər və universitetlər onlayn təhsilə keçir",
   "summary": "İranda qrip infeksiyasının yayılması və enerjiyə qənaət məqsədilə bir sıra əyalətlərdə təhsil müəssisələri distant rejimə keçirilib. Bəzi bölgələrdə isə tədris müvəqqəti dayandırılıb və turistik məkanlar bağlanıb.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/iranda-mektebler-ve-universitetler-onlayn-tehsile-kecir-531386",
   "sensitive": true,
-  "caption": "İranda məktəblər və universitetlər onlayn təhsilə keçir\n\nİranda qrip infeksiyasının sürətlə yayılması və enerji istehlakına qənaət edilməsi zərurəti səbəbindən bir sıra əyalətlərdə təhsil müəssisələrinin fəaliyyətinə məhdudiyyətlər tətbiq olunub. Şimali Xorasan valiliyinin rəsmi bəyanatına əsasən, əyalətdəki məktəb və universitetlər dekabrın 21-dək distant təhsil rejiminə keçirilib. Eyni zamanda, Kərəc Xarəzmi Universiteti, Qəzvin İmam Xomeyni Universiteti, Gülüstan əyalətindəki təhsil ocaqları və Səbzəvar Tibb Elmləri Universitetində də dərslər onlayn davam edəcək. Semnan əyalətində isə kəskin soyuq hava dalğasına hazırlıq məqsədilə təhsil ocaqları dekabrın 21-dək bağlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #təhsil #onlayntehsil #qrip",
+  "caption": "İranda məktəblər və universitetlər onlayn təhsilə keçir\n\nİranda qrip infeksiyasının sürətlə yayılması və enerji istehlakına qənaət edilməsi zərurəti səbəbindən bir sıra əyalətlərdə təhsil müəssisələrinin fəaliyyətinə məhdudiyyətlər tətbiq olunub. Şimali Xorasan valiliyinin rəsmi bəyanatına əsasən, əyalətdəki məktəb və universitetlər dekabrın 21-dək distant təhsil rejiminə keçirilib. Eyni zamanda, Kərəc Xarəzmi Universiteti, Qəzvin İmam Xomeyni Universiteti, Gülüstan əyalətindəki təhsil ocaqları və Səbzəvar Tibb Elmləri Universitetində də dərslər onlayn davam edəcək. Semnan əyalətində isə kəskin soyuq hava dalğasına hazırlıq məqsədilə təhsil ocaqları dekabrın 21-dək bağlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/441\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #təhsil #onlayntehsil #qrip",
   "tg_caption": "🏛 İranda qrip infeksiyasının sürətlə yayılması və enerjiyə qənaət edilməsi zərurəti fonunda bir sıra əyalətlərdə təhsil müəssisələrinin fəaliyyətinə məhdudiyyətlər qoyulub.\n\nŞimali Xorasan valiliyinin bəyanatına görə, epidemiyanın qarşısını almaq və enerji sərfiyyatını tənzimləmək üçün əyalətdəki ibtidai və orta məktəblər, liseylər, həmçinin universitetlər dekabrın 21-dək onlayn təhsil rejiminə keçirilib. Kərəc Xarəzmi Universiteti və Qəzvin İmam Xomeyni Universitetində də tədris prosesi həmin tarixədək distant formada davam edəcək.\n\nBundan əlavə, Gülüstan əyalətindəki bütün təhsil ocaqları və Səbzəvar Tibb Elmləri Universiteti dekabrın 16-dək distant rejimdə fəaliyyət göstərəcək. Semnan əyalətində isə gözlənilən kəskin soyuq hava dalğasına görə bütün məktəblər, ali təhsil müəssisələri və tələbə yataqxanaları dekabrın 21-dək bağlanıb. Qəzvində həmçinin turistik məkanlar və muzeylər dekabrın 11-dək ziyarətçilər üçün bağlı qalacaq.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -21436,7 +21436,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261210-065324-01-r.jpg"
+  "cover": "20261210-065324-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/441",
+  "published_at": "2026-12-10T03:02:46.329233+00:00",
+  "instagram_id": "17923679988530034",
+  "permalink": "https://www.instagram.com/reel/DgwJGOCN87K/"
  },
  {
   "created": "2026-12-10T02:59:29.523830+00:00",
