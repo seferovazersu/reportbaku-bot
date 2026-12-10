@@ -20794,5 +20794,57 @@
   "published_at": "2026-12-10T19:21:59.839085+00:00",
   "instagram_id": "18082272089768330",
   "permalink": "https://www.instagram.com/reel/Dgx5I-EvOnd/"
+ },
+ {
+  "id": "20261211-003548-u",
+  "kind": "news",
+  "created": "2026-12-10T20:35:48.857986+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Paytaxtın bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq\n\nBakının Nəsimi rayonunda təmir işləri ilə əlaqədar nəqliyyatın hərəkətinə müvəqqəti məhdudiyyət qoyulacaq.\nAAYDA-nın məlumatına görə, dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yolda hərəkət məhdudlaşdırılacaq.\nMəhdudiyyət yalnız köməkçi yola şamil olunacaq, əsas yolda hərəkət sərbəst olacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITx2sbCk5VrA1gnOSq_gOXZueVyvYSAALdHmsbj9DhSPGXzWgZSquMAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxtın bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq\n\nBakının Nəsimi rayonunda ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Paytaxtın bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq\n\nBakının Nəsimi rayonunda təmir işləri ilə əlaqədar nəql",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261211-003549-u",
+  "kind": "news",
+  "created": "2026-12-10T20:35:49.409162+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "\"Azərbaycan gözəli\" müsabiqəsindən iddialara cavab\n\n\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısının \"Şou Prodakşn\" MMC olduğu və şirkətin Ramiz Alıyevə məxsusluğu ilə bağlı iddialara aydınlıq gətirilib.\n\nTəşkilatçılar layihənin \"Şou Prodakşn\" MMC ilə heç bir əlaqəsinin olmadığını bildiriblər.\n\nQeyd olunub ki, layihəni \"Rich Events Group\" təşkil edib, rəhbəri isə Cavid Zamanlı olub. Təşkilatçılar layihəyə aidiyyəti olmayan şəxslərin adlarının əsassız hallandırılmamasını xahiş ediblər.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITyGsbDNzkYAtZx9EyKSyBf7PjBrFsAAL8Hmsbj9DhSEWQV6Zwt8tcAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "\"Azərbaycan gözəli\" müsabiqəsindən iddialara cavab\n\n\"Azərbaycan gözəli - 2026\" müsabiqəsin",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "\"Azərbaycan gözəli\" müsabiqəsindən iddialara cavab\n\n\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısının \"Şou Prodak",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
