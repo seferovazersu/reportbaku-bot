@@ -11264,7 +11264,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 116,
+  "count": 118,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20519,24 +20519,29 @@
  },
  {
   "created": "2026-12-10T20:37:10.098136+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq",
   "summary": "Nəsimi rayonunda aparılacaq təmir işləri səbəbindən yollarda hərəkətə məhdudiyyət qoyulacaq. Dəyişiklik dekabrın 12-si səhər saatlarından etibarən qüvvəyə minəcək.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakının bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq\n\nBakının Nəsimi rayonunda təmir işləri ilə əlaqədar nəqliyyatın hərəkətinə müvəqqəti məhdudiyyət qoyulacaq. Qurumun məlumatına görə, dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yolda hərəkət məhdudlaşdırılacaq.\n\nQeyd edək ki, məhdudiyyət yalnız köməkçi yola şamil olunacaq. Əsas yolda isə nəqliyyat vasitələrinin hərəkəti sərbəst şəkildə davam edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Nəsimirayonu #nəqliyyat #yoltəmiri",
+  "caption": "Bakının bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq\n\nBakının Nəsimi rayonunda təmir işləri ilə əlaqədar nəqliyyatın hərəkətinə müvəqqəti məhdudiyyət qoyulacaq. Qurumun məlumatına görə, dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yolda hərəkət məhdudlaşdırılacaq.\n\nQeyd edək ki, məhdudiyyət yalnız köməkçi yola şamil olunacaq. Əsas yolda isə nəqliyyat vasitələrinin hərəkəti sərbəst şəkildə davam edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/465\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Nəsimirayonu #nəqliyyat #yoltəmiri",
   "tg_caption": "🚗 Bakının Nəsimi rayonunda aparılacaq təmir işləri ilə əlaqədar nəqliyyatın hərəkətinə müvəqqəti məhdudiyyət tətbiq olunacaq. \n\nDekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yolda hərəkət məhdudlaşdırılacaq. Sürücülərin nəzərinə çatdırılır ki, məhdudiyyət yalnız köməkçi yola şamil olunacaq. Əsas yolda isə nəqliyyat vasitələrinin hərəkəti üçün heç bir maneə olmayacaq və gediş-gəliş sərbəst təmin ediləcək.",
   "custom_source": "",
   "src_name": "",
   "id": "20261211-003548-u-p",
   "kind": "post",
-  "image": "posts/20261211-003548-u-p.jpg"
+  "image": "posts/20261211-003548-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/465",
+  "published_at": "2026-12-10T20:38:14.659306+00:00",
+  "instagram_id": "18661181227056928",
+  "permalink": "https://www.instagram.com/p/DgyB6mJExTI/"
  },
  {
   "created": "2026-12-10T20:37:10.098136+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakının bir rayonunda nəqliyyatın hərəkəti məhdudlaşdırılacaq",
   "summary": "Nəsimi rayonunda aparılacaq təmir işləri səbəbindən yollarda hərəkətə məhdudiyyət qoyulacaq. Dəyişiklik dekabrın 12-si səhər saatlarından etibarən qüvvəyə minəcək.",
@@ -20549,28 +20554,37 @@
   "src_name": "",
   "id": "20261211-003548-u-s",
   "kind": "story",
-  "image": "posts/20261211-003548-u-s.jpg"
+  "image": "posts/20261211-003548-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-10T20:38:33.152790+00:00",
+  "instagram_id": "18082856588406843",
+  "permalink": ""
  },
  {
   "created": "2026-12-10T20:37:39.393098+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısı iddialara cavab verib",
   "summary": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin \"Şou Prodakşn\" MMC-yə aidiyyəti olmadığı açıqlanıb. Təşkilatçılar layihənin \"Rich Events Group\" tərəfindən həyata keçirildiyini bildiriblər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısı iddialara cavab verib\n\n\"Azərbaycan gözəli - 2026\" müsabiqəsi ətrafında yayılan iddialara aydınlıq gətirilib. Təşkilatçılar layihənin \"Şou Prodakşn\" MMC və Ramiz Alıyevlə heç bir əlaqəsinin olmadığını bəyan ediblər.\n\nVerilən məlumata görə, tədbirin təşkilatçısı \"Rich Events Group\" olub və quruma Cavid Zamanlı rəhbərlik edib. Təşkilatçılar layihəyə aidiyyəti olmayan şəxslərin adlarının əsassız şəkildə hallandırılmamasını xahiş ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Azərbaycangözəli #ŞouProdakşn #RichEventsGroup",
+  "caption": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısı iddialara cavab verib\n\n\"Azərbaycan gözəli - 2026\" müsabiqəsi ətrafında yayılan iddialara aydınlıq gətirilib. Təşkilatçılar layihənin \"Şou Prodakşn\" MMC və Ramiz Alıyevlə heç bir əlaqəsinin olmadığını bəyan ediblər.\n\nVerilən məlumata görə, tədbirin təşkilatçısı \"Rich Events Group\" olub və quruma Cavid Zamanlı rəhbərlik edib. Təşkilatçılar layihəyə aidiyyəti olmayan şəxslərin adlarının əsassız şəkildə hallandırılmamasını xahiş ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/466\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Azərbaycangözəli #ŞouProdakşn #RichEventsGroup",
   "tg_caption": "🏛 \"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısı ilə bağlı səslənən iddialara aydınlıq gətirilib. Təşkilatçılar layihənin \"Şou Prodakşn\" MMC və Ramiz Alıyevlə heç bir əlaqəsinin olmadığını bildiriblər.\n\nAçıqlamada qeyd olunub ki, müsabiqə \"Rich Events Group\" tərəfindən təşkil edilib. Bu qurumun rəhbəri isə Cavid Zamanlı olub.\n\nTəşkilatçılar ictimaiyyətə müraciət edərək layihəyə aidiyyəti olmayan şəxslərin adlarının əsassız olaraq hallandırılmamasını xahiş ediblər.",
   "custom_source": "",
   "src_name": "",
   "id": "20261211-003549-u-p",
   "kind": "post",
-  "image": "posts/20261211-003549-u-p.jpg"
+  "image": "posts/20261211-003549-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/466",
+  "published_at": "2026-12-10T20:38:53.129508+00:00",
+  "instagram_id": "18104648651432352",
+  "permalink": "https://www.instagram.com/p/DgyB-mUk0Fd/"
  },
  {
   "created": "2026-12-10T20:37:39.393098+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin təşkilatçısı iddialara cavab verib",
   "summary": "\"Azərbaycan gözəli - 2026\" müsabiqəsinin \"Şou Prodakşn\" MMC-yə aidiyyəti olmadığı açıqlanıb. Təşkilatçılar layihənin \"Rich Events Group\" tərəfindən həyata keçirildiyini bildiriblər.",
@@ -20583,6 +20597,36 @@
   "src_name": "",
   "id": "20261211-003549-u-s",
   "kind": "story",
-  "image": "posts/20261211-003549-u-s.jpg"
+  "image": "posts/20261211-003549-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-10T20:39:07.863737+00:00",
+  "instagram_id": "18088875773336279",
+  "permalink": ""
+ },
+ {
+  "id": "20261211-003757-u",
+  "kind": "news",
+  "created": "2026-12-10T20:37:57.848603+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi baş verib.\n\nOxu. Az \"Unikal\"a istinadən xəbər verir ki, ədliyyə naziri Fərid Əhmədovun əmri ilə xidmətin maliyyə işləri üzrə rəis müavini vəzifəsinə 32 yaşlı Sadiq Hüseynov təyin edilib.\n\nQeyd edək ki, S.Hüseynov daha əvvəl Ədliyyə Nazirliyinin Maliyyə Təminatı İdarəsinin rəis müavini vəzifəsində çalışıb.\nMənbə: oxu.az",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAITy2sbDXeVvJ0Ya1nOwL_bRpONhe2YAAIIH2sbj9DhSFWRW4nouz1UAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Fərid Əhmədov 32 yaşlı Sadiq Hüseynova yüksək vəzifə verdi\n\nƏdliyyə Nazirliyinin Penitensiar Xidmətində kadr dəyişikliyi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
