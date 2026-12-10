@@ -11706,7 +11706,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 110,
+  "count": 113,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20535,14 +20535,14 @@
  },
  {
   "created": "2026-12-10T14:06:55.394961+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DSX-nin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağı verilib",
   "summary": "Dövlət Sərhəd Xidmətinin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağının təqdim olunması ilə əlaqədar təntənəli mərasim təşkil edilib. Tədbirdə DSX rəisi Elçin Quliyev bayrağı hərbi hissənin komandirinə təhvil verib və xidmətdə fərqlənən hərbçilər təltif olunublar.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/military/dsx-nin-xususi-hava-emeliyyatlari-quvveleri-komandanligina-doyus-bayragi-teqdim-edilib-video-1021456",
   "sensitive": false,
-  "caption": "DSX-nin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağı verilib\n\nDövlət Sərhəd Xidmətinin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağının təqdim edilməsi münasibətilə təntənəli mərasim təşkil olunub. Keçirilən tədbirdə Dövlət Himni səsləndirilib, Ümummilli Lider Heydər Əliyevin və şəhidlərin xatirəsi bir dəqiqəlik sükutla yad edilib. Çıxışlarda Prezident İlham Əliyevin diqqəti sayəsində DSX-nin aviasiya potensialının gücləndirildiyi, sərhədlərin mühafizəsində hava komponentinin mühüm rol oynadığı bildirilib. Mərasim çərçivəsində Dövlət Sərhəd Xidmətinin rəisi general-polkovnik Elçin Quliyev Döyüş bayrağını hərbi hissənin komandirinə təqdim edib. Xidməti-döyüş fəaliyyətində fərqlənən bir qrup hərbi qulluqçu isə mükafatlandırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DSX #DöyüşBayrağı #XüsusiHavaƏməliyyatları #Hərbçilər",
+  "caption": "DSX-nin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağı verilib\n\nDövlət Sərhəd Xidmətinin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağının təqdim edilməsi münasibətilə təntənəli mərasim təşkil olunub. Keçirilən tədbirdə Dövlət Himni səsləndirilib, Ümummilli Lider Heydər Əliyevin və şəhidlərin xatirəsi bir dəqiqəlik sükutla yad edilib. Çıxışlarda Prezident İlham Əliyevin diqqəti sayəsində DSX-nin aviasiya potensialının gücləndirildiyi, sərhədlərin mühafizəsində hava komponentinin mühüm rol oynadığı bildirilib. Mərasim çərçivəsində Dövlət Sərhəd Xidmətinin rəisi general-polkovnik Elçin Quliyev Döyüş bayrağını hərbi hissənin komandirinə təqdim edib. Xidməti-döyüş fəaliyyətində fərqlənən bir qrup hərbi qulluqçu isə mükafatlandırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/458\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DSX #DöyüşBayrağı #XüsusiHavaƏməliyyatları #Hərbçilər",
   "tg_caption": "🎖 Dövlət Sərhəd Xidmətinin Xüsusi Hava Əməliyyatları Qüvvələri Komandanlığına Döyüş bayrağının təqdim olunması ilə əlaqədar təntənəli mərasim keçirilib.\n\nTədbir Dövlət Himninin səsləndirilməsi ilə başlayıb, Ümummilli Lider Heydər Əliyevin və şəhidlərin əziz xatirəsi bir dəqiqəlik sükutla yad edilib. Çıxışlarda ölkə rəhbərliyinin qayğısı sayəsində DSX-nin aviasiya potensialının gücləndirildiyi və sərhədlərin mühafizəsində hava komponentinin əhəmiyyəti vurğulanıb.\n\nMərasimdə general-polkovnik Elçin Quliyev Döyüş bayrağını hərbi hissənin komandirinə təqdim edib. Sonda xidməti-döyüş fəaliyyətində fərqlənən bir qrup hərbi qulluqçu təltif olunub.",
   "custom_source": "",
   "src_name": "APA",
@@ -20557,18 +20557,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261210-180410-01-r.jpg"
+  "cover": "20261210-180410-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/458",
+  "published_at": "2026-12-10T14:10:00.523466+00:00",
+  "instagram_id": "18027919955712387",
+  "permalink": "https://www.instagram.com/reel/DgxVcgGOwm8/"
  },
  {
   "created": "2026-12-10T14:07:20.974715+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Putin Elvira Nabiullinanın namizədliyini dəstəkləməyə hazırdır",
   "summary": "Rusiya prezidenti Vladimir Putin Mərkəzi Bankın rəhbəri Elvira Nabiullinanın yenidən həmin vəzifəyə namizəd olacağı təqdirdə onu dəstəkləyəcəyini bildirib. O, tənzimləyici qurumun fəaliyyətini peşəkar və səmərəli qiymətləndirib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1379689.html",
   "sensitive": false,
-  "caption": "Putin Elvira Nabiullinanın namizədliyini dəstəkləməyə hazırdır\n\nRusiya prezidenti Vladimir Putin Mərkəzi Bankın Direktorlar Şurasının sədri Elvira Nabiullinanın gələcək fəaliyyəti ilə bağlı sualı cavablandırıb. Dövlət başçısı qeyd edib ki, əgər belə bir sual yaranarsa, o, Nabiullinanın namizədliyini dəstəkləyəcək. Həmçinin prezident Mərkəzi Bankın işini peşəkar və səmərəli adlandırıb. Tədbir zamanı Putin Mərkəzi Bankın uçot dərəcəsinin tənzimlənməsi prosesinə müdaxilə etməməyə çalışdığını etiraf edib. O, tənzimləyici orqanın müstəqil olduğunu və böyük səlahiyyətlərə malik olduğunu vurğulayıb. Analitik Dmitri Qolubovskinin qiymətləndirməsinə görə isə Rusiya Bankı 2027-ci ilin birinci yarısında əsas uçot dərəcəsini azaltmayacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Putin #ElviraNabiullina #Rusiya #MərkəziBank",
+  "caption": "Putin Elvira Nabiullinanın namizədliyini dəstəkləməyə hazırdır\n\nRusiya prezidenti Vladimir Putin Mərkəzi Bankın Direktorlar Şurasının sədri Elvira Nabiullinanın gələcək fəaliyyəti ilə bağlı sualı cavablandırıb. Dövlət başçısı qeyd edib ki, əgər belə bir sual yaranarsa, o, Nabiullinanın namizədliyini dəstəkləyəcək. Həmçinin prezident Mərkəzi Bankın işini peşəkar və səmərəli adlandırıb. Tədbir zamanı Putin Mərkəzi Bankın uçot dərəcəsinin tənzimlənməsi prosesinə müdaxilə etməməyə çalışdığını etiraf edib. O, tənzimləyici orqanın müstəqil olduğunu və böyük səlahiyyətlərə malik olduğunu vurğulayıb. Analitik Dmitri Qolubovskinin qiymətləndirməsinə görə isə Rusiya Bankı 2027-ci ilin birinci yarısında əsas uçot dərəcəsini azaltmayacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/459\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Putin #ElviraNabiullina #Rusiya #MərkəziBank\n\nMənbə: Sia.az",
   "tg_caption": "🏛 Rusiya prezidenti Vladimir Putin Mərkəzi Bankın Direktorlar Şurasının sədri Elvira Nabiullinanın gələcək taleyi ilə bağlı sualı cavablandırıb. \n\nDövlət başçısı bildirib ki, əgər belə bir sual yaranarsa, o, Nabiullinanın namizədliyini dəstəkləyəcək. O, Mərkəzi Bankın peşəkar və səmərəli işlədiyini vurğulayıb. Putin uçot dərəcəsinin tənzimlənməsi prosesinə müdaxilə etməməyə çalışdığını və tənzimləyicini kənar müdaxilələrdən qoruduğunu qeyd edib. Prezident indiyə qədər görülən işlərin düzgün olduğunu əlavə edib. Analitik Dmitri Qolubovskinin fikrincə, Rusiya Bankı 2027-ci ilin birinci yarısında əsas uçot dərəcəsini azaltmayacaq.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -20583,18 +20588,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261210-180410-02-r.jpg"
+  "cover": "20261210-180410-02-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/459",
+  "published_at": "2026-12-10T14:10:41.108641+00:00",
+  "instagram_id": "18159397864549834",
+  "permalink": "https://www.instagram.com/reel/DgxVhO4OPeL/"
  },
  {
   "created": "2026-12-10T14:07:48.208360+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tikinti şirkətindən maaşını ala bilməyən vətəndaş məhkəməyə müraciət edib",
   "summary": "Sabir Cəfərov \"M-House Construction\" MMC-də işlədiyi müddətdə əməkhaqqının verilmədiyini bildirib. Dövlət Əmək Müfəttişliyi Xidməti tərəfindən şirkət barəsində inzibati tənbeh tədbiri tətbiq olunub.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/tehsil-odenisim-ucun-1-aydan-cox-isledim-6-gunun-maasini-verdiler-aciqlama-531406",
   "sensitive": false,
-  "caption": "Tikinti şirkətindən maaşını ala bilməyən vətəndaş məhkəməyə müraciət edib\n\nSabir Cəfərov təhsilhaqqını ödəmək üçün Zəngilan rayonunun Cahangirbəyli kəndində yerləşən obyektlərdə elektrik işləri gördüyünü bildirib. Onun sözlərinə görə, ümumilikdə 43 gün çalışmasına baxmayaraq, yalnız 6 günlük əməkhaqqını alıb və əmək müqaviləsi bağlanmayıb. Şikayətçi digər işçilərin də pulunun ödənilmədiyini iddia edib. Dövlət Əmək Müfəttişliyi Xidməti tərəfindən aparılan araşdırma zamanı qanunvericiliyin pozulduğu müəyyən edilib və işəgötürən cərimələnib. Hüquqlarının bərpası üçün məhkəməyə müraciət edən vətəndaş prosesin davam etdiyini qeyd edib. Şirkət isə iddiaları rədd edərək həmin dövrdə ərazidə hər hansı fəaliyyət göstərmədiklərini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Məhkəmə #ƏməkMüfəttişliyi #Xəbərlər",
+  "caption": "Tikinti şirkətindən maaşını ala bilməyən vətəndaş məhkəməyə müraciət edib\n\nSabir Cəfərov təhsilhaqqını ödəmək üçün Zəngilan rayonunun Cahangirbəyli kəndində yerləşən obyektlərdə elektrik işləri gördüyünü bildirib. Onun sözlərinə görə, ümumilikdə 43 gün çalışmasına baxmayaraq, yalnız 6 günlük əməkhaqqını alıb və əmək müqaviləsi bağlanmayıb. Şikayətçi digər işçilərin də pulunun ödənilmədiyini iddia edib. Dövlət Əmək Müfəttişliyi Xidməti tərəfindən aparılan araşdırma zamanı qanunvericiliyin pozulduğu müəyyən edilib və işəgötürən cərimələnib. Hüquqlarının bərpası üçün məhkəməyə müraciət edən vətəndaş prosesin davam etdiyini qeyd edib. Şirkət isə iddiaları rədd edərək həmin dövrdə ərazidə hər hansı fəaliyyət göstərmədiklərini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/460\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Məhkəmə #ƏməkMüfəttişliyi #Xəbərlər",
   "tg_caption": "🏛 Vətəndaş tikinti şirkətindən əməkhaqqını ala bilmədiyi üçün hüquq-mühafizə orqanlarına və məhkəməyə müraciət edib.\n\nSabir Cəfərov Zəngilan rayonunun Cahangirbəyli kəndində yerləşən qeyri-yaşayış binalarında 43 gün elektrik işləri gördüyünü, lakin ona yalnız 6 günlük maaş verildiyini iddia edib. Onun sözlərinə görə, ümumilikdə 1295 manat məbləğində əməkhaqqı ödənilməyib və onunla əmək müqaviləsi bağlanmayıb. Şikayətçi həmçinin digər işçilərin də eyni problemlə üzləşdiyini vurğulayıb.\n\nDövlət Əmək Müfəttişliyi Xidməti aparılan araşdırmadan sonra qanun pozuntusu faktını aşkar edib və şirkət barəsində inzibati tənbeh tədbiri tətbiq olunub. Məsələ ilə bağlı \"M-House Construction\" MMC isə səsləndirilən iddiaların həqiqəti əks etdirmədiyini və həmin dövrdə fəaliyyət göstərmədiklərini açıqlayıb.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -20609,6 +20619,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261210-180410-03-r.jpg"
+  "cover": "20261210-180410-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/460",
+  "published_at": "2026-12-10T14:12:20.736228+00:00",
+  "instagram_id": "18096715808243695",
+  "permalink": "https://www.instagram.com/reel/DgxVtdmgdXl/"
  }
 ]
