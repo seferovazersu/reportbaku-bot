@@ -19635,5 +19635,31 @@
   "published_at": "2026-12-11T21:08:01.234527+00:00",
   "instagram_id": "18081147935755038",
   "permalink": ""
+ },
+ {
+  "id": "20261212-010923-u",
+  "kind": "news",
+  "created": "2026-12-11T21:09:23.168308+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Kəlbəcərdə tikintidə işləyənlər arasında kütləvi zəhərlənmə: Ölənlər var\n\nKəlbəcərin İstisu qəsəbəsində kütləvi zəhərlənmə baş verib. Hadisə nəticəsində iki nəfər ölüb.\n\nOxu. Az-ın məlumatına görə, tikintidə çalışanların olduğu bildirilən 10-a yaxın şəxs zəhərlənmə diaqnozu ilə Gəncədəki xəstəxanalardan birinə çatdırılıb.\nDigər zərərçəkənlərin müalicəsi davam edir.\n\nZəhərlənmənin səbəbi hələlik məlum deyil, faktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUkGscZn6lCCnnqNMMijTwl0SEIKORAAKHIGsbJdfoSL8TpGdpiDACAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Kəlbəcərdə tikintidə işləyənlər arasında kütləvi zəhərlənmə: Ölənlər var\n\nKəlbəcərin İstis",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Kəlbəcərdə tikintidə işləyənlər arasında kütləvi zəhərlənmə: Ölənlər var\n\nKəlbəcərin İstisu qəsəbəsində kütləvi zəhərlən",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
