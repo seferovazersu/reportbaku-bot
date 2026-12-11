@@ -8048,7 +8048,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 151,
+  "count": 152,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19674,7 +19674,7 @@
  },
  {
   "created": "2026-12-11T21:10:13.059286+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kəlbəcərdə tikintidə işləyənlər arasında kütləvi zəhərlənmə baş verib",
   "summary": "Kəlbəcərin İstisu qəsəbəsində baş verən kütləvi zəhərlənmə nəticəsində iki nəfər həyatını itirib. Tikintidə çalışan təxminən 10 nəfər Gəncədə xəstəxanaya yerləşdirilib, araşdırma aparılır.",
@@ -19696,6 +19696,10 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-010923-u-r.jpg"
+  "cover": "20261212-010923-u-r.jpg",
+  "with_source": true,
+  "published_at": "2026-12-11T21:12:02.291519+00:00",
+  "instagram_id": "18661768465010864",
+  "permalink": "https://www.instagram.com/reel/Dg0qjRIBRkh/"
  }
 ]
