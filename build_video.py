@@ -293,7 +293,7 @@ def probe_duration(path):
         return None
 
 
-def extract_pcm(video, rate=24000, max_secs=90):
+def extract_pcm(video, rate=24000, max_secs=180):
     """Videonun öz səsini PCM kimi çıxarır; səs yoxdursa None."""
     try:
         r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(video), "-vn", "-t", str(max_secs),
@@ -495,7 +495,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     if inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
         vd = probe_duration(inset["path"])
         if vd:
-            total = max(total, min(vd, 90.0))          # video səs bitəndən sonra da öz müddəti qədər davam etsin
+            total = max(total, min(vd, 180.0))          # video səs bitəndən sonra da öz müddəti qədər davam etsin
             tail = total - lead - speech
     n_frames = int(total * FPS)
     date = date or baku_today()

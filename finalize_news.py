@@ -103,11 +103,11 @@ def extract_frame(video, out, second=1):
         and Path(out).exists()
 
 
-def transcode_carousel(src, out):
+def transcode_carousel(src, out, start=0.0):
     """Karusel üçün video: 4:5 (1080x1350), kəsilmədən sığdırılır (bulanıq fon), H.264/AAC, ≤58 san."""
     flt = ("[0:v]split[a][b];[a]scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350,boxblur=25:3[bg];"
            "[b]scale=1080:1350:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p")
-    return run_ffmpeg(["-i", str(src), "-t", "58", "-filter_complex", flt, "-r", "30",
+    return run_ffmpeg(["-ss", str(start), "-i", str(src), "-t", "58", "-filter_complex", flt, "-r", "30",
                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)])
 
@@ -120,7 +120,7 @@ def photo_45(src, out):
     return True
 
 
-def montage(items, out, photo_secs=4, video_secs=8):
+def montage(items, out, photo_secs=4, video_secs=None):
     """Bir neçə şəkil/videonu ardıcıl göstərən tam eni klip (Reels pəncərəsi üçün). items: [(yol, 'photo'|'video')]."""
     W, H = 1080, 1060
     flt = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=25:3[bg];"
@@ -130,7 +130,10 @@ def montage(items, out, photo_secs=4, video_secs=8):
     segs = []
     for i, (path, typ) in enumerate(items):
         seg = folder / ("seg%d.mp4" % i)
-        pre = ["-loop", "1", "-t", str(photo_secs), "-i", str(path)] if typ == "photo" else ["-t", str(video_secs), "-i", str(path)]
+        if typ == "photo":
+            pre = ["-loop", "1", "-t", str(photo_secs), "-i", str(path)]
+        else:
+            pre = (["-t", str(video_secs)] if video_secs else []) + ["-i", str(path)]
         if run_ffmpeg(pre + ["-filter_complex", flt, "-an", "-c:v", "libx264", "-preset", "veryfast",
                              "-crf", "23", "-r", "24", str(seg)]):
             segs.append(seg)
@@ -255,10 +258,14 @@ def build_for(e, pending):
             pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
             if photo_45(ph, pth):
                 items.append({"type": "image", "path": str(pth).replace("\\", "/")})
+        import math
+        from build_video import probe_duration
         for n, vd in enumerate(videos, 1):
-            name = "%s-k%d.mp4" % (base, n)
-            if transcode_carousel(vd, VIDEOS_DIR / name):
-                items.append({"type": "video", "file": name})
+            dur = probe_duration(vd) or 58.0
+            for k in range(max(1, math.ceil(dur / 58.0))):
+                name = "%s-k%d_%d.mp4" % (base, n, k + 1)
+                if transcode_carousel(vd, VIDEOS_DIR / name, start=k * 58.0):
+                    items.append({"type": "video", "file": name})
         items = items[:10]
         if len(items) > 1:
             kid = base + "-k"
@@ -447,12 +454,25 @@ def rebuild_mode(r, pending):
     _BV.TTS_PURPOSE = "rejim"
     folder = INCOMING / r["id"]
     folder.mkdir(parents=True, exist_ok=True)
-    info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
-                         data={"file_id": r["src_video_file_id"]}, timeout=60).json().get("result")
-    if not info:
+    fids = r.get("media_fids") or [{"file_id": r["src_video_file_id"], "type": "video"}]
+    ordered = []
+    for n, m in enumerate(fids, 1):
+        info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
+                             data={"file_id": m["file_id"]}, timeout=60).json().get("result")
+        if not info:
+            continue
+        ext = os.path.splitext(info["file_path"])[1] or (".jpg" if m["type"] == "photo" else ".mp4")
+        path = folder / ("%d%s" % (n, ext))
+        path.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
+        ordered.append((str(path), m["type"]))
+    if not ordered:
         raise RuntimeError("Video Telegram-dan alınmadı (20 MB-dan böyük ola bilər)")
     src = folder / "src.mp4"
-    src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
+    if len(ordered) >= 2:
+        if not montage(ordered, src):
+            raise RuntimeError("Videolar birləşdirilmədi")
+    else:
+        src = Path(ordered[0][0])
     out = VIDEOS_DIR / r["video"]
     vo = r.get("voiceover", "") or r.get("headline", "")
     mode = r.get("rebuild_mode")
