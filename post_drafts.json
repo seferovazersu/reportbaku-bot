@@ -1,114 +1,60 @@
 [
   {
     "category": "CƏMİYYƏT",
-    "headline": "Ramana sakinləri yol və kanalizasiya problemindən şikayətlənirlər",
-    "summary": "Bakının Sabunçu rayonunun Ramana qəsəbəsində yolların yararsız vəziyyəti narazılıq yaradıb. Sakinlər ərazidə kanalizasiya probleminin də olduğunu bildirirlər.",
-    "caption_text": "Bakı şəhərinin Sabunçu rayonunda yerləşən Ramana qəsəbəsinin Gülçülük sovxozu adlanan ərazisində yaşayan sakinlər yolun acınacaqlı vəziyyətindən şikayətlənirlər. Qeyd olunur ki, mövcud şərait vətəndaşların gündəlik hərəkətini çətinləşdirib. Ərazidə yol problemi ilə yanaşı, kanalizasiya məsələsi də narahatlıq doğuran amillər sırasındadır. Sakinlər yaranmış vəziyyətin aradan qaldırılması üçün müvafiq tədbirlərin görülməsini gözləyirlər.",
-    "voiceover": "Bakının Ramana qəsəbəsində yolun yararsız vəziyyəti sakinlərin narazılığına səbəb olub. Gülçülük sovxozu adlanan ərazidə, həmçinin kanalizasiya problemi də yaşanır. Vətəndaşlar yaranmış çətinliklərin aradan qaldırılmasını xahiş edirlər.",
-    "tg_caption": "🚨 Bakı şəhərinin Sabunçu rayonu Ramana qəsəbəsinin Gülçülük sovxozu adlanan ərazisində yolun acınacaqlı vəziyyəti sakinlərin ciddi narazılığına səbəb olub.\n\nVətəndaşlar yolların yararsız vəziyyətdə olmasından və kanalizasiya problemindən əziyyət çəkdiklərini bildirirlər. Mövcud durum ərazidə hərəkəti çətinləşdirib və sakinlərin gündəlik həyatına mənfi təsir göstərir. Sakinlər problemlərin həlli üçün aidiyyəti qurumların diqqətini gözləyirlər.",
-    "mood": "narahat",
+    "headline": "Sabah magistral yollarda duman və buzlanma olacağı gözlənilir",
+    "summary": "Dekabrın 12-də magistral yollarda görünüş məsafəsinin məhdudlaşacağı gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına görə, bəzi dağlıq və dağətəyi rayonlarda yollar buz bağlaya bilər.",
+    "caption_text": "Sabah ölkə ərazisinin bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, duman səbəbindən görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq. Həmçinin gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlaması ehtimalı var. Sürücülərdən yollarda diqqətli və ehtiyatlı olmaları xahiş edilir.",
+    "voiceover": "Sabah magistral yollarda dumanlı hava şəraiti ilə əlaqədar görünüş məsafəsinin 500-1000 metrədək məhdudlaşacağı gözlənilir. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlaması ehtimalı var.",
+    "tg_caption": "🚗 Sabah magistral avtomobil yollarında müşahidə ediləcək hava şəraiti ilə bağlı proqnoz açıqlanıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına əsasən, dekabrın 12-də ölkə ərazisinin bəzi yerlərində dumanlı hava şəraiti hökm sürəcək. Bu səbəbdən magistral yollarda görünüş məsafəsinin 500-1000 metrədək məhdudlaşacağı gözlənilir.\n\nBundan əlavə, gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlayacağı ehtimal olunur. Sürücülərdən sürət həddinə əməl etmələri və ehtiyatlı davranmaları tövsiyə edilir.",
+    "mood": "ehtiyatlı",
     "hashtags": [
-      "#Ramana",
-      "#Sabunçu",
-      "#Bakı",
-      "#YolProblemi"
+      "#magistralyol",
+      "#duman",
+      "#buzlanma",
+      "#havaproqnozu",
+      "#xeberler"
     ],
     "image_url": null,
-    "source_title": "Ramana sakinlərinin yol və kanalizasiya problemi: \"Təcili yardım da əraziyə gələ bilmir\" - Video",
+    "source_title": "Sabah magistral avtomobil yollarında müşahidə ediləcək vəziyyət açıqlanıb",
     "visual_keywords": [
-      "damaged road",
-      "residential area",
-      "baku suburb"
+      "foggy highway",
+      "icy mountain road",
+      "driving in fog"
     ],
     "highlight": [
-      "Ramana"
-    ],
-    "source_note": "Mənbə: Oxu.az",
-    "link": "https://oxu.az/cemiyyet/ramana-sakinlerinin-yol-ve-kanalizasiya-problemi-tecili-yardim-da-eraziye-gele-bilmir-video",
-    "sensitive": false
-  },
-  {
-    "category": "İQTİSADİYYAT",
-    "headline": "\"Brent\" markalı neftin qiyməti 84,85 dollara düşüb",
-    "summary": "Dünya bazarlarında \"Brent\" və WTI markalı neftin qiymətində kəskin ucuzlaşma qeydə alınıb. Qiymətlərin enməsi İsraildə yeni hökumətin formalaşması və geosiyasi gözləntilərlə əlaqədardır.",
-    "caption_text": "Dünya bazarlarında xammal qiymətlərində enmə müşahidə olunur. Bakı vaxtı ilə saat 16:00-a olan məlumata görə, \"Brent\" markalı neftin fevral fyuçersləri 6 faiz azalaraq bir barel üçün 84,85 dollar təşkil edib. Bu göstərici avqustun 26-dan bəri ən aşağı səviyyədir. Eyni zamanda, WTI markalı neftin yanvar fyuçersləri 5,84 faiz ucuzlaşaraq bir barel üçün 77,13 dollara enib.\n\nMütəxəssislərin qiymətləndirməsinə görə, qiymətlərin ucuzlaşması İsraildə yeni hökumətin formalaşması, Baş nazir dəyişikliyi və ABŞ Nümayəndələr Palatasının İrana qarşı hərbi əməliyyatların məhdudlaşdırılmasına dair səsvermə keçirməsi fonunda baş verib. Analitiklər qeyd edirlər ki, bu dəyişikliklər mart ayından bəri bazarı dəstəkləyən geosiyasi risklərdən qaynaqlanan qiymət əlavəsinin azalmasına səbəb olub.",
-    "voiceover": "\"Brent\" markalı neftin qiyməti ucuzlaşaraq bir barel üçün 84,85 dollara düşüb. Bu, avqustun 26-dan bəri qeydə alınan ən aşağı göstəricidir. WTI markalı neftin bir bareli isə 77,13 dollara enib. Qiymətlərin enməsi İsraildə yeni hökumətin formalaşması və geosiyasi gözləntilərlə əlaqələndirilir.",
-    "tg_caption": "💰 Dünya bazarlarında \"Brent\" və WTI markalı neftin qiyməti ucuzlaşıb.\n\nMəlumatlara əsasən, \"Brent\" markalı neftin fevral fyuçersləri 6 faiz azalaraq bir barel üçün 84,85 dollara düşüb. WTI markalı neftin yanvar fyuçersləri isə 5,84 faiz ucuzlaşaraq bir barel üçün 77,13 dollara enib. Qiymətlərin enməsi avqustun 26-dan bəri ən aşağı hədd kimi qeydə alınıb.\n\nEkspertlər bildirirlər ki, ucuzlaşma İsraildə yeni hökumətin formalaşması, Baş nazir dəyişikliyi və ABŞ Nümayəndələr Palatasının İrana qarşı hərbi əməliyyatların məhdudlaşdırılması ilə bağlı səsverməsindən sonra baş verib. \"Phillip Nova\" şirkətinin bazar təhlili şöbəsinin rəhbəri Priyanka Saçdeva bildirib: \"Heç bir hadisə münaqişənin dərhal başa çatacağına və ya Hörmüz boğazı vasitəsilə neft axınının normallaşacağına zəmanət vermir\". Analitiklər bazarlardakı azalmanın münaqişənin bitməsi ilə deyil, sülh gözləntiləri ilə əlaqədar olduğunu vurğulayırlar.",
-    "mood": "neytral",
-    "hashtags": [
-      "#neft",
-      "#iqtisadiyyat",
-      "#brent",
-      "#birja"
-    ],
-    "image_url": null,
-    "source_title": "\"Brent\" markalı neftin qiyməti ucuzlaşmaqda davam edir (YENİLƏNİB)",
-    "visual_keywords": [
-      "oil refinery",
-      "stock market charts",
-      "crude oil pipeline"
-    ],
-    "highlight": [
-      "Brent",
-      "84,85 dollara"
-    ],
-    "source_note": "Mənbə: Trend.az",
-    "link": "https://az.trend.az/other/world/4256424.html",
-    "sensitive": false
-  },
-  {
-    "category": "İQTİSADİYYAT",
-    "headline": "Birbank müştərilərə kredit ödəniş tarixini dəyişmək imkanı yaradıb",
-    "summary": "Birbank tətbiqində aktiv krediti olan müştərilər ödəniş tarixini öz şəxsi büdcələrinə uyğun olaraq dəyişə bilərlər. Proses SİMA İmza vasitəsilə rəsmiləşdirilir.",
-    "caption_text": "Birbank müştərilərinə kredit ödəniş tarixini sərbəst tənzimləmək üçün yeni funksionallıq təqdim edib. Artıq aktiv krediti olan şəxslər ödəniş gününü öz əməkhaqqı tarixinə uyğunlaşdıra bilərlər.\n\nBunun üçün bank filialına getməyə ehtiyac yoxdur. Bütün əməliyyatlar Birbank tətbiqi vasitəsilə həyata keçirilir və SİMA İmza ilə təsdiqlənir. Yeni imkan yalnız müəyyən şərtlərə cavab verən kreditlərə şamil olunur.",
-    "voiceover": "Birbank müştərilərinə kredit ödəniş tarixini dəyişmək imkanı təqdim edir. İndi istifadəçilər ödəniş gününü əməkhaqqı tarixinə uyğunlaşdıra bilərlər. Bütün proses Birbank tətbiqində həyata keçirilir və SİMA İmza vasitəsilə təsdiqlənir.",
-    "tg_caption": "💳 Birbank istifadəçilərə kredit ödəniş tarixini dəyişmək imkanı verən yeni funksionallıq istifadəyə verib.\n\nArtıq aktiv krediti olan müştərilər ödəniş gününü şəxsi büdcələrinə və gəlir tarixinə uyğunlaşdıra bilərlər. Proses üçün bank filialına getməyə ehtiyac yoxdur, bütün addımlar Birbank tətbiqində yerinə yetirilir.\n\nMüştəri mövcud cədvəli nəzərdən keçirərək yeni tarix seçir və əvvəlki cədvəllə müqayisə edir. Dəyişiklik SİMA İmza vasitəsilə təsdiqləndikdən sonra qüvvəyə minir. Qeyd edək ki, bu imkan aktiv invoysu, gecikməsi, restrukturizasiyası olan, zaminlə rəsmiləşdirilən və ya sonuncu aylıq ödənişi qalan kreditlərə şamil olunmur. Hər kredit müqaviləsi üzrə bu dəyişikliyi yalnız bir dəfə etmək mümkündür.",
-    "mood": "neytral",
-    "hashtags": [
-      "#Birbank",
-      "#Kredit",
-      "#İqtisadiyyat",
-      "#Bank"
-    ],
-    "image_url": null,
-    "source_title": "Kredit ödənişinin tarixini özünüzə uyğun seçin -",
-    "visual_keywords": [
-      "mobile banking application",
-      "digital payment interface"
-    ],
-    "highlight": [
-      "Birbank"
-    ],
-    "source_note": "Mənbə: Metbuat.az",
-    "link": "https://metbuat.az/news/1568521/kredit-odenisinin-tarixini-ozunuze-uygun-secin.html",
-    "sensitive": false
-  },
-  {
-    "category": "HADİSƏ",
-    "headline": "Bakıda çökmüş yol örtüyü bərpa olundu",
-    "summary": "Paytaxtın Məhəmməd Araz küçəsində dağılan yol örtüyü bərpa edilib. Azərbaycan Avtomobil Yolları Dövlət Agentliyi ərazidəki problemlə bağlı tədbir görüb.",
-    "caption_text": "Bakıda nəqliyyat infrastrukturunda yaranmış problem aradan qaldırılıb. Paytaxtın Məhəmməd Araz küçəsində hava şəraiti və digər fiziki təsirlər səbəbindən asfalt-beton örtüyünün üst qatında lokal dağılma baş verib və çuxur yaranmışdı.\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyindən bildirilib ki, qurum məsələdən xəbərdar olub və dərhal əraziyə baxış keçirilib. Aparılan işlərin nəticəsində yol örtüyünün zədələnmiş hissəsinin bərpası tam təmin olunub.",
-    "voiceover": "Bakıda, Məhəmməd Araz küçəsində çökmüş yol örtüyü bərpa edilib. Azərbaycan Avtomobil Yolları Dövlət Agentliyindən bildirilib ki, hava şəraiti və digər fiziki təsirlər səbəbindən ərazidə lokal dağılma baş veribmiş. Qurum tərəfindən dərhal baxış keçirilərək yolun zədələnmiş hissəsi bərpa olunub.",
-    "tg_caption": "🚨 Bakıda çökmüş yol örtüyü bərpa olundu.\n\nPaytaxtın Məhəmməd Araz küçəsində asfalt-beton örtüyünün üst aşınma qatında lokal dağılma baş verib və çuxur yaranmışdı. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin açıqlamasına görə, hava şəraiti və digər fiziki təsirlər nəticəsində yaranan problem dərhal nəzarətə götürülüb.\n\nƏraziyə baxış keçirildikdən sonra qısa müddətdə zədələnmiş hissənin bərpası təmin edilib və nəqliyyatın təhlükəsiz hərəkəti üçün şərait yaradılıb.",
-    "mood": "neytral",
-    "hashtags": [
-      "#Bakı",
-      "#YolTəmiri",
-      "#AAYDA",
-      "#Xəbərlər"
-    ],
-    "image_url": null,
-    "source_title": "Bakıda çökmüş yol örtüyü bərpa olundu",
-    "visual_keywords": [
-      "road repair asphalt Baku",
-      "street infrastructure repair work"
-    ],
-    "highlight": [
-      "Bakıda",
-      "yol örtüyü"
+      "magistral yollarda",
+      "duman"
     ],
     "source_note": "Mənbə: Day.az",
-    "link": "https://news.day.az/azerinews/1880835.html",
+    "link": "https://news.day.az/azerinews/1880918.html",
+    "sensitive": false
+  },
+  {
+    "category": "CƏMİYYƏT",
+    "headline": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
+    "summary": "Paytaxtın bir sıra küçə və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, yollarda yaranan vəziyyətlə əlaqədar nəqliyyat vasitələrinin hərəkətində çətinliklər qeydə alınır.",
+    "caption_text": "Paytaxtın bir sıra əsas küçə və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, şəhərin müxtəlif istiqamətlərində, o cümlədən Fətəli xan Xoyski, Tbilisi və Heydər Əliyev prospektlərində nəqliyyat vasitələrinin hərəkətində çətinliklər yaranıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları və hərəkət istiqamətlərini buna uyğun tənzimləmələri xahiş olunur.\n\nQurum şəhər yollarındakı vəziyyəti diqqətdə saxlayır.",
+    "voiceover": "Bakının bir sıra küçə və prospektlərində avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, əsas magistrallarda və mərkəzi yollarda nəqliyyat vasitələrinin hərəkətində çətinliklər yaranıb.",
+    "tg_caption": "🚗 Paytaxtın bir sıra küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, Fətəli xan Xoyski prospekti, Tbilisi prospekti, Üzeyir Hacıbəyli küçəsi, Yusif Səfərov küçəsi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti və digər əsas istiqamətlərdə avtomobillərin hərəkətində çətinliklər qeydə alınıb. Yaranmış vəziyyətlə əlaqədar sürücülərdən diqqətli olmaları və alternativ yollardan istifadə etmələri tövsiyə olunur. Mütəxəssislər şəhər daxilində hərəkət edərkən sıxlığı nəzərə almağın vacibliyini bildirirlər.",
+    "mood": "narahat",
+    "hashtags": [
+      "#Bakı",
+      "#Nəqliyyat",
+      "#YolSıxlığı",
+      "#NİİM"
+    ],
+    "image_url": null,
+    "source_title": "Bakıda 17 yolda tıxac var",
+    "visual_keywords": [
+      "baku traffic jam",
+      "cars on city street",
+      "urban transport"
+    ],
+    "highlight": [
+      "Bakı"
+    ],
+    "source_note": "Mənbə: Publika",
+    "link": "https://publika.az/news/neqliyyat/652658.html",
     "sensitive": false
   }
 ]
