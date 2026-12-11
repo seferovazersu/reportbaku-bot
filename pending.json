@@ -9368,7 +9368,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 143,
+  "count": 144,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20433,14 +20433,14 @@
  },
  {
   "created": "2026-12-11T15:38:29.576946+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah magistral yollarda duman və buzlanma olacağı gözlənilir",
   "summary": "Dekabrın 12-də magistral yollarda görünüş məsafəsinin məhdudlaşacağı gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına görə, bəzi dağlıq və dağətəyi rayonlarda yollar buz bağlaya bilər.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1880918.html",
   "sensitive": false,
-  "caption": "Sabah magistral yollarda duman və buzlanma olacağı gözlənilir\n\nSabah ölkə ərazisinin bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, duman səbəbindən görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq. Həmçinin gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlaması ehtimalı var. Sürücülərdən yollarda diqqətli və ehtiyatlı olmaları xahiş edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #magistralyol #duman #buzlanma #havaproqnozu",
+  "caption": "Sabah magistral yollarda duman və buzlanma olacağı gözlənilir\n\nSabah ölkə ərazisinin bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, duman səbəbindən görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq. Həmçinin gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlaması ehtimalı var. Sürücülərdən yollarda diqqətli və ehtiyatlı olmaları xahiş edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/492\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #magistralyol #duman #buzlanma #havaproqnozu",
   "tg_caption": "🚗 Sabah magistral avtomobil yollarında müşahidə ediləcək hava şəraiti ilə bağlı proqnoz açıqlanıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına əsasən, dekabrın 12-də ölkə ərazisinin bəzi yerlərində dumanlı hava şəraiti hökm sürəcək. Bu səbəbdən magistral yollarda görünüş məsafəsinin 500-1000 metrədək məhdudlaşacağı gözlənilir.\n\nBundan əlavə, gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlayacağı ehtimal olunur. Sürücülərdən sürət həddinə əməl etmələri və ehtiyatlı davranmaları tövsiyə edilir.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -20455,7 +20455,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-193202-01-r.jpg"
+  "cover": "20261211-193202-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/492",
+  "published_at": "2026-12-11T15:44:29.302278+00:00",
+  "instagram_id": "18110774609528771",
+  "permalink": "https://www.instagram.com/reel/Dg0FDE0zw3a/"
  },
  {
   "created": "2026-12-11T15:38:57.867946+00:00",
