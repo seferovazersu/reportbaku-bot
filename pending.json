@@ -19708,7 +19708,12 @@
   "created": "2026-12-11T21:17:28.681901+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUmmscaiMCzkz69nAXvXsIiK2ClwPyAAKSIGsbJdfoSEEVY91ZTB-5AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq",
   "summary": "Bürclər üzrə cari günün astroloji proqnozu açıqlanıb. Proqnozda karyera, maliyyə və şəxsi münasibətlərlə bağlı müxtəlif tövsiyələr verilib.",
@@ -19728,7 +19733,8 @@
   "source_title": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq",
   "link": "https://publika.az/news/qoroskop/652693.html",
   "sensitive": false,
-  "card_id": 5269
+  "card_id": 5269,
+  "card_sent": true
  },
  {
   "id": "20261212-011728-02",
@@ -19736,7 +19742,12 @@
   "created": "2026-12-11T21:17:28.681901+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUm2scaj0PWgcyxPxPdbiKDjF6JeN0AAKTIGsbJdfoSDOlUJ1YC8ziAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı",
   "summary": "Qış aylarında yollarda buzlanma riskinə qarşı sürücülərə avtomobilin texniki vəziyyətini yoxlamaq tövsiyə olunur. Hərəkət zamanı sürət həddini azaltmaq və ara məsafəsini artırmaq vacibdir.",
@@ -19757,13 +19768,14 @@
   "source_title": "Buzlu yolda təhlükəsiz sürmək üçün",
   "link": "https://metbuat.az/news/1568514/buzlu-yolda-tehlukesiz-surmek-ucun.html",
   "sensitive": true,
-  "card_id": 5270
+  "card_id": 5270,
+  "card_sent": true
  },
  {
   "id": "20261212-011728-03",
   "kind": "news",
   "created": "2026-12-11T21:17:28.681901+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -19786,13 +19798,14 @@
   "source_title": "Сегодня - день памяти Общенационального лидера Гейдара Алиева",
   "link": "https://news.day.az/politics/1880959.html",
   "sensitive": false,
-  "card_id": 5271
+  "card_id": 5271,
+  "raw_text": ""
  },
  {
   "id": "20261212-011728-04",
   "kind": "news",
   "created": "2026-12-11T21:17:28.681901+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -19815,6 +19828,7 @@
   "source_title": "İşğal edilmiş ərazilərin sakinləri Putindən nə istəyirlər? - Baku TV",
   "link": "https://baku.tv/dunyaa/isgal-edilmis-erazilerin-sakinleri-putinden-ne-isteyirler-baku-tv",
   "sensitive": true,
-  "card_id": 5272
+  "card_id": 5272,
+  "raw_text": ""
  }
 ]
