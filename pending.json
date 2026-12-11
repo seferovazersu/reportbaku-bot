@@ -5866,10 +5866,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19566,26 +19564,67 @@
   "id": "20261212-010352-u",
   "kind": "news",
   "created": "2026-12-11T21:03:52.819923+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür.\n\n“Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib. Onun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb.\n\n Ulu Öndərin ən böyük arzularından biri Azərbaycanın ərazi bütövlüyünün və suverenliyinin bərpası idi. Bu vəsiyyət Prezident, Müzəffər Ali Baş Komandan İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi.\n\nBu gün yumruq kimi birləşən, güclü və qalib Azərbaycan xalqı unudulmaz liderini ehtiramla yad edir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIUimscZRfg5aczQMjL98Nhrd5l24CnAAJ9IGsbJdfoSKbhfjz8EzE7AQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliy",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür",
+  "summary": "Bu gün müasir Azərbaycanın banisi və Ümummilli Lideri Heydər Əliyevin anım günüdür. Xalq onun xatirəsini ehtiramla yad edir, həyatını Vətənə həsr etdiyini vurğulayır.",
+  "caption_text": "Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür. “Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib.\n\nOnun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb. Ulu Öndərin ən böyük arzularından biri ölkənin ərazi bütövlüyünün və suverenliyinin bərpası idi.\n\nBu vəsiyyət Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən güclü və qalib xalq unudulmaz liderini dərin ehtiramla yad edir.",
+  "voiceover": "Bu gün müasir Azərbaycanın memarı və Ümummilli Lideri Heydər Əliyevin anım günüdür. Ulu Öndər bütün həyatını xalqına və Vətəninə həsr edib. Onun uzaqgörən siyasəti ölkənin inkişaf təməllərini formalaşdırıb. Vəsiyyət edilən ərazi bütövlüyü isə tarixi Zəfər nəticəsində təmin olunub.",
+  "hashtags": [
+   "#HeydərƏliyev",
+   "#AnımGünü",
+   "#Azərbaycan",
+   "#UluÖndər"
+  ],
+  "highlight": [
+   "Heydər Əliyev",
+   "anım günü"
+  ],
   "source_note": "",
   "source_title": "Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür.\n\n“Azərbayca",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür.\n\n“Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib. Onun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb.\n\nUlu Öndərin ən böyük arzularından biri Azərbaycanın ərazi bütövlüyünün və suverenliyinin bərpası idi. Bu vəsiyyət Prezident, Müzəffər Ali Baş Komandan İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən, güclü və qalib Azərbaycan xalqı unudulmaz liderini ehtiramla yad edir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-11T21:06:43.494575+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür",
+  "summary": "Bu gün müasir Azərbaycanın banisi və Ümummilli Lideri Heydər Əliyevin anım günüdür. Xalq onun xatirəsini ehtiramla yad edir, həyatını Vətənə həsr etdiyini vurğulayır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür\n\nBu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür. “Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib.\n\nOnun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb. Ulu Öndərin ən böyük arzularından biri ölkənin ərazi bütövlüyünün və suverenliyinin bərpası idi.\n\nBu vəsiyyət Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən güclü və qalib xalq unudulmaz liderini dərin ehtiramla yad edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HeydərƏliyev #AnımGünü #UluÖndər",
+  "tg_caption": "🏛 Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür.\n\n“Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib. Onun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb.\n\nUlu Öndərin ən böyük arzularından biri Azərbaycanın ərazi bütövlüyünün və suverenliyinin bərpası idi. Bu vəsiyyət Prezident, Müzəffər Ali Baş Komandan İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən, güclü və qalib Azərbaycan xalqı unudulmaz liderini ehtiramla yad edir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-010352-u-p",
+  "kind": "post",
+  "image": "posts/20261212-010352-u-p.jpg"
+ },
+ {
+  "created": "2026-12-11T21:06:43.494575+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür",
+  "summary": "Bu gün müasir Azərbaycanın banisi və Ümummilli Lideri Heydər Əliyevin anım günüdür. Xalq onun xatirəsini ehtiramla yad edir, həyatını Vətənə həsr etdiyini vurğulayır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür\n\nBu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür. “Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib.\n\nOnun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb. Ulu Öndərin ən böyük arzularından biri ölkənin ərazi bütövlüyünün və suverenliyinin bərpası idi.\n\nBu vəsiyyət Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən güclü və qalib xalq unudulmaz liderini dərin ehtiramla yad edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #HeydərƏliyev #AnımGünü #UluÖndər",
+  "tg_caption": "🏛 Bu gün müasir Azərbaycanın memarı, xalqımızın Ümummilli Lideri, dahi şəxsiyyət Heydər Əliyevin anım günüdür.\n\n“Azərbaycan durduqca mən var olacağam” deyən Ulu Öndər bütün həyatını xalqına və Vətəninə xidmətə həsr edib. Onun qətiyyətli addımları, uzaqgörən siyasəti, polad iradəsi və misilsiz dövlətçilik təcrübəsi müstəqil Azərbaycanın gələcək inkişafının möhkəm təməllərini formalaşdırıb.\n\nUlu Öndərin ən böyük arzularından biri Azərbaycanın ərazi bütövlüyünün və suverenliyinin bərpası idi. Bu vəsiyyət Prezident, Müzəffər Ali Baş Komandan İlham Əliyevin rəhbərliyi ilə Azərbaycan Ordusunun tarixi Zəfəri nəticəsində gerçəkləşdi. Bu gün yumruq kimi birləşən, güclü və qalib Azərbaycan xalqı unudulmaz liderini ehtiramla yad edir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-010352-u-s",
+  "kind": "story",
+  "image": "posts/20261212-010352-u-s.jpg"
  }
 ]
