@@ -10538,7 +10538,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 132,
+  "count": 133,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20839,14 +20839,14 @@
  },
  {
   "created": "2026-12-11T06:02:12.088669+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Maldiv adalarında qasırğa təhlükəsi səbəbindən 5600-dən çox insan təxliyə edilib",
   "summary": "Maldiv adalarında qasırğa təhlükəsi yaranıb. Təhlükə ilə əlaqədar 5600-dən çox insan təxliyə olunub və ölkədə milli fəlakət vəziyyəti elan edilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Maldiv adalarında qasırğa təhlükəsi səbəbindən 5600-dən çox insan təxliyə edilib\n\nMaldiv adalarında qasırğa təhlükəsi yaranıb. Təhlükə səbəbindən ölkə ərazisində 5600-dən çox insan təhlükəsiz yerlərə köçürülüb.\n\nBaş verən hadisə ilə əlaqədar ölkə Prezidenti tərəfindən milli fəlakət vəziyyəti elan olunub. Aidiyyəti qurumlar tərəfindən təhlükəsizlik tədbirləri həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Maldiv #qasırğa #təxliyə #dünya",
+  "caption": "Maldiv adalarında qasırğa təhlükəsi səbəbindən 5600-dən çox insan təxliyə edilib\n\nMaldiv adalarında qasırğa təhlükəsi yaranıb. Təhlükə səbəbindən ölkə ərazisində 5600-dən çox insan təhlükəsiz yerlərə köçürülüb.\n\nBaş verən hadisə ilə əlaqədar ölkə Prezidenti tərəfindən milli fəlakət vəziyyəti elan olunub. Aidiyyəti qurumlar tərəfindən təhlükəsizlik tədbirləri həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/481\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Maldiv #qasırğa #təxliyə #dünya",
   "tg_caption": "🚨 Maldiv adalarında qasırğa təhlükəsi yaranıb və bu səbəbdən 5600-dən çox insan təxliyə edilib.\n\nYaranmış təhlükəli vəziyyətlə əlaqədar ölkə Prezidenti tərəfindən milli fəlakət vəziyyəti elan edilib. Regionda təhlükəsizlik tədbirləri davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -20865,6 +20865,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261211-100118-u-r.jpg"
+  "cover": "20261211-100118-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/481",
+  "published_at": "2026-12-11T06:24:49.835610+00:00",
+  "instagram_id": "17984024496144135",
+  "permalink": "https://www.instagram.com/reel/DgzE_9Hhrrq/"
  }
 ]
