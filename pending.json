@@ -8048,7 +8048,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 152,
+  "count": 154,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19831,14 +19831,14 @@
  },
  {
   "created": "2026-12-11T21:27:44.904028+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq",
   "summary": "Bürclər üzrə cari günün astroloji proqnozu açıqlanıb. Proqnozda karyera, maliyyə və şəxsi münasibətlərlə bağlı müxtəlif tövsiyələr verilib.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/qoroskop/652693.html",
   "sensitive": false,
-  "caption": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq\n\nGünün astroloji proqnozu təqdim edilib. Hazırlanan məlumata görə, müxtəlif bürc nümayəndələrini karyera, təhsil, maliyyə və şəxsi münasibətlər sahəsində müəyyən yeniliklər gözləyir. Proqnozda hər bir bürcün xüsusiyyətlərinə uyğun olaraq qərarlar qəbul etmək, planlı addımlar atmaq və ünsiyyətə diqqət yetirmək tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #burcler #ulduzfali #qoroskop",
+  "caption": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq\n\nGünün astroloji proqnozu təqdim edilib. Hazırlanan məlumata görə, müxtəlif bürc nümayəndələrini karyera, təhsil, maliyyə və şəxsi münasibətlər sahəsində müəyyən yeniliklər gözləyir. Proqnozda hər bir bürcün xüsusiyyətlərinə uyğun olaraq qərarlar qəbul etmək, planlı addımlar atmaq və ünsiyyətə diqqət yetirmək tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/500\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #burcler #ulduzfali #qoroskop",
   "tg_caption": "✨ Günün astroloji proqnozu açıqlanıb. Məlumata görə, qarşıdakı saatlarda bürclərin həyatında müxtəlif yeniliklər gözlənilir.\n\nProqnozda karyera hədəfləri, maliyyə planlaması, təhsil və şəxsi münasibətlər sahəsində atılacaq addımlar, eləcə də gözlənilən imkanlar yer alıb.",
   "custom_source": "",
   "src_name": "Publika",
@@ -19853,18 +19853,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-011728-01-r.jpg"
+  "cover": "20261212-011728-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/500",
+  "published_at": "2026-12-11T21:29:05.083391+00:00",
+  "instagram_id": "18207693025332135",
+  "permalink": "https://www.instagram.com/reel/Dg0sf-IO8W3/"
  },
  {
   "created": "2026-12-11T21:27:57.173311+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı",
   "summary": "Qış aylarında yollarda buzlanma riskinə qarşı sürücülərə avtomobilin texniki vəziyyətini yoxlamaq tövsiyə olunur. Hərəkət zamanı sürət həddini azaltmaq və ara məsafəsini artırmaq vacibdir.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568514/buzlu-yolda-tehlukesiz-surmek-ucun.html",
   "sensitive": true,
-  "caption": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı\n\nQış aylarında havaların soyuması və şaxta yollarda buzlanma riskini artırır. Bu cür şəraitdə avtomobilin yolla təması zəifləyir, əyləc məsafəsi uzanır və qəza ehtimalı yüksəlir. Sürücülər yola çıxmazdan əvvəl təkərlərin vəziyyətini, əyləc sistemini və işıqları yoxlamalıdırlar. Hərəkət zamanı sürət yol və hava şəraitinə uyğun seçilməlidir. Öndəki nəqliyyat vasitəsi ilə ara məsafəsini adi şəraitlə müqayisədə bir neçə dəfə artırmaq lazımdır. Xüsusilə körpülərdə, estakadalarda, tunel çıxışlarında və dağlıq yollarda buzlanma təhlükəsi daha yüksəkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #buzluyol #qis #suruculer #xeber",
+  "caption": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı\n\nQış aylarında havaların soyuması və şaxta yollarda buzlanma riskini artırır. Bu cür şəraitdə avtomobilin yolla təması zəifləyir, əyləc məsafəsi uzanır və qəza ehtimalı yüksəlir. Sürücülər yola çıxmazdan əvvəl təkərlərin vəziyyətini, əyləc sistemini və işıqları yoxlamalıdırlar. Hərəkət zamanı sürət yol və hava şəraitinə uyğun seçilməlidir. Öndəki nəqliyyat vasitəsi ilə ara məsafəsini adi şəraitlə müqayisədə bir neçə dəfə artırmaq lazımdır. Xüsusilə körpülərdə, estakadalarda, tunel çıxışlarında və dağlıq yollarda buzlanma təhlükəsi daha yüksəkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/501\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #buzluyol #qis #suruculer #xeber",
   "tg_caption": "❄️ Qış aylarında yollarda yaranan buzlanma sürücülər üçün əlavə çətinliklər və təhlükələr yaradır. Şaxtalı hava şəraitində avtomobilin yolla təması zəifləyir və əyləc məsafəsi əhəmiyyətli dərəcədə uzanır.\n\nSürücülərə yola çıxmazdan əvvəl avtomobilin təkərlərini, əyləc sistemini və şüşətəmizləyiciləri yoxlamaq tövsiyə olunur. Havanın temperaturu 7 dərəcədən aşağı düşdükdə qış təkərlərindən istifadə edilməsi məqsədəuyğundur. Həmçinin avtomobildə isti geyim, kürək və yedək ipinin saxlanılması vacibdir.\n\nYol hərəkəti zamanı sürəti hava şəraitinə uyğun tənzimləmək, ara məsafəsini bir neçə dəfə artırmaq lazımdır. Körpülər, estakadalar, tunel çıxışları və kölgəli ərazilərdə buz örtüyü daha uzun müddət qaldığı üçün bu hissələrdə xüsusilə diqqətli olmaq tələb olunur. Hava şəraitinin kəskin pisləşdiyi və zərurət olmadığı hallarda səfərin təxirə salınması tövsiyə edilir.",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -19879,6 +19884,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-011728-02-r.jpg"
+  "cover": "20261212-011728-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/501",
+  "published_at": "2026-12-11T21:29:46.494281+00:00",
+  "instagram_id": "18049587728838393",
+  "permalink": "https://www.instagram.com/reel/Dg0skSqNYoI/"
  }
 ]
