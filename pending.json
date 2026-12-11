@@ -5866,9 +5866,9 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 2,
+  "count": 4,
   "by": {
-   "reel": 2
+   "reel": 4
   },
   "limit": 30
  },
@@ -19706,14 +19706,9 @@
   "id": "20261212-011728-01",
   "kind": "news",
   "created": "2026-12-11T21:17:28.681901+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIUmmscaiMCzkz69nAXvXsIiK2ClwPyAAKSIGsbJdfoSEEVY91ZTB-5AQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq",
   "summary": "Bürclər üzrə cari günün astroloji proqnozu açıqlanıb. Proqnozda karyera, maliyyə və şəxsi münasibətlərlə bağlı müxtəlif tövsiyələr verilib.",
@@ -19734,20 +19729,19 @@
   "link": "https://publika.az/news/qoroskop/652693.html",
   "sensitive": false,
   "card_id": 5269,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261212-011728-02",
   "kind": "news",
   "created": "2026-12-11T21:17:28.681901+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIUm2scaj0PWgcyxPxPdbiKDjF6JeN0AAKTIGsbJdfoSDOlUJ1YC8ziAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı",
   "summary": "Qış aylarında yollarda buzlanma riskinə qarşı sürücülərə avtomobilin texniki vəziyyətini yoxlamaq tövsiyə olunur. Hərəkət zamanı sürət həddini azaltmaq və ara məsafəsini artırmaq vacibdir.",
@@ -19769,7 +19763,11 @@
   "link": "https://metbuat.az/news/1568514/buzlu-yolda-tehlukesiz-surmek-ucun.html",
   "sensitive": true,
   "card_id": 5270,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261212-011728-03",
@@ -19830,5 +19828,57 @@
   "sensitive": true,
   "card_id": 5272,
   "raw_text": ""
+ },
+ {
+  "created": "2026-12-11T21:27:44.904028+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq",
+  "summary": "Bürclər üzrə cari günün astroloji proqnozu açıqlanıb. Proqnozda karyera, maliyyə və şəxsi münasibətlərlə bağlı müxtəlif tövsiyələr verilib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/qoroskop/652693.html",
+  "sensitive": false,
+  "caption": "Günün ulduz falı: Cəsarətli addımlar sizi önə çıxaracaq\n\nGünün astroloji proqnozu təqdim edilib. Hazırlanan məlumata görə, müxtəlif bürc nümayəndələrini karyera, təhsil, maliyyə və şəxsi münasibətlər sahəsində müəyyən yeniliklər gözləyir. Proqnozda hər bir bürcün xüsusiyyətlərinə uyğun olaraq qərarlar qəbul etmək, planlı addımlar atmaq və ünsiyyətə diqqət yetirmək tövsiyə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #burcler #ulduzfali #qoroskop",
+  "tg_caption": "✨ Günün astroloji proqnozu açıqlanıb. Məlumata görə, qarşıdakı saatlarda bürclərin həyatında müxtəlif yeniliklər gözlənilir.\n\nProqnozda karyera hədəfləri, maliyyə planlaması, təhsil və şəxsi münasibətlər sahəsində atılacaq addımlar, eləcə də gözlənilən imkanlar yer alıb.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261212-011728-01-r",
+  "kind": "reel",
+  "video": "20261212-011728-01-r.mp4",
+  "voiceover": "Günün astroloji proqnozu açıqlanıb. Proqnozda bürclərin karyera, maliyyə və şəxsi münasibətləri ilə bağlı tövsiyələr verilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUmmscaiMCzkz69nAXvXsIiK2ClwPyAAKSIGsbJdfoSEEVY91ZTB-5AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-011728-01-r.jpg"
+ },
+ {
+  "created": "2026-12-11T21:27:57.173311+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı",
+  "summary": "Qış aylarında yollarda buzlanma riskinə qarşı sürücülərə avtomobilin texniki vəziyyətini yoxlamaq tövsiyə olunur. Hərəkət zamanı sürət həddini azaltmaq və ara məsafəsini artırmaq vacibdir.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568514/buzlu-yolda-tehlukesiz-surmek-ucun.html",
+  "sensitive": true,
+  "caption": "Buzlu yollarda sürücülər üçün təhlükəsizlik qaydaları açıqlandı\n\nQış aylarında havaların soyuması və şaxta yollarda buzlanma riskini artırır. Bu cür şəraitdə avtomobilin yolla təması zəifləyir, əyləc məsafəsi uzanır və qəza ehtimalı yüksəlir. Sürücülər yola çıxmazdan əvvəl təkərlərin vəziyyətini, əyləc sistemini və işıqları yoxlamalıdırlar. Hərəkət zamanı sürət yol və hava şəraitinə uyğun seçilməlidir. Öndəki nəqliyyat vasitəsi ilə ara məsafəsini adi şəraitlə müqayisədə bir neçə dəfə artırmaq lazımdır. Xüsusilə körpülərdə, estakadalarda, tunel çıxışlarında və dağlıq yollarda buzlanma təhlükəsi daha yüksəkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #buzluyol #qis #suruculer #xeber",
+  "tg_caption": "❄️ Qış aylarında yollarda yaranan buzlanma sürücülər üçün əlavə çətinliklər və təhlükələr yaradır. Şaxtalı hava şəraitində avtomobilin yolla təması zəifləyir və əyləc məsafəsi əhəmiyyətli dərəcədə uzanır.\n\nSürücülərə yola çıxmazdan əvvəl avtomobilin təkərlərini, əyləc sistemini və şüşətəmizləyiciləri yoxlamaq tövsiyə olunur. Havanın temperaturu 7 dərəcədən aşağı düşdükdə qış təkərlərindən istifadə edilməsi məqsədəuyğundur. Həmçinin avtomobildə isti geyim, kürək və yedək ipinin saxlanılması vacibdir.\n\nYol hərəkəti zamanı sürəti hava şəraitinə uyğun tənzimləmək, ara məsafəsini bir neçə dəfə artırmaq lazımdır. Körpülər, estakadalar, tunel çıxışları və kölgəli ərazilərdə buz örtüyü daha uzun müddət qaldığı üçün bu hissələrdə xüsusilə diqqətli olmaq tələb olunur. Hava şəraitinin kəskin pisləşdiyi və zərurət olmadığı hallarda səfərin təxirə salınması tövsiyə edilir.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261212-011728-02-r",
+  "kind": "reel",
+  "video": "20261212-011728-02-r.mp4",
+  "voiceover": "Qış aylarında yollarda yaranan buzlanma qəza riskini artırır. Sürücülərə qış təkərlərindən istifadə etmək, sürəti azaltmaq və ara məsafəsini artırmaq tövsiyə olunur.",
+  "mood": "ehtiyatlı",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUm2scaj0PWgcyxPxPdbiKDjF6JeN0AAKTIGsbJdfoSDOlUJ1YC8ziAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-011728-02-r.jpg"
  }
 ]
