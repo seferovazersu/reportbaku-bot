@@ -6927,8 +6927,10 @@
   "date": "2026-12-11",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -20493,26 +20495,61 @@
   "id": "20261211-225332-u",
   "kind": "news",
   "created": "2026-12-11T18:53:32.738180+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "=🇮🇱🇺🇸 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb. Leiter qeyd edib ki, belə məsul vəzifəni etimad qazanan bir şəxsin icra etməsinin vacibliyini anlayır.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "İsrailin ABŞ-dəki səfiri Yehiel Leiter istefa verməyi planlaşdırır",
+  "summary": "İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətindədir. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.",
+  "caption_text": "İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.\n\nLeiter qeyd edib ki, belə məsul vəzifəni etimad qazanan bir şəxsin icra etməsinin vacibliyini anlayır. Diplomatın yaxın zamanlarda vəzifəsindən ayrılacağı gözlənilir.",
+  "voiceover": "İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətindədir. O, bu qərarı Baş nazir Qadi Ayzenkota açıqlayıb. Leiter bildirib ki, məsul vəzifəni etimad qazanan şəxs icra etməlidir.",
+  "hashtags": [
+   "#İsrail",
+   "#ABŞ",
+   "#səfir",
+   "#istefa"
+  ],
+  "highlight": [
+   "Yehiel Leiter",
+   "İsrail",
+   "ABŞ"
+  ],
+  "source_note": "",
+  "source_title": "=🇮🇱🇺🇸 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.\n\nLeiter qeyd edib ki, belə məsul vəzifəni etimad qazanan bir şəxsin icra etməsinin vacibliyini anlayır. Qərarın detalları və səfirin gələcək fəaliyyəti ilə bağlı digər məlumatlar hələ ki açıqlanmır. Yaxın həftələrdə bu məsələ ilə bağlı rəsmi addımların atılacağı gözlənilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-11T18:54:07.024413+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İsrailin ABŞ-dəki səfiri Yehiel Leiter istefa verməyi planlaşdırır",
+  "summary": "İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətindədir. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "İsrailin ABŞ-dəki səfiri Yehiel Leiter istefa verməyi planlaşdırır\n\nİsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.\n\nLeiter qeyd edib ki, belə məsul vəzifəni etimad qazanan bir şəxsin icra etməsinin vacibliyini anlayır. Diplomatın yaxın zamanlarda vəzifəsindən ayrılacağı gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #ABŞ #səfir #istefa",
+  "tg_caption": "🏛 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını Baş nazir Qadi Ayzenkota açıqlayıb.\n\nLeiter qeyd edib ki, belə məsul vəzifəni etimad qazanan bir şəxsin icra etməsinin vacibliyini anlayır. Qərarın detalları və səfirin gələcək fəaliyyəti ilə bağlı digər məlumatlar hələ ki açıqlanmır. Yaxın həftələrdə bu məsələ ilə bağlı rəsmi addımların atılacağı gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261211-225332-u-r",
+  "kind": "reel",
+  "video": "20261211-225332-u-r.mp4",
+  "voiceover": "İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətindədir. O, bu qərarı Baş nazir Qadi Ayzenkota açıqlayıb. Leiter bildirib ki, məsul vəzifəni etimad qazanan şəxs icra etməlidir.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIUf2scRN8agumvQDd920I3E8yozXKIAALPH2sbJdfoSIzBwQ9G2aCKAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "=🇮🇱🇺🇸 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində old",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "=🇮🇱🇺🇸 İsrailin ABŞ-dəki səfiri Yehiel Leiter yaxın həftələrdə istefa vermək niyyətində olduğunu bildirib. O, bu qərarını",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261211-225332-u-r.jpg"
  }
 ]
