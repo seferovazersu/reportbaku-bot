@@ -20671,7 +20671,12 @@
   "created": "2026-12-11T13:28:03.254013+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUTmsb_8F56H-6J3qdnVm3ut0elC4uAALVImsbJdfgSAlACYoaJN6QAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Ramana sakinləri yol və kanalizasiya problemindən şikayətlənirlər",
   "summary": "Bakının Sabunçu rayonunun Ramana qəsəbəsində yolların yararsız vəziyyəti narazılıq yaradıb. Sakinlər ərazidə kanalizasiya probleminin də olduğunu bildirirlər.",
@@ -20692,7 +20697,8 @@
   "source_title": "Ramana sakinlərinin yol və kanalizasiya problemi: \"Təcili yardım da əraziyə gələ bilmir\" - Video",
   "link": "https://oxu.az/cemiyyet/ramana-sakinlerinin-yol-ve-kanalizasiya-problemi-tecili-yardim-da-eraziye-gele-bilmir-video",
   "sensitive": false,
-  "card_id": 5193
+  "card_id": 5193,
+  "card_sent": true
  },
  {
   "id": "20261211-172803-02",
@@ -20700,7 +20706,12 @@
   "created": "2026-12-11T13:28:03.254013+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUT2sb_88lERnhqN4O2SVcNuw1cu0qAALWImsbJdfgSJERNqlv0NMpAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "\"Brent\" markalı neftin qiyməti 84,85 dollara düşüb",
   "summary": "Dünya bazarlarında \"Brent\" və WTI markalı neftin qiymətində kəskin ucuzlaşma qeydə alınıb. Qiymətlərin enməsi İsraildə yeni hökumətin formalaşması və geosiyasi gözləntilərlə əlaqədardır.",
@@ -20722,7 +20733,8 @@
   "source_title": "\"Brent\" markalı neftin qiyməti ucuzlaşmaqda davam edir (YENİLƏNİB)",
   "link": "https://az.trend.az/other/world/4256424.html",
   "sensitive": false,
-  "card_id": 5194
+  "card_id": 5194,
+  "card_sent": true
  },
  {
   "id": "20261211-172803-03",
@@ -20730,7 +20742,12 @@
   "created": "2026-12-11T13:28:03.254013+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUUGsb_99BYQ8c6sKkFy9MCiZJ7OaLAALYImsbJdfgSO-UwJR4yzajAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Birbank müştərilərə kredit ödəniş tarixini dəyişmək imkanı yaradıb",
   "summary": "Birbank tətbiqində aktiv krediti olan müştərilər ödəniş tarixini öz şəxsi büdcələrinə uyğun olaraq dəyişə bilərlər. Proses SİMA İmza vasitəsilə rəsmiləşdirilir.",
@@ -20751,7 +20768,8 @@
   "source_title": "Kredit ödənişinin tarixini özünüzə uyğun seçin -",
   "link": "https://metbuat.az/news/1568521/kredit-odenisinin-tarixini-ozunuze-uygun-secin.html",
   "sensitive": false,
-  "card_id": 5195
+  "card_id": 5195,
+  "card_sent": true
  },
  {
   "id": "20261211-172803-04",
@@ -20759,7 +20777,12 @@
   "created": "2026-12-11T13:28:03.254013+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUUWsb_-0yYQuqkCVXGeN_WCAtMdhaAALZImsbJdfgSIAMq-KKP9N0AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Bakıda çökmüş yol örtüyü bərpa olundu",
   "summary": "Paytaxtın Məhəmməd Araz küçəsində dağılan yol örtüyü bərpa edilib. Azərbaycan Avtomobil Yolları Dövlət Agentliyi ərazidəki problemlə bağlı tədbir görüb.",
@@ -20781,6 +20804,7 @@
   "source_title": "Bakıda çökmüş yol örtüyü bərpa olundu",
   "link": "https://news.day.az/azerinews/1880835.html",
   "sensitive": false,
-  "card_id": 5196
+  "card_id": 5196,
+  "card_sent": true
  }
 ]
