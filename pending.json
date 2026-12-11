@@ -11000,7 +11000,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 120,
+  "count": 121,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20573,14 +20573,14 @@
  },
  {
   "created": "2026-12-11T03:00:33.207164+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Türkiyənin yerli süni intellekt modeli BİLGE istifadəyə verilir",
   "summary": "Türkiyənin TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan yerli süni intellekt modeli BİLGE dekabrın 11-də istifadəyə veriləcək. Sistem istifadəçilərə modeli öz kompüter və serverlərində işlətmək imkanı yaradacaq.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/ikt/652532.html",
   "sensitive": false,
-  "caption": "Türkiyənin yerli süni intellekt modeli BİLGE istifadəyə verilir\n\nTürkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də ictimaiyyətin istifadəsinə təqdim olunacaq. TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dili və mədəniyyətini əsas götürən beş fərqli modeldən ibarətdir. ChatGPT və Claude modellərindən fərqli olaraq, BİLGE internet üzərindən çatsöhbət funksiyasını dəstəkləməyəcək. İstifadəçilər sistemi öz kompüter və ya serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər. Bu yanaşma şəxsi məlumatların daha etibarlı qorunmasını hədəfləyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Türkiyə #Süniİntellekt #BİLGE #TÜBİTAK",
+  "caption": "Türkiyənin yerli süni intellekt modeli BİLGE istifadəyə verilir\n\nTürkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də ictimaiyyətin istifadəsinə təqdim olunacaq. TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dili və mədəniyyətini əsas götürən beş fərqli modeldən ibarətdir. ChatGPT və Claude modellərindən fərqli olaraq, BİLGE internet üzərindən çatsöhbət funksiyasını dəstəkləməyəcək. İstifadəçilər sistemi öz kompüter və ya serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər. Bu yanaşma şəxsi məlumatların daha etibarlı qorunmasını hədəfləyir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/468\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Türkiyə #Süniİntellekt #BİLGE #TÜBİTAK",
   "tg_caption": "💻 Türkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də ictimaiyyətin istifadəsinə təqdim olunacaq.\n\nTÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dilini və türk mədəniyyətini əsas götürən beş fərqli modeldən ibarətdir. Təxminən 1 trilyon sözdən ibarət məlumat bazası əsasında qurulan layihə digər məşhur modellərdən fərqli olaraq internet üzərindən çatsöhbət funksiyasını dəstəkləməyəcək.\n\nİstifadəçilər süni intellekt modelini öz kompüterlərinə və ya serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər. Bu üsul şəxsi məlumatların daha təhlükəsiz qorunmasına xidmət edir. Sistem dekabrın 11-i saat 12:00-da bilge.gov.tr ünvanı vasitəsilə yükləmək üçün əlçatan olacaq.",
   "custom_source": "",
   "src_name": "Publika",
@@ -20595,7 +20595,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-064555-01-r.jpg"
+  "cover": "20261211-064555-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/468",
+  "published_at": "2026-12-11T03:03:04.012929+00:00",
+  "instagram_id": "17967766671253882",
+  "permalink": "https://www.instagram.com/reel/Dgyt6oJhfMr/"
  },
  {
   "created": "2026-12-11T03:01:04.620502+00:00",
