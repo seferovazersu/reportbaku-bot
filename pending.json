@@ -9485,7 +9485,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 142,
+  "count": 143,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20356,14 +20356,14 @@
  },
  {
   "created": "2026-12-11T13:55:43.826475+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ramana sakinləri yol və kanalizasiya problemindən şikayətlənirlər",
   "summary": "Bakının Sabunçu rayonunun Ramana qəsəbəsində yolların yararsız vəziyyəti narazılıq yaradıb. Sakinlər ərazidə kanalizasiya probleminin də olduğunu bildirirlər.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/ramana-sakinlerinin-yol-ve-kanalizasiya-problemi-tecili-yardim-da-eraziye-gele-bilmir-video",
   "sensitive": false,
-  "caption": "Ramana sakinləri yol və kanalizasiya problemindən şikayətlənirlər\n\nBakı şəhərinin Sabunçu rayonunda yerləşən Ramana qəsəbəsinin Gülçülük sovxozu adlanan ərazisində yaşayan sakinlər yolun acınacaqlı vəziyyətindən şikayətlənirlər. Qeyd olunur ki, mövcud şərait vətəndaşların gündəlik hərəkətini çətinləşdirib. Ərazidə yol problemi ilə yanaşı, kanalizasiya məsələsi də narahatlıq doğuran amillər sırasındadır. Sakinlər yaranmış vəziyyətin aradan qaldırılması üçün müvafiq tədbirlərin görülməsini gözləyirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ramana #Sabunçu #YolProblemi",
+  "caption": "Ramana sakinləri yol və kanalizasiya problemindən şikayətlənirlər\n\nBakı şəhərinin Sabunçu rayonunda yerləşən Ramana qəsəbəsinin Gülçülük sovxozu adlanan ərazisində yaşayan sakinlər yolun acınacaqlı vəziyyətindən şikayətlənirlər. Qeyd olunur ki, mövcud şərait vətəndaşların gündəlik hərəkətini çətinləşdirib. Ərazidə yol problemi ilə yanaşı, kanalizasiya məsələsi də narahatlıq doğuran amillər sırasındadır. Sakinlər yaranmış vəziyyətin aradan qaldırılması üçün müvafiq tədbirlərin görülməsini gözləyirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/491\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ramana #Sabunçu #YolProblemi\n\nMənbə: Oxu.az",
   "tg_caption": "🚨 Bakı şəhərinin Sabunçu rayonu Ramana qəsəbəsinin Gülçülük sovxozu adlanan ərazisində yolun acınacaqlı vəziyyəti sakinlərin ciddi narazılığına səbəb olub.\n\nVətəndaşlar yolların yararsız vəziyyətdə olmasından və kanalizasiya problemindən əziyyət çəkdiklərini bildirirlər. Mövcud durum ərazidə hərəkəti çətinləşdirib və sakinlərin gündəlik həyatına mənfi təsir göstərir. Sakinlər problemlərin həlli üçün aidiyyəti qurumların diqqətini gözləyirlər.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -20378,7 +20378,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-172803-01-r.jpg"
+  "cover": "20261211-172803-01-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/491",
+  "published_at": "2026-12-11T14:07:47.813359+00:00",
+  "instagram_id": "18136808443787279",
+  "permalink": "https://www.instagram.com/reel/Dgz5-tsOvlG/"
  },
  {
   "created": "2026-12-11T13:56:11.769191+00:00",
