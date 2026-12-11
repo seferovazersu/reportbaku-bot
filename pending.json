@@ -20552,5 +20552,31 @@
    }
   ],
   "cover": "20261211-201327-u-r.jpg"
+ },
+ {
+  "id": "20261211-202212-u",
+  "kind": "news",
+  "created": "2026-12-11T16:22:12.866424+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı var",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIUcWscInqxGWfQmn29JvOoS8PfPr1kAAJFqQACJdfgSImg7aLRSxwqPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı var",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
