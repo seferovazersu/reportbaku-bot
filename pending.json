@@ -20878,7 +20878,12 @@
   "created": "2026-12-11T07:49:11.607911+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUK2sbq7DPOXkp5oZ13DrIqqAgyAtgAAJTI2sbj9DhSJsOw3qq6M-YAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "2026-cı ilin yanvar-noyabr aylarında sosial ödənişlərlə bağlı rəqəmlər açıqlandı",
   "summary": "2026-cı ilin yanvar-noyabr aylarında minlərlə vətəndaşa proaktiv qaydada sosial müavinət və təqaüd təyin edilib. Dövlət Sosial Müdafiə Fondunun yaydığı məlumata görə, təyinat alanların yarıdan çoxunu kişilər təşkil edib.",
@@ -20900,7 +20905,8 @@
   "source_title": "Sosial ödənişlərlə bağlı rəqəmlər açıqlandı",
   "link": "https://metbuat.az/news/1568491/sosial-odenislerle-bagli-reqemler-aciqlandi.html",
   "sensitive": false,
-  "card_id": 5157
+  "card_id": 5157,
+  "card_sent": true
  },
  {
   "id": "20261211-114911-02",
@@ -20908,7 +20914,12 @@
   "created": "2026-12-11T07:49:11.607911+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIULGsbq8CRWFC8iQqdbNX8Y0KDw5kcAAJUI2sbj9DhSHiBetpmWxJaAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda 50 kiloqramlıq un kisəsinin topdansatış qiymətləri açıqlanıb",
   "summary": "Ölkədə 50 kiloqramlıq un kisəsinin topdansatış qiyməti 26,50 ilə 29,40 manat arasında dəyişir. İstehsalçıların qiymətləri arasında təxminən 2,90 manatlıq fərq müşahidə olunur. Ən yüksək qiymət Gəncədə, ən aşağı qiymət isə Dəvəçi müəssisələrində qeydə alınıb.",
@@ -20929,7 +20940,8 @@
   "source_title": "Azərbaycanda unun qiyməti dəyişib",
   "link": "https://news.day.az/azerinews/1880768.html",
   "sensitive": false,
-  "card_id": 5158
+  "card_id": 5158,
+  "card_sent": true
  },
  {
   "id": "20261211-114911-03",
@@ -20937,7 +20949,12 @@
   "created": "2026-12-11T07:49:11.607911+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIULWsbq9QHPBgTEbwb8bJlymu_2pvlAAJWI2sbj9DhSApehqy-hldbAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "İran İsrail limanları ilə əlaqəli gəmilərə Hörmüz boğazında qadağa tətbiq edib",
   "summary": "İranın Körfəz Boğazı İdarəsi İsrail limanlarında dayanan gəmilərin Hörmüz boğazından keçidinə məhdudiyyət qoyub. Qadağa 1 yanvar 2027-ci ildən sonrakı dövrü əhatə edir və iki il müddətində qüvvədə olacaq.",
@@ -20960,7 +20977,8 @@
   "source_title": "İsrail gəmilərinə Hörmüz qapıları bağlandı: İrandan iki illik qadağa",
   "link": "https://publika.az/news/dunya/652558.html",
   "sensitive": true,
-  "card_id": 5159
+  "card_id": 5159,
+  "card_sent": true
  },
  {
   "id": "20261211-114911-04",
@@ -20968,7 +20986,12 @@
   "created": "2026-12-11T07:49:11.607911+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIULmsbq-Jd6i-kabgmAAHvJ5IyRAaT4AACWCNrG4_Q4Ujd9hCHCDjOWQEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycan neftinin qiyməti 98 dollara düşdü",
   "summary": "Dünya bazarlarında Azərbaycan nefti ucuzlaşaraq 98,53 ABŞ dolları olub. Ötən gün “Azeri Light” markalı neftin bir bareli 100,01 dollara ticarət edilmişdi.",
@@ -20988,7 +21011,8 @@
   "source_title": "Neftimizin qiyməti 98 dollara düşdü",
   "link": "https://www.qafqazinfo.az/news/detail/neftimizin-qiymeti-98-dollara-dusdu-531541",
   "sensitive": false,
-  "card_id": 5160
+  "card_id": 5160,
+  "card_sent": true
  },
  {
   "id": "20261211-114911-05",
@@ -20996,7 +21020,12 @@
   "created": "2026-12-11T07:49:11.607911+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUL2sbq_JN8rX3whT5twwfM53rC8W2AAJaI2sbj9DhSKD62ZBdBzytAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb",
   "summary": "Ölkənin ali təhsil müəssisələrində oxuyan tələbələrin ümumi sayı 261 min 551 nəfərə çatıb. Ən çox tələbə texniki, texnoloji, iqtisadiyyat və idarəetmə ixtisaslarında təhsil alır.",
@@ -21020,6 +21049,7 @@
   "source_title": "Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb",
   "link": "https://sia.az/az/news/education/1379803.html",
   "sensitive": false,
-  "card_id": 5161
+  "card_id": 5161,
+  "card_sent": true
  }
 ]
