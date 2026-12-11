@@ -10448,7 +10448,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 133,
+  "count": 138,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20959,14 +20959,14 @@
  },
  {
   "created": "2026-12-11T08:00:41.128212+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "2026-cı ilin yanvar-noyabr aylarında sosial ödənişlərlə bağlı rəqəmlər açıqlandı",
   "summary": "2026-cı ilin yanvar-noyabr aylarında minlərlə vətəndaşa proaktiv qaydada sosial müavinət və təqaüd təyin edilib. Dövlət Sosial Müdafiə Fondunun yaydığı məlumata görə, təyinat alanların yarıdan çoxunu kişilər təşkil edib.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568491/sosial-odenislerle-bagli-reqemler-aciqlandi.html",
   "sensitive": false,
-  "caption": "2026-cı ilin yanvar-noyabr aylarında sosial ödənişlərlə bağlı rəqəmlər açıqlandı\n\nAzərbaycanda sosial ödənişlərlə bağlı cari ilin yanvar-noyabr ayları üzrə statistika açıqlanıb. Dövlət Sosial Müdafiə Fondunun məlumatına əsasən, qeyd olunan dövrdə 134 439 nəfərə proaktiv qaydada aylıq və birdəfəlik sosial müavinət, eləcə də təqaüd təyin olunub. Aparılan təhlillərə görə, həmin şəxslərin 53,8 faizini kişilər, 46,2 faizini isə qadınlar təşkil edib. Proses vətəndaşların müraciətinə ehtiyac duyulmadan proaktiv qaydada həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #SosialÖdənişlər #DSMF #İqtisadiyyat #SosialMüavinət",
+  "caption": "2026-cı ilin yanvar-noyabr aylarında sosial ödənişlərlə bağlı rəqəmlər açıqlandı\n\nAzərbaycanda sosial ödənişlərlə bağlı cari ilin yanvar-noyabr ayları üzrə statistika açıqlanıb. Dövlət Sosial Müdafiə Fondunun məlumatına əsasən, qeyd olunan dövrdə 134 439 nəfərə proaktiv qaydada aylıq və birdəfəlik sosial müavinət, eləcə də təqaüd təyin olunub. Aparılan təhlillərə görə, həmin şəxslərin 53,8 faizini kişilər, 46,2 faizini isə qadınlar təşkil edib. Proses vətəndaşların müraciətinə ehtiyac duyulmadan proaktiv qaydada həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/486\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #SosialÖdənişlər #DSMF #İqtisadiyyat #SosialMüavinət",
   "tg_caption": "💰 Azərbaycanda cari ilin ilk on bir ayında sosial müavinət və təqaüdlərin təyinatı üzrə rəqəmlər açıqlanıb.\n\nDövlət Sosial Müdafiə Fondunun yaydığı məlumata görə, 2026-cı ilin yanvar-noyabr aylarında 134 439 nəfərə proaktiv qaydada aylıq və birdəfəlik sosial müavinət, həmçinin təqaüd verilib. Statistika göstərir ki, sosial ödəniş alanların 53,8 faizi kişilər, 46,2 faizi isə qadınlardır. Bütün təyinatlar avtomatlaşdırılmış qaydada həyata keçirilib.",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -20981,18 +20981,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-114911-01-r.jpg"
+  "cover": "20261211-114911-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/486",
+  "published_at": "2026-12-11T10:35:33.919503+00:00",
+  "instagram_id": "17909065044672273",
+  "permalink": "https://www.instagram.com/reel/DgzhsB1p_D3/"
  },
  {
   "created": "2026-12-11T08:01:14.742748+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda 50 kiloqramlıq un kisəsinin topdansatış qiymətləri açıqlanıb",
   "summary": "Ölkədə 50 kiloqramlıq un kisəsinin topdansatış qiyməti 26,50 ilə 29,40 manat arasında dəyişir. İstehsalçıların qiymətləri arasında təxminən 2,90 manatlıq fərq müşahidə olunur. Ən yüksək qiymət Gəncədə, ən aşağı qiymət isə Dəvəçi müəssisələrində qeydə alınıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1880768.html",
   "sensitive": false,
-  "caption": "Azərbaycanda 50 kiloqramlıq un kisəsinin topdansatış qiymətləri açıqlanıb\n\nAzərbaycanda fəaliyyət göstərən un istehsalçılarının topdansatış məntəqələrində 50 kiloqramlıq un kisəsinin qiymətləri məlum olub. Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin dekabrın 10-na olan məlumatına əsasən, ölkə üzrə unun qiyməti 26,50 manat ilə 29,40 manat arasında dəyişir. İstehsalçılar arasında satış qiymətlərində 2,90 manatadək fərq qeydə alınıb. Ən yüksək qiymət 29,40 manat olmaqla Gəncədəki müəssisədə, ən aşağı qiymət isə 26,50 manat olmaqla Dəvəçi-Taxıl MMC-də müşahidə edilib. Müqayisə üçün bildirilib ki, ilin əvvəli ilə müqayisədə qiymət intervalının yuxarı həddi 80 qəpik artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #un #qiymət #azarbaycan",
+  "caption": "Azərbaycanda 50 kiloqramlıq un kisəsinin topdansatış qiymətləri açıqlanıb\n\nAzərbaycanda fəaliyyət göstərən un istehsalçılarının topdansatış məntəqələrində 50 kiloqramlıq un kisəsinin qiymətləri məlum olub. Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin dekabrın 10-na olan məlumatına əsasən, ölkə üzrə unun qiyməti 26,50 manat ilə 29,40 manat arasında dəyişir. İstehsalçılar arasında satış qiymətlərində 2,90 manatadək fərq qeydə alınıb. Ən yüksək qiymət 29,40 manat olmaqla Gəncədəki müəssisədə, ən aşağı qiymət isə 26,50 manat olmaqla Dəvəçi-Taxıl MMC-də müşahidə edilib. Müqayisə üçün bildirilib ki, ilin əvvəli ilə müqayisədə qiymət intervalının yuxarı həddi 80 qəpik artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/485\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #un #qiymət #azarbaycan",
   "tg_caption": "💰 Azərbaycanda 50 kiloqramlıq un kisəsinin topdansatış qiymətləri açıqlanıb\n\nAntiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin dekabrın 10-na olan məlumatına əsasən, ölkədə un istehsalçılarının satış qiymətləri 26,50 ilə 29,40 manat arasında dəyişir. İstehsalçılar arasında qiymət fərqi 2,90 manatadək təşkil edir.\n\nƏn yüksək qiymət 29,40 manat olmaqla Gəncə şəhərindəki müəssisədə qeydə alınıb. Göygöldəki istehsalçıda un 29,20 manata, bir çox digər iri mərkəzlərdə isə 28,50 manata satılır. Ən aşağı qiymətlər isə 26,50-27 manat aralığında Dəvəçi və digər bəzi bölgələrdəki müəssisələrdə müəyyən edilib.\n\nMövcud göstəricilər cari ilin əvvəli ilə müqayisə edilib. Məlumata görə, ilin ilk aylarında unun kisəsinin topdansatış qiyməti 26,10 ilə 28,60 manat arasında dəyişirdi və cari dövrə olan göstəricilərlə müqayisədə qiymət intervalının yuxarı həddi 80 qəpik artıb.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -21007,18 +21012,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-114911-02-r.jpg"
+  "cover": "20261211-114911-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/485",
+  "published_at": "2026-12-11T10:34:46.002511+00:00",
+  "instagram_id": "17921619249263113",
+  "permalink": "https://www.instagram.com/reel/Dgzhmk9QlB5/"
  },
  {
   "created": "2026-12-11T08:01:52.352855+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran İsrail limanları ilə əlaqəli gəmilərə Hörmüz boğazında qadağa tətbiq edib",
   "summary": "İranın Körfəz Boğazı İdarəsi İsrail limanlarında dayanan gəmilərin Hörmüz boğazından keçidinə məhdudiyyət qoyub. Qadağa 1 yanvar 2027-ci ildən sonrakı dövrü əhatə edir və iki il müddətində qüvvədə olacaq.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/652558.html",
   "sensitive": true,
-  "caption": "İran İsrail limanları ilə əlaqəli gəmilərə Hörmüz boğazında qadağa tətbiq edib\n\nİranın Körfəz Boğazı İdarəsi tərəfindən qəbul edilən qərara əsasən, İsrail limanlarında dayanan gəmilərin Hörmüz boğazından keçməsinə məhdudiyyət tətbiq olunub. Açıqlamada qeyd edilib ki, 1 yanvar 2027-ci ildən etibarən bu gəmilərin 24 ay müddətində boğazdan keçməsinə icazə verilməyəcək. Eyni zamanda, İsraillə əlaqəli olan digər gəmilər üçün ümumi tranzit qadağasının da qüvvədə qaldığı vurğulanıb. Mənşəyi, təyinat yeri, mülkiyyəti və ya icarə münasibətləri İsraillə bağlı olan gəmilərin boğazdan keçidi tamamilə qadağan edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #İsrail #HörmüzBoğazı #gəmi",
+  "caption": "İran İsrail limanları ilə əlaqəli gəmilərə Hörmüz boğazında qadağa tətbiq edib\n\nİranın Körfəz Boğazı İdarəsi tərəfindən qəbul edilən qərara əsasən, İsrail limanlarında dayanan gəmilərin Hörmüz boğazından keçməsinə məhdudiyyət tətbiq olunub. Açıqlamada qeyd edilib ki, 1 yanvar 2027-ci ildən etibarən bu gəmilərin 24 ay müddətində boğazdan keçməsinə icazə verilməyəcək. Eyni zamanda, İsraillə əlaqəli olan digər gəmilər üçün ümumi tranzit qadağasının da qüvvədə qaldığı vurğulanıb. Mənşəyi, təyinat yeri, mülkiyyəti və ya icarə münasibətləri İsraillə bağlı olan gəmilərin boğazdan keçidi tamamilə qadağan edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/484\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #İsrail #HörmüzBoğazı #gəmi",
   "tg_caption": "🚨 İranın Körfəz Boğazı İdarəsi tərəfindən yayılan açıqlamaya görə, İsrail limanlarında dayanan gəmilərin Hörmüz boğazından keçidinə məhdudiyyət qoyulub. 1 yanvar 2027-ci ildən sonra həmin gəmilərin 24 ay müddətində boğazdan keçməsinə icazə verilməyəcək. Bəyanatda həmçinin İsraillə əlaqəli gəmilərə tətbiq edilən ümumi tranzit qadağasının da qüvvədə qaldığı bildirilib. Mənşəyi, təyinat yeri, mülkiyyəti və ya icarə münasibətləri İsraillə əlaqəli olan gəmilərin boğazdan keçidi tam şəkildə qadağan edilib.",
   "custom_source": "",
   "src_name": "Publika",
@@ -21033,18 +21043,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-114911-03-r.jpg"
+  "cover": "20261211-114911-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/484",
+  "published_at": "2026-12-11T10:33:59.895776+00:00",
+  "instagram_id": "18197829943398147",
+  "permalink": "https://www.instagram.com/reel/DgzhgfbBRIE/"
  },
  {
   "created": "2026-12-11T08:02:20.806681+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycan neftinin qiyməti 98 dollara düşdü",
   "summary": "Dünya bazarlarında Azərbaycan nefti ucuzlaşaraq 98,53 ABŞ dolları olub. Ötən gün “Azeri Light” markalı neftin bir bareli 100,01 dollara ticarət edilmişdi.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/neftimizin-qiymeti-98-dollara-dusdu-531541",
   "sensitive": false,
-  "caption": "Azərbaycan neftinin qiyməti 98 dollara düşdü\n\nDünya bazarlarında “Azeri Light” markalı Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. Azərbaycan neftinin bir barelinin qiyməti 1,48 ABŞ dolları və ya 1,48 faiz azalaraq 98,53 ABŞ dolları təşkil edib. Xatırladaq ki, ötən gün neftimiz 100,01 ABŞ dollarına ticarət olunmuşdu. Məlumat üçün bildirək ki, “Azeri Light” markalı neftin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları, maksimal qiyməti isə 2008-ci ilin iyulunda 149,66 ABŞ dolları olub. Cari ilin dövlət büdcəsində isə həmin neftin bir barelinin orta qiyməti 65 ABŞ dollarından hesablanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #neft #azerilight #bazar #azerbaycan",
+  "caption": "Azərbaycan neftinin qiyməti 98 dollara düşdü\n\nDünya bazarlarında “Azeri Light” markalı Azərbaycan neftinin qiymətində ucuzlaşma qeydə alınıb. Azərbaycan neftinin bir barelinin qiyməti 1,48 ABŞ dolları və ya 1,48 faiz azalaraq 98,53 ABŞ dolları təşkil edib. Xatırladaq ki, ötən gün neftimiz 100,01 ABŞ dollarına ticarət olunmuşdu. Məlumat üçün bildirək ki, “Azeri Light” markalı neftin ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları, maksimal qiyməti isə 2008-ci ilin iyulunda 149,66 ABŞ dolları olub. Cari ilin dövlət büdcəsində isə həmin neftin bir barelinin orta qiyməti 65 ABŞ dollarından hesablanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/483\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #neft #azerilight #bazar #azerbaycan",
   "tg_caption": "💰 Dünya bazarlarında “Azeri Light” (CIF) markalı Azərbaycan neftinin qiyməti ucuzlaşıb.\n\nAzərbaycan neftinin bir barelinin dəyəri 1,48 ABŞ dolları və ya 1,48 faiz azalaraq 98,53 ABŞ dollarına enib. Ötən gün neftimiz 100,01 ABŞ dollarına ticarət edilib.\n\nXatırladaq ki, “Azeri Light”ın tarixi ərzində ən aşağı qiyməti 2020-ci il aprelin 21-də 15,81 ABŞ dolları, maksimal qiyməti isə 2008-ci ilin iyulunda 149,66 ABŞ dolları olub. Cari ilin dövlət büdcəsində isə Azərbaycan neftinin 1 barelinin orta qiyməti 65 ABŞ dolları səviyyəsində götürülüb.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -21059,18 +21074,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-114911-04-r.jpg"
+  "cover": "20261211-114911-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/483",
+  "published_at": "2026-12-11T10:32:54.753124+00:00",
+  "instagram_id": "17914604346604920",
+  "permalink": "https://www.instagram.com/reel/DgzhYryt6o6/"
  },
  {
   "created": "2026-12-11T08:02:51.722474+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb",
   "summary": "Ölkənin ali təhsil müəssisələrində oxuyan tələbələrin ümumi sayı 261 min 551 nəfərə çatıb. Ən çox tələbə texniki, texnoloji, iqtisadiyyat və idarəetmə ixtisaslarında təhsil alır.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/education/1379803.html",
   "sensitive": false,
-  "caption": "Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb\n\nAzərbaycanda 2025/2026-cı tədris ilinin əvvəlinə ali təhsil müəssisələrində oxuyan tələbələrin ümumi sayı açıqlanıb. Statistik göstəricilərə əsasən, ən böyük tələbə payı texniki, texnoloji, həmçinin iqtisadiyyat və idarəetmə sahələrinin payına düşür. Cari tədris ilində bu istiqamətlər üzrə on minlərlə gənc ali təhsil alır. Təhsil, humanitar, sosial, tibb, kənd təsərrüfatı və digər ixtisaslar üzrə də müvafiq sayda tələbə qeydiyyatdan keçib. Bu rəqəmlər ölkədə ali təhsilə marağın və təhsilalanların sayının artdığını göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #təhsil #tələbə #universitet #StatistikaKomitəsi",
+  "caption": "Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb\n\nAzərbaycanda 2025/2026-cı tədris ilinin əvvəlinə ali təhsil müəssisələrində oxuyan tələbələrin ümumi sayı açıqlanıb. Statistik göstəricilərə əsasən, ən böyük tələbə payı texniki, texnoloji, həmçinin iqtisadiyyat və idarəetmə sahələrinin payına düşür. Cari tədris ilində bu istiqamətlər üzrə on minlərlə gənc ali təhsil alır. Təhsil, humanitar, sosial, tibb, kənd təsərrüfatı və digər ixtisaslar üzrə də müvafiq sayda tələbə qeydiyyatdan keçib. Bu rəqəmlər ölkədə ali təhsilə marağın və təhsilalanların sayının artdığını göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/482\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #təhsil #tələbə #universitet #StatistikaKomitəsi",
   "tg_caption": "🏛 Azərbaycanda ali təhsil alan tələbələrin sayı 261 mini ötüb\n\n2025/2026-cı tədris ilinin əvvəlinə dövlət və qeyri-dövlət ali təhsil müəssisələrində təhsil alan tələbələrin sayı 261 min 551 nəfərə çatıb. Dövlət Statistika Komitəsinin məlumatına əsasən, tələbələrin sayına görə ən böyük pay texniki və texnoloji ixtisasların, eləcə də iqtisadiyyat və idarəetmə sahələrinin üzərinə düşür.\n\nCari tədris ilində texniki və texnoloji ixtisaslar üzrə 61 min 524, iqtisadiyyat və idarəetmə ixtisasları üzrə isə 55 min 842 tələbə təhsil alır. Təhsil ixtisasları qrupunda 46 min 859, humanitar və sosial ixtisaslar üzrə 35 min 556, idman və xidmət ixtisasları üzrə 20 min 589 nəfər qeydə alınıb.\n\nTəbiət elmləri istiqamətində 13 min 417, mədəniyyət ixtisasları üzrə 8824, kənd təsərrüfatı sahəsində isə 6889 tələbə oxuyur. Səhiyyə və tibb sahələri üzrə əsas baza ali tibb təhsili alanlar 5880 nəfər, rezidenturada həkim-mütəxəssis hazırlığı keçənlər 1818 nəfər",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -21085,6 +21105,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-114911-05-r.jpg"
+  "cover": "20261211-114911-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/482",
+  "published_at": "2026-12-11T10:32:08.565546+00:00",
+  "instagram_id": "18003812717823172",
+  "permalink": "https://www.instagram.com/reel/DgzhTIVosGi/"
  }
 ]
