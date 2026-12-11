@@ -11000,7 +11000,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 121,
+  "count": 122,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20604,14 +20604,14 @@
  },
  {
   "created": "2026-12-11T03:01:04.620502+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Kanada 2030-cu ilə qədər ilk xarici kəşfiyyat xidmətini yaradacaq",
   "summary": "Kanada 2030-cu ilə qədər ölkə tarixində ilk xarici kəşfiyyat xidmətinin yaradılacağını elan edib. Baş nazir Mark Karni bu qərarın ölkənin müqəddəratını təyin etməsi üçün zəruri olduğunu bildirib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1379768.html",
   "sensitive": false,
-  "caption": "Kanada 2030-cu ilə qədər ilk xarici kəşfiyyat xidmətini yaradacaq\n\nKanada hakimiyyəti ölkə tarixində ilk dəfə xarici kəşfiyyat xidmətinin yaradılacağını elan edib. Baş nazir Mark Karninin sözlərinə görə, bu qərar digər dövlətlərin niyyətlərini üzə çıxarmaq məqsədi daşıyır. O qeyd edib ki, başqa ölkələrin niyyətlərini üzə çıxara bilməyən dövlət öz müqəddəratını təyin etmək iqtidarında deyil. Yeni qurumun formalaşdırılması prosesinin 2030-cu ilə qədər tam başa çatdırılması nəzərdə tutulur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kanada #Kəşfiyyat #DünyaXəbərləri #Siyasət",
+  "caption": "Kanada 2030-cu ilə qədər ilk xarici kəşfiyyat xidmətini yaradacaq\n\nKanada hakimiyyəti ölkə tarixində ilk dəfə xarici kəşfiyyat xidmətinin yaradılacağını elan edib. Baş nazir Mark Karninin sözlərinə görə, bu qərar digər dövlətlərin niyyətlərini üzə çıxarmaq məqsədi daşıyır. O qeyd edib ki, başqa ölkələrin niyyətlərini üzə çıxara bilməyən dövlət öz müqəddəratını təyin etmək iqtidarında deyil. Yeni qurumun formalaşdırılması prosesinin 2030-cu ilə qədər tam başa çatdırılması nəzərdə tutulur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/469\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kanada #Kəşfiyyat #DünyaXəbərləri #Siyasət",
   "tg_caption": "🌐 Kanada 2030-cu ilə qədər ölkə tarixində ilk dəfə xarici kəşfiyyat xidmətini yaradacaq.\n\nBaş nazir Mark Karni xüsusi xidmət orqanının yaradılması ilə bağlı qərarı şərh edərkən bildirib: “Başqa dövlətlərin niyyətlərini üzə çıxara bilməyən ölkə öz müqəddəratını təyin etmək iqtidarında deyil”. Yeni qurumun formalaşdırılması işlərinin 2030-cu ilə qədər yekunlaşdırılması planlaşdırılır. Hazırlıqlara isə 2025-ci ilin yazında başlanılıb.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -20626,7 +20626,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261211-064555-02-r.jpg"
+  "cover": "20261211-064555-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/469",
+  "published_at": "2026-12-11T03:04:19.268233+00:00",
+  "instagram_id": "18113597846256000",
+  "permalink": "https://www.instagram.com/reel/DgyuDKrO6WM/"
  },
  {
   "created": "2026-12-11T03:01:36.803980+00:00",
