@@ -1,117 +1,87 @@
 [
   {
-    "category": "DÜNYA",
-    "headline": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır",
-    "summary": "Almaniya Aralıq dənizində yerləşən və Hörmüz boğazındakı mümkün əməliyyata hazırlanan iki hərbi gəmisini geri çağırır. Bu barədə DPA agentliyi məlumat yayıb.",
-    "caption_text": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır. Sözügedən gəmilər Hörmüz boğazında ola biləcək minalardan təmizləmə əməliyyatına hazırlaşdırılırdı.\n\nMəlumata görə, hərbi gəmilərin geri çağırılması barədə qərar qəbul edilib. DPA agentliyinin yayımladığı məlumata əsasən, bu gəmilər potensial əməliyyat üçün bölgədə saxlanılırdı.",
-    "voiceover": "Almaniya Aralıq dənizindən iki hərbi gəmisini geri çağırır. Həmin gəmilər Hörmüz boğazında gözlənilən minalardan təmizləmə əməliyyatına hazırlaşdırılırdı. Bu barədə DPA agentliyi məlumat yaydı.",
-    "tg_caption": "⚓️ Almaniya Aralıq dənizində yerləşən iki hərbi gəmisini geri çağırır. Bu gəmilər Hörmüz boğazında həyata keçirilməsi ehtimal edilən minalardan təmizləmə əməliyyatına hazırlaşdırılmaq üçün bölgəyə göndərilmişdi.\n\nDPA agentliyinin məlumatına əsasən, gəmilərin geri çəkilməsi ilə bağlı addım atılıb. Hazırda proseslə bağlı əlavə təfərrüatlar açıqlanmır.",
+    "category": "TEXNOLOGİYA",
+    "headline": "Türkiyənin yerli süni intellekt modeli BİLGE istifadəyə verilir",
+    "summary": "Türkiyənin TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan yerli süni intellekt modeli BİLGE dekabrın 11-də istifadəyə veriləcək. Sistem istifadəçilərə modeli öz kompüter və serverlərində işlətmək imkanı yaradacaq.",
+    "caption_text": "Türkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də ictimaiyyətin istifadəsinə təqdim olunacaq. TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dili və mədəniyyətini əsas götürən beş fərqli modeldən ibarətdir.\n\nChatGPT və Claude modellərindən fərqli olaraq, BİLGE internet üzərindən çatsöhbət funksiyasını dəstəkləməyəcək. İstifadəçilər sistemi öz kompüter və ya serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər. Bu yanaşma şəxsi məlumatların daha etibarlı qorunmasını hədəfləyir.",
+    "voiceover": "Türkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də istifadəyə verilir. TÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dilini və mədəniyyətini əsas götürür. İstifadəçilər modeli öz kompüter və serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər.",
+    "tg_caption": "💻 Türkiyənin yerli süni intellekt modeli BİLGE dekabrın 11-də ictimaiyyətin istifadəsinə təqdim olunacaq.\n\nTÜBİTAK BİLGEM İnstitutu tərəfindən hazırlanan sistem türk dilini və türk mədəniyyətini əsas götürən beş fərqli modeldən ibarətdir. Təxminən 1 trilyon sözdən ibarət məlumat bazası əsasında qurulan layihə digər məşhur modellərdən fərqli olaraq internet üzərindən çatsöhbət funksiyasını dəstəkləməyəcək.\n\nİstifadəçilər süni intellekt modelini öz kompüterlərinə və ya serverlərinə yükləyərək müstəqil şəkildə işlədə biləcəklər. Bu üsul şəxsi məlumatların daha təhlükəsiz qorunmasına xidmət edir. Sistem dekabrın 11-i saat 12:00-da bilge.gov.tr ünvanı vasitəsilə yükləmək üçün əlçatan olacaq.",
     "mood": "neytral",
     "hashtags": [
-      "#Almaniya",
-      "#Hörmüz",
-      "#Hərbigəmi",
-      "#Dünya"
+      "#Türkiyə",
+      "#Süniİntellekt",
+      "#BİLGE",
+      "#TÜBİTAK",
+      "#Texnologiya"
     ],
     "image_url": null,
-    "source_title": "Германия передумала разминировать Ормузский пролив",
+    "source_title": "Türkiyənin yerli süni intellekt modeli istifadəyə verilir",
     "visual_keywords": [
-      "military ships",
-      "sea water",
-      "navy vessels"
+      "artificial intelligence",
+      "computer server",
+      "technology office"
     ],
     "highlight": [
-      "Almaniya",
-      "Aralıq dənizi"
+      "BİLGE",
+      "Türkiyə"
     ],
-    "source_note": "Mənbə: Minval.az",
-    "link": "https://minval.az/news/124566590",
+    "source_note": "Mənbə: Publika",
+    "link": "https://publika.az/news/ikt/652532.html",
     "sensitive": false
   },
   {
-    "category": "HADİSƏ",
-    "headline": "Polis dekabrın 9-da törədilən 38 cinayətin üstünü açıb",
-    "summary": "Daxili İşlər Nazirliyinin məlumatına görə, dekabrın 9-da ölkə ərazisində həyata keçirilən tədbirlər nəticəsində 38 cinayət açılıb, həmçinin axtarışda olan 138 nəfər saxlanılıb. Eyni zamanda qanunsuz dövriyyədən narkotik vasitələr və odlu silahlar götirilib.",
-    "caption_text": "Daxili İşlər Nazirliyi dekabrın 9-da ölkə üzrə keçirilən əməliyyat tədbirlərinin nəticələrini açıqlayıb. Qeyd olunub ki, hüquq-mühafizə orqanları tərəfindən 38 cinayətin açılması təmin edilib.\n\nHəmçinin müxtəlif cinayətlərdə şübhəli bilinən 38 nəfər saxlanılıb, axtarışda olan 138 şəxs isə yaxalanaraq aidiyyəti üzrə təhvil verilib. Onlardan 108-nin mülki-hüquqi borclarla bağlı axtarışda olduğu bildirilib.\n\nBundan başqa, narkotik vasitələrin qanunsuz dövriyyəsi və silah-sursatın saxlanılması ilə bağlı faktlar aşkarlanıb. Ümumilikdə 1,2 kiloqram narkotik vasitə, həmçinin avtomat və tüfənglər qanunsuz dövriyyədən çıxarılıb.",
-    "voiceover": "Dekabrın 9-da polis tərəfindən ölkə üzrə keçirilən tədbirlər nəticəsində 38 cinayət açılıb, 138 axtarışda olan şəxs saxlanılıb. Əməliyyatlar zamanı 1,2 kiloqram narkotik vasitə və xeyli sayda qanunsuz silah-sursat qanunsuz dövriyyədən çıxarılıb.",
-    "tg_caption": "🚨 Dekabrın 9-da polis əməkdaşları tərəfindən həyata keçirilən tədbirlər zamanı ölkə ərazisində 38 cinayətin açılması təmin edilib.\n\nDaxili İşlər Nazirliyinin məlumatına əsasən, açılan cinayətlərin 36-sı cari dövrə, 2-si isə əvvəlki illərə aiddir. Axtarışda olan 138 nəfər saxlanılıb ki, onların da 108-i mülki-hüquqi öhdəliklərlə əlaqədar axtarılanlardır. Həmçinin dələduzluq əməllərinə görə axtarışda olan 11 nəfər də yaxalanıb.\n\nƏməliyyat-axtarış tədbirləri nəticəsində itkin düşən 5 şəxs də tapılaraq ailələrinə qaytarılıb. Narkotiklərlə mübarizə tədbirləri çərçivəsində 17 fakt aşkarlanıb və ümumi çəkisi 1,2 kiloqram olan narkotik vasitə qanunsuz dövriyyədən çıxarılıb.\n\nHüquq-mühafizə orqanları tərəfindən aparılan yoxlamalar zamanı 4 qanunsuz silah-sursat faktı müəyyən edilib. Ümumilikdə 5 avtomat və 5 tüfəng aşkar edilərək götirilib.",
+    "category": "DÜNYA",
+    "headline": "Kanada 2030-cu ilə qədər ilk xarici kəşfiyyat xidmətini yaradacaq",
+    "summary": "Kanada 2030-cu ilə qədər ölkə tarixində ilk xarici kəşfiyyat xidmətinin yaradılacağını elan edib. Baş nazir Mark Karni bu qərarın ölkənin müqəddəratını təyin etməsi üçün zəruri olduğunu bildirib.",
+    "caption_text": "Kanada hakimiyyəti ölkə tarixində ilk dəfə xarici kəşfiyyat xidmətinin yaradılacağını elan edib. Baş nazir Mark Karninin sözlərinə görə, bu qərar digər dövlətlərin niyyətlərini üzə çıxarmaq məqsədi daşıyır. O qeyd edib ki, başqa ölkələrin niyyətlərini üzə çıxara bilməyən dövlət öz müqəddəratını təyin etmək iqtidarında deyil. Yeni qurumun formalaşdırılması prosesinin 2030-cu ilə qədər tam başa çatdırılması nəzərdə tutulur.",
+    "voiceover": "Kanada 2030-cu ilə qədər ölkə tarixində ilk xarici kəşfiyyat xidmətini yaradacaq. Baş nazir Mark Karni bildirib ki, başqa dövlətlərin niyyətlərini üzə çıxara bilməyən ölkə öz müqəddəratını təyin etmək iqtidarında deyil. Yeni qurumun formalaşdırılması işlərinin 2030-cu ilə qədər başa çatdırılması planlaşdırılır.",
+    "tg_caption": "🌐 Kanada 2030-cu ilə qədər ölkə tarixində ilk dəfə xarici kəşfiyyat xidmətini yaradacaq.\n\nBaş nazir Mark Karni xüsusi xidmət orqanının yaradılması ilə bağlı qərarı şərh edərkən bildirib: “Başqa dövlətlərin niyyətlərini üzə çıxara bilməyən ölkə öz müqəddəratını təyin etmək iqtidarında deyil”. Yeni qurumun formalaşdırılması işlərinin 2030-cu ilə qədər yekunlaşdırılması planlaşdırılır. Hazırlıqlara isə 2025-ci ilin yazında başlanılıb.",
     "mood": "neytral",
     "hashtags": [
-      "#DİN",
-      "#Polis",
-      "#Xəbərlər",
-      "#Əməliyyat"
-    ],
-    "image_url": "https://cdn4.telesco.pe/file/ZzSZlklCX-HWMjF-jqn-q5C5XyK7ly2Xquw4jwm99h1rgEfVtkRv34x8LaCSsy6dmK2AFZYwzmTOPMalU31cbXcugJlP6Jj76lRayXCFtTC4c-QVWBORrMi5VkGG0JWqon3wiQgm42lybXfI9-cPI1aIeVbhKm8sYutJB0rVMMPg91AZjVqxZ4-jQi0kReooPLunbCAH1qY14cttQ6r3Blrpn16IWsSae3TY6ReRsx5lXg-h8ySK_SwwrNAXCi45b19y3GIqayQC3HbxhyjTXQwXypgCoUR9fl3kC0rls6EZCAXGwdOfg4Tf45eIV9GSSd0HzFyjOzillIzFdbER4Q.jpg",
-    "source_title": "Dekabrın 9-da polis tərəfindən: - 38 cinayətin açılması təmin olunub (36-sı cari, 2-si əvvəlki dövrlərdən).",
-    "visual_keywords": [
-      "police station",
-      "law enforcement",
-      "security operations"
-    ],
-    "highlight": [
-      "38 cinayətin"
-    ],
-    "source_note": "Mənbə: Daxili İşlər Nazirliyi",
-    "link": "https://t.me/polisazerbaycan/7183",
-    "sensitive": true
-  },
-  {
-    "category": "HADİSƏ",
-    "headline": "Bakıda küçələrin kəsişməsindəki köməkçi yol təmir səbəbindən bağlanacaq",
-    "summary": "Bakıda Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yol təmir olunacaq. Dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək həmin hissədə nəqliyyatın hərəkəti məhdudlaşdırılacaq.",
-    "caption_text": "Bakının Nəsimi rayonunda yerləşən Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yol avtomobillərin hərəkəti üçün bağlanacaq. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına görə, məhdudiyyət aparılacaq təmir işləri ilə əlaqədardır.\n\nTəmir işləri dekabrın 12-si saat 07:00-dan dekabrın 13-ü saat 00:00-dək davam edəcək. Qeyd olunan müddət ərzində yalnız köməkçi yolda nəqliyyat vasitələrinin hərəkəti müvəqqəti məhdudlaşdırılacaq.\n\nAgentlikdən bildirilib ki, əsas yolda hərəkətə hər hansı məhdudiyyətin tətbiqi nəzərdə tutulmur. Sürücülərdən həmin istiqamətdə hərəkətdə olarkən diqqətli davranmaları xahiş olunur.",
-    "voiceover": "Bakıda Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsindəki köməkçi yol təmir səbəbindən bağlanacaq. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına görə, dekabrın 12-si saat 07:00-dan dekabrın 13-ü saat 00:00-dək həmin hissədə nəqliyyatın hərəkəti məhdudlaşdırılacaq. Əlavə olaraq bildirilib ki, məhdudiyyət yalnız köməkçi yola şamil olunur və əsas yolda hərəkətə heç bir məhdudiyyət tətbiq edilməyəcək.",
-    "tg_caption": "🚗 Bakıda Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində yerləşən köməkçi yol təmir işləri ilə əlaqədar bağlanacaq.\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına əsasən, məhdudiyyət dekabrın 12-si saat 07:00-dan dekabrın 13-ü saat 00:00-dək qüvvədə olacaq. Nəsimi rayonundakı bu kəsişmədə aparılacaq işlər yalnız köməkçi yola şamil ediləcək.\n\nAgentlik vurğulayıb ki, əsas yolda nəqliyyat vasitələrinin hərəkətinə hər hansı maneə yaradılmayacaq və hərəkət adi qaydada davam edəcək. Sürücülərdən müvəqqəti dəyişikliyə anlayışla yanaşmaları tövsiyə olunur.",
-    "mood": "neytral",
-    "hashtags": [
-      "#Bakı",
-      "#YolTəmiri",
-      "#Nəqliyyat",
-      "#AAYDA"
+      "#Kanada",
+      "#Kəşfiyyat",
+      "#DünyaXəbərləri",
+      "#Siyasət"
     ],
     "image_url": null,
-    "source_title": "Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində köməkçi yol təmirə bağlanacaq",
+    "source_title": "NATO ölkəsi tarixdə ilk dəfə olaraq xarici kəşfiyyat xidməti yaradacaq...",
     "visual_keywords": [
-      "baku city traffic",
-      "road repair work",
-      "street intersection"
+      "Canadian flag",
+      "intelligence agency building",
+      "world map"
     ],
     "highlight": [
-      "köməkçi yol"
+      "Kanada",
+      "2030-cu ilə qədər"
     ],
-    "source_note": "Mənbə: APA",
-    "link": "https://apa.az/infrastructure/yusif-seferov-ve-uzeyir-hacibeyli-kucelerinin-kesismesinde-komekci-yol-temire-baglanacaq-1021501",
+    "source_note": "Mənbə: Sia.az",
+    "link": "https://sia.az/az/news/world/1379768.html",
     "sensitive": false
   },
   {
     "category": "CƏMİYYƏT",
-    "headline": "Bakıda küçələrin kəsişməsindəki köməkçi yol təmir səbəbindən bağlanacaq",
-    "summary": "Bakıda təmir işləri ilə əlaqədar olaraq küçələrin kəsişməsindəki köməkçi yolda nəqliyyatın hərəkəti məhdudlaşdırılacaq. Məhdudiyyət dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək qüvvədə olacaq.",
-    "caption_text": "Bakının Nəsimi rayonunda aparılacaq təmir işləri səbəbindən avtomobillərin hərəkətinə müvəqqəti məhdudiyyət qoyulacaq. Azərbaycan Avtomobil Yolları Dövlət Agentliyindən verilən məlumata görə, məhdudiyyət dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində yerləşən köməkçi yola şamil ediləcək.\n\nQurumdan bildirilib ki, əsas yolda nəqliyyat vasitələrinin hərəkətində heç bir məhdudiyyət nəzərdə tutulmur. Sürücülərdən tətbiq olunacaq müvəqqəti qaydanı nəzərə almaları və təmir prosesinə anlayışla yanaşmaları xahiş olunur.",
-    "voiceover": "Bakıda təmir işləri ilə əlaqədar olaraq küçələrin kəsişməsindəki köməkçi yol bağlanacaq. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına görə, məhdudiyyət dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində tətbiq ediləcək. Sürücülərdən bu dəyişikliyi nəzərə almaları xahiş olunur.",
-    "tg_caption": "🚗 Bakının Nəsimi rayonunda təmir işləri ilə əlaqədar olaraq nəqliyyatın hərəkətinə müvəqqəti məhdudiyyət tətbiq ediləcək. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin məlumatına əsasən, məhdudiyyət dekabrın 12-si saat 07:00-dan 13-ü saat 00:00-dək qüvvədə olacaq.\n\nQeyd olunan müddət ərzində Yusif Səfərov və Üzeyir Hacıbəyli küçələrinin kəsişməsində yerləşən köməkçi yolda nəqliyyat vasitələrinin hərəkəti dayandırılacaq. Qurumdan o da bildirilib ki, məhdudiyyət yalnız köməkçi yola şamil olunacaq və əsas yolda hərəkət sərbəst şəkildə davam edəcək. Sürücülərdən yolda aparılan təmir işlərini nəzərə alaraq alternativ marşrutlardan istifadə etmələri xahiş olunur.",
+    "headline": "Corcina Rodriqes avtomobil idarə etməyi öyrənmək üçün sürücülük məktəbinə yazıldı",
+    "summary": "Məşhur futbolçu Kriştiano Ronaldonun həyat yoldaşı Corcina Rodriqes avtomobil idarə etməyi öyrənmək qərarına gəlib. O, bunun üçün sürücülük məktəbinə yazılıb.",
+    "caption_text": "Məşhur futbolçu Kriştiano Ronaldonun həyat yoldaşı Corcina Rodriqes avtomobil idarə etməyi öyrənmək qərarına gəlib. O, sürməyi öyrənmək üçün müvafiq məktəbə yazıılaraq məşqlərə başlayıb. Bu addım izləyicilərin marağına səbəb olub.",
+    "voiceover": "Kriştiano Ronaldonun həyat yoldaşı Corcina Rodriqes avtomobil idarə etməyi öyrənməyə qərar verib. O, bu məqsədlə sürücülük məktəbinə yazılıb.",
+    "tg_caption": "🚗 Məşhur futbolçu Kriştiano Ronaldonun həyat yoldaşı Corcina Rodriqes avtomobil idarə etməyi öyrənmək qərarına gəlib. Məlumata görə, o, sürmə bacarıqlarına yiyələnmək üçün sürücülük məktəbinə yazılıb.",
     "mood": "neytral",
     "hashtags": [
-      "#Bakı",
-      "#YolHərəkəti",
-      "#AAYDA",
-      "#NəsimiRayonu",
-      "#Təmir"
+      "#CorcinaRodriqes",
+      "#KriştianoRonaldo",
+      "#Avtomobil"
     ],
     "image_url": null,
-    "source_title": "Bakıda sabah bu yol bağlı olacaq",
+    "source_title": "Corcina 200 min avroluq avtomobil aldı, sürücülük məktəbinə yazıldı",
     "visual_keywords": [
-      "road construction Baku",
-      "traffic restriction street",
-      "cars driving on city road"
+      "woman learning to drive",
+      "driving school car"
     ],
     "highlight": [
-      "köməkçi yol",
-      "təmir"
+      "Corcina Rodriqes"
     ],
-    "source_note": "Mənbə: Metbuat.az",
-    "link": "https://metbuat.az/news/1568465/bakida-sabah-bu-yol-bagli-olacaq.html",
+    "source_note": "Mənbə: Oxu.az",
+    "link": "https://oxu.az/dunya/corcina-200-min-avroluq-avtomobil-aldi-suruculuk-mektebine-yazildi",
     "sensitive": false
   }
 ]
