@@ -20994,5 +20994,38 @@
   "published_at": "2026-12-11T04:30:12.909020+00:00",
   "instagram_id": "18136673567308712",
   "permalink": "https://www.instagram.com/reel/Dgy34rjvhid/"
+ },
+ {
+  "id": "20261211-100118-u",
+  "kind": "news",
+  "created": "2026-12-11T06:01:18.141859+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Maldiv adalarında qasırğa təhlükəsi ilə əlaqədar 5 min 600-dən çox insan təxliyə edilib.\n\nÖlkə Prezidenti Maldivlərdə milli fəlakət vəziyyəti elan edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIUH2sbkXLcSAZFKlf6QGrQCBM8CDftAAI5rAACj9DhSH26No3QI3uaPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIUIGsbkXJBENYy4KvtzdO62I2E06SRAAI6rAACj9DhSCxSXVSqNq23PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Maldiv adalarında qasırğa təhlükəsi ilə əlaqədar 5 min 600-dən çox insan təxliyə edilib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Maldiv adalarında qasırğa təhlükəsi ilə əlaqədar 5 min 600-dən çox insan təxliyə edilib.\n\nÖlkə Prezidenti Maldivlərdə ",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14375750544239522"
+  ],
+  "card_sent": true
  }
 ]
