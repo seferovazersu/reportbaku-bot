@@ -19617,7 +19617,7 @@
  },
  {
   "created": "2026-12-11T21:06:43.494575+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Müasir Azərbaycanın memarı Heydər Əliyevin anım günüdür",
   "summary": "Bu gün müasir Azərbaycanın banisi və Ümummilli Lideri Heydər Əliyevin anım günüdür. Xalq onun xatirəsini ehtiramla yad edir, həyatını Vətənə həsr etdiyini vurğulayır.",
@@ -19630,6 +19630,10 @@
   "src_name": "",
   "id": "20261212-010352-u-s",
   "kind": "story",
-  "image": "posts/20261212-010352-u-s.jpg"
+  "image": "posts/20261212-010352-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-11T21:08:01.234527+00:00",
+  "instagram_id": "18081147935755038",
+  "permalink": ""
  }
 ]
