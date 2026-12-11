@@ -9934,7 +9934,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 138,
+  "count": 139,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20636,14 +20636,14 @@
  },
  {
   "created": "2026-12-11T10:38:11.732950+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qobustan-Xılmilli avtomobil yolunda hərəkət bərpa edilib",
   "summary": "Güclü küləyin qarı yola sovurması səbəbindən bağlanan Qobustan-Xılmilli yolunda nəqliyyatın hərəkəti yenidən təmin olunub. Yolun təmizlənməsi və təhlükəsizliyin qorunması istiqamətində zəruri tədbirlər görülüb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Qobustan-Xılmilli avtomobil yolunda hərəkət bərpa edilib\n\nQobustan-Xılmilli avtomobil yolunda nəqliyyat vasitələrinin hərəkəti bərpa olunub. Əlverişsiz hava şəraiti və güclü küləyin qar kütləsini yola sovurması nəticəsində yolun müəyyən hissələrində hərəkətdə çətinliklər yaranmışdı.\n\nBaş Dövlət Yol Polisi İdarəsinin əməkdaşları tərəfindən ərazidə təhlükəsizlik tədbirləri həyata keçirilib. Eyni zamanda, aidiyyəti qurumların qüvvələri tərəfindən yolda təmizlik işləri aparılıb və yol qardan təmizlənib.\n\nHazırda avtomobillərin həmin istiqamətdə təhlükəsiz və maneəsiz hərəkəti tam təmin edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qobustan #YolHərəkəti #DYP #Qar",
+  "caption": "Qobustan-Xılmilli avtomobil yolunda hərəkət bərpa edilib\n\nQobustan-Xılmilli avtomobil yolunda nəqliyyat vasitələrinin hərəkəti bərpa olunub. Əlverişsiz hava şəraiti və güclü küləyin qar kütləsini yola sovurması nəticəsində yolun müəyyən hissələrində hərəkətdə çətinliklər yaranmışdı.\n\nBaş Dövlət Yol Polisi İdarəsinin əməkdaşları tərəfindən ərazidə təhlükəsizlik tədbirləri həyata keçirilib. Eyni zamanda, aidiyyəti qurumların qüvvələri tərəfindən yolda təmizlik işləri aparılıb və yol qardan təmizlənib.\n\nHazırda avtomobillərin həmin istiqamətdə təhlükəsiz və maneəsiz hərəkəti tam təmin edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/487\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qobustan #YolHərəkəti #DYP #Qar",
   "tg_caption": "🚨 Qobustan-Xılmilli avtomobil yolunda nəqliyyatın hərəkəti tam bərpa olunub.\n\nBölgədə müşahidə olunan sərt hava şəraiti və güclü külək qar kütləsinin yola sovurulmasına səbəb olmuşdu. Yaranan təhlükə səbəbindən avtomobil yolunun bəzi hissələrində nəqliyyat vasitələrinin hərəkəti çətinləşmişdi.\n\nYaranmış vəziyyətlə əlaqədar olaraq yol polisi əməkdaşları dərhal təhlükəsizlik tədbirləri görüblər. Aidiyyəti qurumların qüvvələri isə yolda təmizlik işləri həyata keçiriblər.\n\nGörülən təxirəsalınmaz tədbirlər nəticəsində yol təmizlənərək sürücülərin istifadəsinə verilib. Hazırda yolda nəqliyyat vasitələrinin maneəsiz və təhlükəsiz hərəkəti təmin edilib.",
   "custom_source": "",
   "src_name": "",
@@ -20658,6 +20658,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261211-143731-u-r.jpg"
+  "cover": "20261211-143731-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/487",
+  "published_at": "2026-12-11T10:39:49.117156+00:00",
+  "instagram_id": "17922861309548664",
+  "permalink": "https://www.instagram.com/reel/DgziLdJBegw/"
  }
 ]
