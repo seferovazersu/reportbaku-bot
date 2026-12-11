@@ -20621,26 +20621,61 @@
   "id": "20261211-204500-u",
   "kind": "news",
   "created": "2026-12-11T16:45:00.208920+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı var",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Zaporojyedə avtobuslara endirilən zərbələr nəticəsində 25 nəfər ölüb",
+  "summary": "Rusiya ordusunun Zaporojyedə iki avtobusa endirdiyi zərbələr nəticəsində 25 nəfər həlak olub. Hadisə zamanı 18 nəfər də yaralanıb.",
+  "caption_text": "Rusiya ordusu gün ərzində Zaporojye şəhərində iki avtobusa zərbə endirib. Hücum nəticəsində ümumilikdə 25 nəfər ölüb. Həmçinin hadisə nəticəsində 18 nəfərin yaralandığı bildirilib. Hadisə ilə bağlı araşdırmalar davam etdirilir.",
+  "voiceover": "Rusiya ordusu Zaporojyedə iki avtobusa zərbə endirib. Hücum nəticəsində 25 nəfər ölüb, 18 nəfər isə yaralanıb.",
+  "hashtags": [
+   "#Zaporojye",
+   "#Hadisə",
+   "#Xəbər",
+   "#Dünya"
+  ],
+  "highlight": [
+   "Zaporojyedə",
+   "25 nəfər ölüb"
+  ],
+  "source_note": "",
+  "source_title": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı var",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Rusiya ordusu gün ərzində Zaporojye şəhərində iki avtobusa zərbə endirib. Hücum nəticəsində 25 nəfər həlak olub. Hadisə zamanı 18 nəfər də müxtəlif dərəcəli xəsarətlər alaraq yaralanıb. Hazırda bölgədə gərgin vəziyyət hökm sürür. Zərərçəkənlərə zəruri tibbi yardımların göstərildiyi qeyd edilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-11T16:46:14.014538+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Zaporojyedə avtobuslara endirilən zərbələr nəticəsində 25 nəfər ölüb",
+  "summary": "Rusiya ordusunun Zaporojyedə iki avtobusa endirdiyi zərbələr nəticəsində 25 nəfər həlak olub. Hadisə zamanı 18 nəfər də yaralanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Zaporojyedə avtobuslara endirilən zərbələr nəticəsində 25 nəfər ölüb\n\nRusiya ordusu gün ərzində Zaporojye şəhərində iki avtobusa zərbə endirib. Hücum nəticəsində ümumilikdə 25 nəfər ölüb. Həmçinin hadisə nəticəsində 18 nəfərin yaralandığı bildirilib. Hadisə ilə bağlı araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Zaporojye #Dünya",
+  "tg_caption": "🚨 Rusiya ordusu gün ərzində Zaporojye şəhərində iki avtobusa zərbə endirib. Hücum nəticəsində 25 nəfər həlak olub. Hadisə zamanı 18 nəfər də müxtəlif dərəcəli xəsarətlər alaraq yaralanıb. Hazırda bölgədə gərgin vəziyyət hökm sürür. Zərərçəkənlərə zəruri tibbi yardımların göstərildiyi qeyd edilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261211-204500-u-r",
+  "kind": "reel",
+  "video": "20261211-204500-u-r.mp4",
+  "voiceover": "Rusiya ordusu Zaporojyedə iki avtobusa zərbə endirib. Hücum nəticəsində 25 nəfər ölüb, 18 nəfər isə yaralanıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIUcWscInqxGWfQmn29JvOoS8PfPr1kAAJFqQACJdfgSImg7aLRSxwqPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Rusiya ordusu gün ərzində Zaporojyedə iki avtobusa zərbə endirib: 25 nəfər ölüb, 18 yaralı var",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261211-204500-u-r.jpg"
  }
 ]
