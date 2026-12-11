@@ -7186,10 +7186,8 @@
   "date": "2026-12-11",
   "warn80": true,
   "warn100": true,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -20497,26 +20495,62 @@
   "id": "20261211-201327-u",
   "kind": "news",
   "created": "2026-12-11T16:13:27.634240+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib.\n\nOxu. Az xəbər verir ki, paylaşımda deyilir:\n\n\"Bu gün atamın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın, şəhidlərimizin ruhu şaddır\".",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyev Heydər Əliyevin anım günü ilə bağlı paylaşım edib",
+  "summary": "Prezident İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə əlaqədar paylaşım edib. Paylaşımda şəhidlərin və xalqın ruhunun şad olduğu vurğulanıb.",
+  "caption_text": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə əlaqədar rəsmi paylaşım edib.\n\nDövlət başçısının etdiyi paylaşımda xüsusi fikirlər yer alıb. Qeyd olunub ki, bu gün atanın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın və şəhidlərin ruhu şaddır.",
+  "voiceover": "Prezident İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib. Paylaşımda bildirilib ki, bu gün atanın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın və şəhidlərin ruhu şaddır.",
+  "hashtags": [
+   "#Prezident",
+   "#İlhamƏliyev",
+   "#HeydərƏliyev",
+   "#AnımGünü"
+  ],
+  "highlight": [
+   "İlham Əliyev",
+   "Heydər Əliyev",
+   "anım günü"
+  ],
+  "source_note": "",
+  "source_title": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib.\n\nO",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib.\n\nPaylaşımda qeyd olunan fikirlər diqqətə çatdırılıb. Dövlət başçısının sözlərinə görə, \"Bu gün atamın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın, şəhidlərimizin ruhu şaddır\".",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-11T16:17:34.374430+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyev Heydər Əliyevin anım günü ilə bağlı paylaşım edib",
+  "summary": "Prezident İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə əlaqədar paylaşım edib. Paylaşımda şəhidlərin və xalqın ruhunun şad olduğu vurğulanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyev Heydər Əliyevin anım günü ilə bağlı paylaşım edib\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə əlaqədar rəsmi paylaşım edib.\n\nDövlət başçısının etdiyi paylaşımda xüsusi fikirlər yer alıb. Qeyd olunub ki, bu gün atanın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın və şəhidlərin ruhu şaddır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Prezident #İlhamƏliyev #HeydərƏliyev #AnımGünü",
+  "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib.\n\nPaylaşımda qeyd olunan fikirlər diqqətə çatdırılıb. Dövlət başçısının sözlərinə görə, \"Bu gün atamın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın, şəhidlərimizin ruhu şaddır\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261211-201327-u-r",
+  "kind": "reel",
+  "video": "20261211-201327-u-r.mp4",
+  "voiceover": "Prezident İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib. Paylaşımda bildirilib ki, bu gün atanın, bu günü görmədən həyatdan getmiş yüz minlərlə insanın və şəhidlərin ruhu şaddır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIUbWscIL8GueB4bXYH-1ZYdFfvhLtpAAIfqQACJdfgSGm1VrlZ29-aPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım gü",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Azərbaycan Respublikasının Prezidenti İlham Əliyev ümummilli lider Heydər Əliyevin anım günü ilə bağlı paylaşım edib.\n\nO",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261211-201327-u-r.jpg"
  }
 ]
