@@ -19588,26 +19588,61 @@
   "id": "20261212-134522-u",
   "kind": "news",
   "created": "2026-12-12T09:45:22.970817+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi. Çok sayıda yaralı var.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Belqradda hərbi sənaye müəssisəsində partlayışlar qeydə alınıb",
+  "summary": "Serbiyanın paytaxtı Belqrad şəhərindəki müdafiə sənayesi obyektində güclü partlayış səsləri eşidilib. Qəza səbəbindən xeyli sayda insan xəsarət alıb.",
+  "caption_text": "Sırbistanın paytaxtı Belqrad şəhərində yerləşən müdafiə sənayesi müəssisəsində ardıcıl olaraq şiddətli partlayışlar baş verib. Hadisə nəticəsində xeyli sayda insanın xəsarət aldığı bildirilir. Əraziyə müvafiq xidmətlər cəlb olunub və zərərçəkənlərə yardım göstərilir. Faktla bağlı müvafiq araşdırmalar davam etdirilir.",
+  "voiceover": "Sırbistanın paytaxtı Belqradda hərbi təyinatlı zavodda güclü partlayışlar olub. Hadisə yerində çoxsaylı yaralıların olduğu qeyd edilir.",
+  "hashtags": [
+   "#Belqrad",
+   "#Sırbistan",
+   "#Partlayış",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Belqrad",
+   "partlayışlar"
+  ],
+  "source_note": "",
+  "source_title": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi. Çok sayıda",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "intro_orig",
+  "tg_caption": "🚨 Sırbistanın paytaxtı Belqradda yerləşən müdafiə sənayesi zavodunda art arda şiddətli partlayışlar qeydə alınıb. Hadisə nəticəsində çoxsaylı yaralıların olduğu bildirilir.\n\nPartlayışın başvermə səbəbləri və dağıntıların miqyası hələ ki dəqiqləşdirilir. Təcili yardım və xilasetmə qrupları dərhal hadisə yerinə yönləndirilib. Zərərçəkənlərə zəruri tibbi xidmətlər göstərilir. Müvafiq qurumlar tərəfindən araşdırma aparılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T09:46:02.575202+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Belqradda hərbi sənaye müəssisəsində partlayışlar qeydə alınıb",
+  "summary": "Serbiyanın paytaxtı Belqrad şəhərindəki müdafiə sənayesi obyektində güclü partlayış səsləri eşidilib. Qəza səbəbindən xeyli sayda insan xəsarət alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Belqradda hərbi sənaye müəssisəsində partlayışlar qeydə alınıb\n\nSırbistanın paytaxtı Belqrad şəhərində yerləşən müdafiə sənayesi müəssisəsində ardıcıl olaraq şiddətli partlayışlar baş verib. Hadisə nəticəsində xeyli sayda insanın xəsarət aldığı bildirilir. Əraziyə müvafiq xidmətlər cəlb olunub və zərərçəkənlərə yardım göstərilir. Faktla bağlı müvafiq araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Belqrad #Sırbistan #Partlayış",
+  "tg_caption": "🚨 Sırbistanın paytaxtı Belqradda yerləşən müdafiə sənayesi zavodunda art arda şiddətli partlayışlar qeydə alınıb. Hadisə nəticəsində çoxsaylı yaralıların olduğu bildirilir.\n\nPartlayışın başvermə səbəbləri və dağıntıların miqyası hələ ki dəqiqləşdirilir. Təcili yardım və xilasetmə qrupları dərhal hadisə yerinə yönləndirilib. Zərərçəkənlərə zəruri tibbi xidmətlər göstərilir. Müvafiq qurumlar tərəfindən araşdırma aparılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-134522-u-r",
+  "kind": "reel",
+  "video": "20261212-134522-u-r.mp4",
+  "voiceover": "Sırbistanın paytaxtı Belqradda hərbi təyinatlı zavodda güclü partlayışlar olub. Hadisə yerində çoxsaylı yaralıların olduğu qeyd edilir.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIU3WsdF3OwAAE4ydHji0CC8COWBj7BIQACKbYAAiXX6Ei9Ves2uEA5uj0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlam",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi. Çok sayıda",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-134522-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIU3WsdF3OwAAE4ydHji0CC8COWBj7BIQACKbYAAiXX6Ei9Ves2uEA5uj0E"
  }
 ]
