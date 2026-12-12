@@ -19126,26 +19126,66 @@
   "id": "20261213-022059-u",
   "kind": "news",
   "created": "2026-12-12T22:20:59.451741+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xilasedicilər dağıntılar altından altı nəfəri xilas ediblər, bir nəfərin isə cəsədini tapıblar. Hazırda daha bir nəfərin dağıntılar altında qaldığı ehtimal olunur və axtarışlar davam edir. Yaralılar Batumidəki xəstəxanalara çatdırılıb, onlardan birinin ayağı amputasiya edilib. Gürcüstanın Daxili İşlər Nazirliyi hadisə ilə bağlı araşdırma başladığını açıqlayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVs2sdyKRNtsBKoU8y_ecZTXPG_WLjAAI3Lmsby97oSIrsb-ZD95EtAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Gürcüstanda supermarketin tavanı çöxüb, bir nəfər həyatını itirib",
+  "summary": "Gürcüstanın Keda qəsəbəsində yerləşən ərzaq mağazasının damının dağılması nəticəsində bir nəfər ölüb. Xilasetmə əməkdaşları uçqun altından altı nəfəri çıxarıblar, bir nəfərin isə axtarışları aparılır.",
+  "caption_text": "Gürcüstanın Keda şəhərində fəaliyyət göstərən supermarketin dam örtüyü uçub. Qəza səbəbindən bir nəfər dünyasını dəyişib. Fövqəladə hallar xidmətinin əməkdaşları xarabalıqlar altından altı nəfəri sağ çıxarıblar. Xəsarət alanlar Batumi şəhər xəstəxanalarına yerləşdirilib və onlardan birinin ayağı kəsilib.\n\nİndiki mərhələdə daha bir vətəndaşın uçqun altında qaldığı ehtimal olunur və axtarış-xilasetmə tədbirləri davam etdirilir. Gürcüstan Daxili İşlər Nazirliyi hadisə ilə əlaqədar istintaqa başlayıb.",
+  "voiceover": "Gürcüstanın Keda şəhərində supermarketin damı çöküb. Qəza ucbatından 1 nəfər ölüb, 6 nəfər isə xilas olunub. Yaralı şəxslər xəstəxanalara təhvil verilib, onlardan birinin ayağı kəsilib. Hal-hazırda dağıntılar altında ola biləcək digər 1 nəfərin axtarışı davam etdirilir.",
+  "hashtags": [
+   "#Gürcüstan",
+   "#Hadisə",
+   "#Xəbər",
+   "#Keda"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Gürcüstanda"
+  ],
   "source_note": "",
   "source_title": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xilasedicilər dağıntılar altında",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Gürcüstanın Keda şəhərində supermarketin tavanının uçması ilə nəticələnən faciəli olay qeydə alınıb.\n\nNəticədə bir nəfər həlak olub. Xilasedicilər uçqun altından altı nəfəri çıxarmağa müvəffəq olublar. Xilas edilən zərərçəkənlər Batumidəki xəstəxanalara göndərilib, onlardan birinin ayağı əməliyyatla amputasiya olunub.\n\nQurumlar hələ də bir nəfərin dağıntılar altında qala biləcəyini güman edirlər. Hazırda həmin bölgədə axtarış işləri davam edir. Gürcüstanın Daxili İşlər Nazirliyi baş verənə dair təhqiqat aparır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T22:21:20.122949+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Gürcüstanda supermarketin tavanı çöxüb, bir nəfər həyatını itirib",
+  "summary": "Gürcüstanın Keda qəsəbəsində yerləşən ərzaq mağazasının damının dağılması nəticəsində bir nəfər ölüb. Xilasetmə əməkdaşları uçqun altından altı nəfəri çıxarıblar, bir nəfərin isə axtarışları aparılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Gürcüstanda supermarketin tavanı çöxüb, bir nəfər həyatını itirib\n\nGürcüstanın Keda şəhərində fəaliyyət göstərən supermarketin dam örtüyü uçub. Qəza səbəbindən bir nəfər dünyasını dəyişib. Fövqəladə hallar xidmətinin əməkdaşları xarabalıqlar altından altı nəfəri sağ çıxarıblar. Xəsarət alanlar Batumi şəhər xəstəxanalarına yerləşdirilib və onlardan birinin ayağı kəsilib.\n\nİndiki mərhələdə daha bir vətəndaşın uçqun altında qaldığı ehtimal olunur və axtarış-xilasetmə tədbirləri davam etdirilir. Gürcüstan Daxili İşlər Nazirliyi hadisə ilə əlaqədar istintaqa başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gürcüstan #Keda",
+  "tg_caption": "🚨 Gürcüstanın Keda şəhərində supermarketin tavanının uçması ilə nəticələnən faciəli olay qeydə alınıb.\n\nNəticədə bir nəfər həlak olub. Xilasedicilər uçqun altından altı nəfəri çıxarmağa müvəffəq olublar. Xilas edilən zərərçəkənlər Batumidəki xəstəxanalara göndərilib, onlardan birinin ayağı əməliyyatla amputasiya olunub.\n\nQurumlar hələ də bir nəfərin dağıntılar altında qala biləcəyini güman edirlər. Hazırda həmin bölgədə axtarış işləri davam edir. Gürcüstanın Daxili İşlər Nazirliyi baş verənə dair təhqiqat aparır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-022059-u-p",
+  "kind": "post",
+  "image": "posts/20261213-022059-u-p.jpg"
+ },
+ {
+  "created": "2026-12-12T22:21:20.122949+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Gürcüstanda supermarketin tavanı çöxüb, bir nəfər həyatını itirib",
+  "summary": "Gürcüstanın Keda qəsəbəsində yerləşən ərzaq mağazasının damının dağılması nəticəsində bir nəfər ölüb. Xilasetmə əməkdaşları uçqun altından altı nəfəri çıxarıblar, bir nəfərin isə axtarışları aparılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Gürcüstanda supermarketin tavanı çöxüb, bir nəfər həyatını itirib\n\nGürcüstanın Keda şəhərində fəaliyyət göstərən supermarketin dam örtüyü uçub. Qəza səbəbindən bir nəfər dünyasını dəyişib. Fövqəladə hallar xidmətinin əməkdaşları xarabalıqlar altından altı nəfəri sağ çıxarıblar. Xəsarət alanlar Batumi şəhər xəstəxanalarına yerləşdirilib və onlardan birinin ayağı kəsilib.\n\nİndiki mərhələdə daha bir vətəndaşın uçqun altında qaldığı ehtimal olunur və axtarış-xilasetmə tədbirləri davam etdirilir. Gürcüstan Daxili İşlər Nazirliyi hadisə ilə əlaqədar istintaqa başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gürcüstan #Keda",
+  "tg_caption": "🚨 Gürcüstanın Keda şəhərində supermarketin tavanının uçması ilə nəticələnən faciəli olay qeydə alınıb.\n\nNəticədə bir nəfər həlak olub. Xilasedicilər uçqun altından altı nəfəri çıxarmağa müvəffəq olublar. Xilas edilən zərərçəkənlər Batumidəki xəstəxanalara göndərilib, onlardan birinin ayağı əməliyyatla amputasiya olunub.\n\nQurumlar hələ də bir nəfərin dağıntılar altında qala biləcəyini güman edirlər. Hazırda həmin bölgədə axtarış işləri davam edir. Gürcüstanın Daxili İşlər Nazirliyi baş verənə dair təhqiqat aparır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-022059-u-s",
+  "kind": "story",
+  "image": "posts/20261213-022059-u-s.jpg"
  }
 ]
