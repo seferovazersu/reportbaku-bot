@@ -4631,10 +4631,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19441,26 +19439,61 @@
   "id": "20261212-141722-u",
   "kind": "news",
   "created": "2026-12-12T10:17:22.280312+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu",
+  "summary": "TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi məhv edən ilk sursat olaraq qeydə alınıb. Bu nailiyyət hərbi texnologiya sahəsində yeni bir mərhələdir.",
+  "caption_text": "Azərbaycanın xəbər mənbələrindən əldə olunan məlumata görə, müdafiə sənayesində yeni bir uğur qazanılıb. Bildirilib ki, TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu vasitəsilə hədəfi dəqiq vuran ilk sursat olub. Bu texnoloji yenilik hərbi aviasiya sahəsində mühüm nailiyyətlərdən biri kimi qiymətləndirilir.\n\nƏldə edilən texniki imkanlar sayəsində hərbi vasitələrin tətbiq qabiliyyəti daha da genişlənir. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafında əsas rol oynadığını qeyd edirlər.",
+  "voiceover": "TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi vuran ilk sursat olub. Bu hərbi texnologiya sahəsində əhəmiyyətli yenilik kimi qeydə alınıb.",
+  "hashtags": [
+   "#TOLUN",
+   "#F16",
+   "#Texnologiya",
+   "#Hərbi"
+  ],
+  "highlight": [
+   "TOLUN F",
+   "F-16"
+  ],
+  "source_note": "",
+  "source_title": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🎯 TOLUN F sursatı hərbi aviasiya tarixində bir ilkə imza atıb. Məlumata əsasən, bu sursat F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi uğurla vuran ilk sursat olub.\n\nBu texnoloji nailiyyət müdafiə sənayesi sahəsində atılan mühüm addımlardan biri kimi diqqət çəkir. Geri atış qabiliyyəti hərbi vasitələrin döyüş şəraitində imkanlarını əhəmiyyətli dərəcədə artırır. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafına mühüm töhfə verdiyini bildirirlər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T10:19:01.525230+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu",
+  "summary": "TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi məhv edən ilk sursat olaraq qeydə alınıb. Bu nailiyyət hərbi texnologiya sahəsində yeni bir mərhələdir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu\n\nAzərbaycanın xəbər mənbələrindən əldə olunan məlumata görə, müdafiə sənayesində yeni bir uğur qazanılıb. Bildirilib ki, TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu vasitəsilə hədəfi dəqiq vuran ilk sursat olub. Bu texnoloji yenilik hərbi aviasiya sahəsində mühüm nailiyyətlərdən biri kimi qiymətləndirilir.\n\nƏldə edilən texniki imkanlar sayəsində hərbi vasitələrin tətbiq qabiliyyəti daha da genişlənir. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafında əsas rol oynadığını qeyd edirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #TOLUN #F16 #Hərbi",
+  "tg_caption": "🎯 TOLUN F sursatı hərbi aviasiya tarixində bir ilkə imza atıb. Məlumata əsasən, bu sursat F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi uğurla vuran ilk sursat olub.\n\nBu texnoloji nailiyyət müdafiə sənayesi sahəsində atılan mühüm addımlardan biri kimi diqqət çəkir. Geri atış qabiliyyəti hərbi vasitələrin döyüş şəraitində imkanlarını əhəmiyyətli dərəcədə artırır. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafına mühüm töhfə verdiyini bildirirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-141722-u-r",
+  "kind": "reel",
+  "video": "20261212-141722-u-r.mp4",
+  "voiceover": "TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi vuran ilk sursat olub. Bu hərbi texnologiya sahəsində əhəmiyyətli yenilik kimi qeydə alınıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIU5msdHyca_pBC5mk1Kt8Vn4VhfmjzAAKgtgACJdfoSIb0c9Di-AwgPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-141722-u-r.jpg"
  }
 ]
