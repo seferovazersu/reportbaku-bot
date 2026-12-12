@@ -5866,8 +5866,10 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -19959,26 +19961,60 @@
   "id": "20261212-090050-u",
   "kind": "news",
   "created": "2026-12-12T05:00:50.265724+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚨 Şirvanda qəzalı bina uçub\n\n🏢 Şirvan şəhəri, Sahib Zeynalov küçəsi 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış binası bu gün səhər saat 07:00 radələrində uçub.\n\nBina sakinləri əvvəlcədən təxliyə olunub.\n\n⚠️ Təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.\nMənbə: Apa",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub",
+  "summary": "Şirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saatlarında dağılıb. Hadisədən əvvəl binanın sakinləri, həmçinin təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.",
+  "caption_text": "Şirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Sahib Zeynalov küçəsi, 2 ünvanında yerləşən binanın sakinləri hadisədən əvvəl təxliyə olunub.\n\nBundan əlavə, təhlükəsizlik tədbirləri çərçivəsində qonşu binanın sakinləri də ərazidən çıxarılıb. Dağıntı baş verən ərazidə aidiyyəti qurumlar tərəfindən müvafiq tədbirlər görülür.",
+  "voiceover": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub. Hadisə səhər saat 07:00 radələrində Sahib Zeynalov küçəsi, 2 ünvanında qeydə alınıb. Bina sakinləri əvvəlcədən təxliyə olunub. Həmçinin təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.",
+  "hashtags": [
+   "#Şirvan",
+   "#Hadisə",
+   "#Fövqəladə",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Şirvanda",
+   "qəzalı beşmərtəbəli yaşayış binası"
+  ],
+  "source_note": "",
+  "source_title": "🚨 Şirvanda qəzalı bina uçub\n\n🏢 Şirvan şəhəri, Sahib Zeynalov küçəsi 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış bin",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Şirvan şəhəri, Sahib Zeynalov küçəsi, 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Yaşayış binası qəzalı vəziyyətdə olduğundan sakinlər əvvəlcədən təxliyə ediliblər.\n\nEyni zamanda, baş verə biləcək təhlükələrin qarşısını almaq məqsədilə qonşu binanın sakinləri də təhlükəsiz əraziyə köçürülüb. Hadisə nəticəsində xəsarət alan və ya ölən olmad verificación bildirilir. Ərazidə təhlükəsizlik tədbirləri davam etdirilir.",
+  "custom_source": "Mənbə: Apa"
+ },
+ {
+  "created": "2026-12-12T05:07:31.117476+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub",
+  "summary": "Şirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saatlarında dağılıb. Hadisədən əvvəl binanın sakinləri, həmçinin təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub\n\nŞirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Sahib Zeynalov küçəsi, 2 ünvanında yerləşən binanın sakinləri hadisədən əvvəl təxliyə olunub.\n\nBundan əlavə, təhlükəsizlik tədbirləri çərçivəsində qonşu binanın sakinləri də ərazidən çıxarılıb. Dağıntı baş verən ərazidə aidiyyəti qurumlar tərəfindən müvafiq tədbirlər görülür.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şirvan #Fövqəladə",
+  "tg_caption": "🚨 Şirvan şəhəri, Sahib Zeynalov küçəsi, 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Yaşayış binası qəzalı vəziyyətdə olduğundan sakinlər əvvəlcədən təxliyə ediliblər.\n\nEyni zamanda, baş verə biləcək təhlükələrin qarşısını almaq məqsədilə qonşu binanın sakinləri də təhlükəsiz əraziyə köçürülüb. Hadisə nəticəsində xəsarət alan və ya ölən olmad verificación bildirilir. Ərazidə təhlükəsizlik tədbirləri davam etdirilir.",
+  "custom_source": "Mənbə: Apa",
+  "src_name": "Apa",
+  "id": "20261212-090050-u-r",
+  "kind": "reel",
+  "video": "20261212-090050-u-r.mp4",
+  "voiceover": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub. Hadisə səhər saat 07:00 radələrində Sahib Zeynalov küçəsi, 2 ünvanında qeydə alınıb. Bina sakinləri əvvəlcədən təxliyə olunub. Həmçinin təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIUqmsc1KWXKG-Z1RlViLRZoGL5b_EqAAIGIWsbJdfoSL--EWMaitddAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚨 Şirvanda qəzalı bina uçub\n\n🏢 Şirvan şəhəri, Sahib Zeynalov küçəsi 2 ünvanında yerləşən q",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "🚨 Şirvanda qəzalı bina uçub\n\n🏢 Şirvan şəhəri, Sahib Zeynalov küçəsi 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış bin",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-090050-u-r.jpg"
  }
 ]
