@@ -4765,7 +4765,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 186,
+  "count": 187,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19054,24 +19054,29 @@
  },
  {
   "created": "2026-12-12T19:56:04.979180+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Paytaxtda gənc qız binadan düşərək vəfat edib",
   "summary": "Bakının Qaradağ rayonunda azyaşlı və ya gənc qız hündürlükdən yıxılaraq həyatını itirib. Dəhşətli olayla əlaqədar müvafiq qurumlar tərəfindən təhqiqat həyata keçirilir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Paytaxtda gənc qız binadan düşərək vəfat edib\n\nBakı şəhərində bədbəxt olay baş verib. Qaradağ rayonunun Sahil qəsəbəsində yerləşən Əliyar Gülbabayev küçəsindəki yeni tikili binadan gənc qız yerə yıxılıb.\n\nƏldə edilən məlumatlara əsasən, kimliyi hələlik dəqiqləşdirilməmiş qız ağır zədələr aldığından hadisə baş verən yerdəcə dünyasını dəyişib. Olaya dair müvafiq araşdırmalara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaradağ",
+  "caption": "Paytaxtda gənc qız binadan düşərək vəfat edib\n\nBakı şəhərində bədbəxt olay baş verib. Qaradağ rayonunun Sahil qəsəbəsində yerləşən Əliyar Gülbabayev küçəsindəki yeni tikili binadan gənc qız yerə yıxılıb.\n\nƏldə edilən məlumatlara əsasən, kimliyi hələlik dəqiqləşdirilməmiş qız ağır zədələr aldığından hadisə baş verən yerdəcə dünyasını dəyişib. Olaya dair müvafiq araşdırmalara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/539\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaradağ",
   "tg_caption": "🚨 Bakının Qaradağ rayonunda bədbəxt hadisə qeydə alınıb.\n\nSahil qəsəbəsinin Əliyar Gülbabayev küçəsindəki yeni tikilidən gənc qız düşüb. Kimliyi hələ ki müəyyən olunmayan qız aldığı ağır travmalardan hadisə yerində vəfat edib.\n\nİnsident baş verən əraziyə aidiyyəti qurumların nümayəndələri cəlb olunub. Faktla bağlı araşdırma aparılır.",
   "custom_source": "",
   "src_name": "",
   "id": "20261212-235511-u-p",
   "kind": "post",
-  "image": "posts/20261212-235511-u-p.jpg"
+  "image": "posts/20261212-235511-u-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/539",
+  "published_at": "2026-12-12T19:56:33.560027+00:00",
+  "instagram_id": "18145491166725317",
+  "permalink": "https://www.instagram.com/p/Dg3GvXeDM3W/"
  },
  {
   "created": "2026-12-12T19:56:04.979180+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Paytaxtda gənc qız binadan düşərək vəfat edib",
   "summary": "Bakının Qaradağ rayonunda azyaşlı və ya gənc qız hündürlükdən yıxılaraq həyatını itirib. Dəhşətli olayla əlaqədar müvafiq qurumlar tərəfindən təhqiqat həyata keçirilir.",
@@ -19084,6 +19089,10 @@
   "src_name": "",
   "id": "20261212-235511-u-s",
   "kind": "story",
-  "image": "posts/20261212-235511-u-s.jpg"
+  "image": "posts/20261212-235511-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T19:56:42.378419+00:00",
+  "instagram_id": "18099265757169377",
+  "permalink": ""
  }
 ]
