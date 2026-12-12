@@ -4418,7 +4418,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 192,
+  "count": 193,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19114,14 +19114,14 @@
  },
  {
   "created": "2026-12-12T20:22:50.382738+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "⚡️🗣️ Zelenski: Mən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır",
   "summary": "⚡️🗣️ Zelenski:\n\nMən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır. Mən bilmirəm. Həqiqətən bilmirəm. Yəni səbəbini bilmirəm.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "⚡️🗣️ Zelenski: Mən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır\n\n⚡️🗣️ Zelenski:\n\nMən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır. Mən bilmirəm. Həqiqətən bilmirəm. Yəni səbəbini bilmirəm.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "⚡️🗣️ Zelenski: Mən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır\n\n⚡️🗣️ Zelenski:\n\nMən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır. Mən bilmirəm. Həqiqətən bilmirəm. Yəni səbəbini bilmirəm.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/545\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "⚡️🗣️ Zelenski:\n\nMən bilmirəm prezident Tramp niyə Putinə etibar edir, ona inanır. Mən bilmirəm. Həqiqətən bilmirəm. Yəni səbəbini bilmirəm.",
   "custom_source": "",
   "src_name": "",
@@ -19136,6 +19136,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261213-002211-u-r.jpg"
+  "cover": "20261213-002211-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/545",
+  "published_at": "2026-12-12T20:24:59.840322+00:00",
+  "instagram_id": "17946192534389988",
+  "permalink": "https://www.instagram.com/reel/Dg3J9qnT3oo/"
  }
 ]
