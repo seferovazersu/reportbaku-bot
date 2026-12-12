@@ -5866,9 +5866,9 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 1,
+  "count": 2,
   "by": {
-   "reel": 1
+   "reel": 2
   },
   "limit": 30
  },
@@ -20026,26 +20026,61 @@
   "id": "20261212-091221-u",
   "kind": "news",
   "created": "2026-12-12T05:12:21.852857+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi (XİN) ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşayan Seneqallılar Nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası keçirilib.\n\"Report\" XİN-ə istinadən xəbər verir ki, dekabrın 11-də baş tutan siyasi məsləhətləşmələrə Azərbaycan tərəfindən xarici işlər nazirinin müavini Yalçın Rəfiyev, Seneqal tərəfindən nazirliyin baş katibi Gorgi Sis rəhbərlik edib.\nMəsləhətləşmələr zamanı iki ölkə arasında ikitərəfli siyasi əlaqələrin cari vəziyyəti və inkişaf perspektivləri, beynəlxalq və regional təşkilatlar çərçivəsində qarşılıqlı fəaliyyət, iqtisadi münasibətlərin inkişafı, o cümlədən ticarət, enerji, rəqəmsal transformasiya və kənd təsərrüfatı sahələrində əməkdaşlıq imkanları, habelə mədəni-humanitar əlaqələr, inkişafa yardım və iqlim diplomatiyası ilə bağlı məsələlər müzakirə olunub.\nCari ilin sentyabr ayında Azərbaycan və Seneqalın xarici işlər nazirləri tərəfindən iki ölkə arasında siyasi məsləhətləşmələr mexanizminin təsis olunmasına dair anlaşma memorandumunun imzalanmasından qısa müddət sonra bu səfərin və siyasi məsləhətləşmələrin ilk iclasının baş tutması tərəflərin qarşılıqlı münasibətlərin inkişaf etdirilməsinə olan sadiqliyinin göstərcisi kimi vurğulanıb.\nSiyasi məsləhətləşmələr zamanı beynəlxalq platformalar çərçivəsində səmərəli və konstruktiv münasibətlərə istinad edilərək, qarşılıqlı rəsmi səfərlərin həyata keçirilməsinin və müntəzəm təmasların davam etdirilməsinin vacibliyi qeyd edilib.\nTərəflər həmçinin regionda və dünyada baş verən aktual proseslər, eləcə də mövcud çağırışların aradan qaldırılmasında beynəlxalq və regional təşkilatların rolu barədə fikir mübadiləsi aparıblar.\nGörüşdə qarşılıqlı maraq doğuran digər məsələlərə də toxunulub.\nSəfər çərçivəsində nazir müavini Y. Rəfiyev Seneqal Milli İdarəçilik Məktəbinin seçilmiş tələbələri üçün Azərbaycanın xarici siyasəti, Afrika ölkələri ilə münasibətlər və beynəlxalq əməkdaşlıq imkanları mövzusunda mühazirə ilə çıxış edib.\nMənbə: Report.az",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası keçirilib",
+  "summary": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın müvafiq nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası baş tutub. Görüşdə ikitərəfli əlaqələrin inkişaf perspektivləri və müxtəlif sahələrdə əməkdaşlıq imkanları müzakirə olunub.",
+  "caption_text": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşayan Seneqallılar Nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası keçirilib. Dekabrın 11-də baş tutan müzakirələrə Azərbaycan tərəfindən xarici işlər nazirinin müavini Yalçın Rəfiyev, Seneqal tərəfindən isə nazirliyin baş katibi Gorgi Sis rəhbərlik ediblər.\n\nGörüş zamanı iki dövlət arasında siyasi əlaqələrin cari vəziyyəti, beynəlxalq və regional təşkilatlar çərçivəsində qarşılıqlı fəaliyyət məsələləri nəzərdən keçirilib. Tərəflər iqtisadi münasibətlər, ticarət, enerji, rəqəmsal transformasiya, kənd təsərrüfatı, eləcə də mədəni-humanitar əlaqələr və iqlim diplomatiyası sahələrində əməkdaşlıq imkanlarını müzakirə ediblər.\n\nSəfər çərçivəsində xarici işlər nazirinin müavini Yalçın Rəfiyev Seneqal Milli İdarəçilik Məktəbinin seçilmiş tələbələri üçün Azərbaycanın xarici siyasəti, Afrika ölkələri ilə münasibətlər və beynəlxalq əməkdaşlıq imkanları mövzusunda mühazirə ilə çıxış edib.",
+  "voiceover": "Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası Dakar şəhərində baş tutub. Dekabrın 11-də keçirilən görüşdə iki ölkə arasında ikitərəfli əlaqələr, iqtisadi, enerji, kənd təsərrüfatı və humanitar sahələrdə əməkdaşlıq imkanları müzakirə olunub.",
+  "hashtags": [
+   "#Azərbaycan",
+   "#Seneqal",
+   "#XİN",
+   "#Siyasət"
+  ],
+  "highlight": [
+   "Azərbaycan",
+   "Seneqal",
+   "siyasi məsləhətləşmələr"
+  ],
+  "source_note": "",
+  "source_title": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi (XİN) ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşa",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası keçirilib.\n\nDakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşayan Seneqallılar Nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası baş tutub. Dekabrın 11-də reallaşan müzakirələrə Azərbaycan tərəfindən xarici işlər nazirinin müavini Yalçın Rəfiyev, Seneqal tərəfindən isə nazirliyin baş katibi Gorgi Sis rəhbərlik ediblər.\n\nSəfər çərçivəsində tərəflər ikitərəfli siyasi əlaqələrin cari vəziyyəti və inkişaf perspektivlərini müzakirə ediblər. Cari ilin sentyabr ayında xarici işlər nazirləri tərəfindən siyasi məsləhətləşmələr mexanizminin təsis olunmasına dair anlaşma memorandumunun imzalanmasından qısa müddət sonra ilk iclasın keçirilməsi ikitərəfli münasibətlərin inkişafına sadiqliyin göstəricisi kimi qiymətləndirilib.\n\nGörüşdə beynəlxalq və regional təşk",
+  "custom_source": "Mənbə: Report.az"
+ },
+ {
+  "created": "2026-12-12T05:14:59.179307+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası keçirilib",
+  "summary": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın müvafiq nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası baş tutub. Görüşdə ikitərəfli əlaqələrin inkişaf perspektivləri və müxtəlif sahələrdə əməkdaşlıq imkanları müzakirə olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası keçirilib\n\nDakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşayan Seneqallılar Nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası keçirilib. Dekabrın 11-də baş tutan müzakirələrə Azərbaycan tərəfindən xarici işlər nazirinin müavini Yalçın Rəfiyev, Seneqal tərəfindən isə nazirliyin baş katibi Gorgi Sis rəhbərlik ediblər.\n\nGörüş zamanı iki dövlət arasında siyasi əlaqələrin cari vəziyyəti, beynəlxalq və regional təşkilatlar çərçivəsində qarşılıqlı fəaliyyət məsələləri nəzərdən keçirilib. Tərəflər iqtisadi münasibətlər, ticarət, enerji, rəqəmsal transformasiya, kənd təsərrüfatı, eləcə də mədəni-humanitar əlaqələr və iqlim diplomatiyası sahələrində əməkdaşlıq imkanlarını müzakirə ediblər.\n\nSəfər çərçivəsində xarici işlər nazirinin müavini Yalçın Rəfiyev Seneqal Milli İdarəçilik Məktəbinin seçilmiş tələbələri üçün Azərbaycanın xarici siyasəti, Afrika ölkələri ilə münasibətlər və beynəlxalq əməkdaşlıq imkanları mövzusunda mühazirə ilə çıxış edib.\n\nReportBaku, Report.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Seneqal #XİN",
+  "tg_caption": "🏛 Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası keçirilib.\n\nDakar şəhərində Azərbaycan Xarici İşlər Nazirliyi ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşayan Seneqallılar Nazirliyi arasında siyasi məsləhətləşmələrin ilk iclası baş tutub. Dekabrın 11-də reallaşan müzakirələrə Azərbaycan tərəfindən xarici işlər nazirinin müavini Yalçın Rəfiyev, Seneqal tərəfindən isə nazirliyin baş katibi Gorgi Sis rəhbərlik ediblər.\n\nSəfər çərçivəsində tərəflər ikitərəfli siyasi əlaqələrin cari vəziyyəti və inkişaf perspektivlərini müzakirə ediblər. Cari ilin sentyabr ayında xarici işlər nazirləri tərəfindən siyasi məsləhətləşmələr mexanizminin təsis olunmasına dair anlaşma memorandumunun imzalanmasından qısa müddət sonra ilk iclasın keçirilməsi ikitərəfli münasibətlərin inkişafına sadiqliyin göstəricisi kimi qiymətləndirilib.\n\nGörüşdə beynəlxalq və regional təşk",
+  "custom_source": "Mənbə: Report.az",
+  "src_name": "Report.az",
+  "id": "20261212-091221-u-r",
+  "kind": "reel",
+  "video": "20261212-091221-u-r.mp4",
+  "voiceover": "Azərbaycan ilə Seneqal arasında siyasi məsləhətləşmələrin ilk iclası Dakar şəhərində baş tutub. Dekabrın 11-də keçirilən görüşdə iki ölkə arasında ikitərəfli əlaqələr, iqtisadi, enerji, kənd təsərrüfatı və humanitar sahələrdə əməkdaşlıq imkanları müzakirə olunub.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIUsGsc1vIb6X0R_uAIYvc7KRvwuJdsAAIlIWsbJdfoSOKV-L6QyNvmAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi (XİN) ilə Seneqalın Afrika İnteqrasiyası",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Dakar şəhərində Azərbaycan Xarici İşlər Nazirliyi (XİN) ilə Seneqalın Afrika İnteqrasiyası, Xarici İşlər və Xaricdə Yaşa",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-091221-u-r.jpg"
  }
 ]
