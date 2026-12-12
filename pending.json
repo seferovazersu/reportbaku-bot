@@ -20002,5 +20002,31 @@
   "published_at": "2026-12-12T08:38:31.795209+00:00",
   "instagram_id": "18183873490447003",
   "permalink": "https://www.instagram.com/reel/Dg15GYrs193/"
+ },
+ {
+  "id": "20261212-124359-u",
+  "kind": "news",
+  "created": "2026-12-12T08:43:59.947092+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Neftçalada 4,8 maqnitudalı zəlzələ olub.\n\n• Zəlzələ hiss olunub",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIU02sdCSoQgHQjceqNuRIbqGqTGbNkAAKOImsbJdfoSE8Y6OaSphOUAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Neftçalada 4,8 maqnitudalı zəlzələ olub.\n\n• Zəlzələ hiss olunub",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Neftçalada 4,8 maqnitudalı zəlzələ olub.\n\n• Zəlzələ hiss olunub",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
