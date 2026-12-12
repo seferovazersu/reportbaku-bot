@@ -6811,7 +6811,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 165,
+  "count": 166,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19472,14 +19472,14 @@
  },
  {
   "created": "2026-12-12T10:19:01.525230+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu",
   "summary": "TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi məhv edən ilk sursat olaraq qeydə alınıb. Bu nailiyyət hərbi texnologiya sahəsində yeni bir mərhələdir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu\n\nAzərbaycanın xəbər mənbələrindən əldə olunan məlumata görə, müdafiə sənayesində yeni bir uğur qazanılıb. Bildirilib ki, TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu vasitəsilə hədəfi dəqiq vuran ilk sursat olub. Bu texnoloji yenilik hərbi aviasiya sahəsində mühüm nailiyyətlərdən biri kimi qiymətləndirilir.\n\nƏldə edilən texniki imkanlar sayəsində hərbi vasitələrin tətbiq qabiliyyəti daha da genişlənir. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafında əsas rol oynadığını qeyd edirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #TOLUN #F16 #Hərbi",
+  "caption": "TOLUN F F-16-dan geri atışla hədəfi vuran ilk sursat oldu\n\nAzərbaycanın xəbər mənbələrindən əldə olunan məlumata görə, müdafiə sənayesində yeni bir uğur qazanılıb. Bildirilib ki, TOLUN F sursatı F-16 qırıcı təyyarəsindən geri atış üsulu vasitəsilə hədəfi dəqiq vuran ilk sursat olub. Bu texnoloji yenilik hərbi aviasiya sahəsində mühüm nailiyyətlərdən biri kimi qiymətləndirilir.\n\nƏldə edilən texniki imkanlar sayəsində hərbi vasitələrin tətbiq qabiliyyəti daha da genişlənir. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafında əsas rol oynadığını qeyd edirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/514\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #TOLUN #F16 #Hərbi",
   "tg_caption": "🎯 TOLUN F sursatı hərbi aviasiya tarixində bir ilkə imza atıb. Məlumata əsasən, bu sursat F-16 qırıcı təyyarəsindən geri atış üsulu ilə hədəfi uğurla vuran ilk sursat olub.\n\nBu texnoloji nailiyyət müdafiə sənayesi sahəsində atılan mühüm addımlardan biri kimi diqqət çəkir. Geri atış qabiliyyəti hərbi vasitələrin döyüş şəraitində imkanlarını əhəmiyyətli dərəcədə artırır. Mütəxəssislər bu cür yeniliklərin hərbi texnologiyaların inkişafına mühüm töhfə verdiyini bildirirlər.",
   "custom_source": "",
   "src_name": "",
@@ -19494,6 +19494,37 @@
     "type": "video"
    }
   ],
-  "cover": "20261212-141722-u-r.jpg"
+  "cover": "20261212-141722-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/514",
+  "published_at": "2026-12-12T10:22:38.845202+00:00",
+  "instagram_id": "18111486131203913",
+  "permalink": "https://www.instagram.com/reel/Dg2FAetJS-t/"
+ },
+ {
+  "id": "20261212-142242-u",
+  "kind": "news",
+  "created": "2026-12-12T10:22:42.051780+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️❗️Ucar rayonunda yük maşını aşıb.\n\nHadisə Bakı-Qazax magistralının Küçəkənd kəndindən keçən hissəsində baş verib. Qazax istiqamətində hərəkət edən “İsuzu” markalı yük maşını idarəetmədən çıxaraq aşıb.\n\nQəza nəticəsində 2 nəfər xəsarət alıb. Maşındakı şirniyyatlar yola dağılıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIU4msdHiVBKH02RSO_nfAgCAYTPi0uAAJKI2sbJdfoSIkGSS99Bce1AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️❗️Ucar rayonunda yük maşını aşıb.\n\nHadisə Bakı-Qazax magistralının Küçəkənd kəndindən ke",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️❗️Ucar rayonunda yük maşını aşıb.\n\nHadisə Bakı-Qazax magistralının Küçəkənd kəndindən keçən hissəsində baş verib. Qaza",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
