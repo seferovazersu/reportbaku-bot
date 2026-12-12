@@ -4572,7 +4572,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 189,
+  "count": 192,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19148,14 +19148,14 @@
  },
  {
   "created": "2026-12-12T20:13:03.649897+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İsmayıllıda torpaq sürüşməsi üzündən yol bağlandı",
   "summary": "İsmayıllı rayonunun Cürdüvan-Mücü nəqliyyat yolunda torpaq sürüşməsi yenidən güclənib. İnsanların təhlükəsizliyini qorumaq üçün hərəkət müvəqqəti olaraq dayandırılıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/i-smayillida-torpaq-surusmesi-sebebinden-yol-baglanib-vi-deo",
   "sensitive": true,
-  "caption": "İsmayıllıda torpaq sürüşməsi üzündən yol bağlandı\n\nİsmayıllı rayonunun Cürdüvan-Mücü avtomobil yolunda torpaq sürüşməsi hadisəsi davam etməkdədir. Ötən gün həmin ərazidə dağıntılar qeydə alınmış, yol isə qısa müddətə yenidən istifadəyə verilmişdi. Ancaq səhər saatlarında sürüşmə təkrar canlanaraq dağıntıların əhatə dairəsini genişləndirib. Magistral yolda böyük yarıqlar yaranıb, alternativ istiqamət isə tamamilə yararsız vəziyyətə gəlib. İsmayıllı Rayon İcra Hakimiyyətindən verilən məlumata görə, vətəndaşların təhlükəsizliyini qorumaq məqsədilə avtomobil yolunun qandatlı olaraq bağlanması qərara alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #sürüşmə #yol #XəzərXəbər",
+  "caption": "İsmayıllıda torpaq sürüşməsi üzündən yol bağlandı\n\nİsmayıllı rayonunun Cürdüvan-Mücü avtomobil yolunda torpaq sürüşməsi hadisəsi davam etməkdədir. Ötən gün həmin ərazidə dağıntılar qeydə alınmış, yol isə qısa müddətə yenidən istifadəyə verilmişdi. Ancaq səhər saatlarında sürüşmə təkrar canlanaraq dağıntıların əhatə dairəsini genişləndirib. Magistral yolda böyük yarıqlar yaranıb, alternativ istiqamət isə tamamilə yararsız vəziyyətə gəlib. İsmayıllı Rayon İcra Hakimiyyətindən verilən məlumata görə, vətəndaşların təhlükəsizliyini qorumaq məqsədilə avtomobil yolunun qandatlı olaraq bağlanması qərara alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/542\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #sürüşmə #yol #XəzərXəbər",
   "tg_caption": "🚨 İsmayıllı rayonunun Cürdüvan-Mücü avtomobil yolunda baş verən torpaq sürüşməsi səbəbindən nəqliyyat vasitələrinin hərəkəti dayandırılıb.\n\nÖtən gün sürüşmə zonasının təxminən 200-300 metrlik hissəsində dağıntılar qeydə alınmış, aidiyyəti qurumlar tərəfindən yol qısamüddətli bərpa edilmişdi. Lakin bu gün səhər saatlarında aktivləşən sürüşmə dağıntıların miqyasını daha geniş sahəyə yaydı.\n\nƏsas yolda böyük və dərin çatlar meydana gəlib, açılmış alternativ yol isə tamamilə yararsız hala düşüb. İsmayıllı Rayon İcra Hakimiyyətindən verilən açıqlamaya əsasən, sürüşmə prosesi səngimədiyindən və ağır texnikanın işləməsi risk yaratdığından, həm vətəndaşların, həm də işçilərin təhlükəsizliyi üçün yolun bağlanması zəruri hesab edilib.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -19170,18 +19170,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-000948-01-r.jpg"
+  "cover": "20261213-000948-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/542",
+  "published_at": "2026-12-12T20:16:27.183372+00:00",
+  "instagram_id": "18148163329613745",
+  "permalink": "https://www.instagram.com/reel/Dg3I-IhP8I7/"
  },
  {
   "created": "2026-12-12T20:13:32.541736+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dövlət mülkiyyətinin dəyərləndirilməsi məqsədilə açıq müsabiqəyə start verilib",
   "summary": "İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti dövlət mülklərinin dəyərinin müəyyənləşdirilməsi işlərinin satın alınması üçün tenderə qoşulmaq üsulu seçib. Müsabiqənin təxmini dəyəri 996,903 manat səviyyəsindədir. Qatılmaq istəyənlər sənədlərini 5 yanvar saat 09:00-dək təqdim etməyə borcludurlar.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1881131.html",
   "sensitive": false,
-  "caption": "Dövlət mülkiyyətinin dəyərləndirilməsi məqsədilə açıq müsabiqəyə start verilib\n\nİqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti respublikanın müxtəlif bölgə və şəhərlərindəki dövlət mülklərinin qiymətləndirilməsi xidmətlərinin alınması üçün yeni müsabiqə elan edib. Yarışmada iştirak etmək üçünsə 450 manat ödəniş tələb olunur. Müsabiqənin təxmini dəyəri 996,903 manat həcmindədir. Normativlərə görə, maraqlı şəxslər öz təkliflərini yanvarın 5-i saat 09:00-dək təqdim etməlidirlər. Göstərilən tarixdə və saatda müsabiqə zərflərinin açılması baş tutacaq. Daha ətraflı informasiya almaq istəyən şəxslər göstərilən əlaqə nömrəsi və ünvan vasitəsilə əlaqə saxlaya bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İqtisadiyyat #Tender #ƏmlakMəsələləriDövlətXidməti",
+  "caption": "Dövlət mülkiyyətinin dəyərləndirilməsi məqsədilə açıq müsabiqəyə start verilib\n\nİqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti respublikanın müxtəlif bölgə və şəhərlərindəki dövlət mülklərinin qiymətləndirilməsi xidmətlərinin alınması üçün yeni müsabiqə elan edib. Yarışmada iştirak etmək üçünsə 450 manat ödəniş tələb olunur. Müsabiqənin təxmini dəyəri 996,903 manat həcmindədir. Normativlərə görə, maraqlı şəxslər öz təkliflərini yanvarın 5-i saat 09:00-dək təqdim etməlidirlər. Göstərilən tarixdə və saatda müsabiqə zərflərinin açılması baş tutacaq. Daha ətraflı informasiya almaq istəyən şəxslər göstərilən əlaqə nömrəsi və ünvan vasitəsilə əlaqə saxlaya bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/543\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İqtisadiyyat #Tender #ƏmlakMəsələləriDövlətXidməti",
   "tg_caption": "💰 İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti ölkənin fərqli şəhər və rayonlarında yerləşən dövlət mülklərinin qiymətləndirilməsi xidmətinin satın alınması istiqamətində tender reallaşdırır. \n\nMüsabiqəyə qatılmaq haqqı 450 manat təşkil edir. Tenderin təxmini məbləği isə 996,903 manat həcmində təyin olunub. \n\nTenderdə qüvvəsini sınamaq istəyən namizədlər öz təkliflərini 5 yanvar saat 09:00 tarixinədək təqdim etməlidirlər. Zərflərin açılış mərasimi də məhz həmin gün saat 09:00-da gerçəkləşəcək. Əlavə məlumat almaq üçün Bakı şəhəri, Heydər Əliyev prospekti 139 ünvanına və ya (+994) 12 311 01 60 nömrəsinə zəng edə bilərsiniz.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -19196,18 +19201,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-000948-02-r.jpg"
+  "cover": "20261213-000948-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/543",
+  "published_at": "2026-12-12T20:17:08.139403+00:00",
+  "instagram_id": "18152535787672072",
+  "permalink": "https://www.instagram.com/reel/Dg3JDI3vZug/"
  },
  {
   "created": "2026-12-12T20:14:00.481515+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Çexiyada elektron resept xidməti kiberhücum üzündən işini dayandırdı",
   "summary": "Çexiyada \"eRecept\" elektron resept platforması güman edilən kiberhücum üzündən fəaliyyətini dayandırıb. Dərman Preparatlarına Nəzarət İnstitutu həkimlərə ənənəvi kağız reseptlərə keçməyi məsləhət görüb.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4256965.html",
   "sensitive": true,
-  "caption": "Çexiyada elektron resept xidməti kiberhücum üzündən işini dayandırdı\n\nÇexiyada \"eRecept\" adlanan elektron resept mexanizmi baş verdiyi güman edilən kiberhücum ucbatından qısa müddətlik işləmir. Çexiya Respublikasının Dərman Preparatlarına Nəzarət İnstitutunun açıqlamasına əsasən, ehtimal olunan haker hücumu səbəbindən sistemin bağlanılmasına qərar verilib. Yaranan problemlə əlaqədar olaraq həkimlərə kağız reseptlərdən yararlanmaq məsləhət bilinib. Nəzərə çatdıraq ki, daha əvvəl, cümə axşamı ölkənin Daxili İşlər Nazirliyi də kiberhücuma məruz qalmışdı və idarə təhlükəsizlik məqsədilə internet səhifələrini şəbəkədən ayırmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Çexiya #kiberhücum #erecept",
+  "caption": "Çexiyada elektron resept xidməti kiberhücum üzündən işini dayandırdı\n\nÇexiyada \"eRecept\" adlanan elektron resept mexanizmi baş verdiyi güman edilən kiberhücum ucbatından qısa müddətlik işləmir. Çexiya Respublikasının Dərman Preparatlarına Nəzarət İnstitutunun açıqlamasına əsasən, ehtimal olunan haker hücumu səbəbindən sistemin bağlanılmasına qərar verilib. Yaranan problemlə əlaqədar olaraq həkimlərə kağız reseptlərdən yararlanmaq məsləhət bilinib. Nəzərə çatdıraq ki, daha əvvəl, cümə axşamı ölkənin Daxili İşlər Nazirliyi də kiberhücuma məruz qalmışdı və idarə təhlükəsizlik məqsədilə internet səhifələrini şəbəkədən ayırmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/544\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Çexiya #kiberhücum #erecept",
   "tg_caption": "💻 Çexiyada \"eRecept\" adlı elektron resept xidməti ehtimal edilən kiberhücum ucbatından qısamüddətli fasilə ilə fəaliyyətini dayandırıb.\n\nÇexiya Respublikasının Dərman Preparatlarına Nəzarət İnstitutunun məlumatına görə, şübhəli haker hücumu ilə əlaqədar olaraq sistemin dayandırılması qərara alınıb. Bu dönəmdə həkimlərə kağız reseptlərdən yararlanmaq məsləhət görülür.\n\nXatırladaq ki, bundan əvvəl, cümə axşamı Çexiya Daxili İşlər Nazirliyi də kiberhücumun hədəfi olmuşdu. Qurum təhlükəsizlik tədbiri olaraq öz veb-saytlarını şəbəkədən ayırmışdı.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -19222,6 +19232,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-000948-03-r.jpg"
+  "cover": "20261213-000948-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/544",
+  "published_at": "2026-12-12T20:18:05.206171+00:00",
+  "instagram_id": "17925007326528817",
+  "permalink": "https://www.instagram.com/reel/Dg3JJ2KSwCy/"
  }
 ]
