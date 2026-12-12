@@ -20069,26 +20069,62 @@
   "id": "20261212-194726-u",
   "kind": "news",
   "created": "2026-12-12T15:47:26.583455+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlıq ərazisində qeydə alınıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qubanın Nütəh kəndindəki çayda sel fəlakəti baş verib",
+  "summary": "Quba rayonunun dağlıq zonasında yerləşən Nütəh kəndinin ərazisindən axan çaya sel gəlib. Baş verən təbii fəlakətlə əlaqədar digər təfərrüatlar hələ ki bildirilməyib.",
+  "caption_text": "Quba rayonunun dağlıq hissəsində yerləşən Nütəh kəndinin yanından axan çayda sel müşahidə olunub. Təbii fəlakətin fəsadları və ola biləcək ziyan barədə hələlik rəsmi açıqlama yoxdur. Müvafiq qurumlar tərəfindən bölgədə vəziyyət diqqətdə saxlanılır. Məsələ ilə əlaqədar əlavə bilgilər dəqiqləşdikcə ictimaiyyətə çatdırılacaq.",
+  "voiceover": "Quba rayonunun dağlıq zonasında yerləşən Nütəh kəndindən keçən çaya sel gəlib. Hadisə barədə digər təfərrüatlar hələlik bəlli deyil.",
+  "hashtags": [
+   "#Quba",
+   "#Sel",
+   "#Hadisə",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Quba",
+   "Nütəh kəndi",
+   "sel"
+  ],
+  "source_note": "",
+  "source_title": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlıq ərazisində qeydə alınıb.",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Quba rayonunun dağlıq zonasında baş verən təbii fəlakət nəticəsində Nütəh kəndindən axan çaya sel gəlib.\n\nHadisə rayonun dağlıq hissəsində qeydə alınıb. Sel sularının kəndə və təsərrüfatlara hər hansı ziyan vurub-vurmadığı hələ ki bilinmir. Mütəxəssislər və aidiyyəti qurumlar ərazideki vəziyyəti izləyirlər. Əlavə xəbərlər açıqlandıqca diqqətinizə çatdırılacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T15:48:28.895258+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qubanın Nütəh kəndindəki çayda sel fəlakəti baş verib",
+  "summary": "Quba rayonunun dağlıq zonasında yerləşən Nütəh kəndinin ərazisindən axan çaya sel gəlib. Baş verən təbii fəlakətlə əlaqədar digər təfərrüatlar hələ ki bildirilməyib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qubanın Nütəh kəndindəki çayda sel fəlakəti baş verib\n\nQuba rayonunun dağlıq hissəsində yerləşən Nütəh kəndinin yanından axan çayda sel müşahidə olunub. Təbii fəlakətin fəsadları və ola biləcək ziyan barədə hələlik rəsmi açıqlama yoxdur. Müvafiq qurumlar tərəfindən bölgədə vəziyyət diqqətdə saxlanılır. Məsələ ilə əlaqədar əlavə bilgilər dəqiqləşdikcə ictimaiyyətə çatdırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #Sel",
+  "tg_caption": "🚨 Quba rayonunun dağlıq zonasında baş verən təbii fəlakət nəticəsində Nütəh kəndindən axan çaya sel gəlib.\n\nHadisə rayonun dağlıq hissəsində qeydə alınıb. Sel sularının kəndə və təsərrüfatlara hər hansı ziyan vurub-vurmadığı hələ ki bilinmir. Mütəxəssislər və aidiyyəti qurumlar ərazideki vəziyyəti izləyirlər. Əlavə xəbərlər açıqlandıqca diqqətinizə çatdırılacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-194726-u-r",
+  "kind": "reel",
+  "video": "20261212-194726-u-r.mp4",
+  "voiceover": "Quba rayonunun dağlıq zonasında yerləşən Nütəh kəndindən keçən çaya sel gəlib. Hadisə barədə digər təfərrüatlar hələlik bəlli deyil.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIVXmsdbFudVq-q02wZ9e5TqPE-xDSwAAIlrgACJdfwSPpgQCu9y-6EPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlı",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlıq ərazisində qeydə alınıb.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-194726-u-r.jpg"
  }
 ]
