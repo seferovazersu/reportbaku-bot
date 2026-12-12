@@ -19523,7 +19523,7 @@
   "id": "20261212-154939-01",
   "kind": "news",
   "created": "2026-12-12T11:49:39.460177+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -19547,7 +19547,11 @@
   "source_title": "AAYDA-nın kollektivi Heydər Əliyevin xatirəsini ehtiramla yad edib",
   "link": "https://sia.az/az/news/politics/1380189.html",
   "sensitive": false,
-  "card_id": 5389
+  "card_id": 5389,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261212-154939-02",
@@ -19555,7 +19559,12 @@
   "created": "2026-12-12T11:49:39.460177+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVE2sdNU0r5rqIZNrx94_PbHkZFQmAAAI-KGsbJdfwSEt-fhy4qJrkAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb",
   "summary": "Beynəlxalq Avtomobil Federasiyası Rusiya qurumuna üç aylıq müddət tanıyıb. Bu addım BMT-nin prinsiplərinə və FIA-nın nizamnaməsinə əsasən atılıb.",
@@ -19577,7 +19586,8 @@
   "source_title": "FIA-dan Rusiyaya xəbərdarlıq: İşğal olunmuş ərazilərdə ofislər bağlanmalıdır",
   "link": "https://publika.az/news/idman/652766.html",
   "sensitive": false,
-  "card_id": 5390
+  "card_id": 5390,
+  "card_sent": true
  },
  {
   "id": "20261212-154939-03",
@@ -19585,7 +19595,12 @@
   "created": "2026-12-12T11:49:39.460177+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVFGsdNVAdcJ1vnppuOZMaMYtCIflyAAJAKGsbJdfwSBT6Alrjw7-tAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Sabahın hava proqnozu məlum olub",
   "summary": "Sabah respublikamızın ayrı-ayrı dağlıq bölgələrində yollarda buzlaşma müşahidə olunacaq. Paytaxtda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, əsasən yağıntısız keçəcəyi proqnozlaşdırılır.",
@@ -19605,7 +19620,8 @@
   "source_title": "Sabahın hava proqnozu açıqlanıb",
   "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-41",
   "sensitive": false,
-  "card_id": 5391
+  "card_id": 5391,
+  "card_sent": true
  },
  {
   "id": "20261212-154939-04",
@@ -19613,7 +19629,12 @@
   "created": "2026-12-12T11:49:39.460177+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVFWsdNbfNm8ebkfn6eUabndNjpIv-AAJFKGsbJdfwSJUMeE5epgntAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir",
   "summary": "Paytaxtın Baş Planına əsasən planlaşdırılan tədbirlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin müzakirə olunduğunu diqqətə çatdırıb.",
@@ -19637,6 +19658,41 @@
   "source_title": "Hövsan sakinlərinə",
   "link": "https://news.day.az/azerinews/1881044.html",
   "sensitive": false,
-  "card_id": 5392
+  "card_id": 5392,
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-12T11:55:54.081005+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər",
+  "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbər heyəti və işçi kollektivi Fəxri xiyabanda olublar. Tanınmış siyasi xadim və görkəmli alimin məzar daşları üzərinə güllər düzülüb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/politics/1380189.html",
+  "sensitive": false,
+  "caption": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbərliyi və işçiləri Ümummilli Lider Heydər Əliyevin vəfatı günü ilə əlaqədar olaraq Fəxri xiyabanı ziyarət ediblər. Bu gediş zamanı müasir müstəqil Azərbaycan dövlətinin banisinin qəbri önünə gül dəstələri düzülüb, xatirəsi dərin sayğı ilə yad edilib. Anım mərasimi çərçivəsində, eyni zamanda, tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın da əziz xatirəsinə ehtiram göstərilib, məzarı üzərinə tər güllər düzülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AAYDA #HeydərƏliyev #Fəxrixiyaban #Anımgünü",
+  "tg_caption": "🏛 Azərbaycan Avtomobil Yolları Dövlət Agentliyinin (AAYDA) rəhbər şəxsləri və kollektivi dekabrın 12-də Ümummilli Lider Heydər Əliyevin anım mərasimi ilə əlaqədar Fəxri xiyabana gediblər.\n\nSəfər zamanı müasir müstəqil Azərbaycan dövlətinin memarı və qurucusunun uyuduğu yer ziyarət olunub, qəbri önünə gül dəstələri düzülərək xatirəsi ehtiramla anılıb. Eyni zamanda, məşhur oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarı ziyarət edilib, xatirəsinə hörmət ifadə olunaraq üzərinə güllər qoyulub.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261212-154939-01-p",
+  "kind": "post",
+  "image": "posts/20261212-154939-01-p.jpg"
+ },
+ {
+  "created": "2026-12-12T11:55:54.081005+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər",
+  "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbər heyəti və işçi kollektivi Fəxri xiyabanda olublar. Tanınmış siyasi xadim və görkəmli alimin məzar daşları üzərinə güllər düzülüb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/politics/1380189.html",
+  "sensitive": false,
+  "caption": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbərliyi və işçiləri Ümummilli Lider Heydər Əliyevin vəfatı günü ilə əlaqədar olaraq Fəxri xiyabanı ziyarət ediblər. Bu gediş zamanı müasir müstəqil Azərbaycan dövlətinin banisinin qəbri önünə gül dəstələri düzülüb, xatirəsi dərin sayğı ilə yad edilib. Anım mərasimi çərçivəsində, eyni zamanda, tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın da əziz xatirəsinə ehtiram göstərilib, məzarı üzərinə tər güllər düzülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AAYDA #HeydərƏliyev #Fəxrixiyaban #Anımgünü",
+  "tg_caption": "🏛 Azərbaycan Avtomobil Yolları Dövlət Agentliyinin (AAYDA) rəhbər şəxsləri və kollektivi dekabrın 12-də Ümummilli Lider Heydər Əliyevin anım mərasimi ilə əlaqədar Fəxri xiyabana gediblər.\n\nSəfər zamanı müasir müstəqil Azərbaycan dövlətinin memarı və qurucusunun uyuduğu yer ziyarət olunub, qəbri önünə gül dəstələri düzülərək xatirəsi ehtiramla anılıb. Eyni zamanda, məşhur oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarı ziyarət edilib, xatirəsinə hörmət ifadə olunaraq üzərinə güllər qoyulub.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261212-154939-01-s",
+  "kind": "story",
+  "image": "posts/20261212-154939-01-s.jpg"
  }
 ]
