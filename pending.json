@@ -19428,5 +19428,43 @@
    }
   ],
   "cover": "20261212-151812-u-r.jpg"
+ },
+ {
+  "id": "20261212-152350-u",
+  "kind": "news",
+  "created": "2026-12-12T11:23:50.774202+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu dəfə Kraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodunda alov təxminən 2 min kvadratmetr sahəni əhatə edib. Müəssisə zirehli texnika və xüsusi təyinatlı nəqliyyat vasitələri istehsal edir. Yanğın sonradan nəzarətə alınıb, xəsarət alan olmayıb. Bundan əvvəl isə Belqrad yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" müdafiə zavodunda partlayışlar və böyük yanğın baş vermişdi. Orada 700-dən çox insan xəsarət alıb, bir yanğınsöndürən həlak olub, ətrafdakı evlərə ciddi ziyan dəyib. Hər iki hadisənin səbəbi araşdırılır, hakimiyyət orqanları mümkün sabotaj ehtimalını istisna etmir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIU-msdLlC1tDW50WdoRTtKa1sEFH9SAAJPJ2sbJdfwSPpI1fdrTX1EAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIU_GsdLlD8rsHYy7qIU7VBn0-x0UGDAAJRJ2sbJdfwSHBCglgHG7STAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIU-2sdLlBIHJ4hsb-CSnX2cWdHbTyXAAJQJ2sbJdfwSL56cF1FBTI4AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIU_WsdLlCgzKJHkZyATx0KmBqylSMXAAJRqwACJdfwSL9N7FJfG4IrPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu də",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu dəfə Kraguyevas şəhərində yerləş",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
