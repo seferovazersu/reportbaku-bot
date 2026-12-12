@@ -4358,10 +4358,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19433,38 +19431,83 @@
   "id": "20261212-152350-u",
   "kind": "news",
   "created": "2026-12-12T11:23:50.774202+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu dəfə Kraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodunda alov təxminən 2 min kvadratmetr sahəni əhatə edib. Müəssisə zirehli texnika və xüsusi təyinatlı nəqliyyat vasitələri istehsal edir. Yanğın sonradan nəzarətə alınıb, xəsarət alan olmayıb. Bundan əvvəl isə Belqrad yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" müdafiə zavodunda partlayışlar və böyük yanğın baş vermişdi. Orada 700-dən çox insan xəsarət alıb, bir yanğınsöndürən həlak olub, ətrafdakı evlərə ciddi ziyan dəyib. Hər iki hadisənin səbəbi araşdırılır, hakimiyyət orqanları mümkün sabotaj ehtimalını istisna etmir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIU-msdLlC1tDW50WdoRTtKa1sEFH9SAAJPJ2sbJdfwSPpI1fdrTX1EAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIU_GsdLlD8rsHYy7qIU7VBn0-x0UGDAAJRJ2sbJdfwSHBCglgHG7STAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIU-2sdLlBIHJ4hsb-CSnX2cWdHbTyXAAJQJ2sbJdfwSL56cF1FBTI4AQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAIU_WsdLlCgzKJHkZyATx0KmBqylSMXAAJRqwACJdfwSL9N7FJfG4IrPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Serbiyada 24 saat ərzində növbəti hərbi zavodda yanğın qeydə alınıb",
+  "summary": "Kraguyevas yaşayış məntəqəsində yerləşən \"Zastava Tervo\" müəssisəsində yanğın olub. İnsident nəticəsində xəsarət alan yoxdur.",
+  "caption_text": "Serbiyada bir gün ərzində ardıcıl ikinci dəfə hərbi sənaye obyektində yanğın hadisəsi baş verib. Kraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodunda çıxan alov təxminən 2 min kvadratmetr ərazini bürüyüb.\n\nZirehli maşınlar və xüsusi təyinatlı avtomobillər istehsal edən obyektdəki yanğının qarşısı sonradan alınıb və heç kim zərər çəkməyib. Nəzərə çatdıraq ki, daha əvvəl paytaxt Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda güclü partlayışlar və miqyaslı yanğın qeydə alınmışdı. Həmin fəlakətdə 700-dən artıq vətəndaş yaralanıb, bir yanğınsöndürən həyatını itirib, yaxınlıqdakı yaşayış evlərinə külli miqdarda ziyan dəyib.\n\nHər iki qəzanın yaranma səbəbləri tədqiq olunur. Rəsmi qurumlar təxribat versiyasını da istisna etmirlər.",
+  "voiceover": "Serbiyada bir gün ərzində ikinci hərbi sənaye obyektində yanğın qeydə alınıb. Kraguyevas şəhərindəki \"Zastava Tervo\" zavodunda alov təxminən 2 min kvadratmetr ərazini bürüyüb. Hadisə zamanı xəsarət alan olmayıb. Rəsmi qurumlar mümkün təxribat versiyasını istisna etmirlər.",
+  "hashtags": [
+   "#Serbiya",
+   "#Yanğın",
+   "#Zavod",
+   "#Hadisə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu də",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Serbiya"
+  ],
   "source_note": "",
   "source_title": "=🔥 Serbiyada bir gün ərzində ikinci müdafiə sənayesi müəssisəsində yanğın baş verib. Bu dəfə Kraguyevas şəhərində yerləş",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Serbiyada bir gün ərzində növbəti hərbi sənaye obyektində yanğın qeydə alınıb.\n\nKraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodundakı alov təxminən 2 min kvadratmetr ərazini əhatə edib. Zirehli texnika və xüsusi təyinatlı nəqliyyat vasitələri buraxan müəssisədəki yanğın sonradan söndürülüb, zərər çəkən yoxdur.\n\nBundan əvvəl isə Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda partlayışlar və şiddətli yanğın baş vermişdi. Həmin hadisə zamanı 700-dən çox insan xəsarət alıb, bir yanğınsöndürən həlak olub, ətrafdakı evlərə güclü ziyan dəyib.\n\nHər iki insidentin səbəbləri araşdırılır. Dövlət qurumları mümkün təxribat ehtimalını da istisna etmirlər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T11:25:36.780991+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Serbiyada 24 saat ərzində növbəti hərbi zavodda yanğın qeydə alınıb",
+  "summary": "Kraguyevas yaşayış məntəqəsində yerləşən \"Zastava Tervo\" müəssisəsində yanğın olub. İnsident nəticəsində xəsarət alan yoxdur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Serbiyada 24 saat ərzində növbəti hərbi zavodda yanğın qeydə alınıb\n\nSerbiyada bir gün ərzində ardıcıl ikinci dəfə hərbi sənaye obyektində yanğın hadisəsi baş verib. Kraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodunda çıxan alov təxminən 2 min kvadratmetr ərazini bürüyüb.\n\nZirehli maşınlar və xüsusi təyinatlı avtomobillər istehsal edən obyektdəki yanğının qarşısı sonradan alınıb və heç kim zərər çəkməyib. Nəzərə çatdıraq ki, daha əvvəl paytaxt Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda güclü partlayışlar və miqyaslı yanğın qeydə alınmışdı. Həmin fəlakətdə 700-dən artıq vətəndaş yaralanıb, bir yanğınsöndürən həyatını itirib, yaxınlıqdakı yaşayış evlərinə külli miqdarda ziyan dəyib.\n\nHər iki qəzanın yaranma səbəbləri tədqiq olunur. Rəsmi qurumlar təxribat versiyasını da istisna etmirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Serbiya #Yanğın #Zavod",
+  "tg_caption": "🚨 Serbiyada bir gün ərzində növbəti hərbi sənaye obyektində yanğın qeydə alınıb.\n\nKraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodundakı alov təxminən 2 min kvadratmetr ərazini əhatə edib. Zirehli texnika və xüsusi təyinatlı nəqliyyat vasitələri buraxan müəssisədəki yanğın sonradan söndürülüb, zərər çəkən yoxdur.\n\nBundan əvvəl isə Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda partlayışlar və şiddətli yanğın baş vermişdi. Həmin hadisə zamanı 700-dən çox insan xəsarət alıb, bir yanğınsöndürən həlak olub, ətrafdakı evlərə güclü ziyan dəyib.\n\nHər iki insidentin səbəbləri araşdırılır. Dövlət qurumları mümkün təxribat ehtimalını da istisna etmirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-152350-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261212-152350-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261212-152350-u-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261212-152350-u-c3.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261212-152350-u-k1_1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-12T11:25:36.780991+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Serbiyada 24 saat ərzində növbəti hərbi zavodda yanğın qeydə alınıb",
+  "summary": "Kraguyevas yaşayış məntəqəsində yerləşən \"Zastava Tervo\" müəssisəsində yanğın olub. İnsident nəticəsində xəsarət alan yoxdur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Serbiyada 24 saat ərzində növbəti hərbi zavodda yanğın qeydə alınıb\n\nSerbiyada bir gün ərzində ardıcıl ikinci dəfə hərbi sənaye obyektində yanğın hadisəsi baş verib. Kraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodunda çıxan alov təxminən 2 min kvadratmetr ərazini bürüyüb.\n\nZirehli maşınlar və xüsusi təyinatlı avtomobillər istehsal edən obyektdəki yanğının qarşısı sonradan alınıb və heç kim zərər çəkməyib. Nəzərə çatdıraq ki, daha əvvəl paytaxt Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda güclü partlayışlar və miqyaslı yanğın qeydə alınmışdı. Həmin fəlakətdə 700-dən artıq vətəndaş yaralanıb, bir yanğınsöndürən həyatını itirib, yaxınlıqdakı yaşayış evlərinə külli miqdarda ziyan dəyib.\n\nHər iki qəzanın yaranma səbəbləri tədqiq olunur. Rəsmi qurumlar təxribat versiyasını da istisna etmirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Serbiya #Yanğın #Zavod",
+  "tg_caption": "🚨 Serbiyada bir gün ərzində növbəti hərbi sənaye obyektində yanğın qeydə alınıb.\n\nKraguyevas şəhərində yerləşən \"Zastava Tervo\" zavodundakı alov təxminən 2 min kvadratmetr ərazini əhatə edib. Zirehli texnika və xüsusi təyinatlı nəqliyyat vasitələri buraxan müəssisədəki yanğın sonradan söndürülüb, zərər çəkən yoxdur.\n\nBundan əvvəl isə Belqradın yaxınlığındakı Bariç qəsəbəsində yerləşən \"Prva İskra\" hərbi zavodunda partlayışlar və şiddətli yanğın baş vermişdi. Həmin hadisə zamanı 700-dən çox insan xəsarət alıb, bir yanğınsöndürən həlak olub, ətrafdakı evlərə güclü ziyan dəyib.\n\nHər iki insidentin səbəbləri araşdırılır. Dövlət qurumları mümkün təxribat ehtimalını da istisna etmirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-152350-u-s",
+  "kind": "story",
+  "image": "posts/20261212-152350-u-s.jpg"
  }
 ]
