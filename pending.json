@@ -3969,10 +3969,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19873,7 +19871,7 @@
   "id": "20261212-190425-u",
   "kind": "news",
   "created": "2026-12-12T15:04:25.912108+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "=🇧🇪 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib. Baş nazir büdcə danışıqları uğursuz başa çatdıqdan sonra istefa ərizəsini təqdim edib. Kral isə istefanı qəbul edərək hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb.",
   "media": [
@@ -19893,6 +19891,8 @@
   "source_title": "=🇧🇪 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim ",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false
  }
 ]
