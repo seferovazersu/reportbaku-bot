@@ -19443,5 +19443,31 @@
   "published_at": "2026-12-12T19:33:13.272939+00:00",
   "instagram_id": "18099652217159955",
   "permalink": "https://www.instagram.com/reel/Dg3ECMEtBmr/"
+ },
+ {
+  "id": "20261212-234705-u",
+  "kind": "news",
+  "created": "2026-12-12T19:47:05.741013+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qazaxıstanın Jetisu vilayətinin Alaköl rayonunda baş verən yol-nəqliyyat hadisəsində iki Azərbaycan vətəndaşı xilas edilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVbWsdpJ4RyLAxmD9RoXySFStA7tmZAAJ_sAACJdfwSEFIMAT-cRi2PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qazaxıstanın Jetisu vilayətinin Alaköl rayonunda baş verən yol-nəqliyyat hadisəsində iki A",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qazaxıstanın Jetisu vilayətinin Alaköl rayonunda baş verən yol-nəqliyyat hadisəsində iki Azərbaycan vətəndaşı xilas edil",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
