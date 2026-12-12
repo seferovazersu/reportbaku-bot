@@ -6151,7 +6151,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 178,
+  "count": 179,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19840,14 +19840,14 @@
  },
  {
   "created": "2026-12-12T14:34:02.054149+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Rusiyada sərtləşdirilən miqrasiya rejimi azərbaycanlı miqrantların maliyyə durumuna mənfi təsir göstərəcək",
   "summary": "Rusiyada xarici vətəndaşlar üçün qüvvəyə minən yeniliklər azərbaycanlı miqrantların ailə xərclərini dəyişəcək. Qərarda nağd vəsaitin ölkədən çıxarılmasına qadağalar və yaxınları üçün yeni maliyyə şərtləri yer alıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Rusiyada sərtləşdirilən miqrasiya rejimi azərbaycanlı miqrantların maliyyə durumuna mənfi təsir göstərəcək\n\nRusiyada qəbul edilən sərt miqrasiya qanunvericiliyi orada əmək fəaliyyəti ilə məşğul olan həmvətənlərimizin və onların ailələrinin iqtisadi vəziyyətinə mənfi təsir edəcək. Tətbiq olunan nağd pul məhdudiyyətləri və ailə üzvləri ilə əlaqədar irəli sürülən yeni meyarlar əlavə çətinliklər formalaşdırır.\n\nQaydalara əsasən, Rusiyada çalışan xaricilər həm özləri, həm də ailə tərkibi üçün hər ay avans ödəməlidirlər. Bununla yanaşı, miqrantlar ailə üzvlərini dolandırmaq üçün qanunla müəyyənləşdirilən minimum qazanca sahib olmalıdırlar. Şərtlərə əməl olunmasa, əmək icazənaməsi ləğv edilə bilər.\n\nBundan əlavə, fiziki şəxslərin Rusiyadan Azərbaycana 1 milyon rubldan çox nağd pul köçürməsi yox, məhz nağd şəkildə aparması qadağan olunub. Mütəxəssislər hesab edirlər ki, bu cür yeniliklər vətəndaşların Vətənə qayıtmaq qərarına təsir göstərə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Rusiya #Miqrant #İqtisadiyyat",
+  "caption": "Rusiyada sərtləşdirilən miqrasiya rejimi azərbaycanlı miqrantların maliyyə durumuna mənfi təsir göstərəcək\n\nRusiyada qəbul edilən sərt miqrasiya qanunvericiliyi orada əmək fəaliyyəti ilə məşğul olan həmvətənlərimizin və onların ailələrinin iqtisadi vəziyyətinə mənfi təsir edəcək. Tətbiq olunan nağd pul məhdudiyyətləri və ailə üzvləri ilə əlaqədar irəli sürülən yeni meyarlar əlavə çətinliklər formalaşdırır.\n\nQaydalara əsasən, Rusiyada çalışan xaricilər həm özləri, həm də ailə tərkibi üçün hər ay avans ödəməlidirlər. Bununla yanaşı, miqrantlar ailə üzvlərini dolandırmaq üçün qanunla müəyyənləşdirilən minimum qazanca sahib olmalıdırlar. Şərtlərə əməl olunmasa, əmək icazənaməsi ləğv edilə bilər.\n\nBundan əlavə, fiziki şəxslərin Rusiyadan Azərbaycana 1 milyon rubldan çox nağd pul köçürməsi yox, məhz nağd şəkildə aparması qadağan olunub. Mütəxəssislər hesab edirlər ki, bu cür yeniliklər vətəndaşların Vətənə qayıtmaq qərarına təsir göstərə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/530\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Rusiya #Miqrant #İqtisadiyyat",
   "tg_caption": "💰 Rusiyada xarici işçilər üçün qəbul edilən yeni miqrasiya qaydaları bu ölkədə çalışan azərbaycanlı miqrantların sosial-iqtisadi durumuna təsir göstərəcək. \n\nYeni qanuna görə, Rusiyada əmək fəaliyyəti göstərən əcnəbi həm öz şəxsi hesabına, həm də yanında olan ailə üzvünə görə hər ay sabit avans ödəməlidir. Miqrant həmçinin himayəsində olanları dolandırmaq üçün qanunvericiliklə təsbit olunan minimum gəlir səviyyəsinə malik olmalıdır. Şərtlər ödənilməzsə, iş icazəsi ləğv edilə bilər və ailə dövlət sərhədini tərk etməli ola bilər. Məsələn, Moskvada ailəvi yaşamaq məqsədilə təkbaşına işləyən miqrantın kifayət qədər yüksək məbləğdə qazanc təqdim etməsi tələb olunur.\n\nDigər tərəfdən, fiziki şəxslərin Rusiyadan Azərbaycana 1 milyon rubldan artıq nağd pul daşıması qadağan edilib. Külli miqdarda vəsaitləri ancaq beynəlxalq hava limanlarından və bank arayışı ilə daşımaq mümkündür. Amma bu qadağa b",
   "custom_source": "",
   "src_name": "",
@@ -19862,6 +19862,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-183245-u-r.jpg"
+  "cover": "20261212-183245-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/530",
+  "published_at": "2026-12-12T14:35:54.260218+00:00",
+  "instagram_id": "18034708796688861",
+  "permalink": "https://www.instagram.com/reel/Dg2h_VGR2hf/"
  }
 ]
