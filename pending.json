@@ -4765,7 +4765,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 187,
+  "count": 188,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19129,24 +19129,29 @@
  },
  {
   "created": "2026-12-12T19:58:04.860752+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Polşada gecə vaxtı spirtli içkilərin satışı qadağan ediləcək",
   "summary": "Polşada 2027-ci il iyunun 1-dən etibarən ticarət obyektlərində və yanacaqdoldurma məntəqələrində gecə saatlarında spirtli içkilərin reallaşdırılmasına məhdudiyyət qoyulacaq. Yeni normativ hüquqi akta əsasən, saat 22:00-dan 06:00-dək alkoqollu məhsulların satışına icazə verilməyəcək.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Polşada gecə vaxtı spirtli içkilərin satışı qadağan ediləcək\n\nPolşada gecə saatlarında spirtli içki satışına ümumrespublika qadağası tətbiq olunacaq. Prezident Karol Navrotskinin təsdiqlədiyi qanuna əsasən, bu yenilik 2027-ci il iyunun 1-dən qüvvəyə minəcək.\n\nTənzimləməyə əsasən, mağazalarda və yanacaqdoldurma məntəqələrində saat 22:00-dan 06:00-dək alkoqol satışı həyata keçirilməyəcək. Yerli idarəetmə strukturları zərurət olduğu təqdirdə qadağa müddətini saat 21:00-dan 09:00-dək genişləndirə biləcəklər. Bu məhdudiyyət ictimai iaşə müəssisələrinə — restoran və barlara, həmçinin hava limanlarına şamil olunmayacaq.\n\nBunlarla yanaşı, qanunvericiliklə spirtli içki reklamlarına və müxtəlif kommersiya kampaniyalarına da çərçivələr müəyyənləşdirilir. Xüsusilə də endirim kampaniyaları və sadiqlik proqramları vasitəsilə alkoqollu içkilərə təqdim olunan güzəştlər qadağan ediləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Polşa #spirtliiçki #qadağa",
+  "caption": "Polşada gecə vaxtı spirtli içkilərin satışı qadağan ediləcək\n\nPolşada gecə saatlarında spirtli içki satışına ümumrespublika qadağası tətbiq olunacaq. Prezident Karol Navrotskinin təsdiqlədiyi qanuna əsasən, bu yenilik 2027-ci il iyunun 1-dən qüvvəyə minəcək.\n\nTənzimləməyə əsasən, mağazalarda və yanacaqdoldurma məntəqələrində saat 22:00-dan 06:00-dək alkoqol satışı həyata keçirilməyəcək. Yerli idarəetmə strukturları zərurət olduğu təqdirdə qadağa müddətini saat 21:00-dan 09:00-dək genişləndirə biləcəklər. Bu məhdudiyyət ictimai iaşə müəssisələrinə — restoran və barlara, həmçinin hava limanlarına şamil olunmayacaq.\n\nBunlarla yanaşı, qanunvericiliklə spirtli içki reklamlarına və müxtəlif kommersiya kampaniyalarına da çərçivələr müəyyənləşdirilir. Xüsusilə də endirim kampaniyaları və sadiqlik proqramları vasitəsilə alkoqollu içkilərə təqdim olunan güzəştlər qadağan ediləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/540\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Polşa #spirtliiçki #qadağa",
   "tg_caption": "🏛 Polşada 2027-ci il iyunun 1-dən etibarən mağazalarda və yanacaqdoldurma məntəqələrində gecə vaxtı spirtli içki satışına qadağa qoyulacaq. Bu müddəa Prezident Karol Navrotskinin təsdiq etdiyi qanunda əksini tapıb.\n\nYeni tələblərə görə, alkoqollu içkilərin saat 22:00-dan 06:00-dək satışı qadağandır. Yerli icra hakimiyyəti qurumları ehtiyac yaranarsa, məhdudiyyət saatlarını 21:00-dan 09:00-dək tətbiq etmək səlahiyyətinə malik olacaqlar.\n\nBununla belə, məhdudiyyət bütün obyektləri əhatə etməyəcək. Qadağa restoranlara, barlara və digər iaşə mərkəzlərinə, eləcə də hava limanlarına aid edilməyəcək.\n\nEyni zamanda, qanun spirtli içkilərin təbliğinə və müxtəlif satış aksiyalarına da əngəllər gətirir. Çeşitli endirimlər və loyallıq mexanizmləri vasitəsilə alkoqollu məhsulların təşviqi qadağan olunacaq.",
   "custom_source": "",
   "src_name": "",
   "id": "20261212-235742-u-p",
   "kind": "post",
-  "image": "posts/20261212-235742-u-p.jpg"
+  "image": "posts/20261212-235742-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/540",
+  "published_at": "2026-12-12T19:58:38.899093+00:00",
+  "instagram_id": "18363209836222447",
+  "permalink": "https://www.instagram.com/p/Dg3G-BRjEVV/"
  },
  {
   "created": "2026-12-12T19:58:04.860752+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Polşada gecə vaxtı spirtli içkilərin satışı qadağan ediləcək",
   "summary": "Polşada 2027-ci il iyunun 1-dən etibarən ticarət obyektlərində və yanacaqdoldurma məntəqələrində gecə saatlarında spirtli içkilərin reallaşdırılmasına məhdudiyyət qoyulacaq. Yeni normativ hüquqi akta əsasən, saat 22:00-dan 06:00-dək alkoqollu məhsulların satışına icazə verilməyəcək.",
@@ -19159,6 +19164,10 @@
   "src_name": "",
   "id": "20261212-235742-u-s",
   "kind": "story",
-  "image": "posts/20261212-235742-u-s.jpg"
+  "image": "posts/20261212-235742-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T19:58:53.595564+00:00",
+  "instagram_id": "18110277995457405",
+  "permalink": ""
  }
 ]
