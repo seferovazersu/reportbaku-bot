@@ -20041,7 +20041,7 @@
  },
  {
   "created": "2026-12-12T12:44:50.096593+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib",
   "summary": "Qəbələdə VAZ-2104 markalı avtomobilin körpüdən çaya yuvarlanması ilə nəticələnən yol qəzası qeydə alınıb. Hadisənin iztirablarından 41 yaşlı sürücü dərhal dünyasını dəyişib.",
@@ -20054,6 +20054,36 @@
   "src_name": "",
   "id": "20261212-164428-u-s",
   "kind": "story",
-  "image": "posts/20261212-164428-u-s.jpg"
+  "image": "posts/20261212-164428-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T13:07:48.861897+00:00",
+  "instagram_id": "18487918234116054",
+  "permalink": ""
+ },
+ {
+  "id": "20261212-170749-u",
+  "kind": "news",
+  "created": "2026-12-12T13:07:49.232785+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Aparıcı Xoşqədəm Hidayətqızı “Azərbaycan gözəli 2026” seçilən Məryəm Ələkbərovanın tacının geri alınması məsələsinə münasibət bildirib.\n\nModern.az xəbər verir ki, aparıcı sosial şəbəkə hesabında paylaşım edərək gözəllik müsabiqəsinin təşkilini və ölkədə müxtəlif sahələr üzrə fəxri adların verilməsi meyarlarını tənqid edib. O, əvvəlcə qalib seçilən şəxsin tacının qısa müddət sonra geri alınmasını diqqətə çatdırıb:\n\n“Azərbaycan gözəlini seçdik, tacını taxdıq. Bir az keçdi, tacı geri aldıq. Sonra da bunu böyük qəhrəmanlıq kimi təqdim etdik. Görünür, bizdə əvvəl tac paylanır, sonra kimin başında qalacağı barədə düşünülür. Amma məsələ təkcə bir gözəllik müsabiqəsi deyil. Əsl problem bundan qat-qat böyükdür”.\n\nXoşqədəm Hidayətqızı paylaşımında Mədəniyyət Nazirliyinin bu kimi məsələlərə diqqət yetirməsinin vacibliyini vurğulayıb. O, müxtəlif təşkilatların ayrı-ayrı sahələr üzrə “ilin alimi”, “ilin həkimi”, “ilin iqtisadçısı” kimi adlar verməsini də sual altına alıb.\n\nAparıcı belə titulların hansı meyarlarla müəyyənləşdirildiyini və onların arxasında hansı ictimai nüfuzun dayandığını soruşub.\n\nO, həmçinin ilin sonuna yaxın Azərbaycan mədəniyyətinin hansı uğurlarla yadda qaldığı ilə maraqlanıb:\n\n“Bir jurnalist kimi mənə maraqlıdır: Azərbaycan mədəniyyəti bu il hansı uğuru ilə yadda qaldı? İlin mahnısı, filmi, tamaşası, baleti, operası demirəm. Heç olmasa, ilin bir nəğməsi... Maraqlıdır”.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVPGsdRvig8cgFjdZIa9M3Xp_KmZv4AAIjKWsbJdfwSCRgwZOqxa43AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Aparıcı Xoşqədəm Hidayətqızı “Azərbaycan gözəli 2026” seçilən Məryəm Ələkbərovanın tacının",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Aparıcı Xoşqədəm Hidayətqızı “Azərbaycan gözəli 2026” seçilən Məryəm Ələkbərovanın tacının geri alınması məsələsinə müna",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
