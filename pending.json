@@ -5866,9 +5866,9 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 2,
+  "count": 3,
   "by": {
-   "reel": 2
+   "reel": 3
   },
   "limit": 30
  },
@@ -20092,26 +20092,60 @@
   "id": "20261212-092714-u",
   "kind": "news",
   "created": "2026-12-12T05:27:14.675844+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "=🚗 Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsində sürücü hadisə yerində həyatını itirib. Faktla bağlı araşdırma aparılır.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb",
+  "summary": "Neftçala rayonunun Mürsəlqulu kəndində avtomobilin kanala düşməsi ilə nəticələnən qəza baş verib. Qəza nəticəsində sürücü hadisə yerində həyatını itirib.",
+  "caption_text": "Neftçala rayonunda ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib.\n\nHadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub. Faktla bağlı araşdırma aparılır və qəzanın başvermə səbəbləri müəyyənləşdirilir.",
+  "voiceover": "Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil kanala düşüb. Qəza nəticəsində sürücü hadisə yerində həyatını itirib. Faktla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Neftçala",
+   "#YolQəzası",
+   "#Hadisə",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Neftçala",
+   "Mercedes"
+  ],
+  "source_note": "",
+  "source_title": "=🚗 Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsin",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Neftçala rayonunda ölümlü yol qəzası baş verib. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb.\n\nQəza nəticəsində sürücü aldığı xəsarətlərdən hadisə yerində həyatını itirib. Qəzanın baş verdiyi əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Faktla bağlı araşdırma aparılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T05:27:48.737268+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb",
+  "summary": "Neftçala rayonunun Mürsəlqulu kəndində avtomobilin kanala düşməsi ilə nəticələnən qəza baş verib. Qəza nəticəsində sürücü hadisə yerində həyatını itirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb\n\nNeftçala rayonunda ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib.\n\nHadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub. Faktla bağlı araşdırma aparılır və qəzanın başvermə səbəbləri müəyyənləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Neftçala #YolQəzası",
+  "tg_caption": "🚨 Neftçala rayonunda ölümlü yol qəzası baş verib. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb.\n\nQəza nəticəsində sürücü aldığı xəsarətlərdən hadisə yerində həyatını itirib. Qəzanın baş verdiyi əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Faktla bağlı araşdırma aparılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-092714-u-r",
+  "kind": "reel",
+  "video": "20261212-092714-u-r.mp4",
+  "voiceover": "Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil kanala düşüb. Qəza nəticəsində sürücü hadisə yerində həyatını itirib. Faktla bağlı araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIUtmsc2wmm1bY2b9ykAUIjX3A5_QLMAALRIWsbJdfoSPRNp35FIR5pAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "=🚗 Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil idarəetməni itirərə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "=🚗 Neftçala rayonunun Mürsəlqulu kəndində “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsin",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-092714-u-r.jpg"
  }
 ]
