@@ -7085,7 +7085,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 163,
+  "count": 164,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19555,14 +19555,14 @@
  },
  {
   "created": "2026-12-12T09:37:40.707071+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Kəlbəcərdə baş verən zəhərlənmə hadisəsi nəticəsində 3 nəfər ölüb",
   "summary": "Kəlbəcərdə zəhərlənən şəxslərdən 3-ü həyatını itirib, digər 2 nəfərin vəziyyəti isə kritik ağırdır. Hadisə ilə əlaqədar 9 kişi xəstəxanalara yerləşdirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kəlbəcərdə baş verən zəhərlənmə hadisəsi nəticəsində 3 nəfər ölüb\n\nKəlbəcər rayonunda qeydə alınan kütləvi zəhərlənmə hadisəsi zamanı faciə yaşanıb. Məlumata əsasən, zəhərlənən şəxslərdən 3-ü ölüb, 2 nəfərin isə vəziyyəti ağır olaraq qalır.\n\nÖtən gün saat 23:00 radələrində ümumilikdə 9 kişi TƏBİB-in tabeliyindəki Gəncə Şəhər Birləşmiş Xəstəxanasının strukturuna daxil olan Abbas Səhhət adına xəstəxana və Akademik Z.Məmmədov adına xəstəxananın Təcili tibbi yardım şöbələrinə çatdırılaraq hospitalizasiya edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Kəlbəcər #Zəhərlənmə #TƏBİB #Gəncə",
+  "caption": "Kəlbəcərdə baş verən zəhərlənmə hadisəsi nəticəsində 3 nəfər ölüb\n\nKəlbəcər rayonunda qeydə alınan kütləvi zəhərlənmə hadisəsi zamanı faciə yaşanıb. Məlumata əsasən, zəhərlənən şəxslərdən 3-ü ölüb, 2 nəfərin isə vəziyyəti ağır olaraq qalır.\n\nÖtən gün saat 23:00 radələrində ümumilikdə 9 kişi TƏBİB-in tabeliyindəki Gəncə Şəhər Birləşmiş Xəstəxanasının strukturuna daxil olan Abbas Səhhət adına xəstəxana və Akademik Z.Məmmədov adına xəstəxananın Təcili tibbi yardım şöbələrinə çatdırılaraq hospitalizasiya edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/512\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Kəlbəcər #Zəhərlənmə #TƏBİB #Gəncə",
   "tg_caption": "🚨 Kəlbəcərdə baş verən kütləvi zəhərlənmə nəticəsində ölənlər var.\n\nHadisə ilə əlaqədar ötən gün saat 23:00 radələrində 9 kişi TƏBİB-in tabeliyindəki Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində fəaliyyət göstərən Abbas Səhhət adına xəstəxananın və Akademik Z.Məmmədov adına xəstəxananın Təcili tibbi yardım şöbəsinə hospitalizasiya olunub.\n\nMəlumata görə, zəhərlənənlərdən 3 nəfər ölüb, 2 nəfərin vəziyyəti isə kritik ağır olaraq qiymətləndirilir. Digər xəstələrin müalicə və müayinələri davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -19577,6 +19577,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-133600-u-r.jpg"
+  "cover": "20261212-133600-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/512",
+  "published_at": "2026-12-12T09:40:16.514661+00:00",
+  "instagram_id": "18178762633463660",
+  "permalink": "https://www.instagram.com/reel/Dg2AKd8qo1C/"
  }
 ]
