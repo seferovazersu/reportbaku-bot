@@ -7946,7 +7946,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 158,
+  "count": 159,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20089,14 +20089,14 @@
  },
  {
   "created": "2026-12-12T05:37:49.851192+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Gəncədə spirt zəhərlənməsi səbəbilə xəstəxanaya yerləşdirilən şəxslərdən biri ölüb",
   "summary": "Gəncədə mənşəyi məlum olmayan spirtdən zəhərlənən 8 nəfər xəstəxanaya yerləşdirilib. TƏBİB-in məlumatına görə, reanimasiya tədbirlərinə baxmayaraq, xəstələrdən biri vəfat edib, digərlərinin müalicəsi davam etdirilir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Gəncədə spirt zəhərlənməsi səbəbilə xəstəxanaya yerləşdirilən şəxslərdən biri ölüb\n\nGəncə şəhərində mənşəyi məlum olmayan spirtdən zəhərlənmə halları qeydə alınıb. Təcili tibbi yardım şöbəsinə ağır vəziyyətdə daxil olan 8 nəfər kişi müvafiq tibb müəssisələrinə yerləşdirilib.\n\nTƏBİB-dən verilən məlumata əsasən, pasiyentlərə zəruri tibbi xidmətlər göstərilib. Hazırda 7 nəfərin müalicəsi müvafiq şöbələrdə davam etdirilir. Onlardan 3 nəfərin vəziyyəti ağır, 4 nəfərin vəziyyəti isə orta ağır olaraq qiymətləndirilir.\n\nVəziyyəti kritik ağır olan digər şəxs isə həkimlərin səylərinə və aparılan reanimasiya tədbirlərinə baxmayaraq, dekabrın 12-də saat 01:30 radələrində dünyasını dəyişib.\n\nReportBaku, İctimai tv xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Gəncə #TƏBİB #zəhərlənmə #xəstəxana",
+  "caption": "Gəncədə spirt zəhərlənməsi səbəbilə xəstəxanaya yerləşdirilən şəxslərdən biri ölüb\n\nGəncə şəhərində mənşəyi məlum olmayan spirtdən zəhərlənmə halları qeydə alınıb. Təcili tibbi yardım şöbəsinə ağır vəziyyətdə daxil olan 8 nəfər kişi müvafiq tibb müəssisələrinə yerləşdirilib.\n\nTƏBİB-dən verilən məlumata əsasən, pasiyentlərə zəruri tibbi xidmətlər göstərilib. Hazırda 7 nəfərin müalicəsi müvafiq şöbələrdə davam etdirilir. Onlardan 3 nəfərin vəziyyəti ağır, 4 nəfərin vəziyyəti isə orta ağır olaraq qiymətləndirilir.\n\nVəziyyəti kritik ağır olan digər şəxs isə həkimlərin səylərinə və aparılan reanimasiya tədbirlərinə baxmayaraq, dekabrın 12-də saat 01:30 radələrində dünyasını dəyişib.\n\nReportBaku, İctimai tv xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/507\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Gəncə #TƏBİB #zəhərlənmə #xəstəxana\n\nMənbə: İctimai tv",
   "tg_caption": "🏥 Gəncədə mənşəyi məlum olmayan spirtin toksik təsirindən zəhərlənən şəxslər xəstəxanaya yerləşdiriliblər. Dünən saat 23:00 radələrində 8 nəfər kişi Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdindəki Abbas Səhhət adına xəstəxana və Akademik Z.Məmmədov adına xəstəxananın Təcili tibbi yardım şöbəsinə ağır vəziyyətdə yerləşdiriliblər.\n\nToksik təsir diaqnozu qoyulan pasiyentlərə dərhal zəruri tibbi xidmətlər göstərilib. TƏBİB-in açıqlamasına görə, \"Hazırda 7 nəfərin müalicəsi müvafiq şöbələrdə davam etdirilir. 3 nəfərin vəziyyəti ağır, 4 nəfərin vəziyyəti isə orta ağır qiymətləndirilir.\"\n\nTəəssüf ki, vəziyyəti kritik ağır qiymətləndirilən 1 nəfər aparılan reanimasiya tədbirlərinə baxmayaraq, 12.12.2026-cı il tarixində saat 01:30 radələrində dünyasını dəyişib. Digər pasiyentlərin sağalması üçün həkimlər səylərini davam etdirirlər.",
   "custom_source": "Mənbə: İctimai tv",
   "src_name": "İctimai tv",
@@ -20111,7 +20111,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261212-093137-u-r.jpg"
+  "cover": "20261212-093137-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/507",
+  "published_at": "2026-12-12T07:22:40.759474+00:00",
+  "instagram_id": "18133254547848535",
+  "permalink": "https://www.instagram.com/reel/Dg1wYvihhjr/"
  },
  {
   "id": "20261212-111739-01",
