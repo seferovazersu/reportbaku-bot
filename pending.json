@@ -20197,5 +20197,31 @@
   "published_at": "2026-12-12T16:13:20.424804+00:00",
   "instagram_id": "18117669761270871",
   "permalink": "https://www.instagram.com/reel/Dg2tIW0CpWP/"
+ },
+ {
+  "id": "20261212-224022-u",
+  "kind": "news",
+  "created": "2026-12-12T18:40:22.585399+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Prezident İlham Əliyev Mayamidə ABŞ-ın “Comstock Resources” şirkətinin əsas səhmdarı Cerri Counz ilə görüşüb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVaGsdlMBa3RuqM-LHK3lqrJ0LP9aHAAK4rwACJdfwSPeX4PcC15UqPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyev Mayamidə ABŞ-ın “Comstock Resources” şirkətinin əsas səhmdarı Cerri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Prezident İlham Əliyev Mayamidə ABŞ-ın “Comstock Resources” şirkətinin əsas səhmdarı Cerri Counz ilə görüşüb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
