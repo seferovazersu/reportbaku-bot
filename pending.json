@@ -20124,7 +20124,12 @@
   "created": "2026-12-12T07:17:39.685707+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUw2sc9jooLPX2tsTJWyb16B9UVGPQAAIgImsbJdfoSIe3UwR55P3LAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "Qətər yığması baş məşqçi Xulen Lopetegi ilə əməkdaşlığı dayandırdı",
   "summary": "Qətər Futbol Federasiyası ispan çalışdırıcı Xulen Lopetegi ilə sözləşməyə ortaq razılıq əsasında son qoyub. Bu addımın təzə texniki strukturun qurulması səbəbindən atıldığı açıqlanıb.",
@@ -20146,7 +20151,8 @@
   "source_title": "Qətər millisi tanınmış məşqçi ilə yollarını ayırdı",
   "link": "https://metbuat.az/news/1568546/qeter-millisi-taninmis-mesqci-ile-yollarini-ayirdi.html",
   "sensitive": false,
-  "card_id": 5311
+  "card_id": 5311,
+  "card_sent": true
  },
  {
   "id": "20261212-111739-02",
@@ -20154,7 +20160,12 @@
   "created": "2026-12-12T07:17:39.685707+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUxWsc9kVcsGT-rWKw0CKu1PzNa9dsAAIhImsbJdfoSDlhouq9n3UNAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "DİN-dən qanunsuz onlayn qumar oyunları ilə bağlı xəbərdarlıq edilib",
   "summary": "İnternet səhifələrində qanunsuz onlayn qumar oyunlarının təbliği aparılır. Daxili İşlər Nazirliyi bu halların qarşısının alınması istiqamətində addımlar atıldığını bildirib.",
@@ -20176,7 +20187,8 @@
   "source_title": "DİN-dən qanunsuz onlayn qumar oyunları ilə bağlı ÇAĞIRIŞ - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/di-n-den-qanunsuz-onlayn-qumar-oyunlari-ile-bagli-cagiris-vi-deo",
   "sensitive": true,
-  "card_id": 5312
+  "card_id": 5312,
+  "card_sent": true
  },
  {
   "id": "20261212-111739-03",
@@ -20184,7 +20196,12 @@
   "created": "2026-12-12T07:17:39.685707+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUxmsc9lFM_HD7G30XKqCEB11mG4DeAAIiImsbJdfoSAABJJU6AaNJIAEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşları Ümummilli Liderin xatirəsini yad ediblər",
   "summary": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin rəhbərliyi və heyəti Fəxri xiyabanda Ümummilli Lider Heydər Əliyev ilə akademik Zərifə Əliyevanın məzarlarını ziyarət ediblər. Qurumun ofisində baş tutan toplantıda Ulu Öndərin ölkəçilik və milli təhlükəsizlik istiqamətindəki fəaliyyətindən danışılıb.",
@@ -20207,6 +20224,7 @@
   "source_title": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin kollektivi Ümummilli Liderin xatirəsini anıb",
   "link": "https://sia.az/az/news/politics/1380064.html",
   "sensitive": false,
-  "card_id": 5313
+  "card_id": 5313,
+  "card_sent": true
  }
 ]
