@@ -4358,9 +4358,9 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 1,
+  "count": 3,
   "by": {
-   "reel": 1
+   "reel": 3
   },
   "limit": 30
  },
@@ -6540,7 +6540,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 169,
+  "count": 170,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19594,14 +19594,9 @@
   "id": "20261212-154939-03",
   "kind": "news",
   "created": "2026-12-12T11:49:39.460177+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVFGsdNVAdcJ1vnppuOZMaMYtCIflyAAJAKGsbJdfwSBT6Alrjw7-tAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Sabahın hava proqnozu məlum olub",
   "summary": "Sabah respublikamızın ayrı-ayrı dağlıq bölgələrində yollarda buzlaşma müşahidə olunacaq. Paytaxtda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, əsasən yağıntısız keçəcəyi proqnozlaşdırılır.",
@@ -19622,20 +19617,19 @@
   "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-41",
   "sensitive": false,
   "card_id": 5391,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261212-154939-04",
   "kind": "news",
   "created": "2026-12-12T11:49:39.460177+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVFWsdNbfNm8ebkfn6eUabndNjpIv-AAJFKGsbJdfwSJUMeE5epgntAQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir",
   "summary": "Paytaxtın Baş Planına əsasən planlaşdırılan tədbirlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin müzakirə olunduğunu diqqətə çatdırıb.",
@@ -19660,28 +19654,37 @@
   "link": "https://news.day.az/azerinews/1881044.html",
   "sensitive": false,
   "card_id": 5392,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-12T11:55:54.081005+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər",
   "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbər heyəti və işçi kollektivi Fəxri xiyabanda olublar. Tanınmış siyasi xadim və görkəmli alimin məzar daşları üzərinə güllər düzülüb.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/politics/1380189.html",
   "sensitive": false,
-  "caption": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbərliyi və işçiləri Ümummilli Lider Heydər Əliyevin vəfatı günü ilə əlaqədar olaraq Fəxri xiyabanı ziyarət ediblər. Bu gediş zamanı müasir müstəqil Azərbaycan dövlətinin banisinin qəbri önünə gül dəstələri düzülüb, xatirəsi dərin sayğı ilə yad edilib. Anım mərasimi çərçivəsində, eyni zamanda, tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın da əziz xatirəsinə ehtiram göstərilib, məzarı üzərinə tər güllər düzülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AAYDA #HeydərƏliyev #Fəxrixiyaban #Anımgünü",
+  "caption": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbərliyi və işçiləri Ümummilli Lider Heydər Əliyevin vəfatı günü ilə əlaqədar olaraq Fəxri xiyabanı ziyarət ediblər. Bu gediş zamanı müasir müstəqil Azərbaycan dövlətinin banisinin qəbri önünə gül dəstələri düzülüb, xatirəsi dərin sayğı ilə yad edilib. Anım mərasimi çərçivəsində, eyni zamanda, tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın da əziz xatirəsinə ehtiram göstərilib, məzarı üzərinə tər güllər düzülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/521\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AAYDA #HeydərƏliyev #Fəxrixiyaban #Anımgünü",
   "tg_caption": "🏛 Azərbaycan Avtomobil Yolları Dövlət Agentliyinin (AAYDA) rəhbər şəxsləri və kollektivi dekabrın 12-də Ümummilli Lider Heydər Əliyevin anım mərasimi ilə əlaqədar Fəxri xiyabana gediblər.\n\nSəfər zamanı müasir müstəqil Azərbaycan dövlətinin memarı və qurucusunun uyuduğu yer ziyarət olunub, qəbri önünə gül dəstələri düzülərək xatirəsi ehtiramla anılıb. Eyni zamanda, məşhur oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarı ziyarət edilib, xatirəsinə hörmət ifadə olunaraq üzərinə güllər qoyulub.",
   "custom_source": "",
   "src_name": "Sia.az",
   "id": "20261212-154939-01-p",
   "kind": "post",
-  "image": "posts/20261212-154939-01-p.jpg"
+  "image": "posts/20261212-154939-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/521",
+  "published_at": "2026-12-12T12:00:20.862211+00:00",
+  "instagram_id": "17982475821172745",
+  "permalink": "https://www.instagram.com/p/Dg2QPdLDp4z/"
  },
  {
   "created": "2026-12-12T11:55:54.081005+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "AAYDA əməkdaşları Heydər Əliyevin xatirəsini ehtiramla yad ediblər",
   "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyinin rəhbər heyəti və işçi kollektivi Fəxri xiyabanda olublar. Tanınmış siyasi xadim və görkəmli alimin məzar daşları üzərinə güllər düzülüb.",
@@ -19694,7 +19697,11 @@
   "src_name": "Sia.az",
   "id": "20261212-154939-01-s",
   "kind": "story",
-  "image": "posts/20261212-154939-01-s.jpg"
+  "image": "posts/20261212-154939-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T12:00:33.543716+00:00",
+  "instagram_id": "18015555195004403",
+  "permalink": ""
  },
  {
   "created": "2026-12-12T11:58:12.312618+00:00",
@@ -19721,5 +19728,57 @@
    }
   ],
   "cover": "20261212-154939-02-r.jpg"
+ },
+ {
+  "created": "2026-12-12T12:00:36.175954+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sabahın hava proqnozu məlum olub",
+  "summary": "Sabah respublikamızın ayrı-ayrı dağlıq bölgələrində yollarda buzlaşma müşahidə olunacaq. Paytaxtda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, əsasən yağıntısız keçəcəyi proqnozlaşdırılır.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/sabahin-hava-proqnozu-aciqlanib-41",
+  "sensitive": false,
+  "caption": "Sabahın hava proqnozu məlum olub\n\nSabah ölkə ərazisində gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 13-də gecə saatlarında və səhər dağlıq rayonların bəzi yerlərində yollar buz tutacaq. Bakı və Abşeron yarımadasında hava dəyişkən buludlu olacaq, zaman-zaman buludlanacaq və əsasən yağıntısız keçəcək. Buna baxmayaraq, gecə və səhər saatlarında bəzi şəhərətrafı zonalarda yağıntı ehtimalı mövcuddur. Paytaxtda mülayim cənub-qərb istiqamətli külək əsəcək. Termometrlər gecə 3-6°, gündüz isə 8-11° isti göstərəcək. Respublika üzrə digər bölgələrdə də havanın əsasən yağıntısız olacağı, gecə və səhər bəzi məntəqələrdə duman düşəcəyi gözlənilir. Rayonlarda gecə 3° şaxtadan 2°-dək isti, gündüz 8-13° isti, dağlıq sahələrdə isə gecə 5-10° şaxta, gündüz 3° şaxtadan 2°-dək isti qeydə alınacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #havaproqnozu #sabahki̇hava #xəbərlər #baku",
+  "tg_caption": "🌦 Sabah Azərbaycanda gözlənilən hava proqnozu açıqlanıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, dekabrın 13-də gecə və səhər bəzi dağlıq ərazilərdө yollar buz bağlayacaq. Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı, əsasən yağmursuz keçəcəyi gözlənilir. Gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı da var.\n\nPaytaxtda mülayim cənub-qərb küləyi əsəcək. Havanın temperaturu gecə 3-6° isti, gündüz 8-11° isti olacaq. Atmosfer təzyiqi 767 mm civə sütunundan 761 mm civə sütununa enəcək, nisbi rütubət 60-70 faiz təşkil edəcək. Azərbaycanın rayonlarında havanın əsasən yağmursuz keçəcəyi, gecə və səhər bəzi yerlərdə duman olacağı gözlənilir. Rayonlarda gecə 3° şaxtadan 2°-dək isti, gündüz 8-13° isti, dağlarda isə gecə 5-10° şaxta, gündüz 3° şaxtadan 2°-dək isti olacağı proqnozlaşdırılır.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261212-154939-03-r",
+  "kind": "reel",
+  "video": "20261212-154939-03-r.mp4",
+  "voiceover": "Sabah ölkəmizdə gözlənilən hava haqqında məlumat verilib. Dekabrın 13-də gecə və səhər saatlarında bəzi dağlıq zonalarda yollarda buzlaşma yaranacaq. Bakı və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu keçəcəyi, əsasən yağmursuz olacağı gözlənilir. Paytaxtda havanın temperaturu gecə 3-6, gündüz isə 8-11 dərəcə isti təşkil edəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVFGsdNVAdcJ1vnppuOZMaMYtCIflyAAJAKGsbJdfwSBT6Alrjw7-tAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-154939-03-r.jpg"
+ },
+ {
+  "created": "2026-12-12T12:02:49.499173+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir",
+  "summary": "Paytaxtın Baş Planına əsasən planlaşdırılan tədbirlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin müzakirə olunduğunu diqqətə çatdırıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1881044.html",
+  "sensitive": false,
+  "caption": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir\n\nBakının Baş Planına uyğun şəkildə nəzərdə tutulan işlərin icrası davam edir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov qeyd edib ki, Baş Plan qüvvəyə minib və sənəddə əksini tapan tədbirlər mərhələli şəkildə reallaşdırılır. Vtəndaşlar qurumun rəsmi internet səhifəsinə baxaraq yenidənqurma və söküntü işlərinin aparılacağı məkanlar haqqında məlumat əldə edə bilərlər. N.Hümmətov həmçinin Hövsana şəhər statusunun verilməsi məsələsinin aktual olduğunu və bu barədə ətraflı məlumat veriləcəyini vurğulayıb. O, eləcə də Şərqi Zəngəzur və Qarabağda aparılan bərpa işlərinə toxunaraq, Böyük Qayıdış üzrə birinci Dövlət Proqramının uğurla başa çatmaq üzrə olduğunu, ikinci proqramın isə tərtibatına start verildiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Hövsan #BaşPlan #DövlətŞəhərsalma #İqtisadiyyat",
+  "tg_caption": "💰 Bakının Baş Planına uyğun şəkildə nəzərdə tutulan işlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov bildirib ki, Baş Plan artıq qəbul olunub və sənəddəki tədbirlər ardıcıl olaraq icra edilir.\n\nOnun verdiyi məlumata görə, sənəd hər kəs üçün açıqdır və sakinlər komitənin rəsmi saytına daxil olmaqla hansı zonalarda söküntü və bərpa işlərinin aparılacağını öyrána bilərlər. N.Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin də gündəmdə dayandığını və bu mövzuya aydınlıq gətiriləcəyini söyləyib.\n\nBundan əlavə, Qarabağ və Şərqi Zəngəzurda Böyük Qayıdışa dair birinci Dövlət Proqramının icrasının başa çatmaq üzrə olduğu, həmin bölgələrdə 100 mindən çox sakinin yaşayış, əmək və təhsil fəaliyyəti ilə məşğul olduğu diqqətə çatdırılıb. Hazırda növbəti Dövlət Proqramının hazırlanması istiqamətində işlər görülsə də, ikinci proqramın hazırlanmasına başlanılıb.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261212-154939-04-r",
+  "kind": "reel",
+  "video": "20261212-154939-04-r.mp4",
+  "voiceover": "Bakının Baş Planına uyğun olaraq görülən tədbirlər davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov qeyd edib ki, Hövsana şəhər statusunun verilməsi məsələsi müzakirə olunur və bu barədə əlavə açıqlama veriləcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVFWsdNbfNm8ebkfn6eUabndNjpIv-AAJFKGsbJdfwSJUMeE5epgntAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-154939-04-r.jpg"
  }
 ]
