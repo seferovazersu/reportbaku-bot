@@ -19436,5 +19436,31 @@
    }
   ],
   "cover": "20261212-141401-u-r.jpg"
+ },
+ {
+  "id": "20261212-141722-u",
+  "kind": "news",
+  "created": "2026-12-12T10:17:22.280312+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIU5msdHyca_pBC5mk1Kt8Vn4VhfmjzAAKgtgACJdfoSIb0c9Di-AwgPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "“TOLUN F” “F-16”dan geri atışla hədəfi vuran ilk sursat oldu",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
