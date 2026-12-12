@@ -4358,8 +4358,10 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -19557,14 +19559,9 @@
   "id": "20261212-154939-02",
   "kind": "news",
   "created": "2026-12-12T11:49:39.460177+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVE2sdNU0r5rqIZNrx94_PbHkZFQmAAAI-KGsbJdfwSEt-fhy4qJrkAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İDMAN",
   "headline": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb",
   "summary": "Beynəlxalq Avtomobil Federasiyası Rusiya qurumuna üç aylıq müddət tanıyıb. Bu addım BMT-nin prinsiplərinə və FIA-nın nizamnaməsinə əsasən atılıb.",
@@ -19587,7 +19584,11 @@
   "link": "https://publika.az/news/idman/652766.html",
   "sensitive": false,
   "card_id": 5390,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261212-154939-03",
@@ -19694,5 +19695,31 @@
   "id": "20261212-154939-01-s",
   "kind": "story",
   "image": "posts/20261212-154939-01-s.jpg"
+ },
+ {
+  "created": "2026-12-12T11:58:12.312618+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb",
+  "summary": "Beynəlxalq Avtomobil Federasiyası Rusiya qurumuna üç aylıq müddət tanıyıb. Bu addım BMT-nin prinsiplərinə və FIA-nın nizamnaməsinə əsasən atılıb.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/idman/652766.html",
+  "sensitive": false,
+  "caption": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb\n\nBeynəlxalq Avtomobil Federasiyası Rusiya Avtomobil Federasiyasına Ukraynanın işğal olunmuş ərazilərindəki bütün ofislərini bağlamağı əmr edib. Dekabrın 10-da FIA Şurasının iclasında qəbul edilən qərara əsasən, qurumun həmin bölgələrdəki fəaliyyətinə üç ay ərzində son qoyulmalıdır. BMT həmin regionları Ukraynanın suveren ərazisi kimi tanıyır. FIA nizamnaməsinə görə isə eyni ölkədə iki avtomobil federasiyası fəaliyyət göstərə bilməz. Krım, Sevastopol, Donetsk və Zaporojye bölgələrindəki ofislərin bağlanması məsələsində Ukrayna Avtomobil Federasiyasının müraciətləri də mühüm rol oynayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #FIA #Rusiya #Ukrayna",
+  "tg_caption": "🏁 Beynəlxalq Avtomobil Federasiyası (FIA) Rusiya Avtomobil Federasiyasına (RAF) üç ay ərzində Ukraynanın işğal olunmuş ərazilərindəki bütün ofislərini bağlamağı əmr edib.\n\nDekabrın 10-da FIA Şurasının iclasında qəbul edilən qərar BMT-nin bu bölgələri Ukraynanın suveren ərazisi kimi tanıması və FIA nizamnaməsi ilə əsaslandırılıb. Nizamnaməyə əsasən, eyni ölkədə iki avtomobil federasiyası eyni vaxtda fəaliyyət göstərə bilməz.\n\nUkrayna Avtomobil Federasiyası qurumun rəhbərliyinə müraciətlər edərək qərara təsir göstərib. Rusiya tərəfi isə ofislərin regional strukturlar olduğunu və İdman Nazirliyi tərəfindən akkreditasiya olunduğunu iddia edib.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261212-154939-02-r",
+  "kind": "reel",
+  "video": "20261212-154939-02-r.mp4",
+  "voiceover": "Beynəlxalq Avtomobil Federasiyası Rusiya Avtomobil Federasiyasına üç ay müddətində Ukraynanın işğal altındakı torpaqlarında yerləşən ofislərini bağlamağı tapşırıb. Sözügedən qərar dekabrın 10-da baş tutan FIA Şurasının toplantısında verilib. BMT-nin həmin torpaqları Ukraynanın suveren mülkiyyəti kimi qəbul etməsi və nizamnamənin tələbləri üzündən Krım, Sevastopol, Donetsk və Zaporojyedəki qurumlar fəaliyyətlərini dayandırmalıdır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVE2sdNU0r5rqIZNrx94_PbHkZFQmAAAI-KGsbJdfwSEt-fhy4qJrkAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-154939-02-r.jpg"
  }
 ]
