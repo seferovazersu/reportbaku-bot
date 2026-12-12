@@ -6540,7 +6540,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 171,
+  "count": 172,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19705,14 +19705,14 @@
  },
  {
   "created": "2026-12-12T11:58:12.312618+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb",
   "summary": "Beynəlxalq Avtomobil Federasiyası Rusiya qurumuna üç aylıq müddət tanıyıb. Bu addım BMT-nin prinsiplərinə və FIA-nın nizamnaməsinə əsasən atılıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/idman/652766.html",
   "sensitive": false,
-  "caption": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb\n\nBeynəlxalq Avtomobil Federasiyası Rusiya Avtomobil Federasiyasına Ukraynanın işğal olunmuş ərazilərindəki bütün ofislərini bağlamağı əmr edib. Dekabrın 10-da FIA Şurasının iclasında qəbul edilən qərara əsasən, qurumun həmin bölgələrdəki fəaliyyətinə üç ay ərzində son qoyulmalıdır. BMT həmin regionları Ukraynanın suveren ərazisi kimi tanıyır. FIA nizamnaməsinə görə isə eyni ölkədə iki avtomobil federasiyası fəaliyyət göstərə bilməz. Krım, Sevastopol, Donetsk və Zaporojye bölgələrindəki ofislərin bağlanması məsələsində Ukrayna Avtomobil Federasiyasının müraciətləri də mühüm rol oynayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #FIA #Rusiya #Ukrayna",
+  "caption": "FIA Rusiya Avtomobil Federasiyasına Ukraynanın işğal altında olan torpaqlarındakı nümayəndəliklərini ləğv etməyi tapşırıb\n\nBeynəlxalq Avtomobil Federasiyası Rusiya Avtomobil Federasiyasına Ukraynanın işğal olunmuş ərazilərindəki bütün ofislərini bağlamağı əmr edib. Dekabrın 10-da FIA Şurasının iclasında qəbul edilən qərara əsasən, qurumun həmin bölgələrdəki fəaliyyətinə üç ay ərzində son qoyulmalıdır. BMT həmin regionları Ukraynanın suveren ərazisi kimi tanıyır. FIA nizamnaməsinə görə isə eyni ölkədə iki avtomobil federasiyası fəaliyyət göstərə bilməz. Krım, Sevastopol, Donetsk və Zaporojye bölgələrindəki ofislərin bağlanması məsələsində Ukrayna Avtomobil Federasiyasının müraciətləri də mühüm rol oynayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/523\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #FIA #Rusiya #Ukrayna",
   "tg_caption": "🏁 Beynəlxalq Avtomobil Federasiyası (FIA) Rusiya Avtomobil Federasiyasına (RAF) üç ay ərzində Ukraynanın işğal olunmuş ərazilərindəki bütün ofislərini bağlamağı əmr edib.\n\nDekabrın 10-da FIA Şurasının iclasında qəbul edilən qərar BMT-nin bu bölgələri Ukraynanın suveren ərazisi kimi tanıması və FIA nizamnaməsi ilə əsaslandırılıb. Nizamnaməyə əsasən, eyni ölkədə iki avtomobil federasiyası eyni vaxtda fəaliyyət göstərə bilməz.\n\nUkrayna Avtomobil Federasiyası qurumun rəhbərliyinə müraciətlər edərək qərara təsir göstərib. Rusiya tərəfi isə ofislərin regional strukturlar olduğunu və İdman Nazirliyi tərəfindən akkreditasiya olunduğunu iddia edib.",
   "custom_source": "",
   "src_name": "Publika",
@@ -19727,7 +19727,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-154939-02-r.jpg"
+  "cover": "20261212-154939-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/523",
+  "published_at": "2026-12-12T12:10:13.779699+00:00",
+  "instagram_id": "18127843336914223",
+  "permalink": "https://www.instagram.com/reel/Dg2RUnzMMtP/"
  },
  {
   "created": "2026-12-12T12:00:36.175954+00:00",
