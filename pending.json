@@ -19996,5 +19996,31 @@
   "want_reel": true,
   "build_mode": "orig",
   "original_audio": true
+ },
+ {
+  "id": "20261212-193732-u",
+  "kind": "news",
+  "created": "2026-12-12T15:37:32.044382+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İlham Əliyev Donald Trampın dəvəti ilə G20 Sammitində iştirak etmək üçün ABŞ-ın Mayami şəhərinə işgüzar səfərə gedib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVVWsdaWv_iVCI_jlb-YC8NFarYOK2AAIErgACJdfwSJDhcVBnBzkPPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İlham Əliyev Donald Trampın dəvəti ilə G20 Sammitində iştirak etmək üçün ABŞ-ın Mayami şəh",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İlham Əliyev Donald Trampın dəvəti ilə G20 Sammitində iştirak etmək üçün ABŞ-ın Mayami şəhərinə işgüzar səfərə gedib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
