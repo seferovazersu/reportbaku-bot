@@ -19558,7 +19558,7 @@
  },
  {
   "created": "2026-12-12T10:23:23.614130+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ucarda yük avtomobili aşıb, yaralananlar var",
   "summary": "Bakı-Qazax şossesinin Ucar ərazisinə düşən hissəsində yük maşını sürücünün nəzarətindən çıxaraq aşıb. Hadisə nəticəsində 2 nəfər yaralanıb.",
@@ -19571,6 +19571,10 @@
   "src_name": "",
   "id": "20261212-142242-u-s",
   "kind": "story",
-  "image": "posts/20261212-142242-u-s.jpg"
+  "image": "posts/20261212-142242-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T10:24:17.852467+00:00",
+  "instagram_id": "18133868380967763",
+  "permalink": ""
  }
 ]
