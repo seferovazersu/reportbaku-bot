@@ -6540,7 +6540,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 170,
+  "count": 171,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19757,14 +19757,14 @@
  },
  {
   "created": "2026-12-12T12:02:49.499173+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir",
   "summary": "Paytaxtın Baş Planına əsasən planlaşdırılan tədbirlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin müzakirə olunduğunu diqqətə çatdırıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1881044.html",
   "sensitive": false,
-  "caption": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir\n\nBakının Baş Planına uyğun şəkildə nəzərdə tutulan işlərin icrası davam edir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov qeyd edib ki, Baş Plan qüvvəyə minib və sənəddə əksini tapan tədbirlər mərhələli şəkildə reallaşdırılır. Vtəndaşlar qurumun rəsmi internet səhifəsinə baxaraq yenidənqurma və söküntü işlərinin aparılacağı məkanlar haqqında məlumat əldə edə bilərlər. N.Hümmətov həmçinin Hövsana şəhər statusunun verilməsi məsələsinin aktual olduğunu və bu barədə ətraflı məlumat veriləcəyini vurğulayıb. O, eləcə də Şərqi Zəngəzur və Qarabağda aparılan bərpa işlərinə toxunaraq, Böyük Qayıdış üzrə birinci Dövlət Proqramının uğurla başa çatmaq üzrə olduğunu, ikinci proqramın isə tərtibatına start verildiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Hövsan #BaşPlan #DövlətŞəhərsalma #İqtisadiyyat",
+  "caption": "Namiq Hümmətov: Hövsana şəhər statusunun verilməsi məsələsi gündəmdədir\n\nBakının Baş Planına uyğun şəkildə nəzərdə tutulan işlərin icrası davam edir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov qeyd edib ki, Baş Plan qüvvəyə minib və sənəddə əksini tapan tədbirlər mərhələli şəkildə reallaşdırılır. Vtəndaşlar qurumun rəsmi internet səhifəsinə baxaraq yenidənqurma və söküntü işlərinin aparılacağı məkanlar haqqında məlumat əldə edə bilərlər. N.Hümmətov həmçinin Hövsana şəhər statusunun verilməsi məsələsinin aktual olduğunu və bu barədə ətraflı məlumat veriləcəyini vurğulayıb. O, eləcə də Şərqi Zəngəzur və Qarabağda aparılan bərpa işlərinə toxunaraq, Böyük Qayıdış üzrə birinci Dövlət Proqramının uğurla başa çatmaq üzrə olduğunu, ikinci proqramın isə tərtibatına start verildiyini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/522\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Hövsan #BaşPlan #DövlətŞəhərsalma #İqtisadiyyat",
   "tg_caption": "💰 Bakının Baş Planına uyğun şəkildə nəzərdə tutulan işlərin icrası davam etdirilir. Dövlət Şəhərsalma və Arxitektura Komitəsi sədrinin birinci müavini Namiq Hümmətov bildirib ki, Baş Plan artıq qəbul olunub və sənəddəki tədbirlər ardıcıl olaraq icra edilir.\n\nOnun verdiyi məlumata görə, sənəd hər kəs üçün açıqdır və sakinlər komitənin rəsmi saytına daxil olmaqla hansı zonalarda söküntü və bərpa işlərinin aparılacağını öyrána bilərlər. N.Hümmətov Hövsana şəhər statusunun verilməsi məsələsinin də gündəmdə dayandığını və bu mövzuya aydınlıq gətiriləcəyini söyləyib.\n\nBundan əlavə, Qarabağ və Şərqi Zəngəzurda Böyük Qayıdışa dair birinci Dövlət Proqramının icrasının başa çatmaq üzrə olduğu, həmin bölgələrdə 100 mindən çox sakinin yaşayış, əmək və təhsil fəaliyyəti ilə məşğul olduğu diqqətə çatdırılıb. Hazırda növbəti Dövlət Proqramının hazırlanması istiqamətində işlər görülsə də, ikinci proqramın hazırlanmasına başlanılıb.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -19779,6 +19779,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-154939-04-r.jpg"
+  "cover": "20261212-154939-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/522",
+  "published_at": "2026-12-12T12:08:24.352405+00:00",
+  "instagram_id": "18184736269428987",
+  "permalink": "https://www.instagram.com/reel/Dg2RHPhAmXu/"
  }
 ]
