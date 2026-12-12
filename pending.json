@@ -6149,7 +6149,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 179,
+  "count": 180,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19930,20 +19930,25 @@
  },
  {
   "created": "2026-12-12T15:06:10.126702+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Belçikanın Baş naziri Bart De Vever istefa verib",
   "summary": "Belçikanın Baş naziri Bart De Vever gələn ilin büdcəsi üzrə yaranan fikir ayrılıqları fonunda istefa verib. Kral istefanı qəbul edərək hökumətə cari məsələlərin idarə olunmasını tapşırıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Belçikanın Baş naziri Bart De Vever istefa verib\n\nBelçikanın Baş naziri Bart De Vever istefa ərizəsini təqdim edib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib.\n\nBüdcə danışıqları uğursuz başa çatdıqdan sonra baş nazir istefa vermək qərarına gəlib. Kral isə bu istefanı qəbul edib və hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Belçika #Başnazir #İstefa",
+  "caption": "Belçikanın Baş naziri Bart De Vever istefa verib\n\nBelçikanın Baş naziri Bart De Vever istefa ərizəsini təqdim edib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib.\n\nBüdcə danışıqları uğursuz başa çatdıqdan sonra baş nazir istefa vermək qərarına gəlib. Kral isə bu istefanı qəbul edib və hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/531\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Belçika #Başnazir #İstefa",
   "tg_caption": "🏛 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib. Baş nazir büdcə danışıqları uğursuz başa çatdıqdan sonra istefa ərizəsini təqdim edib. Ölkə kralı isə istefanı qəbul edərək hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb. Bu addım ölkədəki siyasi vəziyyətin gərginləşməsi fonunda atılıb.",
   "custom_source": "",
   "src_name": "",
   "id": "20261212-190518-u-p",
   "kind": "post",
-  "image": "posts/20261212-190518-u-p.jpg"
+  "image": "posts/20261212-190518-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/531",
+  "published_at": "2026-12-12T15:06:55.954432+00:00",
+  "instagram_id": "18122158912807236",
+  "permalink": "https://www.instagram.com/p/Dg2llIWjZ4D/"
  },
  {
   "created": "2026-12-12T15:06:10.126702+00:00",
