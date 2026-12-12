@@ -4358,10 +4358,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19991,26 +19989,66 @@
   "id": "20261212-164428-u",
   "kind": "news",
   "created": "2026-12-12T12:44:28.078013+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚨 Qəbələdə avtomobil körpüdən çaya düşüb, sürücü ölüb.\n\n41 yaşlı Ayaz Eyyubovun idarə etdiyi “VAZ-2104” markalı avtomobilin çaya düşməsi nəticəsində sürücü hadisə yerində həyatını itirib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVNmsdQaRQSM8QWlRDAzpu0U415IonAAL0KGsbJdfwSARsU8dJ4zAuAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib",
+  "summary": "Qəbələdə VAZ-2104 markalı avtomobilin körpüdən çaya yuvarlanması ilə nəticələnən yol qəzası qeydə alınıb. Hadisənin iztirablarından 41 yaşlı sürücü dərhal dünyasını dəyişib.",
+  "caption_text": "Qəbələdə ölümlə qurtaran yol-nəqliyyat hadisəsi qeydə alınıb. VAZ-2104 markalı minik maşını körpüdən çaya yuvarlanıb.\n\nVerilən məlumata görə, 41 yaşlı Ayaz Eyyubovun sürdüyü avtomaşın idarəetməni itirərək çaya düşüb. Qəza yerinə gələn səlahiyyətli qurumlar tərəfindən lazımi addımlar atılıb.\n\nHadisə ilə əlaqədar təhqiqat davam etdirilir. Qəzanın yaranma səbəbləri araşdırılır.",
+  "voiceover": "Qəbələ rayonunda ağır yol qəzası qeydə alınıb. VAZ-2104 markalı maşın körpüdən çaya yuvarlanıb. Hadisə zamanı 41 yaşlı sürücü Ayaz Eyyubov aldığı yaralardan hadisə yerində vəfat edib. Faktla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Qəbələ",
+   "#YolQəzası",
+   "#Hadisə",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚨 Qəbələdə avtomobil körpüdən çaya düşüb, sürücü ölüb.\n\n41 yaşlı Ayaz Eyyubovun idarə etdi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Qəbələdə"
+  ],
   "source_note": "",
   "source_title": "🚨 Qəbələdə avtomobil körpüdən çaya düşüb, sürücü ölüb.\n\n41 yaşlı Ayaz Eyyubovun idarə etdiyi “VAZ-2104” markalı avtomobi",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Qəbələ rayonunda ağır yol qəzası qeydə alınıb və bir nəfər həyatını itirib.\n\n41 yaşlı Ayaz Eyyubovun idarəçiliyindəki \"VAZ-2104\" markalı avtofövriyyə hərəkətdə olarkən körpüdən çaya düşüb. Güclü zərbə və aşma səbəbindən sürücü hadisə yerində canını tapşırıb.\n\nÖlay yerinə müvafiq xidmətin işçiləri səfərbər olunublar. Meyit ekspertiza üçün müvafiq qaydada təslim edilib. Qəzanın tam olaraq nədən qaynaqlandığı aparılan araşdırmalardan sonra aydınlaşacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T12:44:50.096593+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib",
+  "summary": "Qəbələdə VAZ-2104 markalı avtomobilin körpüdən çaya yuvarlanması ilə nəticələnən yol qəzası qeydə alınıb. Hadisənin iztirablarından 41 yaşlı sürücü dərhal dünyasını dəyişib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib\n\nQəbələdə ölümlə qurtaran yol-nəqliyyat hadisəsi qeydə alınıb. VAZ-2104 markalı minik maşını körpüdən çaya yuvarlanıb.\n\nVerilən məlumata görə, 41 yaşlı Ayaz Eyyubovun sürdüyü avtomaşın idarəetməni itirərək çaya düşüb. Qəza yerinə gələn səlahiyyətli qurumlar tərəfindən lazımi addımlar atılıb.\n\nHadisə ilə əlaqədar təhqiqat davam etdirilir. Qəzanın yaranma səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #YolQəzası",
+  "tg_caption": "🚨 Qəbələ rayonunda ağır yol qəzası qeydə alınıb və bir nəfər həyatını itirib.\n\n41 yaşlı Ayaz Eyyubovun idarəçiliyindəki \"VAZ-2104\" markalı avtofövriyyə hərəkətdə olarkən körpüdən çaya düşüb. Güclü zərbə və aşma səbəbindən sürücü hadisə yerində canını tapşırıb.\n\nÖlay yerinə müvafiq xidmətin işçiləri səfərbər olunublar. Meyit ekspertiza üçün müvafiq qaydada təslim edilib. Qəzanın tam olaraq nədən qaynaqlandığı aparılan araşdırmalardan sonra aydınlaşacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-164428-u-p",
+  "kind": "post",
+  "image": "posts/20261212-164428-u-p.jpg"
+ },
+ {
+  "created": "2026-12-12T12:44:50.096593+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib",
+  "summary": "Qəbələdə VAZ-2104 markalı avtomobilin körpüdən çaya yuvarlanması ilə nəticələnən yol qəzası qeydə alınıb. Hadisənin iztirablarından 41 yaşlı sürücü dərhal dünyasını dəyişib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib\n\nQəbələdə ölümlə qurtaran yol-nəqliyyat hadisəsi qeydə alınıb. VAZ-2104 markalı minik maşını körpüdən çaya yuvarlanıb.\n\nVerilən məlumata görə, 41 yaşlı Ayaz Eyyubovun sürdüyü avtomaşın idarəetməni itirərək çaya düşüb. Qəza yerinə gələn səlahiyyətli qurumlar tərəfindən lazımi addımlar atılıb.\n\nHadisə ilə əlaqədar təhqiqat davam etdirilir. Qəzanın yaranma səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #YolQəzası",
+  "tg_caption": "🚨 Qəbələ rayonunda ağır yol qəzası qeydə alınıb və bir nəfər həyatını itirib.\n\n41 yaşlı Ayaz Eyyubovun idarəçiliyindəki \"VAZ-2104\" markalı avtofövriyyə hərəkətdə olarkən körpüdən çaya düşüb. Güclü zərbə və aşma səbəbindən sürücü hadisə yerində canını tapşırıb.\n\nÖlay yerinə müvafiq xidmətin işçiləri səfərbər olunublar. Meyit ekspertiza üçün müvafiq qaydada təslim edilib. Qəzanın tam olaraq nədən qaynaqlandığı aparılan araşdırmalardan sonra aydınlaşacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-164428-u-s",
+  "kind": "story",
+  "image": "posts/20261212-164428-u-s.jpg"
  }
 ]
