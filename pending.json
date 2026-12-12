@@ -20064,5 +20064,31 @@
   "published_at": "2026-12-12T15:40:50.301776+00:00",
   "instagram_id": "18115354655351377",
   "permalink": "https://www.instagram.com/reel/Dg2pbWTA63G/"
+ },
+ {
+  "id": "20261212-194726-u",
+  "kind": "news",
+  "created": "2026-12-12T15:47:26.583455+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlıq ərazisində qeydə alınıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVXmsdbFudVq-q02wZ9e5TqPE-xDSwAAIlrgACJdfwSPpgQCu9y-6EPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qubanın Nütəh kəndindən keçən çaya sel gəlib.\n\nOxu.Az xəbər verir ki, hadisə rayonun dağlıq ərazisində qeydə alınıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
