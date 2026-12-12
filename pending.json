@@ -8048,7 +8048,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 155,
+  "count": 156,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19993,14 +19993,14 @@
  },
  {
   "created": "2026-12-12T05:07:31.117476+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub",
   "summary": "Şirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saatlarında dağılıb. Hadisədən əvvəl binanın sakinləri, həmçinin təhlükəsizlik məqsədilə qonşu binanın sakinləri də təxliyə edilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub\n\nŞirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Sahib Zeynalov küçəsi, 2 ünvanında yerləşən binanın sakinləri hadisədən əvvəl təxliyə olunub.\n\nBundan əlavə, təhlükəsizlik tədbirləri çərçivəsində qonşu binanın sakinləri də ərazidən çıxarılıb. Dağıntı baş verən ərazidə aidiyyəti qurumlar tərəfindən müvafiq tədbirlər görülür.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şirvan #Fövqəladə",
+  "caption": "Şirvanda qəzalı beşmərtəbəli yaşayış binası uçub\n\nŞirvan şəhərində qəzalı vəziyyətdə olan beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Sahib Zeynalov küçəsi, 2 ünvanında yerləşən binanın sakinləri hadisədən əvvəl təxliyə olunub.\n\nBundan əlavə, təhlükəsizlik tədbirləri çərçivəsində qonşu binanın sakinləri də ərazidən çıxarılıb. Dağıntı baş verən ərazidə aidiyyəti qurumlar tərəfindən müvafiq tədbirlər görülür.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/504\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şirvan #Fövqəladə",
   "tg_caption": "🚨 Şirvan şəhəri, Sahib Zeynalov küçəsi, 2 ünvanında yerləşən qəzalı beşmərtəbəli yaşayış binası səhər saat 07:00 radələrində uçub. Yaşayış binası qəzalı vəziyyətdə olduğundan sakinlər əvvəlcədən təxliyə ediliblər.\n\nEyni zamanda, baş verə biləcək təhlükələrin qarşısını almaq məqsədilə qonşu binanın sakinləri də təhlükəsiz əraziyə köçürülüb. Hadisə nəticəsində xəsarət alan və ya ölən olmad verificación bildirilir. Ərazidə təhlükəsizlik tədbirləri davam etdirilir.",
   "custom_source": "Mənbə: Apa",
   "src_name": "Apa",
@@ -20015,6 +20015,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-090050-u-r.jpg"
+  "cover": "20261212-090050-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/504",
+  "published_at": "2026-12-12T05:09:43.930340+00:00",
+  "instagram_id": "18653353765004285",
+  "permalink": "https://www.instagram.com/reel/Dg1hMnJNOG2/"
  }
 ]
