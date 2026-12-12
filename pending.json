@@ -20136,26 +20136,61 @@
   "id": "20261212-200001-u",
   "kind": "news",
   "created": "2026-12-12T16:00:01.296595+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Əziz neftçalalılar və şəhərimizin qonaqlari.\nil\nHer birinizi 13 dekabr 2026-Cl tarixinda, saat 11:00-da Neftçala șəhər Park Bulvar-Kompleksində keçiriləcək Baliq Festivalinda gözlayirik.\nGelin, bu bayram sevincini birlikde yașayaq!",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Neftçalada Balıq Festivalı baş tutacaq",
+  "summary": "Neftçala şəhərinin Park Bulvar-Kompleksində Balıq Festivalının keçirilməsi nəzərdə tutulub. Mərasim 13 dekabr 2026-cı ildə, saat 11:00-da başlayacaq.",
+  "caption_text": "Neftçala şəhər Park Bulvar-Kompleksində növbəti dəfə Balıq Festivalı reallaşacaq. Bu əyləncəli yığıncaq yerli sakinlərin və gələn qonaqların qatılımı ilə əsl bayram ab-havasında keçəcək.\n\nSözügedən bayram 13 dekabr 2026-cı il tarixində, saat 11:00-da öz işinə başlayacaq. Məsul şəxslər hər kəsi bu xoş anları birgə bölüşməyə və bayram ovqatını birlikdə dadmağa səsləyirlər.",
+  "voiceover": "Neftçala şəhər Park Bulvar-Kompleksində Balıq Festivalı təşkil ediləcək. Proqram 13 dekabr 2026-cı il tarixində, saat 11:00-da start götürəcək. Bütün sakinlər və şəhərimizin qonaqları bu bayram tədbirinə dəvətlidirlər.",
+  "hashtags": [
+   "#Neftçala",
+   "#BalıqFestivalı",
+   "#ParkBulvar",
+   "#Tədbir"
+  ],
+  "highlight": [
+   "Neftçalada",
+   "Balıq Festivalı"
+  ],
+  "source_note": "",
+  "source_title": "Əziz neftçalalılar və şəhərimizin qonaqlari.\nil\nHer birinizi 13 dekabr 2026-Cl tarixinda, saat 11:00-da Neftçala șəhər P",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🌊 Neftçala şəhər Park Bulvar-Kompleksində Balıq Festivalı baş tutacaq. Bütün şəhər sakinləri və ziyarətçilər bu kütləvi bayrama qoşulmağa dəvətlidirlər.\n\nƏlamətdar tədbir 13 dekabr 2026-cı il tarixində, saat 11:00-da gerçəkləşəcək. Təşkilat heyəti hər kəsi bu sevincli günün iştirakçısı olmağa çağırır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T16:00:59.589870+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Neftçalada Balıq Festivalı baş tutacaq",
+  "summary": "Neftçala şəhərinin Park Bulvar-Kompleksində Balıq Festivalının keçirilməsi nəzərdə tutulub. Mərasim 13 dekabr 2026-cı ildə, saat 11:00-da başlayacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Neftçalada Balıq Festivalı baş tutacaq\n\nNeftçala şəhər Park Bulvar-Kompleksində növbəti dəfə Balıq Festivalı reallaşacaq. Bu əyləncəli yığıncaq yerli sakinlərin və gələn qonaqların qatılımı ilə əsl bayram ab-havasında keçəcək.\n\nSözügedən bayram 13 dekabr 2026-cı il tarixində, saat 11:00-da öz işinə başlayacaq. Məsul şəxslər hər kəsi bu xoş anları birgə bölüşməyə və bayram ovqatını birlikdə dadmağa səsləyirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Neftçala #BalıqFestivalı #ParkBulvar #Tədbir",
+  "tg_caption": "🌊 Neftçala şəhər Park Bulvar-Kompleksində Balıq Festivalı baş tutacaq. Bütün şəhər sakinləri və ziyarətçilər bu kütləvi bayrama qoşulmağa dəvətlidirlər.\n\nƏlamətdar tədbir 13 dekabr 2026-cı il tarixində, saat 11:00-da gerçəkləşəcək. Təşkilat heyəti hər kəsi bu sevincli günün iştirakçısı olmağa çağırır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-200001-u-r",
+  "kind": "reel",
+  "video": "20261212-200001-u-r.mp4",
+  "voiceover": "Neftçala şəhər Park Bulvar-Kompleksində Balıq Festivalı təşkil ediləcək. Proqram 13 dekabr 2026-cı il tarixində, saat 11:00-da start götürəcək. Bütün sakinlər və şəhərimizin qonaqları bu bayram tədbirinə dəvətlidirlər.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIVY2sdb1yJOtr2xxfg-JhXPDWCqQjCAAI3rgACJdfwSKEnZ1hqT_PuPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Əziz neftçalalılar və şəhərimizin qonaqlari.\nil\nHer birinizi 13 dekabr 2026-Cl tarixinda, ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Əziz neftçalalılar və şəhərimizin qonaqlari.\nil\nHer birinizi 13 dekabr 2026-Cl tarixinda, saat 11:00-da Neftçala șəhər P",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-200001-u-r.jpg"
  }
 ]
