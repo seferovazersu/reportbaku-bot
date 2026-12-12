@@ -2582,11 +2582,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-06T17:57:26.353548+00:00",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -19174,26 +19176,59 @@
   "id": "20261212-235928-u",
   "kind": "news",
   "created": "2026-12-12T19:59:28.015654+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq öldürüb.\n\nHadisə dəmir yolu stansiyasının yaxınlığında qeydə alınıb.\n\nGənc oğlan elektrik cərəyanı vurması nəticəsində dünyasını dəyişib.\n\nMeyit tibbi ekspertizaya göndərilib.\n\nOnun kimliyi və hadisənin təfərrüatları hələlik məlum deyil.\n\nFaktla bağlı araşdırma aparılır.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda gənc oğlanı cərəyan vuraraq öldürüb",
+  "summary": "Yevlax şəhərində dəmir yolu vağzalının ətrafında gənc oğlanı elektrik cərəyanı vurub. O, aldığı ağır xəsarət səbəbindən həyatını itirib.",
+  "caption_text": "Yevlaxda bədbəxt hadisə baş verib. Dəmir yolu stansiyasının ərazisinə yaxın yerdə gənc oğlanı elektrik cərəyanı vurub.\n\nİnsident nəticəsində həmin şəxs həyatını itirib. Olayla əlaqədar müvafiq təhqiqatlara start verilib.",
+  "voiceover": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq həyatına son qoyub. Hadisə dəmir yolu stansiyasının yaxınlığında baş verib. Cəsəd tibbi ekspertizaya təhvil verilib. Olayla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Yevlax",
+   "#Hadisə",
+   "#Xəbər",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Yevlax"
+  ],
+  "source_note": "",
+  "source_title": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq öldürüb.\n\nHadisə dəmir yolu stansiyasının yaxınlığında qeydə alınıb.\n\nGən",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Yevlaxda baş verən bədbəxt hadisə gəncin ölməsi ilə nəticələnib.\n\nFakt dəmir yolu stansiyasının yaxınlığında qeydə alınıb. Gənc oğlanı elektrik cərəyanı vurub və o, aldığı zərbənin təsirindən dünyasını dəyişib.\n\nHadisə yerindən götürülən cəsəd aidiyyəti üzrə məhkəmə-tibbi ekspertizasına təqdim edilib. Vəfat edən şəxsin kimliyi və hadisənin başvermə səbəbləri hələlik dəqiqləşdirilməyib.\n\nFaktla bağlı araşdırma davam etdirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T20:01:47.036959+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yevlaxda gənc oğlanı cərəyan vuraraq öldürüb",
+  "summary": "Yevlax şəhərində dəmir yolu vağzalının ətrafında gənc oğlanı elektrik cərəyanı vurub. O, aldığı ağır xəsarət səbəbindən həyatını itirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Yevlaxda gənc oğlanı cərəyan vuraraq öldürüb\n\nYevlaxda bədbəxt hadisə baş verib. Dəmir yolu stansiyasının ərazisinə yaxın yerdə gənc oğlanı elektrik cərəyanı vurub.\n\nİnsident nəticəsində həmin şəxs həyatını itirib. Olayla əlaqədar müvafiq təhqiqatlara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yevlax",
+  "tg_caption": "🚨 Yevlaxda baş verən bədbəxt hadisə gəncin ölməsi ilə nəticələnib.\n\nFakt dəmir yolu stansiyasının yaxınlığında qeydə alınıb. Gənc oğlanı elektrik cərəyanı vurub və o, aldığı zərbənin təsirindən dünyasını dəyişib.\n\nHadisə yerindən götürülən cəsəd aidiyyəti üzrə məhkəmə-tibbi ekspertizasına təqdim edilib. Vəfat edən şəxsin kimliyi və hadisənin başvermə səbəbləri hələlik dəqiqləşdirilməyib.\n\nFaktla bağlı araşdırma davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-235928-u-r",
+  "kind": "reel",
+  "video": "20261212-235928-u-r.mp4",
+  "voiceover": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq həyatına son qoyub. Hadisə dəmir yolu stansiyasının yaxınlığında baş verib. Cəsəd tibbi ekspertizaya təhvil verilib. Olayla bağlı araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIVgWsdp4-28DT6hgdqefvB6bcRfTy_AAJxLGsbJdfwSDHgmJN7-e1yAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq öldürüb.\n\nHadisə dəmir yolu stansiyasının y",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Yevlaxda gənc oğlanı elektrik cərəyanı vuraraq öldürüb.\n\nHadisə dəmir yolu stansiyasının yaxınlığında qeydə alınıb.\n\nGən",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-235928-u-r.jpg"
  }
 ]
