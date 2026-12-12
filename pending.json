@@ -6538,7 +6538,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 175,
+  "count": 176,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20019,20 +20019,25 @@
  },
  {
   "created": "2026-12-12T12:44:50.096593+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib",
   "summary": "Qəbələdə VAZ-2104 markalı avtomobilin körpüdən çaya yuvarlanması ilə nəticələnən yol qəzası qeydə alınıb. Hadisənin iztirablarından 41 yaşlı sürücü dərhal dünyasını dəyişib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib\n\nQəbələdə ölümlə qurtaran yol-nəqliyyat hadisəsi qeydə alınıb. VAZ-2104 markalı minik maşını körpüdən çaya yuvarlanıb.\n\nVerilən məlumata görə, 41 yaşlı Ayaz Eyyubovun sürdüyü avtomaşın idarəetməni itirərək çaya düşüb. Qəza yerinə gələn səlahiyyətli qurumlar tərəfindən lazımi addımlar atılıb.\n\nHadisə ilə əlaqədar təhqiqat davam etdirilir. Qəzanın yaranma səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #YolQəzası",
+  "caption": "Qəbələdə minik maşınının körpüdən çaya uçması nəticəsində sürücü həyatını itirib\n\nQəbələdə ölümlə qurtaran yol-nəqliyyat hadisəsi qeydə alınıb. VAZ-2104 markalı minik maşını körpüdən çaya yuvarlanıb.\n\nVerilən məlumata görə, 41 yaşlı Ayaz Eyyubovun sürdüyü avtomaşın idarəetməni itirərək çaya düşüb. Qəza yerinə gələn səlahiyyətli qurumlar tərəfindən lazımi addımlar atılıb.\n\nHadisə ilə əlaqədar təhqiqat davam etdirilir. Qəzanın yaranma səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/527\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #YolQəzası",
   "tg_caption": "🚨 Qəbələ rayonunda ağır yol qəzası qeydə alınıb və bir nəfər həyatını itirib.\n\n41 yaşlı Ayaz Eyyubovun idarəçiliyindəki \"VAZ-2104\" markalı avtofövriyyə hərəkətdə olarkən körpüdən çaya düşüb. Güclü zərbə və aşma səbəbindən sürücü hadisə yerində canını tapşırıb.\n\nÖlay yerinə müvafiq xidmətin işçiləri səfərbər olunublar. Meyit ekspertiza üçün müvafiq qaydada təslim edilib. Qəzanın tam olaraq nədən qaynaqlandığı aparılan araşdırmalardan sonra aydınlaşacaq.",
   "custom_source": "",
   "src_name": "",
   "id": "20261212-164428-u-p",
   "kind": "post",
-  "image": "posts/20261212-164428-u-p.jpg"
+  "image": "posts/20261212-164428-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/527",
+  "published_at": "2026-12-12T12:45:32.976193+00:00",
+  "instagram_id": "17979660447183766",
+  "permalink": "https://www.instagram.com/p/Dg2VaHHjr1h/"
  },
  {
   "created": "2026-12-12T12:44:50.096593+00:00",
