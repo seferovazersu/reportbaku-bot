@@ -4100,7 +4100,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 194,
+  "count": 195,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18984,7 +18984,7 @@
  },
  {
   "created": "2026-12-12T22:16:34.946468+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "G20 Sammitində iştirak etmək üçün təxminən 80 dövlət müraciət ünvanlayıb",
   "summary": "Amerika lideri Donald Tramp G20 zirvə toplantısına qoşulmaq arzusunda olan ölkələrin sayının tarixi maksimuma çatdığını vurğulayıb. Onun bildirdiyinə görə, tədbirə əlavə olaraq yalnız 14 dövlətin qatılmasına şərait yaradılıb.",
@@ -18997,28 +18997,37 @@
   "src_name": "Haqqin.az",
   "id": "20261213-021111-01-s",
   "kind": "story",
-  "image": "posts/20261213-021111-01-s.jpg"
+  "image": "posts/20261213-021111-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T22:17:53.499634+00:00",
+  "instagram_id": "17992447082881604",
+  "permalink": ""
  },
  {
   "created": "2026-12-12T22:16:44.356119+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxtdakı bina həyətindəki icazəsiz tikinti sakinlərin etirazına yol açıb",
   "summary": "Bakıda vətəndaşların yaşadığı binanın həyətində qanunsuz tikinti fəaliyyətinin həyata keçirildiyi iddia olunur. Xətai Rayon İcra Hakimiyyətindən verilən məlumata görə, sahədə qanun pozuntusu müəyyən edilib və söküntüyə start verilib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/binanin-heyetinde-tikinti-isleri-sakinlerin-naraziligina-sebeb-olub-vi-deo",
   "sensitive": false,
-  "caption": "Paytaxtdakı bina həyətindəki icazəsiz tikinti sakinlərin etirazına yol açıb\n\nPaytaxtın Xətai rayonundakı yaşayış binasının həyətində görülən tikinti işləri sakinlər tərəfindən narazılıqla qarşılanıb. Səməd bəy Mehmandarov küçəsinin sakinləri məhəllənin bir hissəsinin çəpərləndiyini və orada çörək sexi ucaldıldığını iddia ediblər. Həmin problemlə bağlı aidiyyəti qurumlara müraciətlər ünvanlanıb. Xətai Rayon İcra Hakimiyyətindən açıqlanıb ki, həyata keçirilən yoxlamalar və gələn müraciətlər zəminində sözügedən ünvanda qanunsuzluq aşkarlanıb. Hazırda qanunsuz obyektin sökülməsi prosesinə başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Xətai #tikinti #qanunsuztikinti",
+  "caption": "Paytaxtdakı bina həyətindəki icazəsiz tikinti sakinlərin etirazına yol açıb\n\nPaytaxtın Xətai rayonundakı yaşayış binasının həyətində görülən tikinti işləri sakinlər tərəfindən narazılıqla qarşılanıb. Səməd bəy Mehmandarov küçəsinin sakinləri məhəllənin bir hissəsinin çəpərləndiyini və orada çörək sexi ucaldıldığını iddia ediblər. Həmin problemlə bağlı aidiyyəti qurumlara müraciətlər ünvanlanıb. Xətai Rayon İcra Hakimiyyətindən açıqlanıb ki, həyata keçirilən yoxlamalar və gələn müraciətlər zəminində sözügedən ünvanda qanunsuzluq aşkarlanıb. Hazırda qanunsuz obyektin sökülməsi prosesinə başlanılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/547\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Xətai #tikinti #qanunsuztikinti\n\nMənbə: Xəzər Xəbər",
   "tg_caption": "🏛 Bakıda binanın həyətində aparılan tikinti işləri sakinlərin narazılığına səbəb olub.\n\nPaytaxtın Xətai rayonu, Səməd bəy Mehmandarov küçəsi, ev 6 sakinləri yaşadıqları binanın həyətinin bir hissəsinin naməlum şəxs tərəfindən hasarlandığını iddia ediblər. Vətəndaşların sözlərinə görə, həmin ərazidə çörək sexi inşa edilir.\n\nMəsələ ilə bağlı Xətai Rayon İcra Hakimiyyətindən bildirilib ki, aparılan mütəmadi monitorinqlər və sakinlərin şikayəti əsasında həmin ünvanda qanunsuzluq aşkar edilib. Qurumdan qeyd olunub ki, artıq ərazidə söküntü işlərinə başlanılıb.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
   "id": "20261213-021111-04-p",
   "kind": "post",
-  "image": "posts/20261213-021111-04-p.jpg"
+  "image": "posts/20261213-021111-04-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/547",
+  "published_at": "2026-12-12T22:18:13.735993+00:00",
+  "instagram_id": "17887710054528484",
+  "permalink": "https://www.instagram.com/p/Dg3W8CgDNVo/"
  },
  {
   "created": "2026-12-12T22:16:44.356119+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxtdakı bina həyətindəki icazəsiz tikinti sakinlərin etirazına yol açıb",
   "summary": "Bakıda vətəndaşların yaşadığı binanın həyətində qanunsuz tikinti fəaliyyətinin həyata keçirildiyi iddia olunur. Xətai Rayon İcra Hakimiyyətindən verilən məlumata görə, sahədə qanun pozuntusu müəyyən edilib və söküntüyə start verilib.",
@@ -19031,6 +19040,10 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261213-021111-04-s",
   "kind": "story",
-  "image": "posts/20261213-021111-04-s.jpg"
+  "image": "posts/20261213-021111-04-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-12T22:18:26.714361+00:00",
+  "instagram_id": "18109279022457254",
+  "permalink": ""
  }
 ]
