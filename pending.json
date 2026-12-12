@@ -8048,7 +8048,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 157,
+  "count": 158,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -20124,14 +20124,14 @@
  },
  {
   "created": "2026-12-12T05:27:48.737268+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb",
   "summary": "Neftçala rayonunun Mürsəlqulu kəndində avtomobilin kanala düşməsi ilə nəticələnən qəza baş verib. Qəza nəticəsində sürücü hadisə yerində həyatını itirib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb\n\nNeftçala rayonunda ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib.\n\nHadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub. Faktla bağlı araşdırma aparılır və qəzanın başvermə səbəbləri müəyyənləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Neftçala #YolQəzası",
+  "caption": "Neftçalada “Mercedes” markalı avtomobilin kanala düşməsi nəticəsində sürücü ölüb\n\nNeftçala rayonunda ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib.\n\nHadisə yerinə aidiyyəti qurumların nümayəndələri cəlb olunub. Faktla bağlı araşdırma aparılır və qəzanın başvermə səbəbləri müəyyənləşdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/506\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Neftçala #YolQəzası",
   "tg_caption": "🚨 Neftçala rayonunda ölümlü yol qəzası baş verib. Rayonun Mürsəlqulu kəndində hərəkətdə olan “Mercedes” markalı avtomobil idarəetməni itirərək kanala düşüb.\n\nQəza nəticəsində sürücü aldığı xəsarətlərdən hadisə yerində həyatını itirib. Qəzanın baş verdiyi əraziyə müvafiq qurumların əməkdaşları cəlb olunub. Faktla bağlı araşdırma aparılır.",
   "custom_source": "",
   "src_name": "",
@@ -20146,6 +20146,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-092714-u-r.jpg"
+  "cover": "20261212-092714-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/506",
+  "published_at": "2026-12-12T05:29:21.117497+00:00",
+  "instagram_id": "18141621244679276",
+  "permalink": "https://www.instagram.com/reel/Dg1jb9CivpI/"
  }
 ]
