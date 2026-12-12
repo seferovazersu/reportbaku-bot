@@ -6540,7 +6540,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 167,
+  "count": 168,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19341,14 +19341,14 @@
  },
  {
   "created": "2026-12-12T11:09:07.305321+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Abel Məhərrəmov: Pis rektor var, pis tələbə yoxdur",
   "summary": "Bakı Dövlət Universitetinin sabiq rektoru Abel Məhərrəmov rəhbərlik etdiyi dövrdə ənənəni pozan xeyli müəllimi işdən uzaqlaşdırdığını bildirib. O, universitetdə pis tələbə anlayışının olmadığını, yalnız pis rəhbər və ya müəllim ola biləcəyini qeyd edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Abel Məhərrəmov: Pis rektor var, pis tələbə yoxdur\n\nBakı Dövlət Universitetinin sabiq rektoru Abel Məhərrəmov rəhbəri olduğu dövrdə təhsil ocağında ənənəni pozan xeyli müəllimi işdən uzaqlaşdırdığını açıqlayıb. O, \"Media Türk TV\"nin efirində müəllimin səhv edə biləcəyini, ancaq tələbəni sındırmağa haqqı olmadığını vurğulayıb.\n\nKeçmiş rektor 50 illik pedaqoji fəaliyyətinə istinad edərək beynində pis tələbə anlayışının olmadığını bildirib. Onun sözlərinə görə, pis müəllim, dekan, kafedra müdiri və ya rektor ola bilər, lakin pis tələbə ola bilməz. O, tələbəyə pis deyən müəllimin ətraflı araşdırılmalı olduğunu qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AbelMəhərrəmov #BDU #Təhsil #Universitet",
+  "caption": "Abel Məhərrəmov: Pis rektor var, pis tələbə yoxdur\n\nBakı Dövlət Universitetinin sabiq rektoru Abel Məhərrəmov rəhbəri olduğu dövrdə təhsil ocağında ənənəni pozan xeyli müəllimi işdən uzaqlaşdırdığını açıqlayıb. O, \"Media Türk TV\"nin efirində müəllimin səhv edə biləcəyini, ancaq tələbəni sındırmağa haqqı olmadığını vurğulayıb.\n\nKeçmiş rektor 50 illik pedaqoji fəaliyyətinə istinad edərək beynində pis tələbə anlayışının olmadığını bildirib. Onun sözlərinə görə, pis müəllim, dekan, kafedra müdiri və ya rektor ola bilər, lakin pis tələbə ola bilməz. O, tələbəyə pis deyən müəllimin ətraflı araşdırılmalı olduğunu qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/516\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AbelMəhərrəmov #BDU #Təhsil #Universitet",
   "tg_caption": "🏛 Bakı Dövlət Universitetinin sabiq rektoru Abel Məhərrəmov rəhbərlik etdiyi illərdə təhsil ocağının qaydalarını pozan xeyli müəllimi işdən uzaqlaşdırdığını bildirib. Bu barədə o, \"Media Türk TV\"nin efirində danışıb.\n\nKeçmiş rektor müəllimin səhv edə biləcəyini, lakin tələbəni sındırmağa haqqı olmadığını qeyd edib. \"Mən universitetdən xeyli müəllimi uzaqlaşdırmışam. İndi yəqin onlar da eşidir. Universitetdə ənənəni pozan müəllimləri uzaqlaşdırmışam\", - deyə o əlavə edib.\n\nAbel Məhərrəmov 50 illik iş təcrübəsinə əsaslanaraq pis tələbə anlayışının mövcud olmadığını vurğulayıb. O, \"Pis müəllim, dekan, kafedra müdiri, rektor ola bilər, amma pis tələbə ola bilməz\" fikrini səsləndirib. Sabiq rektor tələbəyə pis deyən müəllimin yaxşıca araşdırılmasının vacibliyini diqqətə çatdırıb.",
   "custom_source": "",
   "src_name": "",
@@ -19363,6 +19363,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261212-150454-u-r.jpg"
+  "cover": "20261212-150454-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/516",
+  "published_at": "2026-12-12T11:14:03.522844+00:00",
+  "instagram_id": "18158178943466895",
+  "permalink": "https://www.instagram.com/reel/Dg2K6PtpsDF/"
  }
 ]
