@@ -5450,9 +5450,9 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 2,
+  "count": 3,
   "by": {
-   "reel": 2
+   "reel": 3
   },
   "limit": 30
  },
@@ -19843,14 +19843,9 @@
   "id": "20261212-111739-02",
   "kind": "news",
   "created": "2026-12-12T07:17:39.685707+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIUxWsc9kVcsGT-rWKw0CKu1PzNa9dsAAIhImsbJdfoSDlhouq9n3UNAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "DİN-dən qanunsuz onlayn qumar oyunları ilə bağlı xəbərdarlıq edilib",
   "summary": "İnternet səhifələrində qanunsuz onlayn qumar oyunlarının təbliği aparılır. Daxili İşlər Nazirliyi bu halların qarşısının alınması istiqamətində addımlar atıldığını bildirib.",
@@ -19873,20 +19868,19 @@
   "link": "https://xezerxeber.az/az/veb-tv/di-n-den-qanunsuz-onlayn-qumar-oyunlari-ile-bagli-cagiris-vi-deo",
   "sensitive": true,
   "card_id": 5312,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261212-111739-03",
   "kind": "news",
   "created": "2026-12-12T07:17:39.685707+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIUxmsc9lFM_HD7G30XKqCEB11mG4DeAAIiImsbJdfoSAABJJU6AaNJIAEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşları Ümummilli Liderin xatirəsini yad ediblər",
   "summary": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin rəhbərliyi və heyəti Fəxri xiyabanda Ümummilli Lider Heydər Əliyev ilə akademik Zərifə Əliyevanın məzarlarını ziyarət ediblər. Qurumun ofisində baş tutan toplantıda Ulu Öndərin ölkəçilik və milli təhlükəsizlik istiqamətindəki fəaliyyətindən danışılıb.",
@@ -19910,7 +19904,11 @@
   "link": "https://sia.az/az/news/politics/1380064.html",
   "sensitive": false,
   "card_id": 5313,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-12T07:23:35.642153+00:00",
@@ -19937,5 +19935,57 @@
    }
   ],
   "cover": "20261212-111739-01-r.jpg"
+ },
+ {
+  "created": "2026-12-12T07:24:32.321593+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "DİN-dən qanunsuz onlayn qumar oyunları ilə bağlı xəbərdarlıq edilib",
+  "summary": "İnternet səhifələrində qanunsuz onlayn qumar oyunlarının təbliği aparılır. Daxili İşlər Nazirliyi bu halların qarşısının alınması istiqamətində addımlar atıldığını bildirib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/di-n-den-qanunsuz-onlayn-qumar-oyunlari-ile-bagli-cagiris-vi-deo",
+  "sensitive": true,
+  "caption": "DİN-dən qanunsuz onlayn qumar oyunları ilə bağlı xəbərdarlıq edilib\n\nSosial mediada \"Ciyəraxşamı\" adı altında qanunsuz onlayn qumar oyunlarının təbliğ edildiyi qeyd olunur. Belə fəaliyyətlə məşğul olan profillərdə müvafiq internet səhifəsinə keçidlər və əlaqə nömrələri də yerləşdirilir. Son vaxtlar insanlar sosial şəbəkələr vasitəsilə cəlbedici vədlərlə bu cür oyunlara sövq edilirlər. Hesabların aktivliyindən belə təkliflərə maraq göstərən şəxslərin az olmadığını görmək mümkündür. Daxili İşlər Nazirliyindən qanunsuz onlayn qumar oyunlarını təşkil və təbliğ edən fərdlərin tapılaraq qanun qarşısında cavab verməsi üçün zəruri addımların atıldığı diqqətə çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #qumar #sosialşəbəkə",
+  "tg_caption": "🚨 Sosial şəbəkələrdə \"Ciyəraxşamı\" adı altında qanunsuz onlayn qumar oyunlarının təbliği aparılır. Həmin profillərdə müvafiq internet səhifəsinə keçmək üçün linklər və əlaqə nömrələri də paylaşılur.\n\nSon zamanlar vətəndaşlar müxtəlif cəlbedici təkliflər vasitəsilə onlayn qumar oyunlarına qoşulmağa sövq edilirlər. Səhifələrin fəaliyyətindən belə təkliflərə maraq duyanların az olmadığı nəzərə çarpır.\n\nMəsələ ilə əlaqədar Daxili İşlər Nazirliyindən məlumat verilib ki, qanunsuz onlayn qumar oyunlarının qurulması və təbliği ilə məşğul olan şəxslərin aşkar edilərək məsuliyyətə cəlb olunması istiqamətində lazımi tədbirlər görülməkdədir.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261212-111739-02-r",
+  "kind": "reel",
+  "video": "20261212-111739-02-r.mp4",
+  "voiceover": "Sosial mediada qanunsuz onlayn qumar oyunlarının təbliği həyata keçirilir. Vətəndaşlar cəlbedici vədlərlə bu oyunlara sövq olunurlar. Daxili İşlər Nazirliyi qanunsuz fəaliyyətlə məşğul olan şəxslərin məsuliyyətə cəlb olunması məqsədilə tədbirlər görüldüyünü bəyan edib.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUxWsc9kVcsGT-rWKw0CKu1PzNa9dsAAIhImsbJdfoSDlhouq9n3UNAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-111739-02-r.jpg"
+ },
+ {
+  "created": "2026-12-12T07:25:14.936453+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşları Ümummilli Liderin xatirəsini yad ediblər",
+  "summary": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin rəhbərliyi və heyəti Fəxri xiyabanda Ümummilli Lider Heydər Əliyev ilə akademik Zərifə Əliyevanın məzarlarını ziyarət ediblər. Qurumun ofisində baş tutan toplantıda Ulu Öndərin ölkəçilik və milli təhlükəsizlik istiqamətindəki fəaliyyətindən danışılıb.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/politics/1380064.html",
+  "sensitive": false,
+  "caption": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşları Ümummilli Liderin xatirəsini yad ediblər\n\nXüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin rəisi general-leytenant İlqar Musayev və qurumun əməkdaşları Ümummilli Lider Heydər Əliyevin vəfatının 23-cü ildönümü ilə əlaqədar Fəxri xiyahana gəliblər. Mərasim zamanı Ulu Öndərin və tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın məzarları ziyarət olunaraq gül dəstələri düzülüb. Daha sonra Xidmətin inzibati binasında xatirə toplantısı təşkil olunub. Çıxışlarda Ümummilli Liderin Azərbaycan dövlətçiliyinin qüvvətləndirilməsi, eləcə də milli təhlükəsizlik strukturunun yaradılması istiqamətindəki əvəzsiz xidmətləri diqqətə çatdırılıb. Xüsusi rabitə və informasiya təhlükəsizliyi sahəsinin tərəqqisində onun rolundan bəhs edilib və həmin strateji yolun Prezident İlham Əliyev tərəfindən müvəffəqiyyətlə davam etdirildiyi vurğulanıb. Sonda Ulu Öndərin ömür yoluna və fəaliyyətinə həsr olunan sənədli film göstərilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #XüsusiRabitəvəİnformasiyaTəhlükəsizliyiDövlətXidməti #HeydərƏliyev #AnımGünü #FəxriXiyaban",
+  "tg_caption": "🏛 Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin rəisi general-leytenant İlqar Musayev və Xidmətin heyəti Ümummilli Lider Heydər Əliyevin vəfatının 23-cü ildönümü ilə əlaqədar Fəxri xiyabandakı məzarını ziyarət edərək əziz xatirəsini ehtiramla anıblar.\n\nAnım mərasimi çərçivəsində tanınmış oftalmoloq-alim, akademik Zərifə xanım Əliyevanın da xatirəsi yad edilib və məzarı önünə gül dəstələri düzülüb. Daha sonra Xidmətin inzibati binasında şəxsi heyətin iştirakı ilə xüsusi yığıncaq keçirilib.\n\nTədbirdə Ümummilli Liderin Azərbaycan dövlətçiliyinin möhkəmlənməsi, milli təhlükəsizlik mexanizminin qurulması və dövlət idarəçiliyinin inkişafındakı misilsiz xidmətləri qeyd edilib. Heydər Əliyevin xüsusi rabitə və informasiya təhlükəsizliyi sahəsinin yaranmasına göstərdiyi diqqət xatırladılıb, onun müəyyənləşdirdiyi strateji xəttin Prezident İlham Əliyev tərəfindən uğurla davam etdirildiyi bildirilib. Rəsmi tədbirin sonunda Ulu Öndə",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261212-111739-03-r",
+  "kind": "reel",
+  "video": "20261212-111739-03-r.mp4",
+  "voiceover": "Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin kollektivi Ümummilli Liderin xatirəsinə ehtiram göstərib. Xidmətin rəisi və heyəti Fəxri xiyabanda Ulu Öndərin və akademik Zərifə Əliyevanın məzarlarını ziyarət ediblər. Qurumun inzibati binasında baş tutan tədbirdə Heydər Əliyevin milli təhlükəsizlik sisteminin qurulmasındakı xidmətləri qeyd olunub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIUxmsc9lFM_HD7G30XKqCEB11mG4DeAAIiImsbJdfoSAABJJU6AaNJIAEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261212-111739-03-r.jpg"
  }
 ]
