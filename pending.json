@@ -5866,10 +5866,8 @@
   "date": "2026-12-12",
   "warn80": false,
   "warn100": false,
-  "count": 4,
-  "by": {
-   "reel": 4
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -19895,26 +19893,61 @@
   "id": "20261212-085700-u",
   "kind": "news",
   "created": "2026-12-12T04:57:00.852606+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🏟 Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır.\n\n\"Əl-Qadisiyyə\" klubunun ev meydanı kimi xidmət edəcək, 47 000 tamaşaçı tutumlu \"Aramco\" stadionunun tikintisi bir milyard dollardan çox başa gəlib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "İDMAN",
+  "headline": "Səudiyyə Ərəbistanında 2034-cü il DÇ üçün ilk arena hazır olub",
+  "summary": "Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk stadion istifadəyə hazırdır. 47 min tamaşaçı tutumlu \"Aramco\" stadionunun tikintisi bir milyard dollardan çox vəsait tələb edib.",
+  "caption_text": "Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. \"Əl-Qadisiyyə\" klubunun ev meydanı kimi fəaliyyət göstərəcək \"Aramco\" stadionu 47 min tamaşaçı qəbul etmək imkanına malikdir.\n\nQeyd olunan idman qurğusunun tikintisi bir milyard dollardan çox başa gəlib. Yeni stadion ölkədə keçiriləcək beynəlxalq turnirə hazırlıq çərçivəsində inşa edilən ilk tam hazır idman qurğusudur.",
+  "voiceover": "Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. Əl-Qadisiyyə klubunun ev meydanı olacaq Aramco stadionunun tutumu 47 min nəfərdir. 1 milyard dollardan çox xərc çəkilən idman qurğusunun tikintisi başa çatıb.",
+  "hashtags": [
+   "#SəudiyyəƏrəbistanı",
+   "#DünyaÇempionatı",
+   "#Stadion",
+   "#İdman"
+  ],
+  "highlight": [
+   "Səudiyyə Ərəbistanında",
+   "2034-cü il"
+  ],
+  "source_note": "",
+  "source_title": "🏟 Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır.\n\n\"Əl-Qadisiyyə\" klub",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "⚽️ Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. \"Əl-Qadisiyyə\" klubunun ev meydanı kimi xidmət edəcək \"Aramco\" stadionunun tikintisi yekunlaşıb.\n\n47 min tamaşaçı tutumuna malik müasir idman qurğusunun inşası bir milyard dollardan çox başa gəlib. Bu layihə ölkənin gələcək beynəlxalq futbol turnirinə ev sahibliyi etmək istiqamətində gördüyü işlərin mühüm tərkib hissəsidir. Yeni stadion yerli klubun oyunları ilə yanaşı, gələcəkdə əsas yarışlar üçün də istifadə olunacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-12T04:57:38.916503+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Səudiyyə Ərəbistanında 2034-cü il DÇ üçün ilk arena hazır olub",
+  "summary": "Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk stadion istifadəyə hazırdır. 47 min tamaşaçı tutumlu \"Aramco\" stadionunun tikintisi bir milyard dollardan çox vəsait tələb edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Səudiyyə Ərəbistanında 2034-cü il DÇ üçün ilk arena hazır olub\n\nSəudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. \"Əl-Qadisiyyə\" klubunun ev meydanı kimi fəaliyyət göstərəcək \"Aramco\" stadionu 47 min tamaşaçı qəbul etmək imkanına malikdir.\n\nQeyd olunan idman qurğusunun tikintisi bir milyard dollardan çox başa gəlib. Yeni stadion ölkədə keçiriləcək beynəlxalq turnirə hazırlıq çərçivəsində inşa edilən ilk tam hazır idman qurğusudur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #SəudiyyəƏrəbistanı #DünyaÇempionatı #Stadion #İdman",
+  "tg_caption": "⚽️ Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. \"Əl-Qadisiyyə\" klubunun ev meydanı kimi xidmət edəcək \"Aramco\" stadionunun tikintisi yekunlaşıb.\n\n47 min tamaşaçı tutumuna malik müasir idman qurğusunun inşası bir milyard dollardan çox başa gəlib. Bu layihə ölkənin gələcək beynəlxalq futbol turnirinə ev sahibliyi etmək istiqamətində gördüyü işlərin mühüm tərkib hissəsidir. Yeni stadion yerli klubun oyunları ilə yanaşı, gələcəkdə əsas yarışlar üçün də istifadə olunacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261212-085700-u-r",
+  "kind": "reel",
+  "video": "20261212-085700-u-r.mp4",
+  "voiceover": "Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır. Əl-Qadisiyyə klubunun ev meydanı olacaq Aramco stadionunun tutumu 47 min nəfərdir. 1 milyard dollardan çox xərc çəkilən idman qurğusunun tikintisi başa çatıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIUpmsc0-evSfGtPZEmB7y4CsLv1R9ZAALGswACJdfoSAyToUvJ90lMPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🏟 Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "🏟 Səudiyyə Ərəbistanında 2034-cü il Dünya Çempionatı üçün nəzərdə tutulan ilk arena artıq hazırdır.\n\n\"Əl-Qadisiyyə\" klub",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261212-085700-u-r.jpg"
  }
 ]
