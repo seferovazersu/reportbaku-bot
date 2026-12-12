@@ -19583,5 +19583,31 @@
   "published_at": "2026-12-12T09:40:16.514661+00:00",
   "instagram_id": "18178762633463660",
   "permalink": "https://www.instagram.com/reel/Dg2AKd8qo1C/"
+ },
+ {
+  "id": "20261212-134522-u",
+  "kind": "news",
+  "created": "2026-12-12T09:45:22.970817+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi. Çok sayıda yaralı var.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIU3WsdF3OwAAE4ydHji0CC8COWBj7BIQACKbYAAiXX6Ei9Ves2uEA5uj0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlam",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sırbistan'ın başkenti Belgrad'da bir savunma sanayii fabrikasında art arda şiddetli patlamalar meydana geldi. Çok sayıda",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
