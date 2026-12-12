@@ -6811,7 +6811,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 166,
+  "count": 167,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19536,20 +19536,25 @@
  },
  {
   "created": "2026-12-12T10:23:23.614130+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ucarda yük avtomobili aşıb, yaralananlar var",
   "summary": "Bakı-Qazax şossesinin Ucar ərazisinə düşən hissəsində yük maşını sürücünün nəzarətindən çıxaraq aşıb. Hadisə nəticəsində 2 nəfər yaralanıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Ucarda yük avtomobili aşıb, yaralananlar var\n\nUcar rayonunda baş verən yol-nəqliyyat hadisəsində yük maşını çevrilərək yola müxtəlif yüklər saçılıb. Bakı-Qazax magistral yolunun Küçəkənd kəndi ərazisində qeydə alınan insident zamanı Qazax istiqamətində hərəkətdə olan \"İsuzu\" markalı avtomaşın idarəetmədən çıxıb.\n\nToqquşma və ya aşma nəticəsində 2 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb. Qəza səbəbindən nəqliyyat vasitəsindəki şirniyyat məmulatları yola tökülüb. Dərhal hadisə yerinə müvafiq qurumların əməkdaşları gəliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ucar #YolQəzası",
+  "caption": "Ucarda yük avtomobili aşıb, yaralananlar var\n\nUcar rayonunda baş verən yol-nəqliyyat hadisəsində yük maşını çevrilərək yola müxtəlif yüklər saçılıb. Bakı-Qazax magistral yolunun Küçəkənd kəndi ərazisində qeydə alınan insident zamanı Qazax istiqamətində hərəkətdə olan \"İsuzu\" markalı avtomaşın idarəetmədən çıxıb.\n\nToqquşma və ya aşma nəticəsində 2 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb. Qəza səbəbindən nəqliyyat vasitəsindəki şirniyyat məmulatları yola tökülüb. Dərhal hadisə yerinə müvafiq qurumların əməkdaşları gəliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/515\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ucar #YolQəzası",
   "tg_caption": "🚨 Ucar rayonunda yük maşınının çevrilməsi ilə nəticələnən qəza qeydə alınıb. Hadisə Bakı-Qazax magistralının Küçəkənd kəndi istiqamətindən keçən hissəsində baş tutub.\n\nVerilən məlumata əsasən, Qazax istiqamətində irəliləyən \"İsuzu\" markalı yük maşını idarəetməni itirərək aşıb. Qəza ucbatından 2 nəfər xəsarət görüb. Zərbənin təsirindən avtomobildə olan şirniyyat malları magistrala səpələnib. Hadisə ilə əlaqədar araşdırmalara başlanılıb.",
   "custom_source": "",
   "src_name": "",
   "id": "20261212-142242-u-p",
   "kind": "post",
-  "image": "posts/20261212-142242-u-p.jpg"
+  "image": "posts/20261212-142242-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/515",
+  "published_at": "2026-12-12T10:23:55.712671+00:00",
+  "instagram_id": "17896804836448111",
+  "permalink": "https://www.instagram.com/p/Dg2FM4aibpM/"
  },
  {
   "created": "2026-12-12T10:23:23.614130+00:00",
