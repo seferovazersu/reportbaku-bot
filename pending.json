@@ -19121,5 +19121,31 @@
   "published_at": "2026-12-12T22:20:46.257602+00:00",
   "instagram_id": "18425039827084393",
   "permalink": ""
+ },
+ {
+  "id": "20261213-022059-u",
+  "kind": "news",
+  "created": "2026-12-12T22:20:59.451741+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xilasedicilər dağıntılar altından altı nəfəri xilas ediblər, bir nəfərin isə cəsədini tapıblar. Hazırda daha bir nəfərin dağıntılar altında qaldığı ehtimal olunur və axtarışlar davam edir. Yaralılar Batumidəki xəstəxanalara çatdırılıb, onlardan birinin ayağı amputasiya edilib. Gürcüstanın Daxili İşlər Nazirliyi hadisə ilə bağlı araşdırma başladığını açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIVs2sdyKRNtsBKoU8y_ecZTXPG_WLjAAI3Lmsby97oSIrsb-ZD95EtAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Gürcüstanın Keda şəhərində supermarketin damı uçub, nəticədə bir nəfər həyatını itirib. Xilasedicilər dağıntılar altında",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
