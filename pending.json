@@ -18798,7 +18798,7 @@
  },
  {
   "created": "2026-12-13T06:33:58.803776+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir",
   "summary": "Prezidentin köməkçisi Hikmət Hacıyev G20 sammitinə dəvətin ölkənin qlobal rolu və nüfuzunun artdığını göstərdiyini bildirib. O, həmçinin Ümummilli Lider Heydər Əliyevin xatirəsini yad edib.",
@@ -18811,6 +18811,10 @@
   "src_name": "",
   "id": "20261213-103140-u-s",
   "kind": "story",
-  "image": "posts/20261213-103140-u-s.jpg"
+  "image": "posts/20261213-103140-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T06:35:33.139553+00:00",
+  "instagram_id": "18121613150332563",
+  "permalink": ""
  }
 ]
