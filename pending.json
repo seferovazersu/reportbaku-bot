@@ -19071,7 +19071,7 @@
  },
  {
   "created": "2026-12-13T11:13:11.921095+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsrailin yeni kabineti oktyabrın 7-ci il hadisələrini tədqiq etmək üçün xüsusi komissiya quracaq",
   "summary": "İsrail rəhbərliyi 2023-cü il oktyabrın 7-də Qəzza sektorundan təşkil olunan basqını təhqiq etmək üçün rəsmi komissiya formalaşdıracaq. Bu barədə məlumat yayımlanıb.",
@@ -19084,6 +19084,10 @@
   "src_name": "",
   "id": "20261213-151232-u-s",
   "kind": "story",
-  "image": "posts/20261213-151232-u-s.jpg"
+  "image": "posts/20261213-151232-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T11:14:22.655677+00:00",
+  "instagram_id": "18108021854391553",
+  "permalink": ""
  }
 ]
