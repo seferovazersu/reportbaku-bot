@@ -1748,7 +1748,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 222,
+  "count": 223,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19036,24 +19036,29 @@
  },
  {
   "created": "2026-12-13T19:53:27.024961+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Baş Prokurorluğun İstintaq İdarəsinə rəis müavini təyinatı həyata keçirilib",
   "summary": "Baş prokuror Kamran Əliyevin sərəncamına əsasən, Anar Mirkişiyev İstintaq İdarəsi rəisinin müavini vəzifəsinə gətirilib. Qeyd olunan postu əvvəlki dövrdə Qasım Məmmədov idarə edirdi.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Baş Prokurorluğun İstintaq İdarəsinə rəis müavini təyinatı həyata keçirilib\n\nBaş Prokurorluğun İstintaq İdarəsinin rəisinə yeni müavin təyinatı olub. Baş prokuror Kamran Əliyevin qüvvəyə minən əmrinə əsasən, ədliyyə müşaviri Anar Mirkişiyev həmin idarənin rəisi Nemət Əvəzovun müavini postuna təyin edilib.\n\nXatırladaq ki, Anar Mirkişiyevin gətirildiyi bu vəzifəni əvvəllər Qasım Məmmədov icra edirdi. Qasım Məmmədov ötən ilin sentyabr ayından etibarən respublika hərbi prokurorunun müavini vəzifəsində fəaliyyət göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #Təyinat #AnarMirkişiyev #NemətƏvəzov",
+  "caption": "Baş Prokurorluğun İstintaq İdarəsinə rəis müavini təyinatı həyata keçirilib\n\nBaş Prokurorluğun İstintaq İdarəsinin rəisinə yeni müavin təyinatı olub. Baş prokuror Kamran Əliyevin qüvvəyə minən əmrinə əsasən, ədliyyə müşaviri Anar Mirkişiyev həmin idarənin rəisi Nemət Əvəzovun müavini postuna təyin edilib.\n\nXatırladaq ki, Anar Mirkişiyevin gətirildiyi bu vəzifəni əvvəllər Qasım Məmmədov icra edirdi. Qasım Məmmədov ötən ilin sentyabr ayından etibarən respublika hərbi prokurorunun müavini vəzifəsində fəaliyyət göstərir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/580\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #Təyinat #AnarMirkişiyev #NemətƏvəzov",
   "tg_caption": "⚖️ Baş Prokurorluğun İstintaq İdarəsinin rəisi vəzifəsinə yeni müavin təyinatı reallaşıb. Baş prokuror Kamran Əliyevin imzaladığı sərəncama əsasən, ədliyyə müşaviri Anar Mirkişiyev İstintaq İdarəsinin rəisi Nemət Əvəzovun müavini postuna təsdiqlənib.\n\nNəzərinizə çatdıraq ki, Anar Mirkişiyevin bu gün təyin olunduğu vəzifədə əvvəllər Qasım Məmmədov olub. Qasım Məmmədov ötən ilin sentyabr ayından etibarən respublika hərbi prokurorunun müavini vəzifəsini daşıyır.",
   "custom_source": "",
   "src_name": "",
   "id": "20261213-235301-u-p",
   "kind": "post",
-  "image": "posts/20261213-235301-u-p.jpg"
+  "image": "posts/20261213-235301-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/580",
+  "published_at": "2026-12-13T19:54:11.285921+00:00",
+  "instagram_id": "18647963977041316",
+  "permalink": "https://www.instagram.com/p/Dg5rQPUjPbd/"
  },
  {
   "created": "2026-12-13T19:53:27.024961+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Baş Prokurorluğun İstintaq İdarəsinə rəis müavini təyinatı həyata keçirilib",
   "summary": "Baş prokuror Kamran Əliyevin sərəncamına əsasən, Anar Mirkişiyev İstintaq İdarəsi rəisinin müavini vəzifəsinə gətirilib. Qeyd olunan postu əvvəlki dövrdə Qasım Məmmədov idarə edirdi.",
@@ -19066,6 +19071,10 @@
   "src_name": "",
   "id": "20261213-235301-u-s",
   "kind": "story",
-  "image": "posts/20261213-235301-u-s.jpg"
+  "image": "posts/20261213-235301-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T19:53:55.692949+00:00",
+  "instagram_id": "17900688912615693",
+  "permalink": ""
  }
 ]
