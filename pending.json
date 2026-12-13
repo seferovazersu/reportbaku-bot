@@ -18513,26 +18513,63 @@
   "id": "20261213-232955-u",
   "kind": "news",
   "created": "2026-12-13T19:29:55.137329+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Prezident İlham Əliyevin Mayamidə “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü olub.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub",
+  "summary": "Azərbaycan Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib.",
+  "caption_text": "Azərbaycan Respublikasının Prezidenti İlham Əliyevin Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü baş tutub. Görüş zamanı tərəfləri maraqlandıran məsələlər ətrafında müzakirələr aparılıb. Səfər çərçivəsində baş tutan bu cür tədbirlər ikitərəfli əlaqələrin inkişafına töhfə verir.",
+  "voiceover": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin sədri və baş icraçı direktoru ilə görüşü olub. Görüşdə qarşılıqlı maraq doğuran məsələlər müzakirə edilib.",
+  "hashtags": [
+   "#Prezident",
+   "#İlhamƏliyev",
+   "#Mayami",
+   "#BakerHughes",
+   "#Görüş"
+  ],
+  "highlight": [
+   "Prezident İlham Əliyev",
+   "Mayamidə",
+   "Baker Hughes"
+  ],
+  "source_note": "",
+  "source_title": "Prezident İlham Əliyevin Mayamidə “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü olub.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib. Tərəflər arasındakı bu görüşdə müxtəlif istiqamətlər üzrə əməkdaşlıq məsələləri diqqət mərkəzində olub. Dövlət başçısının xarici səfərləri çərçivəsində həyata keçirilən belə təmaslar beynəlxalq əlaqələrin genişlənməsinə şərait yaradır. Aparılan müzakirələrin yekunları gələcək fəaliyyət istiqamətlərini müəyyənləşdirir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T19:30:36.418244+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub",
+  "summary": "Azərbaycan Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyevin Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü baş tutub. Görüş zamanı tərəfləri maraqlandıran məsələlər ətrafında müzakirələr aparılıb. Səfər çərçivəsində baş tutan bu cür tədbirlər ikitərəfli əlaqələrin inkişafına töhfə verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #Mayami #BakerHughes",
+  "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib. Tərəflər arasındakı bu görüşdə müxtəlif istiqamətlər üzrə əməkdaşlıq məsələləri diqqət mərkəzində olub. Dövlət başçısının xarici səfərləri çərçivəsində həyata keçirilən belə təmaslar beynəlxalq əlaqələrin genişlənməsinə şərait yaradır. Aparılan müzakirələrin yekunları gələcək fəaliyyət istiqamətlərini müəyyənləşdirir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-232955-u-r",
+  "kind": "reel",
+  "video": "20261213-232955-u-r.mp4",
+  "voiceover": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin sədri və baş icraçı direktoru ilə görüşü olub. Görüşdə qarşılıqlı maraq doğuran məsələlər müzakirə edilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIWQ2se8jC96UuR2iiQUcthfiNCxePuAALeuAACy97wSK6IvdryNDK_PQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Prezident İlham Əliyevin Mayamidə “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Prezident İlham Əliyevin Mayamidə “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü olub.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261213-232955-u-r.jpg"
  }
 ]
