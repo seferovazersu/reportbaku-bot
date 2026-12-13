@@ -18816,5 +18816,31 @@
   "published_at": "2026-12-13T06:35:33.139553+00:00",
   "instagram_id": "18121613150332563",
   "permalink": ""
+ },
+ {
+  "id": "20261213-103713-u",
+  "kind": "news",
+  "created": "2026-12-13T06:37:13.977788+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Noyabrın 16-da Bakıda yanğın nəticəsində yararsız hala düşən “Kişmiş” restoranı təmir olunur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVx2sePRReiR1YB1I6ctIMf2LjfxxhAALksQACy97wSLPYAYbxTyvWPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Noyabrın 16-da Bakıda yanğın nəticəsində yararsız hala düşən “Kişmiş” restoranı təmir olun",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Noyabrın 16-da Bakıda yanğın nəticəsində yararsız hala düşən “Kişmiş” restoranı təmir olunur.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
