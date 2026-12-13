@@ -1748,7 +1748,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 217,
+  "count": 218,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18548,14 +18548,14 @@
  },
  {
   "created": "2026-12-13T19:30:36.418244+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub",
   "summary": "Azərbaycan Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyevin Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü baş tutub. Görüş zamanı tərəfləri maraqlandıran məsələlər ətrafında müzakirələr aparılıb. Səfər çərçivəsində baş tutan bu cür tədbirlər ikitərəfli əlaqələrin inkişafına töhfə verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #Mayami #BakerHughes",
+  "caption": "Prezident İlham Əliyevin Mayamidə Baker Hughes şirkətinin rəhbəri ilə görüşü olub\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyevin Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüşü baş tutub. Görüş zamanı tərəfləri maraqlandıran məsələlər ətrafında müzakirələr aparılıb. Səfər çərçivəsində baş tutan bu cür tədbirlər ikitərəfli əlaqələrin inkişafına töhfə verir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/572\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #Mayami #BakerHughes",
   "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev Mayami şəhərində “Baker Hughes” şirkətinin sədri və baş icraçı direktoru ilə görüş keçirib. Tərəflər arasındakı bu görüşdə müxtəlif istiqamətlər üzrə əməkdaşlıq məsələləri diqqət mərkəzində olub. Dövlət başçısının xarici səfərləri çərçivəsində həyata keçirilən belə təmaslar beynəlxalq əlaqələrin genişlənməsinə şərait yaradır. Aparılan müzakirələrin yekunları gələcək fəaliyyət istiqamətlərini müəyyənləşdirir.",
   "custom_source": "",
   "src_name": "",
@@ -18570,6 +18570,37 @@
     "type": "video"
    }
   ],
-  "cover": "20261213-232955-u-r.jpg"
+  "cover": "20261213-232955-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/572",
+  "published_at": "2026-12-13T19:33:06.126417+00:00",
+  "instagram_id": "18163588594580527",
+  "permalink": "https://www.instagram.com/reel/Dg5ozRlMS4R/"
+ },
+ {
+  "id": "20261213-233309-u",
+  "kind": "news",
+  "created": "2026-12-13T19:33:09.590199+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanla ABŞ-nin “John Deere” şirkəti arasında əməkdaşlığın perspektivləri ilə bağlı fikir mübadiləsi aparılıb:\n\n● Prezidenti İlham Əliyev “John Deere” şirkətinin Qlobal Kənd Təsərrüfatı və Yaşıllıq Sahələrinə Qulluq Texnikası və İstehsalat Bölməsinin prezidenti xanım Deanna Kovar ilə görüşüb.\n\n● Görüşdə “John Deere” şirkətinin Azərbaycanda uğurlu fəaliyyəti vurğulanaraq, əməkdaşlığın perspektivləri ilə bağlı fikir mübadiləsi aparılıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIWQ2se8jC96UuR2iiQUcthfiNCxePuAALeuAACy97wSK6IvdryNDK_PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanla ABŞ-nin “John Deere” şirkəti arasında əməkdaşlığın perspektivləri ilə bağlı f",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanla ABŞ-nin “John Deere” şirkəti arasında əməkdaşlığın perspektivləri ilə bağlı fikir mübadiləsi aparılıb:\n\n● P",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
