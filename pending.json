@@ -946,8 +946,10 @@
   "date": "2026-12-13",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -19094,14 +19096,9 @@
   "id": "20261213-152318-01",
   "kind": "news",
   "created": "2026-12-13T11:23:18.068360+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIV_msegppeUNuhAAHrkOGKA0dbJ5woqgAC2R9rG8ve8EiAj_eP6NemmwEAAwIAA3gAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "Zelenski: Ukraynalılar dəstəyə görə hər zaman təşəkkür etməyə borclu deyil",
   "summary": "Ukrayna dövlət başçısı Volodimir Zelenski hərbi əməliyyatların bədəlini xalqın həyatı ilə ödədiklərini söyləyib. O, müttəfiqlərin köməyinə görə hər zaman minnətdarlıq bildirməli olmadıqlarını diqqətə çatdırıb.",
@@ -19123,7 +19120,11 @@
   "link": "https://baku.tv/dunyaa/zelenski-en-yuksek-qiymeti-xalqimiz-odeyir-baku-tv",
   "sensitive": false,
   "card_id": 5625,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261213-152318-02",
@@ -19162,14 +19163,9 @@
   "id": "20261213-152318-03",
   "kind": "news",
   "created": "2026-12-13T11:23:18.068360+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIWAAFrHoLE7FxwK5BY_KlH84VozAndEQAC2x9rG8ve8EjJyASSxSsN3gEAAwIAA3gAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Cəlilabadda məktəblini “Kamaz” vurdu",
   "summary": "Cəlilabad şəhərinin mərkəzində ağır yük maşını məktəblini əzib. Yaralanan yeniyetmə tibb müəssisəsinə aparılıb, hadisə ilə əlaqədar təhqiqat davam edir.",
@@ -19192,20 +19188,19 @@
   "link": "https://www.qafqazinfo.az/news/detail/celilabadda-mekteblini-kamaz-vurdu-531787",
   "sensitive": true,
   "card_id": 5627,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261213-152318-04",
   "kind": "news",
   "created": "2026-12-13T11:23:18.068360+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIWAWseguw-flKxQM_-N_UAAU6QyMlA-wAC3B9rG8ve8EgLbiUIniQp6AEAAwIAA3gAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Şamaxı rayonunda iki minik maşınının toqquşması nəticəsində iki nəfər yaralanıb",
   "summary": "Muğanlı-İsmayıllı magistralında iki minik avtomobilinin qəzaya uğraması qeydə alınıb. Hadisənin nəticəsində yaralanan iki nəfər tibb müəssisəsinə aparılıb.",
@@ -19228,6 +19223,88 @@
   "link": "https://news.day.az/azerinews/1881247.html",
   "sensitive": true,
   "card_id": 5628,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-13T11:36:34.494287+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Zelenski: Ukraynalılar dəstəyə görə hər zaman təşəkkür etməyə borclu deyil",
+  "summary": "Ukrayna dövlət başçısı Volodimir Zelenski hərbi əməliyyatların bədəlini xalqın həyatı ilə ödədiklərini söyləyib. O, müttəfiqlərin köməyinə görə hər zaman minnətdarlıq bildirməli olmadıqlarını diqqətə çatdırıb.",
+  "source_note": "Mənbə: Baku TV",
+  "link": "https://baku.tv/dunyaa/zelenski-en-yuksek-qiymeti-xalqimiz-odeyir-baku-tv",
+  "sensitive": false,
+  "caption": "Zelenski: Ukraynalılar dəstəyə görə hər zaman təşəkkür etməyə borclu deyil\n\nUkrayna Prezidenti Volodimir Zelenski \"Sky News\"a verdiyi müsahibədə dövlətinin savaşdakı mövqeyini izah edib. Zelenski qeyd edib ki, ukraynalılar müharibənin bədəlini öz vətəndaşlarının qanı ilə ödədikləri səbəbdən tərəfdaşlara fasiləsiz minnətdarlıq etməyə borclu deyillər. Onun ifadələrinə görə, yaxınlarını itirən şəxslər heç kəsə təşəkkür edə bilməzlər və nankorluq ittihamları haqsızdır. Ukrayna rəhbəri əlavə edib ki, Kiyev Avropanı, ABŞ-ni və NATO-nu müdafiə edir və onların birbaşa döyüşlərə qatılmasına şərait yaratmır. Xatırladaq ki, bundan əvvəl ABŞ Dövlət katibi Marko Rubio Kiyevin göstərilən yardımlara görə minnətdarlıq hiss etməli olduğunu bildirmişdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Zelenski #Ukrayna #SkyNews #Siyasət",
+  "tg_caption": "🌍 Ukrayna Prezidenti Volodimir Zelenski ölkəsinin tərəfdaşların dəstəyinə münasibəti barədə açıqlama verib.\n\n\"Sky News\"a müsahibə verən dövlət başçısı bildirib ki, Ukrayna müharibənin əvəzini vətəndaşların həyatı ilə ödədiyindən hər zaman təşəkkür etməyə borclu deyil. \"Bizim insanlarımız ən yüksək qiyməti ödəyir, onlar həyatlarını itirirlər. Doğmalarını itirənlər heç kimə \"çox sağ ol\" deməyə borclu deyillər\", – deyə o vurğulayıb.\n\nZelenski nankorluqla bağlı səslənən ittihamların ədalətsiz olduğunu qeyd edib. O, həmçinin Kiyevin Avropanı, ABŞ-ni və NATO-nu qoruduğunu və onların Rusiya-Ukrayna müharibəsinə qoşulmasının qarşısını aldığını bildirib. Qeyd edək ki, daha əvvəl ABŞ Dövlət katibi Marko Rubio Kiyevin ölkələrin əvəzsiz dəstəyinə görə minnət duymalı olduğunu ifadə etmişdi.",
+  "custom_source": "",
+  "src_name": "Baku TV",
+  "id": "20261213-152318-01-r",
+  "kind": "reel",
+  "video": "20261213-152318-01-r.mp4",
+  "voiceover": "Ukrayna Prezidenti Volodimir Zelenski bəyan edib ki, ölkə döyüşlərin əvəzini vətəndaşlarının həyatı ilə ödədiyindən müttəfiqlərə hər zaman təşəkkür etməyə borclu deyil. Zelenski \"Sky News\"a müsahibəsində doğmalarını itirənlərin heç kəsə minnətdarlıq etməli olmadığını vurğulayıb. O, nankorluqla bağlı iddiaların haqsız olduğunu qeyd edib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV_msegppeUNuhAAHrkOGKA0dbJ5woqgAC2R9rG8ve8EiAj_eP6NemmwEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-152318-01-r.jpg"
+ },
+ {
+  "created": "2026-12-13T11:37:10.288529+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Cəlilabadda məktəblini “Kamaz” vurdu",
+  "summary": "Cəlilabad şəhərinin mərkəzində ağır yük maşını məktəblini əzib. Yaralanan yeniyetmə tibb müəssisəsinə aparılıb, hadisə ilə əlaqədar təhqiqat davam edir.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/celilabadda-mekteblini-kamaz-vurdu-531787",
+  "sensitive": true,
+  "caption": "Cəlilabadda məktəblini “Kamaz” vurdu\n\nCəlilabad rayonunda piyadanın vurulması ilə nəticələnən yol qəzası baş vermişdir. Hadisə rayon mərkəzində qeydə alınıb. Verilən məlumatlara görə, 10-cu sinif şagirdi H.Güləliyevanı “Kamaz” markalı yük avtomobili vurub. Qəza səbəbindən xəsarət alan məktəbli təcili olaraq rayon xəstəxanasına yola salınıb. Baş vermiş hadisə ilə bağlı müvafiq araşdırmalara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Cəlilabad #YolQəzası #Xəbərlər",
+  "tg_caption": "🚨 Cəlilabad rayonunun mərkəzi hissəsində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nMəlumata əsasən, yük maşını piyadanı vurub. Qəzanın nəticəsi olaraq 10-cu sinif şagirdi H.Güləliyeva yaralanıb. Zərərçəkən dərhal hadisə yerindən rayon xəstəxanasına çatdırılaraq ona lazımi tibbi yardım göstərilib. Hüquq-mühafizə qurumları tərəfindən hadisə ilə əlaqədar araşdırma aparılır.",
+  "custom_source": "",
+  "src_name": "Qafqazinfo",
+  "id": "20261213-152318-03-r",
+  "kind": "reel",
+  "video": "20261213-152318-03-r.mp4",
+  "voiceover": "Cəlilabadda yol qəzası qeydə alınıb. Rayon mərkəzində \"Kamaz\" markalı yük maşını məktəblini vurub. Xəsarət almış 10-cu sinif şagirdi xəstəxanaya götürülüb. Hadisə ilə bağlı araşdırma aparılır.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWAAFrHoLE7FxwK5BY_KlH84VozAndEQAC2x9rG8ve8EjJyASSxSsN3gEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-152318-03-r.jpg"
+ },
+ {
+  "created": "2026-12-13T11:37:32.976347+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Şamaxı rayonunda iki minik maşınının toqquşması nəticəsində iki nəfər yaralanıb",
+  "summary": "Muğanlı-İsmayıllı magistralında iki minik avtomobilinin qəzaya uğraması qeydə alınıb. Hadisənin nəticəsində yaralanan iki nəfər tibb müəssisəsinə aparılıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1881247.html",
+  "sensitive": true,
+  "caption": "Şamaxı rayonunda iki minik maşınının toqquşması nəticəsində iki nəfər yaralanıb\n\nŞamaxıda ciddi yol-nəqliyyat hadisəsi baş verib. Muğanlı-İsmayıllı şosesinin birinci kilometrliyində iki minik avtomobili bir-birinə çırpılıb. Qəza səbəbindən hər iki nəqliyyat vasitəsi yararsız vəziyyətə düşüb. Müxtəlif dərəcəli bədən xəsarətləri alan iki nəfər Şamaxı Rayon Mərkəzi Xəstəxanasına yola salınıb. Olaya dair müvafiq təhqiqat işlərinə start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şamaxı #YolQəzası #Xəbərlər",
+  "tg_caption": "🚨 Şamaxı ərazisində iki minik avtomobilinin toqquşması ilə nəticələnən ağır qəza qeydə alınıb.\n\nHadisə Muğanlı-İsmayıllı yolunun birinci kilometrliyində baş tutub. Qəza səbəbindən hər iki maşına külli miqdarda ziyan dəyib. İnsident zamanı müxtəlif dərəcəli bədən xəsarətləri alan iki nəfər Şamaxı Rayon Mərkəzi Xəstəxanasına təhvil verilib. Hazırda faktla əlaqədar araşdırma aparılır.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261213-152318-04-r",
+  "kind": "reel",
+  "video": "20261213-152318-04-r.mp4",
+  "voiceover": "Şamaxıda ciddi yol qəzası qeydə alınıb. Muğanlı-İsmayıllı yolunun birinci kilometrliyində iki minik avtomobili toqquşub. Qəza nəticəsində iki nəfər xəsarət alaraq xəstəxanaya evakuasiya olunub, nəqliyyat vasitələrinə isə ciddi ziyan dəyib.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWAWseguw-flKxQM_-N_UAAU6QyMlA-wAC3B9rG8ve8EgLbiUIniQp6AEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-152318-04-r.jpg"
  }
 ]
