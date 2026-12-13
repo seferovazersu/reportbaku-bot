@@ -18332,5 +18332,26 @@
   "want_reel": true,
   "build_mode": "orig",
   "original_audio": true
+ },
+ {
+  "id": "20261213-231500-u",
+  "kind": "news",
+  "created": "2026-12-13T19:15:00.302040+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Əməkdar jurnalist Xoşqədəm Hidayətqızı Bakıda müşahidə olunan nəqliyyat sıxlığının səbəblərindən birinin illər əvvəl tramvay xətlərinin sökülməsi olduğunu bildirib.\n\nAZXEBER.COM xəbər verir ki, o, sosial media hesabında paylaşım edərək Bakının tramvay şəbəkəsinin ləğv edilməsini tənqid edib.\n\nXoşqədəm Hidayətqızı qeyd edib ki, tramvay xətləri qorunub saxlanılsaydı, bu gün şəhərdə tıxac və hava çirkliliyi ilə bağlı problemlər daha az ola bilərdi.\n\nO, vaxtilə tramvay şəbəkəsinin ləğvi ilə bağlı qərar qəbul edən şəxslərin məsuliyyət məsələsinin araşdırılmalı olduğunu vurğulayıb:\n\n\"Bu gün yaşadığımız nəqliyyat xaosunun səbəblərindən biri də illər əvvəl tramvay xətlərini söküb bu sistemi məhv edənlərdir. Təsəvvür edin, tramvaylar bu gün işləsəydi, bu qədər tıxacla, hava çirkliliyi ilə üzləşərdikmi? Əlbəttə ki, yox!\n\nMəncə, vaxtilə bu qərarı verib Bakının tramvay şəbəkəsini məhv edənlər məhkəmə qarşısında cavab verməlidirlər. Çünki söhbət təkcə relslərin sökülməsindən getmir. Onlar bir şəhərin tarixini, ekoloji gələcəyini və alternativ nəqliyyat imkanını məhv ediblər. İndi gec də olsa, cəmiyyətə cavab verməlidirlər: Hansı məntiqlə Bakını belə bir nəqliyyat sistemindən məhrum etdilər?”",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Əməkdar jurnalist Xoşqədəm Hidayətqızı Bakıda müşahidə olunan nəqliyyat sıxlığının səbəblə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Əməkdar jurnalist Xoşqədəm Hidayətqızı Bakıda müşahidə olunan nəqliyyat sıxlığının səbəblərindən birinin illər əvvəl tra",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
