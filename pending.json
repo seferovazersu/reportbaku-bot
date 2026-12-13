@@ -1342,8 +1342,10 @@
   "date": "2026-12-13",
   "warn80": true,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -18679,26 +18681,60 @@
   "id": "20261213-102459-u",
   "kind": "news",
   "created": "2026-12-13T06:24:59.352607+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🌍 Ayda yeraltı tunellər şəbəkəsi aşkarlandı - Gələcək yaşayış məntəqələri üçün yeni imkan\n\nAlimlər Ayın səthinin altında geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair ilk sübutlar əldə ediblər. Tədqiqatçılar hesab edirlər ki, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq və daimi yaşayış məntəqələrinin yaradılması baxımından əhəmiyyətli ola bilər.\n\nAlimlər uzun müddətdir Ayın səthinin altında vulkanik fəaliyyət nəticəsində yaranmış lava tunellərinin mövcudluğunu ehtimal edirdilər. Bu tunellər ərimiş lavanın süxurların arasından axması, sonradan isə geri çəkilərək boşluqlar yaratması nəticəsində formalaşır.\n\nÇikaqodakı İllinoys Universitetinin tədqiqatçıları Xuan Manuel Losarkos və Endryu Dombard Ay orbitindəki kosmik aparatların topladığı məlumatları təhlil edərək bu ehtimala dair yeni sübutlar əldə ediblər. Onlar xüsusilə Ayın qravitasiya sahəsinin ölçmələrinə diqqət yetiriblər.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər Ayda geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair sübutlar əldə ediblər",
+  "summary": "Tədqiqatçılar Ay səthində vulkanik fəaliyyət nəticəsində yaranmış təbii boşluqların mövcudluğunu aşkar ediblər. Bu tunellərin gələcəkdə astronavtlar üçün sığınacaq kimi istifadə oluna biləcəyi ehtimal edilir.",
+  "caption_text": "Alimlər Ayın səthinin altında geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair ilk sübutlar əldə ediblər. Tədqiqatçıların hesablamalarına görə, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq və daimi yaşayış məntəqələrinin yaradılması baxımından əhəmiyyətli ola bilər.\n\nEkspertlər uzun müddətdir Ayda vulkanik fəaliyyət nəticəsində yaranmış lava tunellərinin mövcudluğunu ehtimal edirdilər. Çikaqodakı İllinoys Universitetinin tədqiqatçıları Xuan Manuel Losarkos və Endryu Dombard kosmik aparatların topladığı məlumatları təhlil edərək bu ehtimala dair yeniliklər əldə ediblər.",
+  "voiceover": "Alimlər Ayın səthində geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair sübutlar əldə ediblər. Tədqiqatçıların fikrincə, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq rolunu oynaya bilər. Çikaqodakı İllinoys Universitetinin mütəxəssisləri kosmik aparatların məlumatlarını təhlil edərək nəticə çıxarıblar.",
+  "hashtags": [
+   "#Ay",
+   "#Elm",
+   "#Kosmos",
+   "#Tədqiqat"
+  ],
+  "highlight": [
+   "Ayda",
+   "yeraltı tunellər"
+  ],
+  "source_note": "",
+  "source_title": "🌍 Ayda yeraltı tunellər şəbəkəsi aşkarlandı - Gələcək yaşayış məntəqələri üçün yeni imkan\n\nAlimlər Ayın səthinin altında",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🛰️ Alimlər Ayın səthinin altında geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair ilk sübutlar əldə ediblər. Tədqiqatçılar hesab edirlər ki, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq və daimi yaşayış məntəqələrinin yaradılması baxımından əhəmiyyətli ola bilər.\n\nMütəxəssislər uzun müddətdir Ayın səthinin altında vulkanik fəaliyyət nəticəsində yaranmış lava tunellərinin mövcudluğunu ehtimal edirdilər. Bu tunellər ərimiş lavanın süxurların arasından axması, sonradan isə geri çəkilərək boşluqlar yaratması nəticəsində formalaşır.\n\nÇikaqodakı İllinoys Universitetinin tədqiqatçıları Xuan Manuel Losarkos və Endryu Dombard Ay orbitindəki kosmik aparatların topladığı məlumatları təhlil edərək bu ehtimala dair yeni sübutlar əldə ediblər. Onlar xüsusilə Ayın qravitasiya sahəsinin ölçmələrinə diqqət yetiriblər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T06:27:23.415970+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Alimlər Ayda geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair sübutlar əldə ediblər",
+  "summary": "Tədqiqatçılar Ay səthində vulkanik fəaliyyət nəticəsində yaranmış təbii boşluqların mövcudluğunu aşkar ediblər. Bu tunellərin gələcəkdə astronavtlar üçün sığınacaq kimi istifadə oluna biləcəyi ehtimal edilir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Alimlər Ayda geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair sübutlar əldə ediblər\n\nAlimlər Ayın səthinin altında geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair ilk sübutlar əldə ediblər. Tədqiqatçıların hesablamalarına görə, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq və daimi yaşayış məntəqələrinin yaradılması baxımından əhəmiyyətli ola bilər.\n\nEkspertlər uzun müddətdir Ayda vulkanik fəaliyyət nəticəsində yaranmış lava tunellərinin mövcudluğunu ehtimal edirdilər. Çikaqodakı İllinoys Universitetinin tədqiqatçıları Xuan Manuel Losarkos və Endryu Dombard kosmik aparatların topladığı məlumatları təhlil edərək bu ehtimala dair yeniliklər əldə ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Ay #Elm #Kosmos #Tədqiqat",
+  "tg_caption": "🛰️ Alimlər Ayın səthinin altında geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair ilk sübutlar əldə ediblər. Tədqiqatçılar hesab edirlər ki, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq və daimi yaşayış məntəqələrinin yaradılması baxımından əhəmiyyətli ola bilər.\n\nMütəxəssislər uzun müddətdir Ayın səthinin altında vulkanik fəaliyyət nəticəsində yaranmış lava tunellərinin mövcudluğunu ehtimal edirdilər. Bu tunellər ərimiş lavanın süxurların arasından axması, sonradan isə geri çəkilərək boşluqlar yaratması nəticəsində formalaşır.\n\nÇikaqodakı İllinoys Universitetinin tədqiqatçıları Xuan Manuel Losarkos və Endryu Dombard Ay orbitindəki kosmik aparatların topladığı məlumatları təhlil edərək bu ehtimala dair yeni sübutlar əldə ediblər. Onlar xüsusilə Ayın qravitasiya sahəsinin ölçmələrinə diqqət yetiriblər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-102459-u-r",
+  "kind": "reel",
+  "video": "20261213-102459-u-r.mp4",
+  "voiceover": "Alimlər Ayın səthində geniş yeraltı tunellər şəbəkəsinin mövcudluğuna dair sübutlar əldə ediblər. Tədqiqatçıların fikrincə, bu təbii boşluqlar gələcəkdə astronavtlar üçün sığınacaq rolunu oynaya bilər. Çikaqodakı İllinoys Universitetinin mütəxəssisləri kosmik aparatların məlumatlarını təhlil edərək nəticə çıxarıblar.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIVvWseOhZFWedDmp-MCmciM6gwQoeUAAIpHmsby97wSI2icnObPg8mAQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🌍 Ayda yeraltı tunellər şəbəkəsi aşkarlandı - Gələcək yaşayış məntəqələri üçün yeni imkan\n",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "🌍 Ayda yeraltı tunellər şəbəkəsi aşkarlandı - Gələcək yaşayış məntəqələri üçün yeni imkan\n\nAlimlər Ayın səthinin altında",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261213-102459-u-r.jpg"
  }
 ]
