@@ -18379,26 +18379,62 @@
   "id": "20261213-231612-u",
   "kind": "news",
   "created": "2026-12-13T19:16:12.371721+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb",
+  "summary": "Hindistanda yerləşən şaxtada partlayış qeydə alınıb. Hadisə nəticəsində altmış şaxtaçı yerin altında qalıb.",
+  "caption_text": "Hindistanda yerləşən şaxtada partlayış baş verib. Hadisənin nəticəsində altmış şaxtaçı yerin altında qalıb. Xilasetmə və axtarış işləri ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb. Hazırda vəziyyət ciddiliyini qoruyub saxlayır.",
+  "voiceover": "Hindistanda şaxtada partlayış baş verib. Hadisə nəticəsində altmış şaxtaçı yerin altında qalıb. Ərazidə araşdırmalar davam edir.",
+  "hashtags": [
+   "#Hindistan",
+   "#partlayış",
+   "#şaxta",
+   "#xəbər"
+  ],
+  "highlight": [
+   "Hindistanda",
+   "partlayış",
+   "altmış şaxtaçı"
+  ],
+  "source_note": "",
+  "source_title": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Hindistanda yerləşən şaxtada güclü partlayış qeydə alınıb. Hadisənin ardından altmış şaxtaçı yerin altında qalıb. Ərazidə vəziyyətin gərgin olaraq qaldığı bildirilir. Axtarış-xilasetmə tədbirləri ilə bağlı hələ ki rəsmi məlumat verilməyib. Hadisənin başvermə səbəbləri araşdırılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T19:16:47.809876+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb",
+  "summary": "Hindistanda yerləşən şaxtada partlayış qeydə alınıb. Hadisə nəticəsində altmış şaxtaçı yerin altında qalıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb\n\nHindistanda yerləşən şaxtada partlayış baş verib. Hadisənin nəticəsində altmış şaxtaçı yerin altında qalıb. Xilasetmə və axtarış işləri ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb. Hazırda vəziyyət ciddiliyini qoruyub saxlayır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #partlayış #şaxta",
+  "tg_caption": "🚨 Hindistanda yerləşən şaxtada güclü partlayış qeydə alınıb. Hadisənin ardından altmış şaxtaçı yerin altında qalıb. Ərazidə vəziyyətin gərgin olaraq qaldığı bildirilir. Axtarış-xilasetmə tədbirləri ilə bağlı hələ ki rəsmi məlumat verilməyib. Hadisənin başvermə səbəbləri araşdırılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-231612-u-r",
+  "kind": "reel",
+  "video": "20261213-231612-u-r.mp4",
+  "voiceover": "Hindistanda şaxtada partlayış baş verib. Hadisə nəticəsində altmış şaxtaçı yerin altında qalıb. Ərazidə araşdırmalar davam edir.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIWLWse7bDOoZKoLLUDzXV2SjhMtVb_AAK8uAACy97wSDAlsJi0T02gPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261213-231612-u-r.jpg"
  }
 ]
