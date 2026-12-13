@@ -3415,7 +3415,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 205,
+  "count": 206,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19263,24 +19263,29 @@
  },
  {
   "created": "2026-12-13T07:12:09.835003+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "\"Azərsilah\" Müdafiə Sənayesi Holdinqində yeni şöbə rəisi təyin olunub",
   "summary": "Müdafiə Sənayesi Nazirliyinin tabeliyində fəaliyyət göstərən \"Azərsilah\"da kadr dəyişikliyi baş tutub. Bahadır Ağamalıoğlu qurumda şöbə müdiri vəzifəsinə gətirilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "\"Azərsilah\" Müdafiə Sənayesi Holdinqində yeni şöbə rəisi təyin olunub\n\n\"Azərsilah\" Müdafiə Sənayesi Holdinqi QSC-də yeni kadr təyinatı reallaşıb. Bahadır Ağamalıoğlu qurumun şöbə rəisi postuna gətirilib.\n\nQeyd olunub ki, o, indiki vəzifəsinə qədər müxtəlif müəssisələrdə çalışıb. Bahadır Ağamalıoğlu 2021-ci ilin dekabrından 2022-ci ilin iyulunadək \"Azərsun Holdinq\"də mexanika mühəndisi kimi çalışıb.\n\nHəmçinin, o, 2020-ci ilin martından iyun ayınadək SOCAR Downstream şirkətində mexanika mühəndisi kimi təcrübə qazanıb.\n\nReportBaku, Yurd. media. az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azərsilah #Təyinat #İqtisadiyyat #MüdafiəSənayesi",
+  "caption": "\"Azərsilah\" Müdafiə Sənayesi Holdinqində yeni şöbə rəisi təyin olunub\n\n\"Azərsilah\" Müdafiə Sənayesi Holdinqi QSC-də yeni kadr təyinatı reallaşıb. Bahadır Ağamalıoğlu qurumun şöbə rəisi postuna gətirilib.\n\nQeyd olunub ki, o, indiki vəzifəsinə qədər müxtəlif müəssisələrdə çalışıb. Bahadır Ağamalıoğlu 2021-ci ilin dekabrından 2022-ci ilin iyulunadək \"Azərsun Holdinq\"də mexanika mühəndisi kimi çalışıb.\n\nHəmçinin, o, 2020-ci ilin martından iyun ayınadək SOCAR Downstream şirkətində mexanika mühəndisi kimi təcrübə qazanıb.\n\nReportBaku, Yurd. media. az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/559\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azərsilah #Təyinat #İqtisadiyyat #MüdafiəSənayesi",
   "tg_caption": "💰 \"Azərsilah\" Müdafiə Sənayesi Holdinqi QSC-də yeni kadr təyinatı baş tutub. Bahadır Ağamalıoğlu qurumun şöbə rəisi vəzifəsinə təyin edilib.\n\nVerilən məlumata əsasən, yeni şöbə rəisi əvvəllər də müxtəlif təşkilatlarda fəaliyyət göstərib. O, 2021-ci ilin dekabrından 2022-ci ilin iyulunadək \"Azərsun Holdinq\"də mexanika mühəndisi vəzifəsində işləyib.\n\nBundan əlavə, Bahadır Ağamalıoğlu 2020-ci ilin martından iyun ayınadək SOCAR Downstream-də mexanika mühəndisi qismində staj keçib. Holdinqdə həyata keçirilən bu təyinatla əlaqədar başqa təfərrüatlar açıqlanmayıb.",
   "custom_source": "Mənbə: Yurd. media. az",
   "src_name": "Yurd. media. az",
   "id": "20261213-111147-u-p",
   "kind": "post",
-  "image": "posts/20261213-111147-u-p.jpg"
+  "image": "posts/20261213-111147-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/559",
+  "published_at": "2026-12-13T07:13:03.975286+00:00",
+  "instagram_id": "18014781821779002",
+  "permalink": "https://www.instagram.com/p/Dg4UJcbjLqY/"
  },
  {
   "created": "2026-12-13T07:12:09.835003+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "\"Azərsilah\" Müdafiə Sənayesi Holdinqində yeni şöbə rəisi təyin olunub",
   "summary": "Müdafiə Sənayesi Nazirliyinin tabeliyində fəaliyyət göstərən \"Azərsilah\"da kadr dəyişikliyi baş tutub. Bahadır Ağamalıoğlu qurumda şöbə müdiri vəzifəsinə gətirilib.",
@@ -19293,6 +19298,10 @@
   "src_name": "Yurd. media. az",
   "id": "20261213-111147-u-s",
   "kind": "story",
-  "image": "posts/20261213-111147-u-s.jpg"
+  "image": "posts/20261213-111147-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T07:13:16.667098+00:00",
+  "instagram_id": "17976737289193218",
+  "permalink": ""
  }
 ]
