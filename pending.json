@@ -3417,7 +3417,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 203,
+  "count": 205,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19171,14 +19171,14 @@
  },
  {
   "created": "2026-12-13T07:04:35.815218+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib",
   "summary": "İranın müharibədə sıradan çıxan hava hücumundan müdafiə sistemləri yenidən qurulub. Ölkə yerli istehsal olan yeni müdafiə vasitələrinin hazırlanmasını sürətləndirib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/asia/iran-itirilmis-hava-hucumundan-mudafie-sistemleri-berpa-edilib-1022083",
   "sensitive": true,
-  "caption": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib\n\nİranın müharibə zamanı sıradan çıxan bütün hava hücumundan müdafiə sistemləri və avadanlıqları tam şəkildə bərpa olunub. Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı Əlirza Elhami bildirib ki, ölkə daxildə yeni müdafiə sistemlərinin istehsalını və yerləşdirilməsini sürətləndirib. Onun sözlərinə görə, bu texnologiyalar artıq real döyüş şəraitində sınaqdan keçirilib. Qurğuların hazırlanmasında Müdafiə Nazirliyinin mütəxəssisləri, hərbi sənaye müəssisələri və elmi şirkətlər yaxından iştirak ediblər. General iddia edib ki, ölkənin müdafiə kompleksi tamamilə yerli istehsala əsaslanır və istənilən itirilmiş avadanlıq qısa müddətdə yenidən yığıla bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #HavaHücumundanMüdafiə #Ordu #HərbiSənaye",
+  "caption": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib\n\nİranın müharibə zamanı sıradan çıxan bütün hava hücumundan müdafiə sistemləri və avadanlıqları tam şəkildə bərpa olunub. Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı Əlirza Elhami bildirib ki, ölkə daxildə yeni müdafiə sistemlərinin istehsalını və yerləşdirilməsini sürətləndirib. Onun sözlərinə görə, bu texnologiyalar artıq real döyüş şəraitində sınaqdan keçirilib. Qurğuların hazırlanmasında Müdafiə Nazirliyinin mütəxəssisləri, hərbi sənaye müəssisələri və elmi şirkətlər yaxından iştirak ediblər. General iddia edib ki, ölkənin müdafiə kompleksi tamamilə yerli istehsala əsaslanır və istənilən itirilmiş avadanlıq qısa müddətdə yenidən yığıla bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/557\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #HavaHücumundanMüdafiə #Ordu #HərbiSənaye",
   "tg_caption": "🛡 İranın müharibə nəticəsində məhv edilən bütün hava hücumundan müdafiə sistemləri və avadanlıqları tamamilə bərpa edilib.\n\nİranın Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı, briqada generalı Əlirza Elhami bildirib ki, ölkə yerli istehsal olan yeni müdafiə sistemlərinin istehsalı və əraziyə yerləşdirilməsi prosesini sürətləndirib. Onun sözlərinə görə, bu sistemlər artıq real döyüş şəraitində sınaqdan keçirilib. Avadanlıqların hazırlanmasında Müdafiə Nazirliyinin mütəxəssisləri, hərbi sənaye müəssisələri və elmi qurumlar iştirak ediblər.\n\nİranlı general ölkənin müdafiə sistemlərinin tamamilə daxili istehsala əsaslandığını və istənilən itirilmiş texnikanın qısa müddətdə yenidən hazırlana biləcəyini iddia edib.",
   "custom_source": "",
   "src_name": "APA",
@@ -19193,18 +19193,23 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-105749-04-r.jpg"
+  "cover": "20261213-105749-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/557",
+  "published_at": "2026-12-13T07:08:58.961445+00:00",
+  "instagram_id": "18588606685072431",
+  "permalink": "https://www.instagram.com/reel/Dg4TpZUoyLD/"
  },
  {
   "created": "2026-12-13T07:04:53.278480+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Baş nazir Əli Əsədov məzunu olduğu universitetdə olub",
   "summary": "Azərbaycanın Baş naziri Əli Əsədov Moskvada səfərdə olarkən məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Baş naziri rektor İvan Lobanov qarşılayıb və o, təhsil aldığı illəri xatırlayaraq azərbaycanlı tələbələrlə görüşüb.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/eli-esedov-rusiyada-tehsil-aldigi-universitetde-olub-fotolar-531775",
   "sensitive": false,
-  "caption": "Baş nazir Əli Əsədov məzunu olduğu universitetdə olub\n\nAzərbaycan Respublikasının Baş naziri Əli Əsədov MDB Hökumət Başçıları Şurasının iclasında iştirak etmək üçün Moskvada olduğu müddətdə məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Səfər çərçivəsində Baş naziri universitetin rektoru İvan Lobanov qarşılayıb. Əli Əsədov 1974–1978-ci illərdə təhsil aldığı ali məktəbdəki illərini xatırlayıb, əvvəllər tanıdığı yerləri gəzib və universitetdəki yeniliklərlə tanış olub. Görüş zamanı Baş nazir ali məktəbdə təhsil alan 50-yə yaxın azərbaycanlı tələbə ilə də bir araya gəlib. O, gənclərə uğurlar arzulayıb və təhsil illərinin əhəmiyyətindən danışıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ƏliƏsədov #PlexanovUniversiteti #Moskva",
+  "caption": "Baş nazir Əli Əsədov məzunu olduğu universitetdə olub\n\nAzərbaycan Respublikasının Baş naziri Əli Əsədov MDB Hökumət Başçıları Şurasının iclasında iştirak etmək üçün Moskvada olduğu müddətdə məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Səfər çərçivəsində Baş naziri universitetin rektoru İvan Lobanov qarşılayıb. Əli Əsədov 1974–1978-ci illərdə təhsil aldığı ali məktəbdəki illərini xatırlayıb, əvvəllər tanıdığı yerləri gəzib və universitetdəki yeniliklərlə tanış olub. Görüş zamanı Baş nazir ali məktəbdə təhsil alan 50-yə yaxın azərbaycanlı tələbə ilə də bir araya gəlib. O, gənclərə uğurlar arzulayıb və təhsil illərinin əhəmiyyətindən danışıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/558\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ƏliƏsədov #PlexanovUniversiteti #Moskva",
   "tg_caption": "🏛 Azərbaycan Respublikasının Baş naziri Əli Əsədov Moskvaya səfəri çərçivəsində məzunu olduğu Plexanov adına Rusiya İqtisad Universitetində olub.\n\nUniversitetin rektoru İvan Lobanovun qarşıladığı Baş nazir 1974–1978-ci illərdə təhsil aldığı ali məktəbdə tələbəlik illərinin xatirələrini təzələyib. Səfər zamanı ona universitetin Situasiya Mərkəzində görülən işlər və həyata keçirilən layihələr təqdim edilib.\n\nƏli Əsədov ali məktəbdə təhsil alan azərbaycanlı tələbələrlə də görüşüb. Tələbələr qarşısında çıxış edən Baş nazir gənclərə vaxtlarından səmərəli istifadə etməyi və çalışqan olmağı tövsiyə edib. Rektor İvan Lobanov isə yüksək dövlət vəzifəsi tutan məzunu universitetdə görməkdən məmnun olduqlarını bildirib.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -19219,6 +19224,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-105749-05-r.jpg"
+  "cover": "20261213-105749-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/558",
+  "published_at": "2026-12-13T07:09:46.896430+00:00",
+  "instagram_id": "17919875061516667",
+  "permalink": "https://www.instagram.com/reel/Dg4TvItBjp2/"
  }
 ]
