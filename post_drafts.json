@@ -1,112 +1,148 @@
 [
   {
     "category": "DÜNYA",
-    "headline": "Zelenski: Ukraynalılar dəstəyə görə hər zaman təşəkkür etməyə borclu deyil",
-    "summary": "Ukrayna dövlət başçısı Volodimir Zelenski hərbi əməliyyatların bədəlini xalqın həyatı ilə ödədiklərini söyləyib. O, müttəfiqlərin köməyinə görə hər zaman minnətdarlıq bildirməli olmadıqlarını diqqətə çatdırıb.",
-    "caption_text": "Ukrayna Prezidenti Volodimir Zelenski \"Sky News\"a verdiyi müsahibədə dövlətinin savaşdakı mövqeyini izah edib.\n\nZelenski qeyd edib ki, ukraynalılar müharibənin bədəlini öz vətəndaşlarının qanı ilə ödədikləri səbəbdən tərəfdaşlara fasiləsiz minnətdarlıq etməyə borclu deyillər. Onun ifadələrinə görə, yaxınlarını itirən şəxslər heç kəsə təşəkkür edə bilməzlər və nankorluq ittihamları haqsızdır.\n\nUkrayna rəhbəri əlavə edib ki, Kiyev Avropanı, ABŞ-ni və NATO-nu müdafiə edir və onların birbaşa döyüşlərə qatılmasına şərait yaratmır. Xatırladaq ki, bundan əvvəl ABŞ Dövlət katibi Marko Rubio Kiyevin göstərilən yardımlara görə minnətdarlıq hiss etməli olduğunu bildirmişdi.",
-    "voiceover": "Ukrayna Prezidenti Volodimir Zelenski bəyan edib ki, ölkə döyüşlərin əvəzini vətəndaşlarının həyatı ilə ödədiyindən müttəfiqlərə hər zaman təşəkkür etməyə borclu deyil. Zelenski \"Sky News\"a müsahibəsində doğmalarını itirənlərin heç kəsə minnətdarlıq etməli olmadığını vurğulayıb. O, nankorluqla bağlı iddiaların haqsız olduğunu qeyd edib.",
-    "tg_caption": "🌍 Ukrayna Prezidenti Volodimir Zelenski ölkəsinin tərəfdaşların dəstəyinə münasibəti barədə açıqlama verib.\n\n\"Sky News\"a müsahibə verən dövlət başçısı bildirib ki, Ukrayna müharibənin əvəzini vətəndaşların həyatı ilə ödədiyindən hər zaman təşəkkür etməyə borclu deyil. \"Bizim insanlarımız ən yüksək qiyməti ödəyir, onlar həyatlarını itirirlər. Doğmalarını itirənlər heç kimə \"çox sağ ol\" deməyə borclu deyillər\", – deyə o vurğulayıb.\n\nZelenski nankorluqla bağlı səslənən ittihamların ədalətsiz olduğunu qeyd edib. O, həmçinin Kiyevin Avropanı, ABŞ-ni və NATO-nu qoruduğunu və onların Rusiya-Ukrayna müharibəsinə qoşulmasının qarşısını aldığını bildirib. Qeyd edək ki, daha əvvəl ABŞ Dövlət katibi Marko Rubio Kiyevin ölkələrin əvəzsiz dəstəyinə görə minnət duymalı olduğunu ifadə etmişdi.",
+    "headline": "Ukraynanın Şimali Atlantika Alyansına qatılması fərdi müdafiə zəmanətlərindən daha sərfəli ola bilər",
+    "summary": "Avropa ölkələrinin tərəfdaşları hesab edirlər ki, münaqişədən sonrakı mərhələdə Ukraynanın NATO-ya qəbul edilməsi hər iki tərəf üçün xüsusi təhlükəsizlik tədbirlərindən daha az xərc tələb edə bilər. \"Bloomberg\" agentliyi insayder məlumatlarına istinadən bu barədə məlumat yayıb.",
+    "caption_text": "Avropalı müttəfiqlər Ukraynanın postkonflikt dövründə Şimali Atlantika Alyansına daxil olmasının həm Kiyev, həm də tərəfdaşlar üçün fərdi təhlükəsizlik təminatlarından daha ucuz başa gələ biləcəyini ehtimal edirlər. \"Bloomberg\" nəşrinin məlumatlı mənbələrə istinadən yazdığına görə, Ukraynanın alyansa qoşulması 10 illik xərclər çərçivəsində 460 min nəfərlik silahlı qüvvə tələb edəcək və 470 milyard avroya başa gələcək. Fərdi təminatlar ssenarisi isə 580-680 milyard avro xərclə 600-730 min nəfərlik ordunu nəzərdə tutur.\n\nKiyev ABŞ və Avropa müttəfiqlərindən gələcək təhlükəsizlik təminatları ilə bağlı dəqiqlik tələb edir. Lakin alyans daxilində Ukraynanın üzvlüyü məsələsində hələ də yekdillik mövcud deyil və konsensusa gəlinmədiyindən bu addım hələlik müzakirə olunmur. Həmçinin Kremlin mövqeyi də prosesi mürəkkəbləşdirən faktorlar sırasındadır. Rusiya Prezidenti Vladimir Putin noyabr ayında Donald Trampın elçiləri ilə danışıqlar zamanı Ukraynanın alyansa qoşulmasının və ya kvazi-üzvlüyünün yolverilməz olduğunu bildirib.",
+    "voiceover": "Avropalı tərəfdaşlar hesab edirlər ki, Ukraynanın münaqişədən sonrakı mərhələdə NATO-ya qatılması fərdi müdafiə zəmanətlərindən daha az vəsait tələb edə bilər. Bildirilir ki, alyansa qoşulma 470 milyard avroya baş gəldiyi halda, fərdi təminatların xərci 680 milyard avroya qədər arta bilər. Ancaq daxili fikir ayrılıqları və Rusiya amilinə görə hələlik yekdil qərar qəbul edilməyib.",
+    "tg_caption": "🌐 Avropalı müttəfiqlər Ukraynanın postkonflikt dövründə Şimali Atlantika Alyansına daxil olmasının həm Kiyev, həm də tərəfdaşlar üçün fərdi təhlükəsizlik təminatlarından daha sərfəli ola biləcəyini ehtimal edirlər.\n\n\"Bloomberg\" nəşrinin məlumatlı mənbələrə istinadən yazdığına görə, Ukraynanın alyansa qoşulması 10 illik xərclər çərçivəsində 460 min nəfərlik silahlı qüvvə tələb edəcək və 470 milyard avroya başa gələcək. Fərdi təminatlar ssenarisi isə 580-680 milyard avro xərclə 600-730 min nəfərlik ordunu nəzərdə tutur. Kiyev rəsmiləri ABŞ və Avropa müttəfiqlərindən gələcək təhlükəsizlik təminatları ilə bağlı dəqiqlik tələb edirlər. Lakin alyans daxilində Ukraynanın üzvlüyü məsələsində hələ də yekdillik mövcud deyil və konsensusa gəlinmədiyindən bu addım hələlik real müzakirə predmeti deyil.\n\nDigər tərəfdən, Kremlin mövqeyi də prosesi mürəkkəbləşdirən əsas amillərdəndir. Rusiya Prezidenti Vladimir Putin noyabr ayında Donald Trampın elçilə",
     "mood": "neytral",
     "hashtags": [
-      "#Zelenski",
       "#Ukrayna",
-      "#SkyNews",
-      "#Siyasət"
+      "#NATO",
+      "#Avropa",
+      "#Təhlükəsizlik",
+      "#DünyaXəbərləri"
     ],
     "image_url": null,
-    "source_title": "Zelenskİ: \"Ən yüksək qiyməti xalqımız ödəyir\" - Baku TV",
+    "source_title": "Лучшая гарантия безопасности для Украины",
     "visual_keywords": [
-      "Volodymyr Zelenskyy interview",
-      "Sky News studio",
-      "Kyiv Ukraine streets"
+      "NATO headquarters",
+      "European flags",
+      "political meeting"
     ],
     "highlight": [
-      "Zelenski"
+      "Ukraynanın"
     ],
-    "source_note": "Mənbə: Baku TV",
-    "link": "https://baku.tv/dunyaa/zelenski-en-yuksek-qiymeti-xalqimiz-odeyir-baku-tv",
+    "source_note": "Mənbə: Haqqin.az",
+    "link": "https://haqqin.az/newsarchive/401161",
+    "sensitive": true
+  },
+  {
+    "category": "SAĞLAMLIQ",
+    "headline": "Azərbaycanda 2027-ci ildən vətəndaşlara ödənişsiz dərman təminatı veriləcək",
+    "summary": "Azərbaycanda 2027-ci ildən ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupunun dərman vasitələri icbari tibbi sığorta hesabına qarşılanacaq. İlkin mərhələdə ürək-damar xəstəlikləri dərmanlarının təminatı üçün 40 milyon manat ayrılması nəzərdə tutulur.",
+    "caption_text": "Azərbaycanda dərman vasitələrinin qiyməti və müalicə xərcləri vətəndaşlar üçün ciddi maliyyə yükü olaraq qalır. Qarşıdakı dövrdə bu sahədə yeni mexanizmin tətbiqi planlaşdırılır.\n\n2027-ci ildən etibarən ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupunun dərman vasitələri icbari tibbi sığorta hesabına təmin ediləcək. İlkin mərhələdə ürək-damar xəstəliklərinin müalicəsində istifadə olunan preparatların təminata daxil edilməsi nəzərdə tutulur.\n\nBu məqsədlə ilkin mərhələdə 40 milyon manat ayrılması planlaşdırılır. Təqdim olunan yeni mexanizm dərmanların əhali üçün əlçatanlığını artırmağa xidmət edəcək.",
+    "voiceover": "Azərbaycanda 2027-ci ildən etibarən ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupunun dərman vasitələri icbari tibbi sığorta hesabına təmin ediləcək. İlkin mərhələdə ürək-damar xəstəliklərinin müalicəsində istifadə olunan preparatların təminata daxil edilməsi və bu məqsədlə 40 milyon manat ayrılması planlaşdırılır.",
+    "tg_caption": "💊 Azərbaycanda 2027-ci ildən etibarən ambulator şəraitdə müalicə alan vətəndaşların müəyyən qrupunun dərman vasitələri icbari tibbi sığorta hesabına təmin ediləcək.\n\nDərman vasitələrinin qiyməti və müalicə xərcləri bir çox vətəndaş üçün ciddi maliyyə yükü olaraq qalmaqdadır. Yeni mexanizmin tətbiqi dərmanların əhali üçün əlçatanlığını artırmaq məqsədi daşıyır.\n\nİlkin mərhələdə ürək-damar xəstəliklərinin müalicəsində istifadə olunan preparatların təminata daxil edilməsi planlaşdırılır. Bu məqsədlə 40 milyon manat vəsaitin ayrılması nəzərdə tutulur.",
+    "mood": "neytral",
+    "hashtags": [
+      "#İcbariTibbiSığorta",
+      "#Səhiyyə",
+      "#DərmanTəminatı",
+      "#Azərbaycan"
+    ],
+    "image_url": null,
+    "source_title": "Azərbaycanda 2027-ci ildən ödənişsiz dərman təminatı: Kimlər yararlana biləcəklər? - Foto",
+    "visual_keywords": [
+      "pharmacy shelves with medicines",
+      "medical prescription and pills",
+      "healthcare and insurance"
+    ],
+    "highlight": [
+      "2027-ci ildən",
+      "dərman təminatı"
+    ],
+    "source_note": "Mənbə: Oxu.az",
+    "link": "https://oxu.az/cemiyyet/azerbaycanda-2027-ci-ilden-odenissiz-derman-teminati-kimler-yararlana-bilecekler-foto",
     "sensitive": false
   },
   {
-    "category": "HADİSƏ",
-    "headline": "Qar və çovğun Türkiyənin 4 bölgəsində 325 yolu bağladı",
-    "summary": "Qardağan və sərt hava şəraiti Türkiyənin dörd bölgəsində problemlər yaradıb. Güclü qar və çovğun ucbatından ümumilikdə 325 kənd və qəsəbəyə aparan yollar bağlanıb.",
-    "caption_text": "Türkiyənin Van, Muş, Bitlis və Sivas bölgələrində sərt hava şəraiti müəyyən çətinliklərə səbəb olub. Güclü qar yağması və çovğun üzündən həmin ərazilərdə 325 yaşayış məntəqəsinin gediş-gəlişi kəsilib.\n\nVerilən məlumata əsasən, yolların təkrar açılması və nəqliyyatın hərəkətinin bərpası məqsədilə aidiyyəti qurumlar təmizləmə əməliyyatlarını davam etdirirlər. Bölgədə qardan təmizləmə işləri həyata keçirilir.",
-    "voiceover": "Türkiyənin 4 bölgəsində güclü qar və çovğun problemlər yaratmışdır. Van, Muş, Bitlis və Sivasda 325 yaşayış məntəqəsinin yolu bağlanmışdır. Xüsusi dəstələr yolların təmizlənməsi istiqamətində işlərini davam etdirirlər.",
-    "tg_caption": "🚨 Türkiyənin dörd bölgəsində əlverişsiz hava şəraiti müəyyən problemlər yaradıb. \n\nVan, Muş, Bitlis və Sivas ərazilərini bürüyən güclü qar ilə çovğun səbəbindən ümumilikdə 325 yaşayış məntəqəsinin yolları bağlanıb. Yaranmış çətinliyin aradan qaldırılması üçün xüsusi briqadalar yolların qardan təmizlənməsi istiqamətində fəaliyyətlərini davam etdirirlər.",
+    "category": "CƏMİYYƏT",
+    "headline": "Pirşağı-Mehdiabad yolu sakinlərdə narahatlıq doğurub",
+    "summary": "Pirşağıdan Mehdiabada çəkilən yeni yol sakinləri narahat edir. Onlar evlərinin su altında qalmasından və gediş-gəlişin çətinləşəcəyindən ehtiyat edirlər.",
+    "caption_text": "Pirşağıdan Mehdiabada çəkilən yeni yol sakinlərin narahatlığına səbəb olub. Yeni yaşayış massivində yaşayan sakinlər tikinti zamanı yolun səviyyəsinin evlərdən hündürdə qalmasının yağışlı havada həyətlərini su altında qoyacağından ehtiyat edirlər.\n\nBundan başqa, layihələndirmə və tikinti zamanı fərdi evlərə giriş-çıxış məsələsinin də nəzərə alınması tələb olunur. Əks təqdirdə, yol istifadəyə verildikdən sonra avtomobillərlə gediş-gəliş məhdudlaşa bilər. Sakinlər tikinti işləri başa çatmamış bu problemlərin həllini tələb edirlər.",
+    "voiceover": "Pirşağıdan Mehdiabada çəkilən yeni yol sakinlərin narahatlığına səbəb olub. Sakinlər yolun səviyyəsinin evlərdən hündürdə qalmasının həyətlərini su altında qoyacağından ehtiyat edirlər. Həmçinin fərdi evlərə giriş-çıxışın çətinləşə biləcəyi bildirilir və tikinti bitməmiş bu problemlərin həlli tələb olunur.",
+    "tg_caption": "🚗 Pirşağıdan Mehdiabada çəkilən yeni yolun tikintisi qəsəbə sakinlərinin narahatlığına səbəb olub.\n\nSakinlərin iddiasına görə, yolun səviyyəsinin yaşayış evlərindən xeyli hündürdə qalması gələcəkdə yağışlı havalarda həyətlərin su altında qalması təhlükəsini yaradır. Həmçinin tikinti zamanı fərdi evlərin həyətlərinə giriş-çıxış imkanlarının da nəzərə alınması vacib hesab olunur.\n\nƏks halda, yeni yol istifadəyə verildikdən sonra bəzi evlərə avtomobillə gediş-gəliş çətinləşə və ya tamamilə məhdudlaşa bilər. Sakinlər hələ tikinti işləri başa çatmamış bu problemlərin öz həllini tapmasını istəyirlər.",
     "mood": "narahat",
     "hashtags": [
-      "#Türkiyə",
-      "#Qar",
-      "#HavaŞəraiti",
-      "#Xəbər"
+      "#Pirşağı",
+      "#Mehdiabad",
+      "#yoltikintisi",
+      "#Cəmiyyət",
+      "#Bakı"
     ],
     "image_url": null,
-    "source_title": "Qar və çovğuna görə 325 yaşayış məntəqəsinə gedən yollar bağlandı",
+    "source_title": "Yeni yolun çəkilişindən NARAZILIQ - VİDEO",
     "visual_keywords": [
-      "heavy snow road blizzard",
-      "winter storm highway closed",
-      "snow clearing trucks"
-    ],
-    "highlight": [],
-    "source_note": "Mənbə: Publika",
-    "link": "https://publika.az/news/avropa/652873.html",
-    "sensitive": true
-  },
-  {
-    "category": "HADİSƏ",
-    "headline": "Cəlilabadda məktəblini “Kamaz” vurdu",
-    "summary": "Cəlilabad şəhərinin mərkəzində ağır yük maşını məktəblini əzib. Yaralanan yeniyetmə tibb müəssisəsinə aparılıb, hadisə ilə əlaqədar təhqiqat davam edir.",
-    "caption_text": "Cəlilabad rayonunda piyadanın vurulması ilə nəticələnən yol qəzası baş vermişdir. Hadisə rayon mərkəzində qeydə alınıb.\n\nVerilən məlumatlara görə, 10-cu sinif şagirdi H.Güləliyevanı “Kamaz” markalı yük avtomobili vurub. Qəza səbəbindən xəsarət alan məktəbli təcili olaraq rayon xəstəxanasına yola salınıb.\n\nBaş vermiş hadisə ilə bağlı müvafiq araşdırmalara start verilib.",
-    "voiceover": "Cəlilabadda yol qəzası qeydə alınıb. Rayon mərkəzində \"Kamaz\" markalı yük maşını məktəblini vurub. Xəsarət almış 10-cu sinif şagirdi xəstəxanaya götürülüb. Hadisə ilə bağlı araşdırma aparılır.",
-    "tg_caption": "🚨 Cəlilabad rayonunun mərkəzi hissəsində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nMəlumata əsasən, yük maşını piyadanı vurub. Qəzanın nəticəsi olaraq 10-cu sinif şagirdi H.Güləliyeva yaralanıb. Zərərçəkən dərhal hadisə yerindən rayon xəstəxanasına çatdırılaraq ona lazımi tibbi yardım göstərilib. Hüquq-mühafizə qurumları tərəfindən hadisə ilə əlaqədar araşdırma aparılır.",
-    "mood": "üzgün",
-    "hashtags": [
-      "#Cəlilabad",
-      "#YolQəzası",
-      "#Xəbərlər",
-      "#ReportBaku"
-    ],
-    "image_url": null,
-    "source_title": "Cəlilabadda məktəblini “Kamaz” vurdu",
-    "visual_keywords": [
-      "accident scene",
-      "police car lights",
-      "ambulance"
+      "road construction site",
+      "residential houses near highway",
+      "traffic infrastructure"
     ],
     "highlight": [
-      "Cəlilabadda",
-      "Kamaz"
+      "Pirşağı-Mehdiabad"
     ],
-    "source_note": "Mənbə: Qafqazinfo",
-    "link": "https://www.qafqazinfo.az/news/detail/celilabadda-mekteblini-kamaz-vurdu-531787",
-    "sensitive": true
+    "source_note": "Mənbə: Xəzər Xəbər",
+    "link": "https://xezerxeber.az/az/veb-tv/yeni-yolun-cekilisinden-naraziliq-vi-deo",
+    "sensitive": false
   },
   {
-    "category": "HADİSƏ",
-    "headline": "Şamaxı rayonunda iki minik maşınının toqquşması nəticəsində iki nəfər yaralanıb",
-    "summary": "Muğanlı-İsmayıllı magistralında iki minik avtomobilinin qəzaya uğraması qeydə alınıb. Hadisənin nəticəsində yaralanan iki nəfər tibb müəssisəsinə aparılıb.",
-    "caption_text": "Şamaxıda ciddi yol-nəqliyyat hadisəsi baş verib. Muğanlı-İsmayıllı şosesinin birinci kilometrliyində iki minik avtomobili bir-birinə çırpılıb. Qəza səbəbindən hər iki nəqliyyat vasitəsi yararsız vəziyyətə düşüb. Müxtəlif dərəcəli bədən xəsarətləri alan iki nəfər Şamaxı Rayon Mərkəzi Xəstəxanasına yola salınıb. Olaya dair müvafiq təhqiqat işlərinə start verilib.",
-    "voiceover": "Şamaxıda ciddi yol qəzası qeydə alınıb. Muğanlı-İsmayıllı yolunun birinci kilometrliyində iki minik avtomobili toqquşub. Qəza nəticəsində iki nəfər xəsarət alaraq xəstəxanaya evakuasiya olunub, nəqliyyat vasitələrinə isə ciddi ziyan dəyib.",
-    "tg_caption": "🚨 Şamaxı ərazisində iki minik avtomobilinin toqquşması ilə nəticələnən ağır qəza qeydə alınıb.\n\nHadisə Muğanlı-İsmayıllı yolunun birinci kilometrliyində baş tutub. Qəza səbəbindən hər iki maşına külli miqdarda ziyan dəyib. İnsident zamanı müxtəlif dərəcəli bədən xəsarətləri alan iki nəfər Şamaxı Rayon Mərkəzi Xəstəxanasına təhvil verilib. Hazırda faktla əlaqədar araşdırma aparılır.",
-    "mood": "üzgün",
+    "category": "DÜNYA",
+    "headline": "Çinin etnik birlik qanunu Pekin müxaliflərini bir araya gətirdi",
+    "summary": "Çin tərəfindən qəbul olunmuş yeni etnik birlik qanunu sərhəddən kənardakı fəalların birləşməsinə gətirib çıxarıb. Taypeydə baş tutan konfransda qatılanlar qanunvericiliyin ləğv olunmasını istəyiblər.",
+    "caption_text": "Çində qəbul edilən yeni etnik birlik qanunu ölkə xaricindəki müxtəlif qrupların birgə hərəkət etməsinə yol açıb. Sənədə əsasən, Çindən kənarda yerləşən və milli birliyi pozduğu iddia edilən şəxslər hüquqi məsuliyyətə cəlb oluna bilərlər. Bu vəziyyət Pekinin əleyhdarları olan tibetliləri, uyğurları, monqolları, Honq-Konq sakinlərini, demokratiya fəallarını və tayvanlıları bir araya gətirib.\n\nNoyabrın sonunda Taypeydə keçirilən Snowland forumunda bu icmaların nümayəndələri ümumi təhlükəni müzakirə ediblər. İştirakçılar qanunun icrasına nəzarət etmək, rəqəmsal təhlükəsizliyi gücləndirmək və təhdidlər barədə məlumat mübadiləsi aparmaq üçün təhlükəsiz kanallar yaratmaq barədə razılığa gəliblər.\n\nToplantıda həmçinin hökumətlərin Pekinin ekstradisiya və deportasiya tələblərinə qarşı ehtiyatlı olması ilə bağlı çağırışlar edilib. İştirakçılar qanunun ləğvini tələb edərək, Çin hökumətinin öz ərazisindən kənarda qanunlarını tətbiq etmək hüququna malik olmadığını bildiriblər.",
+    "voiceover": "Çində qəbul edilən yeni etnik birlik qanunu xaricdəki fəalların bir araya gəlməsinə yol açıb. Sənədə əsasən, ölkədən kənarda yerləşən və milli birliyi pozduğu iddia edilən şəxslər məsuliyyətə cəlb oluna bilərlər. Bu vəziyyət Pekinin əleyhdarlarını birləşdirib. Taypeydə keçirilən forumda iştirakçılar qanunun ləğvini tələb ediblər.",
+    "tg_caption": "🌍 Çində qəbul olunan yeni etnik birlik qanunu ölkə xaricindəki müxtəlif qrupların birgə fəaliyyət göstərməsinə səbəb olub.\n\nSənədin 63-cü maddəsinə əsasən, Çindən kənarda olan təşkilat və şəxslərin hərəkətləri ölkəyə qarşı yönəlibsə və etnik birliyi pozursa, hüquqi məsuliyyət nəzərdə tutulur. Bu qayda Pekinin əvvəllər ayrı-ayrılıqda münasibət saxladığı tibetliləri, uyğurları, monqolları, Honq-Konq sakinlərini, demokratiya fəallarını və tayvanlıları birləşdirib.\n\nNoyabrın sonunda Taypeydө keçirilən Snowland forumunda iştirakçılar ümumi təhlükəni müzakirə ediblər. Görüş zamanı qanunun icrasına nəzarət etmək, rəqəmsal təhlükəsizliyi artırmaq və təhdidlər barədə məlumat vermək üçün təhlükəsiz kanallar yaratmaq məqsədilə fəaliyyət planı razılaşdırılıb.\n\nBundan əlavə, icmalar hökumətləri Pekinin ekstradisiya və deportasiya tələblərinə qarşı ehtiyatlı olmağa çağırıblər. İştirakçılar qanunun ləğvini tələb edərək, Çin hökumətinin öz sərhədlərind",
+    "mood": "narahat",
     "hashtags": [
-      "#Şamaxı",
-      "#YolQəzası",
-      "#Hadisə",
-      "#Xəbərlər",
-      "#ReportBaku"
+      "#Çin",
+      "#qanun",
+      "#etnikbirlik",
+      "#dünya"
     ],
     "image_url": null,
-    "source_title": "Şamaxıda ağır yol qəzası",
+    "source_title": "Çinin etnik azlıqlara qarşı qanunu Pekinin əleyhdarlarını birləşdirir...",
     "visual_keywords": [
-      "car accident road traffic police"
+      "protest in Taiwan",
+      "international conference",
+      "activists meeting"
     ],
     "highlight": [
-      "iki nəfər"
+      "Çin",
+      "etnik birlik qanunu",
+      "Pekin"
     ],
-    "source_note": "Mənbə: Day.az",
-    "link": "https://news.day.az/azerinews/1881247.html",
-    "sensitive": true
+    "source_note": "Mənbə: Sia.az",
+    "link": "https://sia.az/az/news/world/1380299.html",
+    "sensitive": false
+  },
+  {
+    "category": "CƏMİYYƏT",
+    "headline": "Bakı və Abşeronda güclü külək səbəbindən sarı xəbərdarlıq el olunub",
+    "summary": "Milli Hidrometeorologiya Xidməti paytaxtda, Abşeron yarımadasında və bir neçə rayonda əlverişsiz hava şəraiti, xüsusilə küləkli proqnozla əlaqədar sarı xəbərdarlıq yayıb. Dekabrın 14-ü gündüz saatlarından dekabrın 15-i səhərə qədər davam edəcək bu hava şəraitində küləyin sürətinin 13.9-20.7 metr saniyəyə çatacağı proqnozlaşdırılır.",
+    "caption_text": "Milli Hidrometeorologiya Xidməti tərəfindən paytaxt sakinlərinə və bölgələrin əhalisinə xəbərdarlıq ünvanlanıb. Verilən məlumata görə, dekabrın 14-ünün gündüzündən başlayaraq dekabrın 15-nin səhər saatlarınadək Bakı şəhərində, Abşeron yarımadasında, eləcə də respublikanın müxtəlif bölgələrində güclü külək əsəcək.\n\nSarı xəbərdarlığa əsasən, paytaxtda və yarımadada şimal-qərb istiqamətli külək müşahidə olunacaq. Xaçmaz, Şabran, Siyəzən, Xızı, Qobustan, Hacıqabul, Şirvan, Salyan, Neftçala, Yardımlı, Lerik, Mingəçevir, Goranboy, Naftalan, Daşkəsən, Kəlbəcər və Laçın rayonlarında isə qərb küləyi üstünlük təşkil edəcək. Həmin zonalarda küləyin sürətinin saniyədə 13.9-20.7 metr olacağı nəzərdə tutulur.",
+    "voiceover": "Bakı və Abşeronla yanaşı, bəzi rayonlarda da güclü külək ehtimalı ilə əlaqədar sarı xəbərdarlıq verilib. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, dekabrın 14-ü gündüzdən dekabrın 15-i səhər saatlarınadək şimal-qərb və qərb istiqamətli küləklər əsəcək. Küləyin sürətinin 13.9-20.7 metr saniyə olacağı gözlənilir.",
+    "tg_caption": "🌬 Paytaxtda, Abşeron yarımadasında və ölkənin bir sıra rayonlarında gözlənilən meteoroloji şəraitlə əlaqədar sarı xəbərdarlıq elan edilib. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata görə, dekabrın 14-ü gündüz saatlarından dekabrın 15-i səhərə qədər ölkə ərazisində küləkli hava hökm sürəcək.\n\nSinoptiklərin verdiyi proqnoza görə, Bakı və Abşeronda şimal-qərb küləyi əsəcək. Xaçmaz, Şabran, Siyəzən, Xızı, Qobustan, Hacıqabul, Şirvan, Salyan, Neftçala, Yardımlı, Lerik, Mingəçevir, Goranboy, Naftalan, Daşkəsən, Kəlbəcər və Laçın rayonlarında isə qərb küləyinin üstün olacağı gözlənilir. Qüvvədə olan sarı xəbərdarlığa uyğun olaraq, həmin yerlərdə küləyin sürəti 13.9-20.7 m/san təşkil edəcək.",
+    "mood": "narahat",
+    "hashtags": [
+      "#Bakı",
+      "#Abşeron",
+      "#HavaXəbərdarlığı",
+      "#Külək"
+    ],
+    "image_url": null,
+    "source_title": "Bakı və Abşeronda hava ilə bağlı sarı xəbərdarlıq verildi",
+    "visual_keywords": [
+      "windy weather Baku",
+      "stormy sky city"
+    ],
+    "highlight": [
+      "Bakı",
+      "Abşeron",
+      "sarı xəbərdarlıq"
+    ],
+    "source_note": "Mənbə: Metbuat.az",
+    "link": "https://metbuat.az/news/1568592/baki-ve-abseronda-hava-ile-bagli-sari-xeberdarliq-verildi.html",
+    "sensitive": false
   }
 ]
