@@ -19003,5 +19003,31 @@
   "kind": "story",
   "image": "posts/20261213-234926-u-s.jpg",
   "with_source": false
+ },
+ {
+  "id": "20261213-235301-u",
+  "kind": "news",
+  "created": "2026-12-13T19:53:01.914770+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Nemət Əvəzova müavin təyin EDİLDİ\n\nBaş Prokurorluğun İstintaq İdarəsinin rəisinə yeni müavin təyin edilib.\n\nRedaktor. Az “Qafqazinfo”ya istinadla xəbər verir ki, bununla bağlı baş prokuror Kamran Əliyev müvafiq əmr imzalayıb.\n\nƏmrə əsasən, ədliyyə müşaviri Anar Mirkişiyev İstintaq İdarəsinin rəisi Nemət Əvəzovun müavini vəzifəsinə təsdiqlənib.\n\nQeyd edək ki, A. Mirkişiyevin indi təyin edildiyi vəzifəni daha əvvəl Qasım Məmmədov tutub. Q. Məmmədov ötən ilin sentyabr ayından respublika hərbi prokurorunun müavinidir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWZ2se942ZvDSitMEKx5WlDgEtMGg5AAIEI2sby97wSDlbhGZIr0GWAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Nemət Əvəzova müavin təyin EDİLDİ\n\nBaş Prokurorluğun İstintaq İdarəsinin rəisinə yeni müav",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Nemət Əvəzova müavin təyin EDİLDİ\n\nBaş Prokurorluğun İstintaq İdarəsinin rəisinə yeni müavin təyin edilib.\n\nRedaktor. Az",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
