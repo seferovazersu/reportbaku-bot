@@ -1748,7 +1748,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 216,
+  "count": 217,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18481,7 +18481,7 @@
  },
  {
   "created": "2026-12-13T19:22:02.990486+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Çinə icarəyə verilən Rusiya Tayqa meşələrinin əsas hissəsi sıradan çıxarılıb",
   "summary": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin əksər hissəsinin məhv edildiyi vurğulanır. Bölgədə dərin ekoloji fəsadların yaranması diqqətə çatdırılır.",
@@ -18503,6 +18503,10 @@
     "type": "video"
    }
   ],
-  "cover": "20261213-232047-u-r.jpg"
+  "cover": "20261213-232047-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T19:28:34.463777+00:00",
+  "instagram_id": "18103217732453747",
+  "permalink": "https://www.instagram.com/reel/Dg5oPh1OA7m/"
  }
 ]
