@@ -3415,7 +3415,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 200,
+  "count": 201,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18870,20 +18870,25 @@
  },
  {
   "created": "2026-12-13T06:53:47.311818+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Putin Mayamidə keçiriləcək G20 zirvə toplantısına onlayn qoşulacaq",
   "summary": "Rusiya dövlət başçısı Vladimir Putin Mayamidə baş tutacaq G20 sammitində videobağlantı vasitəsilə iştirak edəcək. Bu xəbəri ABŞ lideri Donald Tramp Florida ştatına səfəri zamanı diqqətə çatdırıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Putin Mayamidə keçiriləcək G20 zirvə toplantısına onlayn qoşulacaq\n\nRusiya Prezidenti Vladimir Putin Mayamidə baş tutacaq G20 sammitinə videokonfrans vasitəsilə qoşulacaq. ABŞ Prezidenti Donald Tramp Florida ştatına səfəri çərçivəsində bu barədə mətbuata açıqlama verib.\n\nSammitin keçirilmə forması və Rusiya rəhbərinin tədbirə məsafədən qatılması dünya ictimaiyyətinin diqqət mərkəzindədir. İclasla əlaqədar digər təfərrüatlar hələlik bəlli deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #G20 #Putin #Tramp #Rusiya",
+  "caption": "Putin Mayamidə keçiriləcək G20 zirvə toplantısına onlayn qoşulacaq\n\nRusiya Prezidenti Vladimir Putin Mayamidə baş tutacaq G20 sammitinə videokonfrans vasitəsilə qoşulacaq. ABŞ Prezidenti Donald Tramp Florida ştatına səfəri çərçivəsində bu barədə mətbuata açıqlama verib.\n\nSammitin keçirilmə forması və Rusiya rəhbərinin tədbirə məsafədən qatılması dünya ictimaiyyətinin diqqət mərkəzindədir. İclasla əlaqədar digər təfərrüatlar hələlik bəlli deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/554\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #G20 #Putin #Tramp #Rusiya",
   "tg_caption": "🏛 Rusiya Prezidenti Vladimir Putin Mayamidə baş tutacaq G20 sammitində videokonfrans vasitəsilə iştirak edəcək.\n\nBunu ABŞ Prezidenti Donald Tramp Florida ştatına səfəri zamanı mətbuata açıqlayıb. Rusiya liderinin tədbirə onlayn şəkildə qoşulmasıyla əlaqədar əlavə detallar hələlik verilmir. Beynəlxalq yığıncağın hazırlıq mərhələsi və müzakirə ediləcək başlıca məsələlər diqqətlə izlənilir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261213-104927-u-p",
   "kind": "post",
-  "image": "posts/20261213-104927-u-p.jpg"
+  "image": "posts/20261213-104927-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/554",
+  "published_at": "2026-12-13T06:54:39.638223+00:00",
+  "instagram_id": "18112985678353401",
+  "permalink": "https://www.instagram.com/p/Dg4SDbglrzC/"
  },
  {
   "created": "2026-12-13T06:53:47.311818+00:00",
