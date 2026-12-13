@@ -1748,7 +1748,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 220,
+  "count": 221,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18915,24 +18915,29 @@
  },
  {
   "created": "2026-12-13T19:49:32.411010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Rumıniya və Almaniya uzaqmənzilli radarların yerləşdirilməsini müzakirə edir",
   "summary": "Rumıniya rəhbəri Almaniya ilə ölkə ərazisində uzaqmənzilli radarların quraşdırılmasına dair danışıqların aparıldığını təsdiqləyib. Bu barədə məlumat portuqaliyalı həmkarı ilə görüşdən sonra açıqlanıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Rumıniya və Almaniya uzaqmənzilli radarların yerləşdirilməsini müzakirə edir\n\nRumıniya Prezidenti Nikuşor Dan ölkəsi ilə Almaniya arasında uzaqmənzilli radarların yerləşdirilməsi istiqamətində danışıqların aparıldığını təsdiqləyib. Dövlət başçısı bu barədə ölkəsində rəsmi səfərdə olan Portuqaliya Prezidenti Antoniu Joze Sequru ilə birgə mətbuat konfransında danışıb. Tərəflər arasında aparılan müzakirələrin detalları və yaxın gələcəkdə gözlənilən digər təfərrüatlar hələ ki açıqlanmayıb.\n\nMənbəyə əsasən, bu təmaslar iki ölkə arasındakı əməkdaşlıq çərçivəsində həyata keçirilir. Danışıqların yekun nəticələri barədə əlavə məlumatların verilməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rumıniya #Almaniya #NikuşorDan #Radarlar",
+  "caption": "Rumıniya və Almaniya uzaqmənzilli radarların yerləşdirilməsini müzakirə edir\n\nRumıniya Prezidenti Nikuşor Dan ölkəsi ilə Almaniya arasında uzaqmənzilli radarların yerləşdirilməsi istiqamətində danışıqların aparıldığını təsdiqləyib. Dövlət başçısı bu barədə ölkəsində rəsmi səfərdə olan Portuqaliya Prezidenti Antoniu Joze Sequru ilə birgə mətbuat konfransında danışıb. Tərəflər arasında aparılan müzakirələrin detalları və yaxın gələcəkdə gözlənilən digər təfərrüatlar hələ ki açıqlanmayıb.\n\nMənbəyə əsasən, bu təmaslar iki ölkə arasındakı əməkdaşlıq çərçivəsində həyata keçirilir. Danışıqların yekun nəticələri barədə əlavə məlumatların verilməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/578\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rumıniya #Almaniya #NikuşorDan #Radarlar",
   "tg_caption": "🌐 Rumıniya Prezidenti Nikuşor Dan ölkəsi ilə Almaniya arasında uzaqmənzilli radarların yerləşdirilməsi ilə bağlı danışıqlar aparıldığını təsdiqləyib. Bu barədə açıqlama ölkədə rəsmi səfərdə olan Portuqaliya Prezidenti Antoniu Joze Sequru ilə danışıqların yekunlarına dair keçirilən mətbuat konfransında verilib.\n\nTərəflər arasında baş tutan bu müzakirələr təhlükəsizlik sahəsində əməkdaşlıq çərçivəsində həyata keçirilir. Hələlik layihənin detalları və radarların təfərrüatları barədə geniş açıqlama verilməyib. Prosesin gedişatı və yekun qərarlar barədə tərəflərin əlavə açıqlamalar verməsi gözlənilir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261213-234730-u-p",
   "kind": "post",
-  "image": "posts/20261213-234730-u-p.jpg"
+  "image": "posts/20261213-234730-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/578",
+  "published_at": "2026-12-13T19:50:19.113764+00:00",
+  "instagram_id": "18081216356439564",
+  "permalink": "https://www.instagram.com/p/Dg5qzz4DESk/"
  },
  {
   "created": "2026-12-13T19:49:32.411010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Rumıniya və Almaniya uzaqmənzilli radarların yerləşdirilməsini müzakirə edir",
   "summary": "Rumıniya rəhbəri Almaniya ilə ölkə ərazisində uzaqmənzilli radarların quraşdırılmasına dair danışıqların aparıldığını təsdiqləyib. Bu barədə məlumat portuqaliyalı həmkarı ilə görüşdən sonra açıqlanıb.",
@@ -18945,6 +18950,10 @@
   "src_name": "",
   "id": "20261213-234730-u-s",
   "kind": "story",
-  "image": "posts/20261213-234730-u-s.jpg"
+  "image": "posts/20261213-234730-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-13T19:50:33.331397+00:00",
+  "instagram_id": "18120542012121600",
+  "permalink": ""
  }
 ]
