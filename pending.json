@@ -18191,10 +18191,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-13",
   "warn80": false,
@@ -18309,7 +18307,7 @@
   "id": "20261213-231253-u",
   "kind": "news",
   "created": "2026-12-13T19:12:53.085298+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
   "media": [
@@ -18329,6 +18327,10 @@
   "source_title": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
