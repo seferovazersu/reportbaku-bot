@@ -18446,26 +18446,63 @@
   "id": "20261213-232047-u",
   "kind": "news",
   "created": "2026-12-13T19:20:47.861134+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Rusiyanın Çinə kirayə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Çinə icarəyə verilən Rusiya Tayqa meşələrinin əsas hissəsi sıradan çıxarılıb",
+  "summary": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin əksər hissəsinin məhv edildiyi vurğulanır. Bölgədə dərin ekoloji fəsadların yaranması diqqətə çatdırılır.",
+  "caption_text": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin böyük qisminin məhv edildiyi bəyan olunub. Verilən məlumata görə, nəhəng meşə zolağının xeyli hissəsi artıq ortadan qaldırılıb. Bu durum həmin zonada narahatlıq doğuran ekoloji tarazlığın dərəcəsini göz önünə sərir.\n\nEkspertlər baş verən proseslərin gələcəkdə təbiətə necə təsir göstərəcəyini təhlil edirlər.",
+  "voiceover": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib. Xəbərə əsasən, nəhəng meşə massivinin əhəmiyyətli qismi sıradan çıxarılıb.",
+  "hashtags": [
+   "#Tayqa",
+   "#Rusiya",
+   "#Çin",
+   "#Ekologiya",
+   "#Meşə"
+  ],
+  "highlight": [
+   "Tayqa meşələrinin",
+   "Rusiya",
+   "Çinə"
+  ],
+  "source_note": "",
+  "source_title": "Rusiyanın Çinə kirayə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin əksər hissəsinin məhv edildiyi Üzə çıxıb. Həmin zonalarda həyata keçirilən təsərrüfat tədbirləri ucbatından nəhəng meşə massivinin əhəmiyyətli qismi yararsız hala salınıb.\n\nBildirilir ki, ağacların kütləvi şəkildə qırılması və digər səbəblər yerli ekologiyaya ağır zərbə vurub. Bu cür halların davam etməsi bölgədə təbii tarazlığın təhlükə altına düşməsinə yol açır. Hal-hazırda böhranın həddi və gözlənilən fəsadlar diqqətlə nəzarətdə saxlanılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T19:22:02.990486+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Çinə icarəyə verilən Rusiya Tayqa meşələrinin əsas hissəsi sıradan çıxarılıb",
+  "summary": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin əksər hissəsinin məhv edildiyi vurğulanır. Bölgədə dərin ekoloji fəsadların yaranması diqqətə çatdırılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Çinə icarəyə verilən Rusiya Tayqa meşələrinin əsas hissəsi sıradan çıxarılıb\n\nRusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin böyük qisminin məhv edildiyi bəyan olunub. Verilən məlumata görə, nəhəng meşə zolağının xeyli hissəsi artıq ortadan qaldırılıb. Bu durum həmin zonada narahatlıq doğuran ekoloji tarazlığın dərəcəsini göz önünə sərir.\n\nEkspertlər baş verən proseslərin gələcəkdə təbiətə necə təsir göstərəcəyini təhlil edirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tayqa #Rusiya #Çin #Ekologiya",
+  "tg_caption": "🚨 Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin əksər hissəsinin məhv edildiyi Üzə çıxıb. Həmin zonalarda həyata keçirilən təsərrüfat tədbirləri ucbatından nəhəng meşə massivinin əhəmiyyətli qismi yararsız hala salınıb.\n\nBildirilir ki, ağacların kütləvi şəkildə qırılması və digər səbəblər yerli ekologiyaya ağır zərbə vurub. Bu cür halların davam etməsi bölgədə təbii tarazlığın təhlükə altına düşməsinə yol açır. Hal-hazırda böhranın həddi və gözlənilən fəsadlar diqqətlə nəzarətdə saxlanılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-232047-u-r",
+  "kind": "reel",
+  "video": "20261213-232047-u-r.mp4",
+  "voiceover": "Rusiyanın Çinə icarəyə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib. Xəbərə əsasən, nəhəng meşə massivinin əhəmiyyətli qismi sıradan çıxarılıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIWPmse7-5CN3e8DywQsaG0BE-pvxktAALNuAACy97wSCfSO0HWIA-mPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Rusiyanın Çinə kirayə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Rusiyanın Çinə kirayə verdiyi Tayqa meşələrinin böyük hissəsi məhv edilib",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261213-232047-u-r.jpg"
  }
 ]
