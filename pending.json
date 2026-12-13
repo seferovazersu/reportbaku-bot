@@ -18374,5 +18374,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261213-231612-u",
+  "kind": "news",
+  "created": "2026-12-13T19:16:12.371721+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIWLWse7bDOoZKoLLUDzXV2SjhMtVb_AAK8uAACy97wSDAlsJi0T02gPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Hindistanda şaxtada partlayış: 60 şaxtaçı yerin altında qalıb",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
