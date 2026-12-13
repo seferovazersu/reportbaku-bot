@@ -19187,5 +19187,31 @@
   "id": "20261213-022059-u-s",
   "kind": "story",
   "image": "posts/20261213-022059-u-s.jpg"
+ },
+ {
+  "id": "20261213-101416-u",
+  "kind": "news",
+  "created": "2026-12-13T06:14:16.646994+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı-Qazax yolunda Türkiyə vətəndaşı qəzaya düşüb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIVuGseN1TZN3_bZihvX47yTWBEEo6xAAKpsQACy97wSBssShzmohrWPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı-Qazax yolunda Türkiyə vətəndaşı qəzaya düşüb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı-Qazax yolunda Türkiyə vətəndaşı qəzaya düşüb",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
