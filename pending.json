@@ -18191,8 +18191,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30,
   "date": "2026-12-13",
   "warn80": false,
@@ -18643,26 +18645,52 @@
   "id": "20261213-233757-u",
   "kind": "news",
   "created": "2026-12-13T19:37:57.006330+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIWTGse9AIgJDxcXLfqD1tyxZfa5gWIAAKOImsby97wSJPlc-n4vzXzAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi",
+  "summary": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "caption_text": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "voiceover": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T19:40:14.770462+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi",
+  "summary": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi\n\nSONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-233757-u-r",
+  "kind": "reel",
+  "video": "20261213-233757-u-r.mp4",
+  "voiceover": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWTGse9AIgJDxcXLfqD1tyxZfa5gWIAAKOImsby97wSJPlc-n4vzXzAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-233757-u-r.jpg"
  }
 ]
