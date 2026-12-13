@@ -1748,7 +1748,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 215,
+  "count": 216,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18413,14 +18413,14 @@
  },
  {
   "created": "2026-12-13T19:16:47.809876+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb",
   "summary": "Hindistanda yerləşən şaxtada partlayış qeydə alınıb. Hadisə nəticəsində altmış şaxtaçı yerin altında qalıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb\n\nHindistanda yerləşən şaxtada partlayış baş verib. Hadisənin nəticəsində altmış şaxtaçı yerin altında qalıb. Xilasetmə və axtarış işləri ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb. Hazırda vəziyyət ciddiliyini qoruyub saxlayır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #partlayış #şaxta",
+  "caption": "Hindistanda şaxtada partlayış baş verib və altmış şaxtaçı yerin altında qalıb\n\nHindistanda yerləşən şaxtada partlayış baş verib. Hadisənin nəticəsində altmış şaxtaçı yerin altında qalıb. Xilasetmə və axtarış işləri ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb. Hazırda vəziyyət ciddiliyini qoruyub saxlayır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/571\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #partlayış #şaxta",
   "tg_caption": "🚨 Hindistanda yerləşən şaxtada güclü partlayış qeydə alınıb. Hadisənin ardından altmış şaxtaçı yerin altında qalıb. Ərazidə vəziyyətin gərgin olaraq qaldığı bildirilir. Axtarış-xilasetmə tədbirləri ilə bağlı hələ ki rəsmi məlumat verilməyib. Hadisənin başvermə səbəbləri araşdırılır.",
   "custom_source": "",
   "src_name": "",
@@ -18435,6 +18435,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261213-231612-u-r.jpg"
+  "cover": "20261213-231612-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/571",
+  "published_at": "2026-12-13T19:19:17.966757+00:00",
+  "instagram_id": "18137393497877670",
+  "permalink": "https://www.instagram.com/reel/Dg5nOGCCDtJ/"
  }
 ]
