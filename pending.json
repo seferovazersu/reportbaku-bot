@@ -19096,7 +19096,12 @@
   "created": "2026-12-13T11:23:18.068360+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV_msegppeUNuhAAHrkOGKA0dbJ5woqgAC2R9rG8ve8EiAj_eP6NemmwEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Zelenski: Ukraynalılar dəstəyə görə hər zaman təşəkkür etməyə borclu deyil",
   "summary": "Ukrayna dövlət başçısı Volodimir Zelenski hərbi əməliyyatların bədəlini xalqın həyatı ilə ödədiklərini söyləyib. O, müttəfiqlərin köməyinə görə hər zaman minnətdarlıq bildirməli olmadıqlarını diqqətə çatdırıb.",
@@ -19117,7 +19122,8 @@
   "source_title": "Zelenskİ: \"Ən yüksək qiyməti xalqımız ödəyir\" - Baku TV",
   "link": "https://baku.tv/dunyaa/zelenski-en-yuksek-qiymeti-xalqimiz-odeyir-baku-tv",
   "sensitive": false,
-  "card_id": 5625
+  "card_id": 5625,
+  "card_sent": true
  },
  {
   "id": "20261213-152318-02",
@@ -19125,7 +19131,12 @@
   "created": "2026-12-13T11:23:18.068360+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV_2segrCyPXacERBDIGlWQ2i2tHzpAALaH2sby97wSKvLReMTvfWtAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Qar və çovğun Türkiyənin 4 bölgəsində 325 yolu bağladı",
   "summary": "Qardağan və sərt hava şəraiti Türkiyənin dörd bölgəsində problemlər yaradıb. Güclü qar və çovğun ucbatından ümumilikdə 325 kənd və qəsəbəyə aparan yollar bağlanıb.",
@@ -19144,7 +19155,8 @@
   "source_title": "Qar və çovğuna görə 325 yaşayış məntəqəsinə gedən yollar bağlandı",
   "link": "https://publika.az/news/avropa/652873.html",
   "sensitive": true,
-  "card_id": 5626
+  "card_id": 5626,
+  "card_sent": true
  },
  {
   "id": "20261213-152318-03",
@@ -19152,7 +19164,12 @@
   "created": "2026-12-13T11:23:18.068360+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWAAFrHoLE7FxwK5BY_KlH84VozAndEQAC2x9rG8ve8EjJyASSxSsN3gEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Cəlilabadda məktəblini “Kamaz” vurdu",
   "summary": "Cəlilabad şəhərinin mərkəzində ağır yük maşını məktəblini əzib. Yaralanan yeniyetmə tibb müəssisəsinə aparılıb, hadisə ilə əlaqədar təhqiqat davam edir.",
@@ -19174,7 +19191,8 @@
   "source_title": "Cəlilabadda məktəblini “Kamaz” vurdu",
   "link": "https://www.qafqazinfo.az/news/detail/celilabadda-mekteblini-kamaz-vurdu-531787",
   "sensitive": true,
-  "card_id": 5627
+  "card_id": 5627,
+  "card_sent": true
  },
  {
   "id": "20261213-152318-04",
@@ -19182,7 +19200,12 @@
   "created": "2026-12-13T11:23:18.068360+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWAWseguw-flKxQM_-N_UAAU6QyMlA-wAC3B9rG8ve8EgLbiUIniQp6AEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Şamaxı rayonunda iki minik maşınının toqquşması nəticəsində iki nəfər yaralanıb",
   "summary": "Muğanlı-İsmayıllı magistralında iki minik avtomobilinin qəzaya uğraması qeydə alınıb. Hadisənin nəticəsində yaralanan iki nəfər tibb müəssisəsinə aparılıb.",
@@ -19204,6 +19227,7 @@
   "source_title": "Şamaxıda ağır yol qəzası",
   "link": "https://news.day.az/azerinews/1881247.html",
   "sensitive": true,
-  "card_id": 5628
+  "card_id": 5628,
+  "card_sent": true
  }
 ]
