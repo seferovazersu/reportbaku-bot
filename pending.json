@@ -1547,7 +1547,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 223,
+  "count": 224,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18914,14 +18914,14 @@
  },
  {
   "created": "2026-12-13T20:21:07.615515+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Sənətkar Balabəy Balabəyov dünyasını dəyişib",
   "summary": "Məşhur sədəf ustası və musiqi alətləri istehsalçısı Balabəy Balabəyov vəfat etmişdir. O, əsəri Parisdə yerləşən Luvr muzeyində nümayiş etdirilən ilkin azərbaycanlı yaradıcı kimi məşhur idi.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Sənətkar Balabəy Balabəyov dünyasını dəyişib\n\nAzərbaycan sənəti və musiqi mədəniyyəti böyük itki ilə qarşılaşıb. Görkəmli musiqi alətləri ustası və sədəf işləmələri üzrə mütəxəssis Balabəy Balabəyov həyatdan köçüb.\n\nMəzun sənətkar Parisdəki Luvr muzeyində əsəri sərgilənən ilk soydaşımız kimi tanınmışdı. Onun yaratdığı nadir musiqi alətləri milli mədəniyyətimizin tanıdılmasında böyük önəm daşıyırdı.\n\nBalabəyovun əsərləri arasında Nizami Gəncəvinin \"Xəmsə\"sindən götürülmüş epizodlarla bəzədilən tar, Məhəmməd Füzulinin irsindən qaynaqlanan kamança və \"Kitabi-Dədə Qorqud\" motivli saz xüsusi seçilirdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BalabəyBalabəyov #Sənət #MusiiqiAlətləri",
+  "caption": "Sənətkar Balabəy Balabəyov dünyasını dəyişib\n\nAzərbaycan sənəti və musiqi mədəniyyəti böyük itki ilə qarşılaşıb. Görkəmli musiqi alətləri ustası və sədəf işləmələri üzrə mütəxəssis Balabəy Balabəyov həyatdan köçüb.\n\nMəzun sənətkar Parisdəki Luvr muzeyində əsəri sərgilənən ilk soydaşımız kimi tanınmışdı. Onun yaratdığı nadir musiqi alətləri milli mədəniyyətimizin tanıdılmasında böyük önəm daşıyırdı.\n\nBalabəyovun əsərləri arasında Nizami Gəncəvinin \"Xəmsə\"sindən götürülmüş epizodlarla bəzədilən tar, Məhəmməd Füzulinin irsindən qaynaqlanan kamança və \"Kitabi-Dədə Qorqud\" motivli saz xüsusi seçilirdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/581\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BalabəyBalabəyov #Sənət #MusiiqiAlətləri",
   "tg_caption": "🏛 Tanınmış sədəf ustası və musiqi alətləri yaradıcısı Balabəy Balabəyov vəfat etmişdir.\n\nUsta Parisdəki Luvr muzeyində əsəri sərgiyə çıxarılan ilk azərbaycanlı kimi tanınırdı. Onun sənətində milli mədəniyyət və ədəbiyyatımızın izlərini daşıyan alətlər əsas yer tuturdu.\n\nMütəxəssis tərəfindən düzəldilən tar Nizami Gəncəvinin \"Xəmsə\"sindən səhnələrə sahib idi. Kamança Füzulinin yaradıcılıq motivləri ilə, saz isə \"Kitabi-Dədə Qorqud\" dastanının elementləri ilə bəzədilmişdi.\n\nBu sənət nümunələri ölkəmizin mədəni irsinin təbliğində mühüm rol oynamışdır.",
   "custom_source": "",
   "src_name": "",
@@ -18936,6 +18936,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-002030-u-r.jpg"
+  "cover": "20261214-002030-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/581",
+  "published_at": "2026-12-13T20:23:25.963166+00:00",
+  "instagram_id": "18144722677617328",
+  "permalink": "https://www.instagram.com/reel/Dg5uji7JSr6/"
  }
 ]
