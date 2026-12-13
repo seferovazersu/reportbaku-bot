@@ -19303,5 +19303,31 @@
   "published_at": "2026-12-13T07:13:16.667098+00:00",
   "instagram_id": "17976737289193218",
   "permalink": ""
+ },
+ {
+  "id": "20261213-151232-u",
+  "kind": "news",
+  "created": "2026-12-13T11:12:32.559547+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İsrailin yeni hökuməti 2023-cü il oktyabrın 7-də Qəzza zolağından İsrailə edilən hücumu araşdırmaq üçün dövlət komissiyası yaradacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV9GsefW3loGFCop7Z_IH7K437O2uFAAK7H2sby97wSFa7FUzifZuBAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İsrailin yeni hökuməti 2023-cü il oktyabrın 7-də Qəzza zolağından İsrailə edilən hücumu ar",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İsrailin yeni hökuməti 2023-cü il oktyabrın 7-də Qəzza zolağından İsrailə edilən hücumu araşdırmaq üçün dövlət komissiya",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
