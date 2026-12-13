@@ -3128,7 +3128,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 210,
+  "count": 211,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -19323,14 +19323,14 @@
  },
  {
   "created": "2026-12-13T11:48:42.267705+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qar və çovğun Türkiyənin 4 bölgəsində 325 yolu bağladı",
   "summary": "Qardağan və sərt hava şəraiti Türkiyənin dörd bölgəsində problemlər yaradıb. Güclü qar və çovğun ucbatından ümumilikdə 325 kənd və qəsəbəyə aparan yollar bağlanıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/avropa/652873.html",
   "sensitive": true,
-  "caption": "Qar və çovğun Türkiyənin 4 bölgəsində 325 yolu bağladı\n\nTürkiyənin Van, Muş, Bitlis və Sivas bölgələrində sərt hava şəraiti müəyyən çətinliklərə səbəb olub. Güclü qar yağması və çovğun üzündən həmin ərazilərdə 325 yaşayış məntəqəsinin gediş-gəlişi kəsilib. Verilən məlumata əsasən, yolların təkrar açılması və nəqliyyatın hərəkətinin bərpası məqsədilə aidiyyəti qurumlar təmizləmə əməliyyatlarını davam etdirirlər. Bölgədə qardan təmizləmə işləri həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #Qar #HavaŞəraiti",
+  "caption": "Qar və çovğun Türkiyənin 4 bölgəsində 325 yolu bağladı\n\nTürkiyənin Van, Muş, Bitlis və Sivas bölgələrində sərt hava şəraiti müəyyən çətinliklərə səbəb olub. Güclü qar yağması və çovğun üzündən həmin ərazilərdə 325 yaşayış məntəqəsinin gediş-gəlişi kəsilib. Verilən məlumata əsasən, yolların təkrar açılması və nəqliyyatın hərəkətinin bərpası məqsədilə aidiyyəti qurumlar təmizləmə əməliyyatlarını davam etdirirlər. Bölgədə qardan təmizləmə işləri həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/564\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #Qar #HavaŞəraiti",
   "tg_caption": "🚨 Türkiyənin dörd bölgəsində əlverişsiz hava şəraiti müəyyən problemlər yaradıb. \n\nVan, Muş, Bitlis və Sivas ərazilərini bürüyən güclü qar ilə çovğun səbəbindən ümumilikdə 325 yaşayış məntəqəsinin yolları bağlanıb. Yaranmış çətinliyin aradan qaldırılması üçün xüsusi briqadalar yolların qardan təmizlənməsi istiqamətində fəaliyyətlərini davam etdirirlər.",
   "custom_source": "",
   "src_name": "Publika",
@@ -19345,6 +19345,11 @@
     "type": "photo"
    }
   ],
-  "cover": "20261213-152318-02-r.jpg"
+  "cover": "20261213-152318-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/564",
+  "published_at": "2026-12-13T12:44:51.975659+00:00",
+  "instagram_id": "18111731069322293",
+  "permalink": "https://www.instagram.com/reel/Dg46EdZvR8j/"
  }
 ]
