@@ -1342,10 +1342,8 @@
   "date": "2026-12-13",
   "warn80": true,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -18746,26 +18744,68 @@
   "id": "20261213-103140-u",
   "kind": "news",
   "created": "2026-12-13T06:31:40.548206+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvət olunması artan beynəlxalq nüfuzunun göstəricisidir\n\nPrezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə bağlı “X” hesabında paylaşım edib.\n\n📌 O bildirib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini bir araya gətirən G20 Zirvəsinə dəvət olunması ölkəmizin beynəlxalq nüfuzunun və qlobal proseslərdə rolunun artdığını göstərir.\n\nHikmət Hacıyev qeyd edib ki, Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan ərazi bütövlüyünü və suverenliyini tam bərpa edib, Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda irəliləyir.\n\n🕊️ Prezidentin köməkçisi paylaşımında Heydər Əliyevin xatirəsini dərin ehtiramla yad edib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVwmseO74pgfJMwE_eZoZGuVD_Sx4XAAIsHmsby97wSGtqNhQDgZJCAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir",
+  "summary": "Prezidentin köməkçisi Hikmət Hacıyev G20 sammitinə dəvətin ölkənin qlobal rolu və nüfuzunun artdığını göstərdiyini bildirib. O, həmçinin Ümummilli Lider Heydər Əliyevin xatirəsini yad edib.",
+  "caption_text": "Prezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə əlaqədar “X” sosial şəbəkəsində paylaşım edib.\n\nO qeyd edib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini birləşdirən G20 Zirvəsinə dəvət edilməsi ölkənin beynəlxalq nüfuzunun və qlobal proseslərdəki rolunun artmasının bariz nümunəsidir.\n\nPaylaşımda, həmçinin Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycanın ərazi bütövlüyü və suverenliyini tam bərpa etdiyi vurğulanıb. Ölkəmizin Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda inamla irəlilədiyi diqqətə çatdırılıb. Prezidentin köməkçisi Ümummilli Liderin xatirəsini dərin ehtiramla yad edib.",
+  "voiceover": "Prezidentin köməkçisi Hikmət Hacıyev Azərbaycanın G20 sammitinə dəvət olunmasının ölkənin beynəlxalq nüfuzunun artdığını göstərdiyini bildirib. O, Prezident İlham Əliyevin rəhbərliyi ilə ərazi bütövlüyünün bərpa olunduğunu və inkişaf yolunda irəlilənildiyini qeyd edib.",
+  "hashtags": [
+   "#HikmətHacıyev",
+   "#G20",
+   "#Azərbaycan",
+   "#HeydərƏliyev",
+   "#Prezident"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvət olunması artan beynəlxalq nüfuzunun göstə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Hikmət Hacıyev",
+   "G20"
+  ],
   "source_note": "",
   "source_title": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvət olunması artan beynəlxalq nüfuzunun göstəricisidir\n\nPrezidentin köməkçi",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Prezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə bağlı “X” hesabında paylaşım edib.\n\nO bildirib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini bir araya gətirən G20 Zirvəsinə dəvət olunması ölkəmizin beynəlxalq nüfuzunun və qlobal proseslərdə rolunun artdığını göstərir.\n\nPaylaşımda qeyd olunub ki, Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan ərazi bütövlüyünü və suverenliyini tam bərpa edib. Ölkəmiz Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda irəliləməyə davam edir.\n\nPrezidentin köməkçisi paylaşımında Heydər Əliyevin xatirəsini dərin ehtiramla yad edib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-13T06:33:58.803776+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir",
+  "summary": "Prezidentin köməkçisi Hikmət Hacıyev G20 sammitinə dəvətin ölkənin qlobal rolu və nüfuzunun artdığını göstərdiyini bildirib. O, həmçinin Ümummilli Lider Heydər Əliyevin xatirəsini yad edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir\n\nPrezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə əlaqədar “X” sosial şəbəkəsində paylaşım edib.\n\nO qeyd edib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini birləşdirən G20 Zirvəsinə dəvət edilməsi ölkənin beynəlxalq nüfuzunun və qlobal proseslərdəki rolunun artmasının bariz nümunəsidir.\n\nPaylaşımda, həmçinin Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycanın ərazi bütövlüyü və suverenliyini tam bərpa etdiyi vurğulanıb. Ölkəmizin Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda inamla irəlilədiyi diqqətə çatdırılıb. Prezidentin köməkçisi Ümummilli Liderin xatirəsini dərin ehtiramla yad edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #HikmətHacıyev #G20 #HeydərƏliyev #Prezident",
+  "tg_caption": "🏛 Prezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə bağlı “X” hesabında paylaşım edib.\n\nO bildirib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini bir araya gətirən G20 Zirvəsinə dəvət olunması ölkəmizin beynəlxalq nüfuzunun və qlobal proseslərdə rolunun artdığını göstərir.\n\nPaylaşımda qeyd olunub ki, Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan ərazi bütövlüyünü və suverenliyini tam bərpa edib. Ölkəmiz Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda irəliləməyə davam edir.\n\nPrezidentin köməkçisi paylaşımında Heydər Əliyevin xatirəsini dərin ehtiramla yad edib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-103140-u-p",
+  "kind": "post",
+  "image": "posts/20261213-103140-u-p.jpg"
+ },
+ {
+  "created": "2026-12-13T06:33:58.803776+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir",
+  "summary": "Prezidentin köməkçisi Hikmət Hacıyev G20 sammitinə dəvətin ölkənin qlobal rolu və nüfuzunun artdığını göstərdiyini bildirib. O, həmçinin Ümummilli Lider Heydər Əliyevin xatirəsini yad edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Hikmət Hacıyev: Azərbaycanın G20 sammitinə dəvəti beynəlxalq nüfuzun göstəricisidir\n\nPrezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə əlaqədar “X” sosial şəbəkəsində paylaşım edib.\n\nO qeyd edib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini birləşdirən G20 Zirvəsinə dəvət edilməsi ölkənin beynəlxalq nüfuzunun və qlobal proseslərdəki rolunun artmasının bariz nümunəsidir.\n\nPaylaşımda, həmçinin Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycanın ərazi bütövlüyü və suverenliyini tam bərpa etdiyi vurğulanıb. Ölkəmizin Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda inamla irəlilədiyi diqqətə çatdırılıb. Prezidentin köməkçisi Ümummilli Liderin xatirəsini dərin ehtiramla yad edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #HikmətHacıyev #G20 #HeydərƏliyev #Prezident",
+  "tg_caption": "🏛 Prezidentin köməkçisi Hikmət Hacıyev Ümummilli Lider Heydər Əliyevin vəfatının ildönümü ilə bağlı “X” hesabında paylaşım edib.\n\nO bildirib ki, Azərbaycanın dünya iqtisadiyyatının aparıcı dövlətlərini bir araya gətirən G20 Zirvəsinə dəvət olunması ölkəmizin beynəlxalq nüfuzunun və qlobal proseslərdə rolunun artdığını göstərir.\n\nPaylaşımda qeyd olunub ki, Prezident İlham Əliyevin rəhbərliyi ilə Azərbaycan ərazi bütövlüyünü və suverenliyini tam bərpa edib. Ölkəmiz Ulu Öndərin dövlətçilik irsinə sadiq qalaraq inkişaf yolunda irəliləməyə davam edir.\n\nPrezidentin köməkçisi paylaşımında Heydər Əliyevin xatirəsini dərin ehtiramla yad edib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-103140-u-s",
+  "kind": "story",
+  "image": "posts/20261213-103140-u-s.jpg"
  }
 ]
