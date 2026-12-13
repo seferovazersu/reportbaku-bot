@@ -18697,26 +18697,101 @@
   "id": "20261213-234241-u",
   "kind": "news",
   "created": "2026-12-13T19:42:41.321234+00:00",
+  "status": "built",
+  "custom": true,
+  "raw_text": "",
+  "media": [],
+  "category": "SAĞLAMLIQ",
+  "headline": "ABŞ-də çoxsaylı mutasiyalara uğrayan yeni COVID-19 variantı aşkarlandı",
+  "summary": "Amerika Birləşmiş Ştatlarında çox sayda mutasiyaya məruz qalan yeni növ COVID-19 ştamı qeydə alınıb. Yeni virus variantı ölkənin 30 ştatında aşkarlanıb.",
+  "caption_text": "Amerika Birləşmiş Ştatlarında yeni növ COVID-19 ştamı aşkarlanıb. Aparılan araşdırmalar nəticəsində virusun çox sayda mutasiyaya uğradığı müəyyən edilib.\n\nYeni variantın yayılması ölkə miqyasında diqqət çəkib. Hazırda bu ştamla bağlı yoluxma halları ABŞ-nin 30 ştatında qeydə alınıb. Səhiyyə sahəsində vəziyyət izlənilir.",
+  "voiceover": "ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı aşkar edilib. Virus ölkənin 30 ştatında qeydə alınıb.",
+  "hashtags": [
+   "#COVID19",
+   "#ABŞ",
+   "#Səhiyyə",
+   "#Virus"
+  ],
+  "highlight": [
+   "ABŞ",
+   "COVID-19"
+  ],
+  "source_note": "",
+  "source_title": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edilib.\n30 ştatda yoluxma halı qey",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏥 Amerika Birləşmiş Ştatlarında yeni növ COVID-19 ştamı aşkarlanıb. Yeni virus variantının çox sayda mutasiyaya məruz qaldığı müəyyən edilib.\n\nMəlumata əsasən, yeni ştamin yayılması ölkə ərazisini əhatə edib. Hazırda bu virus variantı ilə bağlı yoluxma halları ABŞ-nin 30 ştatında qeydə alınıb. Mütəxəssislər vəziyyəti izləyir və yeni ştamin xüsusiyyətlərini öyrənirlər. Səhiyyə qurumları tərəfindən müvafiq tədbirlər görülür.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261213-234325-u",
+  "kind": "news",
+  "created": "2026-12-13T19:43:25.735442+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edilib.\n30 ştatda yoluxma halı qeydə alınıb.",
+  "raw_text": "Prezident İlham Əliyev Mayamidə bp-nin baş icraçı direktoru Meq O’Nil ilə görüşüb.\n\nGörüşdə SOCAR ilə bp arasında 30 ildən artıq davam edən əməkdaşlıq, Azərbaycanda və işğaldan azad edilmiş ərazilərdə həyata keçirilən enerji və bərpaolunan enerji layihələri müzakirə olunub.\n\nGörüşdən sonra SOCAR və bp arasında ABŞ-nin Luiziana ştatında səkkiz qaz quyusunun birgə işlənilməsi ilə bağlı saziş və Çərçivə Sazişi imzalanıb.",
   "media": [
    {
-    "file_id": "AgACAgIAAxkBAAIWTGse9AIgJDxcXLfqD1tyxZfa5gWIAAKOImsby97wSJPlc-n4vzXzAQADAgADdwADPQQ",
+    "file_id": "AgACAgIAAxkBAAIWU2se9VJjJk2CreFdbVS-WzgaNgWOAALyImsby97wSO5mWzigwqawAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIWVGse9VKOx2YedpGdAnBlidgx2c80AALzImsby97wSEW6BHSjKyKoAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIWVWse9VJGf2Fv2MmT-sVNfjQooBVqAAL0Imsby97wSGiXT-Qyq3ZNAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIWVmse9VKxtNAWnQRjIPw3IoIHoHkzAAL1Imsby97wSPtFaaqNMf8QAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edil",
+  "headline": "Prezident İlham Əliyev Mayamidə bp-nin baş icraçı direktoru Meq O’Nil ilə görüşüb.\n\nGörüşd",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
-  "source_title": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edilib.\n30 ştatda yoluxma halı qey",
+  "source_title": "Prezident İlham Əliyev Mayamidə bp-nin baş icraçı direktoru Meq O’Nil ilə görüşüb.\n\nGörüşdə SOCAR ilə bp arasında 30 ild",
   "link": "",
   "sensitive": false,
+  "groups": [
+   "14377527952695778"
+  ],
   "card_sent": true
+ },
+ {
+  "created": "2026-12-13T19:43:38.337463+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "ABŞ-də çoxsaylı mutasiyalara uğrayan yeni COVID-19 variantı aşkarlandı",
+  "summary": "Amerika Birləşmiş Ştatlarında çox sayda mutasiyaya məruz qalan yeni növ COVID-19 ştamı qeydə alınıb. Yeni virus variantı ölkənin 30 ştatında aşkarlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "ABŞ-də çoxsaylı mutasiyalara uğrayan yeni COVID-19 variantı aşkarlandı\n\nAmerika Birləşmiş Ştatlarında yeni növ COVID-19 ştamı aşkarlanıb. Aparılan araşdırmalar nəticəsində virusun çox sayda mutasiyaya uğradığı müəyyən edilib.\n\nYeni variantın yayılması ölkə miqyasında diqqət çəkib. Hazırda bu ştamla bağlı yoluxma halları ABŞ-nin 30 ştatında qeydə alınıb. Səhiyyə sahəsində vəziyyət izlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #COVID19 #ABŞ #Səhiyyə #Virus",
+  "tg_caption": "🏥 Amerika Birləşmiş Ştatlarında yeni növ COVID-19 ştamı aşkarlanıb. Yeni virus variantının çox sayda mutasiyaya məruz qaldığı müəyyən edilib.\n\nMəlumata əsasən, yeni ştamin yayılması ölkə ərazisini əhatə edib. Hazırda bu virus variantı ilə bağlı yoluxma halları ABŞ-nin 30 ştatında qeydə alınıb. Mütəxəssislər vəziyyəti izləyir və yeni ştamin xüsusiyyətlərini öyrənirlər. Səhiyyə qurumları tərəfindən müvafiq tədbirlər görülür.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261213-234241-u-r",
+  "kind": "reel",
+  "video": "20261213-234241-u-r.mp4",
+  "voiceover": "ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı aşkar edilib. Virus ölkənin 30 ştatında qeydə alınıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWTGse9AIgJDxcXLfqD1tyxZfa5gWIAAKOImsby97wSJPlc-n4vzXzAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-234241-u-r.jpg"
  }
 ]
