@@ -1234,9 +1234,11 @@
   "created": "2026-12-06T17:57:26.353548+00:00",
   "date": "2026-12-13",
   "warn80": true,
-  "warn100": false,
-  "count": 0,
-  "by": {},
+  "warn100": true,
+  "count": 15,
+  "by": {
+   "reel": 15
+  },
   "limit": 30
  },
  {
@@ -18911,7 +18913,7 @@
   "id": "20261213-105749-01",
   "kind": "news",
   "created": "2026-12-13T06:57:49.057992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İDMAN",
@@ -18936,13 +18938,18 @@
   "source_title": "Azərbaycan Basketbol Liqasında bu gün IX turun daha bir oyunu təşkil olunacaq",
   "link": "https://sesqazeti.az/news/sport/1380279.html",
   "sensitive": false,
-  "card_id": 5589
+  "card_id": 5589,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261213-105749-02",
   "kind": "news",
   "created": "2026-12-13T06:57:49.057992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -18964,13 +18971,18 @@
   "source_title": "Yağış yağacaq, yollar buz bağlayacaq",
   "link": "https://publika.az/news/ekologiya2/652743.html",
   "sensitive": false,
-  "card_id": 5590
+  "card_id": 5590,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261213-105749-03",
   "kind": "news",
   "created": "2026-12-13T06:57:49.057992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -18993,13 +19005,18 @@
   "source_title": "В Грузии обрушилась крыша здания,",
   "link": "https://news.day.az/world/1881236.html",
   "sensitive": true,
-  "card_id": 5591
+  "card_id": 5591,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261213-105749-04",
   "kind": "news",
   "created": "2026-12-13T06:57:49.057992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -19023,13 +19040,18 @@
   "source_title": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib",
   "link": "https://apa.az/asia/iran-itirilmis-hava-hucumundan-mudafie-sistemleri-berpa-edilib-1022083",
   "sensitive": true,
-  "card_id": 5592
+  "card_id": 5592,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261213-105749-05",
   "kind": "news",
   "created": "2026-12-13T06:57:49.057992+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -19052,6 +19074,141 @@
   "source_title": "Əli Əsədov Rusiyada təhsil aldığı universitetdə olub",
   "link": "https://www.qafqazinfo.az/news/detail/eli-esedov-rusiyada-tehsil-aldigi-universitetde-olub-fotolar-531775",
   "sensitive": false,
-  "card_id": 5593
+  "card_id": 5593,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-13T07:03:28.083496+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Bu gün Azərbaycan Basketbol Liqasında \"Ordu\" ilə \"Neftçi\" üz-üzə gələcək",
+  "summary": "Azərbaycan Basketbol Liqasının IX turu çərçivəsində \"Ordu\" və \"Neftçi\" klubları qarşılaşacaqlar. Matç saat 15:00-da Bakı İdman Sarayında başlayacaq.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sesqazeti.az/news/sport/1380279.html",
+  "sensitive": false,
+  "caption": "Bu gün Azərbaycan Basketbol Liqasında \"Ordu\" ilə \"Neftçi\" üz-üzə gələcək\n\nBu gün Azərbaycan Basketbol Liqasında IX turunun növbəti matçı keçiriləcək. Günün tək oyunu çərçivəsində \"Ordu\" və \"Neftçi\" kollektivləri meydana çıxacaqlar. Görüş Bakı İdman Sarayında saat 15:00-da baş tutacaq. Hazırda turnir cədvəlində 15 xalı olan \"Neftçi\" liderdir, 10 xalı olan \"Ordu\" isə yeddinci yerdə qərarlaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #basketbol #abl #ordu #neftçi",
+  "tg_caption": "🏀 Azərbaycan Basketbol Liqasında bu gün IX turun növbəti görüşü baş tutacaq.\n\nGünün yeganə matçında \"Ordu\" və \"Neftçi\" komandaları münasibətləri aydınlaşdıracaqlar. Qarşılaşma Bakı İdman Sarayında saat 15:00-da keçiriləcək.\n\nXatırladaq ki, turnir cədvəlinin zirvəsində 15 xalla \"Neftçi\" qərarlaşıb. \"Ordu\" isə 10 xalla yeddinci pillənin sahibidir.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261213-105749-01-r",
+  "kind": "reel",
+  "video": "20261213-105749-01-r.mp4",
+  "voiceover": "Bu gün Azərbaycan Basketbol Liqasında IX turun növbəti oyunu baş tutacaq. Günün yeganə qarşılaşmasında \"Ordu\" və \"Neftçi\" klubları münasibətlərini aydınlaşdıracaqlar. Matç Bakı İdman Sarayında saat 15:00-da təşkil olunacaq.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV22seQhKQSFgHeivTtT8_6fy7jaZfAAI8Hmsby97wSAKx8RWAVkqsAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-105749-01-r.jpg"
+ },
+ {
+  "created": "2026-12-13T07:03:48.189003+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Dekabrın 13-də bəzi dağlıq zonalarda yollar buzlu olacaq",
+  "summary": "Ölkəmizdə dekabrın 13-nə keçən gecə və səhər saatlarında ayrı-ayrı dağlıq rayonlarda yolların buz bağlayacağı proqnozlaşdırılır. Paytaxtda və Abşeron yarımadasında dəyişkən buludluluq müşahidə olunacağı, gecə və səhər paytaxtətrafı zonalarda yağıntı düşəcəyi istisna edilmir.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/ekologiya2/652743.html",
+  "sensitive": false,
+  "caption": "Dekabrın 13-də bəzi dağlıq zonalarda yollar buzlu olacaq\n\nAzərbaycanda dekabrın 13 tarixinə olan meteoroloji proqnoz elan edilib. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, həmin tarixdə gecə və səhər saatlarında bəzi dağlıq guşələrdə yollarda buzlaşma qeydə alınacaq. Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, vaxtaşırı tutulacağı və ümumən yağmursuz keçəcəyi proqnozlaşdırılır. Ancaq gecə və səhər bəzi şəhərətrafı məntəqələrdə yağış yağmaq ehtimalı mövcuddur. Mülayim cənub-qərb küləyi üstünlük təşkil edəcək, temperatur gecə 3-6, gündüz 8-11 dərəcə isti olacaq. Bölgələrdə isə havanın əsasən yağmursuz olacağı, gecə və səhər bəzi yerlərdə duman düşəcəyi gözlənilir. Dağlıq ərazilərdə havanın temperaturu gecə 5-10 dərəcə şaxta, gündüz 3 dərəcə şaxtadan 2 dərəcəyədək isti olaraq qeydə alınacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #havaproqnozu #azerbaycan #baki",
+  "tg_caption": "🌦 Dekabrın 13-də respublikamızın bəzi dağlıq rayonlarında yollar buz bağlayacaq.\n\nMilli Hidrometeorologiya Xidmətinin yaydığı məlumata görə, paytaxtda və Abşeron yarımadasında hava dəyişkən buludlu olacaq, əsasən yağmursuz keçəcək. Gecə və səhər saatlarında bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimal olunur. Şəhərdə mülayim cənub-qərb küləyi əsəcək, temperatur gecə 3-6, gündüz isə 8-11 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 767 millimetr civə sütunundan 761 millimetrə düşəcək, nisbi rütubət 60-70 faizə bərabər olacaq.\n\nÖlkənin digər bölgələrində hava əsasən yağıntısız olacaq, gecə və səhər duman müşahidə ediləcək. Rayonlarda havanın temperaturunun gecə 3 dərəcə şaxtadan 2 dərəcəyədək isti, gündüz 8-13 dərəcə isti, dağlıq zonada isə gecə 5-10 dərəcə şaxta, gündüz 3 dərəcə şaxtadan 2 dərəcəyədək isti olacağı gözlənilir.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261213-105749-02-r",
+  "kind": "reel",
+  "video": "20261213-105749-02-r.mp4",
+  "voiceover": "Dekabrın 13-də gecə və səhər bəzi dağlıq yerlərdə yollarda buzlaşma olacaq. Bakıda və Abşeron yarımadasında buludluluğun dəyişkən olacağı, gecə ilə səhər şəhərətrafı sahələrdə yağış yağacağı ehtimalı var. Bölgələrdə havanın əsasən yağmursuz keçəcəyi, gecə və səhər duman yaranacağı gözlənilir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV3GseQihEboBeFggY5oIPxUMRx7ggAAI9Hmsby97wSJdrzgGI3EYHAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-105749-02-r.jpg"
+ },
+ {
+  "created": "2026-12-13T07:04:11.733704+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Gürcüstanda supermarketin dam örtüyünün çökməsi nəticəsində həlak olanların sayı iki nəfərə çatıb",
+  "summary": "Keda qəsəbəsində baş verən qəza zamanı dağıntıların altından növbəti meyit tapılıb. Axtarış-xilasetmə işlərinin yekunlaşdığı, beş nəfərin isə xəstəxanada müalicə olunduğu bildirilir.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/world/1881236.html",
+  "sensitive": true,
+  "caption": "Gürcüstanda supermarketin dam örtüyünün çökməsi nəticəsində həlak olanların sayı iki nəfərə çatıb\n\nGürcüstanın Keda qəsəbəsində obyektin damının uçması ilə nəticələnən hadisə qurbanlarının sayı artdı. On saat çəkən axtarış və xilasetmə tədbirlərindən sonra dağıntıların altından daha bir şəxsin meyiti aşkarlandı. Keda qəsəbəsinin meri Mamuka Turmanidze işlərin başa çatdığını elan edib. Onun bildirdiyinə görə, qəza səbəbindən ümumilikdə iki nəfər dünyasını dəyişib. Yaralanan beş nəfər, o cümlədən iki yeniyetmə hazırda xəstəxanada müalicə alır. Daxili İşlər Nazirliyi hadisənin başvermə səbəblərini araşdırmağa başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gürcüstan #Xəbərlər",
+  "tg_caption": "🚨 Gürcüstanda tikilinin damının çökməsi nəticəsində canına olanların sayı iki nəfərə çatıb.\n\nKeda şəhərində qeydə alınan bədbəxt hadisədən sonra aparılan on saatlıq axtarış-xilasetmə əməliyyatı yekunlaşıb. Xilasedicilər dağıntılar arasından daha bir cəsəd çıxarıblar. Bir qədər əvvəl isə gənc qadının meyiti tapılmışdı.\n\nKeda şəhərinin meri Mamuka Turmanidze bildirib: \"Kəskin təəssüf ki, hadisə nəticəsində iki nəfər həyatını itirib. İki nəfəri azyaşlı olmaqla beş nəfər xəstəxanada müalicə alır\". \n\nFaktla bağlı Daxili İşlər Nazirliyi tərəfindən təhqiqat aparılır.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261213-105749-03-r",
+  "kind": "reel",
+  "video": "20261213-105749-03-r.mp4",
+  "voiceover": "Gürcüstanda binanın damının uçması qurbanlarının sayı iki nəfərə yüksəlib. On saat davam edən axtarışlardan sonra dağıntıların altından daha bir cəsəd çıxarılıb. Meriya rəsmisi açıqlayıb ki, hadisə zamanı iki nəfər ölüb, beş nəfər isə tibb müəssisəsində müalicə olunur. Məsələ ilə əlaqədar araşdırma aparılır.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV3WseQn4Jqn1dnPg3Oo5fFwGtG_OzAAI-Hmsby97wSBqsghuGQLCtAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-105749-03-r.jpg"
+ },
+ {
+  "created": "2026-12-13T07:04:35.815218+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib",
+  "summary": "İranın müharibədə sıradan çıxan hava hücumundan müdafiə sistemləri yenidən qurulub. Ölkə yerli istehsal olan yeni müdafiə vasitələrinin hazırlanmasını sürətləndirib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/asia/iran-itirilmis-hava-hucumundan-mudafie-sistemleri-berpa-edilib-1022083",
+  "sensitive": true,
+  "caption": "İran: İtirilmiş hava hücumundan müdafiə sistemləri bərpa edilib\n\nİranın müharibə zamanı sıradan çıxan bütün hava hücumundan müdafiə sistemləri və avadanlıqları tam şəkildə bərpa olunub. Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı Əlirza Elhami bildirib ki, ölkə daxildə yeni müdafiə sistemlərinin istehsalını və yerləşdirilməsini sürətləndirib. Onun sözlərinə görə, bu texnologiyalar artıq real döyüş şəraitində sınaqdan keçirilib. Qurğuların hazırlanmasında Müdafiə Nazirliyinin mütəxəssisləri, hərbi sənaye müəssisələri və elmi şirkətlər yaxından iştirak ediblər. General iddia edib ki, ölkənin müdafiə kompleksi tamamilə yerli istehsala əsaslanır və istənilən itirilmiş avadanlıq qısa müddətdə yenidən yığıla bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #HavaHücumundanMüdafiə #Ordu #HərbiSənaye",
+  "tg_caption": "🛡 İranın müharibə nəticəsində məhv edilən bütün hava hücumundan müdafiə sistemləri və avadanlıqları tamamilə bərpa edilib.\n\nİranın Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı, briqada generalı Əlirza Elhami bildirib ki, ölkə yerli istehsal olan yeni müdafiə sistemlərinin istehsalı və əraziyə yerləşdirilməsi prosesini sürətləndirib. Onun sözlərinə görə, bu sistemlər artıq real döyüş şəraitində sınaqdan keçirilib. Avadanlıqların hazırlanmasında Müdafiə Nazirliyinin mütəxəssisləri, hərbi sənaye müəssisələri və elmi qurumlar iştirak ediblər.\n\nİranlı general ölkənin müdafiə sistemlərinin tamamilə daxili istehsala əsaslandığını və istənilən itirilmiş texnikanın qısa müddətdə yenidən hazırlana biləcəyini iddia edib.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261213-105749-04-r",
+  "kind": "reel",
+  "video": "20261213-105749-04-r.mp4",
+  "voiceover": "İranın müharibədə sıradan çıxan hava hücumundan müdafiə sistemləri bərpa edilib. Xatəm əl-Ənbiya Birgə Hava Hücumundan Müdafiə Qərargahının komandanı Əlirza Elhami bildirib ki, ölkə yerli istehsal olan yeni müdafiə sistemlərinin yaradılmasını sürətləndirib. Onun sözlərinə görə, həmin sistemlər döyüş şəraitində sınaqdan keçirilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV3mseQrvG4bjpYYCl5HOlXo2o33g-AAJAHmsby97wSD2kgrgUOo9pAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-105749-04-r.jpg"
+ },
+ {
+  "created": "2026-12-13T07:04:53.278480+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Baş nazir Əli Əsədov məzunu olduğu universitetdə olub",
+  "summary": "Azərbaycanın Baş naziri Əli Əsədov Moskvada səfərdə olarkən məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Baş naziri rektor İvan Lobanov qarşılayıb və o, təhsil aldığı illəri xatırlayaraq azərbaycanlı tələbələrlə görüşüb.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/eli-esedov-rusiyada-tehsil-aldigi-universitetde-olub-fotolar-531775",
+  "sensitive": false,
+  "caption": "Baş nazir Əli Əsədov məzunu olduğu universitetdə olub\n\nAzərbaycan Respublikasının Baş naziri Əli Əsədov MDB Hökumət Başçıları Şurasının iclasında iştirak etmək üçün Moskvada olduğu müddətdə məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Səfər çərçivəsində Baş naziri universitetin rektoru İvan Lobanov qarşılayıb. Əli Əsədov 1974–1978-ci illərdə təhsil aldığı ali məktəbdəki illərini xatırlayıb, əvvəllər tanıdığı yerləri gəzib və universitetdəki yeniliklərlə tanış olub. Görüş zamanı Baş nazir ali məktəbdə təhsil alan 50-yə yaxın azərbaycanlı tələbə ilə də bir araya gəlib. O, gənclərə uğurlar arzulayıb və təhsil illərinin əhəmiyyətindən danışıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ƏliƏsədov #PlexanovUniversiteti #Moskva",
+  "tg_caption": "🏛 Azərbaycan Respublikasının Baş naziri Əli Əsədov Moskvaya səfəri çərçivəsində məzunu olduğu Plexanov adına Rusiya İqtisad Universitetində olub.\n\nUniversitetin rektoru İvan Lobanovun qarşıladığı Baş nazir 1974–1978-ci illərdə təhsil aldığı ali məktəbdə tələbəlik illərinin xatirələrini təzələyib. Səfər zamanı ona universitetin Situasiya Mərkəzində görülən işlər və həyata keçirilən layihələr təqdim edilib.\n\nƏli Əsədov ali məktəbdə təhsil alan azərbaycanlı tələbələrlə də görüşüb. Tələbələr qarşısında çıxış edən Baş nazir gənclərə vaxtlarından səmərəli istifadə etməyi və çalışqan olmağı tövsiyə edib. Rektor İvan Lobanov isə yüksək dövlət vəzifəsi tutan məzunu universitetdə görməkdən məmnun olduqlarını bildirib.",
+  "custom_source": "",
+  "src_name": "Qafqazinfo",
+  "id": "20261213-105749-05-r",
+  "kind": "reel",
+  "video": "20261213-105749-05-r.mp4",
+  "voiceover": "Baş nazir Əli Əsədov Moskvada məzunu olduğu Plexanov adına Rusiya İqtisad Universitetini ziyarət edib. Rektor İvan Lobanovun qarşıladığı Baş nazir tələbəlik illərini xatırlayıb və ali məktəbdə təhsil alan azərbaycanlı tələbələrlə görüşüb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIV32seQtsCP-GoMtiR1qxZ-n4uewdSAAJCHmsby97wSA0yQfTKbrywAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261213-105749-05-r.jpg"
  }
 ]
