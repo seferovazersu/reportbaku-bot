@@ -19076,5 +19076,31 @@
   "published_at": "2026-12-13T19:53:55.692949+00:00",
   "instagram_id": "17900688912615693",
   "permalink": ""
+ },
+ {
+  "id": "20261214-002030-u",
+  "kind": "news",
+  "created": "2026-12-13T20:20:30.759034+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanlı musiqi alətləri ustası və sədəf işləmə sənətkarı Balabəy Balabəyov vəfat edib.\n\nO, Parisdəki Luvr muzeyində əsəri nümayiş etdirilən ilk azərbaycanlı sənətkar kimi tanınıb.\n\nBalabəy Balabəyovun yaradıcılığında Azərbaycan ədəbiyyatının və mədəniyyətinin izlərini daşıyan musiqi alətləri xüsusi yer tutub. Onun hazırladığı tar Nizami Gəncəvinin \"Xəmsə\"sindən səhnələrlə, kamança Füzulinin yaradıcılığından ilhamlanan obrazlarla, saz isə \"Kitabi-Dədə Qorqud\" dastanlarından motivlərlə bəzədilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWbWse_fFwaUB7AcV4Hp9t-ReWUAABOgACpx1rG8ve-EhNvOn3EIQWKQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanlı musiqi alətləri ustası və sədəf işləmə sənətkarı Balabəy Balabəyov vəfat edib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanlı musiqi alətləri ustası və sədəf işləmə sənətkarı Balabəy Balabəyov vəfat edib.\n\nO, Parisdəki Luvr muzeyində",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
