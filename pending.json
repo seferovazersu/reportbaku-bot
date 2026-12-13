@@ -3522,7 +3522,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 196,
+  "count": 197,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -18646,14 +18646,14 @@
  },
  {
   "created": "2026-12-13T06:21:07.751819+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakı-Qazax magistralında Türkiyə vətəndaşı qəzaya uğrayıb",
   "summary": "Bakı-Qazax şossesində Türkiyə vətəndaşının iştirakı ilə qəza baş verib. Hadisənin digər detalları hələlik bəlli deyil.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakı-Qazax magistralında Türkiyə vətəndaşı qəzaya uğrayıb\n\nBakı-Qazax istiqamətində yol qəzası qeydə alınıb.\n\nMəlumata görə, insident zamanı Türkiyə vətəndaşı xəsarət alıb. Qəzanın səbəbləri və təfərrüatları barədə hələlik rəsmi açıqlama yoxdur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakıQazaxYolu #YolQəzası",
+  "caption": "Bakı-Qazax magistralında Türkiyə vətəndaşı qəzaya uğrayıb\n\nBakı-Qazax istiqamətində yol qəzası qeydə alınıb.\n\nMəlumata görə, insident zamanı Türkiyə vətəndaşı xəsarət alıb. Qəzanın səbəbləri və təfərrüatları barədə hələlik rəsmi açıqlama yoxdur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/550\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakıQazaxYolu #YolQəzası",
   "tg_caption": "🚨 Bakı-Qazax avtomobil yolunda yol-nəqliyyat hadisəsi baş verib.\n\nQəza nəticəsində Türkiyə vətəndaşı zərər çəkib. Hadisənin hansı səbəbdən yaranması və yaralının durumu haqqında hələlik ətraflı məlumat mövcud deyil. Məsələ ilə əlaqədar müvafiq qurumlar tərəfindən araşdırma aparılır.",
   "custom_source": "",
   "src_name": "",
@@ -18668,6 +18668,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261213-101416-u-r.jpg"
+  "cover": "20261213-101416-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/550",
+  "published_at": "2026-12-13T06:23:38.496738+00:00",
+  "instagram_id": "18137287052501669",
+  "permalink": "https://www.instagram.com/reel/Dg4OdEpAGXY/"
  }
 ]
