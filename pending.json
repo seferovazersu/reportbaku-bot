@@ -18669,7 +18669,7 @@
  },
  {
   "created": "2026-12-13T19:40:14.770462+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi",
   "summary": "SONDAKİKA | ABD'de çok sayıda mutasyona uğramış yeni COVID-19 varyantı tespit edildi.\n\n30 Eyalette vaka bildirildi.",
@@ -18692,5 +18692,31 @@
    }
   ],
   "cover": "20261213-233757-u-r.jpg"
+ },
+ {
+  "id": "20261213-234241-u",
+  "kind": "news",
+  "created": "2026-12-13T19:42:41.321234+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edilib.\n30 ştatda yoluxma halı qeydə alınıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWTGse9AIgJDxcXLfqD1tyxZfa5gWIAAKOImsby97wSJPlc-n4vzXzAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edil",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "SON DƏQİQƏ | ABŞ-də çox sayda mutasiyaya uğramış yeni COVID-19 ştamı (variantı) aşkar edilib.\n30 ştatda yoluxma halı qey",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
