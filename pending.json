@@ -17463,7 +17463,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 3,
+  "count": 4,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17751,24 +17751,29 @@
  },
  {
   "created": "2026-12-14T11:55:17.854838+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Pяra kəndlərə müəllim təyin olunmasa, məsafəli təhsilə keçid edə bilərik",
   "summary": "Təhsil sahəsinin mütəxəssisi Elmin Nuri yerlərdə və kənar kəndlərdə pedaqoq qıtlığının böyük bir çətinlik yaratdığını vurğulayıb. Onun dediklərinə görə, kadr çatışmazlığı üzündən bir müəllimin birdən çox kənd məktəbində fəaliyyət göstərməsinə şərait yaradılıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Pяra kəndlərə müəllim təyin olunmasa, məsafəli təhsilə keçid edə bilərik\n\nTəhsil sahəsinin mütəxəssisi Elmin Nuri yerlərdə və kənar kəndlərdə pedaqoq qıtlığının böyük bir çətinlik yaratdığını vurğulayıb. Ekspert diqqətə çatdırıb ki, müəllimlərin bölgə və kəndlərdə çalışmaqdan yayınması üzündən müəyyən yerlərdə kadr boşluğu meydana gəlib. Hətta bir müəllimin bir neçə kənddə dərs deməsinə icazə verilməsi də böhranın həddini açıq göstərir. Mütəxəssis əlavə edib ki, bu mənzərə dəyişməzsə, qarşıdakı dönəmdə distant təhsil üsuluna baş vurmalı olacağıq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #Müəllim #Bölgələr #DistantTəhsil",
+  "caption": "Pяra kəndlərə müəllim təyin olunmasa, məsafəli təhsilə keçid edə bilərik\n\nTəhsil sahəsinin mütəxəssisi Elmin Nuri yerlərdə və kənar kəndlərdə pedaqoq qıtlığının böyük bir çətinlik yaratdığını vurğulayıb. Ekspert diqqətə çatdırıb ki, müəllimlərin bölgə və kəndlərdə çalışmaqdan yayınması üzündən müəyyən yerlərdə kadr boşluğu meydana gəlib. Hətta bir müəllimin bir neçə kənddə dərs deməsinə icazə verilməsi də böhranın həddini açıq göstərir. Mütəxəssis əlavə edib ki, bu mənzərə dəyişməzsə, qarşıdakı dönəmdə distant təhsil üsuluna baş vurmalı olacağıq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/593\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #Müəllim #Bölgələr #DistantTəhsil",
   "tg_caption": "🏫 Təhsil sahəsinin mütəxəssisi Elmin Nuri yerlərdə və kənar kəndlərdə pedaqoq qıtlığının böyük bir çətinlik yaratdığını vurğulayıb. Mütəxəssisin fikrincə, müəllimlərin bölgə və kəndlərdə çalışmaqdan yayınması üzündən müəyyən yerlərdə kadr boşluğu meydana gəlib.\n\nMövcud çatışmazlıq elə bir həddə çatıb ki, bir müəllimin bir neçə kənddə dərs deməsinə icazə verilməsi zərurəti yaranıb. Bu cür hallar təhsil sistemindəki kadr qıtlığının miqyasını əyani şəkildə ortaya qoyur. Əgər müəllimlər kəndlərə üz tutmasa, gələcək zamanlarda distant təhsilə keçmək məcburiyyətində qalacağıq.",
   "custom_source": "",
   "src_name": "",
   "id": "20261214-155450-u-p",
   "kind": "post",
-  "image": "posts/20261214-155450-u-p.jpg"
+  "image": "posts/20261214-155450-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/593",
+  "published_at": "2026-12-14T11:56:09.680371+00:00",
+  "instagram_id": "18116545814332312",
+  "permalink": "https://www.instagram.com/p/Dg7ZVrzIH5s/"
  },
  {
   "created": "2026-12-14T11:55:17.854838+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Pяra kəndlərə müəllim təyin olunmasa, məsafəli təhsilə keçid edə bilərik",
   "summary": "Təhsil sahəsinin mütəxəssisi Elmin Nuri yerlərdə və kənar kəndlərdə pedaqoq qıtlığının böyük bir çətinlik yaratdığını vurğulayıb. Onun dediklərinə görə, kadr çatışmazlığı üzündən bir müəllimin birdən çox kənd məktəbində fəaliyyət göstərməsinə şərait yaradılıb.",
@@ -17781,6 +17786,10 @@
   "src_name": "",
   "id": "20261214-155450-u-s",
   "kind": "story",
-  "image": "posts/20261214-155450-u-s.jpg"
+  "image": "posts/20261214-155450-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T11:55:51.312451+00:00",
+  "instagram_id": "18007746779803652",
+  "permalink": ""
  }
 ]
