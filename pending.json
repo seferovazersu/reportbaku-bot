@@ -15793,10 +15793,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -18144,7 +18142,12 @@
   "created": "2026-12-14T13:13:10.302965+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIW6Gsf7ItIONFCinm4MAtjCwvmOc21AAIRJWsbvFP4SHk_I7qFK1vYAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb",
   "summary": "Türkiyə ilk dəfə olaraq Ermənistana dəmir yolu xətti ilə 1000 ton yük göndərib. İki ölkənin paytaxtları – İrəvan və Ankara arasında əldə olunan texniki razılaşmalar bu yeni nəqliyyat xəttinin açılmasına şərait yaradıb.",
@@ -18166,13 +18169,14 @@
   "source_title": "Türkiyə Ermənistana ilk dəfə dəmir yolu ilə yük göndərib",
   "link": "https://apa.az/asia/turkiye-ermenistana-ilk-defe-demir-yolu-ile-yuk-gonderib-1022494",
   "sensitive": false,
-  "card_id": 5860
+  "card_id": 5860,
+  "card_sent": true
  },
  {
   "id": "20261214-171310-03",
   "kind": "news",
   "created": "2026-12-14T13:13:10.302965+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -18196,6 +18200,44 @@
   "source_title": "2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif olundu",
   "link": "https://www.qafqazinfo.az/news/detail/2-ci-dereceli-vetene-xidmete-gore-ordeni-ile-teltif-olundu-531910",
   "sensitive": false,
-  "card_id": 5861
+  "card_id": 5861,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-14T13:19:55.924203+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi",
+  "summary": "Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov “Vətənə xidmətə görə” ordeni ilə təltif olunub. Təltif edilmə səbəbi ölkənin ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətidir.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/2-ci-dereceli-vetene-xidmete-gore-ordeni-ile-teltif-olundu-531910",
+  "sensitive": false,
+  "caption": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi\n\nPrezident İlham Əliyev tərəfindən imzalanan Sərəncama əsasən, Əliağa İzzət oğlu Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edilib. Bu mükafat onun Azərbaycan Respublikasının ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətinə görə verilib. Qeyd edək ki, ehtiyatda olan general-leytenant Əliağa Hüseynov 1998-2009-cu illərdə ölkənin hərbi komissarı, 2009-2010-cu illərdə Salyan Rayon İcra Hakimiyyətinin başçısı və 2010-2020-ci illərdə Milli Məclisin IV və V çağırış deputatı olub. Dekabrın 16-sı onun 80 yaşı tamam olur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Sərəncam #Təltif #ƏliağaHüseynov",
+  "tg_caption": "🏛 Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif olunub.\n\nSərəncam təltif olunan şəxsin Azərbaycan Respublikasının ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətinə görə imzalanıb. Xatırladaq ki, ehtiyatda olan general-leytenant Əliağa Hüseynov 1998-2009-cu illərdə Azərbaycanın hərbi komissarı, 2009-2010-cu illərdə Salyan Rayon İcra Hakimiyyətinin başçısı, 2010-2020-ci illərdə isə Milli Məclisin IV və V çağırış deputatı vəzifələrində çalışıb. Dekabrın 16-sı onun 80 yaşı tamam olur.",
+  "custom_source": "",
+  "src_name": "Qafqazinfo",
+  "id": "20261214-171310-03-p",
+  "kind": "post",
+  "image": "posts/20261214-171310-03-p.jpg"
+ },
+ {
+  "created": "2026-12-14T13:19:55.924203+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi",
+  "summary": "Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov “Vətənə xidmətə görə” ordeni ilə təltif olunub. Təltif edilmə səbəbi ölkənin ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətidir.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/2-ci-dereceli-vetene-xidmete-gore-ordeni-ile-teltif-olundu-531910",
+  "sensitive": false,
+  "caption": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi\n\nPrezident İlham Əliyev tərəfindən imzalanan Sərəncama əsasən, Əliağa İzzət oğlu Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edilib. Bu mükafat onun Azərbaycan Respublikasının ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətinə görə verilib. Qeyd edək ki, ehtiyatda olan general-leytenant Əliağa Hüseynov 1998-2009-cu illərdə ölkənin hərbi komissarı, 2009-2010-cu illərdə Salyan Rayon İcra Hakimiyyətinin başçısı və 2010-2020-ci illərdə Milli Məclisin IV və V çağırış deputatı olub. Dekabrın 16-sı onun 80 yaşı tamam olur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Sərəncam #Təltif #ƏliağaHüseynov",
+  "tg_caption": "🏛 Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif olunub.\n\nSərəncam təltif olunan şəxsin Azərbaycan Respublikasının ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətinə görə imzalanıb. Xatırladaq ki, ehtiyatda olan general-leytenant Əliağa Hüseynov 1998-2009-cu illərdə Azərbaycanın hərbi komissarı, 2009-2010-cu illərdə Salyan Rayon İcra Hakimiyyətinin başçısı, 2010-2020-ci illərdə isə Milli Məclisin IV və V çağırış deputatı vəzifələrində çalışıb. Dekabrın 16-sı onun 80 yaşı tamam olur.",
+  "custom_source": "",
+  "src_name": "Qafqazinfo",
+  "id": "20261214-171310-03-s",
+  "kind": "story",
+  "image": "posts/20261214-171310-03-s.jpg"
  }
 ]
