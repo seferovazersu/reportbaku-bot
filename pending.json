@@ -16875,7 +16875,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 7,
+  "count": 11,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17968,14 +17968,14 @@
  },
  {
   "created": "2026-12-14T17:33:23.556534+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş",
   "summary": "Ermənistanın baş nazirinin faktiki həyat yoldaşı Anna Akopyana 2021-ci ildə sui-qəsd cəhdi edildiyi bildirilib. O, bu barədə hüquq-mühafizə orqanlarına yalnız indi müraciət etmək qərarına gəldiyini açıqlayıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/pasinyanin-heyat-yoldasina-sui-qesd-cehdi-olubmus-ozu-aciqlandi",
   "sensitive": true,
-  "caption": "Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş\n\nErmənistanın baş naziri Nikol Paşinyanın faktiki həyat yoldaşı Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş. O, bu barədə hüquq-mühafizə orqanlarına yalnız indi rəsmi ərizə ilə müraciət etmək qərarına gəldiyini bildirib. Akopyan şəxsi \"Instagram\" səhifəsində yazıb: “Bu gün sizinlə bəzi məlumatları bölüşmək istəyirəm. Belə ki, 2021-ci ilin yayında mənə qarşı sui-qəsd cəhdi olub. Xoşbəxtlikdən, bunun qarşısını almaq mümkün olub. Hazırlanan plan, ola bilsin ki, bir sıra təsadüflər səbəbindən sona çatdırılmayıb”. O, həmin dövrdə heç bir cinayət təhqiqatının aparılmadığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #AnnaAkopyan #NikolPaşinyan #Ermənistan #Suiqəsd",
+  "caption": "Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş\n\nErmənistanın baş naziri Nikol Paşinyanın faktiki həyat yoldaşı Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş. O, bu barədə hüquq-mühafizə orqanlarına yalnız indi rəsmi ərizə ilə müraciət etmək qərarına gəldiyini bildirib. Akopyan şəxsi \"Instagram\" səhifəsində yazıb: “Bu gün sizinlə bəzi məlumatları bölüşmək istəyirəm. Belə ki, 2021-ci ilin yayında mənə qarşı sui-qəsd cəhdi olub. Xoşbəxtlikdən, bunun qarşısını almaq mümkün olub. Hazırlanan plan, ola bilsin ki, bir sıra təsadüflər səbəbindən sona çatdırılmayıb”. O, həmin dövrdə heç bir cinayət təhqiqatının aparılmadığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/600\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #AnnaAkopyan #NikolPaşinyan #Ermənistan #Suiqəsd",
   "tg_caption": "🚨 Ermənistanın baş naziri Nikol Paşinyanın faktiki həyat yoldaşı Anna Akopyana 2021-ci ildə sui-qəsd cəhdi edildiyi məlum olub. \n\nAkopyan bildirib ki, 2021-ci ilin yayında ona qarşı sui-qəsd cəhdi olub, lakin bunun qarşısını almaq mümkün olub. Hazırlanan planın təsadüflər səbəbindən sona çatdırılmadığı qeyd edilib.\n\nO, həmin dövrdə heç bir cinayət təhqiqatının aparılmadığını və nəticədə Dövlət Mühafizə Xidmətinin bir neçə əməkdaşının işdən çıxarıldığını və ya kadr yerdəyişmələrinə məruz qaldığını qeyd edib. Akopyan hadisə barədə yalnız indi məlumat verməsinin səbəbini hüquq-mühafizə orqanlarına rəsmi ərizə ilə müraciət etmək qərarına gəlməsi ilə əlaqələndirib.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -17990,11 +17990,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-210815-01-r.jpg"
+  "cover": "20261214-210815-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/600",
+  "published_at": "2026-12-14T17:36:00.884653+00:00",
+  "instagram_id": "17981341671157678",
+  "permalink": "https://www.instagram.com/reel/Dg8ANarACoZ/"
  },
  {
   "created": "2026-12-14T17:33:23.556534+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Anna Akopyana 2021-ci ildə sui-qəsd cəhdi olubmuş",
   "summary": "Ermənistanın baş nazirinin faktiki həyat yoldaşı Anna Akopyana 2021-ci ildə sui-qəsd cəhdi edildiyi bildirilib. O, bu barədə hüquq-mühafizə orqanlarına yalnız indi müraciət etmək qərarına gəldiyini açıqlayıb.",
@@ -18007,18 +18012,22 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261214-210815-01-r-st",
   "kind": "story",
-  "image": "posts/20261214-210815-01-r-st.jpg"
+  "image": "posts/20261214-210815-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:36:16.517406+00:00",
+  "instagram_id": "18020891780986996",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T17:33:45.805290+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dəmir filizinin qiyməti 2027-ci ildə 90 dollar olacaq - \"Fitch\"",
   "summary": "\"Fitch Ratings\" agentliyinin proqnozuna görə, 2027-ci ildə dünya bazarında dəmir filizinin bir tonunun qiymətinin 90 ABŞ dolları səviyyəsində olacağı gözlənilir. Qiymət dəyişikliyinə Çində polad istehsalının azalması və Qvineyadan ixracın genişlənməsi təsir göstərəcək.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/business/4257522.html",
   "sensitive": false,
-  "caption": "Dəmir filizinin qiyməti 2027-ci ildə 90 dollar olacaq - \"Fitch\"\n\nDünya bazarında dəmir filizinin bir tonunun qiymətinin 2027-ci ildə 90 ABŞ dolları səviyyəsində olacağı proqnozlaşdırılır. Bu barədə \"Fitch Ratings\" beynəlxalq reytinq agentliyinin metallurgiya və mədən sənayesi üzrə hesabatında bildirilib. Hesabatda qeyd olunur ki, qiymət proqnozunun formalaşmasına Çində polad istehsalının azalması, yüksək liman ehtiyatları və Qvineyada \"Simandou\" yatağından ixracın artması təsir göstərəcək. Agentlik 2027-ci ildə Çində xam polad istehsalının daha 2 faiz azalacağını proqnozlaşdırır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #dəmirfilizi #FitchRatings #qiymətproqnozu",
+  "caption": "Dəmir filizinin qiyməti 2027-ci ildə 90 dollar olacaq - \"Fitch\"\n\nDünya bazarında dəmir filizinin bir tonunun qiymətinin 2027-ci ildə 90 ABŞ dolları səviyyəsində olacağı proqnozlaşdırılır. Bu barədə \"Fitch Ratings\" beynəlxalq reytinq agentliyinin metallurgiya və mədən sənayesi üzrə hesabatında bildirilib. Hesabatda qeyd olunur ki, qiymət proqnozunun formalaşmasına Çində polad istehsalının azalması, yüksək liman ehtiyatları və Qvineyada \"Simandou\" yatağından ixracın artması təsir göstərəcək. Agentlik 2027-ci ildə Çində xam polad istehsalının daha 2 faiz azalacağını proqnozlaşdırır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/601\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #dəmirfilizi #FitchRatings #qiymətproqnozu",
   "tg_caption": "💰 Dünya bazarında dəmir filizinin bir tonunun qiymətinin 2027-ci ildə 90 ABŞ dolları səviyyəsində olacağı proqnozlaşdırılır. Bu barədə \"Fitch Ratings\" beynəlxalq reytinq agentliyinin metallurgiya və mədən sənayesi üzrə 2027-ci il proqnozunda bildirilib.\n\nHesabatda qiymət proqnozunun formalaşmasına Çində polad istehsalının azalması, yüksək liman ehtiyatları və Qvineyada \"Simandou\" yatağından ixracın genişlənməsinin təsir göstərəcəyi qeyd olunur. \"Fitch\"in gözləntisinə görə, Qvineyanın dəmir filizi ixracı 2026-cı ildəki 27 milyon tondan 2027-ci ildə 50 milyon ton və daha yüksək səviyyəyə yüksələ bilər.\n\nAgentlik 2027-ci ildə Çində xam polad istehsalının daha 2 faiz azalacağını proqnozlaşdırır. Ölkədə daşınmaz əmlak sektorundakı durğunluğun iqtisadi fəallığa mənfi təsir göstərməkdə davam edəcəyi, infrastruktur investisiyalarına münasibətdə hökumətin ehtiyatlı mövqeyini qoruyacağı vurğulanıb.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -18033,11 +18042,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-210815-02-r.jpg"
+  "cover": "20261214-210815-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/601",
+  "published_at": "2026-12-14T17:36:57.813289+00:00",
+  "instagram_id": "18121779778816372",
+  "permalink": "https://www.instagram.com/reel/Dg8ATSwJNi6/"
  },
  {
   "created": "2026-12-14T17:33:45.805290+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dəmir filizinin qiyməti 2027-ci ildə 90 dollar olacaq - \"Fitch\"",
   "summary": "\"Fitch Ratings\" agentliyinin proqnozuna görə, 2027-ci ildə dünya bazarında dəmir filizinin bir tonunun qiymətinin 90 ABŞ dolları səviyyəsində olacağı gözlənilir. Qiymət dəyişikliyinə Çində polad istehsalının azalması və Qvineyadan ixracın genişlənməsi təsir göstərəcək.",
@@ -18050,18 +18064,22 @@
   "src_name": "Trend.az",
   "id": "20261214-210815-02-r-st",
   "kind": "story",
-  "image": "posts/20261214-210815-02-r-st.jpg"
+  "image": "posts/20261214-210815-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:37:14.818344+00:00",
+  "instagram_id": "18129451654926323",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T17:34:14.014852+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "DTX-nin adından istifadə edən kiberdələduzlarla bağlı xəbərdarlıq edilib",
   "summary": "Dövlət Təhlükəsizliyi Xidmətinin adından istifadə edərək vətəndaşlara qarşı kiberdələduzluq halları davam etdirilir. Xidmət vətəndaşları şübhəli zəng və mesajlar zamanı ehtiyatlı olmağa çağırıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1881564.html",
   "sensitive": true,
-  "caption": "DTX-nin adından istifadə edən kiberdələduzlarla bağlı xəbərdarlıq edilib\n\nKibercinayətkarlar Dövlət Təhlükəsizliyi Xidmətinin rəsmi emblemindən və əməkdaşlarının adlarından qanunsuz istifadə edərək vətəndaşlara qarşı dələduzluq əməlləri törədirlər. Özlərini DTX əməkdaşı kimi təqdim edən şəxslər \"WhatsApp\" və digər mesajlaşma tətbiqləri vasitəsilə əlaqə saxlayaraq cinayət işində adın hallanması və ya bank hesablarının təhlükədə olması barədə yalan iddialar irəli sürürlər. Qurumdan bildirilib ki, dövlət qurumlarının və bankların əməkdaşları ani mesajlaşma tətbiqləri üzərindən əlaqə saxlamır, şəxsi məlumatlar və bank kartı rekvizitləri tələb etmirlər. Vətəndaşlardan belə hallar ilə qarşılaşdıqda dərhal ünsiyyəti dayandırmaq və DTX-nin \"1656\" qaynar xəttinə məlumat vermək xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DTX #kiberdələduzluq #xəbərdarlıq #təhlükəsizlik",
+  "caption": "DTX-nin adından istifadə edən kiberdələduzlarla bağlı xəbərdarlıq edilib\n\nKibercinayətkarlar Dövlət Təhlükəsizliyi Xidmətinin rəsmi emblemindən və əməkdaşlarının adlarından qanunsuz istifadə edərək vətəndaşlara qarşı dələduzluq əməlləri törədirlər. Özlərini DTX əməkdaşı kimi təqdim edən şəxslər \"WhatsApp\" və digər mesajlaşma tətbiqləri vasitəsilə əlaqə saxlayaraq cinayət işində adın hallanması və ya bank hesablarının təhlükədə olması barədə yalan iddialar irəli sürürlər. Qurumdan bildirilib ki, dövlət qurumlarının və bankların əməkdaşları ani mesajlaşma tətbiqləri üzərindən əlaqə saxlamır, şəxsi məlumatlar və bank kartı rekvizitləri tələb etmirlər. Vətəndaşlardan belə hallar ilə qarşılaşdıqda dərhal ünsiyyəti dayandırmaq və DTX-nin \"1656\" qaynar xəttinə məlumat vermək xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/602\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DTX #kiberdələduzluq #xəbərdarlıq #təhlükəsizlik",
   "tg_caption": "🚨 Dövlət Təhlükəsizliyi Xidmətinin adından və rəsmi emblemindən qanunsuz istifadə etməklə törədilən kiberdələduzluq halları ilə bağlı növbəti dəfə xəbərdarlıq edilib.\n\nKibercinayətkarlar \"WhatsApp\" və digər mesajlaşma tətbiqləri üzərindən vətəndaşlarla əlaqə saxlayaraq guya cinayət işində adlarının hallanması, bank hesablarının təhlükədə olması barədə həqiqətəuyğun olmayan iddialar irəli sürürlər. Onlar bu üsulla insanlara psixoloji təzyiq göstərərək şəxsi və bank kartı məlumatlarını ələ keçirməyə, habelə pul köçürmələrinə nail olmağa çalışırlar.\n\nDövlət qurumlarının və bankların əməkdaşları vətəndaşlarla ani mesajlaşma tətbiqləri vasitəsilə əlaqə saxlamır və şəxsi məlumatlar, bank kartı rekvizitləri ilə bağlı tələblər irəli sürmürlər. Vətəndaşlardan belə şübhəli hallarla üzləşdikdə dərhal əlaqəni kəsmək, məlumatları qarşı tərəfə təqdim etməmək və DTX-nin \"1656\" (bölgələrin sabit telefon şəbəkələri üçün (012) 1656) qaynar xəttinə məluma",
   "custom_source": "",
   "src_name": "Day.az",
@@ -18076,11 +18094,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-210815-03-r.jpg"
+  "cover": "20261214-210815-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/602",
+  "published_at": "2026-12-14T17:38:46.630065+00:00",
+  "instagram_id": "17992517283088192",
+  "permalink": "https://www.instagram.com/reel/Dg8AgtyhSEP/"
  },
  {
   "created": "2026-12-14T17:34:14.014852+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "DTX-nin adından istifadə edən kiberdələduzlarla bağlı xəbərdarlıq edilib",
   "summary": "Dövlət Təhlükəsizliyi Xidmətinin adından istifadə edərək vətəndaşlara qarşı kiberdələduzluq halları davam etdirilir. Xidmət vətəndaşları şübhəli zəng və mesajlar zamanı ehtiyatlı olmağa çağırıb.",
@@ -18093,18 +18116,22 @@
   "src_name": "Day.az",
   "id": "20261214-210815-03-r-st",
   "kind": "story",
-  "image": "posts/20261214-210815-03-r-st.jpg"
+  "image": "posts/20261214-210815-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:39:02.988260+00:00",
+  "instagram_id": "18106236986188029",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T17:34:34.244325+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Donald Tramp: İranın nüvə silahına sahib olmasına yol vermək olmaz",
   "summary": "ABŞ Prezidenti Donald Tramp G20 Liderlər Sammitində İranın nüvə silahı əldə etməsinin qlobal sabitliyə təhdid olduğunu bildirib. O, ölkəsinin İranla bağlı proseslərdə mövqeyinin dəyişməz qaldığını qeyd edib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/america/tramp-iranin-nuve-silahina-sahib-olmasina-yol-vermek-olmaz-1022651",
   "sensitive": false,
-  "caption": "Donald Tramp: İranın nüvə silahına sahib olmasına yol vermək olmaz\n\nABŞ Prezidenti Donald Tramp G20 Liderlər Sammitində çıxışı zamanı İranın nüvə silahı əldə etməsinin planetin uzunmüddətli sabitliyi və rifahı üçün ümumi təhdid yaradacağını deyib. “İranın nüvə silahı ola bilməz. Bu, hamımız üçün aydın olmalıdır”, – deyə ABŞ Prezidenti bildirib. O, nüvə silahlarının həddən artıq dağıdıcı olduğunu vurğulayıb. Tramp administrasiyasının mövqeyinin dəyişməz olduğunu və bu proseslərdə yaxşı nəticələr əldə edildiyini iddia edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #DonaldTramp #G20 #İran",
+  "caption": "Donald Tramp: İranın nüvə silahına sahib olmasına yol vermək olmaz\n\nABŞ Prezidenti Donald Tramp G20 Liderlər Sammitində çıxışı zamanı İranın nüvə silahı əldə etməsinin planetin uzunmüddətli sabitliyi və rifahı üçün ümumi təhdid yaradacağını deyib. “İranın nüvə silahı ola bilməz. Bu, hamımız üçün aydın olmalıdır”, – deyə ABŞ Prezidenti bildirib. O, nüvə silahlarının həddən artıq dağıdıcı olduğunu vurğulayıb. Tramp administrasiyasının mövqeyinin dəyişməz olduğunu və bu proseslərdə yaxşı nəticələr əldə edildiyini iddia edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/603\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #DonaldTramp #G20 #İran",
   "tg_caption": "🏛 ABŞ Prezidenti Donald Tramp G20 Liderlər Sammitindəki çıxışında İranın nüvə silahı əldə etməsinin planetin uzunmüddətli sabitliyi və rifahı üçün ümumi təhdid yaradacağını bildirib.\n\n“İranın nüvə silahı ola bilməz. Bu, hamımız üçün aydın olmalıdır”, – deyə ABŞ Prezidenti qeyd edib. O, nüvə silahlarının həddən artıq dağıdıcı olduğunu vurğulayıb.\n\nTramp administrasiyasının mövqeyinin dəyişməz olduğunu və İranla bağlı proseslərdə yaxşı nəticələr əldə edildiyini iddia edib. Sammit çərçivəsində Rusiya və Ukrayna arasında üç atəşkəs razılaşmasının əldə olunduğu da bildirilib.",
   "custom_source": "",
   "src_name": "APA",
@@ -18119,11 +18146,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-210815-04-r.jpg"
+  "cover": "20261214-210815-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/603",
+  "published_at": "2026-12-14T17:40:11.960496+00:00",
+  "instagram_id": "18058655354591652",
+  "permalink": "https://www.instagram.com/reel/Dg8AqsRPKvf/"
  },
  {
   "created": "2026-12-14T17:34:34.244325+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Donald Tramp: İranın nüvə silahına sahib olmasına yol vermək olmaz",
   "summary": "ABŞ Prezidenti Donald Tramp G20 Liderlər Sammitində İranın nüvə silahı əldə etməsinin qlobal sabitliyə təhdid olduğunu bildirib. O, ölkəsinin İranla bağlı proseslərdə mövqeyinin dəyişməz qaldığını qeyd edib.",
@@ -18136,6 +18168,10 @@
   "src_name": "APA",
   "id": "20261214-210815-04-r-st",
   "kind": "story",
-  "image": "posts/20261214-210815-04-r-st.jpg"
+  "image": "posts/20261214-210815-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:40:28.243321+00:00",
+  "instagram_id": "17923104672536384",
+  "permalink": ""
  }
 ]
