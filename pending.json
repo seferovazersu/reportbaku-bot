@@ -18589,7 +18589,12 @@
   "created": "2026-12-14T05:10:24.683107+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWjWsfevebZzoD75XU8cqi4oFav7ToAAIzH2sby974SEVfA837kuieAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Çinin Qаньsu vilayətində zəlzələ baş verib",
   "summary": "Çinin şimal-qərb bölgəsindəki Qansu vilayətində yeraltı təkanlar qeydə alınıb. Milli qurumun məlumatına əsasən təbii fəlakətin gücü 5,8, Almaniya mərkəzinin hesablamalarına görə isə 5,6 olub. Hazırda dağıntılar və xəsarət alanlar barədə hələ ki hər hansı məlumat mövcud deyil.",
@@ -18609,13 +18614,14 @@
   "source_title": "Китай сильно трясет",
   "link": "https://haqqin.az/newsarchive/401183",
   "sensitive": true,
-  "card_id": 5768
+  "card_id": 5768,
+  "card_sent": true
  },
  {
   "id": "20261214-091024-02",
   "kind": "news",
   "created": "2026-12-14T05:10:24.683107+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -18638,7 +18644,9 @@
   "source_title": "Bakıda bu yollarda sıxlıq var - SİYAHI",
   "link": "https://apa.az/social/bakida-bu-yollarda-sixliq-var-siyahi-1022246",
   "sensitive": false,
-  "card_id": 5769
+  "card_id": 5769,
+  "raw_text": "",
+  "card_sent": true
  },
  {
   "id": "20261214-091024-03",
@@ -18646,7 +18654,16 @@
   "created": "2026-12-14T05:10:24.683107+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWj2sffE7ODfLkvSYYS59cV8ZX4h8gAAI3H2sby974SOmvBvmG3vJTAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIWjmsffCdsUdPGzRzyOyoSzfm-NfO9AAI2H2sby974SHevAkzXjJHOAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyat sıxlığı yaranıb",
   "summary": "Şəhərin bir qrup mərkəzi prospekt və küçəsində avtomobillərin hərəkətində sıxlıq qeydə alınır. Nəqliyyatı İntellektual İdarəetmə Mərkəzi yollardakı cari vəziyyətlə əlaqədar açıqlama yayıb.",
@@ -18667,7 +18684,11 @@
   "source_title": "Paytaxt yollarında tıxac yarandı",
   "link": "https://publika.az/news/neqliyyat/652955.html",
   "sensitive": false,
-  "card_id": 5770
+  "card_id": 5770,
+  "groups": [
+   "14377804403330922"
+  ],
+  "card_sent": true
  },
  {
   "id": "20261214-091024-04",
@@ -18675,7 +18696,12 @@
   "created": "2026-12-14T05:10:24.683107+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWkWsffFsjgPvG4J5eJSegku3wj3xiAAI4H2sby974SC7pF0dQY1ROAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "SpaceX-in raket sınaqları aeroportların işində ləngimələrə səbəb ola bilər",
   "summary": "Kosmosda qalan tullantıların Yer kürəsinə çırpılma ehtimalı üzündən “SpaceX” korporasiyasının daimi raket uçuşları hava limanlarının işində dayanmalara gətirib çıxara bilər. Bu haqda “The Telegraph” nəşri Beynəlxalq Hava Nəqliyyatı Assosiasiyasına istinadən xəbər yayıb.",
@@ -18696,6 +18722,7 @@
   "source_title": "“SpaceX”in raket sınaqları hava limanlarının fəaliyyətində fasilələr yarada bilər",
   "link": "https://az.trend.az/other/world/4257200.html",
   "sensitive": false,
-  "card_id": 5771
+  "card_id": 5771,
+  "card_sent": true
  }
 ]
