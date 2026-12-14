@@ -18949,7 +18949,12 @@
   "created": "2026-12-14T03:55:44.044487+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWd2sfaNozkV7F_Z9F5Z2KKt_5yAaQAAIJH2sby974SJObpLEe-yn5AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Tramp Melaniya və ya İvankanın BMT nümayəndəsi olacağını istisna etməyib",
   "summary": "ABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə postunu tuta biləcəyini istisna etməyib. O, İvankanın bu vəzifədə möhtəşəm olacağını və dünyada sülhün bərqərar olacağını bildirib.",
@@ -18972,7 +18977,8 @@
   "source_title": "Tramp həyat yoldaşı və ya qızını ABŞ-ın BMT-dəki daimi nümayəndəsi vəzifəsinə namizəd göstərə bilər",
   "link": "https://apa.az/america/tramp-heyat-yoldasi-ve-ya-qizini-abs-in-bmt-deki-daimi-numayendesi-vezifesine-namized-gostere-biler-1022235",
   "sensitive": false,
-  "card_id": 5746
+  "card_id": 5746,
+  "card_sent": true
  },
  {
   "id": "20261214-075544-02",
@@ -18980,7 +18986,12 @@
   "created": "2026-12-14T03:55:44.044487+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWeGsfaSJvujP9dRCPGWvlh-KOthKIAAILH2sby974SE6QgQOqzgLHAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Ağdam-Xankəndi istiqamətində qəza qeydə alınıb, sürücü yaralanıb",
   "summary": "Əsgəran qəsəbəsi yaxınlığındakı Ağdam-Xankəndi yolunda VAZ-2106 markalı maşın bardürə çırpılıb. Qəza səbəbindən yaralanan sürücü tibb müəssisəsinə aparılıb.",
@@ -19003,7 +19014,8 @@
   "source_title": "Ağdam-Xankəndi yolunda yol-nəqliyyat hadisəsi baş verib",
   "link": "https://az.trend.az/azerbaijan/incident/4257149.html",
   "sensitive": true,
-  "card_id": 5747
+  "card_id": 5747,
+  "card_sent": true
  },
  {
   "id": "20261214-075544-03",
@@ -19011,7 +19023,12 @@
   "created": "2026-12-14T03:55:44.044487+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWeWsfab6cWLrkB6qOveD7lEmhQ4VxAAINH2sby974SIAHDl9JoT4-AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Türkiyə İndoneziyaya təyyarənin hədiyyə edilməsi barədə iddiaları təkzib edib",
   "summary": "Türkiyə Prezidenti Administrasiyasının Dezinformasiya ilə Mübarizə Mərkəzi ölkənin İndoneziyaya təmənnasız təyyarə verməsi haqqında yayılan məlumatların həqiqətə uyğun olmadığını bildirib. Qurum tərəflər arasındakı razılaşmanın təmənnasız verilmə deyil, bazar şərtləri çərçivəsində həyata keçirilən kommersiya satışı olduğunu açıqlayıb.",
@@ -19033,7 +19050,8 @@
   "source_title": "В Турции опровергли: самолет не дарили",
   "link": "https://haqqin.az/newsarchive/401184",
   "sensitive": false,
-  "card_id": 5748
+  "card_id": 5748,
+  "card_sent": true
  },
  {
   "id": "20261214-075544-04",
@@ -19041,7 +19059,12 @@
   "created": "2026-12-14T03:55:44.044487+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWemsfaeMj07I3gu-xct7MwYhcOyheAAIOH2sby974SDBdpV27gbwFAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Dağlıq zonaların yollarında buzlaşma yaranacaq",
   "summary": "Respublikamızın dağlıq bölgələrində səhər və gecə saatlarında yolların buz tutacağı gözlənilir. Meteoroloqların proqnozuna görə, ölkə boyu hava əsasən yağıntısız olacaq.",
@@ -19060,6 +19083,7 @@
   "source_title": "Dağlıq ərazilərdə yollar buz bağlayacaq",
   "link": "https://publika.az/news/ekologiya2/652864.html",
   "sensitive": false,
-  "card_id": 5749
+  "card_id": 5749,
+  "card_sent": true
  }
 ]
