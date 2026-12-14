@@ -1,12 +1,5 @@
 [
  {
-  "id": "meta-quota",
-  "kind": "meta",
-  "status": "ok",
-  "count": 226,
-  "created": "2026-12-07T06:35:07.033460+00:00"
- },
- {
   "id": "20261207-105644-u",
   "kind": "news",
   "created": "2026-12-07T06:56:44.913352+00:00",
@@ -17978,26 +17971,61 @@
   "id": "20261214-104401-u",
   "kind": "news",
   "created": "2026-12-14T06:44:01.109653+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Piyadaların diqqətinə! Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir\n\n🚸 Təəssüf ki, bəzi piyadalar piyada zolağının (“zebra”nın) olduğunu görüb yolu istənilən vaxt keçmək hüququ kimi qəbul edirlər. Xüsusilə nizamlanan piyada keçidlərində svetoforun qırmızı işığı yanarkən yolu keçən piyadalara tez-tez rast gəlinir.\n\nℹ️ Nəzərə almaq lazımdır ki, piyada zolağının olması piyadaya hərəkət üstünlüyünü yalnız yol hərəkəti qaydalarının müəyyən etdiyi hallarda verir. \n\n🚦 Svetoforla nizamlanan piyada keçidlərində piyadalar mütləq svetoforun siqnallarına riayət etməli, yalnız onlar üçün yaşıl işıq yandıqda yolu keçməlidirlər. Müşahidələr də onu deməyə əsas verir ki, qırmızı işıqda keçən piyadalar yol-nəqliyyat hadisələrinin baş verməsinə səbəb olurlar.\n\nBəs qanunvericilik bu məsələdə nə deyir❓\n\n📚 “Yol hərəkəti haqqında” Qanunun 59-cu maddəsində qeyd olunur ki, svetoforun işığı piyada silueti şəklindədirsə, onun qüvvəsi yalnız piyadalara şamil edilir. Bu zaman yaşıl işıq piyadaların hərəkətinə icazə verir, qırmızı işıq isə onların hərəkətini qadağan edir.\n\n📢 Qəzaların baş verməməsi üçün piyadalar yolu keçərkən diqqətli olmalı, Qanunun tələblərinə əməl etməlidirlər.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Piyada zolağının olması hər zaman hərəkət üstünlüyü vermir",
+  "summary": "Piyada zolağının mövcudluğu hər zaman yolu keçmək üstünlüyü yaratmır. Nizamlanan keçidlərdə svetoforun işıqlarına riayət edilməlidir.",
+  "caption_text": "Piyada zolağının olması hər zaman hərəkət üstünlüyü qazandırmır. Bəzi hallarda vətəndaşlar \"zebra\"nı istənilən vaxt yolu keçmək hüququ kimi qiymətləndirirlər, xüsusilə svetoforun qırmızı işığında hərəkət hallarına rast gəlinir.\n\nQaydalara əsasən, piyada zolağı üstünlüyü yalnız yol hərəkəti qaydalarının müəyyənləşdirdiyi hallarda təmin edir. Svetoforla tənzimlənən keçidlərdə yalnız yaşıl işıq yandıqda yola çıxmaq lazımdır. Qırmızı işıqda keçmək yol-nəqliyyat hadisələrinin yaranmasına səbəb olur.\n\n\"Yol hərəkəti haqqında\" Qanunun 59-cu maddəsində bildirilir ki, piyada siluetli svetoforun yaşıl işığı hərəkətə icazə verir, qırmızı işığı isə qadağan edir. Qəzaların qarşısını almaq üçün qaydalara ciddi əməl olunmalıdır.",
+  "voiceover": "Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir. Svetoforla tənzimlənən keçidlərdə yalnız yaşıl işıq yandıqda yolu keçmək lazımdır. Qırmızı işıqda keçmək qəzalara səbəb olur.",
+  "hashtags": [
+   "#piyada",
+   "#yolhərəkəti",
+   "#qaydalar",
+   "#təhlükəsizlik"
+  ],
+  "highlight": [
+   "Piyada zolağının",
+   "hərəkət üstünlüyü"
+  ],
+  "source_note": "",
+  "source_title": "Piyadaların diqqətinə! Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir\n\n🚸 Təəssüf ki, bəzi piyadalar",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Piyada zolağının mövcudluğu hər zaman yolda hərəkət üstünlüyü yaratmır. Bəzi vətəndaşlar \"zebra\"nın olmasını istənilən vaxt yolu keçmək hüququ kimi qəbul edirlər. Xüsusilə svetoforla nizamlanan keçidlərdə qırmızı işıqda yolu keçən piyadalara tez-tez rast gəlinir.\n\nQeyd etmək lazımdır ki, piyada zolağı üstünlüyü yalnız yol hərəkəti qaydalarının müəyyən etdiyi hallarda verir. Svetofor olan keçidlərdə piyadalar siqnallara mütləq riayət etməli, yalnız yaşıl işıq yandıqda yolu keçməlidirlər. Müşahidələr göstərir ki, qırmızı işıqda keçən şəxslər yol-nəqliyyat hadisələrinin baş verməsinə səbəb olurlar.\n\n\"Yol hərəkəti haqqında\" Qanunun 59-cu maddəsinə əsasən, svetoforun işığı piyada silueti şəklindədirsə, onun təsiri yalnız piyadalara şamil olunur. Yaşıl işıq hərəkətə icazə verir, qırmızı işıq isə qadağan edir. Qəzaların baş verməməsi üçün hər kəs qanunun tələblərinə diqqətlə əməl etməlidir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-14T06:45:37.065486+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Piyada zolağının olması hər zaman hərəkət üstünlüyü vermir",
+  "summary": "Piyada zolağının mövcudluğu hər zaman yolu keçmək üstünlüyü yaratmır. Nizamlanan keçidlərdə svetoforun işıqlarına riayət edilməlidir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Piyada zolağının olması hər zaman hərəkət üstünlüyü vermir\n\nPiyada zolağının olması hər zaman hərəkət üstünlüyü qazandırmır. Bəzi hallarda vətəndaşlar \"zebra\"nı istənilən vaxt yolu keçmək hüququ kimi qiymətləndirirlər, xüsusilə svetoforun qırmızı işığında hərəkət hallarına rast gəlinir.\n\nQaydalara əsasən, piyada zolağı üstünlüyü yalnız yol hərəkəti qaydalarının müəyyənləşdirdiyi hallarda təmin edir. Svetoforla tənzimlənən keçidlərdə yalnız yaşıl işıq yandıqda yola çıxmaq lazımdır. Qırmızı işıqda keçmək yol-nəqliyyat hadisələrinin yaranmasına səbəb olur.\n\n\"Yol hərəkəti haqqında\" Qanunun 59-cu maddəsində bildirilir ki, piyada siluetli svetoforun yaşıl işığı hərəkətə icazə verir, qırmızı işığı isə qadağan edir. Qəzaların qarşısını almaq üçün qaydalara ciddi əməl olunmalıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #piyada #yolhərəkəti #qaydalar #təhlükəsizlik",
+  "tg_caption": "🚨 Piyada zolağının mövcudluğu hər zaman yolda hərəkət üstünlüyü yaratmır. Bəzi vətəndaşlar \"zebra\"nın olmasını istənilən vaxt yolu keçmək hüququ kimi qəbul edirlər. Xüsusilə svetoforla nizamlanan keçidlərdə qırmızı işıqda yolu keçən piyadalara tez-tez rast gəlinir.\n\nQeyd etmək lazımdır ki, piyada zolağı üstünlüyü yalnız yol hərəkəti qaydalarının müəyyən etdiyi hallarda verir. Svetofor olan keçidlərdə piyadalar siqnallara mütləq riayət etməli, yalnız yaşıl işıq yandıqda yolu keçməlidirlər. Müşahidələr göstərir ki, qırmızı işıqda keçən şəxslər yol-nəqliyyat hadisələrinin baş verməsinə səbəb olurlar.\n\n\"Yol hərəkəti haqqında\" Qanunun 59-cu maddəsinə əsasən, svetoforun işığı piyada silueti şəklindədirsə, onun təsiri yalnız piyadalara şamil olunur. Yaşıl işıq hərəkətə icazə verir, qırmızı işıq isə qadağan edir. Qəzaların baş verməməsi üçün hər kəs qanunun tələblərinə diqqətlə əməl etməlidir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-104401-u-r",
+  "kind": "reel",
+  "video": "20261214-104401-u-r.mp4",
+  "voiceover": "Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir. Svetoforla tənzimlənən keçidlərdə yalnız yaşıl işıq yandıqda yolu keçmək lazımdır. Qırmızı işıqda keçmək qəzalara səbəb olur.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIWqmsfkAjnSRBO8l8s3TAmWEGBx0uvAALgpwACy974SPQf345jdBqGPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Piyadaların diqqətinə! Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Piyadaların diqqətinə! Piyada zolağının olması hər zaman sizə yolu keçməyə üstünlük vermir\n\n🚸 Təəssüf ki, bəzi piyadalar",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "cover": "20261214-104401-u-r.jpg"
  }
 ]
