@@ -1,42 +1,43 @@
 [
   {
-    "source": "Baku TV",
-    "title": "Qala sakinlərinin illərdir davam edən yol problemi | \"Təcili yardım yola görə gəlmir\" - Baku TV",
-    "snippet": "Baku TV – Azərbaycan xəbərləri, son xəbərlər, son dəqiqə xəbərləri və gündəmin ən aktual hadisələri.",
-    "needs_fulltext": false,
-    "link": "https://baku.tv/cemiyyet/qala-sakinlerinin-illerdir-davam-eden-yol-problemi-tecili-yardim-yola-gore-gelmir-baku-tv",
-    "published": "2026-12-14T01:25:31+00:00"
-  },
-  {
-    "source": "Xəzər Xəbər",
-    "title": "Paşinyanın həyat yoldaşına sui-qəsd cəhdi olubmuş - Özü AÇIQLANDI",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://xezerxeber.az/az/dunya/pasinyanin-heyat-yoldasina-sui-qesd-cehdi-olubmus-ozu-aciqlandi",
-    "published": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "source": "Trend.az",
-    "title": "Dəmir filizinin qiyməti 2027-ci ildə 90 dollar səviyyəsində olacaq - \"Fitch\"",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://az.trend.az/business/4257522.html",
-    "published": "2026-12-14T14:25:40+00:00"
-  },
-  {
-    "source": "Day.az",
-    "title": "DTX-nin adından istifadə etməklə törədilən kiberdələduzluq halları ilə bağlı növbəti xəbərdarlıq",
-    "snippet": "Kibercinayətkarlar tərəfindən Dövlət Təhlükəsizliyi Xidmətinin (DTX) rəsmi emblemindən, eləcə də Xidmətin rəhbər vəzifəli şəxslərinin və əməkdaşlarının adlarından qanunsuz istifadə edilməklə vətəndaşlara qarşı kiberdələduzluq əməlləri davam etdirilir.",
-    "needs_fulltext": false,
-    "link": "https://news.day.az/azerinews/1881564.html",
-    "published": "2026-12-14T13:57:00+00:00"
-  },
-  {
     "source": "APA",
-    "title": "Tramp: İranın nüvə silahına sahib olmasına yol vermək olmaz",
+    "title": "Goranboyda zəncirvari yol qəzası olub, xəsarət alanlar var",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://apa.az/america/tramp-iranin-nuve-silahina-sahib-olmasina-yol-vermek-olmaz-1022651",
-    "published": "2026-12-14T16:35:19+00:00"
+    "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
+    "published": "2026-12-14T15:34:40+00:00"
+  },
+  {
+    "source": "Oxu.az",
+    "title": "Sakinlər şikayətlənirlər: 49 nömrəli avtobusun dayanacağı məktəbdən 3 km uzaqlaşdırılıb",
+    "snippet": "Bakı şəhəri, Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə bağlı narazılıqlarını bildiriblər.",
+    "needs_fulltext": false,
+    "link": "https://oxu.az/cemiyyet/sakinler-sikayetlenirler-49-nomreli-avtobusun-dayanacagi-mektebden-3-km-uzaqlasdirilib",
+    "published": "2026-12-14T14:12:00+00:00"
+  },
+  {
+    "image_url": null,
+    "source": "Daxili İşlər Nazirliyi",
+    "title": "🛑 “STOP” nişanı: dayanmadan keçmək qadağandır Bu nişana yaxınlaşarkən sürəti azaltmaq kifayət deyil, nəqliyyat vasitəsi tam dayandırılmalıdır.",
+    "snippet": "🛑 “STOP” nişanı: dayanmadan keçmək qadağandır Bu nişana yaxınlaşarkən sürəti azaltmaq kifayət deyil, nəqliyyat vasitəsi tam dayandırılmalıdır. Kəsişən yolda avtomobil olmasa belə, hərəkəti dayanmadan davam etdirmək qayda pozuntusudur. ⚠️ “STOP” nişanının tələbinə əməl edin. Özünüzü və digər yol hərəkəti iştirakçılarını təhlükəyə atmayın.",
+    "needs_fulltext": false,
+    "link": "https://t.me/polisazerbaycan/7222",
+    "published": "2026-12-14T08:39:56+00:00"
+  },
+  {
+    "source": "Haqqin.az",
+    "title": "Алиев на саммите G20",
+    "snippet": "Президент Азербайджана Ильхам Алиев выступил на I пленарной сессии на тему «Экономический рост и сокращение государственного регулирования», проходящей в рамках Саммита G20 в Майами. В нач...",
+    "needs_fulltext": false,
+    "link": "https://haqqin.az/newsarchive/401265",
+    "published": "2026-12-14T17:39:00+00:00"
+  },
+  {
+    "source": "Publika",
+    "title": "Yeni metro stansiyasında son vəziyyət",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://publika.az/news/neqliyyat/653073.html",
+    "published": "2026-12-14T14:20:00+00:00"
   }
 ]
