@@ -15203,10 +15203,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 5,
-  "by": {
-   "reel": 5
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -18180,7 +18178,12 @@
   "created": "2026-12-14T17:45:29.393350+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXGWsgK29KbUDXvgR3eNJpaDHauurxAAKzJGsbvFMAAUnswA06Q5XkWwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
   "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
@@ -18201,13 +18204,14 @@
   "source_title": "Goranboyda zəncirvari yol qəzası olub, xəsarət alanlar var",
   "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
   "sensitive": true,
-  "card_id": 5908
+  "card_id": 5908,
+  "card_sent": true
  },
  {
   "id": "20261214-214529-02",
   "kind": "news",
   "created": "2026-12-14T17:45:29.393350+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -18231,13 +18235,17 @@
   "source_title": "Sakinlər şikayətlənirlər: 49 nömrəli avtobusun dayanacağı məktəbdən 3 km uzaqlaşdırılıb",
   "link": "https://oxu.az/cemiyyet/sakinler-sikayetlenirler-49-nomreli-avtobusun-dayanacagi-mektebden-3-km-uzaqlasdirilib",
   "sensitive": false,
-  "card_id": 5909
+  "card_id": 5909,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261214-214529-03",
   "kind": "news",
   "created": "2026-12-14T17:45:29.393350+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -18262,7 +18270,8 @@
   "source_title": "Алиев на саммите G20",
   "link": "https://haqqin.az/newsarchive/401265",
   "sensitive": false,
-  "card_id": 5910
+  "card_id": 5910,
+  "raw_text": ""
  },
  {
   "id": "20261214-214529-04",
@@ -18270,7 +18279,12 @@
   "created": "2026-12-14T17:45:29.393350+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXG2sgLAWeDtOneKmP4JTJywp4e_GsAAK6JGsbvFMAAUn0r8dr-wIcqgEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
   "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
@@ -18291,6 +18305,41 @@
   "source_title": "Yeni metro stansiyasında son vəziyyət",
   "link": "https://publika.az/news/neqliyyat/653073.html",
   "sensitive": false,
-  "card_id": 5911
+  "card_id": 5911,
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-14T17:49:58.546617+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər",
+  "summary": "Sabunçu rayonunun sakinləri 49 nömrəli marşrut xəttinin dayanacağı xüsusunda narahatlıqlarını ifadə ediblər. Onların sözlərinə görə, dayanacaq təhsil müəssisəsindən 3 kilometr kənara çəkilib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/sakinler-sikayetlenirler-49-nomreli-avtobusun-dayanacagi-mektebden-3-km-uzaqlasdirilib",
+  "sensitive": false,
+  "caption": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər\n\nBakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazı qaldıqlarını deyiblər. Yerli sakinlər qeyd ediblər ki, avtobus dayanacağı məktəbdən 3 kilometr uzaq məsafəyə köçürülüb. Bu yenilik yerli sakinlər üçün müəyyən çətinliklərə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhər",
+  "tg_caption": "🚗 Bakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazılıqlarını diqqətə çatdırıblar. Vətəndaşların verdiyi məlumata görə, əvvəlki dayanacaq məktəbdən 3 kilometr məsafəyə uzaqlaşdırılıb. İnsanlar yaranmış problemlə bağlı tədbir görülməsini və məsələyə baxılmasını xahiş edirlər.",
+  "custom_source": "",
+  "src_name": "Oxu.az",
+  "id": "20261214-214529-02-p",
+  "kind": "post",
+  "image": "posts/20261214-214529-02-p.jpg"
+ },
+ {
+  "created": "2026-12-14T17:49:58.546617+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər",
+  "summary": "Sabunçu rayonunun sakinləri 49 nömrəli marşrut xəttinin dayanacağı xüsusunda narahatlıqlarını ifadə ediblər. Onların sözlərinə görə, dayanacaq təhsil müəssisəsindən 3 kilometr kənara çəkilib.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/sakinler-sikayetlenirler-49-nomreli-avtobusun-dayanacagi-mektebden-3-km-uzaqlasdirilib",
+  "sensitive": false,
+  "caption": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər\n\nBakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazı qaldıqlarını deyiblər. Yerli sakinlər qeyd ediblər ki, avtobus dayanacağı məktəbdən 3 kilometr uzaq məsafəyə köçürülüb. Bu yenilik yerli sakinlər üçün müəyyən çətinliklərə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhər",
+  "tg_caption": "🚗 Bakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazılıqlarını diqqətə çatdırıblar. Vətəndaşların verdiyi məlumata görə, əvvəlki dayanacaq məktəbdən 3 kilometr məsafəyə uzaqlaşdırılıb. İnsanlar yaranmış problemlə bağlı tədbir görülməsini və məsələyə baxılmasını xahiş edirlər.",
+  "custom_source": "",
+  "src_name": "Oxu.az",
+  "id": "20261214-214529-02-s",
+  "kind": "story",
+  "image": "posts/20261214-214529-02-s.jpg"
  }
 ]
