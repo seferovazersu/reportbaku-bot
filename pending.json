@@ -15001,12 +15001,12 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 7,
+  "count": 3,
   "by": {
-   "reel": 7
+   "reel": 3
   },
   "limit": 30,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "warn80": false,
   "warn100": false
  },
@@ -16673,7 +16673,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 15,
+  "count": 16,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18343,27 +18343,36 @@
   "id": "20261214-223141-u",
   "kind": "news",
   "created": "2026-12-14T18:31:41.311968+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyanın Baş naziri Corcia Meloni gözlənilməz vəziyyətlə üzləşib.\nBelə ki, avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIXMGsgNE-CLOOawwv91O5rySlt9oJpAAK9vwACvFMAAUmLPhtfAAGv-2A9BA",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Corcia Meloni Mayamidə gözlənilməz vəziyyətlə üzləşib",
+  "summary": "İtaliyanın Baş naziri Corcia Meloni G20 sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində avtomobilinin qapısını açarkən texniki nasazlıqla qarşılaşlb.",
+  "caption_text": "İtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb.",
+  "voiceover": "İtaliyanın Baş naziri Corcia Meloni Mayamidə G20 sammitinə qatılarkən texniki nasazlıqla üzləşib. Siyasətçi avtomobilin qapısını açmaq istəyərkən problemlə qarşılaşıb.",
+  "hashtags": [
+   "#CorciaMeloni",
+   "#G20",
+   "#Mayami",
+   "#İtaliya",
+   "#ABŞ"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyan",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Corcia Meloni",
+   "Mayami"
+  ],
   "source_note": "",
   "source_title": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyanın Baş naziri Corcia Meloni gö",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🌐 İtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb. Hadisə səfər zamanı qeydə alınıb.",
+  "custom_source": ""
  },
  {
   "id": "20261214-230927-01",
@@ -18474,14 +18483,14 @@
  },
  {
   "created": "2026-12-14T19:57:05.155914+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şəmkirdə \"Mercedes\" markalı avtomobilin aşması nəticəsində üç nəfər xəsarət alıb",
   "summary": "Şəmkir rayonunun Kür yolu ərazisində \"Mercedes\" markalı avtomobil idarəetmədən çıxaraq aşıb. Qəza nəticəsində üç nəfər xəsarət alaraq xəstəxanaya yerləşdirilib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/event/1380541.html",
   "sensitive": true,
-  "caption": "Şəmkirdə \"Mercedes\" markalı avtomobilin aşması nəticəsində üç nəfər xəsarət alıb\n\nŞəmkir rayonunda yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Kür yolu adlanan hissəsində hərəkətdə olan \"Mercedes\" markalı avtomobil idarəetmədən çıxaraq aşıb. İlkin məlumatlara əsasən, qəza nəticəsində üç nəfər xəsarət alıb. Yaralılar yaxınlıqdakı tibb müəssisələrindən birinə çatdırılıblar. Hazırda xəsarət alanların şəxsiyyəti dəqiqləşdirilir, faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəmkir #qəza #yolqəzası #xeber",
+  "caption": "Şəmkirdə \"Mercedes\" markalı avtomobilin aşması nəticəsində üç nəfər xəsarət alıb\n\nŞəmkir rayonunda yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Kür yolu adlanan hissəsində hərəkətdə olan \"Mercedes\" markalı avtomobil idarəetmədən çıxaraq aşıb. İlkin məlumatlara əsasən, qəza nəticəsində üç nəfər xəsarət alıb. Yaralılar yaxınlıqdakı tibb müəssisələrindən birinə çatdırılıblar. Hazırda xəsarət alanların şəxsiyyəti dəqiqləşdirilir, faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/608\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəmkir #qəza #yolqəzası #xeber",
   "tg_caption": "🚨 Şəmkirdə avtomobilin aşması ilə nəticələnən yol qəzası baş verib.\n\nHadisə rayonun Kür yolu adlanan ərazisində qeydə alınıb. Hərəkətdə olan \"Mercedes\" markalı avtomobil sürücünün idarəetməsindən çıxaraq aşıb.\n\nİlkin məlumata görə, qəza nəticəsində 3 nəfər xəsarət alıb. Yaralılar dərhal yaxınlıqdakı xəstəxanalardan birinə yerləşdiriliblər. Xəstəxanaya yerləşdirilən şəxslərin kimliyi hazırda dəqiqləşdirilir. Faktla bağlı araşdırma aparılır.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -18496,7 +18505,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-230927-01-r.jpg"
+  "cover": "20261214-230927-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/608",
+  "published_at": "2026-12-14T19:59:47.723447+00:00",
+  "instagram_id": "18243805864317032",
+  "permalink": "https://www.instagram.com/reel/Dg8Qpc_h7bQ/"
  },
  {
   "created": "2026-12-14T19:57:05.155914+00:00",
@@ -18600,5 +18614,49 @@
   "id": "20261214-230927-03-r-st",
   "kind": "story",
   "image": "posts/20261214-230927-03-r-st.jpg"
+ },
+ {
+  "created": "2026-12-14T20:00:00.222476+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Corcia Meloni Mayamidə gözlənilməz vəziyyətlə üzləşib",
+  "summary": "İtaliyanın Baş naziri Corcia Meloni G20 sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində avtomobilinin qapısını açarkən texniki nasazlıqla qarşılaşlb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Corcia Meloni Mayamidə gözlənilməz vəziyyətlə üzləşib\n\nİtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #CorciaMeloni #G20 #Mayami #İtaliya",
+  "tg_caption": "🌐 İtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb. Hadisə səfər zamanı qeydə alınıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-223141-u-r",
+  "kind": "reel",
+  "video": "20261214-223141-u-r.mp4",
+  "voiceover": "İtaliyanın Baş naziri Corcia Meloni Mayamidə G20 sammitinə qatılarkən texniki nasazlıqla üzləşib. Siyasətçi avtomobilin qapısını açmaq istəyərkən problemlə qarşılaşıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXMGsgNE-CLOOawwv91O5rySlt9oJpAAK9vwACvFMAAUmLPhtfAAGv-2A9BA",
+    "type": "video"
+   }
+  ],
+  "cover": "20261214-223141-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIXMGsgNE-CLOOawwv91O5rySlt9oJpAAK9vwACvFMAAUmLPhtfAAGv-2A9BA"
+ },
+ {
+  "created": "2026-12-14T20:00:00.222476+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Corcia Meloni Mayamidə gözlənilməz vəziyyətlə üzləşib",
+  "summary": "İtaliyanın Baş naziri Corcia Meloni G20 sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində avtomobilinin qapısını açarkən texniki nasazlıqla qarşılaşlb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Corcia Meloni Mayamidə gözlənilməz vəziyyətlə üzləşib\n\nİtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #CorciaMeloni #G20 #Mayami #İtaliya",
+  "tg_caption": "🌐 İtaliyanın Baş naziri Corcia Meloni G20 liderlərinin sammitinə qatılmaq üçün gəldiyi ABŞ-nin Mayami şəhərində gözlənilməz vəziyyətlə üzləşib. Siyasətçi avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb. Hadisə səfər zamanı qeydə alınıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-223141-u-r-st",
+  "kind": "story",
+  "image": "posts/20261214-223141-u-r-st.jpg"
  }
 ]
