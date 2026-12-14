@@ -352,20 +352,6 @@ def build_for(e, pending):
                 if vid_fid and not e.get("original_audio"):
                     reel["src_video_file_id"] = vid_fid
                 pending.append(reel)
-            sid_r = rid + "-st"
-            story_img = POSTS_DIR / (sid_r + ".jpg")
-            try:
-                ok_frame = run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
-                                       "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
-                                       "-q:v", "2", str(story_img)])
-                if not (ok_frame and story_img.exists()):
-                    make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
-                pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
-                with open(story_img, "rb") as sf:
-                    tg_post("sendPhoto", {"caption": "📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
-                                          "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"photo": sf})
-            except Exception as ex:
-                print("  Reels story hazırlanmadı:", str(ex)[:100])
                 rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
                 if reel.get("src_video_file_id"):
                     rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
@@ -377,6 +363,20 @@ def build_for(e, pending):
                     tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
                                           "supports_streaming": "true", "width": VW, "height": VH,
                                           "reply_markup": json.dumps({"inline_keyboard": share_src_rows(rid)})}, files={"video": f})
+                sid_r = rid + "-st"
+                story_img = POSTS_DIR / (sid_r + ".jpg")
+                try:
+                    ok_frame = run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
+                                           "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+                                           "-q:v", "2", str(story_img)])
+                    if not (ok_frame and story_img.exists()):
+                        make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+                    pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
+                    with open(story_img, "rb") as sf:
+                        tg_post("sendPhoto", {"caption": "📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
+                                              "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"photo": sf})
+                except Exception as ex:
+                    print("  Reels story hazırlanmadı:", str(ex)[:100])
     if e.get("want_post", True):
         # --- 3) Story (9:16 şəkil: media tam ekran + başlıq) ---
         sid = base + "-s"
