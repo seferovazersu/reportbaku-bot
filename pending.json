@@ -17925,5 +17925,50 @@
   "published_at": "2026-12-14T12:16:47.664275+00:00",
   "instagram_id": "18351251653286802",
   "permalink": ""
+ },
+ {
+  "id": "20261214-161702-u",
+  "kind": "news",
+  "created": "2026-12-14T12:17:02.589792+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində mikromobillik zolaqları təşkil edilib. \n\n🛣️ Yeni zolaqlar sayəsində Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki zolaqla və şəhər mərkəzindəki şəbəkə ilə əlaqələndirilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIW1msf3i1AIG_vQ47bDo84lCWNnlmGAAKaJGsbvFP4SCd0AAFBW6RGdgEAAwIAA3kAAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIW12sf3i1P2_6J9Apk7zMjSgoUG7UuAAKbJGsbvFP4SCwzWIFRixHKAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIW2Gsf3i1snN83dcQSoI8jKa5tAwqTAAKcJGsbvFP4SEOQZPkqobtrAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIW2Wsf3i007qJxOBxkfF4yZMiejZspAAKdJGsbvFP4SKteMHjemjsEAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIW2msf3i3VYlOr31krdc104mpmMOaaAAKeJGsbvFP4SJiPLSrVr89PAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və K",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14378004844142618"
+  ],
+  "card_sent": true
  }
 ]
