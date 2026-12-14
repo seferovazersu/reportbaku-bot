@@ -18513,5 +18513,31 @@
    }
   ],
   "cover": "20261214-091024-04-r.jpg"
+ },
+ {
+  "id": "20261214-101654-u",
+  "kind": "news",
+  "created": "2026-12-14T06:16:54.112444+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Az ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIWn2sfia1sakzmodq1nDKuhsx2sWihAAKVpwACy974SLKq6mkSkKl1PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Az ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Az ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
