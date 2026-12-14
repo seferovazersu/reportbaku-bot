@@ -18029,5 +18029,31 @@
   "cover": "20261214-104401-u-r.jpg",
   "with_source": false,
   "tg_link": "https://t.me/reportbaku_news/589"
+ },
+ {
+  "id": "20261214-114513-u",
+  "kind": "news",
+  "created": "2026-12-14T07:45:13.819489+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Türkiyənin hazır geyim sektorunun tanınmış simalarından olan iş adamı Abdullah Kiğılı vəfat edib",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWr2sfnmMBAAFXj_gLOkKg8xRsly0MPwAC_R9rG8ve-EjTnnz1rPYtOwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Türkiyənin hazır geyim sektorunun tanınmış simalarından olan iş adamı Abdullah Kiğılı vəfa",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Türkiyənin hazır geyim sektorunun tanınmış simalarından olan iş adamı Abdullah Kiğılı vəfat edib",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
