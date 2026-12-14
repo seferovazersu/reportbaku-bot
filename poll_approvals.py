@@ -773,6 +773,31 @@ def check_limit_notice(pending):
         notify("✅ Instagram paylaşım limiti açıldı. İndi paylaşa bilərsiniz.")
 
 
+def publish_with_recovery(cid, caption):
+    """media_publish: 500 xətasında yenidən cəhd edir; hələ də alınmasa profildə postu axtarır."""
+    import time as _t
+    last = None
+    for attempt in range(3):
+        try:
+            return http("POST", GRAPH + IG_USER_ID + "/media_publish",
+                        {"creation_id": cid, "access_token": IG_TOKEN})["id"]
+        except ApiError as e:
+            last = e
+            if "HTTP 500" not in str(e) and "HTTP 5" not in str(e):
+                raise
+            _t.sleep(15)
+    try:
+        recent = http("GET", GRAPH + IG_USER_ID + "/media",
+                      {"fields": "id,caption", "limit": 5, "access_token": IG_TOKEN}).get("data", [])
+        key = (caption or "")[:60]
+        for m in recent:
+            if key and (m.get("caption") or "").startswith(key):
+                return m["id"]
+    except ApiError:
+        pass
+    raise last
+
+
 def publish(post):
     """Şəkli və ya Reels videosunu Instagram-a paylaşır.
     {'ok':..., 'stage':..., 'error':..., 'permalink':...} qaytarır."""
@@ -828,9 +853,7 @@ def publish(post):
             raise ApiError("Fayl vaxtında hazır olmadı")
 
         stage = "publish"
-        res = http("POST", GRAPH + IG_USER_ID + "/media_publish", {
-            "creation_id": cid, "access_token": IG_TOKEN})
-        media_id = res["id"]
+        media_id = publish_with_recovery(cid, post.get("caption", ""))
     except ApiError as e:
         return {"ok": False, "stage": stage, "error": str(e)}
 
