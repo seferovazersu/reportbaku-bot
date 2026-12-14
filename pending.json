@@ -16843,7 +16843,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 14,
+  "count": 15,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18459,14 +18459,14 @@
  },
  {
   "created": "2026-12-14T18:20:18.497293+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı",
   "summary": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Dövlət başçısı sevdiyi yeməklər, şəhər məkanları və digər mövzular barədə fikirlərini bölüşüb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı\n\nPrezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı milli yeməklər, şəhər məkanları və digər mövzular müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Prezident #İlhamƏliyev",
+  "caption": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı\n\nPrezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı milli yeməklər, şəhər məkanları və digər mövzular müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/607\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Prezident #İlhamƏliyev",
   "tg_caption": "🏛 Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı sevdiyi yeməklər, İçərişəhər və Alov qüllələri seçimi, həmçinin dil məsələləri müzakirə olunub. Dövlət başçısı ataların yolunu davam etdirməyin xeyir-dua olduğunu bildirib.",
   "custom_source": "",
   "src_name": "",
@@ -18481,11 +18481,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261214-221903-u-r.jpg"
+  "cover": "20261214-221903-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/607",
+  "published_at": "2026-12-14T18:23:22.691010+00:00",
+  "instagram_id": "17952492579071650",
+  "permalink": "https://www.instagram.com/reel/Dg8FlXKJJVx/"
  },
  {
   "created": "2026-12-14T18:20:18.497293+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı",
   "summary": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Dövlət başçısı sevdiyi yeməklər, şəhər məkanları və digər mövzular barədə fikirlərini bölüşüb.",
@@ -18498,6 +18503,10 @@
   "src_name": "",
   "id": "20261214-221903-u-r-st",
   "kind": "story",
-  "image": "posts/20261214-221903-u-r-st.jpg"
+  "image": "posts/20261214-221903-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T18:23:34.179521+00:00",
+  "instagram_id": "18119557193590239",
+  "permalink": ""
  }
 ]
