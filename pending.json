@@ -18365,14 +18365,9 @@
   "id": "20261214-075544-01",
   "kind": "news",
   "created": "2026-12-14T03:55:44.044487+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIWd2sfaNozkV7F_Z9F5Z2KKt_5yAaQAAIJH2sby974SJObpLEe-yn5AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "SİYASƏT",
   "headline": "Tramp Melaniya və ya İvankanın BMT nümayəndəsi olacağını istisna etməyib",
   "summary": "ABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə postunu tuta biləcəyini istisna etməyib. O, İvankanın bu vəzifədə möhtəşəm olacağını və dünyada sülhün bərqərar olacağını bildirib.",
@@ -18396,7 +18391,11 @@
   "link": "https://apa.az/america/tramp-heyat-yoldasi-ve-ya-qizini-abs-in-bmt-deki-daimi-numayendesi-vezifesine-namized-gostere-biler-1022235",
   "sensitive": false,
   "card_id": 5746,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261214-075544-02",
@@ -18553,5 +18552,31 @@
    }
   ],
   "cover": "20261214-075544-03-r.jpg"
+ },
+ {
+  "created": "2026-12-14T04:03:22.489824+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Tramp Melaniya və ya İvankanın BMT nümayəndəsi olacağını istisna etməyib",
+  "summary": "ABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə postunu tuta biləcəyini istisna etməyib. O, İvankanın bu vəzifədə möhtəşəm olacağını və dünyada sülhün bərqərar olacağını bildirib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/america/tramp-heyat-yoldasi-ve-ya-qizini-abs-in-bmt-deki-daimi-numayendesi-vezifesine-namized-gostere-biler-1022235",
+  "sensitive": false,
+  "caption": "Tramp Melaniya və ya İvankanın BMT nümayəndəsi olacağını istisna etməyib\n\nABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə vəzifəsini tuta biləcəyini istisna etməyib. Yeni namizəd barədə danışan Amerika lideri İvanka və Melaniyanın namizədliyini düşündüyünü bildirib. O, İvankanın bu vəzifədə möhtəşəm olacağını və dünyada sülhün bərqərar olacağını vurğulayıb. Ağ Ev rəhbəri həmçinin Ağ Ev Aparatının rəhbəri Stiven Millerin də namizədliyini nəzərdən keçirdiyini əlavə edib. Xatırladaq ki, ABŞ-ın BMT-dəki hazırkı daimi nümayəndəsi Mayk Uolts yanvarın 1-dən Ağ Evin mətbuat katibi vəzifəsinə keçəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #Tramp #BMT #AğEv",
+  "tg_caption": "🏛 ABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə vəzifəsini tuta biləcəyini istisna etməyib.\n\nYeni namizəd barədə jurnalistin sualını cavablandıran Amerika lideri İvanka və Melaniyanın namizədliyini düşündüyünü bildirib. O, \"İvanka bu vəzifədə möhtəşəm olardı və dünyada sülh bərqərar olar\" deyə qeyd edib.\n\nBundan başqa, Ağ Ev rəhbəri aparatın rəhbəri Stiven Millerin də namizədliyinin nəzərdən keçirildiyini əlavə edib. Qeyd edək ki, ABŞ-ın BMT-dəki hazırkı daimi nümayəndəsi Mayk Uolts yanvarın 1-dən Ağ Evin mətbuat katibi vəzifəsinə keçəcək.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261214-075544-01-r",
+  "kind": "reel",
+  "video": "20261214-075544-01-r.mp4",
+  "voiceover": "ABŞ prezidenti Donald Tramp həyat yoldaşı Melaniya Trampın və ya qızı İvankanın BMT-dəki daimi nümayəndə vəzifəsini tuta biləcəyini istisna etməyib. O, İvankanın bu vəzifədə möhtəşəm olacağını bildirib. Həmçinin Ağ Ev Aparatının rəhbəri Stiven Millerin də namizədliyi nəzərdən keçirilir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIWd2sfaNozkV7F_Z9F5Z2KKt_5yAaQAAIJH2sby974SJObpLEe-yn5AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261214-075544-01-r.jpg"
  }
 ]
