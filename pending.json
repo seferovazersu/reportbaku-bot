@@ -18681,5 +18681,31 @@
   "id": "20261214-223141-u-r-st",
   "kind": "story",
   "image": "posts/20261214-223141-u-r-st.jpg"
+ },
+ {
+  "id": "20261215-004406-u",
+  "kind": "news",
+  "created": "2026-12-14T20:44:06.337477+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXS2sgVNkYiI49LT57KzENP48pVG5qAALJwAACvFMAAUnK4Ghxy-9M5D0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
