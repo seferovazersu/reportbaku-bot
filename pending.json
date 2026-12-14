@@ -16875,7 +16875,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 13,
+  "count": 14,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18405,14 +18405,14 @@
  },
  {
   "created": "2026-12-14T17:50:47.527862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
   "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/neqliyyat/653073.html",
   "sensitive": false,
-  "caption": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb\n\n\"Bakı Metropoliteni\" QSC-nin Nəsimi rayonunda yerləşən yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi tamamlanıb. Bu barədə \"AZCON Holding\" məlumat yayıb. Bənövşəyi xəttin beşinci stansiyası olan bu obyekt 7 vaqonlu qatarlar üçün nəzərdə tutulub. Platformanın uzunluğu 145 metr təşkil edir və stansiyanın 4 çıxışı mövcuddur. Stansiya daxilində mühəndis-kommunikasiya sistemləri quraşdırılaraq sınaqdan keçirilib. Hazırda memarlıq tamamlama işləri aparılır və stansiyanın gələn ilin birinci yarısında istifadəyə verilməsi planlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #20Sentyabr #Metro #İqtisadiyyat",
+  "caption": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb\n\n\"Bakı Metropoliteni\" QSC-nin Nəsimi rayonunda yerləşən yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi tamamlanıb. Bu barədə \"AZCON Holding\" məlumat yayıb. Bənövşəyi xəttin beşinci stansiyası olan bu obyekt 7 vaqonlu qatarlar üçün nəzərdə tutulub. Platformanın uzunluğu 145 metr təşkil edir və stansiyanın 4 çıxışı mövcuddur. Stansiya daxilində mühəndis-kommunikasiya sistemləri quraşdırılaraq sınaqdan keçirilib. Hazırda memarlıq tamamlama işləri aparılır və stansiyanın gələn ilin birinci yarısında istifadəyə verilməsi planlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/606\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #20Sentyabr #Metro #İqtisadiyyat",
   "tg_caption": "🚇 Bakıda inşa edilən yeni \"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb. \n\n\"AZCON Holding\"in məlumatına görə, Bənövşəyi xəttin 5-ci stansiyası olan bu obyekt 7 vaqonlu hərəkət tərkibi üçün nəzərdə tutulub. Platformanın uzunluğu 145 metrdir, stansiyanın 4 çıxışı var.\n\nBildirilib ki, stansiya daxilində bütün mühəndis-kommunikasiya sistemləri tam quraşdırılıb və sınaqdan keçirilib. Hazırda tikinti işləri çərçivəsində memarlıq tamamlama işləri icra edilir. Yeni stansiyanın gələn ilin birinci yarısında təhvil verilməsi planlaşdırılır.",
   "custom_source": "",
   "src_name": "Publika",
@@ -18427,11 +18427,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-214529-04-r.jpg"
+  "cover": "20261214-214529-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/606",
+  "published_at": "2026-12-14T17:54:13.710862+00:00",
+  "instagram_id": "18176184589508208",
+  "permalink": "https://www.instagram.com/reel/Dg8CR2Tyxrf/"
  },
  {
   "created": "2026-12-14T17:50:47.527862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
   "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
@@ -18444,6 +18449,10 @@
   "src_name": "Publika",
   "id": "20261214-214529-04-r-st",
   "kind": "story",
-  "image": "posts/20261214-214529-04-r-st.jpg"
+  "image": "posts/20261214-214529-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:54:26.860207+00:00",
+  "instagram_id": "17873752110660428",
+  "permalink": ""
  }
 ]
