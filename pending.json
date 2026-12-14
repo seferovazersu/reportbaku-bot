@@ -16875,7 +16875,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 11,
+  "count": 13,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18310,24 +18310,29 @@
  },
  {
   "created": "2026-12-14T17:49:58.546617+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər",
   "summary": "Sabunçu rayonunun sakinləri 49 nömrəli marşrut xəttinin dayanacağı xüsusunda narahatlıqlarını ifadə ediblər. Onların sözlərinə görə, dayanacaq təhsil müəssisəsindən 3 kilometr kənara çəkilib.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/sakinler-sikayetlenirler-49-nomreli-avtobusun-dayanacagi-mektebden-3-km-uzaqlasdirilib",
   "sensitive": false,
-  "caption": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər\n\nBakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazı qaldıqlarını deyiblər. Yerli sakinlər qeyd ediblər ki, avtobus dayanacağı məktəbdən 3 kilometr uzaq məsafəyə köçürülüb. Bu yenilik yerli sakinlər üçün müəyyən çətinliklərə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhər",
+  "caption": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər\n\nBakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazı qaldıqlarını deyiblər. Yerli sakinlər qeyd ediblər ki, avtobus dayanacağı məktəbdən 3 kilometr uzaq məsafəyə köçürülüb. Bu yenilik yerli sakinlər üçün müəyyən çətinliklərə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/604\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhər\n\nMənbə: Oxu.az",
   "tg_caption": "🚗 Bakı şəhəri Sabunçu rayonunun sakinləri 49 nömrəli marşrut avtobusunun dayanacağı ilə əlaqədar narazılıqlarını diqqətə çatdırıblar. Vətəndaşların verdiyi məlumata görə, əvvəlki dayanacaq məktəbdən 3 kilometr məsafəyə uzaqlaşdırılıb. İnsanlar yaranmış problemlə bağlı tədbir görülməsini və məsələyə baxılmasını xahiş edirlər.",
   "custom_source": "",
   "src_name": "Oxu.az",
   "id": "20261214-214529-02-p",
   "kind": "post",
-  "image": "posts/20261214-214529-02-p.jpg"
+  "image": "posts/20261214-214529-02-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/604",
+  "published_at": "2026-12-14T17:51:48.569294+00:00",
+  "instagram_id": "18208773856386912",
+  "permalink": "https://www.instagram.com/p/Dg8CDNnD-OK/"
  },
  {
   "created": "2026-12-14T17:49:58.546617+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxt sakinləri 49 nömrəli avtobusun dayanacağından narazılıq edirlər",
   "summary": "Sabunçu rayonunun sakinləri 49 nömrəli marşrut xəttinin dayanacağı xüsusunda narahatlıqlarını ifadə ediblər. Onların sözlərinə görə, dayanacaq təhsil müəssisəsindən 3 kilometr kənara çəkilib.",
@@ -18340,18 +18345,22 @@
   "src_name": "Oxu.az",
   "id": "20261214-214529-02-s",
   "kind": "story",
-  "image": "posts/20261214-214529-02-s.jpg"
+  "image": "posts/20261214-214529-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:52:01.201901+00:00",
+  "instagram_id": "18138415306683296",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T17:50:25.861503+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
   "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
   "sensitive": true,
-  "caption": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib\n\nGoranboy rayonunda zəncirvari yol qəzası qeydə alınıb. Hadisə Goranboy-Ağcakənd avtomobil yolunda baş verib. İnsident zamanı \"VAZ-2106\", \"VAZ-21099\" və digər minik avtomobili toqquşub. Qəza nəticəsində bir neçə nəfər xəsarət alaraq xəstəxanaya çatdırılıb. Hadisə yerinə polis əməkdaşları cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Goranboy #qəza #YolQəzası",
+  "caption": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib\n\nGoranboy rayonunda zəncirvari yol qəzası qeydə alınıb. Hadisə Goranboy-Ağcakənd avtomobil yolunda baş verib. İnsident zamanı \"VAZ-2106\", \"VAZ-21099\" və digər minik avtomobili toqquşub. Qəza nəticəsində bir neçə nəfər xəsarət alaraq xəstəxanaya çatdırılıb. Hadisə yerinə polis əməkdaşları cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/605\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Goranboy #qəza #YolQəzası",
   "tg_caption": "🚨 Goranboyda zəncirvari yol qəzası baş verib, xəsarət alanlar var.\n\nHadisə Goranboy-Ağcakənd avtomobil yolunda qeydə alınıb. Hərəkətdə olan \"VAZ-2106\", \"VAZ-21099\" və başqa bir minik avtomobili toqquşub.\n\nQəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib. Əraziyə polis əməkdaşları cəlb olunub.",
   "custom_source": "",
   "src_name": "APA",
@@ -18366,11 +18375,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-214529-01-r.jpg"
+  "cover": "20261214-214529-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/605",
+  "published_at": "2026-12-14T17:52:45.484959+00:00",
+  "instagram_id": "17995679558858780",
+  "permalink": "https://www.instagram.com/reel/Dg8CGuYRLxW/"
  },
  {
   "created": "2026-12-14T17:50:25.861503+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
   "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
@@ -18383,7 +18397,11 @@
   "src_name": "APA",
   "id": "20261214-214529-01-r-st",
   "kind": "story",
-  "image": "posts/20261214-214529-01-r-st.jpg"
+  "image": "posts/20261214-214529-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T17:52:58.215713+00:00",
+  "instagram_id": "18113008790524277",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T17:50:47.527862+00:00",
