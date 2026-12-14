@@ -15203,8 +15203,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -18176,14 +18178,9 @@
   "id": "20261214-214529-01",
   "kind": "news",
   "created": "2026-12-14T17:45:29.393350+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIXGWsgK29KbUDXvgR3eNJpaDHauurxAAKzJGsbvFMAAUnswA06Q5XkWwEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
   "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
@@ -18205,7 +18202,11 @@
   "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
   "sensitive": true,
   "card_id": 5908,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261214-214529-02",
@@ -18277,14 +18278,9 @@
   "id": "20261214-214529-04",
   "kind": "news",
   "created": "2026-12-14T17:45:29.393350+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIXG2sgLAWeDtOneKmP4JTJywp4e_GsAAK6JGsbvFMAAUn0r8dr-wIcqgEAAwIAA3gAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
   "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
@@ -18306,7 +18302,11 @@
   "link": "https://publika.az/news/neqliyyat/653073.html",
   "sensitive": false,
   "card_id": 5911,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-14T17:49:58.546617+00:00",
@@ -18341,5 +18341,91 @@
   "id": "20261214-214529-02-s",
   "kind": "story",
   "image": "posts/20261214-214529-02-s.jpg"
+ },
+ {
+  "created": "2026-12-14T17:50:25.861503+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
+  "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
+  "sensitive": true,
+  "caption": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib\n\nGoranboy rayonunda zəncirvari yol qəzası qeydə alınıb. Hadisə Goranboy-Ağcakənd avtomobil yolunda baş verib. İnsident zamanı \"VAZ-2106\", \"VAZ-21099\" və digər minik avtomobili toqquşub. Qəza nəticəsində bir neçə nəfər xəsarət alaraq xəstəxanaya çatdırılıb. Hadisə yerinə polis əməkdaşları cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Goranboy #qəza #YolQəzası",
+  "tg_caption": "🚨 Goranboyda zəncirvari yol qəzası baş verib, xəsarət alanlar var.\n\nHadisə Goranboy-Ağcakənd avtomobil yolunda qeydə alınıb. Hərəkətdə olan \"VAZ-2106\", \"VAZ-21099\" və başqa bir minik avtomobili toqquşub.\n\nQəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib. Əraziyə polis əməkdaşları cəlb olunub.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261214-214529-01-r",
+  "kind": "reel",
+  "video": "20261214-214529-01-r.mp4",
+  "voiceover": "Goranboyda üç avtomobilin iştirakı ilə zəncirvari yol qəzası baş verib. Goranboy-Ağcakənd yolunda qeydə alınan hadisə zamanı bir neçə nəfər xəsarət alaraq xəstəxanaya aparılıb.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXGWsgK29KbUDXvgR3eNJpaDHauurxAAKzJGsbvFMAAUnswA06Q5XkWwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261214-214529-01-r.jpg"
+ },
+ {
+  "created": "2026-12-14T17:50:25.861503+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib",
+  "summary": "Goranboy-Ağcakənd avtomobil yolunda üç minik avtomobili toqquşub. Qəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/incident/goranboyda-zencirvari-yol-qezasi-olub-xesaret-alanlar-var-1022640",
+  "sensitive": true,
+  "caption": "Goranboyda üç avtomobilin toqquşması ilə nəticələnən zəncirvari qəza baş verib\n\nGoranboy rayonunda zəncirvari yol qəzası qeydə alınıb. Hadisə Goranboy-Ağcakənd avtomobil yolunda baş verib. İnsident zamanı \"VAZ-2106\", \"VAZ-21099\" və digər minik avtomobili toqquşub. Qəza nəticəsində bir neçə nəfər xəsarət alaraq xəstəxanaya çatdırılıb. Hadisə yerinə polis əməkdaşları cəlb olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Goranboy #qəza #YolQəzası",
+  "tg_caption": "🚨 Goranboyda zəncirvari yol qəzası baş verib, xəsarət alanlar var.\n\nHadisə Goranboy-Ağcakənd avtomobil yolunda qeydə alınıb. Hərəkətdə olan \"VAZ-2106\", \"VAZ-21099\" və başqa bir minik avtomobili toqquşub.\n\nQəza nəticəsində xəsarət alan bir neçə nəfər xəstəxanaya yerləşdirilib. Əraziyə polis əməkdaşları cəlb olunub.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261214-214529-01-r-st",
+  "kind": "story",
+  "image": "posts/20261214-214529-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-14T17:50:47.527862+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
+  "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/neqliyyat/653073.html",
+  "sensitive": false,
+  "caption": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb\n\n\"Bakı Metropoliteni\" QSC-nin Nəsimi rayonunda yerləşən yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi tamamlanıb. Bu barədə \"AZCON Holding\" məlumat yayıb. Bənövşəyi xəttin beşinci stansiyası olan bu obyekt 7 vaqonlu qatarlar üçün nəzərdə tutulub. Platformanın uzunluğu 145 metr təşkil edir və stansiyanın 4 çıxışı mövcuddur. Stansiya daxilində mühəndis-kommunikasiya sistemləri quraşdırılaraq sınaqdan keçirilib. Hazırda memarlıq tamamlama işləri aparılır və stansiyanın gələn ilin birinci yarısında istifadəyə verilməsi planlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #20Sentyabr #Metro #İqtisadiyyat",
+  "tg_caption": "🚇 Bakıda inşa edilən yeni \"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb. \n\n\"AZCON Holding\"in məlumatına görə, Bənövşəyi xəttin 5-ci stansiyası olan bu obyekt 7 vaqonlu hərəkət tərkibi üçün nəzərdə tutulub. Platformanın uzunluğu 145 metrdir, stansiyanın 4 çıxışı var.\n\nBildirilib ki, stansiya daxilində bütün mühəndis-kommunikasiya sistemləri tam quraşdırılıb və sınaqdan keçirilib. Hazırda tikinti işləri çərçivəsində memarlıq tamamlama işləri icra edilir. Yeni stansiyanın gələn ilin birinci yarısında təhvil verilməsi planlaşdırılır.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261214-214529-04-r",
+  "kind": "reel",
+  "video": "20261214-214529-04-r.mp4",
+  "voiceover": "\"20 Sentyabr\" metro stansiyasında tikinti işlərinin 95 faizi yekunlaşıb. Bənövşəyi xəttin yeni stansiyası gələn ilin birinci yarısında təhvil veriləcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXG2sgLAWeDtOneKmP4JTJywp4e_GsAAK6JGsbvFMAAUn0r8dr-wIcqgEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261214-214529-04-r.jpg"
+ },
+ {
+  "created": "2026-12-14T17:50:47.527862+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb",
+  "summary": "Bakı Metropoliteninin yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi yekunlaşıb. Obyektin gələn ilin birinci yarısında təhvil verilməsi nəzərdə tutulur.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/neqliyyat/653073.html",
+  "sensitive": false,
+  "caption": "\"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb\n\n\"Bakı Metropoliteni\" QSC-nin Nəsimi rayonunda yerləşən yeni \"20 Sentyabr\" stansiyasında işlərin 95 faizi tamamlanıb. Bu barədə \"AZCON Holding\" məlumat yayıb. Bənövşəyi xəttin beşinci stansiyası olan bu obyekt 7 vaqonlu qatarlar üçün nəzərdə tutulub. Platformanın uzunluğu 145 metr təşkil edir və stansiyanın 4 çıxışı mövcuddur. Stansiya daxilində mühəndis-kommunikasiya sistemləri quraşdırılaraq sınaqdan keçirilib. Hazırda memarlıq tamamlama işləri aparılır və stansiyanın gələn ilin birinci yarısında istifadəyə verilməsi planlaşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #20Sentyabr #Metro #İqtisadiyyat",
+  "tg_caption": "🚇 Bakıda inşa edilən yeni \"20 Sentyabr\" metro stansiyasında işlərin 95 faizi başa çatıb. \n\n\"AZCON Holding\"in məlumatına görə, Bənövşəyi xəttin 5-ci stansiyası olan bu obyekt 7 vaqonlu hərəkət tərkibi üçün nəzərdə tutulub. Platformanın uzunluğu 145 metrdir, stansiyanın 4 çıxışı var.\n\nBildirilib ki, stansiya daxilində bütün mühəndis-kommunikasiya sistemləri tam quraşdırılıb və sınaqdan keçirilib. Hazırda tikinti işləri çərçivəsində memarlıq tamamlama işləri icra edilir. Yeni stansiyanın gələn ilin birinci yarısında təhvil verilməsi planlaşdırılır.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261214-214529-04-r-st",
+  "kind": "story",
+  "image": "posts/20261214-214529-04-r-st.jpg"
  }
 ]
