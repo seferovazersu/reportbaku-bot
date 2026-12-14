@@ -1,35 +1,5 @@
 [
  {
-  "id": "20261207-220409-u",
-  "kind": "news",
-  "created": "2026-12-07T18:04:09.485111+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda şirkət direktoru xəstəlikdən vəfat edib",
-  "summary": "\"Status Group\" memarlıq və dizayn şirkətinin direktoru Günel Həsənzadə 41 yaşında dünyasını dəyişib. Onun uzun müddətdir xərçəng xəstəliyindən əziyyət çəkdiyi bildirilib.",
-  "caption_text": "\"Status Group\" memarlıq və dizayn şirkətinin direktoru Günel Həsənzadə vəfat edib. Məlumata görə, o, uzun müddətdir xərçəng xəstəliyindən əziyyət çəkirdi.\n\nGünel Həsənzadə 41 yaşında dünyasını dəyişib. Onun ölümü yaxınları və həmkarları arasında kədérlə qarşılanıb.",
-  "voiceover": "\"Status Group\" şirkətinin direktoru Günel Həsənzadə xəstəlikdən dünyasını dəyişib. Bildirilib ki, o, uzun müddətdir xərçəng xəstəliyindən əziyyət çəkirdi. Günel Həsənzadə 41 yaşında vəfat edib.",
-  "hashtags": [
-   "#StatusGroup",
-   "#GünelHəsənzadə",
-   "#xəbərlər",
-   "#Azerbaijan"
-  ],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "🥀🥀Azərbaycanda şirkət rəhbəri vəfat edib.\n\nOxu.Az xəbər verir ki, \"Status Group\" memarlıq və dizayn şirkətinin direktoru",
-  "link": "",
-  "sensitive": true,
-  "card_sent": true,
-  "want_post": true,
-  "want_reel": false,
-  "tg_caption": "🚨 \"Status Group\" memarlıq və dizayn şirkətinin direktoru Günel Həsənzadə vəfat edib.\n\nBildirilib ki, şirkət rəhbəri uzun müddətdir xərçəng xəstəliyindən əziyyət çəkirdi.\n\nGünel Həsənzadə 41 yaşında dünyasını dəyişib. Mərhumun xəstəlik səbəbilə həyatını itirdiyi qeyd olunur. Bu barədə ictimaiyyətə məlumat verilib.",
-  "custom_source": ""
- },
- {
   "created": "2026-12-07T18:27:42.160477+00:00",
   "status": "published",
   "category": "CƏMİYYƏT",
@@ -15203,10 +15173,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -18459,26 +18427,77 @@
   "id": "20261214-221903-u",
   "kind": "news",
   "created": "2026-12-14T18:19:03.970798+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🎙️ Cennifer Conson: Plov, yoxsa kabab?\n\n🎙️ İlham Əliyev: Kabab.\n\n🎙️ C.Conson: Doğrudan? Onda növbəti sualımı dəyişməliyəm. Kababın yanında gürcü şərabı, yoxsa Azərbaycan şərabı daha yaxşı gedir?\n\n🎙️ İlham Əliyev: Əlbəttə, Azərbaycan şərabı.\n\n🎙️C.Conson: Bəs narı yemək, yoxsa şirəsini içmək?\n\n🎙️ İlham Əliyev: Yalnız yemək. Şirəsini içməyin, bunun mənası yoxdur. Şirə hazırlayanda narın bütün keyfiyyəti azalır.\n\n🎙️ C.Conson: Alov qüllələri, yoxsa İçərişəhər?\n\n🎙️ İlham Əliyev: İçərişəhər.\n\n🎙️ C.Conson: Şahmat, yoxsa nərd?\n\n🎙️ İlham Əliyev: Əlbəttə, nərd.\n\n🎙️ C.Conson: Siz beş dildə danışırsınız: Azərbaycan, rus, ingilis, fransız və türk. Ən sevdiyiniz hansıdır?\n\n🎙️ İlham Əliyev: Azərbaycan dili.\n\n🎙️ Cennifer Conson: Hər ikimiz atalarımızın yolunu davam etdirmişik. Bu xeyir-duadır, yoxsa yük?\n\n🎙️ İlham Əliyev: Bu, insanın şəxsiyyətindən asılıdır. Bizim vəziyyətimizdə bu, xeyir-duadır.\n\n🎙️ C.Conson: Mən də razıyam. Amma böyük məsuliyyət daşıyırsınız.\n\n🎙️ İlham Əliyev: Əlbəttə.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı",
+  "summary": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Dövlət başçısı sevdiyi yeməklər, şəhər məkanları və digər mövzular barədə fikirlərini bölüşüb.",
+  "caption_text": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı milli yeməklər, şəhər məkanları və digər mövzular müzakirə olunub.",
+  "voiceover": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı müxtəlif mövzularda fikirlər bildirilib.",
+  "hashtags": [
+   "#Prezident",
+   "#İlhamƏliyev",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Prezident İlham Əliyev",
+   "Cennifer Conson"
+  ],
+  "source_note": "",
+  "source_title": "🎙️ Cennifer Conson: Plov, yoxsa kabab?\n\n🎙️ İlham Əliyev: Kabab.\n\n🎙️ C.Conson: Doğrudan? Onda növbəti sualımı dəyişməliyə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı sevdiyi yeməklər, İçərişəhər və Alov qüllələri seçimi, həmçinin dil məsələləri müzakirə olunub. Dövlət başçısı ataların yolunu davam etdirməyin xeyir-dua olduğunu bildirib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-14T18:20:18.497293+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı",
+  "summary": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Dövlət başçısı sevdiyi yeməklər, şəhər məkanları və digər mövzular barədə fikirlərini bölüşüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı\n\nPrezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı milli yeməklər, şəhər məkanları və digər mövzular müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Prezident #İlhamƏliyev",
+  "tg_caption": "🏛 Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı sevdiyi yeməklər, İçərişəhər və Alov qüllələri seçimi, həmçinin dil məsələləri müzakirə olunub. Dövlət başçısı ataların yolunu davam etdirməyin xeyir-dua olduğunu bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-221903-u-r",
+  "kind": "reel",
+  "video": "20261214-221903-u-r.mp4",
+  "voiceover": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı müxtəlif mövzularda fikirlər bildirilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIXKmsgMvf4PpJR7KxaESiGk4C0yIh3AAKpvwACvFMAAUmjJiqQsDp33j0E",
     "type": "video"
    }
   ],
+  "cover": "20261214-221903-u-r.jpg"
+ },
+ {
+  "created": "2026-12-14T18:20:18.497293+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "🎙️ Cennifer Conson: Plov, yoxsa kabab?\n\n🎙️ İlham Əliyev: Kabab.\n\n🎙️ C.Conson: Doğrudan? On",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı",
+  "summary": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Dövlət başçısı sevdiyi yeməklər, şəhər məkanları və digər mövzular barədə fikirlərini bölüşüb.",
   "source_note": "",
-  "source_title": "🎙️ Cennifer Conson: Plov, yoxsa kabab?\n\n🎙️ İlham Əliyev: Kabab.\n\n🎙️ C.Conson: Doğrudan? Onda növbəti sualımı dəyişməliyə",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırdı\n\nPrezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı milli yeməklər, şəhər məkanları və digər mövzular müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Prezident #İlhamƏliyev",
+  "tg_caption": "🏛 Prezident İlham Əliyev Cennifer Consonun suallarını cavablandırıb. Söhbət zamanı sevdiyi yeməklər, İçərişəhər və Alov qüllələri seçimi, həmçinin dil məsələləri müzakirə olunub. Dövlət başçısı ataların yolunu davam etdirməyin xeyir-dua olduğunu bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-221903-u-r-st",
+  "kind": "story",
+  "image": "posts/20261214-221903-u-r-st.jpg"
  }
 ]
