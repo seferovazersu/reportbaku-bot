@@ -15793,8 +15793,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -17463,7 +17465,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 6,
+  "count": 7,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18110,7 +18112,7 @@
   "id": "20261214-171310-01",
   "kind": "news",
   "created": "2026-12-14T13:13:10.302965+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "MƏDƏNİYYƏT",
@@ -18134,20 +18136,20 @@
   "source_title": "İlqarə sənət yoldaşlarına: “İşinizlə məşğul olun”",
   "link": "https://publika.az/news/magazin1/653052.html",
   "sensitive": false,
-  "card_id": 5859
+  "card_id": 5859,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "raw_text": ""
  },
  {
   "id": "20261214-171310-02",
   "kind": "news",
   "created": "2026-12-14T13:13:10.302965+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIW6Gsf7ItIONFCinm4MAtjCwvmOc21AAIRJWsbvFP4SHk_I7qFK1vYAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb",
   "summary": "Türkiyə ilk dəfə olaraq Ermənistana dəmir yolu xətti ilə 1000 ton yük göndərib. İki ölkənin paytaxtları – İrəvan və Ankara arasında əldə olunan texniki razılaşmalar bu yeni nəqliyyat xəttinin açılmasına şərait yaradıb.",
@@ -18170,7 +18172,11 @@
   "link": "https://apa.az/asia/turkiye-ermenistana-ilk-defe-demir-yolu-ile-yuk-gonderib-1022494",
   "sensitive": false,
   "card_id": 5860,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261214-171310-03",
@@ -18208,7 +18214,7 @@
  },
  {
   "created": "2026-12-14T13:19:55.924203+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi",
   "summary": "Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov “Vətənə xidmətə görə” ordeni ilə təltif olunub. Təltif edilmə səbəbi ölkənin ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətidir.",
@@ -18221,11 +18227,15 @@
   "src_name": "Qafqazinfo",
   "id": "20261214-171310-03-p",
   "kind": "post",
-  "image": "posts/20261214-171310-03-p.jpg"
+  "image": "posts/20261214-171310-03-p.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T13:20:36.683742+00:00",
+  "instagram_id": "18364652809217558",
+  "permalink": "https://www.instagram.com/p/Dg7jBEaDQFS/"
  },
  {
   "created": "2026-12-14T13:19:55.924203+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Əliağa Hüseynov 2-ci dərəcəli “Vətənə xidmətə görə” ordeni ilə təltif edildi",
   "summary": "Prezident İlham Əliyevin Sərəncamı ilə Əliağa İzzət oğlu Hüseynov “Vətənə xidmətə görə” ordeni ilə təltif olunub. Təltif edilmə səbəbi ölkənin ictimai-siyasi həyatında uzunmüddətli səmərəli fəaliyyətidir.",
@@ -18238,6 +18248,91 @@
   "src_name": "Qafqazinfo",
   "id": "20261214-171310-03-s",
   "kind": "story",
-  "image": "posts/20261214-171310-03-s.jpg"
+  "image": "posts/20261214-171310-03-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T13:20:52.597408+00:00",
+  "instagram_id": "18159723310533229",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-14T13:20:55.042822+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "İfaçı İlqarə həmkarlarına səslənib",
+  "summary": "Sənətçi İlqarə Kazımova Rusiya paytaxtındakı konsertindən öncə mediaya danışıb. O, digər incəsənət nümayəndələrinə yalnız öz fəaliyyətləri ilə məşğul olmağı tövsiyə edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin1/653052.html",
+  "sensitive": false,
+  "caption": "İfaçı İlqarə həmkarlarına səslənib\n\nMüğənni İlqarə Kazımova Moskvada keçiriləcək konsertlə bağlı təəssüratlarını bölüşüb. Xalq artisti Aygün Kazımovanın qızı 20 il əvvəl Moskvada səhnəyə balaca qız kimi çıxdığını, indi isə daha təcrübəli olduğunu qeyd edib. O, anasının 40 illik sənət fəaliyyətinin Moskva konsert zalında qeyd olunacağını vurğulayıb. Tamaşaçılara minnətdarlığını bildirən müğənni sənət yoldaşlarına müraciət edib: \"Sənət yoldaşlarıma da məsləhət görərdim ki, öz işləri ilə məşğul olsunlar. Sənətə vaxt ayırsınlar, başlarını gözəl işlərə qatsınlar\".\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #İlqarəKazımova #AygünKazımova #Konsert #Moskva",
+  "tg_caption": "🎤 Vokalist İlqarə Kazımova Moskvadakı musiqi gecəsindən əvvəl açıqlamalarla çıxış edib.\n\nO, anası ilə birgə yenidən Rusiya paytaxtında konsert reallaşdıracağı üçün sevinc və həyəcan hissi keçirdiyini söyləyib. 20 il öncə adıçəkilən şəhərdə səhnəyə azyaşlı qismində çıxış etdiyini xatırladan sənətçi, artıq peşəkar səviyyədə daha yetkinləşdiyini vurğulayıb.\n\nİlqarə Kazımova tədbirin Xalq artisti Aygün Kazımovanın 40 illik yaradıcılıq yubileyinə həsr olunduğunu bildirib. İzləyicilərə minnətdarlığını yetirən məşhur sadəliyin əhəmiyyətindən danışıb. O, sənət dostlarına müraciət edərək \"Sənət yoldaşlarıma da məsləhət görərdim ki, öz işləri ilə məşğul olsunlar. Sənətə vaxt ayırsınlar, başlarını gözəl işlərə qatsınlar\" deyə bildirib.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261214-171310-01-r",
+  "kind": "reel",
+  "video": "20261214-171310-01-r.mp4",
+  "voiceover": "Müğənni İlqarə Kazımova həmkarlarına çağırış ünvanlayıb. O, hər kəsin öz vəzifəsi və işi ilə məşğul olmasının vacibliyini dilə gətirib.",
+  "mood": "neytral",
+  "media_fids": [],
+  "cover": "20261214-171310-01-r.jpg"
+ },
+ {
+  "created": "2026-12-14T13:20:55.042822+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "İfaçı İlqarə həmkarlarına səslənib",
+  "summary": "Sənətçi İlqarə Kazımova Rusiya paytaxtındakı konsertindən öncə mediaya danışıb. O, digər incəsənət nümayəndələrinə yalnız öz fəaliyyətləri ilə məşğul olmağı tövsiyə edib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/magazin1/653052.html",
+  "sensitive": false,
+  "caption": "İfaçı İlqarə həmkarlarına səslənib\n\nMüğənni İlqarə Kazımova Moskvada keçiriləcək konsertlə bağlı təəssüratlarını bölüşüb. Xalq artisti Aygün Kazımovanın qızı 20 il əvvəl Moskvada səhnəyə balaca qız kimi çıxdığını, indi isə daha təcrübəli olduğunu qeyd edib. O, anasının 40 illik sənət fəaliyyətinin Moskva konsert zalında qeyd olunacağını vurğulayıb. Tamaşaçılara minnətdarlığını bildirən müğənni sənət yoldaşlarına müraciət edib: \"Sənət yoldaşlarıma da məsləhət görərdim ki, öz işləri ilə məşğul olsunlar. Sənətə vaxt ayırsınlar, başlarını gözəl işlərə qatsınlar\".\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #İlqarəKazımova #AygünKazımova #Konsert #Moskva",
+  "tg_caption": "🎤 Vokalist İlqarə Kazımova Moskvadakı musiqi gecəsindən əvvəl açıqlamalarla çıxış edib.\n\nO, anası ilə birgə yenidən Rusiya paytaxtında konsert reallaşdıracağı üçün sevinc və həyəcan hissi keçirdiyini söyləyib. 20 il öncə adıçəkilən şəhərdə səhnəyə azyaşlı qismində çıxış etdiyini xatırladan sənətçi, artıq peşəkar səviyyədə daha yetkinləşdiyini vurğulayıb.\n\nİlqarə Kazımova tədbirin Xalq artisti Aygün Kazımovanın 40 illik yaradıcılıq yubileyinə həsr olunduğunu bildirib. İzləyicilərə minnətdarlığını yetirən məşhur sadəliyin əhəmiyyətindən danışıb. O, sənət dostlarına müraciət edərək \"Sənət yoldaşlarıma da məsləhət görərdim ki, öz işləri ilə məşğul olsunlar. Sənətə vaxt ayırsınlar, başlarını gözəl işlərə qatsınlar\" deyə bildirib.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261214-171310-01-r-st",
+  "kind": "story",
+  "image": "posts/20261214-171310-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-14T13:21:13.861221+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb",
+  "summary": "Türkiyə ilk dəfə olaraq Ermənistana dəmir yolu xətti ilə 1000 ton yük göndərib. İki ölkənin paytaxtları – İrəvan və Ankara arasında əldə olunan texniki razılaşmalar bu yeni nəqliyyat xəttinin açılmasına şərait yaradıb.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/asia/turkiye-ermenistana-ilk-defe-demir-yolu-ile-yuk-gonderib-1022494",
+  "sensitive": false,
+  "caption": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb\n\nTürkiyə Ermənistana qatar vasitəsilə ilk dəfə 1000 ton həcmində yük ixrac edib. Bu xəbəri TRT-nin rusdilli redaksiyası Türkiyənin İctimai Məlumatlandırma Platformasının məlumatına əsasən yayımlayıb. Verilən xəbərə görə, bu hadisə Türkiyə şirkətlərindən birinin Ermənistan istiqamətində həyata keçirdiyi ilkin dəmir yolu yükdaşımasıdır. Müəssisə hesab edir ki, bu yeni istiqamət daşımaların arealını genişləndirməyə, ticarət bazarlarını çeşidləməyə və logistika xidmətlərinin miqyasını artırmağa dəstək olacaq. Həmçinin vurğulanıb ki, sözügedən nəqliyyat yolu Ankara ilə İrəvan arasında dəmir yolu xəttinin bərpası istiqamətində aparılan texniki müzakirələr yekunlaşdıqdan sonra işə düşüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Türkiyə #Ermənistan #dəmiryolu #ixrac",
+  "tg_caption": "🚆 Türkiyə Ermənistana dəmir yolu xətti ilə ilk dəfə 1000 ton məhsul yollayıb. Bu haqda TRT-nin rus xidməti Türkiyənin İctimai Məlumatlandırma Platformasına istinadən xəbər yayıb.\n\nBildirilib ki, Türkiyə müəssisələrindən biri tərəfindən Ermənistana ilk dəfə olaraq qatarla ixrac reydi reallaşdırılıb. Qurum güman edir ki, bu yenilik daşıma coğrafiyasını böyütməyə, bazarları şaxələndirməyə və daşınma xidmətlərinin həcmini yüksəltməyə imkan yaradacaq.\n\nQeyd edilən nəqliyyat istiqaməti Ankara və İrəvan arasında qatar əlaqəsinin qurulması üzrə texniki razılaşmalar başa çatdıqdan sonra gerçəkləşib.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261214-171310-02-r",
+  "kind": "reel",
+  "video": "20261214-171310-02-r.mp4",
+  "voiceover": "Türkiyə Ermənistan istiqamətinə dəmir yolu ilə ilk dəfə 1000 ton yük ixrac edib. Bu haqda TRT xəbər yayıb. Yeni yol İrəvan və Ankara arasında aparılan texniki müzakirələr yekunlaşdıqdan sonra açılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIW6Gsf7ItIONFCinm4MAtjCwvmOc21AAIRJWsbvFP4SHk_I7qFK1vYAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261214-171310-02-r.jpg"
+ },
+ {
+  "created": "2026-12-14T13:21:13.861221+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb",
+  "summary": "Türkiyə ilk dəfə olaraq Ermənistana dəmir yolu xətti ilə 1000 ton yük göndərib. İki ölkənin paytaxtları – İrəvan və Ankara arasında əldə olunan texniki razılaşmalar bu yeni nəqliyyat xəttinin açılmasına şərait yaradıb.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/asia/turkiye-ermenistana-ilk-defe-demir-yolu-ile-yuk-gonderib-1022494",
+  "sensitive": false,
+  "caption": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb\n\nTürkiyə Ermənistana qatar vasitəsilə ilk dəfə 1000 ton həcmində yük ixrac edib. Bu xəbəri TRT-nin rusdilli redaksiyası Türkiyənin İctimai Məlumatlandırma Platformasının məlumatına əsasən yayımlayıb. Verilən xəbərə görə, bu hadisə Türkiyə şirkətlərindən birinin Ermənistan istiqamətində həyata keçirdiyi ilkin dəmir yolu yükdaşımasıdır. Müəssisə hesab edir ki, bu yeni istiqamət daşımaların arealını genişləndirməyə, ticarət bazarlarını çeşidləməyə və logistika xidmətlərinin miqyasını artırmağa dəstək olacaq. Həmçinin vurğulanıb ki, sözügedən nəqliyyat yolu Ankara ilə İrəvan arasında dəmir yolu xəttinin bərpası istiqamətində aparılan texniki müzakirələr yekunlaşdıqdan sonra işə düşüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Türkiyə #Ermənistan #dəmiryolu #ixrac",
+  "tg_caption": "🚆 Türkiyə Ermənistana dəmir yolu xətti ilə ilk dəfə 1000 ton məhsul yollayıb. Bu haqda TRT-nin rus xidməti Türkiyənin İctimai Məlumatlandırma Platformasına istinadən xəbər yayıb.\n\nBildirilib ki, Türkiyə müəssisələrindən biri tərəfindən Ermənistana ilk dəfə olaraq qatarla ixrac reydi reallaşdırılıb. Qurum güman edir ki, bu yenilik daşıma coğrafiyasını böyütməyə, bazarları şaxələndirməyə və daşınma xidmətlərinin həcmini yüksəltməyə imkan yaradacaq.\n\nQeyd edilən nəqliyyat istiqaməti Ankara və İrəvan arasında qatar əlaqəsinin qurulması üzrə texniki razılaşmalar başa çatdıqdan sonra gerçəkləşib.",
+  "custom_source": "",
+  "src_name": "APA",
+  "id": "20261214-171310-02-r-st",
+  "kind": "story",
+  "image": "posts/20261214-171310-02-r-st.jpg"
  }
 ]
