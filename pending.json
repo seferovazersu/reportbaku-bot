@@ -18508,5 +18508,31 @@
   "published_at": "2026-12-14T18:23:34.179521+00:00",
   "instagram_id": "18119557193590239",
   "permalink": ""
+ },
+ {
+  "id": "20261214-223141-u",
+  "kind": "news",
+  "created": "2026-12-14T18:31:41.311968+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyanın Baş naziri Corcia Meloni gözlənilməz vəziyyətlə üzləşib.\nBelə ki, avtomobilinin qapısını açmaq istəyərkən texniki nasazlıq yaranıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXMGsgNE-CLOOawwv91O5rySlt9oJpAAK9vwACvFMAAUmLPhtfAAGv-2A9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyan",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABŞ-nin Mayami şəhərində keçirilən G20 liderlərinin sammitinə qatılmaq üçün gələn İtaliyanın Baş naziri Corcia Meloni gö",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
