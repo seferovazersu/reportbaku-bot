@@ -3,7 +3,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 225,
+  "count": 226,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -17933,24 +17933,29 @@
  },
  {
   "created": "2026-12-14T06:32:33.179016+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Meta şəbəkələrindəki texniki nasazlıq aradan qaldırıldı",
   "summary": "Meta-ya məxsus sosial mediada qeydə alınan problem aradan qaldırılıb. Xidmətlərdən yararlanarkən heç bir maneə qalmayıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Meta şəbəkələrindəki texniki nasazlıq aradan qaldırıldı\n\nMeta korporasiyasına aid sosial platformalarda meydana gələn çətinliklər geridə qaldı. WhatsApp, Facebook, Instagram və Threads tətbiqlərinin işləməsi tam şəkildə bərpa edildi.\n\nAbunəçilər artıq bu proqramlara daxil olarkən heç bir əngəllə üzləşmirlər. Nasazlıq tam aradan qaldırılıb və sistem əvvəlki qaydada çalışır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Meta #WhatsApp #Instagram #Facebook",
+  "caption": "Meta şəbəkələrindəki texniki nasazlıq aradan qaldırıldı\n\nMeta korporasiyasına aid sosial platformalarda meydana gələn çətinliklər geridə qaldı. WhatsApp, Facebook, Instagram və Threads tətbiqlərinin işləməsi tam şəkildə bərpa edildi.\n\nAbunəçilər artıq bu proqramlara daxil olarkən heç bir əngəllə üzləşmirlər. Nasazlıq tam aradan qaldırılıb və sistem əvvəlki qaydada çalışır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/588\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Meta #WhatsApp #Instagram #Facebook",
   "tg_caption": "📱 Meta korporasiyasına daxil olan sosial şəbəkələrdə yaranmış maneələr aradan qaldırıldı. WhatsApp, Facebook, Instagram və Threads şəbəkələrinin fəaliyyəti tam qaydaya salındı.\n\nArtıq sözügedən tətbiqlərdən yararlanarkən heç bir qüsur nəzərə çarpmır. Platformalar əvvəlki rejimdə işləyir. İnsanlar xidmətlərdən heç bir məhdudiyyət olmadan istifadə edirlər.",
   "custom_source": "",
   "src_name": "",
   "id": "20261214-103113-u-p",
   "kind": "post",
-  "image": "posts/20261214-103113-u-p.jpg"
+  "image": "posts/20261214-103113-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/588",
+  "published_at": "2026-12-14T06:33:21.039861+00:00",
+  "instagram_id": "18054999011821949",
+  "permalink": "https://www.instagram.com/p/Dg60aUPjHW_/"
  },
  {
   "created": "2026-12-14T06:32:33.179016+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Meta şəbəkələrindəki texniki nasazlıq aradan qaldırıldı",
   "summary": "Meta-ya məxsus sosial mediada qeydə alınan problem aradan qaldırılıb. Xidmətlərdən yararlanarkən heç bir maneə qalmayıb.",
@@ -17963,6 +17968,10 @@
   "src_name": "",
   "id": "20261214-103113-u-s",
   "kind": "story",
-  "image": "posts/20261214-103113-u-s.jpg"
+  "image": "posts/20261214-103113-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T06:33:11.070348+00:00",
+  "instagram_id": "18150315688575647",
+  "permalink": ""
  }
 ]
