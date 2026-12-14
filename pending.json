@@ -16673,7 +16673,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 16,
+  "count": 18,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18531,14 +18531,14 @@
  },
  {
   "created": "2026-12-14T19:57:28.711413+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mayamidə keçirilən G-20 sammitinin ailə fotosu geosiyasi düzülüşü əks etdirir",
   "summary": "G-20-nin Mayami sammitində liderlərin ailə fotosu qlobal güc balansında yeni mənzərəni ortaya qoyub. Ön cərgədəki düzülüş ABŞ-ın yeni geosiyasi prioritetlərini və regional tərəfdaşlarını nümayiş etdirir.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/nida_tehlil/653095.html",
   "sensitive": false,
-  "caption": "Mayamidə keçirilən G-20 sammitinin ailə fotosu geosiyasi düzülüşü əks etdirir\n\nFoto Tramp Amerikasının gözündə qlobal mərkəzləri və regional tərəfdaşları əks etdirir. Ön cərgədə liderlərin mövqeyi Vaşinqtonun qlobal güc balansındakı yanaşmasını və yeni tərəfdaşlıq xəttini nümayiş etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #G20 #Mayami #Geosiyasət",
+  "caption": "Mayamidə keçirilən G-20 sammitinin ailə fotosu geosiyasi düzülüşü əks etdirir\n\nFoto Tramp Amerikasının gözündə qlobal mərkəzləri və regional tərəfdaşları əks etdirir. Ön cərgədə liderlərin mövqeyi Vaşinqtonun qlobal güc balansındakı yanaşmasını və yeni tərəfdaşlıq xəttini nümayiş etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/609\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #G20 #Mayami #Geosiyasət",
   "tg_caption": "🏛 Mayami şəhərində keçirilən G-20 sammitinin ailə fotosu qlobal siyasətdə yeni geosiyasi düzülüşün yaranmasından xəbər verir.\n\nTədbirin yekun fotosu Tramp Amerikasının gözündə güc balansını və yeni tərəfdaşlıq xəttini nümayiş etdirir. Ön cərgədə liderlərin mövqeyi Vaşinqtonun qlobal miqyasda və regional istiqamətlərdə əsas oyunçuları müəyyənləşdirdiyini göstərir. Təhlilə görə, bu düzülüş ənənəvi mənzərənin arxada qaldığını və yeni güc mərkəzlərinin önə çıxdığını təsdiqləyir.",
   "custom_source": "",
   "src_name": "Publika",
@@ -18553,11 +18553,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-230927-02-r.jpg"
+  "cover": "20261214-230927-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/609",
+  "published_at": "2026-12-14T20:02:18.204953+00:00",
+  "instagram_id": "18419696344090891",
+  "permalink": "https://www.instagram.com/reel/Dg8Q8ITAATb/"
  },
  {
   "created": "2026-12-14T19:57:28.711413+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mayamidə keçirilən G-20 sammitinin ailə fotosu geosiyasi düzülüşü əks etdirir",
   "summary": "G-20-nin Mayami sammitində liderlərin ailə fotosu qlobal güc balansında yeni mənzərəni ortaya qoyub. Ön cərgədəki düzülüş ABŞ-ın yeni geosiyasi prioritetlərini və regional tərəfdaşlarını nümayiş etdirir.",
@@ -18570,18 +18575,22 @@
   "src_name": "Publika",
   "id": "20261214-230927-02-r-st",
   "kind": "story",
-  "image": "posts/20261214-230927-02-r-st.jpg"
+  "image": "posts/20261214-230927-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T20:02:33.003307+00:00",
+  "instagram_id": "17948253966382710",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T19:57:51.882022+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kanadada yanacağın ucuzlaşması inflyasiyanın səviyyəsini aşağı salıb",
   "summary": "Ölkədə noyabr ayı üzrə illik inflyasiya 2,4 faizə bərabər olub. Bu rəqəmin geriləməsinə başlıca səbəb qida məhsulları və benzin qiymətlərinin enməsidir.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/kanadada-benzinin-qiymetinin-ucuzlasmasi-inflyasiyani-endirib",
   "sensitive": false,
-  "caption": "Kanadada yanacağın ucuzlaşması inflyasiyanın səviyyəsini aşağı salıb\n\nKanadada noyabrda illik inflyasiya 2,4 faiz səviyyəsində qeydə alınıb. Xatırladaq ki, əvvəlki ayda bu rəqəm 3,1 faizə bərabər idi. Məlumatlara görə, istehlak xərclərinin azalmasındakı əsas rol yanacaqdoldurma məntəqələrində benzinin ucuzlaşması ilə bağlıdır. Ümumilikdə, ölkə miqyasında benzin oktyabr ayı ilə müqayisədə noyabrda 11 faiz ucuzlaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Kanada #inflyasiya #benzin",
+  "caption": "Kanadada yanacağın ucuzlaşması inflyasiyanın səviyyəsini aşağı salıb\n\nKanadada noyabrda illik inflyasiya 2,4 faiz səviyyəsində qeydə alınıb. Xatırladaq ki, əvvəlki ayda bu rəqəm 3,1 faizə bərabər idi. Məlumatlara görə, istehlak xərclərinin azalmasındakı əsas rol yanacaqdoldurma məntəqələrində benzinin ucuzlaşması ilə bağlıdır. Ümumilikdə, ölkə miqyasında benzin oktyabr ayı ilə müqayisədə noyabrda 11 faiz ucuzlaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/610\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Kanada #inflyasiya #benzin",
   "tg_caption": "💰 Kanadada noyabr dövründə illik inflyasiya 2,4 faizə düşüb. Oktyabr ayında isə bu göstərici 3,1 faiz idi.\n\nKanada Statistika İdarəsinin təqdim etdiyi rəqəmlərə əsasən, qiymətlərin səngiməsində yanacaq məhsullarının ucuzlaşması mühüm rol oynayıb. Noyabr ayında benzin oktyabra nisbətən 11 faiz, ötən ilin müvafiq dövrü ilə müqayisədə isə 30,9 faiz ucuz başa gəlib. Əgər benzin qiymətlərini çıxsaq, ölkədəki inflyasiya səviyyəsi noyabrda 2 faiz təşkil edəcəkdi.\n\nBundan əlavə, marketlərdə satılan qida məhsullarının bahalaşma sürətinin yavaşıması da ümumi inflyasiyaya təsir göstərib. Belə ki, ərzaq qiymətləri noyabrda 1,5 faiz yüksəlib. İstehlak qiymətlərinin aşağı enməsini qismən tarazlaşdıran amillərdən biri də səyahət və aviadaşıma xərclərinin artması olub.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -18596,11 +18605,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-230927-03-r.jpg"
+  "cover": "20261214-230927-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/610",
+  "published_at": "2026-12-14T20:03:17.311752+00:00",
+  "instagram_id": "18449401447196261",
+  "permalink": "https://www.instagram.com/reel/Dg8RC-XBMDZ/"
  },
  {
   "created": "2026-12-14T19:57:51.882022+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kanadada yanacağın ucuzlaşması inflyasiyanın səviyyəsini aşağı salıb",
   "summary": "Ölkədə noyabr ayı üzrə illik inflyasiya 2,4 faizə bərabər olub. Bu rəqəmin geriləməsinə başlıca səbəb qida məhsulları və benzin qiymətlərinin enməsidir.",
@@ -18613,7 +18627,11 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261214-230927-03-r-st",
   "kind": "story",
-  "image": "posts/20261214-230927-03-r-st.jpg"
+  "image": "posts/20261214-230927-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T20:03:37.010227+00:00",
+  "instagram_id": "18363425236218668",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T20:00:00.222476+00:00",
