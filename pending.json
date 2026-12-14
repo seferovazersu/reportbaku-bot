@@ -15793,8 +15793,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30,
   "date": "2026-12-14",
   "warn80": false,
@@ -18030,26 +18032,76 @@
   "id": "20261214-162425-u",
   "kind": "news",
   "created": "2026-12-14T12:24:25.202985+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Putinlə Zelenski razılaşdı: Tarixi əsir mübadiləsi həyata keçiriləcək\n\nRusiya ilə Ukrayna arasında müharibə başlayandan bəri ən böyük əsir mübadiləsi gözlənilir.\n\nBildirilib ki, əsir mübadiləsi dekabrın 15-də həyata keçiriləcək. Məlumata görə, prosesə hazırlıq artıq yekunlaşmaq üzrədir və mübadilə bir neçə mərhələdə baş tutacaq.\n\nBildirilib ki, əsir mübadiləsi üçün hazırlıqlar bir neçə həftədir davam edir və tərəflər siyahıların demək olar ki, hamısını razılaşdırıblar.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir",
+  "summary": "Moskva ilə Kiyev arasında hərbi əməliyyatlar başlayandan bəri ən irimiqyaslı əsir mübadiləsi dekabr ayının 15-nə nəzərdə tutulub. Hazırda son hazırlıq işlərinin görüldüyü və siyahıların da dəqiqləşdirildiyi qeyd olunur.",
+  "caption_text": "Ukrayna və Rusiya arasında qarşıdurma başlayandan bu yana ən kütləvi əsir mübadiləsinin gerçəkləşəcəyi gözlənilir. Həmin dəyişimin məhz dekabrın 15-də baş tutacağı açıqlanıb. Qeyd edilib ki, tədbirə hazırlıqlar son mərhələdədir və proses bir neçə mərhələ üzrə icra olunacaq.\n\nVerilən məlumatlara əsasən, əsirlərin dəyişdirilməsi istiqamətində işlər bir neçə həftədir ki, aparılır və tərəflər təqdim olunan siyahıların əksəriyyətini artıq razılaşdırıblar.",
+  "voiceover": "Rusiya ilə Ukrayna arasında müharibənin əvvəlindən bəri ən böyük əsir mübadiləsinin dekabrın 15-də keçiriləcəyi gözlənilir. Hazırlıqların sonuna gəlinib və tərəflər artıq siyahıları razılaşdırıblar.",
+  "hashtags": [
+   "#Rusiya",
+   "#Ukrayna",
+   "#ƏsirMübadiləsi",
+   "#Müharibə"
+  ],
+  "highlight": [
+   "əsir mübadiləsi"
+  ],
+  "source_note": "",
+  "source_title": "Putinlə Zelenski razılaşdı: Tarixi əsir mübadiləsi həyata keçiriləcək\n\nRusiya ilə Ukrayna arasında müharibə başlayandan ",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Rusiya və Ukrayna arasında savaş başlayandan bəri ən böyük əsir mübadiləsinin olacağı gözlənilir.\n\nVerilən xəbərə görə, əsirlərin qaytarılması prosesi dekabrın 15-nə planlaşdırılıb. Bildirilib ki, təşkilati işlər artıq başa çatmaq üzrədir və mübadilə bir neçə mərhələdə gerçəkləşəcək.\n\nHəmçinin vurğulanıb ki, bu istiqamətdə hazırlıqlara bir neçə həftə əvvəl start verilib və tərəflər siyahılar üzrə demək olar ki, tam razılığa gəliblər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-14T12:26:54.401788+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir",
+  "summary": "Moskva ilə Kiyev arasında hərbi əməliyyatlar başlayandan bəri ən irimiqyaslı əsir mübadiləsi dekabr ayının 15-nə nəzərdə tutulub. Hazırda son hazırlıq işlərinin görüldüyü və siyahıların da dəqiqləşdirildiyi qeyd olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir\n\nUkrayna və Rusiya arasında qarşıdurma başlayandan bu yana ən kütləvi əsir mübadiləsinin gerçəkləşəcəyi gözlənilir. Həmin dəyişimin məhz dekabrın 15-də baş tutacağı açıqlanıb. Qeyd edilib ki, tədbirə hazırlıqlar son mərhələdədir və proses bir neçə mərhələ üzrə icra olunacaq.\n\nVerilən məlumatlara əsasən, əsirlərin dəyişdirilməsi istiqamətində işlər bir neçə həftədir ki, aparılır və tərəflər təqdim olunan siyahıların əksəriyyətini artıq razılaşdırıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rusiya #Ukrayna #ƏsirMübadiləsi #Müharibə",
+  "tg_caption": "🚨 Rusiya və Ukrayna arasında savaş başlayandan bəri ən böyük əsir mübadiləsinin olacağı gözlənilir.\n\nVerilən xəbərə görə, əsirlərin qaytarılması prosesi dekabrın 15-nə planlaşdırılıb. Bildirilib ki, təşkilati işlər artıq başa çatmaq üzrədir və mübadilə bir neçə mərhələdə gerçəkləşəcək.\n\nHəmçinin vurğulanıb ki, bu istiqamətdə hazırlıqlara bir neçə həftə əvvəl start verilib və tərəflər siyahılar üzrə demək olar ki, tam razılığa gəliblər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-162425-u-r",
+  "kind": "reel",
+  "video": "20261214-162425-u-r.mp4",
+  "voiceover": "Rusiya ilə Ukrayna arasında müharibənin əvvəlindən bəri ən böyük əsir mübadiləsinin dekabrın 15-də keçiriləcəyi gözlənilir. Hazırlıqların sonuna gəlinib və tərəflər artıq siyahıları razılaşdırıblar.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIW32sf36o8tLYop-Q1GbKqUxFc4VLSAAKpJGsbvFP4SBmcdNWK8T2AAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Putinlə Zelenski razılaşdı: Tarixi əsir mübadiləsi həyata keçiriləcək\n\nRusiya ilə Ukrayna ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261214-162425-u-r.jpg"
+ },
+ {
+  "created": "2026-12-14T12:26:54.401788+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir",
+  "summary": "Moskva ilə Kiyev arasında hərbi əməliyyatlar başlayandan bəri ən irimiqyaslı əsir mübadiləsi dekabr ayının 15-nə nəzərdə tutulub. Hazırda son hazırlıq işlərinin görüldüyü və siyahıların da dəqiqləşdirildiyi qeyd olunur.",
   "source_note": "",
-  "source_title": "Putinlə Zelenski razılaşdı: Tarixi əsir mübadiləsi həyata keçiriləcək\n\nRusiya ilə Ukrayna arasında müharibə başlayandan ",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir\n\nUkrayna və Rusiya arasında qarşıdurma başlayandan bu yana ən kütləvi əsir mübadiləsinin gerçəkləşəcəyi gözlənilir. Həmin dəyişimin məhz dekabrın 15-də baş tutacağı açıqlanıb. Qeyd edilib ki, tədbirə hazırlıqlar son mərhələdədir və proses bir neçə mərhələ üzrə icra olunacaq.\n\nVerilən məlumatlara əsasən, əsirlərin dəyişdirilməsi istiqamətində işlər bir neçə həftədir ki, aparılır və tərəflər təqdim olunan siyahıların əksəriyyətini artıq razılaşdırıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rusiya #Ukrayna #ƏsirMübadiləsi #Müharibə",
+  "tg_caption": "🚨 Rusiya və Ukrayna arasında savaş başlayandan bəri ən böyük əsir mübadiləsinin olacağı gözlənilir.\n\nVerilən xəbərə görə, əsirlərin qaytarılması prosesi dekabrın 15-nə planlaşdırılıb. Bildirilib ki, təşkilati işlər artıq başa çatmaq üzrədir və mübadilə bir neçə mərhələdə gerçəkləşəcək.\n\nHəmçinin vurğulanıb ki, bu istiqamətdə hazırlıqlara bir neçə həftə əvvəl start verilib və tərəflər siyahılar üzrə demək olar ki, tam razılığa gəliblər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-162425-u-r-st",
+  "kind": "story",
+  "image": "posts/20261214-162425-u-r-st.jpg"
  }
 ]
