@@ -353,13 +353,15 @@ def build_for(e, pending):
                     reel["src_video_file_id"] = vid_fid
                 pending.append(reel)
             sid_r = rid + "-st"
-            st_name = sid_r + ".mp4"
-            st_path = VIDEOS_DIR / st_name
-            if run_ffmpeg(["-i", str(out), "-t", "60", "-c", "copy", str(st_path)]) and st_path.exists():
-                pending.append(dict(entry_common, id=sid_r, kind="story", video=st_name))
-                with open(st_path, "rb") as sf:
-                    tg_post("sendVideo", {"caption": "📲 STORY (reels-dən, 60 san.)\n\n" + e["headline"][:200],
-                                          "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"video": sf})
+            story_img = POSTS_DIR / (sid_r + ".jpg")
+            try:
+                make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+                pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
+                with open(story_img, "rb") as sf:
+                    tg_post("sendPhoto", {"caption": "📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
+                                          "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"photo": sf})
+            except Exception as ex:
+                print("  Reels story hazırlanmadı:", str(ex)[:100])
                 rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
                 if reel.get("src_video_file_id"):
                     rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
