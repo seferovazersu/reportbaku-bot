@@ -18277,7 +18277,7 @@
  },
  {
   "created": "2026-12-14T13:20:55.042822+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "İfaçı İlqarə həmkarlarına səslənib",
   "summary": "Sənətçi İlqarə Kazımova Rusiya paytaxtındakı konsertindən öncə mediaya danışıb. O, digər incəsənət nümayəndələrinə yalnız öz fəaliyyətləri ilə məşğul olmağı tövsiyə edib.",
@@ -18290,7 +18290,11 @@
   "src_name": "Publika",
   "id": "20261214-171310-01-r-st",
   "kind": "story",
-  "image": "posts/20261214-171310-01-r-st.jpg"
+  "image": "posts/20261214-171310-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T13:22:18.276249+00:00",
+  "instagram_id": "18056773283602127",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T13:21:13.861221+00:00",
@@ -18320,7 +18324,7 @@
  },
  {
   "created": "2026-12-14T13:21:13.861221+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ankara ilk dəfə Ermənistana qatarla yük yola salıb",
   "summary": "Türkiyə ilk dəfə olaraq Ermənistana dəmir yolu xətti ilə 1000 ton yük göndərib. İki ölkənin paytaxtları – İrəvan və Ankara arasında əldə olunan texniki razılaşmalar bu yeni nəqliyyat xəttinin açılmasına şərait yaradıb.",
@@ -18333,6 +18337,10 @@
   "src_name": "APA",
   "id": "20261214-171310-02-r-st",
   "kind": "story",
-  "image": "posts/20261214-171310-02-r-st.jpg"
+  "image": "posts/20261214-171310-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T13:22:27.800802+00:00",
+  "instagram_id": "17958422709339776",
+  "permalink": ""
  }
 ]
