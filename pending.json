@@ -18089,7 +18089,7 @@
  },
  {
   "created": "2026-12-14T12:26:54.401788+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Dekabrın 15-də Rusiya və Ukrayna arasında miqyaslı əsir mübadiləsinin baş tutacağı gözlənilir",
   "summary": "Moskva ilə Kiyev arasında hərbi əməliyyatlar başlayandan bəri ən irimiqyaslı əsir mübadiləsi dekabr ayının 15-nə nəzərdə tutulub. Hazırda son hazırlıq işlərinin görüldüyü və siyahıların da dəqiqləşdirildiyi qeyd olunur.",
@@ -18102,6 +18102,10 @@
   "src_name": "",
   "id": "20261214-162425-u-r-st",
   "kind": "story",
-  "image": "posts/20261214-162425-u-r-st.jpg"
+  "image": "posts/20261214-162425-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T12:28:08.720346+00:00",
+  "instagram_id": "17969344680251431",
+  "permalink": ""
  }
 ]
