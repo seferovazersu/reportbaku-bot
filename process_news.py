@@ -68,6 +68,7 @@ PROMPT = (
     "(xəbərin əhəmiyyətinə görə). Rəqəmləri sözlə yox, rəqəmlə yaz. Yalnız mənbədəki faktlar.\n"
     "17. visual_keywords: video fonu üçün 2-3 qısa ingiliscə ifadə, yalnız ümumi səhnələr. "
     "Konkret hadisə və ya şəxs olarsa boş siyahı [] qaytar.\n"
+    "17b. SİYASƏT/RƏSMİ: mətndə dövlət rəsmisi, nazir, prezident, deputat, lider, hökumət, nazirlik, parlament, partiya və ya siyasi şəxs/qurum varsa (kateqoriyadan asılı olmayaraq), caption və tg_caption cəmi 2-3 qısa cümlə olsun (ən çox 300 simvol). Rəsmi şəxsi şişirtmə, tərifləmə, sifət əlavə etmə. Əlavə kontekst, şərh, təhlil və genişləndirmə yazma, yalnız mənbədəki faktlar. Sitatlar dəyişməsin. cəmi 2-3 qısa cümlə olsun (ən çox 300 simvol). Yalnız mənbədə olan faktları yaz, əlavə kontekst, şərh və genişləndirmə yazma. Sitatlar dəyişməsin.\n"
     "18. hashtags: xəbərə birbaşa aid 3-5 heştaq (Azərbaycanca, lazım olsa 1 ingiliscə), # ilə başlasın, "
     "boşluqsuz olsun. Ümumi spam heştaqlar (#like4like və s.) yazma.\n"
     "19. SİTAT: dövlət başçısının, hökumət rəsmisinin, liderin və ya toxunulmaz şəxsin sözləri mənbədə "
@@ -140,6 +141,19 @@ def parse_json(raw):
     return json.loads(raw)
 
 
+OFFICIAL_RX = re.compile(r"(prezident|baş nazir|nazir|nazirlik|hökumət|dövlət başçısı|rəsmi|deputat|parlament|"
+                         r"milli məclis|lider|səfir|XİN|DİN|vitse|məmur|hakim|qubernator|icra hakimiyyəti|"
+                         r"siyasi|partiya|sədr|vəzir|komitə sədri|xarici işlər|ali məhkəmə|prokurorluq)", re.IGNORECASE)
+
+
+def is_official_news(res, text=""):
+    """Kateqoriya SİYASƏT olsa, və ya mətnində rəsmi/dövlət şəxsi və ya qurumu varsa True."""
+    if str(res.get("category", "")).upper() == "SİYASƏT":
+        return True
+    blob = " ".join(str(res.get(k, "")) for k in ("headline", "summary", "caption", "tg_caption")) + " " + text
+    return bool(OFFICIAL_RX.search(blob))
+
+
 PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
@@ -152,7 +166,7 @@ def proofread_fields(res):
     fields = {k: str(res.get(k, "")) for k in PROOF_FIELDS if res.get(k)}
     if not fields:
         return res
-    political = str(res.get("category", "")).upper() == "SİYASƏT"
+    political = is_official_news(res, "")
     if political:
         task = ("Yalnız korrektə et: orfoqrafiya, durğu işarəsi, qrammatika, söz seçimi. Mətnin cümlə quruluşunu "
                 "və sözlərini mümkün qədər saxla. ")
