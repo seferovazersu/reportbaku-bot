@@ -17465,7 +17465,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 1,
+  "count": 3,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17575,14 +17575,14 @@
  },
  {
   "created": "2026-12-14T11:25:29.008133+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır",
   "summary": "ABŞ-nin Florida ştatının Doral şəhərində G20 liderlərinin 21-ci sammiti keçiriləcək. Sammitə dəvət olunan dövlətlər siyahısında olan Azərbaycanı Prezident İlham Əliyev təmsil edir.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sesqazeti.az/news/politics/1380447.html",
   "sensitive": false,
-  "caption": "Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır\n\nABŞ-nin Florida ştatında G20 liderlərinin 21-ci sammiti keçirilir. Dünyanın diqqət mərkəzində olan bu nüfuzlu tədbirdə 30-dan çox dövlət başçısı və üç mindən çox nümayəndə heyətinin üzvü iştirak edir. Azərbaycan G20-nin üzvü olmasa da, ölkə sammitə dəvət edilən dövlətlər sırasındadır və tədbirdə Prezident İlham Əliyev tərəfindən təmsil olunur. Milli Məclisin deputatı Naqif Həmzəyev bildirib ki, Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır. Ermənistanın Baş naziri Nikol Paşinyanın da qatılacağı gözlənilən sammitdə qlobal iqtisadiyyat, ticarət gərginliyi və regional məsələlər müzakirə olunur. ABŞ ilə imzalanan Hərtərəfli Strateji Tərəfdaşlıq Xartiyası və 907-ci düzəlişin ləğvi ikitərəfli münasibətlərdə yeni imkanlar açır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #G20 #ABŞ #İlhamƏliyev",
+  "caption": "Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır\n\nABŞ-nin Florida ştatında G20 liderlərinin 21-ci sammiti keçirilir. Dünyanın diqqət mərkəzində olan bu nüfuzlu tədbirdə 30-dan çox dövlət başçısı və üç mindən çox nümayəndə heyətinin üzvü iştirak edir. Azərbaycan G20-nin üzvü olmasa da, ölkə sammitə dəvət edilən dövlətlər sırasındadır və tədbirdə Prezident İlham Əliyev tərəfindən təmsil olunur. Milli Məclisin deputatı Naqif Həmzəyev bildirib ki, Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır. Ermənistanın Baş naziri Nikol Paşinyanın da qatılacağı gözlənilən sammitdə qlobal iqtisadiyyat, ticarət gərginliyi və regional məsələlər müzakirə olunur. ABŞ ilə imzalanan Hərtərəfli Strateji Tərəfdaşlıq Xartiyası və 907-ci düzəlişin ləğvi ikitərəfli münasibətlərdə yeni imkanlar açır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/591\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #G20 #ABŞ #İlhamƏliyev",
   "tg_caption": "🏛 ABŞ-nin Florida ştatının Doral şəhərində G20 liderlərinin 21-ci sammiti işə başlayır. Tədbirdə 30-dan çox dövlət başçısı və 3 mindən çox nümayəndə heyətinin üzvü iştirak edir.\n\nMilli Məclisin deputatı Naqif Həmzəyevin sözlərinə görə, qlobal ticarət gərginliyi fonunda keçirilən sammitin nəticələri dünya siyasətinə təsir göstərəcək. ABŞ-nin cari sədrliyi zamanı iqtisadi artım və praktik məsələlərə üstünlük verilir.\n\nAzərbaycan G20-nin üzvü olmasa da, dəvət olunan dövlətlər sırasındadır və ölkəni Prezident İlham Əliyev təmsil edir. Deputat qeyd edib ki, Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır, ABŞ sədrliyinin prioritetləri isə ölkəmizin inkişaf hədəfləri ilə üst-üstə düşür.\n\nSammitdə həmçinin Ermənistanın Baş naziri Nikol Paşinyan da iştirak edəcək. Tədbir çərçivəsində beynəlxalq əməkdaşlıq, ticarət və regional sülh prosesi ilə bağlı məsələlər diqqət mərkəzindədir.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -17597,11 +17597,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-152028-01-r.jpg"
+  "cover": "20261214-152028-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/591",
+  "published_at": "2026-12-14T11:29:19.068448+00:00",
+  "instagram_id": "17969403402215766",
+  "permalink": "https://www.instagram.com/reel/Dg7WO19hUIj/"
  },
  {
   "created": "2026-12-14T11:25:29.008133+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Azərbaycan enerji təchizatı və Şərq-Qərb nəqliyyat marşrutlarında mühüm rol oynayır",
   "summary": "ABŞ-nin Florida ştatının Doral şəhərində G20 liderlərinin 21-ci sammiti keçiriləcək. Sammitə dəvət olunan dövlətlər siyahısında olan Azərbaycanı Prezident İlham Əliyev təmsil edir.",
@@ -17614,11 +17619,15 @@
   "src_name": "Sia.az",
   "id": "20261214-152028-01-r-st",
   "kind": "story",
-  "video": "20261214-152028-01-r-st.mp4"
+  "video": "20261214-152028-01-r-st.mp4",
+  "with_source": false,
+  "published_at": "2026-12-14T11:28:40.135323+00:00",
+  "instagram_id": "18118093847580171",
+  "permalink": ""
  },
  {
   "created": "2026-12-14T11:26:00.537915+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "SİYASƏT",
   "headline": "Erməni müxalifəti sülh sazişini parlamentdə dəstəkləyəcəyini bildirib",
   "summary": "\"Güclü Ermənistan\" fraksiyasının katibi Tiqran Abramyan Azərbaycanla sülh sazişinin parlamentə çıxarılacağı təqdirdə onu dəstəkləyəcəklərini bəyan edib. O, bu barədə açıqlama verib.",
@@ -17644,7 +17653,7 @@
  },
  {
   "created": "2026-12-14T11:26:00.537915+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "SİYASƏT",
   "headline": "Erməni müxalifəti sülh sazişini parlamentdə dəstəkləyəcəyini bildirib",
   "summary": "\"Güclü Ermənistan\" fraksiyasının katibi Tiqran Abramyan Azərbaycanla sülh sazişinin parlamentə çıxarılacağı təqdirdə onu dəstəkləyəcəklərini bəyan edib. O, bu barədə açıqlama verib.",
@@ -17661,14 +17670,14 @@
  },
  {
   "created": "2026-12-14T11:26:22.262594+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Masazırda kanalizasiya sularının küçəyə axması barədə rəsmi açıqlama yayıldı",
   "summary": "Masazır-Novxanı yolunda çirkab suların axması vətəndaşların haqlı narazılığına yol açıb. Aidiyyəti qurumdan isə məsələnin stansiyadakı bərpa işləri ilə bağlı olduğu vurğulanıb.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/kanalizasiya-sulari-aylardir-magistral-yola-oradan-da-gole-axir-video-531882",
   "sensitive": false,
-  "caption": "Masazırda kanalizasiya sularının küçəyə axması barədə rəsmi açıqlama yayıldı\n\nMasazır-Novxanı şossesi istiqamətində çirkab sularının əsas yola və gölə axıdılması yerli sakinlərin ciddi narahatlığına səbəb olub. Vətəndaşlar bölgədə antisanitariyanın hökm sürdüyünü və bunun müəyyən təhlükələr yaratdığını vurğulayıblar. Baş verənlərlə bağlı Abşeron Su Meliorasiya Sistemlərinin İstismarı İdarəsindən məlumat verilib ki, qeydə alınan tullantı su sızması 14 saylı kanalizasiya nasos stansiyasında həyata keçirilən təmir-bərpa və texniki xidmət tədbirləri ilə əlaqədardır. Həmçinin bildirilib ki, bu cür işlərin görülməsi zamanı quyularda qısamüddətli daşmaların baş verməsi istisna deyil. İdarə tərəfindən aparılan işlər yekunlaşdıqdan sonra mövcud problemin tamamilə həll olunacağı diqqətə çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Masazır #Novxanı #Kanalizasiya #Abşeron",
+  "caption": "Masazırda kanalizasiya sularının küçəyə axması barədə rəsmi açıqlama yayıldı\n\nMasazır-Novxanı şossesi istiqamətində çirkab sularının əsas yola və gölə axıdılması yerli sakinlərin ciddi narahatlığına səbəb olub. Vətəndaşlar bölgədə antisanitariyanın hökm sürdüyünü və bunun müəyyən təhlükələr yaratdığını vurğulayıblar. Baş verənlərlə bağlı Abşeron Su Meliorasiya Sistemlərinin İstismarı İdarəsindən məlumat verilib ki, qeydə alınan tullantı su sızması 14 saylı kanalizasiya nasos stansiyasında həyata keçirilən təmir-bərpa və texniki xidmət tədbirləri ilə əlaqədardır. Həmçinin bildirilib ki, bu cür işlərin görülməsi zamanı quyularda qısamüddətli daşmaların baş verməsi istisna deyil. İdarə tərəfindən aparılan işlər yekunlaşdıqdan sonra mövcud problemin tamamilə həll olunacağı diqqətə çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/592\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Masazır #Novxanı #Kanalizasiya #Abşeron",
   "tg_caption": "🚨 Masazır-Novxanı şossesi ərazisində çirkab sularının magistral yola və gölə axıdılması narazılıq doğurub. Orada yaşayan sakinlər axıntıların pis qoxu və antisanitar şərait yaratdığını, eyni zamanda təhlükə saçdığını dilə gətiriblər.\n\nResort qurumun açıqlamasına əsasən, Novxanı-Masazır avtomobil yolundakı tullantı su sızması 14 saylı kanalizasiya nasos stansiyasında icra olunan təmir-bərpa və texniki xidmət işləri ilə əlaqədardır. Qeyd olunub ki, həmin proseslərin aparılması müddətində şəbəkə üzrə quyularda qısamüddətli daşmalar qeydə alına bilər.\n\nAcarı-gücü ilə ərazidə təmir işləri davam etdirilir və proseslər başa çatandan sonra yaranmış problem tamamilə aradan qaldırılacaq.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -17683,11 +17692,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261214-152028-03-r.jpg"
+  "cover": "20261214-152028-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/592",
+  "published_at": "2026-12-14T11:29:54.875755+00:00",
+  "instagram_id": "18032303933699369",
+  "permalink": "https://www.instagram.com/reel/Dg7WUKdhnFl/"
  },
  {
   "created": "2026-12-14T11:26:22.262594+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Masazırda kanalizasiya sularının küçəyə axması barədə rəsmi açıqlama yayıldı",
   "summary": "Masazır-Novxanı yolunda çirkab suların axması vətəndaşların haqlı narazılığına yol açıb. Aidiyyəti qurumdan isə məsələnin stansiyadakı bərpa işləri ilə bağlı olduğu vurğulanıb.",
@@ -17700,6 +17714,10 @@
   "src_name": "Qafqazinfo",
   "id": "20261214-152028-03-r-st",
   "kind": "story",
-  "video": "20261214-152028-03-r-st.mp4"
+  "video": "20261214-152028-03-r-st.mp4",
+  "with_source": false,
+  "published_at": "2026-12-14T11:31:14.695490+00:00",
+  "instagram_id": "18094197377253881",
+  "permalink": ""
  }
 ]
