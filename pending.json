@@ -16404,7 +16404,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 19,
+  "count": 20,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18450,14 +18450,14 @@
  },
  {
   "created": "2026-12-14T20:45:15.724002+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib",
   "summary": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib. Tərəflər arasında qısa fikir mübadiləsi aparılıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib\n\nMehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib. Görüş zamanı onlar arasında qısa fikir mübadiləsi baş tutub. Əlavə təfərrüatlar açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MehribanƏliyeva #MelaniyaTramp #Xəbərlər",
+  "caption": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib\n\nMehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib. Görüş zamanı onlar arasında qısa fikir mübadiləsi baş tutub. Əlavə təfərrüatlar açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/612\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MehribanƏliyeva #MelaniyaTramp #Xəbərlər",
   "tg_caption": "🏛 Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib. Söhbət zamanı tərəflər arasında qısa fikir mübadiləsi aparılıb. Rəsmi tədbir çərçivəsində baş tutan bu görüş barədə digər detallar hələlik paylaşılmayıb.",
   "custom_source": "",
   "src_name": "",
@@ -18472,11 +18472,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261215-004406-u-r.jpg"
+  "cover": "20261215-004406-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/612",
+  "published_at": "2026-12-14T20:47:29.196136+00:00",
+  "instagram_id": "18130278119516194",
+  "permalink": "https://www.instagram.com/reel/Dg8WFksIORk/"
  },
  {
   "created": "2026-12-14T20:45:15.724002+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib",
   "summary": "Mehriban Əliyeva Melaniya Tramp ilə ayaqüstü söhbət edib. Tərəflər arasında qısa fikir mübadiləsi aparılıb.",
@@ -18489,6 +18494,10 @@
   "src_name": "",
   "id": "20261215-004406-u-r-st",
   "kind": "story",
-  "image": "posts/20261215-004406-u-r-st.jpg"
+  "image": "posts/20261215-004406-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-14T20:47:40.383155+00:00",
+  "instagram_id": "18109709870337115",
+  "permalink": ""
  }
 ]
