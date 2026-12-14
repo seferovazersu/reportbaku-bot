@@ -69,7 +69,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 224,
+  "count": 225,
   "created": "2026-12-07T06:35:07.033460+00:00"
  },
  {
@@ -17935,14 +17935,14 @@
  },
  {
   "created": "2026-12-14T06:17:59.549409+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Az ömcəki xəbərdə qeyd etdiyimiz kimi",
   "summary": "Az ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Az ömcəki xəbərdə qeyd etdiyimiz kimi\n\nAz ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Az ömcəki xəbərdə qeyd etdiyimiz kimi\n\nAz ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/587\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Az ömcəki xəbərdə qeyd etdiyimiz kimi. Çində baş verən güclü zəlzələdən görüntülər.",
   "custom_source": "",
   "src_name": "",
@@ -17957,6 +17957,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261214-101654-u-r.jpg"
+  "cover": "20261214-101654-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/587",
+  "published_at": "2026-12-14T06:22:12.401298+00:00",
+  "instagram_id": "18120254885331851",
+  "permalink": "https://www.instagram.com/reel/Dg6y9chz-KN/"
  }
 ]
