@@ -17930,38 +17930,25 @@
   "id": "20261214-161702-u",
   "kind": "news",
   "created": "2026-12-14T12:17:02.589792+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində mikromobillik zolaqları təşkil edilib. \n\n🛣️ Yeni zolaqlar sayəsində Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki zolaqla və şəhər mərkəzindəki şəbəkə ilə əlaqələndirilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIW1msf3i1AIG_vQ47bDo84lCWNnlmGAAKaJGsbvFP4SCd0AAFBW6RGdgEAAwIAA3kAAz0E",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIW12sf3i1P2_6J9Apk7zMjSgoUG7UuAAKbJGsbvFP4SCwzWIFRixHKAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIW2Gsf3i1snN83dcQSoI8jKa5tAwqTAAKcJGsbvFP4SEOQZPkqobtrAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIW2Wsf3i007qJxOBxkfF4yZMiejZspAAKdJGsbvFP4SKteMHjemjsEAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIW2msf3i3VYlOr31krdc104mpmMOaaAAKeJGsbvFP4SJiPLSrVr89PAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və K",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir",
+  "summary": "Şəhərin bir sıra küçələrində yeni mikromobillik zolaqları salınıb. Gerçəkləşdirilən layihə sayəsində velosiped yolları mərkəzi şəbəkəyə qoşulub.",
+  "caption_text": "Bakı daxilində mikromobillik zolaqlarının əhatə dairəsinin artırılması istiqamətində addımlar atılır. Görülən işlər çərçivəsində Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları istifadəyə verilib.\n\nYaradılan bu zolaqlar vasitəsilə Xətai prospektində yerləşən velosiped zolağı Kövkəb Səfərəliyeva küçəsindəki xətlə birləşdirilib. Həmçinin sözügedən infrastruktur şəhər mərkəzindəki ümumi şəbəkəyə inteqrasiya olunub.",
+  "voiceover": "Bakıda mikromobillik zolaqlarının şəbəkəsi daha da böyudülür. Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni zolaqlar istifadəyə verilib. Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki xətlə və mərkəzi şəbəkə ilə əlaqələndirilib.",
+  "hashtags": [
+   "#Bakı",
+   "#Mikromobillik",
+   "#VelosipedYolu",
+   "#Nəqliyyat"
+  ],
+  "highlight": [
+   "mikromobillik zolaqları",
+   "şəbəkəsi"
+  ],
   "source_note": "",
   "source_title": "Mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\n📍 Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində",
   "link": "",
@@ -17969,6 +17956,65 @@
   "groups": [
    "14378004844142618"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚗 Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\nPaytaxtın Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları qurulub. Həyata keçirilən işlərin nəticəsi olaraq Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki zolaqla birləşdirilib. Bununla da yeni yollar birbaşa mərkəzdəki mövcud şəbəkəyə qoşulub.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-14T12:17:28.021732+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir",
+  "summary": "Şəhərin bir sıra küçələrində yeni mikromobillik zolaqları salınıb. Gerçəkləşdirilən layihə sayəsində velosiped yolları mərkəzi şəbəkəyə qoşulub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir\n\nBakı daxilində mikromobillik zolaqlarının əhatə dairəsinin artırılması istiqamətində addımlar atılır. Görülən işlər çərçivəsində Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları istifadəyə verilib.\n\nYaradılan bu zolaqlar vasitəsilə Xətai prospektində yerləşən velosiped zolağı Kövkəb Səfərəliyeva küçəsindəki xətlə birləşdirilib. Həmçinin sözügedən infrastruktur şəhər mərkəzindəki ümumi şəbəkəyə inteqrasiya olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Mikromobillik #VelosipedYolu #Nəqliyyat",
+  "tg_caption": "🚗 Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\nPaytaxtın Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları qurulub. Həyata keçirilən işlərin nəticəsi olaraq Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki zolaqla birləşdirilib. Bununla da yeni yollar birbaşa mərkəzdəki mövcud şəbəkəyə qoşulub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-161702-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261214-161702-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261214-161702-u-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261214-161702-u-c3.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261214-161702-u-c4.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261214-161702-u-c5.jpg"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-14T12:17:28.021732+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir",
+  "summary": "Şəhərin bir sıra küçələrində yeni mikromobillik zolaqları salınıb. Gerçəkləşdirilən layihə sayəsində velosiped yolları mərkəzi şəbəkəyə qoşulub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir\n\nBakı daxilində mikromobillik zolaqlarının əhatə dairəsinin artırılması istiqamətində addımlar atılır. Görülən işlər çərçivəsində Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları istifadəyə verilib.\n\nYaradılan bu zolaqlar vasitəsilə Xətai prospektində yerləşən velosiped zolağı Kövkəb Səfərəliyeva küçəsindəki xətlə birləşdirilib. Həmçinin sözügedən infrastruktur şəhər mərkəzindəki ümumi şəbəkəyə inteqrasiya olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Mikromobillik #VelosipedYolu #Nəqliyyat",
+  "tg_caption": "🚗 Bakıda mikromobillik zolaqları şəbəkəsi genişləndirilir.\n\nPaytaxtın Yusif Səfərov, Hüseyn Rəsulbəyov və Kövkəb Səfərəliyeva küçələrində yeni mikromobillik zolaqları qurulub. Həyata keçirilən işlərin nəticəsi olaraq Xətai prospektindəki velosiped yolu Kövkəb Səfərəliyeva küçəsindəki zolaqla birləşdirilib. Bununla da yeni yollar birbaşa mərkəzdəki mövcud şəbəkəyə qoşulub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261214-161702-u-s",
+  "kind": "story",
+  "image": "posts/20261214-161702-u-s.jpg"
  }
 ]
