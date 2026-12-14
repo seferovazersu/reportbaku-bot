@@ -18534,5 +18534,97 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261214-230927-01",
+  "kind": "news",
+  "created": "2026-12-14T19:09:27.859804+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Şəmkirdə \"Mercedes\" markalı avtomobilin aşması nəticəsində üç nəfər xəsarət alıb",
+  "summary": "Şəmkir rayonunun Kür yolu ərazisində \"Mercedes\" markalı avtomobil idarəetmədən çıxaraq aşıb. Qəza nəticəsində üç nəfər xəsarət alaraq xəstəxanaya yerləşdirilib.",
+  "caption_text": "Şəmkir rayonunda yol-nəqliyyat hadisəsi qeydə alınıb. Rayonun Kür yolu adlanan hissəsində hərəkətdə olan \"Mercedes\" markalı avtomobil idarəetmədən çıxaraq aşıb. \n\nİlkin məlumatlara əsasən, qəza nəticəsində üç nəfər xəsarət alıb. Yaralılar yaxınlıqdakı tibb müəssisələrindən birinə çatdırılıblar. Hazırda xəsarət alanların şəxsiyyəti dəqiqləşdirilir, faktla bağlı araşdırma aparılır.",
+  "tg_caption": "🚨 Şəmkirdə avtomobilin aşması ilə nəticələnən yol qəzası baş verib.\n\nHadisə rayonun Kür yolu adlanan ərazisində qeydə alınıb. Hərəkətdə olan \"Mercedes\" markalı avtomobil sürücünün idarəetməsindən çıxaraq aşıb.\n\nİlkin məlumata görə, qəza nəticəsində 3 nəfər xəsarət alıb. Yaralılar dərhal yaxınlıqdakı xəstəxanalardan birinə yerləşdiriliblər. Xəstəxanaya yerləşdirilən şəxslərin kimliyi hazırda dəqiqləşdirilir. Faktla bağlı araşdırma aparılır.",
+  "mood": "üzgün",
+  "voiceover": "Şəmkir rayonunda \"Mercedes\" markalı avtomobilin aşması nəticəsində 3 nəfər xəsarət alıb. Kür yolu adlanan ərazidə baş verən qəza zamanı idarəetmədən çıxan maşın aşıb. Yaralılar xəstəxanaya yerləşdirilib, faktla bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Şəmkir",
+   "#qəza",
+   "#yolqəzası",
+   "#xeber"
+  ],
+  "highlight": [
+   "Şəmkirdə",
+   "Mercedes",
+   "üç nəfər"
+  ],
+  "source_note": "Mənbə: Sia.az",
+  "source_title": "Şəmkirdə \"Mercedes\" aşıb",
+  "link": "https://sia.az/az/news/event/1380541.html",
+  "sensitive": true,
+  "card_id": 5938
+ },
+ {
+  "id": "20261214-230927-02",
+  "kind": "news",
+  "created": "2026-12-14T19:09:27.859804+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Mayamidə keçirilən G-20 sammitinin ailə fotosu geosiyasi düzülüşü əks etdirir",
+  "summary": "G-20-nin Mayami sammitində liderlərin ailə fotosu qlobal güc balansında yeni mənzərəni ortaya qoyub. Ön cərgədəki düzülüş ABŞ-ın yeni geosiyasi prioritetlərini və regional tərəfdaşlarını nümayiş etdirir.",
+  "caption_text": "Mayamidə keçirilən G-20 sammitinin ailə fotosu qlobal siyasətdə yeni geosiyasi düzülüşün yaranmasından xəbər verir. Foto Tramp Amerikasının gözündə qlobal mərkəzləri və regional tərəfdaşları əks etdirir. Ön cərgədə liderlərin mövqeyi Vaşinqtonun qlobal güc balansındakı yanaşmasını və yeni tərəfdaşlıq xəttini nümayiş etdirir.",
+  "tg_caption": "🏛 Mayami şəhərində keçirilən G-20 sammitinin ailə fotosu qlobal siyasətdə yeni geosiyasi düzülüşün yaranmasından xəbər verir.\n\nTədbirin yekun fotosu Tramp Amerikasının gözündə güc balansını və yeni tərəfdaşlıq xəttini nümayiş etdirir. Ön cərgədə liderlərin mövqeyi Vaşinqtonun qlobal miqyasda və regional istiqamətlərdə əsas oyunçuları müəyyənləşdirdiyini göstərir. Təhlilə görə, bu düzülüş ənənəvi mənzərənin arxada qaldığını və yeni güc mərkəzlərinin önə çıxdığını təsdiqləyir.",
+  "mood": "neytral",
+  "voiceover": "Mayamidə keçirilən G-20 sammitinin ailə fotosu qlobal siyasətdə yeni geosiyasi düzülüşü üzə çıxarıb. Liderlərin ön cərgədəki mövqeyi Vaşinqtonun yeni qlobal güc balansını və regional tərəfdaşlarını nümayiş etdirir.",
+  "hashtags": [
+   "#G20",
+   "#Mayami",
+   "#Geosiyasət",
+   "#Siyasət",
+   "#Azərbaycan"
+  ],
+  "highlight": [
+   "G-20",
+   "Mayami"
+  ],
+  "source_note": "Mənbə: Publika",
+  "source_title": "Geosiyasi düzülüş: İlham Əliyev “regional güc” statusunda...",
+  "link": "https://publika.az/news/nida_tehlil/653095.html",
+  "sensitive": false,
+  "card_id": 5939
+ },
+ {
+  "id": "20261214-230927-03",
+  "kind": "news",
+  "created": "2026-12-14T19:09:27.859804+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Kanadada yanacağın ucuzlaşması inflyasiyanın səviyyəsini aşağı salıb",
+  "summary": "Ölkədə noyabr ayı üzrə illik inflyasiya 2,4 faizə bərabər olub. Bu rəqəmin geriləməsinə başlıca səbəb qida məhsulları və benzin qiymətlərinin enməsidir.",
+  "caption_text": "Kanadada noyabrda illik inflyasiya 2,4 faiz səviyyəsində qeydə alınıb. Xatırladaq ki, əvvəlki ayda bu rəqəm 3,1 faizə bərabər idi.\n\nMəlumatlara görə, istehlak xərclərinin azalmasındakı əsas rol yanacaqdoldurma məntəqələrində benzinin ucuzlaşması ilə bağlıdır. Ümumilikdə, ölkə miqyasında benzin oktyabr ayı ilə müqayisədə noyabrda 11 faiz ucuzlaşıb.",
+  "tg_caption": "💰 Kanadada noyabr dövründə illik inflyasiya 2,4 faizə düşüb. Oktyabr ayında isə bu göstərici 3,1 faiz idi.\n\nKanada Statistika İdarəsinin təqdim etdiyi rəqəmlərə əsasən, qiymətlərin səngiməsində yanacaq məhsullarının ucuzlaşması mühüm rol oynayıb. Noyabr ayında benzin oktyabra nisbətən 11 faiz, ötən ilin müvafiq dövrü ilə müqayisədə isə 30,9 faiz ucuz başa gəlib. Əgər benzin qiymətlərini çıxsaq, ölkədəki inflyasiya səviyyəsi noyabrda 2 faiz təşkil edəcəkdi.\n\nBundan əlavə, marketlərdə satılan qida məhsullarının bahalaşma sürətinin yavaşıması da ümumi inflyasiyaya təsir göstərib. Belə ki, ərzaq qiymətləri noyabrda 1,5 faiz yüksəlib. İstehlak qiymətlərinin aşağı enməsini qismən tarazlaşdıran amillərdən biri də səyahət və aviadaşıma xərclərinin artması olub.",
+  "mood": "neytral",
+  "voiceover": "Kanadada noyabr ayında illik inflyasiya 2,4 faizə enib. Qeyd edək ki, bu göstərici oktyabrdakı 3,1 faizlik həddən xeyli aşağıdır. İstehlak qiymətlərinin geriləməsində əsas təkanverici qüvvə benzin və ərzaq məhsullarının ucuzlaşması olub.",
+  "hashtags": [
+   "#Kanada",
+   "#inflyasiya",
+   "#iqtisadiyyat",
+   "#benzin"
+  ],
+  "highlight": [
+   "Kanadada",
+   "inflyasiyanı"
+  ],
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "source_title": "Kanadada benzinin qiymətinin ucuzlaşması inflyasiyanı endirib",
+  "link": "https://xezerxeber.az/az/dunya/kanadada-benzinin-qiymetinin-ucuzlasmasi-inflyasiyani-endirib",
+  "sensitive": false,
+  "card_id": 5940
  }
 ]
