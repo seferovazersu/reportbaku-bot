@@ -13268,10 +13268,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-15",
   "warn80": false,
@@ -17758,27 +17756,28 @@
   "id": "20261215-142105-u",
   "kind": "news",
   "created": "2026-12-15T10:21:05.373836+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIXeGshEQi2Vgrb3ujS2rPg-Sl_Ehk7AAJjqwACvFMISRmpxLfSizjnPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qayda",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobu",
+  "summary": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sü",
+  "caption_text": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
+  "voiceover": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq s",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
+  "custom_source": ""
  },
  {
   "created": "2026-12-15T10:21:54.410725+00:00",
@@ -17838,5 +17837,48 @@
   "id": "20261215-141914-u-r-st",
   "kind": "story",
   "image": "posts/20261215-141914-u-r-st.jpg"
+ },
+ {
+  "created": "2026-12-15T10:24:21.936159+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobu",
+  "summary": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sü",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobu\n\nYollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-142105-u-r",
+  "kind": "reel",
+  "video": "20261215-142105-u-r.mp4",
+  "voiceover": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXeGshEQi2Vgrb3ujS2rPg-Sl_Ehk7AAJjqwACvFMISRmpxLfSizjnPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261215-142105-u-r.jpg"
+ },
+ {
+  "created": "2026-12-15T10:24:21.936159+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobu",
+  "summary": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sü",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobu\n\nYollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔\n\nBakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2️⃣ sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, onlardan biri inzibati qaydada həbs edilib.\n\nYollar yarış meydanı deyil❗️",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-142105-u-r-st",
+  "kind": "story",
+  "image": "posts/20261215-142105-u-r-st.jpg"
  }
 ]
