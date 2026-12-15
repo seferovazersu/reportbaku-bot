@@ -17576,5 +17576,58 @@
   "published_at": "2026-12-15T19:50:23.875992+00:00",
   "instagram_id": "18177145648457490",
   "permalink": ""
+ },
+ {
+  "id": "20261216-004832-u",
+  "kind": "news",
+  "created": "2026-12-15T20:48:32.579907+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "13 dekabr Neftçalada 2-ci baliq festivalı keçirildi.",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "13 dekabr Neftçalada 2-ci baliq festivalı keçirildi.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "13 dekabr Neftçalada 2-ci baliq festivalı keçirildi.",
+  "link": "",
+  "sensitive": false
+ },
+ {
+  "id": "20261216-004833-u",
+  "kind": "news",
+  "created": "2026-12-15T20:48:33.197245+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, gözəl və maraqlı kadrları sizə təqdim edirik",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIX5GshpyLI0KqWlkuVNDsE6lrDsO1aAAJ1sQACvFMISYhljZvRsw4-PQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIX5WshpyKUMmqxZcILtAlnILEWzbkqAAJ2sQACvFMISUtsnQ-LnoZjPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, gözəl və maraqlı kadrları sizə",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14378940692605658"
+  ],
+  "card_sent": true
  }
 ]
