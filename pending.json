@@ -13727,7 +13727,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 34,
+  "count": 35,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17433,14 +17433,14 @@
  },
  {
   "created": "2026-12-15T19:43:59.912577+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkə",
   "summary": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkə\n\nSumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkə\n\nSumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/628\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -17463,11 +17463,16 @@
     "type": "image",
     "path": "posts/20261215-230056-u-c4.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/628",
+  "published_at": "2026-12-15T19:44:54.428694+00:00",
+  "instagram_id": "18128869184314636",
+  "permalink": "https://www.instagram.com/p/Dg-zyu3lwG6/"
  },
  {
   "created": "2026-12-15T19:43:59.912577+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkə",
   "summary": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.",
@@ -17480,6 +17485,10 @@
   "src_name": "",
   "id": "20261215-230056-u-s",
   "kind": "story",
-  "image": "posts/20261215-230056-u-s.jpg"
+  "image": "posts/20261215-230056-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T19:45:10.283561+00:00",
+  "instagram_id": "18121321352121510",
+  "permalink": ""
  }
 ]
