@@ -12470,10 +12470,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-15",
   "warn80": false,
@@ -17503,7 +17501,12 @@
   "created": "2026-12-15T16:53:44.647897+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXvmshc1oYWNId3EbvOP6Y0-Khc62jAAJnJ2sbvFMISQOzC-5YQgETAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "\"Kapital bazarı haqqında\" yeni qanun layihəsi I oxunuşda qəbul edildi",
   "summary": "Milli Məclisin plenar iclasında \"Kapital bazarı haqqında\" yeni qanun layihəsi birinci oxunuşda qəbul olunub. Sənəd kapital bazarında tənzimləmə və nəzarətin əsaslarını müəyyən edir.",
@@ -17524,15 +17527,21 @@
   "source_title": "“Kapital bazarı haqqında” yeni qanun layihəsi qəbul edildi",
   "link": "https://metbuat.az/news/1568722/kapital-bazari-haqqinda-yeni-qanun-layihesi-qebul-edildi.html",
   "sensitive": false,
-  "card_id": 6074
+  "card_id": 6074,
+  "card_sent": true
  },
  {
   "id": "20261215-205344-02",
   "kind": "news",
   "created": "2026-12-15T16:53:44.647897+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXv2shc54HQV-nRImk8jUZR4lGfbHeAAJrJ2sbvFMISVhXpyNurGCDAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Ermənistandakı tarixi Canı-Qabaxlı kəndinin adı dəyişdirilib",
   "summary": "Ermənistanda azərbaycanlıların yaşadığı tarixi Canı-Qabaxlı kəndinin adı 1991-ci ildə dəyişdirilib. Kəndin ərazisi müxtəlif dövrlərdə Naxçıvan xanlığı və İrəvan quberniyasının tərkibində olub.",
@@ -17554,13 +17563,16 @@
   "source_title": "Canı-Qabaxlının azərbaycanlı sakinləri necə qovuldu? - YOXA ÇIXMIŞ SİVİLİZASİYA",
   "link": "https://baku.tv/siyaset/cani-qabaxlinin-azerbaycanli-sakinleri-nece-qovuldu-yoxa-cixmis-sivilizasiya",
   "sensitive": false,
-  "card_id": 6075
+  "card_id": 6075,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true
  },
  {
   "id": "20261215-205344-03",
   "kind": "news",
   "created": "2026-12-15T16:53:44.647897+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -17584,6 +17596,8 @@
   "source_title": "Мехрибан Алиева соболезнует...",
   "link": "https://haqqin.az/newsarchive/401392",
   "sensitive": true,
-  "card_id": 6076
+  "card_id": 6076,
+  "raw_text": "",
+  "card_sent": true
  }
 ]
