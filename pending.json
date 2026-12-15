@@ -17880,5 +17880,31 @@
   "id": "20261215-142105-u-r-st",
   "kind": "story",
   "image": "posts/20261215-142105-u-r-st.jpg"
+ },
+ {
+  "id": "20261215-142656-u",
+  "kind": "news",
+  "created": "2026-12-15T10:26:56.952515+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı metrosunun daxilində restoran açılacaq. Vətandaşın çəkilişi sosial şəbəkədə maraq doğurub",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXmGshFUogqLs_6NxjpEg09gdIQAO8AAKRqwACvFMISWOML43PT_TnPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı metrosunun daxilində restoran açılacaq. Vətandaşın çəkilişi sosial şəbəkədə maraq doğ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı metrosunun daxilində restoran açılacaq. Vətandaşın çəkilişi sosial şəbəkədə maraq doğurub",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
