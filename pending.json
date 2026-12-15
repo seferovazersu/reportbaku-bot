@@ -13729,7 +13729,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 33,
+  "count": 34,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17355,14 +17355,14 @@
  },
  {
   "created": "2026-12-15T18:57:13.016152+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Murad Adıgözəlzadə II Fəxri xiyabanda dəfn olunacaq",
   "summary": "Xalq artisti Murad Adıgözəlzadə ilə vida mərasimi dekabrın 16-da Azərbaycan Dövlət Akademik Filarmoniyasında keçiriləcək. Sənətçi II Fəxri xiyabanda torpağa tapşırılacaq.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Murad Adıgözəlzadə II Fəxri xiyabanda dəfn olunacaq\n\nXalq artisti Murad Adıgözəlzadə ilə vida mərasimi dekabrın 16-da saat 12:00-dan 13:00-dək Müslüm Maqomayev adına Azərbaycan Dövlət Akademik Filarmoniyasında təşkil olunacaq. Mərasimdən sonra sənətçi II Fəxri xiyabanda dəfn ediləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MuradAdıgözəlzadə #XalqArtisti",
+  "caption": "Murad Adıgözəlzadə II Fəxri xiyabanda dəfn olunacaq\n\nXalq artisti Murad Adıgözəlzadə ilə vida mərasimi dekabrın 16-da saat 12:00-dan 13:00-dək Müslüm Maqomayev adına Azərbaycan Dövlət Akademik Filarmoniyasında təşkil olunacaq. Mərasimdən sonra sənətçi II Fəxri xiyabanda dəfn ediləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/626\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MuradAdıgözəlzadə #XalqArtisti",
   "tg_caption": "🎭 Xalq artisti Murad Adıgözəlzadə ilə vida mərasiminin vaxtı və yeri açıqlanıb.\n\nMəlumata görə, sənətçi ilə vida mərasimi dekabrın 16-da saat 12:00-dan 13:00-dək Müslüm Maqomayev adına Azərbaycan Dövlət Akademik Filarmoniyasında keçiriləcək. Dəfn mərasimi isə II Fəxri xiyabanda baş tutacaq.",
   "custom_source": "",
   "src_name": "",
@@ -17377,11 +17377,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261215-224526-u-r.jpg"
+  "cover": "20261215-224526-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/626",
+  "published_at": "2026-12-15T19:00:35.434376+00:00",
+  "instagram_id": "18187716745439559",
+  "permalink": "https://www.instagram.com/reel/Dg-uqXuSC3-/"
  },
  {
   "created": "2026-12-15T18:57:13.016152+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Murad Adıgözəlzadə II Fəxri xiyabanda dəfn olunacaq",
   "summary": "Xalq artisti Murad Adıgözəlzadə ilə vida mərasimi dekabrın 16-da Azərbaycan Dövlət Akademik Filarmoniyasında keçiriləcək. Sənətçi II Fəxri xiyabanda torpağa tapşırılacaq.",
@@ -17394,6 +17399,51 @@
   "src_name": "",
   "id": "20261215-224526-u-r-st",
   "kind": "story",
-  "image": "posts/20261215-224526-u-r-st.jpg"
+  "image": "posts/20261215-224526-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T19:00:55.715217+00:00",
+  "instagram_id": "18116657500879465",
+  "permalink": ""
+ },
+ {
+  "id": "20261215-230056-u",
+  "kind": "news",
+  "created": "2026-12-15T19:00:56.236041+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlükəsiz təşkili istiqamətində tədbirlər davam etdirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIX1GshjePZONNh3T7LUPVzDP8MOHFZAAIPKGsbvFMISZT_tRrbscNIAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIX1WshjePi-CQlXGo1MMfuvmfZWOM7AAIQKGsbvFMISQ22rTGEfY8AAQEAAwIAA3kAAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIX1mshjeOM_lozyUDe3y47WsUs0S0iAAIRKGsbvFMISa_7g82XFTP4AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIX12shjeP-0_kMSzLs8Dllba89wKzDAAISKGsbvFMISbm336v-YZ7SAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyya",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sumqayıt şəhərində yol infrastrukturunun yaxşılaşdırılması, küçə və prospektlərdə nəqliyyatın hərəkətinin rahat və təhlü",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14378888987595378"
+  ],
+  "card_sent": true
  }
 ]
