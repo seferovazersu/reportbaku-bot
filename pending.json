@@ -13727,7 +13727,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 35,
+  "count": 36,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17527,14 +17527,14 @@
  },
  {
   "created": "2026-12-15T19:46:09.636337+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İlham Əliyev: Tramp sülh inşaatçısıdır",
   "summary": "Prezident İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "İlham Əliyev: Tramp sülh inşaatçısıdır\n\nİlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #DonaldTramp",
+  "caption": "İlham Əliyev: Tramp sülh inşaatçısıdır\n\nİlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/632\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #DonaldTramp",
   "tg_caption": "🏛 İlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.",
   "custom_source": "",
   "src_name": "",
@@ -17549,11 +17549,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261215-234523-u-r.jpg"
+  "cover": "20261215-234523-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/632",
+  "published_at": "2026-12-15T19:50:06.388197+00:00",
+  "instagram_id": "17895776187454485",
+  "permalink": "https://www.instagram.com/reel/Dg-0TZhJchQ/"
  },
  {
   "created": "2026-12-15T19:46:09.636337+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İlham Əliyev: Tramp sülh inşaatçısıdır",
   "summary": "Prezident İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
@@ -17566,6 +17571,10 @@
   "src_name": "",
   "id": "20261215-234523-u-r-st",
   "kind": "story",
-  "image": "posts/20261215-234523-u-r-st.jpg"
+  "image": "posts/20261215-234523-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T19:50:23.875992+00:00",
+  "instagram_id": "18177145648457490",
+  "permalink": ""
  }
 ]
