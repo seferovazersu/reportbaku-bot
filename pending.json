@@ -17426,5 +17426,31 @@
   "published_at": "2026-12-15T16:32:41.789000+00:00",
   "instagram_id": "18103177763390666",
   "permalink": ""
+ },
+ {
+  "id": "20261215-203803-u",
+  "kind": "news",
+  "created": "2026-12-15T16:38:03.709475+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Rusiyanın Yakutsk şəhərinə gedən “Kolıma” federal magistral yolu avtomobillər üçün keçilməz vəziyyətə düşüb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXtWsha-VUdxed0KrnBW9lR6xLOmAGAAJWrwACvFMISeFJmoDZ25SpPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Rusiyanın Yakutsk şəhərinə gedən “Kolıma” federal magistral yolu avtomobillər üçün keçilmə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Rusiyanın Yakutsk şəhərinə gedən “Kolıma” federal magistral yolu avtomobillər üçün keçilməz vəziyyətə düşüb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
