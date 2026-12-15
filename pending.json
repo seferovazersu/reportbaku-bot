@@ -18350,5 +18350,125 @@
   "id": "20261215-093729-u-r-st",
   "kind": "story",
   "image": "posts/20261215-093729-u-r-st.jpg"
+ },
+ {
+  "id": "20261215-114023-01",
+  "kind": "news",
+  "created": "2026-12-15T07:40:23.538335+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda sürət yarışı keçirən sürücülər saxlanılıb",
+  "summary": "Bakıda yol hərəkəti qaydalarını pozaraq sürət yarışı keçirən iki sürücü polis tərəfindən saxlanılıb. Məhkəmənin qərarı ilə onların idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, biri isə həbs olunub.",
+  "caption_text": "Bakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün təhlükə yaradan iki sürücü polis tərəfindən saxlanılıb. Məhkəmənin qərarı ilə hər iki sürücünün nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb. Onlardan biri inzibati qaydada həbs edilib.",
+  "tg_caption": "🚨 Bakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət iştirakçılarının həyatı üçün real təhlükə yaradan 2 sürücü polis tərəfindən saxlanılıb.\n\nMəhkəmənin qərarı ilə hər iki şəxsin nəqliyyat vasitəsini idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb. Həmçinin onlardan biri inzibati qaydada həbs olunub. Hüquq-mühafizə orqanları yollarda təhlükə yaradan sürücülərə qarşı tədbirləri davam etdirirlər.",
+  "mood": "neytral",
+  "voiceover": "Bakıda sürət yarışı keçirərək təhlükə yaradan 2 sürücü saxlanılıb. Məhkəmə qərarı ilə onların idarəetmə hüququ 1 il müddətinə məhdudlaşdırılıb, biri isə həbs edilib.",
+  "hashtags": [
+   "#Bakı",
+   "#YolPolisi",
+   "#DİN",
+   "#Xəbər",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Bakıda",
+   "sürücülər"
+  ],
+  "source_note": "Mənbə: Daxili İşlər Nazirliyi",
+  "source_title": "Yollarda təhlükə yaradan sürücülərə qarşı tədbirlər görülür 🚨 🚔 Bakıda yol hərəkəti qaydalarını kobud şəkildə pozaraq sürət yarışı keçirən və digər hərəkət işti",
+  "link": "https://t.me/polisazerbaycan/7241",
+  "sensitive": true,
+  "card_id": 6003
+ },
+ {
+  "id": "20261215-114023-02",
+  "kind": "news",
+  "created": "2026-12-15T07:40:23.538335+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Baytarlıq pasportunun dövlət rüsumu 30 manata qaldırıldı",
+  "summary": "İt və pişik saxlayanlar üçün baytarlıq pasportunun dövlət rüsumu 20 manatdan 30 manata qaldırılıb. Müvafiq dəyişiklik parlamentin plenar iclasında qəbul edilib.",
+  "caption_text": "İt və pişik sahibləri üçün baytarlıq pasportunun dövlət rüsumunun məbləği artırılıb. Belə ki, sənədin rüsumu 20 manatdan 30 manata qaldırılıb.\n\nSözügedən dəyişiklik parlamentin plenar iclasında müzakirə olunaraq qəbul edilib.",
+  "tg_caption": "💰 İt və pişik saxlayanlar üçün baytarlıq pasportunun dövlət rüsumu artıb.\n\nParlamentin plenar iclasında qəbul olunan dəyişikliyə əsasən, baytarlıq pasportunun rüsumu 20 manatdan 30 manata qaldırılıb.",
+  "mood": "neytral",
+  "voiceover": "İt və pişik saxlayanlar üçün baytarlıq pasportunun dövlət rüsumu artırıldı. Parlamentin plenar iclasında qəbul edilən dəyişikliyə əsasən, sənədin rüsumu 20 manatdan 30 manata qaldırıldı.",
+  "hashtags": [
+   "#baytarlıq",
+   "#rüsum",
+   "#parlament",
+   "#iqtisadiyyat"
+  ],
+  "highlight": [
+   "30 manata"
+  ],
+  "source_note": "Mənbə: Oxu.az",
+  "source_title": "İt-pişik saxlayanların xərci artır - Yeni qiymət",
+  "link": "https://oxu.az/iqtisadiyyat/it-pisik-saxlayanlarin-xerci-artir-yeni-qiymet",
+  "sensitive": false,
+  "card_id": 6004
+ },
+ {
+  "id": "20261215-114023-03",
+  "kind": "news",
+  "created": "2026-12-15T07:40:23.538335+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Baytarlıq pasportunun dövlət rüsumu 30 manata qaldırıldı",
+  "summary": "Milli Məclisin plenar iclasında \"Dövlət rüsumu haqqında\" qanuna dəyişiklik müzakirə olunub. Sənədə əsasən, baytarlıq pasportunun verilməsi üçün rüsum 20 manatdan 30 manata qaldırılıb və qanun layihəsi III oxunuşda qəbul edilib.",
+  "caption_text": "Milli Məclisdə keçirilən plenar iclasda \"Dövlət rüsumu haqqında\" qanuna təklif edilən dəyişiklik müzakirə olunub.\n\nMüzakirələrdən sonra qanun layihəsi səsverməyə çıxarılaraq üçüncü oxunuşda qəbul edilib.",
+  "tg_caption": "💰 Milli Məclisdə keçirilən plenar iclasda \"Dövlət rüsumu haqqında\" qanuna təklif edilən dəyişiklik müzakirə edilib.\n\nTəklifə əsasən, baytarlıq pasportunun verilməsinə görə ödənilən dövlət rüsumu 20 manatdan 30 manata qaldırılıb. Xərclərin və müraciət sayının artması səbəbindən bu dəyişikliyin edilməsi zərurəti yaranıb. Müzakirələrdən sonra qanun layihəsi səsverməyə qoyularaq üçüncü oxunuşda qəbul olunub.",
+  "mood": "neytral",
+  "voiceover": "Baytarlıq pasportunun verilməsi üçün ödənilən dövlət rüsumu 30 manata qaldırılıb. Milli Məclisin iclasında müzakirə olunan qanun layihəsi üçüncü oxunuşda qəbul edilib. Dəyişikliyə əsasən, əvvəl 20 manat olan rüsum artırılıb.",
+  "hashtags": [
+   "#baytarlıq",
+   "#rüsum",
+   "#milliməclis",
+   "#qanun",
+   "#iqtisadiyyat"
+  ],
+  "highlight": [
+   "Baytarlıq pasportunun",
+   "30 manata"
+  ],
+  "source_note": "Mənbə: Publika",
+  "source_title": "Bu dövlət rüsumu 30 manat olacaq",
+  "link": "https://publika.az/news/nida_xeber/653164.html",
+  "sensitive": false,
+  "card_id": 6005
+ },
+ {
+  "id": "20261215-114023-04",
+  "kind": "news",
+  "created": "2026-12-15T07:40:23.538335+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Sökülən binaların sakinlərinə kompensasiya olaraq verilən mənzillər vergidən azad edilir",
+  "summary": "Milli Məclisin plenar iclasında Vergi Məcəlləsinə dəyişikliklər layihəsi müzakirə olunub. Sənədə əsasən, sökülən binaların sakinlərinə kompensasiya kimi verilən yeni mənzillər müəyyən şərtlərlə vergidən azad edilir.",
+  "caption_text": "Milli Məclisin plenar iclasında Vergi Məcəlləsinə edilən dəyişikliklər qəbul olunub. Layihəyə əsasən, sökülmüş binaların mülkiyyətçilərinə yeni tikililərdən kompensasiya məqsədilə təqdim edilən sahələr vergidən azad edilir.\n\nGüzəşt əvvəlki əmlakın sahəsinə uyğun mənzillərə, eləcə də əvvəlki sahənin 20 faizi həcmində əlavə sahənin verilməsi hallarına şamil olunur. Sənəd üçüncü oxunuşda qəbul edilib.",
+  "tg_caption": "💰 Sökülən binaların sakinlərinə kompensasiya kimi verilən mənzillər vergidən azad edilir.\n\nMilli Məclisin plenar iclasında Vergi Məcəlləsinə dəyişikliklər layihəsi müzakirə olunub.\n\nLayihəyə əsasən, sökülmüş binaların əvvəlki mülkiyyətçilərinə həmin ərazidə inşa olunan yeni tikililərdən kompensasiya məqsədilə təqdim edilən yaşayış və qeyri-yaşayış sahələrinin vergiyə cəlb olunan gəlir hesab edilməməsi təklif olunub. Yeni binadan mülkiyyətçiyə verilən sahə əvvəlki əmlakın sənədlərində göstərilən ölçüyə uyğun olduqda, bu əməliyyat vergidən azad ediləcək.\n\nGüzəşt mülkiyyətçiyə əvvəlki əmlakından daha böyük sahə verildiyi hallara da şamil olunur. Belə ki, əvvəlki sahənin 20 faizi həcmində əlavə sahənin təqdim edilməsi də vergidən azad edilən əməliyyatlara daxil edilib. Daşınmaz əmlakın dövlət reyestrindən çıxarışı olmayan tikililərdə isə sahənin ölçüsü müvafiq dövlət orqanları tərəfindən hakimiyyət nümayəndələrinin iştirakı ilə rəsmiləşdiri",
+  "mood": "neytral",
+  "voiceover": "Sökülən binaların sakinlərinə kompensasiya məqsədilə verilən mənzillər vergidən azad edilir. Milli Məclisin plenar iclasında müzakirə olunan Vergi Məcəlləsinə dəyişikliklər layihəsi üçüncü oxunuşda qəbul olunub. Güzəşt əvvəlki əmlakın sahəsinə uyğun mənzillərə və əlavə iyirmi faizədək sahələrə şamil ediləcək.",
+  "hashtags": [
+   "#VergiMəcəlləsi",
+   "#MilliMəclis",
+   "#DaşınmazƏmlak",
+   "#Kompensasiya"
+  ],
+  "highlight": [
+   "vergidən azad"
+  ],
+  "source_note": "Mənbə: Trend.az",
+  "source_title": "Sökülən binaların sakinlərinə kompensasiya kimi verilən mənzillər vergidən azad edilir",
+  "link": "https://az.trend.az/azerbaijan/society/4257768.html",
+  "sensitive": false,
+  "card_id": 6006
  }
 ]
