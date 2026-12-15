@@ -17893,5 +17893,31 @@
   "id": "20261215-142656-u-r-st",
   "kind": "story",
   "image": "posts/20261215-142656-u-r-st.jpg"
+ },
+ {
+  "id": "20261215-201521-u",
+  "kind": "news",
+  "created": "2026-12-15T16:15:21.902524+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "✈️ Nyu-York hava limanında iki təyyarə toqquşub\n\nHadisə nəticəsində 3 nəfər yüngül xəsarət alıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXoWshZ0iCTn44_2YGMboWFGviWxxeAAINrwACvFMISeKLLG81OKF4PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "✈️ Nyu-York hava limanında iki təyyarə toqquşub\n\nHadisə nəticəsində 3 nəfər yüngül xəsarət",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "✈️ Nyu-York hava limanında iki təyyarə toqquşub\n\nHadisə nəticəsində 3 nəfər yüngül xəsarət alıb.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
