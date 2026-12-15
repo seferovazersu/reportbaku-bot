@@ -16406,7 +16406,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 20,
+  "count": 23,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18681,14 +18681,14 @@
  },
  {
   "created": "2026-12-15T03:01:46.664303+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Finlandiya Prezidenti süni intellektlə bağlı yaxın 6 ayda fəlakət ola biləcəyini bildirib",
   "summary": "Finlandiya Prezidenti Aleksandr Stubb süni intellektin sürətli inkişafının təhlükələri barədə xəbərdarlıq edib. O, yaxın altı ay ərzində fəlakətli hadisələrin baş verə biləcəyini açıqlayıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/653108.html",
   "sensitive": true,
-  "caption": "Finlandiya Prezidenti süni intellektlə bağlı yaxın 6 ayda fəlakət ola biləcəyini bildirib\n\nFinlandiya Prezidenti Aleksandr Stubb süni intellekt texnologiyalarının sürətli inkişafı fonunda yarana biləcək təhlükələrə diqqət çəkib. G20 sammiti çərçivəsində danışan dövlət başçısı yaxın altı ay ərzində fəlakətli hadisələrin baş verə biləcəyini bildirib. Stubb qeyd edib ki, baş verəcək hadisələr arasındakı əlaqə hətta süni intellekt risklərinə şübhə ilə yanaşanlar üçün də aydın olacaq. Finlandiya lideri mümkün təhlükələrin xarakteri və proqnozunun hansı faktlara əsaslandığı barədə ətraflı açıqlama verməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Süniİntellekt #Finlandiya #AleksandrStubb #Texnologiya",
+  "caption": "Finlandiya Prezidenti süni intellektlə bağlı yaxın 6 ayda fəlakət ola biləcəyini bildirib\n\nFinlandiya Prezidenti Aleksandr Stubb süni intellekt texnologiyalarının sürətli inkişafı fonunda yarana biləcək təhlükələrə diqqət çəkib. G20 sammiti çərçivəsində danışan dövlət başçısı yaxın altı ay ərzində fəlakətli hadisələrin baş verə biləcəyini bildirib. Stubb qeyd edib ki, baş verəcək hadisələr arasındakı əlaqə hətta süni intellekt risklərinə şübhə ilə yanaşanlar üçün də aydın olacaq. Finlandiya lideri mümkün təhlükələrin xarakteri və proqnozunun hansı faktlara əsaslandığı barədə ətraflı açıqlama verməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/613\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Süniİntellekt #Finlandiya #AleksandrStubb #Texnologiya",
   "tg_caption": "🌐 Finlandiya Prezidenti Aleksandr Stubb süni intellekt texnologiyalarının sürətli inkişafının yarada biləcəyi təhlükələrlə bağlı xəbərdarlıq edib. \n\nO, G20 sammiti çərçivəsində çıxışı zamanı yaxın altı ay ərzində fəlakətli hadisələrin baş verə biləcəyini bildirib. Stubbun sözlərinə görə, baş verə biləcək hadisələr arasında əlaqə hətta süni intellekt risklərinə şübhə ilə yanaşanlar üçün də aydın olacaq.\n\n“Süni intellektlə bağlı fəlakət növbəti altı ay ərzində baş verə bilər. Hazır olmaq lazımdır. Əvvəlcə də bu barədə danışmışdım”, – deyə Finlandiya lideri vurğulayıb. Bununla belə, o, mümkün təhlükələrin xarakteri, hansı hadisələrin nəzərdə tutulduğu və proqnozunun hansı faktlara əsaslandığı barədə ətraflı məlumat verməyib.",
   "custom_source": "",
   "src_name": "Publika",
@@ -18703,7 +18703,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261215-065452-01-r.jpg"
+  "cover": "20261215-065452-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/613",
+  "published_at": "2026-12-15T03:07:32.457458+00:00",
+  "instagram_id": "18215086927370925",
+  "permalink": "https://www.instagram.com/reel/Dg9BmU-Curi/"
  },
  {
   "created": "2026-12-15T03:01:46.664303+00:00",
@@ -18724,14 +18729,14 @@
  },
  {
   "created": "2026-12-15T03:02:17.280995+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mirziyoyev: Azərbaycan-Ermənistan sülhü Avrasiyanın nəqliyyat xəritəsini dəyişə bilər",
   "summary": "Özbəkistan Prezidenti Şavkat Mirziyoyev G20 Liderlər Sammitində çıxış edib. O, Azərbaycanla Ermənistan arasında sülhün regionda nəqliyyat əlaqələrini genişləndirəcəyini bildirib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/america/mirziyoyev-azerbaycan-ermenistan-sulhu-avrasiyanin-neqliyyat-xeritesini-deyise-biler-1022678",
   "sensitive": false,
-  "caption": "Mirziyoyev: Azərbaycan-Ermənistan sülhü Avrasiyanın nəqliyyat xəritəsini dəyişə bilər\n\nÖzbəkistan Prezidenti Şavkat Mirziyoyev G20 Liderlər Sammitinin birinci plenar sessiyasında çıxış edib. O qeyd edib ki, Azərbaycan və Ermənistan arasında sülhün əldə olunması Mərkəzi Asiya ilə Cənubi Qafqaz arasında nəqliyyat əlaqələrinin genişləndirilməsi baxımından yeni perspektivlər yaradır. Onun sözlərinə görə, Vaşinqtonun vasitəçiliyi ilə əldə olunan razılaşmalar TRIPP layihəsi ilə Orta Dəhlizin inteqrasiyası üçün əlverişli zəmin formalaşdırır. Bu prosesin Avrasiyada yeni nəqliyyat və logistika əlaqələrinin qurulmasına təkan verəcəyi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Ermənistan #ŞavkatMirziyoyev #G20 #OrtaDəhliz",
+  "caption": "Mirziyoyev: Azərbaycan-Ermənistan sülhü Avrasiyanın nəqliyyat xəritəsini dəyişə bilər\n\nÖzbəkistan Prezidenti Şavkat Mirziyoyev G20 Liderlər Sammitinin birinci plenar sessiyasında çıxış edib. O qeyd edib ki, Azərbaycan və Ermənistan arasında sülhün əldə olunması Mərkəzi Asiya ilə Cənubi Qafqaz arasında nəqliyyat əlaqələrinin genişləndirilməsi baxımından yeni perspektivlər yaradır. Onun sözlərinə görə, Vaşinqtonun vasitəçiliyi ilə əldə olunan razılaşmalar TRIPP layihəsi ilə Orta Dəhlizin inteqrasiyası üçün əlverişli zəmin formalaşdırır. Bu prosesin Avrasiyada yeni nəqliyyat və logistika əlaqələrinin qurulmasına təkan verəcəyi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/614\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Ermənistan #ŞavkatMirziyoyev #G20 #OrtaDəhliz",
   "tg_caption": "🏛 Özbəkistan Prezidenti Şavkat Mirziyoyev G20 Liderlər Sammitinin birinci plenar sessiyasında çıxış edib.\n\nO bildirib ki, Azərbaycan və Ermənistan arasında sülhün əldə olunması Mərkəzi Asiya ilə Cənubi Qafqaz arasında nəqliyyat əlaqələrinin genişləndirilməsi baxımından yeni perspektivlər yaradır. Vaşinqtonun vasitəçiliyi ilə əldə olunan razılaşmalar TRIPP layihəsi ilə Orta Dəhlizin inteqrasiyası üçün əlverişli zəmin formalaşdırır. Bu prosesin Avrasiyada yeni nəqliyyat və logistika əlaqələrinin qurulmasına təkan verəcəyi gözlənilir.\n\nÖzbəkistan Prezidenti regional əməkdaşlığın genişləndirilməsinin vacibliyini vurğulayaraq Mərkəzi Asiya və Cənubi Qafqaz ölkələrinin birgə iqtisadi layihələrdə iştirakını prioritet istiqamətlərdən biri kimi qeyd edib. Onun sözlərinə görə, region ölkələrinin iqtisadi potensialının iri iqtisadiyyatların imkanları ilə birləşdirilməsi qarşılıqlı inkişaf üçün əlavə imkanlar açır.",
   "custom_source": "",
   "src_name": "APA",
@@ -18746,7 +18751,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261215-065452-02-r.jpg"
+  "cover": "20261215-065452-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/614",
+  "published_at": "2026-12-15T03:08:13.183819+00:00",
+  "instagram_id": "17952620106069526",
+  "permalink": "https://www.instagram.com/reel/Dg9BrqDTQp5/"
  },
  {
   "created": "2026-12-15T03:02:17.280995+00:00",
@@ -18767,14 +18777,14 @@
  },
  {
   "created": "2026-12-15T03:02:54.997995+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "İncəsənət məktəblərinə direktor və müavinlərin işə qəbulu üzrə vakant yer seçimi başlayır",
   "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərinə rəhbər kadrların işə qəbulu üçün vakant yer seçimi mərhələsi başlayıb. Proses dekabrın 19-dək davam edəcək.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/society/4257714.html",
   "sensitive": false,
-  "caption": "İncəsənət məktəblərinə direktor və müavinlərin işə qəbulu üzrə vakant yer seçimi başlayır\n\nMədəniyyət Nazirliyinin tabeliyində fəaliyyət göstərən musiqi, incəsənət, rəssamlıq, muğam və aşıq məktəb və mərkəzlərinə direktor və direktor müavinlərinin işə qəbulu üzrə vakant yer seçiminə start verilir. Seçim prosesi 14 dekabr 2026-cı il tarixindən 19 dekabr saat 18:00-dək davam edəcək. Müsabiqənin test və müsahibə mərhələlərində uğur qazanan 35 namizəd bu mərhələdə iştirak etmək hüququ qazanıb. Onlardan 30 nəfər direktor, 5 nəfər isə direktor müavini vəzifəsi üzrə namizəddir. Namizədlər ən azı 3, ən çoxu isə 5 vakant yer seçə bilərlər. Yerləşdirmə namizədlərin topladıqları yekun balların azalan sırası və seçim ardıcıllığı əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #MədəniyyətNazirliyi #İşəQəbul #İncəsənətMəktəbləri #Direktor",
+  "caption": "İncəsənət məktəblərinə direktor və müavinlərin işə qəbulu üzrə vakant yer seçimi başlayır\n\nMədəniyyət Nazirliyinin tabeliyində fəaliyyət göstərən musiqi, incəsənət, rəssamlıq, muğam və aşıq məktəb və mərkəzlərinə direktor və direktor müavinlərinin işə qəbulu üzrə vakant yer seçiminə start verilir. Seçim prosesi 14 dekabr 2026-cı il tarixindən 19 dekabr saat 18:00-dək davam edəcək. Müsabiqənin test və müsahibə mərhələlərində uğur qazanan 35 namizəd bu mərhələdə iştirak etmək hüququ qazanıb. Onlardan 30 nəfər direktor, 5 nəfər isə direktor müavini vəzifəsi üzrə namizəddir. Namizədlər ən azı 3, ən çoxu isə 5 vakant yer seçə bilərlər. Yerləşdirmə namizədlərin topladıqları yekun balların azalan sırası və seçim ardıcıllığı əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/615\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #MədəniyyətNazirliyi #İşəQəbul #İncəsənətMəktəbləri #Direktor",
   "tg_caption": "🏛 Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəb və mərkəzlərinə direktor və direktor müavinlərinin işə qəbulu üzrə vakant yer seçimi mərhələsi başlayıb.\n\nVakant yerlərin seçimi 14 dekabr 2026-cı il tarixindən 19 dekabr saat 18:00-dək davam edəcək. Müsabiqənin test və müsahibə mərhələlərinin nəticələrinə əsasən uğur qazanan 35 namizəd bu mərhələdə iştirak etmək hüququ əldə edib. Onlardan 30-u direktor, 5-i isə direktor müavini vəzifəsi üzrə namizədlərdir.\n\nNamizədlər elan edilmiş vakant yerlərdən ən azı 3, ən çoxu isə 5-ni seçə bilərlər. Seçim zamanı ən çox üstünlük verilən vakant yer birinci, digər yerlər isə üstünlük sırasına uyğun qeyd edilməlidir. Namizədlərin vakant vəzifələrə yerləşdirilməsi müsabiqə üzrə topladıqları yekun balların azalan sırası və seçim ardıcıllığı əsasında həyata keçiriləcək.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -18789,7 +18799,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261215-065452-03-r.jpg"
+  "cover": "20261215-065452-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/615",
+  "published_at": "2026-12-15T03:09:05.728477+00:00",
+  "instagram_id": "18125221103004564",
+  "permalink": "https://www.instagram.com/reel/Dg9Bw_JCiCn/"
  },
  {
   "created": "2026-12-15T03:02:54.997995+00:00",
