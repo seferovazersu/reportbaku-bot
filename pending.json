@@ -17490,5 +17490,31 @@
   "published_at": "2026-12-15T19:45:10.283561+00:00",
   "instagram_id": "18121321352121510",
   "permalink": ""
+ },
+ {
+  "id": "20261215-234523-u",
+  "kind": "news",
+  "created": "2026-12-15T19:45:23.510479+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIX3WshmNAC7rzh5OiqP0gAAb2PRWfbhwACGrEAArxTCEn9zCSYbGJNcz0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
