@@ -18822,5 +18822,31 @@
   "id": "20261215-065452-03-r-st",
   "kind": "story",
   "image": "posts/20261215-065452-03-r-st.jpg"
+ },
+ {
+  "id": "20261215-093729-u",
+  "kind": "news",
+  "created": "2026-12-15T05:37:29.270108+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Xəzərin dibindən 14-cü əsrə aid tapıntılar",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIXbWsg0fvP_Ew17DfGUQABdkCGR8Mi-AAC28EAArxTAAFJQV5bsmmJg_c9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Xəzərin dibindən 14-cü əsrə aid tapıntılar",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Xəzərin dibindən 14-cü əsrə aid tapıntılar",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
