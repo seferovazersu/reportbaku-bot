@@ -17735,7 +17735,7 @@
  },
  {
   "created": "2026-12-15T20:57:55.874278+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Neftçalada 2-ci balıq festivalı təşkil olunub",
   "summary": "Neftçala rayonunda Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbirlə bağlı kadrlar ictimaiyyətə təqdim edilib.",
@@ -17748,6 +17748,10 @@
   "src_name": "",
   "id": "20261216-005734-u-s",
   "kind": "story",
-  "image": "posts/20261216-005734-u-s.jpg"
+  "image": "posts/20261216-005734-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T21:12:32.279351+00:00",
+  "instagram_id": "18114323429260884",
+  "permalink": ""
  }
 ]
