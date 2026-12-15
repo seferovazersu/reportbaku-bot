@@ -15852,7 +15852,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 23,
+  "count": 24,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18306,7 +18306,7 @@
  },
  {
   "created": "2026-12-15T05:38:38.947866+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Xəzərin dibindən 14-cü əsrə aid tapıntılar aşkar edilib",
   "summary": "Xəzər dənizinin sualtı ərazisindən 14-cü əsrə aid tarixi tapıntılar əldə olunub. Araşdırmalar nəticəsində əldə edilən əşyalar həmin dövrün tarixini əks etdirir.",
@@ -18328,7 +18328,11 @@
     "type": "video"
    }
   ],
-  "cover": "20261215-093729-u-r.jpg"
+  "cover": "20261215-093729-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T05:47:54.860275+00:00",
+  "instagram_id": "17981391657154028",
+  "permalink": "https://www.instagram.com/reel/Dg9T6l6KYwf/"
  },
  {
   "created": "2026-12-15T05:38:38.947866+00:00",
