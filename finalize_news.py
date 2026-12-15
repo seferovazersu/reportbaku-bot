@@ -366,11 +366,12 @@ def build_for(e, pending):
                 sid_r = rid + "-st"
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
-                    ok_frame = run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
-                                           "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
-                                           "-q:v", "2", str(story_img)])
-                    if not (ok_frame and story_img.exists()):
+                    try:
                         make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+                    except Exception:
+                        run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
+                                    "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+                                    "-q:v", "2", str(story_img)])
                     pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
                     with open(story_img, "rb") as sf:
                         tg_post("sendPhoto", {"caption": "📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
