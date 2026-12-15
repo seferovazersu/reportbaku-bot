@@ -17495,26 +17495,77 @@
   "id": "20261215-234523-u",
   "kind": "news",
   "created": "2026-12-15T19:45:23.510479+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "İlham Əliyev: Tramp sülh inşaatçısıdır",
+  "summary": "Prezident İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
+  "caption_text": "İlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.",
+  "voiceover": "İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
+  "hashtags": [
+   "#İlhamƏliyev",
+   "#DonaldTramp",
+   "#Siyasət"
+  ],
+  "highlight": [
+   "İlham Əliyev",
+   "Tramp"
+  ],
+  "source_note": "",
+  "source_title": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 İlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-15T19:46:09.636337+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İlham Əliyev: Tramp sülh inşaatçısıdır",
+  "summary": "Prezident İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "İlham Əliyev: Tramp sülh inşaatçısıdır\n\nİlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #DonaldTramp",
+  "tg_caption": "🏛 İlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-234523-u-r",
+  "kind": "reel",
+  "video": "20261215-234523-u-r.mp4",
+  "voiceover": "İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIX3WshmNAC7rzh5OiqP0gAAb2PRWfbhwACGrEAArxTCEn9zCSYbGJNcz0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261215-234523-u-r.jpg"
+ },
+ {
+  "created": "2026-12-15T19:46:09.636337+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İlham Əliyev: Tramp sülh inşaatçısıdır",
+  "summary": "Prezident İlham Əliyev Donald Trampın sülh inşaatçısı olduğunu bildirib.",
   "source_note": "",
-  "source_title": "İlham Əliyev: \"Tramp sülh inşaatçısıdır\"",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "İlham Əliyev: Tramp sülh inşaatçısıdır\n\nİlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #DonaldTramp",
+  "tg_caption": "🏛 İlham Əliyev \"Tramp sülh inşaatçısıdır\" deyə bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-234523-u-r-st",
+  "kind": "story",
+  "image": "posts/20261215-234523-u-r-st.jpg"
  }
 ]
