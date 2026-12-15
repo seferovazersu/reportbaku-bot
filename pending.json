@@ -13785,7 +13785,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 32,
+  "count": 33,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17325,14 +17325,14 @@
  },
  {
   "created": "2026-12-15T18:24:17.517189+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycan - ABŞ tərəfdaşlığı regiona nə vəd edir?",
   "summary": "Azərbaycan - ABŞ  tərəfdaşlığı regiona nə vəd edir?\nMənbə: Azərtac",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycan - ABŞ tərəfdaşlığı regiona nə vəd edir?\n\nAzərbaycan - ABŞ  tərəfdaşlığı regiona nə vəd edir?\nMənbə: Azərtac\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Azərbaycan - ABŞ tərəfdaşlığı regiona nə vəd edir?\n\nAzərbaycan - ABŞ  tərəfdaşlığı regiona nə vəd edir?\nMənbə: Azərtac\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/625\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Azərbaycan - ABŞ  tərəfdaşlığı regiona nə vəd edir?\nMənbə: Azərtac",
   "custom_source": "Mənbə: Azərtac",
   "src_name": "Azərtac",
@@ -17347,11 +17347,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261215-222332-u-r.jpg"
+  "cover": "20261215-222332-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/625",
+  "published_at": "2026-12-15T18:27:09.036578+00:00",
+  "instagram_id": "18030453392872717",
+  "permalink": "https://www.instagram.com/reel/Dg-qzZiBZp9/"
  },
  {
   "created": "2026-12-15T18:24:17.517189+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycan - ABŞ tərəfdaşlığı regiona nə vəd edir?",
   "summary": "Azərbaycan - ABŞ  tərəfdaşlığı regiona nə vəd edir?\nMənbə: Azərtac",
@@ -17364,6 +17369,10 @@
   "src_name": "Azərtac",
   "id": "20261215-222332-u-r-st",
   "kind": "story",
-  "image": "posts/20261215-222332-u-r-st.jpg"
+  "image": "posts/20261215-222332-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-15T18:27:23.434306+00:00",
+  "instagram_id": "18135390703914323",
+  "permalink": ""
  }
 ]
