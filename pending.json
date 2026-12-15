@@ -14940,7 +14940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 25,
+  "count": 26,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17628,14 +17628,14 @@
  },
  {
   "created": "2026-12-15T10:09:09.884137+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Baytarlıq pasportunun dövlət rüsumu 30 manata qaldırıldı",
   "summary": "İt və pişik saxlayanlar üçün baytarlıq pasportunun dövlət rüsumu 20 manatdan 30 manata qaldırılıb. Müvafiq dəyişiklik parlamentin plenar iclasında qəbul edilib.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/iqtisadiyyat/it-pisik-saxlayanlarin-xerci-artir-yeni-qiymet",
   "sensitive": false,
-  "caption": "Baytarlıq pasportunun dövlət rüsumu 30 manata qaldırıldı\n\nİt və pişik sahibləri üçün baytarlıq pasportunun dövlət rüsumunun məbləği artırılıb. Belə ki, sənədin rüsumu 20 manatdan 30 manata qaldırılıb. Sözügedən dəyişiklik parlamentin plenar iclasında müzakirə olunaraq qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #baytarlıq #rüsum #parlament",
+  "caption": "Baytarlıq pasportunun dövlət rüsumu 30 manata qaldırıldı\n\nİt və pişik sahibləri üçün baytarlıq pasportunun dövlət rüsumunun məbləği artırılıb. Belə ki, sənədin rüsumu 20 manatdan 30 manata qaldırılıb. Sözügedən dəyişiklik parlamentin plenar iclasında müzakirə olunaraq qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/618\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #baytarlıq #rüsum #parlament",
   "tg_caption": "💰 İt və pişik saxlayanlar üçün baytarlıq pasportunun dövlət rüsumu artıb.\n\nParlamentin plenar iclasında qəbul olunan dəyişikliyə əsasən, baytarlıq pasportunun rüsumu 20 manatdan 30 manata qaldırılıb.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -17650,7 +17650,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261215-114023-02-r.jpg"
+  "cover": "20261215-114023-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/618",
+  "published_at": "2026-12-15T10:15:21.812749+00:00",
+  "instagram_id": "17970371013213497",
+  "permalink": "https://www.instagram.com/reel/Dg9yjh1zmCG/"
  },
  {
   "created": "2026-12-15T10:09:09.884137+00:00",
