@@ -18506,7 +18506,12 @@
   "created": "2026-12-15T02:54:52.343200+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXVmsgrDVsJwiLX7juOQM7hZmNlN8lAALuJmsbvFMAAUn0r_FDQkmT6gEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Finlandiya Prezidenti süni intellektlə bağlı yaxın 6 ayda fəlakət ola biləcəyini bildirib",
   "summary": "Finlandiya Prezidenti Aleksandr Stubb süni intellektin sürətli inkişafının təhlükələri barədə xəbərdarlıq edib. O, yaxın altı ay ərzində fəlakətli hadisələrin baş verə biləcəyini açıqlayıb.",
@@ -18528,7 +18533,8 @@
   "source_title": "6 ay qalıb, fəlakət baş verəcək, hazır olun!",
   "link": "https://publika.az/news/dunya/653108.html",
   "sensitive": true,
-  "card_id": 5969
+  "card_id": 5969,
+  "card_sent": true
  },
  {
   "id": "20261215-065452-02",
@@ -18536,7 +18542,12 @@
   "created": "2026-12-15T02:54:52.343200+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXV2sgrGHpNAMv-5bccMiGdNWEMM4UAALvJmsbvFMAAUmYZnYUGuivfQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Mirziyoyev: Azərbaycan-Ermənistan sülhü Avrasiyanın nəqliyyat xəritəsini dəyişə bilər",
   "summary": "Özbəkistan Prezidenti Şavkat Mirziyoyev G20 Liderlər Sammitində çıxış edib. O, Azərbaycanla Ermənistan arasında sülhün regionda nəqliyyat əlaqələrini genişləndirəcəyini bildirib.",
@@ -18560,7 +18571,8 @@
   "source_title": "Mirziyoyev: Azərbaycan-Ermənistan sülhü Avrasiyanın nəqliyyat xəritəsini dəyişə bilər",
   "link": "https://apa.az/america/mirziyoyev-azerbaycan-ermenistan-sulhu-avrasiyanin-neqliyyat-xeritesini-deyise-biler-1022678",
   "sensitive": false,
-  "card_id": 5970
+  "card_id": 5970,
+  "card_sent": true
  },
  {
   "id": "20261215-065452-03",
@@ -18568,7 +18580,12 @@
   "created": "2026-12-15T02:54:52.343200+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXWGsgrH2_Qh0v1j6yBjzhxoY6U2zkAALwJmsbvFMAAUkulu9TaX5uSgEAAwIAA3cAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "İncəsənət məktəblərinə direktor və müavinlərin işə qəbulu üzrə vakant yer seçimi başlayır",
   "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərinə rəhbər kadrların işə qəbulu üçün vakant yer seçimi mərhələsi başlayıb. Proses dekabrın 19-dək davam edəcək.",
@@ -18591,13 +18608,14 @@
   "source_title": "İncəsənət məktəblərinə direktor və müavinlərin işə qəbulu üzrə vakant yer seçimi başlayır",
   "link": "https://az.trend.az/azerbaijan/society/4257714.html",
   "sensitive": false,
-  "card_id": 5971
+  "card_id": 5971,
+  "card_sent": true
  },
  {
   "id": "20261215-065452-04",
   "kind": "news",
   "created": "2026-12-15T02:54:52.343200+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -18622,6 +18640,44 @@
   "source_title": "“Sehrli Dekabr”da Böl-ödə ilə 6 ayadək komissiyasız ödəniş imkanı",
   "link": "https://metbuat.az/news/1568652/sehrli-dekabr-da-bol-ode-ile-6-ayadek-komissiyasiz-odenis-im.html",
   "sensitive": false,
-  "card_id": 5972
+  "card_id": 5972,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-15T02:58:21.429358+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Birbank-ın “Sehrli Dekabr” kampaniyasının müddəti uzadılıb",
+  "summary": "Birbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə üzrə komissiyasız ödəniş imkanının müddəti 31 dekabr 2026-cı ilədək uzadılıb. Müştərilər alış-verişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə bölə bilərlər.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568652/sehrli-dekabr-da-bol-ode-ile-6-ayadek-komissiyasiz-odenis-im.html",
+  "sensitive": false,
+  "caption": "Birbank-ın “Sehrli Dekabr” kampaniyasının müddəti uzadılıb\n\nBirbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə xidməti üzrə komissiyasız ödəniş təklifinin müddəti 31 dekabr 2026-cı il tarixinədək uzadılıb. Bu dəyişiklik sayəsində vətəndaşlar Yeni il alış-verişlərini və gündəlik ödənişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə ayıra bilərlər. Təklif həm mövcud Böl-ödə limiti olan, həm də yeni limit əldə edən uyğun müştərilərə şamil olunur. İştirakçılar tətbiq vasitəsilə 10000 manatadək kredit limiti əldə edə və ödəniş müddətlərini öz maliyyə imkanlarına uyğun şəkildə planlaşdıra bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Birbank #SehrliDekabr #Kredit #Kampaniya",
+  "tg_caption": "💰 Birbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə üzrə 0% komissiya təklifinin müddəti 31 dekabr 2026-cı il tarixinədək uzadılıb. \n\nKampaniya sayəsində müştərilər Yeni il alış-verişlərini və gündəlik ödənişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə bölmək imkanı əldə edirlər. Bu fürsət alış-verişin ümumi məbləğini birdəfəlik ödəmək əvəzinə, ödəniş müddətini şəxsi büdcəyə uyğun seçməyə şərait yaradır.\n\nTəklif həm mövcud Böl-ödə limiti olan, həm də yeni limit əldə edən uyğun müştərilərə şamil olunur. Vətəndaşlar tətbiq üzərindən 10000 manatadək kredit limiti əldə edə bilərlər. Kapital Bank-ın əmtəə nişanı olan Birbank Azərbaycanda geniş filial və xidmət şəbəkəsi ilə fəaliyyət göstərir.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261215-065452-04-p",
+  "kind": "post",
+  "image": "posts/20261215-065452-04-p.jpg"
+ },
+ {
+  "created": "2026-12-15T02:58:21.429358+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Birbank-ın “Sehrli Dekabr” kampaniyasının müddəti uzadılıb",
+  "summary": "Birbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə üzrə komissiyasız ödəniş imkanının müddəti 31 dekabr 2026-cı ilədək uzadılıb. Müştərilər alış-verişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə bölə bilərlər.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568652/sehrli-dekabr-da-bol-ode-ile-6-ayadek-komissiyasiz-odenis-im.html",
+  "sensitive": false,
+  "caption": "Birbank-ın “Sehrli Dekabr” kampaniyasının müddəti uzadılıb\n\nBirbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə xidməti üzrə komissiyasız ödəniş təklifinin müddəti 31 dekabr 2026-cı il tarixinədək uzadılıb. Bu dəyişiklik sayəsində vətəndaşlar Yeni il alış-verişlərini və gündəlik ödənişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə ayıra bilərlər. Təklif həm mövcud Böl-ödə limiti olan, həm də yeni limit əldə edən uyğun müştərilərə şamil olunur. İştirakçılar tətbiq vasitəsilə 10000 manatadək kredit limiti əldə edə və ödəniş müddətlərini öz maliyyə imkanlarına uyğun şəkildə planlaşdıra bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Birbank #SehrliDekabr #Kredit #Kampaniya",
+  "tg_caption": "💰 Birbank-ın “Sehrli Dekabr” kampaniyası çərçivəsində Böl-ödə üzrə 0% komissiya təklifinin müddəti 31 dekabr 2026-cı il tarixinədək uzadılıb. \n\nKampaniya sayəsində müştərilər Yeni il alış-verişlərini və gündəlik ödənişlərini 2, 3 və ya 6 aya əlavə komissiya ödəmədən hissələrə bölmək imkanı əldə edirlər. Bu fürsət alış-verişin ümumi məbləğini birdəfəlik ödəmək əvəzinə, ödəniş müddətini şəxsi büdcəyə uyğun seçməyə şərait yaradır.\n\nTəklif həm mövcud Böl-ödə limiti olan, həm də yeni limit əldə edən uyğun müştərilərə şamil olunur. Vətəndaşlar tətbiq üzərindən 10000 manatadək kredit limiti əldə edə bilərlər. Kapital Bank-ın əmtəə nişanı olan Birbank Azərbaycanda geniş filial və xidmət şəbəkəsi ilə fəaliyyət göstərir.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261215-065452-04-s",
+  "kind": "story",
+  "image": "posts/20261215-065452-04-s.jpg"
  }
 ]
