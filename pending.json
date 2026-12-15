@@ -13268,9 +13268,9 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 2,
+  "count": 1,
   "by": {
-   "reel": 2
+   "reel": 1
   },
   "limit": 30,
   "date": "2026-12-15",
@@ -17721,38 +17721,25 @@
   "id": "20261215-141914-u",
   "kind": "news",
   "created": "2026-12-15T10:19:14.238378+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Qara Qarayev prospektinin daha bir hissəsində xüsusi hərəkət zolağı təşkil edilib.\n\n📍 Prospektin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətində təşkil olunan zolaq saat 07:00–11:00 aralığında qüvvədədir.\n\n🚌 Həmin ərazidən 10 marşrut xətti üzrə 140 avtobus keçir və gün ərzində 140 000-dən çox sərnişin daşınır.\n\n❗Xüsusi hərəkət zolaqları ictimai nəqliyyat istifadəçilərinin rahat, maneəsiz və əlavə vaxt itkisinə məruz qalmadan daşınmasına şərait yaradır.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIXjGshFBy2_onlem1ofK0C3L0u-duWAAIGJGsbvFMISfDupe9u4ou7AQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIXjWshFBz0_VA5EtRmhwgq_rq4BmTeAAIHJGsbvFMISeaDkAWJ5nJRAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIXjmshFByXx9yVbNGaLrZu_nZ4OO8AAwgkaxu8UwhJvlH4NKjphMYBAAMCAAN5AAM9BA",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIXj2shFByZK0D3SC4BnFPjn7eqNicGAAIJJGsbvFMISQ13BJQ2XZtPAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIXkGshFBxSlI-1oGMoqy81gXU6g_JcAAIKJGsbvFMISd3T5t08_yyfAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Qara Qarayev prospektinin daha bir hissəsində xüsusi hərəkət zolağı təşkil edilib.\n\n📍 Pros",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Qara Qarayev prospektində yeni xüsusi hərəkət zolağı istifadəyə verilib",
+  "summary": "Qara Qarayev prospektinin müəyyən bir hissəsində xüsusi hərəkət zolağı salınıb. Həmin zolaq səhər saat 07:00-dən 11:00-dək fəaliyyət göstərir.",
+  "caption_text": "Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospektinə doğru olan istiqamətdə xüsusi hərəkət zolağı qurulub. Göstərilən zolaq saat 07:00–11:00 zaman kəsiyində etibarlıdır.\n\nBu hissədən 10 marşrut xətti üzrə ümumilikdə 140 avtobus hərəkət edir. Hər gün bu istiqamət üzrə 140 min nəfərdən artıq sərnişin daşınması həyata keçirilir. Xüsusi hərəkət zolaqları ictimai nəqliyyatla hərəkət edənlərin heç bir maneə ilə qarşılaşmadan, rahat və vaxt itkisi yaşamadan mənzil başına çatmasına şərait yaradır.",
+  "voiceover": "Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətinə qədər xüsusi hərəkət zolağı salınıb. Zolaq saat 07:00-dən 11:00-dək işləyir. Həmin hissədən 10 marşrut xətti üzrə 140 avtobus hərəkət edir və hər gün 140 min sərnişin daşınır.",
+  "hashtags": [
+   "#QaraQarayev",
+   "#avtobuszolağı",
+   "#ictimainəqliyyat",
+   "#Bakı"
+  ],
+  "highlight": [
+   "Qara Qarayev prospekti",
+   "xüsusi hərəkət zolağı"
+  ],
   "source_note": "",
   "source_title": "Qara Qarayev prospektinin daha bir hissəsində xüsusi hərəkət zolağı təşkil edilib.\n\n📍 Prospektin Əli Vəliyev küçəsi ilə ",
   "link": "",
@@ -17760,7 +17747,12 @@
   "groups": [
    "14378639590002394"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚗 Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətinə tərəf xüsusi hərəkət zolağı salınıb. Yeni zolaq saat 07:00–11:00 aralığında fəaliyyətdədir.\n\nDiqqətə çatdırılıb ki, həmin yoldan 10 marşrut xətti üzrə 140 avtobus keçir. Gün ərzində bu nəqliyyat vasitələri vasitəsilə 140 000-dən çox sərnişin daşınır. Xüsusi hərəkət zolaqları ictimai nəqliyyat istifadəçilərinin rahat, maneəsiz və əlavə vaxt itkisinə məruz qalmadan daşınmasına şərait yaradır.",
+  "custom_source": ""
  },
  {
   "id": "20261215-142105-u",
@@ -17787,5 +17779,64 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-15T10:21:54.410725+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qara Qarayev prospektində yeni xüsusi hərəkət zolağı istifadəyə verilib",
+  "summary": "Qara Qarayev prospektinin müəyyən bir hissəsində xüsusi hərəkət zolağı salınıb. Həmin zolaq səhər saat 07:00-dən 11:00-dək fəaliyyət göstərir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Qara Qarayev prospektində yeni xüsusi hərəkət zolağı istifadəyə verilib\n\nQara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospektinə doğru olan istiqamətdə xüsusi hərəkət zolağı qurulub. Göstərilən zolaq saat 07:00–11:00 zaman kəsiyində etibarlıdır.\n\nBu hissədən 10 marşrut xətti üzrə ümumilikdə 140 avtobus hərəkət edir. Hər gün bu istiqamət üzrə 140 min nəfərdən artıq sərnişin daşınması həyata keçirilir. Xüsusi hərəkət zolaqları ictimai nəqliyyatla hərəkət edənlərin heç bir maneə ilə qarşılaşmadan, rahat və vaxt itkisi yaşamadan mənzil başına çatmasına şərait yaradır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #QaraQarayev #avtobuszolağı #ictimainəqliyyat",
+  "tg_caption": "🚗 Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətinə tərəf xüsusi hərəkət zolağı salınıb. Yeni zolaq saat 07:00–11:00 aralığında fəaliyyətdədir.\n\nDiqqətə çatdırılıb ki, həmin yoldan 10 marşrut xətti üzrə 140 avtobus keçir. Gün ərzində bu nəqliyyat vasitələri vasitəsilə 140 000-dən çox sərnişin daşınır. Xüsusi hərəkət zolaqları ictimai nəqliyyat istifadəçilərinin rahat, maneəsiz və əlavə vaxt itkisinə məruz qalmadan daşınmasına şərait yaradır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-141914-u-r",
+  "kind": "reel",
+  "video": "20261215-141914-u-r.mp4",
+  "voiceover": "Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətinə qədər xüsusi hərəkət zolağı salınıb. Zolaq saat 07:00-dən 11:00-dək işləyir. Həmin hissədən 10 marşrut xətti üzrə 140 avtobus hərəkət edir və hər gün 140 min sərnişin daşınır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIXjGshFBy2_onlem1ofK0C3L0u-duWAAIGJGsbvFMISfDupe9u4ou7AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIXjWshFBz0_VA5EtRmhwgq_rq4BmTeAAIHJGsbvFMISeaDkAWJ5nJRAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIXjmshFByXx9yVbNGaLrZu_nZ4OO8AAwgkaxu8UwhJvlH4NKjphMYBAAMCAAN5AAM9BA",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIXj2shFByZK0D3SC4BnFPjn7eqNicGAAIJJGsbvFMISQ13BJQ2XZtPAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIXkGshFBxSlI-1oGMoqy81gXU6g_JcAAIKJGsbvFMISd3T5t08_yyfAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261215-141914-u-r.jpg"
+ },
+ {
+  "created": "2026-12-15T10:21:54.410725+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qara Qarayev prospektində yeni xüsusi hərəkət zolağı istifadəyə verilib",
+  "summary": "Qara Qarayev prospektinin müəyyən bir hissəsində xüsusi hərəkət zolağı salınıb. Həmin zolaq səhər saat 07:00-dən 11:00-dək fəaliyyət göstərir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Qara Qarayev prospektində yeni xüsusi hərəkət zolağı istifadəyə verilib\n\nQara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospektinə doğru olan istiqamətdə xüsusi hərəkət zolağı qurulub. Göstərilən zolaq saat 07:00–11:00 zaman kəsiyində etibarlıdır.\n\nBu hissədən 10 marşrut xətti üzrə ümumilikdə 140 avtobus hərəkət edir. Hər gün bu istiqamət üzrə 140 min nəfərdən artıq sərnişin daşınması həyata keçirilir. Xüsusi hərəkət zolaqları ictimai nəqliyyatla hərəkət edənlərin heç bir maneə ilə qarşılaşmadan, rahat və vaxt itkisi yaşamadan mənzil başına çatmasına şərait yaradır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #QaraQarayev #avtobuszolağı #ictimainəqliyyat",
+  "tg_caption": "🚗 Qara Qarayev prospektinin Əli Vəliyev küçəsi ilə kəsişməsindən Ziya Bünyadov prospekti istiqamətinə tərəf xüsusi hərəkət zolağı salınıb. Yeni zolaq saat 07:00–11:00 aralığında fəaliyyətdədir.\n\nDiqqətə çatdırılıb ki, həmin yoldan 10 marşrut xətti üzrə 140 avtobus keçir. Gün ərzində bu nəqliyyat vasitələri vasitəsilə 140 000-dən çox sərnişin daşınır. Xüsusi hərəkət zolaqları ictimai nəqliyyat istifadəçilərinin rahat, maneəsiz və əlavə vaxt itkisinə məruz qalmadan daşınmasına şərait yaradır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261215-141914-u-r-st",
+  "kind": "story",
+  "image": "posts/20261215-141914-u-r-st.jpg"
  }
 ]
