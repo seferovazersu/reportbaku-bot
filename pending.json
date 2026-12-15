@@ -1,31 +1,5 @@
 [
  {
-  "id": "20261209-004449-u",
-  "kind": "news",
-  "created": "2026-12-08T20:44:49.701881+00:00",
-  "status": "awaiting_media",
-  "custom": true,
-  "raw_text": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zərbələr endirib.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAISKGsYa_v16s5w13uZgZ5OSMDVdNP4AAICuAAC86LASGBRWucclZ5sPQQ",
-    "type": "video"
-   }
-  ],
-  "category": "CƏMİYYƏT",
-  "headline": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zər",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Ukrayna ordusu PUA-larla Kuban diyarının Dinskaya stanitsasında yerləşən neft bazasına zərbələr endirib.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true
- },
- {
   "id": "20261209-021834-u",
   "kind": "news",
   "created": "2026-12-08T22:18:34.891694+00:00",
@@ -17601,10 +17575,59 @@
   "id": "20261216-004833-u",
   "kind": "news",
   "created": "2026-12-15T20:48:33.197245+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, gözəl və maraqlı kadrları sizə təqdim edirik",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Neftçalada sayca ikinci balıq festivalı reallaşdırılıb",
+  "summary": "Neftçala rayonunun Bayraq meydanında növbəti dəfə balıq festivalı baş tutub. İfa olunan tədbir dekabrın 13-nə təsadüf edib.",
+  "caption_text": "Neftçala rayonundakı Bayraq meydanında 2-ci balıq festivalı təşkil edilib. Sözügedən tədbir dekabrın 13-də gerçəkləşib. Festival müddətində müxtəlif kadrlar lentə köçürülüb.",
+  "voiceover": "Neftçala rayonundakı Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbir dekabrın 13-də gerçəkləşib.",
+  "hashtags": [
+   "#Neftçala",
+   "#balıqfestivalı",
+   "#festival",
+   "#mədəniyyət"
+  ],
+  "highlight": [
+   "Neftçala",
+   "balıq festivalı"
+  ],
+  "source_note": "",
+  "source_title": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, gözəl və maraqlı kadrları sizə",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14378940692605658"
+  ],
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🐟 Neftçala rayonunun Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbir dekabrın 13-də keçirilib. Festival zamanı müxtəlif kadrlar çəkilib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-15T20:52:09.492159+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Neftçalada sayca ikinci balıq festivalı reallaşdırılıb",
+  "summary": "Neftçala rayonunun Bayraq meydanında növbəti dəfə balıq festivalı baş tutub. İfa olunan tədbir dekabrın 13-nə təsadüf edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Neftçalada sayca ikinci balıq festivalı reallaşdırılıb\n\nNeftçala rayonundakı Bayraq meydanında 2-ci balıq festivalı təşkil edilib. Sözügedən tədbir dekabrın 13-də gerçəkləşib. Festival müddətində müxtəlif kadrlar lentə köçürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Neftçala #balıqfestivalı #festival",
+  "tg_caption": "🐟 Neftçala rayonunun Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbir dekabrın 13-də keçirilib. Festival zamanı müxtəlif kadrlar çəkilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-004833-u-r",
+  "kind": "reel",
+  "video": "20261216-004833-u-r.mp4",
+  "voiceover": "Neftçala rayonundakı Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbir dekabrın 13-də gerçəkləşib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIX5GshpyLI0KqWlkuVNDsE6lrDsO1aAAJ1sQACvFMISYhljZvRsw4-PQQ",
     "type": "video"
@@ -17614,20 +17637,23 @@
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261216-004833-u-r.jpg"
+ },
+ {
+  "created": "2026-12-15T20:52:09.492159+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Neftçalada sayca ikinci balıq festivalı reallaşdırılıb",
+  "summary": "Neftçala rayonunun Bayraq meydanında növbəti dəfə balıq festivalı baş tutub. İfa olunan tədbir dekabrın 13-nə təsadüf edib.",
   "source_note": "",
-  "source_title": "13 dekabr Neftçala rayonunda, Bayraq meydanında 2-ci balıq festivalı keçirilib. Bu dadlı, gözəl və maraqlı kadrları sizə",
   "link": "",
   "sensitive": false,
-  "groups": [
-   "14378940692605658"
-  ],
-  "card_sent": true
+  "caption": "Neftçalada sayca ikinci balıq festivalı reallaşdırılıb\n\nNeftçala rayonundakı Bayraq meydanında 2-ci balıq festivalı təşkil edilib. Sözügedən tədbir dekabrın 13-də gerçəkləşib. Festival müddətində müxtəlif kadrlar lentə köçürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Neftçala #balıqfestivalı #festival",
+  "tg_caption": "🐟 Neftçala rayonunun Bayraq meydanında 2-ci balıq festivalı baş tutub. Tədbir dekabrın 13-də keçirilib. Festival zamanı müxtəlif kadrlar çəkilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-004833-u-r-st",
+  "kind": "story",
+  "image": "posts/20261216-004833-u-r-st.jpg"
  }
 ]
