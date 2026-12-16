@@ -16199,5 +16199,31 @@
   "published_at": "2026-12-16T19:19:02.374660+00:00",
   "instagram_id": "18431210935156467",
   "permalink": ""
+ },
+ {
+  "id": "20261216-231948-u",
+  "kind": "news",
+  "created": "2026-12-16T19:19:48.463182+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYZmsi5FN0Q_w89hqxfKlaDCk6uceSAAJ7ImsbVIMYScdfluvRg_PTAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
