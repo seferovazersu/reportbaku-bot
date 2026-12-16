@@ -11255,7 +11255,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 45,
+  "count": 46,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16059,14 +16059,14 @@
  },
  {
   "created": "2026-12-16T16:15:02.413307+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Səbail rayonunda ölümlü sürücülük qəzası baş verib",
   "summary": "Dekabrın 16-da şəhərimizin Səbail rayonunda qəza qeydə alınıb. Hadisə nəticəsində həyatını itirən şəxs var.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Səbail rayonunda ölümlü sürücülük qəzası baş verib\n\nBakı şəhərinin Səbail rayonu ərazisində ölümlə qurtaran yol qəzası qeydə alınıb. İnsident dekabrın 16-da Yeni Bakı-Salyan şosesində reallaşıb. Qəzanın yaranma səbəbləri araşdırılmaqdadır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Səbail #YolQəzası",
+  "caption": "Səbail rayonunda ölümlü sürücülük qəzası baş verib\n\nBakı şəhərinin Səbail rayonu ərazisində ölümlə qurtaran yol qəzası qeydə alınıb. İnsident dekabrın 16-da Yeni Bakı-Salyan şosesində reallaşıb. Qəzanın yaranma səbəbləri araşdırılmaqdadır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/642\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Səbail #YolQəzası",
   "tg_caption": "🚨 Dekabrın 16-da paytaxtımızın Səbail rayonunda ölümlə nəticələnən avtoqəza baş qaldırıb. Qəza Yeni Bakı-Salyan şosesində qeydə alınıb. Hadisə bölgəsinə müvafiq qurumların əməkdaşları səfərbər olunub. Məsələ ilə əlaqədar tədqiqatlara start verilib. Qəzanın detalları hələlik gizli saxlanılır.",
   "custom_source": "",
   "src_name": "",
@@ -16081,11 +16081,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261216-201347-u-r.jpg"
+  "cover": "20261216-201347-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/642",
+  "published_at": "2026-12-16T16:16:47.353809+00:00",
+  "instagram_id": "18505740718108198",
+  "permalink": "https://www.instagram.com/reel/DhBAuLbBEFS/"
  },
  {
   "created": "2026-12-16T16:15:02.413307+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Səbail rayonunda ölümlü sürücülük qəzası baş verib",
   "summary": "Dekabrın 16-da şəhərimizin Səbail rayonunda qəza qeydə alınıb. Hadisə nəticəsində həyatını itirən şəxs var.",
@@ -16098,6 +16103,36 @@
   "src_name": "",
   "id": "20261216-201347-u-r-st",
   "kind": "story",
-  "image": "posts/20261216-201347-u-r-st.jpg"
+  "image": "posts/20261216-201347-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T16:16:59.661056+00:00",
+  "instagram_id": "18125630846081632",
+  "permalink": ""
+ },
+ {
+  "id": "20261216-201700-u",
+  "kind": "news",
+  "created": "2026-12-16T16:17:00.051168+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "“Günaya 7 minlik qızıl verdim” – Falçıdan zərərçəkən xadimə DANIŞDI\n\n⚖️ 15 yaşlı bacısı oğluna işgəncə verməkdə və dələduzluqda təqsirləndirilən Günay Novruzovanın məhkəmə prosesi keçirilib.\n\n🔹 Zərərçəkən qadın oğlunun problemlərinin həlli üçün Günay Novruzovaya 600 manat pul və 7 min manat dəyərində qızıl verdiyini bildirib.\n\n🔹 Xadimə işləyən qadın qızıllarının geri qaytarılmadığını və şikayətçi olduğunu deyib.\n\n📅 Növbəti məhkəmə prosesi yanvarın 6-na təyin edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYMGsiuSfbhrwqP4Y1AAFZHR_yCPF8VgAC9SVrG1SDEEnvZqqQiPOFLgEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "“Günaya 7 minlik qızıl verdim” – Falçıdan zərərçəkən xadimə DANIŞDI\n\n⚖️ 15 yaşlı bacısı oğ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "“Günaya 7 minlik qızıl verdim” – Falçıdan zərərçəkən xadimə DANIŞDI\n\n⚖️ 15 yaşlı bacısı oğluna işgəncə verməkdə və dələd",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
