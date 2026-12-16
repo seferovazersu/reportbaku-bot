@@ -10773,7 +10773,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 50,
+  "count": 51,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16071,14 +16071,14 @@
  },
  {
   "created": "2026-12-16T18:37:13.042939+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Kriştiano Ronaldo 991-ci qoluna imza atdı",
   "summary": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kriştiano Ronaldo 991-ci qoluna imza atdı\n\nKriştiano Ronaldo 991-ci qoluna imza atdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Kriştiano Ronaldo 991-ci qoluna imza atdı\n\nKriştiano Ronaldo 991-ci qoluna imza atdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/649\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
   "custom_source": "",
   "src_name": "",
@@ -16093,11 +16093,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261216-223506-u-r.jpg"
+  "cover": "20261216-223506-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/649",
+  "published_at": "2026-12-16T18:39:31.573100+00:00",
+  "instagram_id": "18185481601447620",
+  "permalink": "https://www.instagram.com/reel/DhBRDEoxbCV/"
  },
  {
   "created": "2026-12-16T18:37:13.042939+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Kriştiano Ronaldo 991-ci qoluna imza atdı",
   "summary": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
@@ -16110,6 +16115,10 @@
   "src_name": "",
   "id": "20261216-223506-u-r-st",
   "kind": "story",
-  "image": "posts/20261216-223506-u-r-st.jpg"
+  "image": "posts/20261216-223506-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T18:38:45.596321+00:00",
+  "instagram_id": "17961705525338015",
+  "permalink": ""
  }
 ]
