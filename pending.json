@@ -9585,10 +9585,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-16",
   "warn80": false,
@@ -11257,7 +11255,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 46,
+  "count": 47,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16147,14 +16145,14 @@
  },
  {
   "created": "2026-12-16T16:18:47.718920+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Falçı işi üzrə məhkəmə keçirilib",
   "summary": "Günay Novruzovanın məhkəmə prosesində zərərçəkən xadimə ifadə verib. O, falçıya pul və qızıl verdiyini bildirib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Falçı işi üzrə məhkəmə keçirilib\n\n15 yaşlı bacısı oğluna işgəncə verməkdə və dələduzluqda təqsirləndirilən Günay Novruzovanın məhkəmə prosesi baş tutub. Xadimə işləyən zərərçəkən qadın oğlunun problemlərinin həlli üçün təqsirləndirilən şəxsə 600 manat pul və 7 min manat dəyərində qızıl verdiyini bildirib. O, qiymətli əşyalarının geri qaytarılmadığını diqqətə çatdıraraq şikayətçi olduğunu qeyd edib. Məhkəmə prosesi davam etdirilir.\n\nİş üzrə növbəti məhkəmə iclası yanvarın 6-na təyin olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #falçı #məhkəmə #dələduzluq",
+  "caption": "Falçı işi üzrə məhkəmə keçirilib\n\n15 yaşlı bacısı oğluna işgəncə verməkdə və dələduzluqda təqsirləndirilən Günay Novruzovanın məhkəmə prosesi baş tutub. Xadimə işləyən zərərçəkən qadın oğlunun problemlərinin həlli üçün təqsirləndirilən şəxsə 600 manat pul və 7 min manat dəyərində qızıl verdiyini bildirib. O, qiymətli əşyalarının geri qaytarılmadığını diqqətə çatdıraraq şikayətçi olduğunu qeyd edib. Məhkəmə prosesi davam etdirilir.\n\nİş üzrə növbəti məhkəmə iclası yanvarın 6-na təyin olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/643\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #falçı #məhkəmə #dələduzluq",
   "tg_caption": "🚨 Falçı işi üzrə məhkəmə prosesi keçirilib\n\n15 yaşlı bacısı oğluna işgəncə verməkdə və dələduzluqda təqsirləndirilən Günay Novruzovanın işi üzrə məhkəmə iclası baş tutub. \n\nMəhkəmədə xadimə işləyən zərərçəkən qadın ifadə verib. O, övladının problemlərinin həlli məqsədilə Günay Novruzovaya 600 manat pul və 7 min manat dəyərində qızıl verdiyini açıqlayıb. Zərərçəkən qadın qiymətli əşyalarının geri qaytarılmadığını vurğulayaraq şikayətçi olduğunu bildirib.\n\nMəhkəmə prosesi davam edir. Növbəti iclas yanvarın 6-na təyin edilib.",
   "custom_source": "",
   "src_name": "",
@@ -16169,11 +16167,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-201700-u-r.jpg"
+  "cover": "20261216-201700-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/643",
+  "published_at": "2026-12-16T16:24:10.161094+00:00",
+  "instagram_id": "18114355571188526",
+  "permalink": "https://www.instagram.com/reel/DhBBjpxIa6m/"
  },
  {
   "created": "2026-12-16T16:18:47.718920+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Falçı işi üzrə məhkəmə keçirilib",
   "summary": "Günay Novruzovanın məhkəmə prosesində zərərçəkən xadimə ifadə verib. O, falçıya pul və qızıl verdiyini bildirib.",
@@ -16186,32 +16189,69 @@
   "src_name": "",
   "id": "20261216-201700-u-r-st",
   "kind": "story",
-  "image": "posts/20261216-201700-u-r-st.jpg"
+  "image": "posts/20261216-201700-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T16:24:30.996771+00:00",
+  "instagram_id": "17889826866512434",
+  "permalink": ""
  },
  {
   "id": "20261216-202221-u",
   "kind": "news",
   "created": "2026-12-16T16:22:21.614078+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIYNmsiunU0gK4TLy2W5gbc_-oFSxaZAAL9IGsbVIMYSQV1FM5rODZpAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Uni",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub",
+  "summary": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "caption_text": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "voiceover": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "custom_source": "Mənbə: Axar.az"
+ },
+ {
+  "created": "2026-12-16T16:25:34.323634+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub",
+  "summary": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub\n\nMilli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.\n\nReportBaku, Axar.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "custom_source": "Mənbə: Axar.az",
+  "src_name": "Axar.az",
+  "id": "20261216-202221-u-p",
+  "kind": "post",
+  "image": "posts/20261216-202221-u-p.jpg"
+ },
+ {
+  "created": "2026-12-16T16:25:34.323634+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub",
+  "summary": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub\n\nMilli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.\n\nReportBaku, Axar.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
+  "custom_source": "Mənbə: Axar.az",
+  "src_name": "Axar.az",
+  "id": "20261216-202221-u-s",
+  "kind": "story",
+  "image": "posts/20261216-202221-u-s.jpg"
  }
 ]
