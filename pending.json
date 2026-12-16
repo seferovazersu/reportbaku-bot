@@ -11255,7 +11255,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 47,
+  "count": 48,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16222,20 +16222,25 @@
  },
  {
   "created": "2026-12-16T16:25:34.323634+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub",
   "summary": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub\n\nMilli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.\n\nReportBaku, Axar.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub\n\nMilli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.\n\nReportBaku, Axar.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/644\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət\n\nMənbə: Axar.az",
   "tg_caption": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
   "custom_source": "Mənbə: Axar.az",
   "src_name": "Axar.az",
   "id": "20261216-202221-u-p",
   "kind": "post",
-  "image": "posts/20261216-202221-u-p.jpg"
+  "image": "posts/20261216-202221-u-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/644",
+  "published_at": "2026-12-16T16:27:00.909838+00:00",
+  "instagram_id": "18108494012544342",
+  "permalink": "https://www.instagram.com/p/DhBB7RYGuTc/"
  },
  {
   "created": "2026-12-16T16:25:34.323634+00:00",
