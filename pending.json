@@ -16244,7 +16244,7 @@
  },
  {
   "created": "2026-12-16T16:25:34.323634+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub",
   "summary": "Milli Qəhrəman Şükür Həmidovun qızı Əzizə Həmidova yeni vəzifəyə təyin olunub.\nAxar.az Unikal-a istinadən xəbər verir ki, Əzizə Həmidova İnformasiya Kommunikasiya Texnologiyaları Agentliyində (İKTA) insan resursları (HR) üzrə mütəxəssis kimi fəaliyyətə başlayıb.",
@@ -16257,7 +16257,11 @@
   "src_name": "Axar.az",
   "id": "20261216-202221-u-s",
   "kind": "story",
-  "image": "posts/20261216-202221-u-s.jpg"
+  "image": "posts/20261216-202221-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T16:27:24.603345+00:00",
+  "instagram_id": "18084122333558149",
+  "permalink": ""
  },
  {
   "id": "20261216-202553-u",
