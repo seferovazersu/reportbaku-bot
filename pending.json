@@ -1,41 +1,5 @@
 [
  {
-  "id": "20261209-021834-u",
-  "kind": "news",
-  "created": "2026-12-08T22:18:34.891694+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "DÜNYA",
-  "headline": "Brüsseldə ABŞ, Ukrayna, Aİ və NATO nümayəndələrinin görüşü keçiriləcək",
-  "summary": "Brüsseldə ABŞ, Ukrayna, E5 qrupu, Aİ və NATO hərbi nümayəndələrinin görüşü gözlənilir. Tərəflər müharibədən sonrakı təhlükəsizlik tədbirlərini müzakirə edəcəklər.",
-  "caption_text": "Yaxın vaxtlarda Brüsseldə ABŞ, Ukrayna, E5 qrupu, Avropa İttifaqı və NATO-nun hərbi nümayəndələrinin iştirakı ilə toplantı baş tutacaq. Görüşdə müharibədən sonrakı dövr üçün təhlükəsizlik tədbirləri müzakirə mövzusu olacaq.\n\nABŞ prezidentinin xüsusi elçisi Cared Kuşnerin bildirdiyinə görə, bu tədbir hərbçilər səviyyəsində təşkil olunacaq. Həmçinin bu görüş mürəkkəb diplomatik, hərbi və iqtisadi məsələləri vahid çərçivədə birləşdirmək məqsədilə başladılan geniş danışıqlar prosesinin tərkib hissəsidir.",
-  "voiceover": "Yaxın vaxtlarda Brüsseldə ABŞ, Ukrayna, E5 qrupu, Avropa İttifaqı və NATO-nun hərbi nümayəndələri toplaşacaq. ABŞ prezidentinin xüsusi elçisi Cared Kuşner bildirib ki, hərbçilər səviyyəsində keçiriləcək görüşdə müharibədən sonrakı təhlükəsizlik tədbirləri müzakirə olunacaq.",
-  "hashtags": [
-   "#Brüssel",
-   "#ABŞ",
-   "#Ukrayna",
-   "#NATO",
-   "#Avropaİttifaqı"
-  ],
-  "highlight": [
-   "Brüsseldə",
-   "ABŞ",
-   "Ukrayna"
-  ],
-  "source_note": "",
-  "source_title": "=🌍 Yaxın vaxtlarda ABŞ, Ukrayna, “E5” qrupu, Aİ və NATO-nun hərbi nümayəndələri Brüsseldə toplaşacaq. Onlar müharibədən ",
-  "link": "",
-  "sensitive": true,
-  "card_sent": true,
-  "want_post": false,
-  "want_reel": true,
-  "build_mode": null,
-  "tg_caption": "🏛 Yaxın vaxtlarda Brüsseldə ABŞ, Ukrayna, E5 qrupu, Avropa İttifaqı və NATO-nun hərbi nümayəndələrinin iştirakı ilə görüş keçiriləcək.\n\nToplantının əsas müzakirə mövzusu müharibədən sonrakı dövr üçün nəzərdə tutulan təhlükəsizlik tədbirləri olacaq.\n\nABŞ prezidentinin xüsusi elçisi Cared Kuşner bildirib ki, bu görüş hərbçilər səviyyəsində keçiriləcək və mürəkkəb diplomatik, hərbi və iqtisadi məsələləri vahid çərçivədə birləşdirmək üçün başladılan geniş danışıqlar prosesinin tərkib hissəsidir.",
-  "custom_source": ""
- },
- {
   "id": "20261209-072945-01",
   "kind": "news",
   "created": "2026-12-09T03:29:45.293074+00:00",
@@ -17760,7 +17724,12 @@
   "created": "2026-12-16T02:24:36.957871+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIX9msh-shx2Q1q3GFCvC6lsXen9y9YAAKMHWsbVIMQSXkd9N7mTW3lAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Ağdamda istifadəsiz qalan məktəb binası yanıb",
   "summary": "Ağdam rayonunun Quzanlı qəsəbəsində yerləşən istifadəsiz məktəb binasında yanğın baş verib. Fövqəladə Hallar Nazirliyinin yanğından mühafizə qüvvələrinin müdaxiləsi ilə alovun ətraf ərazilərə yayılmasının qarşısı alınıb və qısa müddətdə söndürülüb.",
@@ -17783,13 +17752,14 @@
   "source_title": "Ağdamda istifadəsiz qalan məktəb binası yanıb",
   "link": "https://apa.az/incident/agdamda-istifadesiz-qalan-mekteb-binasi-yanib-1023092",
   "sensitive": true,
-  "card_id": 6129
+  "card_id": 6129,
+  "card_sent": true
  },
  {
   "id": "20261216-062436-02",
   "kind": "news",
   "created": "2026-12-16T02:24:36.957871+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -17813,7 +17783,11 @@
   "source_title": "Bir neçə kəndin sakinlərinə xidmət göstərən poçt niyə bağlanılıb? - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/bir-nece-kendin-sakinlerine-xidmet-gosteren-poct-niye-baglanilib-vi-deo",
   "sensitive": false,
-  "card_id": 6130
+  "card_id": 6130,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261216-062436-03",
@@ -17821,7 +17795,12 @@
   "created": "2026-12-16T02:24:36.957871+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIX-Gsh-u7Fg-U7rgiqJErusuBl2NkMAAKOHWsbVIMQSYJJIyKc3IhLAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "İlham Əliyev: TRIPP Avrasiyanın bağlantı layihəsi olacaq",
   "summary": "Prezident İlham Əliyev TRIPP-in Avrasiyanın bağlantı layihəsi olacağını bildirib. Layihə sabitlıq və təhlükəsizlik qurşağı yaradacaq.",
@@ -17844,7 +17823,8 @@
   "source_title": "“TRIPP Avrasiyanın bağlantı layihəsi olacaq”",
   "link": "https://www.qafqazinfo.az/news/detail/tripp-avrasiyanin-baglanti-layihesi-olacaq-532091",
   "sensitive": false,
-  "card_id": 6131
+  "card_id": 6131,
+  "card_sent": true
  },
  {
   "id": "20261216-062436-04",
@@ -17852,7 +17832,12 @@
   "created": "2026-12-16T02:24:36.957871+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIX-Wsh-v4t-RurfIRPbRyzFqPNpOU3AAKPHWsbVIMQScc-hQrjx2YrAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SAĞLAMLIQ",
   "headline": "ÜST gələcək qlobal sağlamlıq böhranlarına qarşı HorizonX proqramını başlatdı",
   "summary": "Ümumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq üçün HorizonX proqramını istifadəyə verib. Təşəbbüs çərçivəsində ölkələrin hazırlıq səviyyəsi simulyasiya təlimləri ilə yoxlanılacaq.",
@@ -17875,6 +17860,41 @@
   "source_title": "ÜST yeni pandemiyalara qarşı hazırlığa başladı",
   "link": "https://metbuat.az/news/1568767/ust-yeni-pandemiyalara-qarsi-hazirliga-basladi.html",
   "sensitive": true,
-  "card_id": 6132
+  "card_id": 6132,
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-16T02:45:11.124745+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb",
+  "summary": "Bir neçə yaşayış məntəqəsinə xidmət edən Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb. Bu hal sakinlərin narazılığına səbəb olub, digər poçt şöbəsinə ən yaxın məsafə isə 12-13 kilometr təşkil edir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/bir-nece-kendin-sakinlerine-xidmet-gosteren-poct-niye-baglanilib-vi-deo",
+  "sensitive": false,
+  "caption": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb\n\nQəbələ rayonunun Bum qəsəbəsində yerləşən poçt şöbəsinin fəaliyyətinin dayandırılması sakinlərin narazılığına yol açıb. Bir neçə kəndə xidmət göstərən qurumun bağlanması yerli sakinlərin işini çətinləşdirib, çünki digər poçt şöbəsinə olan məsafə 12-13 kilometrdir. \"Azərpoçt\" MMC-dən bildirilib ki, şəbəkə faktiki tələbat və xidmətlərdən istifadə intensivliyinə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb və həmin ərazidə yaşayanlara xidmətlər Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Bum #Azərpoçt #poçt",
+  "tg_caption": "📬 Qəbələnin Bum qəsəbəsində bir neçə yaşayış məntəqəsinə xidmət göstərən poçt şöbəsinin fəaliyyəti dayandırılıb. Bu qərar sakinlərin narazılığına səbəb olub.\n\nSakinlərin sözlərinə görə, qəsəbədə hərbi hissənin yerləşməsi, eləcə də məktub, bağlama və pul köçürmələrinin həyata keçirilməsi səbəbindən poçt şöbəsinə tələbat böyük olub. Digər poçta ən yaxın məsafənin 12-13 kilometr olması vəziyyəti daha da çətinləşdirib.\n\n\"Azərpoçt\" MMC-dən bildirilib ki, xidmətlərin əlçatanlığı qorunmaqla şəbəkə faktiki tələbat və intensivliyə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb. Həmin tarixdən etibarən sakinlərə bütün növ poçt və maliyyə xidmətləri Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261216-062436-02-p",
+  "kind": "post",
+  "image": "posts/20261216-062436-02-p.jpg"
+ },
+ {
+  "created": "2026-12-16T02:45:11.124745+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb",
+  "summary": "Bir neçə yaşayış məntəqəsinə xidmət edən Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb. Bu hal sakinlərin narazılığına səbəb olub, digər poçt şöbəsinə ən yaxın məsafə isə 12-13 kilometr təşkil edir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/veb-tv/bir-nece-kendin-sakinlerine-xidmet-gosteren-poct-niye-baglanilib-vi-deo",
+  "sensitive": false,
+  "caption": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb\n\nQəbələ rayonunun Bum qəsəbəsində yerləşən poçt şöbəsinin fəaliyyətinin dayandırılması sakinlərin narazılığına yol açıb. Bir neçə kəndə xidmət göstərən qurumun bağlanması yerli sakinlərin işini çətinləşdirib, çünki digər poçt şöbəsinə olan məsafə 12-13 kilometrdir. \"Azərpoçt\" MMC-dən bildirilib ki, şəbəkə faktiki tələbat və xidmətlərdən istifadə intensivliyinə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb və həmin ərazidə yaşayanlara xidmətlər Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Bum #Azərpoçt #poçt",
+  "tg_caption": "📬 Qəbələnin Bum qəsəbəsində bir neçə yaşayış məntəqəsinə xidmət göstərən poçt şöbəsinin fəaliyyəti dayandırılıb. Bu qərar sakinlərin narazılığına səbəb olub.\n\nSakinlərin sözlərinə görə, qəsəbədə hərbi hissənin yerləşməsi, eləcə də məktub, bağlama və pul köçürmələrinin həyata keçirilməsi səbəbindən poçt şöbəsinə tələbat böyük olub. Digər poçta ən yaxın məsafənin 12-13 kilometr olması vəziyyəti daha da çətinləşdirib.\n\n\"Azərpoçt\" MMC-dən bildirilib ki, xidmətlərin əlçatanlığı qorunmaqla şəbəkə faktiki tələbat və intensivliyə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb. Həmin tarixdən etibarən sakinlərə bütün növ poçt və maliyyə xidmətləri Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261216-062436-02-s",
+  "kind": "story",
+  "image": "posts/20261216-062436-02-s.jpg"
  }
 ]
