@@ -16227,5 +16227,31 @@
   "published_at": "2026-12-16T17:42:22.640134+00:00",
   "instagram_id": "18090167366329919",
   "permalink": ""
+ },
+ {
+  "id": "20261216-223506-u",
+  "kind": "news",
+  "created": "2026-12-16T18:35:06.306947+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYUGsi2YglNvciTpF3c0IgKtsdwy1uAAIxswACVIMYSfUdCrvrwRrXPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Kriştiano Ronaldo 991-ci qoluna imza atdı.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
