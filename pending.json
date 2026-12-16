@@ -13667,7 +13667,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 37,
+  "count": 40,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17898,14 +17898,14 @@
  },
  {
   "created": "2026-12-16T02:46:57.019229+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ağdamda istifadəsiz qalan məktəb binası yanıb",
   "summary": "Ağdam rayonunun Quzanlı qəsəbəsində yerləşən istifadəsiz məktəb binasında yanğın baş verib. Fövqəladə Hallar Nazirliyinin yanğından mühafizə qüvvələrinin müdaxiləsi ilə alovun ətraf ərazilərə yayılmasının qarşısı alınıb və qısa müddətdə söndürülüb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/agdamda-istifadesiz-qalan-mekteb-binasi-yanib-1023092",
   "sensitive": true,
-  "caption": "Ağdamda istifadəsiz qalan məktəb binası yanıb\n\nAğdam rayonunun Quzanlı qəsəbəsində yerləşən və əvvəllər məktəb binası kimi fəaliyyət göstərmiş istifadəsiz tikilidə yanğın qeydə alınıb. Hadisə yerinə Fövqəladə Hallar Nazirliyinin Ağdam Rayon Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb olunub. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində alovun ətraf ərazilərə yayılmasına imkan verilməyib və yanğın qısa müddətdə söndürülüb. İlkin məlumata əsasən, ümumi sahəsi 300 kvadratmetr olan tikilinin 70 kvadratmetrlik tavan hissəsi yanıb. Qalan 230 kvadratmetrlik sahə isə alovdan qorunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ağdam #Yanğın #FHN #Quzanlı",
+  "caption": "Ağdamda istifadəsiz qalan məktəb binası yanıb\n\nAğdam rayonunun Quzanlı qəsəbəsində yerləşən və əvvəllər məktəb binası kimi fəaliyyət göstərmiş istifadəsiz tikilidə yanğın qeydə alınıb. Hadisə yerinə Fövqəladə Hallar Nazirliyinin Ağdam Rayon Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb olunub. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində alovun ətraf ərazilərə yayılmasına imkan verilməyib və yanğın qısa müddətdə söndürülüb. İlkin məlumata əsasən, ümumi sahəsi 300 kvadratmetr olan tikilinin 70 kvadratmetrlik tavan hissəsi yanıb. Qalan 230 kvadratmetrlik sahə isə alovdan qorunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/633\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ağdam #Yanğın #FHN #Quzanlı",
   "tg_caption": "🚨 Ağdam rayonunun Quzanlı qəsəbəsində yerləşən istifadəsiz tikilidə yanğın baş verib.\n\nƏvvəllər məktəb binası kimi fəaliyyət göstərmiş, sonradan məcburi köçkünlərin məskunlaşdığı, hazırda isə istifadəsiz qalan binada baş verən hadisə yerinə Fövqəladə Hallar Nazirliyinin Ağdam Rayon Yanğından Mühafizə Hissəsinin texnikası və canlı qüvvəsi cəlb olunub.\n\nYanğınsöndürənlərin çevik müdaxiləsi nəticəsində alovun ətraf ərazilərə yayılmasının qarşısı alınıb və yanğın qısa müddətdə söndürülüb. İlkin məlumata əsasən, ümumi sahəsi 300 kvadratmetr olan tikilinin 70 kvadratmetrlik tavan hissəsi yanıb, qalan 230 kvadratmetrlik sahə isə yanğından mühafizə edilib.",
   "custom_source": "",
   "src_name": "APA",
@@ -17920,11 +17920,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-062436-01-r.jpg"
+  "cover": "20261216-062436-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/633",
+  "published_at": "2026-12-16T02:50:13.744373+00:00",
+  "instagram_id": "17879172735649994",
+  "permalink": "https://www.instagram.com/reel/Dg_kafmzF8x/"
  },
  {
   "created": "2026-12-16T02:46:57.019229+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ağdamda istifadəsiz qalan məktəb binası yanıb",
   "summary": "Ağdam rayonunun Quzanlı qəsəbəsində yerləşən istifadəsiz məktəb binasında yanğın baş verib. Fövqəladə Hallar Nazirliyinin yanğından mühafizə qüvvələrinin müdaxiləsi ilə alovun ətraf ərazilərə yayılmasının qarşısı alınıb və qısa müddətdə söndürülüb.",
@@ -17937,18 +17942,22 @@
   "src_name": "APA",
   "id": "20261216-062436-01-r-st",
   "kind": "story",
-  "image": "posts/20261216-062436-01-r-st.jpg"
+  "image": "posts/20261216-062436-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T02:50:32.344717+00:00",
+  "instagram_id": "18123074054086275",
+  "permalink": ""
  },
  {
   "created": "2026-12-16T02:47:18.855031+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İlham Əliyev: TRIPP Avrasiyanın bağlantı layihəsi olacaq",
   "summary": "Prezident İlham Əliyev TRIPP-in Avrasiyanın bağlantı layihəsi olacağını bildirib. Layihə sabitlıq və təhlükəsizlik qurşağı yaradacaq.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/tripp-avrasiyanin-baglanti-layihesi-olacaq-532091",
   "sensitive": false,
-  "caption": "İlham Əliyev: TRIPP Avrasiyanın bağlantı layihəsi olacaq\n\nPrezident İlham Əliyev G20 çərçivəsində “Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi”nin imzalanma mərasimində çıxış edib. “Bu, (TRIPP) Avrasiyanın bağlantı layihəsi olacaq. Layihə Mərkəzi Asiyadan başlayaraq Xəzər dənizi, Cənubi Qafqaz və Türkiyədən keçməklə daha geniş coğrafiyanı əhatə edən sabitlik və təhlükəsizlik qurşağı yaradacaq”, - deyə dövlət başçısı bildirib. Prezident bu sənədi tarixi nailiyyət adlandırıb və liderliyinə görə Prezident Trampa minnətdarlığını ifadə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #TRIPP #G20",
+  "caption": "İlham Əliyev: TRIPP Avrasiyanın bağlantı layihəsi olacaq\n\nPrezident İlham Əliyev G20 çərçivəsində “Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi”nin imzalanma mərasimində çıxış edib. “Bu, (TRIPP) Avrasiyanın bağlantı layihəsi olacaq. Layihə Mərkəzi Asiyadan başlayaraq Xəzər dənizi, Cənubi Qafqaz və Türkiyədən keçməklə daha geniş coğrafiyanı əhatə edən sabitlik və təhlükəsizlik qurşağı yaradacaq”, - deyə dövlət başçısı bildirib. Prezident bu sənədi tarixi nailiyyət adlandırıb və liderliyinə görə Prezident Trampa minnətdarlığını ifadə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/634\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #TRIPP #G20",
   "tg_caption": "🏛 Prezident İlham Əliyev G20 çərçivəsində “Beynəlxalq Sülh və Rifah naminə Tramp Marşrutu haqqında Razılaşmalar Bəyannaməsi”nin imzalanması mərasimində çıxış edib.\n\nDövlət başçısı bildirib ki, TRIPP Avrasiyanın bağlantı layihəsi olacaq və Mərkəzi Asiyadan başlayaraq Xəzər dənizi, Cənubi Qafqaz və Türkiyədən keçməklə daha geniş coğrafiyanı əhatə edən sabitlik və təhlükəsizlik qurşağı yaradacaq.\n\nBunu tarixi nailiyyət kimi qiymətləndirən Prezident İlham Əliyev liderliyinə görə Prezident Trampa minnətdarlığını bildirib.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -17963,11 +17972,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-062436-03-r.jpg"
+  "cover": "20261216-062436-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/634",
+  "published_at": "2026-12-16T02:51:14.100136+00:00",
+  "instagram_id": "18618537898066817",
+  "permalink": "https://www.instagram.com/reel/Dg_kiBdPTH-/"
  },
  {
   "created": "2026-12-16T02:47:18.855031+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İlham Əliyev: TRIPP Avrasiyanın bağlantı layihəsi olacaq",
   "summary": "Prezident İlham Əliyev TRIPP-in Avrasiyanın bağlantı layihəsi olacağını bildirib. Layihə sabitlıq və təhlükəsizlik qurşağı yaradacaq.",
@@ -17980,18 +17994,22 @@
   "src_name": "Qafqazinfo",
   "id": "20261216-062436-03-r-st",
   "kind": "story",
-  "image": "posts/20261216-062436-03-r-st.jpg"
+  "image": "posts/20261216-062436-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T02:51:24.564336+00:00",
+  "instagram_id": "18129348676705742",
+  "permalink": ""
  },
  {
   "created": "2026-12-16T02:47:38.485982+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST gələcək qlobal sağlamlıq böhranlarına qarşı HorizonX proqramını başlatdı",
   "summary": "Ümumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq üçün HorizonX proqramını istifadəyə verib. Təşəbbüs çərçivəsində ölkələrin hazırlıq səviyyəsi simulyasiya təlimləri ilə yoxlanılacaq.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568767/ust-yeni-pandemiyalara-qarsi-hazirliga-basladi.html",
   "sensitive": true,
-  "caption": "ÜST gələcək qlobal sağlamlıq böhranlarına qarşı HorizonX proqramını başlatdı\n\nÜmumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq məqsədilə HorizonX adlı yeni proqram istifadəyə verib. Təşəbbüs çərçivəsində ölkələrin epidemiyalara və digər fövqəladə sağlamlıq hadisələrinə hazırlıq səviyyəsi xüsusi simulyasiya təlimləri vasitəsilə yoxlanılacaq. Proqramın əsas məqsədi səhiyyə sistemlərində mövcud boşluqları əvvəlcədən müəyyənləşdirmək, beynəlxalq koordinasiyanı gücləndirmək və mümkün böhranlara daha operativ reaksiya verməkdir. Dekabrın 7-də başladılan proqramla bağlı qurum dekabrın 15-də məlumat yayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #HorizonX #Epidemiya",
+  "caption": "ÜST gələcək qlobal sağlamlıq böhranlarına qarşı HorizonX proqramını başlatdı\n\nÜmumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq məqsədilə HorizonX adlı yeni proqram istifadəyə verib. Təşəbbüs çərçivəsində ölkələrin epidemiyalara və digər fövqəladə sağlamlıq hadisələrinə hazırlıq səviyyəsi xüsusi simulyasiya təlimləri vasitəsilə yoxlanılacaq. Proqramın əsas məqsədi səhiyyə sistemlərində mövcud boşluqları əvvəlcədən müəyyənləşdirmək, beynəlxalq koordinasiyanı gücləndirmək və mümkün böhranlara daha operativ reaksiya verməkdir. Dekabrın 7-də başladılan proqramla bağlı qurum dekabrın 15-də məlumat yayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/635\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #HorizonX #Epidemiya",
   "tg_caption": "🏥 Ümumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq məqsədilə HorizonX adlı yeni proqram istifadəyə verib.\n\nTəşəbbüs çərçivəsində ölkələrin epidemiyalara və digər fövqəladə sağlamlıq hadisələrinə hazırlıq səviyyəsi xüsusi simulyasiya təlimləri vasitəsilə yoxlanılacaq. Proqramın əsas məqsədi səhiyyə sistemlərində mövcud boşluqları əvvəlcədən müəyyənləşdirmək, beynəlxalq koordinasiyanı gücləndirmək və mümkün böhranlara daha operativ reaksiya verməkdir.\n\nDekabrın 7-də başladılan təşəbbüslə bağlı qurum dekabrın 15-də rəsmi məlumat yayıb.",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -18006,11 +18024,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-062436-04-r.jpg"
+  "cover": "20261216-062436-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/635",
+  "published_at": "2026-12-16T02:52:08.915558+00:00",
+  "instagram_id": "17960084886294977",
+  "permalink": "https://www.instagram.com/reel/Dg_koerzVzv/"
  },
  {
   "created": "2026-12-16T02:47:38.485982+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST gələcək qlobal sağlamlıq böhranlarına qarşı HorizonX proqramını başlatdı",
   "summary": "Ümumdünya Səhiyyə Təşkilatı gələcək qlobal sağlamlıq böhranlarına hazırlıq üçün HorizonX proqramını istifadəyə verib. Təşəbbüs çərçivəsində ölkələrin hazırlıq səviyyəsi simulyasiya təlimləri ilə yoxlanılacaq.",
@@ -18023,6 +18046,10 @@
   "src_name": "Metbuat.az",
   "id": "20261216-062436-04-r-st",
   "kind": "story",
-  "image": "posts/20261216-062436-04-r-st.jpg"
+  "image": "posts/20261216-062436-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T02:52:26.922279+00:00",
+  "instagram_id": "18454167541134720",
+  "permalink": ""
  }
 ]
