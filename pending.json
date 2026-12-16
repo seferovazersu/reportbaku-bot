@@ -16048,5 +16048,57 @@
   "published_at": "2026-12-16T19:14:24.432866+00:00",
   "instagram_id": "18487411033119926",
   "permalink": ""
+ },
+ {
+  "id": "20261216-231653-u",
+  "kind": "news",
+  "created": "2026-12-16T19:16:53.822795+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə universitet məlumat yayıb.\n\nBildirilib ki, bu vəzifəyə Turan Topalova təyin olunub. O bu gün universitetin kollektivinə təqdim edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYXGsi4xiySvrJaUJFIq6s1t9O5QVAAAJ0ImsbVIMYSePVtsBRotvuAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə u",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə universitet məlumat yayıb.\n\nBil",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261216-231654-u",
+  "kind": "news",
+  "created": "2026-12-16T19:16:54.231372+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYXWsi44KdnyBbeDIOGZXDfmtBL_2uAAJ2ImsbVIMYST1t_NcjhRYWAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
