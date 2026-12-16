@@ -8943,10 +8943,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-16",
   "warn80": false,
@@ -16053,52 +16051,135 @@
   "id": "20261216-231653-u",
   "kind": "news",
   "created": "2026-12-16T19:16:53.822795+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə universitet məlumat yayıb.\n\nBildirilib ki, bu vəzifəyə Turan Topalova təyin olunub. O bu gün universitetin kollektivinə təqdim edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIYXGsi4xiySvrJaUJFIq6s1t9O5QVAAAJ0ImsbVIMYSePVtsBRotvuAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə u",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru Turan Topalova olub",
+  "summary": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru vəzifəsinə Turan Topalova təyin olunub. O, bu gün universitetin kollektivinə təqdim edilib.",
+  "caption_text": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru müəyyənləşib. Universitetdən verilən məlumata görə, bu vəzifəyə Turan Topalova təyin olunub.\n\nYeni direktor bu gün ali təhsil müəssisəsinin kollektivinə təqdim edilib.",
+  "voiceover": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru müəyyənləşib. Bu vəzifəyə Turan Topalova təyin olunub. O, bu gün universitetin kollektivinə təqdim edilib.",
+  "hashtags": [
+   "#UFAZ",
+   "#AzərbaycanFransızUniversiteti",
+   "#Təhsil",
+   "#Təyinat"
+  ],
+  "highlight": [
+   "Azərbaycan-Fransız Universiteti",
+   "Turan Topalova"
+  ],
   "source_note": "",
   "source_title": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib.\n\nBu barədə universitet məlumat yayıb.\n\nBil",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib. Universitet tərəfindən yayılan məlumata əsasən, bu vəzifəyə Turan Topalova gətirilib.\n\nQeyd edək ki, yeni icraçı direktor bu gün təhsil ocağının kollektivinə təqdim olunub. Təyinatla bağlı əlavə təfərrüatlar açıqlanmayıb.",
+  "custom_source": ""
  },
  {
   "id": "20261216-231654-u",
   "kind": "news",
   "created": "2026-12-16T19:16:54.231372+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIYXWsi44KdnyBbeDIOGZXDfmtBL_2uAAJ2ImsbVIMYST1t_NcjhRYWAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb",
+  "summary": "Ağ Evin sosial şəbəkə hesablarında Donald Tramp və İlham Əliyevin birgə şəkli paylaşımlıb. Paylaşım qurumun rəsmi səhifələrində yer alıb.",
+  "caption_text": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə yayımlanıb.",
+  "voiceover": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb.",
+  "hashtags": [
+   "#AğEv",
+   "#DonaldTramp",
+   "#İlhamƏliyev",
+   "#Siyasət"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Ağ Ev",
+   "Donald Tramp",
+   "İlham Əliyev"
+  ],
   "source_note": "",
   "source_title": "Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə ictimaiyyətə təqdim olunub.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-16T19:17:50.176518+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru Turan Topalova olub",
+  "summary": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru vəzifəsinə Turan Topalova təyin olunub. O, bu gün universitetin kollektivinə təqdim edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru Turan Topalova olub\n\nAzərbaycan-Fransız Universitetinin yeni icraçı direktoru müəyyənləşib. Universitetdən verilən məlumata görə, bu vəzifəyə Turan Topalova təyin olunub.\n\nYeni direktor bu gün ali təhsil müəssisəsinin kollektivinə təqdim edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #UFAZ #AzərbaycanFransızUniversiteti #Təhsil #Təyinat",
+  "tg_caption": "🏛 Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib. Universitet tərəfindən yayılan məlumata əsasən, bu vəzifəyə Turan Topalova gətirilib.\n\nQeyd edək ki, yeni icraçı direktor bu gün təhsil ocağının kollektivinə təqdim olunub. Təyinatla bağlı əlavə təfərrüatlar açıqlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231653-u-p",
+  "kind": "post",
+  "image": "posts/20261216-231653-u-p.jpg"
+ },
+ {
+  "created": "2026-12-16T19:17:50.176518+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru Turan Topalova olub",
+  "summary": "Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru vəzifəsinə Turan Topalova təyin olunub. O, bu gün universitetin kollektivinə təqdim edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan-Fransız Universitetinin yeni icraçı direktoru Turan Topalova olub\n\nAzərbaycan-Fransız Universitetinin yeni icraçı direktoru müəyyənləşib. Universitetdən verilən məlumata görə, bu vəzifəyə Turan Topalova təyin olunub.\n\nYeni direktor bu gün ali təhsil müəssisəsinin kollektivinə təqdim edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #UFAZ #AzərbaycanFransızUniversiteti #Təhsil #Təyinat",
+  "tg_caption": "🏛 Azərbaycan-Fransız Universitetinin (UFAZ) yeni icraçı direktoru müəyyənləşib. Universitet tərəfindən yayılan məlumata əsasən, bu vəzifəyə Turan Topalova gətirilib.\n\nQeyd edək ki, yeni icraçı direktor bu gün təhsil ocağının kollektivinə təqdim olunub. Təyinatla bağlı əlavə təfərrüatlar açıqlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231653-u-s",
+  "kind": "story",
+  "image": "posts/20261216-231653-u-s.jpg"
+ },
+ {
+  "created": "2026-12-16T19:17:57.567977+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb",
+  "summary": "Ağ Evin sosial şəbəkə hesablarında Donald Tramp və İlham Əliyevin birgə şəkli paylaşımlıb. Paylaşım qurumun rəsmi səhifələrində yer alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb\n\nAğ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə yayımlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AğEv #DonaldTramp #İlhamƏliyev",
+  "tg_caption": "🏛 Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə ictimaiyyətə təqdim olunub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231654-u-p",
+  "kind": "post",
+  "image": "posts/20261216-231654-u-p.jpg"
+ },
+ {
+  "created": "2026-12-16T19:17:57.567977+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb",
+  "summary": "Ağ Evin sosial şəbəkə hesablarında Donald Tramp və İlham Əliyevin birgə şəkli paylaşımlıb. Paylaşım qurumun rəsmi səhifələrində yer alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb\n\nAğ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə yayımlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AğEv #DonaldTramp #İlhamƏliyev",
+  "tg_caption": "🏛 Ağ Evin sosial şəbəkə hesablarında Donald Trampla İlham Əliyevin birgə fotosu paylaşılıb. Paylaşım rəsmi səhifələrdə ictimaiyyətə təqdim olunub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231654-u-s",
+  "kind": "story",
+  "image": "posts/20261216-231654-u-s.jpg"
  }
 ]
