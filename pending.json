@@ -16204,26 +16204,67 @@
   "id": "20261216-231948-u",
   "kind": "news",
   "created": "2026-12-16T19:19:48.463182+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIYZmsi5FN0Q_w89hqxfKlaDCk6uceSAAJ7ImsbVIMYScdfluvRg_PTAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib",
+  "summary": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum olunub.",
+  "caption_text": "Məhkəmənin hökmü ilə \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib. Paylaşılan bilgilərə görə, məhkəmənin təfərrüatları və cəzanın digər detalları hələ ki ictimaiyyətə açıqlanmayıb.",
+  "voiceover": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətinə azadlıqdan məhrum edilib. Olaya dair digər detallar isə hələlik bəlli deyil.",
+  "hashtags": [
+   "#VüqarMəmmədov",
+   "#Hüriyyət",
+   "#Məhkəmə",
+   "#Xəbərlər"
+  ],
+  "highlight": [
+   "Vüqar Məmmədov",
+   "5 il"
+  ],
   "source_note": "",
   "source_title": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib.",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov azadlıqdan məhrum olunub.\n\nƏldə olunan məlumata görə, media rəhbəri 5 il müddətinə azadlıqdan məhrum edilib. Prosesin təfərrüatları və məhkəmənin qərarı barədə h hələlik əlavə məlumat yoxdur.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-16T19:20:14.566390+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib",
+  "summary": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib\n\nMəhkəmənin hökmü ilə \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib. Paylaşılan bilgilərə görə, məhkəmənin təfərrüatları və cəzanın digər detalları hələ ki ictimaiyyətə açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #VüqarMəmmədov #Hüriyyət #Məhkəmə #Xəbərlər",
+  "tg_caption": "🚨 \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov azadlıqdan məhrum olunub.\n\nƏldə olunan məlumata görə, media rəhbəri 5 il müddətinə azadlıqdan məhrum edilib. Prosesin təfərrüatları və məhkəmənin qərarı barədə h hələlik əlavə məlumat yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231948-u-p",
+  "kind": "post",
+  "image": "posts/20261216-231948-u-p.jpg"
+ },
+ {
+  "created": "2026-12-16T19:20:14.566390+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib",
+  "summary": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib\n\nMəhkəmənin hökmü ilə \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib. Paylaşılan bilgilərə görə, məhkəmənin təfərrüatları və cəzanın digər detalları hələ ki ictimaiyyətə açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #VüqarMəmmədov #Hüriyyət #Məhkəmə #Xəbərlər",
+  "tg_caption": "🚨 \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov azadlıqdan məhrum olunub.\n\nƏldə olunan məlumata görə, media rəhbəri 5 il müddətinə azadlıqdan məhrum edilib. Prosesin təfərrüatları və məhkəmənin qərarı barədə h hələlik əlavə məlumat yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261216-231948-u-s",
+  "kind": "story",
+  "image": "posts/20261216-231948-u-s.jpg"
  }
 ]
