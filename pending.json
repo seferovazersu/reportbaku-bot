@@ -16181,7 +16181,7 @@
  },
  {
   "created": "2026-12-16T19:17:57.567977+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ağ Ev Donald Trampla İlham Əliyevin birgə fotosunu yayımlayıb",
   "summary": "Ağ Evin sosial şəbəkə hesablarında Donald Tramp və İlham Əliyevin birgə şəkli paylaşımlıb. Paylaşım qurumun rəsmi səhifələrində yer alıb.",
@@ -16194,6 +16194,10 @@
   "src_name": "",
   "id": "20261216-231654-u-s",
   "kind": "story",
-  "image": "posts/20261216-231654-u-s.jpg"
+  "image": "posts/20261216-231654-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T19:19:02.374660+00:00",
+  "instagram_id": "18431210935156467",
+  "permalink": ""
  }
 ]
