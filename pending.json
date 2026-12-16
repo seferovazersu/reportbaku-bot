@@ -18240,7 +18240,12 @@
   "created": "2026-12-16T16:04:39.993715+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYH2sitrGTeAABy6AvRBl59Wx_L7hSjAAC2CVrG1SDEEmHYXebh30SzgEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Trampın çevrəsində Ukrayna sülhü ilə bağlı fikir ayrılığı yaranıb",
   "summary": "ABŞ rəhbərinin müşavirləri Vladimir Putinin sülh sazişinə hazır olması barədə fərqli mövqedədirlər. Stev Vitkoff və Cared Kuşner Moskvanın istəyinə inandığı halda, Marko Rubio və Con Ratkliffe ehtiyatlı yanaşırlar.",
@@ -18262,13 +18267,14 @@
   "source_title": "NYT: “Trampın çevrəsində parçalanma yaranıb…”",
   "link": "https://sesqazeti.az/news/world/1381049.html",
   "sensitive": false,
-  "card_id": 6171
+  "card_id": 6171,
+  "card_sent": true
  },
  {
   "id": "20261216-200439-02",
   "kind": "news",
   "created": "2026-12-16T16:04:39.993715+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -18293,7 +18299,8 @@
   "source_title": "Эрдоган назвал возможного покупателя С-400",
   "link": "https://haqqin.az/newsarchive/401495",
   "sensitive": false,
-  "card_id": 6172
+  "card_id": 6172,
+  "raw_text": ""
  },
  {
   "id": "20261216-200439-03",
@@ -18301,7 +18308,12 @@
   "created": "2026-12-16T16:04:39.993715+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYIGsittgAAesDPFj-c5T660DiTvGv7QAC2yVrG1SDEElN9W_mGeMcUwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub",
   "summary": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Sənəd parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.",
@@ -18322,6 +18334,7 @@
   "source_title": "Milli Məclisə “Yol hərəkəti haqqında” yeni qanun layihəsi daxil olub",
   "link": "https://xezerxeber.az/az/cemiyyet/milli-meclise-yol-hereketi-haqqinda-yeni-qanun-layihesi-daxil-olub",
   "sensitive": false,
-  "card_id": 6173
+  "card_id": 6173,
+  "card_sent": true
  }
 ]
