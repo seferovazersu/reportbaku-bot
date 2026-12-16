@@ -13667,7 +13667,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 40,
+  "count": 41,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17864,24 +17864,29 @@
  },
  {
   "created": "2026-12-16T02:45:11.124745+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb",
   "summary": "Bir neçə yaşayış məntəqəsinə xidmət edən Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb. Bu hal sakinlərin narazılığına səbəb olub, digər poçt şöbəsinə ən yaxın məsafə isə 12-13 kilometr təşkil edir.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/bir-nece-kendin-sakinlerine-xidmet-gosteren-poct-niye-baglanilib-vi-deo",
   "sensitive": false,
-  "caption": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb\n\nQəbələ rayonunun Bum qəsəbəsində yerləşən poçt şöbəsinin fəaliyyətinin dayandırılması sakinlərin narazılığına yol açıb. Bir neçə kəndə xidmət göstərən qurumun bağlanması yerli sakinlərin işini çətinləşdirib, çünki digər poçt şöbəsinə olan məsafə 12-13 kilometrdir. \"Azərpoçt\" MMC-dən bildirilib ki, şəbəkə faktiki tələbat və xidmətlərdən istifadə intensivliyinə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb və həmin ərazidə yaşayanlara xidmətlər Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Bum #Azərpoçt #poçt",
+  "caption": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb\n\nQəbələ rayonunun Bum qəsəbəsində yerləşən poçt şöbəsinin fəaliyyətinin dayandırılması sakinlərin narazılığına yol açıb. Bir neçə kəndə xidmət göstərən qurumun bağlanması yerli sakinlərin işini çətinləşdirib, çünki digər poçt şöbəsinə olan məsafə 12-13 kilometrdir. \"Azərpoçt\" MMC-dən bildirilib ki, şəbəkə faktiki tələbat və xidmətlərdən istifadə intensivliyinə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb və həmin ərazidə yaşayanlara xidmətlər Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/636\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qəbələ #Bum #Azərpoçt #poçt\n\nMənbə: Xəzər Xəbər",
   "tg_caption": "📬 Qəbələnin Bum qəsəbəsində bir neçə yaşayış məntəqəsinə xidmət göstərən poçt şöbəsinin fəaliyyəti dayandırılıb. Bu qərar sakinlərin narazılığına səbəb olub.\n\nSakinlərin sözlərinə görə, qəsəbədə hərbi hissənin yerləşməsi, eləcə də məktub, bağlama və pul köçürmələrinin həyata keçirilməsi səbəbindən poçt şöbəsinə tələbat böyük olub. Digər poçta ən yaxın məsafənin 12-13 kilometr olması vəziyyəti daha da çətinləşdirib.\n\n\"Azərpoçt\" MMC-dən bildirilib ki, xidmətlərin əlçatanlığı qorunmaqla şəbəkə faktiki tələbat və intensivliyə uyğunlaşdırılır. Optimallaşdırma tədbirləri çərçivəsində Bum poçt şöbəsinin fəaliyyəti 17 sentyabr 2026-cı il tarixindən dayandırılıb. Həmin tarixdən etibarən sakinlərə bütün növ poçt və maliyyə xidmətləri Qəbələ rayon Müştəri Xidmətləri Poçt Şöbəsində göstərilir.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
   "id": "20261216-062436-02-p",
   "kind": "post",
-  "image": "posts/20261216-062436-02-p.jpg"
+  "image": "posts/20261216-062436-02-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/636",
+  "published_at": "2026-12-16T02:58:17.555656+00:00",
+  "instagram_id": "18126023792070842",
+  "permalink": "https://www.instagram.com/p/Dg_lYZlnWG_/"
  },
  {
   "created": "2026-12-16T02:45:11.124745+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb",
   "summary": "Bir neçə yaşayış məntəqəsinə xidmət edən Qəbələnin Bum qəsəbəsinin poçt şöbəsinin fəaliyyəti dayandırılıb. Bu hal sakinlərin narazılığına səbəb olub, digər poçt şöbəsinə ən yaxın məsafə isə 12-13 kilometr təşkil edir.",
@@ -17894,7 +17899,11 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261216-062436-02-s",
   "kind": "story",
-  "image": "posts/20261216-062436-02-s.jpg"
+  "image": "posts/20261216-062436-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T02:58:39.890639+00:00",
+  "instagram_id": "18322782994304320",
+  "permalink": ""
  },
  {
   "created": "2026-12-16T02:46:57.019229+00:00",
