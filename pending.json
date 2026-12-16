@@ -9585,10 +9585,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-16",
   "warn80": false,
@@ -16365,26 +16363,77 @@
   "id": "20261216-203523-u",
   "kind": "news",
   "created": "2026-12-16T16:35:23.916932+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Sumqayıtda autizmli uşağa qarşı zorakılıq olunduğu iddiası var.\n\nMənbə: Publik.az",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda autizm xəstəliyindən əziyyət çəkən azyaşlıya zorakılıq edildiyi iddia olunur",
+  "summary": "Sumqayıt sakini olan autizmli uşağa qarşı zorakılıq göstərildiyi ilə bağlı iddialar səsləndirilib. Hal-hazırda həmin məsələ araşdırılmaqdadır.",
+  "caption_text": "Sumqayıtda autizmli azyaşlıya qarşı zorakılıq hallarına yol verildiyi haqda xəbərlər yayılıb. Ortaya çıxan məlumatlara görə, uşağın hüquqları tapdalanıb. Müvafiq təşkilatlar məsələni nəzarətdə saxlayırlar.",
+  "voiceover": "Sumqayıt şəhərində autizmli uşağa qarşı zorakılıq edildiyi iddia olunur. Həmin məsələ ətrafında araşdırma aparılır.",
+  "hashtags": [
+   "#Sumqayıt",
+   "#autizm",
+   "#hadisə",
+   "#cəmiyyət"
+  ],
+  "highlight": [
+   "Sumqayıt"
+  ],
+  "source_note": "",
+  "source_title": "Sumqayıtda autizmli uşağa qarşı zorakılıq olunduğu iddiası var.\n\nMənbə: Publik.az",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Sumqayıtda autizmli uşağa qarşı zorakılıq edildiyi irəli sürülür. Paylaşılan məlumatlarda azyaşlının fiziki təzyiqlə qarşılaşdığı vurğulanır. Bu durum cəmiyyətdə narahatlıq yaradıb və səlahiyyətli qurumların diqqət mərkəzinə düşüb. İnsidentin bütün detallarının dəqiqləşdirilməsi gözlənilir. Hüquq-mühafizə organları və aidiyyəti idarələr tərəfindən təhqiqat aparılır.",
+  "custom_source": "Mənbə: Publik.az"
+ },
+ {
+  "created": "2026-12-16T17:01:30.694797+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda autizm xəstəliyindən əziyyət çəkən azyaşlıya zorakılıq edildiyi iddia olunur",
+  "summary": "Sumqayıt sakini olan autizmli uşağa qarşı zorakılıq göstərildiyi ilə bağlı iddialar səsləndirilib. Hal-hazırda həmin məsələ araşdırılmaqdadır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Sumqayıtda autizm xəstəliyindən əziyyət çəkən azyaşlıya zorakılıq edildiyi iddia olunur\n\nSumqayıtda autizmli azyaşlıya qarşı zorakılıq hallarına yol verildiyi haqda xəbərlər yayılıb. Ortaya çıxan məlumatlara görə, uşağın hüquqları tapdalanıb. Müvafiq təşkilatlar məsələni nəzarətdə saxlayırlar.\n\nReportBaku, Publik.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sumqayıt #autizm #hadisə",
+  "tg_caption": "🚨 Sumqayıtda autizmli uşağa qarşı zorakılıq edildiyi irəli sürülür. Paylaşılan məlumatlarda azyaşlının fiziki təzyiqlə qarşılaşdığı vurğulanır. Bu durum cəmiyyətdə narahatlıq yaradıb və səlahiyyətli qurumların diqqət mərkəzinə düşüb. İnsidentin bütün detallarının dəqiqləşdirilməsi gözlənilir. Hüquq-mühafizə organları və aidiyyəti idarələr tərəfindən təhqiqat aparılır.",
+  "custom_source": "Mənbə: Publik.az",
+  "src_name": "Publik.az",
+  "id": "20261216-203523-u-r",
+  "kind": "reel",
+  "video": "20261216-203523-u-r.mp4",
+  "voiceover": "Sumqayıt şəhərində autizmli uşağa qarşı zorakılıq edildiyi iddia olunur. Həmin məsələ ətrafında araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIYOGsiuvEWccCeHvqU92OfGseyZ49_AAIysQACVIMYSUsXFa2xj64ZPQQ",
     "type": "video"
    }
   ],
+  "cover": "20261216-203523-u-r.jpg"
+ },
+ {
+  "created": "2026-12-16T17:01:30.694797+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq olunduğu iddiası var.\n\nMənbə: Publik.az",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Sumqayıtda autizm xəstəliyindən əziyyət çəkən azyaşlıya zorakılıq edildiyi iddia olunur",
+  "summary": "Sumqayıt sakini olan autizmli uşağa qarşı zorakılıq göstərildiyi ilə bağlı iddialar səsləndirilib. Hal-hazırda həmin məsələ araşdırılmaqdadır.",
   "source_note": "",
-  "source_title": "Sumqayıtda autizmli uşağa qarşı zorakılıq olunduğu iddiası var.\n\nMənbə: Publik.az",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Sumqayıtda autizm xəstəliyindən əziyyət çəkən azyaşlıya zorakılıq edildiyi iddia olunur\n\nSumqayıtda autizmli azyaşlıya qarşı zorakılıq hallarına yol verildiyi haqda xəbərlər yayılıb. Ortaya çıxan məlumatlara görə, uşağın hüquqları tapdalanıb. Müvafiq təşkilatlar məsələni nəzarətdə saxlayırlar.\n\nReportBaku, Publik.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sumqayıt #autizm #hadisə",
+  "tg_caption": "🚨 Sumqayıtda autizmli uşağa qarşı zorakılıq edildiyi irəli sürülür. Paylaşılan məlumatlarda azyaşlının fiziki təzyiqlə qarşılaşdığı vurğulanır. Bu durum cəmiyyətdə narahatlıq yaradıb və səlahiyyətli qurumların diqqət mərkəzinə düşüb. İnsidentin bütün detallarının dəqiqləşdirilməsi gözlənilir. Hüquq-mühafizə organları və aidiyyəti idarələr tərəfindən təhqiqat aparılır.",
+  "custom_source": "Mənbə: Publik.az",
+  "src_name": "Publik.az",
+  "id": "20261216-203523-u-r-st",
+  "kind": "story",
+  "image": "posts/20261216-203523-u-r-st.jpg"
  }
 ]
