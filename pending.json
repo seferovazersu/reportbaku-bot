@@ -9585,8 +9585,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30,
   "date": "2026-12-16",
   "warn80": false,
@@ -16267,26 +16269,96 @@
   "id": "20261216-202553-u",
   "kind": "news",
   "created": "2026-12-16T16:25:53.072771+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIYOGsiuvEWccCeHvqU92OfGseyZ49_AAIysQACVIMYSUsXFa2xj64ZPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası Mənbə: Publika.az",
+  "summary": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "caption_text": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "voiceover": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
   "link": "",
   "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "intro_orig",
+  "tg_caption": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "custom_source": "Mənbə: Publika.az"
+ },
+ {
+  "id": "20261216-202930-u",
+  "kind": "news",
+  "created": "2026-12-16T16:29:30.075919+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Hazırda Bakıda müşahidə edilən yağıntılı hava şəraiti ilə əlaqədar olaraq Zığ dairəsi-Hava Limanı yolunda bütün zolaqlar üzrə sürət həddi 20 km/saat endirilib.\n\nBu barədə Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumat yayıb.\n\nBununla bağlı Mərkəzin əməkdaşları tərəfindən məlumat sürət tablolarında \"sürüşkən yol\" işarəsi aktivləşdirilib. Sürücülərdən müəyyən olunan sürət həddinə əməl etmələri xahiş edilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYP2sivDl0zFSwLx_57klOpkoTvtCrAAILIWsbVIMYSaunhTHqaqCwAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Hazırda Bakıda müşahidə edilən yağıntılı hava şəraiti ilə əlaqədar olaraq Zığ dairəsi-Hava",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Hazırda Bakıda müşahidə edilən yağıntılı hava şəraiti ilə əlaqədar olaraq Zığ dairəsi-Hava Limanı yolunda bütün zolaqlar",
+  "link": "",
+  "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-16T16:30:35.842448+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası Mənbə: Publika.az",
+  "summary": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası Mənbə: Publika.az\n\nSumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az\n\nReportBaku, Publika.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "custom_source": "Mənbə: Publika.az",
+  "src_name": "Publika.az",
+  "id": "20261216-202553-u-r",
+  "kind": "reel",
+  "video": "20261216-202553-u-r.mp4",
+  "voiceover": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYOGsiuvEWccCeHvqU92OfGseyZ49_AAIysQACVIMYSUsXFa2xj64ZPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261216-202553-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIYOGsiuvEWccCeHvqU92OfGseyZ49_AAIysQACVIMYSUsXFa2xj64ZPQQ"
+ },
+ {
+  "created": "2026-12-16T16:30:35.842448+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası Mənbə: Publika.az",
+  "summary": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası Mənbə: Publika.az\n\nSumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az\n\nReportBaku, Publika.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "custom_source": "Mənbə: Publika.az",
+  "src_name": "Publika.az",
+  "id": "20261216-202553-u-r-st",
+  "kind": "story",
+  "image": "posts/20261216-202553-u-r-st.jpg"
  }
 ]
