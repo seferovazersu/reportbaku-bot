@@ -16024,5 +16024,31 @@
   "published_at": "2026-12-16T16:11:05.757366+00:00",
   "instagram_id": "18420741022091109",
   "permalink": ""
+ },
+ {
+  "id": "20261216-201347-u",
+  "kind": "news",
+  "created": "2026-12-16T16:13:47.767759+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Dekabrın 16-da paytaxtın Səbail rayonunda, Yeni Bakı-Salyan şosesində ölümlə nəticələnən yol-nəqliyyat hadisəsi baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYK2siuCH4hLdMLy0fgY2pe99Sxae7AAKJsgACVIMQSWbsYkOwrbsZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Dekabrın 16-da paytaxtın Səbail rayonunda, Yeni Bakı-Salyan şosesində ölümlə nəticələnən y",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Dekabrın 16-da paytaxtın Səbail rayonunda, Yeni Bakı-Salyan şosesində ölümlə nəticələnən yol-nəqliyyat hadisəsi baş veri",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
