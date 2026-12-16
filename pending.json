@@ -16253,5 +16253,31 @@
   "id": "20261216-202221-u-s",
   "kind": "story",
   "image": "posts/20261216-202221-u-s.jpg"
+ },
+ {
+  "id": "20261216-202553-u",
+  "kind": "news",
+  "created": "2026-12-16T16:25:53.072771+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYOGsiuvEWccCeHvqU92OfGseyZ49_AAIysQACVIMYSUsXFa2xj64ZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sumqayıtda autizmli uşağa qarşı zorakılıq iddiası\nMənbə: Publika.az",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
