@@ -10615,7 +10615,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 51,
+  "count": 52,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15999,14 +15999,14 @@
  },
  {
   "created": "2026-12-16T19:10:49.493771+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd edən qadınlar məhkum olundu",
   "summary": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi başa çatıb. Xəzər Rayon Məhkəməsinin hökmü ilə təqsirləndirilən şəxslərə müxtəlif müddətlərə azadlıqdan məhrumetmə və şərti cəzalar verilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd edən qadınlar məhkum olundu\n\nBakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi yekunlaşıb. Xəzər Rayon Məhkəməsində oxunan hökmə əsasən, Şəhla Fərəcova 3 il 6 ay, Nigar Bağırova, Aytən İbrahimova və Xoşqədəm Quliyevanın hər biri 2 il 6 ay, Arzu Hüseynova isə 2 il 3 ay müddətinə azadlıqdan məhrum edilib. Şərqiyyə Sadıqovaya 2 il sınaq müddəti ilə şərti cəza verilib və o, məhkəmə zalından azadlığa buraxılıb.\n\nÖtən ilin avqustunda Xəzər rayonu ərazisində nəqliyyat vasitələrinin və piyadaların intensiv hərəkət etdiyi ictimai yerdə kütləvi dini ayin və mərasim adı altında aksiya keçirməyə cəhd göstərməklə qanunsuz hərəkətlər edən şəxslərə qarşı polis əməkdaşları tərəfindən əməliyyat keçirilmişdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #məhkəmə #XəzərRayonMəhkəməsi #hüquqmühafizə",
+  "caption": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd edən qadınlar məhkum olundu\n\nBakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi yekunlaşıb. Xəzər Rayon Məhkəməsində oxunan hökmə əsasən, Şəhla Fərəcova 3 il 6 ay, Nigar Bağırova, Aytən İbrahimova və Xoşqədəm Quliyevanın hər biri 2 il 6 ay, Arzu Hüseynova isə 2 il 3 ay müddətinə azadlıqdan məhrum edilib. Şərqiyyə Sadıqovaya 2 il sınaq müddəti ilə şərti cəza verilib və o, məhkəmə zalından azadlığa buraxılıb.\n\nÖtən ilin avqustunda Xəzər rayonu ərazisində nəqliyyat vasitələrinin və piyadaların intensiv hərəkət etdiyi ictimai yerdə kütləvi dini ayin və mərasim adı altında aksiya keçirməyə cəhd göstərməklə qanunsuz hərəkətlər edən şəxslərə qarşı polis əməkdaşları tərəfindən əməliyyat keçirilmişdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/650\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #məhkəmə #XəzərRayonMəhkəməsi #hüquqmühafizə",
   "tg_caption": "🚨 Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi yekunlaşıb. \n\nXəzər Rayon Məhkəməsində oxunan hökmə əsasən, Şəhla Fərəcova 3 il 6 ay, Nigar Bağırova, Aytən İbrahimova və Xoşqədəm Quliyevanın hər biri 2 il 6 ay, Arzu Hüseynova isə 2 il 3 ay müddətinə azadlıqdan məhrum edilib. \n\nEyni zamanda, Şərqiyyə Sadıqovaya 2 il sınaq müddəti ilə şərti cəza verilib və o, məhkəmə zalından azadlığa buraxılıb. \n\nXatırladaq ki, ötən ilin avqustunda Xəzər rayonu ərazisində bir qrup şəxsin nəqliyyat vasitələrinin və piyadaların intensiv hərəkət etdiyi ictimai yerdə kütləvi dini ayin və mərasim adı altında aksiya keçirməyə cəhd göstərməklə qanunsuz hərəkətlər etməsi barədə daxil olan məlumatlar əsasında polis əməkdaşları tərəfindən əməliyyat həyata keçirilmişdi.",
   "custom_source": "",
   "src_name": "",
@@ -16021,11 +16021,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-230938-u-r.jpg"
+  "cover": "20261216-230938-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/650",
+  "published_at": "2026-12-16T19:14:12.832633+00:00",
+  "instagram_id": "18161111062519028",
+  "permalink": "https://www.instagram.com/reel/DhBVBn6NVY6/"
  },
  {
   "created": "2026-12-16T19:10:49.493771+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd edən qadınlar məhkum olundu",
   "summary": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi başa çatıb. Xəzər Rayon Məhkəməsinin hökmü ilə təqsirləndirilən şəxslərə müxtəlif müddətlərə azadlıqdan məhrumetmə və şərti cəzalar verilib.",
@@ -16038,6 +16043,10 @@
   "src_name": "",
   "id": "20261216-230938-u-r-st",
   "kind": "story",
-  "image": "posts/20261216-230938-u-r-st.jpg"
+  "image": "posts/20261216-230938-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T19:14:24.432866+00:00",
+  "instagram_id": "18487411033119926",
+  "permalink": ""
  }
 ]
