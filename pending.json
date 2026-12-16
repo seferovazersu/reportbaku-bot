@@ -16120,5 +16120,31 @@
   "published_at": "2026-12-16T18:38:45.596321+00:00",
   "instagram_id": "17961705525338015",
   "permalink": ""
+ },
+ {
+  "id": "20261216-230938-u",
+  "kind": "news",
+  "created": "2026-12-16T19:09:38.174439+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi yekunlaşıb.\n\nXəzər Rayon Məhkəməsində oxunan hökmə əsasən, Şəhla Fərəcova 3 il 6 ay, Nigar Bağırova, Aytən İbrahimova və Xoşqədəm Quliyevanın hər biri 2 il 6 ay, Arzu Hüseynova isə 2 il 3 ay müddətinə azadlıqdan məhrum edilib.\n\nŞərqiyyə Sadıqovaya 2 il sınaq müddəti ilə şərti cəza verilib və o, məhkəmə zalından azadlığa buraxılıb.\n\nQeyd edək ki, ötən ilin avqustunda Xəzər rayonu ərazisində bir qrup şəxsin nəqliyyat vasitələrinin və piyadaların intensiv hərəkət etdiyi ictimai yerdə kütləvi dini ayin və mərasim adı altında aksiya keçirməyə cəhd göstərməklə qanunsuz hərəkətlər etməsi barədə daxil olan məlumatlar əsasında polis əməkdaşları tərəfindən əməliyyat keçirilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYVmsi4bSFBVByQKeldbTmqslgnwr5AAJuImsbVIMYSSc1nzAhmgTEAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının ci",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakıda ictimai yerdə dini ayin keçirməyə cəhd göstərməkdə təqsirləndirilən altı qadının cinayət işi üzrə məhkəmə prosesi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
