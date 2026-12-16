@@ -13667,7 +13667,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 41,
+  "count": 43,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -18132,14 +18132,14 @@
  },
  {
   "created": "2026-12-16T03:11:17.191721+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabunçu sakinləri 49 nömrəli avtobusun marşrutunun dəyişdirilməsindən şikayətlənirlər",
   "summary": "Sabunçu qəsəbəsinin sakinləri 49 nömrəli marşrut avtobusunun yolunun dəyişdirilməsi səbəbindən 1 kilometr yolu piyada getməli olurlar. Yerüstü Nəqliyyat Agentliyindən bildirilib ki, dəyişiklik məktəbin qarşısında aparılan təmir-tikinti işləri ilə əlaqədardır.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/bir-kilometr-yolu-piyada-getmeli-olurlar-si-kayet-vi-deo",
   "sensitive": false,
-  "caption": "Sabunçu sakinləri 49 nömrəli avtobusun marşrutunun dəyişdirilməsindən şikayətlənirlər\n\nPaytaxtın Sabunçu qəsəbəsinin bir qrup sakini 49 nömrəli marşrut avtobusunun yolunun dəyişdirilməsindən narazıdır. Sakinlərin sözlərinə görə, əvvəllər Qəzənfər Musabəyov küçəsindən hərəkət edən avtobus artıq həmin ərazidən keçmir və bu səbəbdən onlar təxminən 1 kilometr yolu piyada qət edirlər. Məsələ ilə bağlı Yerüstü Nəqliyyat Agentliyindən bildirilib ki, 68 nömrəli məktəbin qarşısında aparılan təmir-tikinti işləri ilə əlaqədar avtobusların maneəsiz və təhlükəsiz geriyədönmə manevrini həyata keçirə bilməsi üçün 49 nömrəli marşrutun hərəkət sxemində dəyişiklik edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhərtəmiri",
+  "caption": "Sabunçu sakinləri 49 nömrəli avtobusun marşrutunun dəyişdirilməsindən şikayətlənirlər\n\nPaytaxtın Sabunçu qəsəbəsinin bir qrup sakini 49 nömrəli marşrut avtobusunun yolunun dəyişdirilməsindən narazıdır. Sakinlərin sözlərinə görə, əvvəllər Qəzənfər Musabəyov küçəsindən hərəkət edən avtobus artıq həmin ərazidən keçmir və bu səbəbdən onlar təxminən 1 kilometr yolu piyada qət edirlər. Məsələ ilə bağlı Yerüstü Nəqliyyat Agentliyindən bildirilib ki, 68 nömrəli məktəbin qarşısında aparılan təmir-tikinti işləri ilə əlaqədar avtobusların maneəsiz və təhlükəsiz geriyədönmə manevrini həyata keçirə bilməsi üçün 49 nömrəli marşrutun hərəkət sxemində dəyişiklik edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/637\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sabunçu #avtobus #şəhərtəmiri\n\nMənbə: Xəzər Xəbər",
   "tg_caption": "🚌 Sabunçu qəsəbəsinin sakinləri 49 nömrəli marşrut avtobusunun hərəkət istiqamətinin dəyişdirilməsindən şikayət edirlər.\n\nSakinlərin bildirdiyinə görə, əvvəllər Qəzənfər Musabəyov küçəsindən keçən avtobus artıq həmin ərazidən hərəkət etmir. Buna görə də vətəndaşlar təxminən 1 kilometr məsafəni piyada getməyə məcbur qalırlar.\n\nQurumun açıqlamasına əsasən, 68 nömrəli məktəbin qarşısında aparılan təmir-tikinti işləri ilə əlaqədar olaraq avtobusların maneəsiz və təhlükəsiz geriyədönmə manevrini həyata keçirə bilməsi üçün 49 nömrəli marşrutun hərəkət sxemində dəyişiklik edilib.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -18154,11 +18154,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-070443-01-r.jpg"
+  "cover": "20261216-070443-01-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/637",
+  "published_at": "2026-12-16T03:14:43.162331+00:00",
+  "instagram_id": "18115153454238265",
+  "permalink": "https://www.instagram.com/reel/Dg_nNe0PYRz/"
  },
  {
   "created": "2026-12-16T03:11:17.191721+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabunçu sakinləri 49 nömrəli avtobusun marşrutunun dəyişdirilməsindən şikayətlənirlər",
   "summary": "Sabunçu qəsəbəsinin sakinləri 49 nömrəli marşrut avtobusunun yolunun dəyişdirilməsi səbəbindən 1 kilometr yolu piyada getməli olurlar. Yerüstü Nəqliyyat Agentliyindən bildirilib ki, dəyişiklik məktəbin qarşısında aparılan təmir-tikinti işləri ilə əlaqədardır.",
@@ -18171,18 +18176,22 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261216-070443-01-r-st",
   "kind": "story",
-  "image": "posts/20261216-070443-01-r-st.jpg"
+  "image": "posts/20261216-070443-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T03:15:05.416681+00:00",
+  "instagram_id": "18346131055261483",
+  "permalink": ""
  },
  {
   "created": "2026-12-16T03:11:38.876697+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Zelenski Rusiya savaşı dayandıracağı təqdirdə istefaya getməyə hazır olduğunu bildirib",
   "summary": "Ukrayna Prezidenti Vladimir Zelenski Rusiya müharibəni dayandıracağı və seçkilərin keçiriləcəyi təqdirdə postunu tərk etməyə və seçkilərdə iştirak etməməyə hazır olduğunu açıqlayıb. O, ABŞ lideri Donald Trampın Moskvaya səfər etmək təklifini rədd edərək görüşün istənilən neytral ölkədə keçirilməsinə hazır olduğunu vurğulayıb.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/401410",
   "sensitive": false,
-  "caption": "Zelenski Rusiya savaşı dayandıracağı təqdirdə istefaya getməyə hazır olduğunu bildirib\n\nUkrayna Prezidenti Vladimir Zelenski Rusiya müharibəni dayandıracağı təqdirdə istefaya getməyə və gələcək seçkilərdə iştirak etməməyə hazır olduğunu bildirib. Zelenski seçkilərin keçirilməsi üçün ən azı 60–90 günlük atəşkəs tələb olunduğunu qeyd edib. O, ABŞ lideri Donald Trampın ona Moskvaya səfər edərək birbaşa danışıqlar aparmaq təklifini rədd edib və istənilən neytral ölkədə görüşməyə hazır olduğunu, lakin Kiyev və ya Moskvaya getməyəcəyini vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #Zelenski #Rusiya #DunyaXeberleri",
+  "caption": "Zelenski Rusiya savaşı dayandıracağı təqdirdə istefaya getməyə hazır olduğunu bildirib\n\nUkrayna Prezidenti Vladimir Zelenski Rusiya müharibəni dayandıracağı təqdirdə istefaya getməyə və gələcək seçkilərdə iştirak etməməyə hazır olduğunu bildirib. Zelenski seçkilərin keçirilməsi üçün ən azı 60–90 günlük atəşkəs tələb olunduğunu qeyd edib. O, ABŞ lideri Donald Trampın ona Moskvaya səfər edərək birbaşa danışıqlar aparmaq təklifini rədd edib və istənilən neytral ölkədə görüşməyə hazır olduğunu, lakin Kiyev və ya Moskvaya getməyəcəyini vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/638\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #Zelenski #Rusiya #DunyaXeberleri",
   "tg_caption": "🌍 Ukrayna Prezidenti Vladimir Zelenski Rusiya müharibəni dayandıracağı təqdirdə istefaya getməyə və gələcək seçkilərdə iştirak etməməyə hazır olduğunu bildirib. O, bu barədə «Reuters» agentliyinə müsahibəsində danışıb.\n\nZelenski seçkilərin keçirilməsi üçün ən azı 60–90 günlük atəşkəs tələb olunduğunu qeyd edib. Eyni zamanda, o, Rusiya rəhbərliyinin hakimiyyətin legitim olmadığına dair iddialarını müharibəni uzatmaq bəhanəsi adlandırıb.\n\nMüsahibə zamanı Zelenski ABŞ lideri Donald Trampın ötən həftə ona Moskvaya səfər edərək birbaşa danışıqlar aparmaq təklif etdiyini, lakin bunun qeyri-ciddi olduğunu bildirərək rədd etdiyini söyləyib. Ukrayna lideri yalnız istənilən neytral meydançada görüşməyə razı olduğunu qeyd edib. Həmçinin o, müharibənin təkrarlanmaması üçün ABŞ-nin dəstəklədiyi təhlükəsizlik zəmanətlərinə ehtiyac duyulduğunu vurğulayıb.",
   "custom_source": "",
   "src_name": "Haqqin.az",
@@ -18197,11 +18206,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-070443-02-r.jpg"
+  "cover": "20261216-070443-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/638",
+  "published_at": "2026-12-16T03:15:51.821463+00:00",
+  "instagram_id": "17882668368567097",
+  "permalink": "https://www.instagram.com/reel/Dg_nV2kB_qT/"
  },
  {
   "created": "2026-12-16T03:11:38.876697+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Zelenski Rusiya savaşı dayandıracağı təqdirdə istefaya getməyə hazır olduğunu bildirib",
   "summary": "Ukrayna Prezidenti Vladimir Zelenski Rusiya müharibəni dayandıracağı və seçkilərin keçiriləcəyi təqdirdə postunu tərk etməyə və seçkilərdə iştirak etməməyə hazır olduğunu açıqlayıb. O, ABŞ lideri Donald Trampın Moskvaya səfər etmək təklifini rədd edərək görüşün istənilən neytral ölkədə keçirilməsinə hazır olduğunu vurğulayıb.",
@@ -18214,6 +18228,10 @@
   "src_name": "Haqqin.az",
   "id": "20261216-070443-02-r-st",
   "kind": "story",
-  "image": "posts/20261216-070443-02-r-st.jpg"
+  "image": "posts/20261216-070443-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T03:16:15.890493+00:00",
+  "instagram_id": "18068619443527014",
+  "permalink": ""
  }
 ]
