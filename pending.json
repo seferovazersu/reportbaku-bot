@@ -11257,7 +11257,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 43,
+  "count": 45,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15927,14 +15927,14 @@
  },
  {
   "created": "2026-12-16T16:07:32.917114+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Trampın çevrəsində Ukrayna sülhü ilə bağlı fikir ayrılığı yaranıb",
   "summary": "ABŞ rəhbərinin müşavirləri Vladimir Putinin sülh sazişinə hazır olması barədə fərqli mövqedədirlər. Stev Vitkoff və Cared Kuşner Moskvanın istəyinə inandığı halda, Marko Rubio və Con Ratkliffe ehtiyatlı yanaşırlar.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sesqazeti.az/news/world/1381049.html",
   "sensitive": false,
-  "caption": "Trampın çevrəsində Ukrayna sülhü ilə bağlı fikir ayrılığı yaranıb\n\nABŞ lideri Donald Trampın ətrafındakı yüksəkvəzifəli şəxslər Vladimir Putinin Ukrayna ilə sülh sazişinə hazır olması məsələsində iki fərqli mövqedən çıxış edirlər. Xüsusi elçilər Stev Vitkoff və Cared Kuşner Kremlin sülh istəyinə əmin olduqlarını bildirərək Rusiya lideri barədə müsbət fikirlər səsləndiriblər. Dövlət katibi Marko Rubio və Mərkəzi Kəşfiyyat İdarəsinin direktoru Con Ratkliffe isə Moskvanın bəyanatlarına daha ehtiyatlı yanaşma sərgiləyirlər. Rubio Kremlin real niyyətlərini yoxlamağa çağırıb və Ukrayna ilə Avropa nümayəndələri ilə danışıqlar aparıb. Ötən dövrdə Tramp özü Rusiya liderinin saziş bağlamaq istəyinə inandığını, lakin Vladimir Zelenskinin buna şübhə ilə yanaşdığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Ukrayna #Sülh #DonaldTramp",
+  "caption": "Trampın çevrəsində Ukrayna sülhü ilə bağlı fikir ayrılığı yaranıb\n\nABŞ lideri Donald Trampın ətrafındakı yüksəkvəzifəli şəxslər Vladimir Putinin Ukrayna ilə sülh sazişinə hazır olması məsələsində iki fərqli mövqedən çıxış edirlər. Xüsusi elçilər Stev Vitkoff və Cared Kuşner Kremlin sülh istəyinə əmin olduqlarını bildirərək Rusiya lideri barədə müsbət fikirlər səsləndiriblər. Dövlət katibi Marko Rubio və Mərkəzi Kəşfiyyat İdarəsinin direktoru Con Ratkliffe isə Moskvanın bəyanatlarına daha ehtiyatlı yanaşma sərgiləyirlər. Rubio Kremlin real niyyətlərini yoxlamağa çağırıb və Ukrayna ilə Avropa nümayəndələri ilə danışıqlar aparıb. Ötən dövrdə Tramp özü Rusiya liderinin saziş bağlamaq istəyinə inandığını, lakin Vladimir Zelenskinin buna şübhə ilə yanaşdığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/640\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Ukrayna #Sülh #DonaldTramp",
   "tg_caption": "🌐 ABŞ prezidenti Donald Trampın müşavirləri arasında Vladimir Putinin Ukrayna ilə sülh sazişinə hazır olması ilə bağlı fərqli qiymətləndirmələr aparılır.\n\nPrezidentin xüsusi elçiləri Stev Vitkoff və Cared Kuşner Kremlin sülh istəyinə əmin olduqlarını bildiriblər. Onlar Rusiya lideri haqqında müsbət fikirlər səsləndirib və Moskvanı açıq tənqid etməkdən yayınıblar. \n\nDövlət katibi Marko Rubio və Mərkəzi Kəşfiyyat İdarəsinin direktoru Con Ratkliffe isə Moskvanın bəyanatlarına daha ehtiyatlı yanaşırlar. Rubio Kremlin real niyyətlərini yoxlamağa və güzəştlərə hazır olub-olmadığını öyrənməyə çağırıb. Mərkəzi Kəşfiyyat İdarəsinin rəhbərinin sözlərinə görə, Putin qış kampaniyası nəticəsində Ukraynanın zəifləyəcəyinə ümid edir.\n\nTramp özü isə Rusiya liderinin saziş bağlamaq istəyinə inandığını, lakin Vladimir Zelenskinin oxşar istəyinə şübhə etdiyini bəyan edib.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -15949,11 +15949,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-200439-01-r.jpg"
+  "cover": "20261216-200439-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/640",
+  "published_at": "2026-12-16T16:10:07.595436+00:00",
+  "instagram_id": "18508365151096907",
+  "permalink": "https://www.instagram.com/reel/DhA_85iC7Vq/"
  },
  {
   "created": "2026-12-16T16:07:32.917114+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "DÜNYA",
   "headline": "Trampın çevrəsində Ukrayna sülhü ilə bağlı fikir ayrılığı yaranıb",
   "summary": "ABŞ rəhbərinin müşavirləri Vladimir Putinin sülh sazişinə hazır olması barədə fərqli mövqedədirlər. Stev Vitkoff və Cared Kuşner Moskvanın istəyinə inandığı halda, Marko Rubio və Con Ratkliffe ehtiyatlı yanaşırlar.",
@@ -15970,14 +15975,14 @@
  },
  {
   "created": "2026-12-16T16:08:07.790558+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub",
   "summary": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Sənəd parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/milli-meclise-yol-hereketi-haqqinda-yeni-qanun-layihesi-daxil-olub",
   "sensitive": false,
-  "caption": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub\n\nMilli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Qanun layihəsi parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MilliMəclis #YolHərəkəti #QanunLayihəsi",
+  "caption": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub\n\nMilli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Qanun layihəsi parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/641\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MilliMəclis #YolHərəkəti #QanunLayihəsi",
   "tg_caption": "🏛 Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Sənəd parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -15992,11 +15997,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261216-200439-03-r.jpg"
+  "cover": "20261216-200439-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/641",
+  "published_at": "2026-12-16T16:10:52.405610+00:00",
+  "instagram_id": "18119876711143006",
+  "permalink": "https://www.instagram.com/reel/DhBACsMRcbu/"
  },
  {
   "created": "2026-12-16T16:08:07.790558+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub",
   "summary": "Milli Məclisə \"Yol hərəkəti haqqında\" yeni qanun layihəsi daxil olub. Sənəd parlamentin Hüquq siyasəti və dövlət quruculuğu komitəsinin sabah keçiriləcək iclasında müzakirəyə çıxarılacaq.",
@@ -16009,6 +16019,10 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261216-200439-03-r-st",
   "kind": "story",
-  "image": "posts/20261216-200439-03-r-st.jpg"
+  "image": "posts/20261216-200439-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-16T16:11:05.757366+00:00",
+  "instagram_id": "18420741022091109",
+  "permalink": ""
  }
 ]
