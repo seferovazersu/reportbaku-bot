@@ -10613,7 +10613,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 54,
+  "count": 55,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16235,20 +16235,25 @@
  },
  {
   "created": "2026-12-16T19:20:14.566390+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib",
   "summary": "\"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib\n\nMəhkəmənin hökmü ilə \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib. Paylaşılan bilgilərə görə, məhkəmənin təfərrüatları və cəzanın digər detalları hələ ki ictimaiyyətə açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #VüqarMəmmədov #Hüriyyət #Məhkəmə #Xəbərlər",
+  "caption": "Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib\n\nMəhkəmənin hökmü ilə \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov 5 il müddətə azadlıqdan məhrum edilib. Paylaşılan bilgilərə görə, məhkəmənin təfərrüatları və cəzanın digər detalları hələ ki ictimaiyyətə açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/653\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #VüqarMəmmədov #Hüriyyət #Məhkəmə #Xəbərlər",
   "tg_caption": "🚨 \"Hüriyyət TV\" və \"Hüriyyət\" qəzetinin baş redaktoru Vüqar Məmmədov azadlıqdan məhrum olunub.\n\nƏldə olunan məlumata görə, media rəhbəri 5 il müddətinə azadlıqdan məhrum edilib. Prosesin təfərrüatları və məhkəmənin qərarı barədə h hələlik əlavə məlumat yoxdur.",
   "custom_source": "",
   "src_name": "",
   "id": "20261216-231948-u-p",
   "kind": "post",
-  "image": "posts/20261216-231948-u-p.jpg"
+  "image": "posts/20261216-231948-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/653",
+  "published_at": "2026-12-16T19:20:43.138746+00:00",
+  "instagram_id": "18183153907432667",
+  "permalink": "https://www.instagram.com/p/DhBV0RVDA0Z/"
  },
  {
   "created": "2026-12-16T19:20:14.566390+00:00",
