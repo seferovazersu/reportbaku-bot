@@ -16780,5 +16780,31 @@
   "published_at": "2026-12-17T11:52:35.068839+00:00",
   "instagram_id": "18131627728867215",
   "permalink": ""
+ },
+ {
+  "id": "20261217-160345-u",
+  "kind": "news",
+  "created": "2026-12-17T12:03:45.993654+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIY6msjz2soFF73dNEDPOR1zDZKqNO7AAI-ogAC_8ohSYHyOzLhP-xjPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMən",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
