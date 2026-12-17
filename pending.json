@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 76,
+  "count": 77,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16823,20 +16823,25 @@
  },
  {
   "created": "2026-12-17T14:21:09.067004+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda qadını narahat edən 59 yaşlı kişi 6 sutka həbs edilib",
   "summary": "Sumqayıtda qadını narahat edən 59 yaşlı şəxs saxlanılıb. Məhkəmənin qərarı ilə onun barəsində 6 sutkalıq inzibati həbs tətbiq olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Sumqayıtda qadını narahat edən 59 yaşlı kişi 6 sutka həbs edilib\n\nSumqayıtda qadını narahat edən 59 yaşlı kişi saxlanılıb. Məhkəmə onun barəsində 6 sutkalıq inzibati həbs qərarı çıxarıb.\n\nQadının bildirdiyinə görə, həmin şəxs hər gün içkili halda onu təhqir edib, avtomobilinə ürək şəkilləri çəkib və işdən qayıdanda həyətdə gözləyib. Kişi isə qadını sevdiyini deyib və şikayətdən sonra bu fikirdən daşındığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #Həbs #Xəbərlər",
+  "caption": "Sumqayıtda qadını narahat edən 59 yaşlı kişi 6 sutka həbs edilib\n\nSumqayıtda qadını narahat edən 59 yaşlı kişi saxlanılıb. Məhkəmə onun barəsində 6 sutkalıq inzibati həbs qərarı çıxarıb.\n\nQadının bildirdiyinə görə, həmin şəxs hər gün içkili halda onu təhqir edib, avtomobilinə ürək şəkilləri çəkib və işdən qayıdanda həyətdə gözləyib. Kişi isə qadını sevdiyini deyib və şikayətdən sonra bu fikirdən daşındığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/677\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #Həbs #Xəbərlər",
   "tg_caption": "🚨 Sumqayıtda qadını narahat edən 59 yaşlı kişi 6 sutka inzibati həbs edilib.\n\nSumqayıtda qadını küçədə narahat etdiyinə görə 59 yaşlı şəxs saxlanılıb və məhkəmə onun barəsində 6 sutkalıq inzibati həbs qərarı çıxarıb.\n\nQadın bildirib ki, həmin şəxs hər gün içkili halda onu təhqir edir, avtomobilinə ürək şəkilləri çəkir və işdən qayıdanda həyətdə gözləyirdi. Kişi isə qadını sevdiyini deyib və şikayətdən sonra bu fikirdən daşındığını bildirib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-181940-u-p",
   "kind": "post",
-  "image": "posts/20261217-181940-u-p.jpg"
+  "image": "posts/20261217-181940-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/677",
+  "published_at": "2026-12-17T14:21:53.368597+00:00",
+  "instagram_id": "18141052951805465",
+  "permalink": "https://www.instagram.com/p/DhDYZlVmDZp/"
  },
  {
   "created": "2026-12-17T14:21:09.067004+00:00",
