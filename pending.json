@@ -16627,5 +16627,31 @@
   "id": "20261217-123535-02-r-st",
   "kind": "story",
   "image": "posts/20261217-123535-02-r-st.jpg"
+ },
+ {
+  "id": "20261217-125554-u",
+  "kind": "news",
+  "created": "2026-12-17T08:55:54.144482+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYuWsjozUnQa4Lxr8Xt9hw20M--3SyAAJLuAACVIMYSXfe0F1UlDTtPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
