@@ -17105,26 +17105,65 @@
   "id": "20261217-213545-u",
   "kind": "news",
   "created": "2026-12-17T17:35:45.187461+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZG2skHWUDiPX5kMjDOKKcR4FklaKqAAIbIWsb_8ohSdsrDIe81MbWAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib",
+  "summary": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin olunub. Bu barədə məlumat açıqlanıb.",
+  "caption_text": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncamla bu vəzifəyə yeni təyinat reallaşıb.",
+  "voiceover": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib.",
+  "hashtags": [
+   "#TariyelMirzəyev",
+   "#MüdafiəSənayesiNazirliyi",
+   "#Təyinat"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Tariyel Mirzəyev"
+  ],
   "source_note": "",
   "source_title": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncama əsasən, o, bu vəzifəyə yeni təyinat alıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T17:36:05.547279+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib",
+  "summary": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin olunub. Bu barədə məlumat açıqlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib\n\nTariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncamla bu vəzifəyə yeni təyinat reallaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #TariyelMirzəyev #MüdafiəSənayesiNazirliyi #Təyinat",
+  "tg_caption": "🏛 Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncama əsasən, o, bu vəzifəyə yeni təyinat alıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-213545-u-p",
+  "kind": "post",
+  "image": "posts/20261217-213545-u-p.jpg"
+ },
+ {
+  "created": "2026-12-17T17:36:05.547279+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib",
+  "summary": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin olunub. Bu barədə məlumat açıqlanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib\n\nTariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncamla bu vəzifəyə yeni təyinat reallaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #TariyelMirzəyev #MüdafiəSənayesiNazirliyi #Təyinat",
+  "tg_caption": "🏛 Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib. Sərəncama əsasən, o, bu vəzifəyə yeni təyinat alıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-213545-u-s",
+  "kind": "story",
+  "image": "posts/20261217-213545-u-s.jpg"
  }
 ]
