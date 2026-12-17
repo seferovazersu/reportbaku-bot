@@ -7848,10 +7848,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-17",
   "warn80": true,
@@ -16785,26 +16783,70 @@
   "id": "20261217-160345-u",
   "kind": "news",
   "created": "2026-12-17T12:03:45.993654+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIY6msjz2soFF73dNEDPOR1zDZKqNO7AAI-ogAC_8ohSYHyOzLhP-xjPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMən",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Bakıda uşaq bağçasından seyf oğurlandı",
+  "summary": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "caption_text": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "voiceover": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "custom_source": "Mənbə: Oxu.az"
+ },
+ {
+  "created": "2026-12-17T12:31:30.592872+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda uşaq bağçasından seyf oğurlandı",
+  "summary": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda uşaq bağçasından seyf oğurlandı\n\nBakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az\n\nReportBaku, Oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "custom_source": "Mənbə: Oxu.az",
+  "src_name": "Oxu.az",
+  "id": "20261217-160345-u-r",
+  "kind": "reel",
+  "video": "20261217-160345-u-r.mp4",
+  "voiceover": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIY6msjz2soFF73dNEDPOR1zDZKqNO7AAI-ogAC_8ohSYHyOzLhP-xjPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261217-160345-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T12:31:30.592872+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda uşaq bağçasından seyf oğurlandı",
+  "summary": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda uşaq bağçasından seyf oğurlandı\n\nBakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az\n\nReportBaku, Oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Bakıda uşaq bağçasından seyf oğurlandı. Kameralara yansıyan görüntüləri təqdim edirik.\nMənbə: Oxu.az",
+  "custom_source": "Mənbə: Oxu.az",
+  "src_name": "Oxu.az",
+  "id": "20261217-160345-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-160345-u-r-st.jpg"
  }
 ]
