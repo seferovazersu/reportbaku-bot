@@ -7848,8 +7848,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30,
   "date": "2026-12-17",
   "warn80": true,
@@ -9518,7 +9520,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16612,14 +16614,9 @@
   "id": "20261217-151939-01",
   "kind": "news",
   "created": "2026-12-17T11:19:39.834870+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIY22sjyX9Uw8pDYPZ3rzzvsAmkHTbrAALUHmsb_8ohSQABe9q9eNICXgEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda yollarda sürət hədləri dəyişdirilir",
   "summary": "Azərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda avtomobillərin maksimal hərəkət sürəti dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi endirilir, avtomagistrallarda isə artırılır.",
@@ -16642,7 +16639,11 @@
   "link": "https://metbuat.az/news/1568873/azerbaycanda-yollarda-suret-hedleri-deyisdirilir.html",
   "sensitive": false,
   "card_id": 6360,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261217-151939-02",
@@ -16682,14 +16683,14 @@
  },
  {
   "created": "2026-12-17T11:38:46.842371+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dövlət Vergi Xidməti tərəfindən iqtisadi cinayətlərlə mübarizə istiqamətində görülən işlər elan olundu",
   "summary": "İqtisadi hüquqazidd əməllərə qarşı mübarizəyə həsr olunan konfransda Dövlət Vergi Xidmətinin rəis müavini Samirə Musayeva qatılıb. Yığıncaqda elektron texnologiyaların istifadəsi və tənzimləmə vasitələri ətrafında fikir mübadiləsi aparılıb.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/vergi_xidmeti_biznesin_qeydiyyati_ve_vergi_nezaretinde_muasir_texnologiyalardan_istifade_edir-4557219",
   "sensitive": false,
-  "caption": "Dövlət Vergi Xidməti tərəfindən iqtisadi cinayətlərlə mübarizə istiqamətində görülən işlər elan olundu\n\nDövlət Vergi Xidmətinin rəis müavini Samirə Musayeva “Rəqəmsal dövrdə maliyyə cinayətlərinə qarşı mübarizənin idarə edilməsinə yeni baxış” mövzusunda tədbirdə iştirak edib. Yığıncaq zamanı müasir dövrdə maliyyə cinayətlərinin yaratdığı təhlükələr və həyata keçirilən tədbirlər barədə məlumatlar çatdırılıb. Vurğulanıb ki, sahibkarlıq subyektlərinin elektron formada qeydiyyatı prosesində biometrik identifikasiyadan istifadə olunur, rəqəmsal qaimə-fakturalar və hesabatlar nəzarət altındadır. Qurumlararası sürətli informasiya mübadiləsi və beynəlxalq səviyyəli əməkdaşlıq maliyyə cinayətlərinin qarşısının alınmasında əhəmiyyətli vəzifə daşıyır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #VergiXidməti #İqtisadiyyat #MaliyyəCinayətləri #RəqəmsalTransformasiya",
+  "caption": "Dövlət Vergi Xidməti tərəfindən iqtisadi cinayətlərlə mübarizə istiqamətində görülən işlər elan olundu\n\nDövlət Vergi Xidmətinin rəis müavini Samirə Musayeva “Rəqəmsal dövrdə maliyyə cinayətlərinə qarşı mübarizənin idarə edilməsinə yeni baxış” mövzusunda tədbirdə iştirak edib. Yığıncaq zamanı müasir dövrdə maliyyə cinayətlərinin yaratdığı təhlükələr və həyata keçirilən tədbirlər barədə məlumatlar çatdırılıb. Vurğulanıb ki, sahibkarlıq subyektlərinin elektron formada qeydiyyatı prosesində biometrik identifikasiyadan istifadə olunur, rəqəmsal qaimə-fakturalar və hesabatlar nəzarət altındadır. Qurumlararası sürətli informasiya mübadiləsi və beynəlxalq səviyyəli əməkdaşlıq maliyyə cinayətlərinin qarşısının alınmasında əhəmiyyətli vəzifə daşıyır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/670\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #VergiXidməti #İqtisadiyyat #MaliyyəCinayətləri #RəqəmsalTransformasiya",
   "tg_caption": "💰 Dövlət Vergi Xidmətinin rəis müavini Samirə Musayeva “Rəqəmsal dövrdə maliyyə cinayətlərinə qarşı mübarizənin idarə edilməsinə yeni baxış” mövzusunda tədbirdə çıxış edib.\n\nKonfransda diqqətə çatdırılıb ki, müasir mərhələdə maliyyə cinayətləri sadəcə sənəd saxtakarlığı ilə məhdudlaşmır, eyni zamanda iş adamları barədə məlumatların təhrif olunması böyük təhlükələr doğurur. Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin leqallaşdırılmasına və saxta şirkətlərə qarşı mübarizə məqsədilə data analitikası imkanları artırılır. Kommersiya qurumlarının elektron qeydiyyatı zamanı biometrik identifikasiya tətbiq edilir, benefisiar mülkiyyətçilər həmçinin elektron qaimə-fakturalar araşdırılır.\n\nS.Musayeva informasiya mübadiləsinin vaxtında qurulmasının qabaqlayıcı tədbirlərin görülməsinə şərait yaratdığını diqqətə çatdırıb.",
   "custom_source": "",
   "src_name": "AZƏRTAC",
@@ -16704,7 +16705,12 @@
     "type": "image",
     "path": "posts/20261217-151939-02-c2.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/670",
+  "published_at": "2026-12-17T11:42:24.450367+00:00",
+  "instagram_id": "18105824747456059",
+  "permalink": "https://www.instagram.com/p/DhDGJh0oCXJ/"
  },
  {
   "created": "2026-12-17T11:38:46.842371+00:00",
@@ -16722,5 +16728,48 @@
   "id": "20261217-151939-02-s",
   "kind": "story",
   "image": "posts/20261217-151939-02-s.jpg"
+ },
+ {
+  "created": "2026-12-17T11:42:30.370031+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda yollarda sürət hədləri dəyişdirilir",
+  "summary": "Azərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda avtomobillərin maksimal hərəkət sürəti dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi endirilir, avtomagistrallarda isə artırılır.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568873/azerbaycanda-yollarda-suret-hedleri-deyisdirilir.html",
+  "sensitive": false,
+  "caption": "Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yollarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Məsələ Milli Məclisdə müzakirə edilib. Qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi saatda 60 kilometrdən 50 kilometrə endirilir. Ödənişsiz avtomagistrallarda isə minik və yüngül yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #SürətHəddi #MilliMəclis #Avtomobil",
+  "tg_caption": "🚗 Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Bununla bağlı \"Yol hərəkəti haqqında\" yeni qanun layihəsi Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirəyə çıxarılıb.\n\nLayihəyə əsasən, yaşayış məntəqələrində nəqliyyat vasitələri saatda 50 kilometrdən, yaşayış zonalarında və bitişik ərazilərdə isə saatda 20 kilometrdən çox olmayan sürətlə hərəkət etməlidirlər. Qüvvədə olan qanunda yaşayış məntəqələrində sürət həddi saatda 60 kilometr nəzərdə tutulur.\n\nBundan əlavə, ödənişsiz avtomagistrallarda minik avtomobilləri və kütləsi 3500 kiloqramdan artıq olmayan yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılacaq. Yaşayış məntəqələrindən kənarda həmin nəqliyyat vasitələri ödənişsiz avtomagistrallarda saatda 120 kilometrdən, ödənişli avtomagistralla",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261217-151939-01-r",
+  "kind": "reel",
+  "video": "20261217-151939-01-r.mp4",
+  "voiceover": "Azərbaycanda yollarda sürət hədləri dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi saatda 50 kilometrə endirilir. Ödənişsiz avtomagistrallarda isə minik avtomobilləri üçün sürət həddi saatda 120 kilometrə qaldırılır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIY22sjyX9Uw8pDYPZ3rzzvsAmkHTbrAALUHmsb_8ohSQABe9q9eNICXgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261217-151939-01-r.jpg"
+ },
+ {
+  "created": "2026-12-17T11:42:30.370031+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda yollarda sürət hədləri dəyişdirilir",
+  "summary": "Azərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda avtomobillərin maksimal hərəkət sürəti dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi endirilir, avtomagistrallarda isə artırılır.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1568873/azerbaycanda-yollarda-suret-hedleri-deyisdirilir.html",
+  "sensitive": false,
+  "caption": "Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yollarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Məsələ Milli Məclisdə müzakirə edilib. Qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi saatda 60 kilometrdən 50 kilometrə endirilir. Ödənişsiz avtomagistrallarda isə minik və yüngül yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #SürətHəddi #MilliMəclis #Avtomobil",
+  "tg_caption": "🚗 Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Bununla bağlı \"Yol hərəkəti haqqında\" yeni qanun layihəsi Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirəyə çıxarılıb.\n\nLayihəyə əsasən, yaşayış məntəqələrində nəqliyyat vasitələri saatda 50 kilometrdən, yaşayış zonalarında və bitişik ərazilərdə isə saatda 20 kilometrdən çox olmayan sürətlə hərəkət etməlidirlər. Qüvvədə olan qanunda yaşayış məntəqələrində sürət həddi saatda 60 kilometr nəzərdə tutulur.\n\nBundan əlavə, ödənişsiz avtomagistrallarda minik avtomobilləri və kütləsi 3500 kiloqramdan artıq olmayan yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılacaq. Yaşayış məntəqələrindən kənarda həmin nəqliyyat vasitələri ödənişsiz avtomagistrallarda saatda 120 kilometrdən, ödənişli avtomagistralla",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261217-151939-01-r-st",
+  "kind": "story",
+  "image": "posts/20261217-151939-01-r-st.jpg"
  }
 ]
