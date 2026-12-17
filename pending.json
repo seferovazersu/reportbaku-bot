@@ -16862,15 +16862,10 @@
   "id": "20261217-171750-u",
   "kind": "news",
   "created": "2026-12-17T13:17:50.707469+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": true,
-  "raw_text": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIY8Gsj4NLA-zS7A5y65st6-2CLC4qYAAL8ogAC_8ohSclU_LDx0OZ9PQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
   "summary": "",
@@ -16880,6 +16875,32 @@
   "highlight": [],
   "source_note": "",
   "source_title": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261217-174254-u",
+  "kind": "news",
+  "created": "2026-12-17T13:42:54.827008+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Avtomobil sahiblərinə şad xəbər: itirilən nömrəni bərpa etmək mümkün olacaq\n\nAzərbaycanda avtomobillərin dövlət qeydiyyat nişanları ilə bağlı yeni qaydaların tətbiqi nəzərdə tutulur.\n\n“Yol hərəkəti haqqında” yeni qanun layihəsinə əsasən, dövlət qeydiyyat nişanının birini və ya hər ikisini itirən vətəndaşlar eyni qeydiyyat nişanını yenidən ala biləcəklər.\n\nBununla yanaşı, nəqliyyat vasitəsi satıldıqda dövlət qeydiyyat nişanının bir il müddətində saxlanılması hüququnun qanunvericilikdə təsbit edilməsi nəzərdə tutulur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIY8msj5sGDzMazaYeyXPsBUTip_Gb8AAJFowAC_8ohSXBlaEJdPuY4PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Avtomobil sahiblərinə şad xəbər: itirilən nömrəni bərpa etmək mümkün olacaq\n\nAzərbaycanda ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Avtomobil sahiblərinə şad xəbər: itirilən nömrəni bərpa etmək mümkün olacaq\n\nAzərbaycanda avtomobillərin dövlət qeydiyya",
   "link": "",
   "sensitive": false,
   "card_sent": true
