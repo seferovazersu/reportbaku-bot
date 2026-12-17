@@ -8924,7 +8924,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 84,
+  "count": 85,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17270,14 +17270,14 @@
  },
  {
   "created": "2026-12-17T20:18:25.747445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada bir nəfər “Bavariya”nın düşərgəsində işıq dirəyinə dırmaşıb",
   "summary": "Almaniyada “Bavariya” komandasının məşq mərkəzində işıq dirəyinə dırmaşan şəxs oyunçu Yoşua Kimmixlə görüş tələbini irəli sürüb. Üzərində benzin və alışqan olan həmin adam özünü odlamaqla qorxutub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Almaniyada bir nəfər “Bavariya”nın düşərgəsində işıq dirəyinə dırmaşıb\n\nAlmaniyanın “Bavariya” təmsilçisinin məşq bazasında maraqlı insident qeydə alınıb. Hələlik kimliyi bilinməyən şəxs hündürlüyü azı 10 metr olan işıq dirəyinə dırmaşaraq futbolçu Yoşua Kimmixlə təmas qurmaq istədiyini bildirib. Yanacağı və alışqanı olan bu şəxs tələbi yerinə yetirilməzsə, intihar edəcəyi ilə hədə-qorxu gəlib.\n\nBir qədər keçdikdən sonra Kimmix onunla ünsiyyətə girməyə razılıq verib. Daha sonra baş məşqçi Vensan Kompani də müzakirəyə qoşulub. Dərhal hadisə məkanına polis qüvvələri, xüsusi təyinatlı dəstələr və yanğınsöndürənlər göndərilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bavariya #YoşuaKimmix #Almaniya",
+  "caption": "Almaniyada bir nəfər “Bavariya”nın düşərgəsində işıq dirəyinə dırmaşıb\n\nAlmaniyanın “Bavariya” təmsilçisinin məşq bazasında maraqlı insident qeydə alınıb. Hələlik kimliyi bilinməyən şəxs hündürlüyü azı 10 metr olan işıq dirəyinə dırmaşaraq futbolçu Yoşua Kimmixlə təmas qurmaq istədiyini bildirib. Yanacağı və alışqanı olan bu şəxs tələbi yerinə yetirilməzsə, intihar edəcəyi ilə hədə-qorxu gəlib.\n\nBir qədər keçdikdən sonra Kimmix onunla ünsiyyətə girməyə razılıq verib. Daha sonra baş məşqçi Vensan Kompani də müzakirəyə qoşulub. Dərhal hadisə məkanına polis qüvvələri, xüsusi təyinatlı dəstələr və yanğınsöndürənlər göndərilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/684\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Bavariya #YoşuaKimmix #Almaniya",
   "tg_caption": "🚨 “Bavariya” klubunun məşq bazasında insident baş verib\n\nNaməlum şəxs Almaniyanın “Bavariya” klubunun məşq bazasında azı 10 metr hündürlüyündəki işıq dirəyinə çıxaraq futbolçu Yoşua Kimmixlə görüş tələb edib. Üzərində alışqan və yanacaq olan həmin şəxs özünü yandırmaqla hədələyib. \n\nVəziyyətin ciddiliyini nəzərə alaraq, futbolçu Yoşua Kimmix onunla danışmağa razılaşıb. Daha sonra söhbətə baş məşqçi Vensan Kompani də qoşulub. Hadisə yerinə dərhal polis əməkdaşları, yanğınsöndürənlər və xüsusi təyinatlı qüvvələr cəlb edilib.",
   "custom_source": "",
   "src_name": "",
@@ -17292,11 +17292,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261218-001512-u-r.jpg"
+  "cover": "20261218-001512-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/684",
+  "published_at": "2026-12-17T20:19:59.495057+00:00",
+  "instagram_id": "18001527669050337",
+  "permalink": "https://www.instagram.com/reel/DhEBXA0RIIG/"
  },
  {
   "created": "2026-12-17T20:18:25.747445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada bir nəfər “Bavariya”nın düşərgəsində işıq dirəyinə dırmaşıb",
   "summary": "Almaniyada “Bavariya” komandasının məşq mərkəzində işıq dirəyinə dırmaşan şəxs oyunçu Yoşua Kimmixlə görüş tələbini irəli sürüb. Üzərində benzin və alışqan olan həmin adam özünü odlamaqla qorxutub.",
@@ -17309,6 +17314,10 @@
   "src_name": "",
   "id": "20261218-001512-u-r-st",
   "kind": "story",
-  "image": "posts/20261218-001512-u-r-st.jpg"
+  "image": "posts/20261218-001512-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T20:20:10.566936+00:00",
+  "instagram_id": "17963914896266466",
+  "permalink": ""
  }
 ]
