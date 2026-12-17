@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 80,
+  "count": 81,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17204,14 +17204,14 @@
  },
  {
   "created": "2026-12-17T17:38:05.195832+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür",
   "summary": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür\n\nYağan güclü qardan sonra Naxçıvan şəhəri belə görünür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür\n\nYağan güclü qardan sonra Naxçıvan şəhəri belə görünür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/680\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
   "custom_source": "",
   "src_name": "",
@@ -17226,11 +17226,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261217-213732-u-r.jpg"
+  "cover": "20261217-213732-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/680",
+  "published_at": "2026-12-17T17:39:47.634349+00:00",
+  "instagram_id": "18217557319369234",
+  "permalink": "https://www.instagram.com/reel/DhDvAMoM0k_/"
  },
  {
   "created": "2026-12-17T17:38:05.195832+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür",
   "summary": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
@@ -17243,6 +17248,10 @@
   "src_name": "",
   "id": "20261217-213732-u-r-st",
   "kind": "story",
-  "image": "posts/20261217-213732-u-r-st.jpg"
+  "image": "posts/20261217-213732-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T17:40:04.759014+00:00",
+  "instagram_id": "18151595239603036",
+  "permalink": ""
  }
 ]
