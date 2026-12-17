@@ -9388,7 +9388,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 73,
+  "count": 74,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16784,14 +16784,14 @@
  },
  {
   "created": "2026-12-17T13:44:14.711468+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ölkəmizdə maşınların itən nömrələrinin bərpası gerçəkləşə bilər",
   "summary": "Hazırlanan layihəyə görə, itən dövlət qeydiyyat nişanlarının yenidən əldə olunması planlaşdırılır. Eyni zamanda, nəqliyyat vasitəsi özgəninkiləşdirildikdə nömrənin 1 il müddətində qorunub saxlanılması hüququ verilə bilər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ölkəmizdə maşınların itən nömrələrinin bərpası gerçəkləşə bilər\n\nRespublikamızda avtomobillərin qeydiyyat nişanları ilə əlaqədar yeni tənzimləmələrin tətbiqi gözlənilir. İşlənib hazırlanan \"Yol hərəkəti haqqında\" yeni qanun layihəsinə əsasən, lövhələrdən birini və ya hər ikisini itirən sürücülər əvvəlki qeydiyyat nişanını yenidən götürə biləcəklər.\n\nBundan əlavə, maşın başqasına satıldığı hallarda dövlət qeydiyyat nişanının bir il müddətində saxlanılması hüququnun qanunda əksini tapması nəzərdə tutulur. Bu yeniliklər avtomobil sahibləri üçün əlavə rahatlıqlar təmin edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #avtomobil #qaydalar #yolhərəkəti #nömrə",
+  "caption": "Ölkəmizdə maşınların itən nömrələrinin bərpası gerçəkləşə bilər\n\nRespublikamızda avtomobillərin qeydiyyat nişanları ilə əlaqədar yeni tənzimləmələrin tətbiqi gözlənilir. İşlənib hazırlanan \"Yol hərəkəti haqqında\" yeni qanun layihəsinə əsasən, lövhələrdən birini və ya hər ikisini itirən sürücülər əvvəlki qeydiyyat nişanını yenidən götürə biləcəklər.\n\nBundan əlavə, maşın başqasına satıldığı hallarda dövlət qeydiyyat nişanının bir il müddətində saxlanılması hüququnun qanunda əksini tapması nəzərdə tutulur. Bu yeniliklər avtomobil sahibləri üçün əlavə rahatlıqlar təmin edəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/674\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #avtomobil #qaydalar #yolhərəkəti #nömrə",
   "tg_caption": "🚗 Azərbaycanda avtomobillərin dövlət nömrə nişanları sahəsində yeni qaydaların qəbul edilməsi gözlənilir.\n\n\"Yol hərəkəti haqqında\" yeni qanun layihəsinə əsasən, qeydiyyat nişanının təktük və ya hər ikisini itirən şəxslər həmin nömrəni təkrar ala biləcəklər. Bununla bərabər, avtomobil satıldığı təqdirdə dövlət qeydiyyat nişanının bir il müddətində mühafizə olunması hüququnun qanunvericilikdə möhkəmləndirilməsi planlaşdırılır. Gözlənilən bu dəyişikliklər sürücülərin vəziyyətini xeyli yüngülləşdirəcək.",
   "custom_source": "",
   "src_name": "",
@@ -16806,11 +16806,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261217-174254-u-r.jpg"
+  "cover": "20261217-174254-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/674",
+  "published_at": "2026-12-17T13:53:36.178185+00:00",
+  "instagram_id": "18050707934828552",
+  "permalink": "https://www.instagram.com/reel/DhDVGNAB3Rx/"
  },
  {
   "created": "2026-12-17T13:44:14.711468+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ölkəmizdə maşınların itən nömrələrinin bərpası gerçəkləşə bilər",
   "summary": "Hazırlanan layihəyə görə, itən dövlət qeydiyyat nişanlarının yenidən əldə olunması planlaşdırılır. Eyni zamanda, nəqliyyat vasitəsi özgəninkiləşdirildikdə nömrənin 1 il müddətində qorunub saxlanılması hüququ verilə bilər.",
@@ -16823,6 +16828,10 @@
   "src_name": "",
   "id": "20261217-174254-u-r-st",
   "kind": "story",
-  "image": "posts/20261217-174254-u-r-st.jpg"
+  "image": "posts/20261217-174254-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T13:53:55.543910+00:00",
+  "instagram_id": "18026460845956794",
+  "permalink": ""
  }
 ]
