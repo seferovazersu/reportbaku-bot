@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 77,
+  "count": 78,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16894,7 +16894,7 @@
  },
  {
   "created": "2026-12-17T14:27:51.309673+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur",
   "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində, eləcə də şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.",
@@ -16924,7 +16924,11 @@
     "type": "image",
     "path": "posts/20261217-182651-u-c4.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "published_at": "2026-12-17T14:28:41.615203+00:00",
+  "instagram_id": "18174008812482171",
+  "permalink": "https://www.instagram.com/p/DhDZMQFm2fp/"
  },
  {
   "created": "2026-12-17T14:27:51.309673+00:00",
