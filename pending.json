@@ -8198,10 +8198,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-17",
   "warn80": true,
@@ -16646,26 +16644,77 @@
   "id": "20261217-125554-u",
   "kind": "news",
   "created": "2026-12-17T08:55:54.144482+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb",
+  "summary": "Abşeron rayonunda elektrik enerjisinin verilişində fasilə yaranıb. Problemin səbəbləri barədə hələ ki məlumat verilməyib.",
+  "caption_text": "Abşeronda elektrik enerjisinin verilməsində fasilə yaranıb. Hazırda sakinlərin işıqla təminatında çətinliklər müşahidə olunur.\n\nQəza və ya texniki nasazlığın aradan qaldırılması istiqamətində müvafiq tədbirlərin görüldüyü gözlənilir. Rəsmi qurumların məsələ ilə bağlı açıqlama verməsi gözlənilir.",
+  "voiceover": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb. Rayon sakinləri işıq təchizatında fasilələrlə üzləşiblər. Nasazlığın aradan qaldırılması istiqamətində işlər aparılır.",
+  "hashtags": [
+   "#Abşeron",
+   "#Elektrik",
+   "#İşıq"
+  ],
+  "highlight": [
+   "Abşeronda",
+   "elektrik enerjisinin"
+  ],
+  "source_note": "",
+  "source_title": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "⚡️ Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nRayon ərazisində işıqların verilişində fasilələr qeydə alınıb. Sakinlər enerji təchizatındakı çətinliklərdən əziyyət çəkirlər. Problemin aradan qaldırılması üçün aidiyyəti qurumlar tərəfindən işlərin aparılması gözlənilir. Yaranmış fasilənin səbəbləri və bərpa prosesi barədə əlavə məlumat veriləcək.",
+  "custom_source": "Mənbə: Oxu.az"
+ },
+ {
+  "created": "2026-12-17T09:00:11.691788+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb",
+  "summary": "Abşeron rayonunda elektrik enerjisinin verilişində fasilə yaranıb. Problemin səbəbləri barədə hələ ki məlumat verilməyib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb\n\nAbşeronda elektrik enerjisinin verilməsində fasilə yaranıb. Hazırda sakinlərin işıqla təminatında çətinliklər müşahidə olunur.\n\nQəza və ya texniki nasazlığın aradan qaldırılması istiqamətində müvafiq tədbirlərin görüldüyü gözlənilir. Rəsmi qurumların məsələ ilə bağlı açıqlama verməsi gözlənilir.\n\nReportBaku, Oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Abşeron #Elektrik #İşıq",
+  "tg_caption": "⚡️ Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nRayon ərazisində işıqların verilişində fasilələr qeydə alınıb. Sakinlər enerji təchizatındakı çətinliklərdən əziyyət çəkirlər. Problemin aradan qaldırılması üçün aidiyyəti qurumlar tərəfindən işlərin aparılması gözlənilir. Yaranmış fasilənin səbəbləri və bərpa prosesi barədə əlavə məlumat veriləcək.",
+  "custom_source": "Mənbə: Oxu.az",
+  "src_name": "Oxu.az",
+  "id": "20261217-125554-u-r",
+  "kind": "reel",
+  "video": "20261217-125554-u-r.mp4",
+  "voiceover": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb. Rayon sakinləri işıq təchizatında fasilələrlə üzləşiblər. Nasazlığın aradan qaldırılması istiqamətində işlər aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIYuWsjozUnQa4Lxr8Xt9hw20M--3SyAAJLuAACVIMYSXfe0F1UlDTtPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261217-125554-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T09:00:11.691788+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb",
+  "summary": "Abşeron rayonunda elektrik enerjisinin verilişində fasilə yaranıb. Problemin səbəbləri barədə hələ ki məlumat verilməyib.",
   "source_note": "",
-  "source_title": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nMənbə: Oxu.az",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Abşeronda elektrik enerjisinin verilməsində problem yaranıb\n\nAbşeronda elektrik enerjisinin verilməsində fasilə yaranıb. Hazırda sakinlərin işıqla təminatında çətinliklər müşahidə olunur.\n\nQəza və ya texniki nasazlığın aradan qaldırılması istiqamətində müvafiq tədbirlərin görüldüyü gözlənilir. Rəsmi qurumların məsələ ilə bağlı açıqlama verməsi gözlənilir.\n\nReportBaku, Oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Abşeron #Elektrik #İşıq",
+  "tg_caption": "⚡️ Abşeronda elektrik enerjisinin verilməsində problem yaranıb.\n\nRayon ərazisində işıqların verilişində fasilələr qeydə alınıb. Sakinlər enerji təchizatındakı çətinliklərdən əziyyət çəkirlər. Problemin aradan qaldırılması üçün aidiyyəti qurumlar tərəfindən işlərin aparılması gözlənilir. Yaranmış fasilənin səbəbləri və bərpa prosesi barədə əlavə məlumat veriləcək.",
+  "custom_source": "Mənbə: Oxu.az",
+  "src_name": "Oxu.az",
+  "id": "20261217-125554-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-125554-u-r-st.jpg"
  }
 ]
