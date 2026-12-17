@@ -17021,5 +17021,31 @@
   "published_at": "2026-12-17T14:52:52.409993+00:00",
   "instagram_id": "18020434685966453",
   "permalink": ""
+ },
+ {
+  "id": "20261217-185319-u",
+  "kind": "news",
+  "created": "2026-12-17T14:53:19.251567+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın altında gizlədilən zərin yerini təxmin etməyi bacarıb.\nMənbə oxu.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZFWsj91IZxqSAxRupO66PUGYhoc5mAAICpAAC_8ohSUliwg4tCaYaPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın a",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın altında gizlədilən zərin yerini",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
