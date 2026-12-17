@@ -17174,5 +17174,31 @@
   "published_at": "2026-12-17T17:37:07.561544+00:00",
   "instagram_id": "18136858231828098",
   "permalink": ""
+ },
+ {
+  "id": "20261217-213732-u",
+  "kind": "news",
+  "created": "2026-12-17T17:37:32.511706+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZIGskHdtAGAFPrlJsjrC_4JaLRWJEAAKEpQAC_8ohSStl0jGHM2fSPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
