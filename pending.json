@@ -10613,7 +10613,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 55,
+  "count": 56,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16312,14 +16312,14 @@
  },
  {
   "created": "2026-12-17T02:40:57.555762+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Manilada \"Miss Yer Kürəsi 2026\" müsabiqəsinin qalibi müəyyənləşib",
   "summary": "Filippinin paytaxtı Manilada \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi baş tutub. Yarışmanın qalibi avstraliyalı Helena Ristevski olub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Manilada \"Miss Yer Kürəsi 2026\" müsabiqəsinin qalibi müəyyənləşib\n\nFilippinin paytaxtı Manilada dekabrın 16-da \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi keçirilib.\n\nKeçirilən yarışmanın yekun nəticələrinə əsasən, müsabiqənin qalibi adını avstraliyalı Helena Ristevski qazanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MissYerKürəsi #HelenaRistevski #Manila #Müsabiqə",
+  "caption": "Manilada \"Miss Yer Kürəsi 2026\" müsabiqəsinin qalibi müəyyənləşib\n\nFilippinin paytaxtı Manilada dekabrın 16-da \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi keçirilib.\n\nKeçirilən yarışmanın yekun nəticələrinə əsasən, müsabiqənin qalibi adını avstraliyalı Helena Ristevski qazanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/654\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MissYerKürəsi #HelenaRistevski #Manila #Müsabiqə",
   "tg_caption": "Filippinin paytaxtı Manilada \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi baş tutub. Dekabrın 16-da təşkil olunan beynəlxalq yarışmada dünyanın müxtəlif ölkələrindən nümayəndələr mübarizə aparıblar. Gərgin keçən finalın sonunda əsas tacın sahibi avstraliyalı iştirakçı Helena Ristevski olub. 🌍",
   "custom_source": "",
   "src_name": "",
@@ -16338,11 +16338,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261217-064000-u-r.jpg"
+  "cover": "20261217-064000-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/654",
+  "published_at": "2026-12-17T02:42:43.515678+00:00",
+  "instagram_id": "18602634772076668",
+  "permalink": "https://www.instagram.com/reel/DhCIWmehkSM/"
  },
  {
   "created": "2026-12-17T02:40:57.555762+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Manilada \"Miss Yer Kürəsi 2026\" müsabiqəsinin qalibi müəyyənləşib",
   "summary": "Filippinin paytaxtı Manilada \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi baş tutub. Yarışmanın qalibi avstraliyalı Helena Ristevski olub.",
@@ -16355,6 +16360,36 @@
   "src_name": "",
   "id": "20261217-064000-u-r-st",
   "kind": "story",
-  "image": "posts/20261217-064000-u-r-st.jpg"
+  "image": "posts/20261217-064000-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T02:42:53.597743+00:00",
+  "instagram_id": "18095035124254910",
+  "permalink": ""
+ },
+ {
+  "id": "20261217-064202-u",
+  "kind": "news",
+  "created": "2026-12-17T02:42:02.171166+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib\n\n\"Şagirdləri Azərbaycanın tarixi və ənənələri ilə tanış etmək, mədəniyyətlərarası anlaşmanı təşviq etmək, həmçinin xalqlar arasında uzunmüddətli dostluq əlaqələrini möhkəmləndirməkdən məmnunuq\", - Azərbaycanın ABŞ-dəki səfirliyindən bildirilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIYb2sjS8sD2F30K2m1HDtrZf3p6GKPAAJSI2sbVIMYSdxEhCY44lSGAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib\n\n\"Şagirdləri Azərbaycanın tarix",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib\n\n\"Şagirdləri Azərbaycanın tarixi və ənənələri ilə tanış etmək",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
