@@ -8943,10 +8943,12 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "warn80": false,
   "warn100": false
  },
@@ -16447,26 +16449,77 @@
   "id": "20261217-064924-u",
   "kind": "news",
   "created": "2026-12-17T02:49:24.467172+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Ankarada avtobus yük maşını ilə toqquşdu, 14 nəfər xəsarət aldı\n\nAnkara şəhərində avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib.\n\nHadisə yerinə təcili tibbi yardım, polis və yanğınsöndürmə briqadaları cəlb olunub. Yaralılar yaxınlıqdakı xəstəxanalara çatdırılıb, qəzanın səbəbləri araşdırılır.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Ankarada avtobus və yük maşınının toqquşması nəticəsində 14 nəfər xəsarət aldı",
+  "summary": "Ankara şəhərində avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Hadisə Elmadağ-Gölbaşı yolayrıcında qeydə alınıb.",
+  "caption_text": "Ankara şəhərində sərnişin avtobusu ilə yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib.\n\nHadisə yerinə dərhal təcili tibbi yardım, polis və yanğınsöndürmə briqadaları cəlb olunub. Xəsarət alanlar yaxınlıqdakı xəstəxanalara çatdırılıb.\n\nHüquq-mühafizə orqanları tərəfindən qəzanın başvermə səbəbləri araşdırılır.",
+  "voiceover": "Ankarada avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib. Hadisə yerinə təcili yardım, polis və yanğınsöndürmə briqadaları cəlb olunub, yaralılar xəstəxanalara çatdırılıb.",
+  "hashtags": [
+   "#Ankara",
+   "#Qəza",
+   "#Xəbərlər",
+   "#Türkiyə"
+  ],
+  "highlight": [
+   "Ankara",
+   "14 nəfər"
+  ],
+  "source_note": "",
+  "source_title": "Ankarada avtobus yük maşını ilə toqquşdu, 14 nəfər xəsarət aldı\n\nAnkara şəhərində avtobusla yük maşınının toqquşması nət",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Ankarada avtobusla yük maşınının toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində 14 nəfər xəsarət alıb. \n\nİnsident Elmadağ-Gölbaşı yolayrıcında qeydə alınıb. Təcili yardım, polis və yanğınsöndürmə briqadaları dərhal hadisə yerinə cəlb olunub. Yaralılar yaxınlıqdakı tibb müəssisələrinə çatdırılıb. Hazırda faktla bağlı qəzanın səbəbləri araşdırılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T02:50:44.425494+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Ankarada avtobus və yük maşınının toqquşması nəticəsində 14 nəfər xəsarət aldı",
+  "summary": "Ankara şəhərində avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Hadisə Elmadağ-Gölbaşı yolayrıcında qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Ankarada avtobus və yük maşınının toqquşması nəticəsində 14 nəfər xəsarət aldı\n\nAnkara şəhərində sərnişin avtobusu ilə yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib.\n\nHadisə yerinə dərhal təcili tibbi yardım, polis və yanğınsöndürmə briqadaları cəlb olunub. Xəsarət alanlar yaxınlıqdakı xəstəxanalara çatdırılıb.\n\nHüquq-mühafizə orqanları tərəfindən qəzanın başvermə səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ankara #Qəza #Xəbərlər #Türkiyə",
+  "tg_caption": "🚨 Ankarada avtobusla yük maşınının toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində 14 nəfər xəsarət alıb. \n\nİnsident Elmadağ-Gölbaşı yolayrıcında qeydə alınıb. Təcili yardım, polis və yanğınsöndürmə briqadaları dərhal hadisə yerinə cəlb olunub. Yaralılar yaxınlıqdakı tibb müəssisələrinə çatdırılıb. Hazırda faktla bağlı qəzanın səbəbləri araşdırılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-064924-u-r",
+  "kind": "reel",
+  "video": "20261217-064924-u-r.mp4",
+  "voiceover": "Ankarada avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib. Hadisə yerinə təcili yardım, polis və yanğınsöndürmə briqadaları cəlb olunub, yaralılar xəstəxanalara çatdırılıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIYd2sjTLm6eooxFrkRIqw9LPWuRffAAAJWI2sbVIMYSb5-BcLGYjdGAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Ankarada avtobus yük maşını ilə toqquşdu, 14 nəfər xəsarət aldı\n\nAnkara şəhərində avtobusl",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261217-064924-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T02:50:44.425494+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Ankarada avtobus və yük maşınının toqquşması nəticəsində 14 nəfər xəsarət aldı",
+  "summary": "Ankara şəhərində avtobusla yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Hadisə Elmadağ-Gölbaşı yolayrıcında qeydə alınıb.",
   "source_note": "",
-  "source_title": "Ankarada avtobus yük maşını ilə toqquşdu, 14 nəfər xəsarət aldı\n\nAnkara şəhərində avtobusla yük maşınının toqquşması nət",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Ankarada avtobus və yük maşınının toqquşması nəticəsində 14 nəfər xəsarət aldı\n\nAnkara şəhərində sərnişin avtobusu ilə yük maşınının toqquşması nəticəsində 14 nəfər xəsarət alıb. Qəza Elmadağ-Gölbaşı yolayrıcında baş verib.\n\nHadisə yerinə dərhal təcili tibbi yardım, polis və yanğınsöndürmə briqadaları cəlb olunub. Xəsarət alanlar yaxınlıqdakı xəstəxanalara çatdırılıb.\n\nHüquq-mühafizə orqanları tərəfindən qəzanın başvermə səbəbləri araşdırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ankara #Qəza #Xəbərlər #Türkiyə",
+  "tg_caption": "🚨 Ankarada avtobusla yük maşınının toqquşması nəticəsində qəza baş verib. Hadisə nəticəsində 14 nəfər xəsarət alıb. \n\nİnsident Elmadağ-Gölbaşı yolayrıcında qeydə alınıb. Təcili yardım, polis və yanğınsöndürmə briqadaları dərhal hadisə yerinə cəlb olunub. Yaralılar yaxınlıqdakı tibb müəssisələrinə çatdırılıb. Hazırda faktla bağlı qəzanın səbəbləri araşdırılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-064924-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-064924-u-r-st.jpg"
  }
 ]
