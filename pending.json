@@ -8924,7 +8924,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 85,
+  "count": 86,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17357,14 +17357,14 @@
  },
  {
   "created": "2026-12-17T20:24:49.003157+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şəkidəki qida mağazasında partlayış qeydə alınıb",
   "summary": "Səhər saatlarında şəhər ərazisindəki ticarət obyektində partlayış baş verib. Hadisə səbəbindən dam konstruksiyası və inventarlar sıradan çıxıb, xəsarət alan yoxdur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Şəkidəki qida mağazasında partlayış qeydə alınıb\n\nŞəki şəhərində yerləşən ərzaq dükanında partlayış hadisəsi baş vermişdir. Səhər saat 06:00 radələrində Nəriman Nərimanov küçəsindəki obyektdə qeydə alınan hadisənin təsirindən dam örtüyü və daxili avadanlıqlar dağıntıya məruz qalıb. Qəza zamanı xəsarət alan qeydə alınmayıb. Hazırda məsələ ilə əlaqədar təhqiqat davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəki #partlayış #fövqəladə",
+  "caption": "Şəkidəki qida mağazasında partlayış qeydə alınıb\n\nŞəki şəhərində yerləşən ərzaq dükanında partlayış hadisəsi baş vermişdir. Səhər saat 06:00 radələrində Nəriman Nərimanov küçəsindəki obyektdə qeydə alınan hadisənin təsirindən dam örtüyü və daxili avadanlıqlar dağıntıya məruz qalıb. Qəza zamanı xəsarət alan qeydə alınmayıb. Hazırda məsələ ilə əlaqədar təhqiqat davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/685\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Şəki #partlayış #fövqəladə",
   "tg_caption": "🚨 Şəki şəhərində yerləşən ərzaq mağazasında partlayış baş verib.\n\nHadisə səhər saat 06:00 radələrində Nəriman Nərimanov küçəsində qeydə alınıb. Partlayış 30 kvadratmetrlik obyektdə olub.\n\nİlkin məlumata görə, partlayış nəticəsində mağazanın dam örtüyü və avadanlıqları dağılıb. Xəbərə görə, hadisə nəticəsində xəsarət alan olmayıb.\n\nHazırda faktla bağlı müvafiq araşdırma aparılır.",
   "custom_source": "",
   "src_name": "",
@@ -17379,11 +17379,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261218-002315-u-r.jpg"
+  "cover": "20261218-002315-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/685",
+  "published_at": "2026-12-17T20:26:35.216092+00:00",
+  "instagram_id": "18180075277460065",
+  "permalink": "https://www.instagram.com/reel/DhECF01sDZK/"
  },
  {
   "created": "2026-12-17T20:24:49.003157+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Şəkidəki qida mağazasında partlayış qeydə alınıb",
   "summary": "Səhər saatlarında şəhər ərazisindəki ticarət obyektində partlayış baş verib. Hadisə səbəbindən dam konstruksiyası və inventarlar sıradan çıxıb, xəsarət alan yoxdur.",
@@ -17396,6 +17401,10 @@
   "src_name": "",
   "id": "20261218-002315-u-r-st",
   "kind": "story",
-  "image": "posts/20261218-002315-u-r-st.jpg"
+  "image": "posts/20261218-002315-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T20:26:54.782935+00:00",
+  "instagram_id": "18112386557250033",
+  "permalink": ""
  }
 ]
