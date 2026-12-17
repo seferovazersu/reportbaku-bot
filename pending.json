@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 82,
+  "count": 83,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17361,20 +17361,25 @@
  },
  {
   "created": "2026-12-17T17:46:03.955092+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu",
   "summary": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin edilib. O, həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu\n\nCavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin olunub. Bu barədə federasiya prezidenti Ülvi Quliyev müvafiq əmr imzalayıb. Qeyd edək ki, Cavid Əliyev eyni zamanda \"Arpaçay\" karate klubunun vitse-prezidenti fəaliyyətini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Karate #AzərbaycanKarateFederasiyası #CavidƏliyev #İdman",
+  "caption": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu\n\nCavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin olunub. Bu barədə federasiya prezidenti Ülvi Quliyev müvafiq əmr imzalayıb. Qeyd edək ki, Cavid Əliyev eyni zamanda \"Arpaçay\" karate klubunun vitse-prezidenti fəaliyyətini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/682\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Karate #AzərbaycanKarateFederasiyası #CavidƏliyev #İdman",
   "tg_caption": "🥋 Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nFederasiya prezidenti Ülvi Quliyevin müvafiq əmri ilə bu vəzifəyə gətirilən Cavid Əliyev həm də \"Arpaçay\" karate klubunun vitse-prezidentidir. Yeni təyinat federasiyanın təşkilati işlərinin gücləndirilməsi məqsədi daşıyır.",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-214501-u-p",
   "kind": "post",
-  "image": "posts/20261217-214501-u-p.jpg"
+  "image": "posts/20261217-214501-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/682",
+  "published_at": "2026-12-17T17:47:05.668462+00:00",
+  "instagram_id": "18117992372174717",
+  "permalink": "https://www.instagram.com/p/DhDv5hJF-2I/"
  },
  {
   "created": "2026-12-17T17:46:03.955092+00:00",
