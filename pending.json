@@ -10288,7 +10288,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 60,
+  "count": 62,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16452,14 +16452,14 @@
  },
  {
   "created": "2026-12-17T03:05:06.881037+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bessent ABŞ-də benzinin qiymətinin azalacağını proqnozlaşdırıb",
   "summary": "ABŞ maliyyə naziri Skott Bessent ölkə iqtisadiyyatının 3 faiz artacağını və benzin qiymətlərinin ucuzlaşacağını bildirib. O, Mayamidə keçirilən biznes forumunda bu barədə danışıb.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4258746.html",
   "sensitive": false,
-  "caption": "Bessent ABŞ-də benzinin qiymətinin azalacağını proqnozlaşdırıb\n\nABŞ hökuməti 2026-cı ilin sonuna ölkə iqtisadiyyatının təxminən 3 faiz artacağını, benzin qiymətlərinin isə ucuzlaşacağını gözləyir. Bunu ABŞ-nin maliyyə naziri Skott Bessent Mayami şəhərində keçirilən biznes forumunda bildirib. Onun sözlərinə görə, İranla münaqişəyə baxmayaraq, ABŞ iqtisadiyyatı ili 3 faizlik artımla başa vura bilər. Nazir enerji bazarındakı vəziyyətə toxunaraq yanacağın qiymətində ucuzlaşmanın davam edəcəyini qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ABŞ #İqtisadiyyat #SkottBessent #Neft",
+  "caption": "Bessent ABŞ-də benzinin qiymətinin azalacağını proqnozlaşdırıb\n\nABŞ hökuməti 2026-cı ilin sonuna ölkə iqtisadiyyatının təxminən 3 faiz artacağını, benzin qiymətlərinin isə ucuzlaşacağını gözləyir. Bunu ABŞ-nin maliyyə naziri Skott Bessent Mayami şəhərində keçirilən biznes forumunda bildirib. Onun sözlərinə görə, İranla münaqişəyə baxmayaraq, ABŞ iqtisadiyyatı ili 3 faizlik artımla başa vura bilər. Nazir enerji bazarındakı vəziyyətə toxunaraq yanacağın qiymətində ucuzlaşmanın davam edəcəyini qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/659\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ABŞ #İqtisadiyyat #SkottBessent #Neft",
   "tg_caption": "💰 ABŞ hökuməti 2026-cı ilin sonuna ölkə iqtisadiyyatının təxminən 3 faiz artacağını, benzin qiymətlərinin isə ucuzlaşmaqda davam edəcəyini gözləyir.\n\nBu barədə ABŞ-nin maliyyə naziri Skott Bessent Florida ştatının Mayami şəhərində keçirilən biznes forumunda çıxışı zamanı bildirib. Onun sözlərinə görə, İranla münaqişəyə baxmayaraq, ABŞ iqtisadiyyatı ili 3 faizlik artımla başa vura bilər: \"Bu, yaxşı ildir. Düşünürəm ki, İranla münaqişəyə baxmayaraq, ili 3 faiz iqtisadi artımla tamamlayacağıq\".\n\nNazir əlavə edib ki, ABŞ administrasiyası federal büdcə kəsirini, dövlət xərclərini və dövlət borcunun həcmini azaltmağı da hədəfləyir. Enerji bazarındakı vəziyyətə toxunan Bessent yanacağın qiymətində müşahidə olunan ucuzlaşmanın davam edəcəyini bildirib: \"Enerji resurslarının qiymətləri aşağı düşür. Bu göstəriciləri mütəmadi izləməsəm də, görünür, hazırda benzinin bir qallonu 3,44 dollardır və qiymətlərin enməsi davam edəcək\".\n\nAmerika Avtomobil ",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -16474,11 +16474,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-065709-03-r.jpg"
+  "cover": "20261217-065709-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/659",
+  "published_at": "2026-12-17T03:12:50.145520+00:00",
+  "instagram_id": "18383403088211641",
+  "permalink": "https://www.instagram.com/reel/DhCLyuthBlM/"
  },
  {
   "created": "2026-12-17T03:05:06.881037+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bessent ABŞ-də benzinin qiymətinin azalacağını proqnozlaşdırıb",
   "summary": "ABŞ maliyyə naziri Skott Bessent ölkə iqtisadiyyatının 3 faiz artacağını və benzin qiymətlərinin ucuzlaşacağını bildirib. O, Mayamidə keçirilən biznes forumunda bu barədə danışıb.",
@@ -16491,18 +16496,22 @@
   "src_name": "Trend.az",
   "id": "20261217-065709-03-r-st",
   "kind": "story",
-  "image": "posts/20261217-065709-03-r-st.jpg"
+  "image": "posts/20261217-065709-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:13:04.205480+00:00",
+  "instagram_id": "17965378479260955",
+  "permalink": ""
  },
  {
   "created": "2026-12-17T03:05:31.314865+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sumqayıt sakinləri alternativ yoldakı iritonnajlı yük maşınlarından narazıdırlar",
   "summary": "Sumqayıtın \"Stansiya Sumqayıt\" yaşayış massivinin sakinləri alternativ yoldan istifadə edən iritonnajlı yük maşınlarının təhlükə yaratdığını bildiriblər. Vətəndaşlar məhəllədaxili yolda hərəkətin çətinləşdiyini və avtobusların dayanacaqda dayana bilmədiyini qeyd ediblər.",
   "source_note": "Mənbə: Baku TV",
   "link": "https://baku.tv/cemiyyet/qoy-nevemi-iteleyim-meni-vursa-da-olar-sumqayitda-sakinler-tesvisde-cox-qorxuludur",
   "sensitive": false,
-  "caption": "Sumqayıt sakinləri alternativ yoldakı iritonnajlı yük maşınlarından narazıdırlar\n\nSumqayıt şəhəri, \"Stansiya Sumqayıt\" yaşayış massivinin sakinləri alternativ yolun fəaliyyətindən narazılıq edirlər. Onların sözlərinə görə, həmin yoldan istifadə edən iritonnajlı yük maşınları sakinlər, xüsusilə uşaqlar və yaşlılar üçün ciddi təhlükə yaradır. Sakinlər bildiriblər ki, məhəllədaxili yolda yük maşınlarının hərəkəti səbəbindən avtobuslar dayanacaqda saxlaya bilmir. Bu da nəqliyyatın hərəkətində və gündəlik gediş-gəlişdə müxtəlif problemlərə yol açır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sumqayıt #YükMaşınları #Təhlükəsizlik",
+  "caption": "Sumqayıt sakinləri alternativ yoldakı iritonnajlı yük maşınlarından narazıdırlar\n\nSumqayıt şəhəri, \"Stansiya Sumqayıt\" yaşayış massivinin sakinləri alternativ yolun fəaliyyətindən narazılıq edirlər. Onların sözlərinə görə, həmin yoldan istifadə edən iritonnajlı yük maşınları sakinlər, xüsusilə uşaqlar və yaşlılar üçün ciddi təhlükə yaradır. Sakinlər bildiriblər ki, məhəllədaxili yolda yük maşınlarının hərəkəti səbəbindən avtobuslar dayanacaqda saxlaya bilmir. Bu da nəqliyyatın hərəkətində və gündəlik gediş-gəlişdə müxtəlif problemlərə yol açır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/660\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sumqayıt #YükMaşınları #Təhlükəsizlik",
   "tg_caption": "🚨 Sumqayıt şəhəri, \"Stansiya Sumqayıt\" yaşayış massivinin sakinləri alternativ yolun fəaliyyətindən narazıdırlar.\n\nOnların sözlərinə görə, bu yoldan istifadə edən iritonnajlı yük maşınları sakinlərin həyatı üçün ciddi təhlükə yaradır. Vətəndaşlar qeyd ediblər ki, həmin nəqliyyat vasitələri üçün magistral yol mövcuddur, lakin onlar məhəllədaxili yoldan istifadə edirlər.\n\nİri yük maşınlarının hərəkəti uşaqlar və yaşlı insanlar üçün təhlükə törədir. Ərazidə avtobus dayanacağı olsa da, bu səbəbdən avtobuslar orada dayana bilmir ki, bu da nəqliyyatın hərəkətində çətinliklər yaradır.",
   "custom_source": "",
   "src_name": "Baku TV",
@@ -16517,7 +16526,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-065709-04-r.jpg"
+  "cover": "20261217-065709-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/660",
+  "published_at": "2026-12-17T03:13:48.854645+00:00",
+  "instagram_id": "17961996741311677",
+  "permalink": "https://www.instagram.com/reel/DhCL55-RNQ_/"
  },
  {
   "created": "2026-12-17T03:05:31.314865+00:00",
