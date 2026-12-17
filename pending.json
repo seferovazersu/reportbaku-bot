@@ -8924,7 +8924,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 86,
+  "count": 87,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17442,24 +17442,29 @@
  },
  {
   "created": "2026-12-17T20:34:39.589985+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Qax və Qəbələ rayonlarının bir hissəsində qaz olmayacaq",
   "summary": "Təmir işləri ilə əlaqədar dekabrın 18-də Qax və Qəbələ rayonlarının bəzi ərazilərində qaz təchizatı dayandırılacaq. Fasilə işlər yekunlaşanadək davam edəcək.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Sabah Qax və Qəbələ rayonlarının bir hissəsində qaz olmayacaq\n\nSabah Qax və Qəbələ rayonlarının bir hissəsində qaz təchizatında fasilə yaranacaq. Buna səbəb aparılacaq təmir işləridir.\n\nDekabrın 18-də saat 13:00-dan etibarən işlər yekunlaşanadək Qax rayonunun Qaxbaş kəndinin bir hissəsi qazsız qalacaq. Eyni tarixdə saat 10:00-dan başlayaraq isə Qəbələ şəhərinin Nəsimi küçəsində qaz təchizatı dayandırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qax #Qəbələ #qaz",
+  "caption": "Sabah Qax və Qəbələ rayonlarının bir hissəsində qaz olmayacaq\n\nSabah Qax və Qəbələ rayonlarının bir hissəsində qaz təchizatında fasilə yaranacaq. Buna səbəb aparılacaq təmir işləridir.\n\nDekabrın 18-də saat 13:00-dan etibarən işlər yekunlaşanadək Qax rayonunun Qaxbaş kəndinin bir hissəsi qazsız qalacaq. Eyni tarixdə saat 10:00-dan başlayaraq isə Qəbələ şəhərinin Nəsimi küçəsində qaz təchizatı dayandırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/686\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Qax #Qəbələ #qaz",
   "tg_caption": "🚨 Sabah Qax və Qəbələ rayonlarının bir hissəsində təmir işləri ilə əlaqədar qaz təchizatında müvəqqəti fasilə yaranacaq.\n\nDekabrın 18-də saat 13:00-dan işlər yekunlaşanadək Qax rayonunun Qaxbaş kəndinin bir hissəsinin qaz təchizatı dayandırılacaq. Həmçinin həmin tarixdə saat 10:00-dan etibarən Qəbələ şəhərinin Nəsimi küçəsində də qaz olmayacaq. Fasilə işlər başa çatanadək davam edəcək.",
   "custom_source": "",
   "src_name": "",
   "id": "20261218-003404-u-p",
   "kind": "post",
-  "image": "posts/20261218-003404-u-p.jpg"
+  "image": "posts/20261218-003404-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/686",
+  "published_at": "2026-12-17T20:35:21.841502+00:00",
+  "instagram_id": "18435818935151875",
+  "permalink": "https://www.instagram.com/p/DhEDIxeo7fA/"
  },
  {
   "created": "2026-12-17T20:34:39.589985+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Qax və Qəbələ rayonlarının bir hissəsində qaz olmayacaq",
   "summary": "Təmir işləri ilə əlaqədar dekabrın 18-də Qax və Qəbələ rayonlarının bəzi ərazilərində qaz təchizatı dayandırılacaq. Fasilə işlər yekunlaşanadək davam edəcək.",
@@ -17472,6 +17477,10 @@
   "src_name": "",
   "id": "20261218-003404-u-s",
   "kind": "story",
-  "image": "posts/20261218-003404-u-s.jpg"
+  "image": "posts/20261218-003404-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T20:35:41.317785+00:00",
+  "instagram_id": "18122863259076339",
+  "permalink": ""
  }
 ]
