@@ -17156,7 +17156,7 @@
  },
  {
   "created": "2026-12-17T17:36:05.547279+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin edilib",
   "summary": "Tariyel Mirzəyev müdafiə sənayesi nazirinin müavini təyin olunub. Bu barədə məlumat açıqlanıb.",
@@ -17169,6 +17169,10 @@
   "src_name": "",
   "id": "20261217-213545-u-s",
   "kind": "story",
-  "image": "posts/20261217-213545-u-s.jpg"
+  "image": "posts/20261217-213545-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T17:37:07.561544+00:00",
+  "instagram_id": "18136858231828098",
+  "permalink": ""
  }
 ]
