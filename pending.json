@@ -10288,7 +10288,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 62,
+  "count": 64,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16785,14 +16785,14 @@
  },
  {
   "created": "2026-12-17T03:21:27.153211+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Latviya yollarındakı Rusiya və Belarus şəhərlərinin adları silinəcək",
   "summary": "Latviya hakimiyyəti yol nişanlarından Rusiya və Belarus şəhərlərinin adlarını yığışdırmağı planlaşdırır. Dəyişikliklərin təxmini dəyəri 120 min avro qiymətləndirilir.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/401514",
   "sensitive": false,
-  "caption": "Latviya yollarındakı Rusiya və Belarus şəhərlərinin adları silinəcək\n\nLatviya hakimiyyəti ölkə yollarındakı yol nişanlarından Rusiya və Belarus şəhərlərinin adlarını çıxarmağı planlaşdırır. Nazirlər Kabineti tərəfindən təsdiqlənməli olan sənədə əsasən, dövlət yollarında belə 235 göstərici aşkar edilib. Adların ya zolaqlanması, ya da nişanların tamamilə dəyişdirilməsi nəzərdə tutulur. İşlərin təxmini dəyəri 120 min avro həcmində qiymətləndirilir. Nəqliyyat naziri Krişs Lipşans bildirib ki, dəyişikliklər ilk növbədə yol hərəkəti təhlükəsizliyi tələbləri nəzərə alınmaqla həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Latviya #YolNişanları #DünyaXəbərləri #Rusiya",
+  "caption": "Latviya yollarındakı Rusiya və Belarus şəhərlərinin adları silinəcək\n\nLatviya hakimiyyəti ölkə yollarındakı yol nişanlarından Rusiya və Belarus şəhərlərinin adlarını çıxarmağı planlaşdırır. Nazirlər Kabineti tərəfindən təsdiqlənməli olan sənədə əsasən, dövlət yollarında belə 235 göstərici aşkar edilib. Adların ya zolaqlanması, ya da nişanların tamamilə dəyişdirilməsi nəzərdə tutulur. İşlərin təxmini dəyəri 120 min avro həcmində qiymətləndirilir. Nəqliyyat naziri Krişs Lipşans bildirib ki, dəyişikliklər ilk növbədə yol hərəkəti təhlükəsizliyi tələbləri nəzərə alınmaqla həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/661\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Latviya #YolNişanları #DünyaXəbərləri #Rusiya",
   "tg_caption": "🌍 Latviya hakimiyyəti ölkə yollarındakı yol nişanlarından Rusiya və Belarus şəhərlərinin adlarını yığışdırmağı planlaşdırır.\n\nBaltic News Network nəşrinə istinadən xəbər verilir ki, Nazirlər Kabineti tərəfindən təsdiqlənməli olan Nəqliyyat Nazirliyinin dəqiqləşdirilmiş məruzəsinə əsasən, dövlət yollarında belə 235 göstərici aşkar edilib. Yaşayış məntəqələrinin adlarının yapışqanlı lentlə örtülməsi və ya nişanların tamamilə dəyişdirilməsi nəzərdə tutulur. İşlərin təxmini dəyəri 120 min avro qiymətləndirilir.\n\nNəqliyyat naziri Krişs Lipşans bildirib ki, dəyişikliklər ilk növbədə yol hərəkəti təhlükəsizliyi tələbləri nəzərə alınmaqla həyata keçiriləcək. Prosesin hökumət tərəfindən məruzə təsdiqləndikdən sonra ən geci yeddi ay ərzində başa çatdırılması planlaşdırılır. Bundan başqa, Riqa və Daugavpilsin bələdiyyə yollarında da oxşar 83 nişan aşkar edilib.",
   "custom_source": "",
   "src_name": "Haqqin.az",
@@ -16807,11 +16807,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-071718-03-r.jpg"
+  "cover": "20261217-071718-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/661",
+  "published_at": "2026-12-17T03:25:43.582967+00:00",
+  "instagram_id": "18021660713746932",
+  "permalink": "https://www.instagram.com/reel/DhCNRp7Bec1/"
  },
  {
   "created": "2026-12-17T03:21:27.153211+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Latviya yollarındakı Rusiya və Belarus şəhərlərinin adları silinəcək",
   "summary": "Latviya hakimiyyəti yol nişanlarından Rusiya və Belarus şəhərlərinin adlarını yığışdırmağı planlaşdırır. Dəyişikliklərin təxmini dəyəri 120 min avro qiymətləndirilir.",
@@ -16824,18 +16829,22 @@
   "src_name": "Haqqin.az",
   "id": "20261217-071718-03-r-st",
   "kind": "story",
-  "image": "posts/20261217-071718-03-r-st.jpg"
+  "image": "posts/20261217-071718-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:25:56.082196+00:00",
+  "instagram_id": "18060244055811830",
+  "permalink": ""
  },
  {
   "created": "2026-12-17T03:22:00.962456+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Amerika Birləşmiş Ştatlarında neft-kimya müəssisəsində partlayış qeydə alınıb",
   "summary": "ABŞ-nin Texas əyalətinin Çennelvyu yaşayış məntəqəsindəki neft-kimya zavodunda partlayış baş verib və alovlanma qeydə alınıb. Bu hadisə üzündən təhsil müəssisələrinin işi dayandırılıb, həmçinin yollar bağlanıb.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/dunya/abs-de-neft-kimya-kompleksinde-guclu-partlayis-mekteblerin-fealiyyeti-dayandirildi-yol-baglandi-foto-video",
   "sensitive": true,
-  "caption": "Amerika Birləşmiş Ştatlarında neft-kimya müəssisəsində partlayış qeydə alınıb\n\nABŞ-nin Texas ştatının Çennelvyu şəhərində yerləşən neft-kimya müəssisəsində partlayış və şiddətli yanğın baş qaldırıb. Qəza ilə əlaqədar həmin ərazidə yerləşən məktəblərin işi dayandırılıb. Bununla yanaşı, təhlükəsizlik tədbirləri çərçivəsində yollar hərəkətə bağlandığı bildirilib. Partlayışın səbəbləri və vurduğu zərər barədə təhqiqat işləri aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ABŞ #Texas #partlayış",
+  "caption": "Amerika Birləşmiş Ştatlarında neft-kimya müəssisəsində partlayış qeydə alınıb\n\nABŞ-nin Texas ştatının Çennelvyu şəhərində yerləşən neft-kimya müəssisəsində partlayış və şiddətli yanğın baş qaldırıb. Qəza ilə əlaqədar həmin ərazidə yerləşən məktəblərin işi dayandırılıb. Bununla yanaşı, təhlükəsizlik tədbirləri çərçivəsində yollar hərəkətə bağlandığı bildirilib. Partlayışın səbəbləri və vurduğu zərər barədə təhqiqat işləri aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/662\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ABŞ #Texas #partlayış",
   "tg_caption": "🚨 ABŞ-nin Texas ştatının Çennelvyu şəhərində yerləşən \"LyondellBasell\" şirkətinə məxsus neft-kimya kompleksində partlayış və güclü yanğın qeydə alınıb. Qəza səbəbindən ərazidə təhlükəsizlik tədbirləri gücləndirilib. Məktəblərin fəaliyyəti müvəqqəti olaraq dayandırılıb, nəqliyyatın hərəkəti üçün yollar bağlanıb. Hadisənin fəsadlarının aradan qaldırılması istiqamətində işlər görülür.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -16855,11 +16864,16 @@
    }
   ],
   "cover": "20261217-071718-04-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIYn2sjVNJYf1Q9Jjl1ZxeTD497H_INAAJrtQACVIMYSSBVJCwVBqtMPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIYn2sjVNJYf1Q9Jjl1ZxeTD497H_INAAJrtQACVIMYSSBVJCwVBqtMPQQ",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/662",
+  "published_at": "2026-12-17T03:27:04.544699+00:00",
+  "instagram_id": "17917612290485893",
+  "permalink": "https://www.instagram.com/reel/DhCNYkuqG5n/"
  },
  {
   "created": "2026-12-17T03:22:00.962456+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Amerika Birləşmiş Ştatlarında neft-kimya müəssisəsində partlayış qeydə alınıb",
   "summary": "ABŞ-nin Texas əyalətinin Çennelvyu yaşayış məntəqəsindəki neft-kimya zavodunda partlayış baş verib və alovlanma qeydə alınıb. Bu hadisə üzündən təhsil müəssisələrinin işi dayandırılıb, həmçinin yollar bağlanıb.",
@@ -16872,6 +16886,10 @@
   "src_name": "Oxu.az",
   "id": "20261217-071718-04-r-st",
   "kind": "story",
-  "image": "posts/20261217-071718-04-r-st.jpg"
+  "image": "posts/20261217-071718-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:27:16.304648+00:00",
+  "instagram_id": "18015034493810146",
+  "permalink": ""
  }
 ]
