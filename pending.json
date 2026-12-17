@@ -16882,5 +16882,31 @@
   "id": "20261217-131532-u-s",
   "kind": "story",
   "image": "posts/20261217-131532-u-s.jpg"
+ },
+ {
+  "id": "20261217-140104-u",
+  "kind": "news",
+  "created": "2026-12-17T10:01:04.722890+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ödənişli avtomagistraldan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur\n\nİnzibati Xətalar Məcəlləsinə təklif olunan dəyişikliyə görə ödənişli avtomagistrallardan qaydaya uyğun ödəniş etmədən istifadəyə görə cərimə 100 manat ola bilər. Layihədə ödənişsiz gediş hüququ olmayan sürücülərin bu istifadəçilər üçün ayrılmış xidməti keçid zolağından istifadəsinə görə də 100 manat cərimə nəzərdə tutulur.\n\nHazırda müvafiq maddə üzrə cərimə 150 manatdır. Dəyişikliyin 2027-ci il iyunun 1-dən qüvvəyə minməsi nəzərdə tutulur.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIY0GsjspjAE_Nw3Knjz_I_FMWYnslLAAI_JWsbVIMYScdPlQiu7kceAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ödənişli avtomagistraldan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur\n\nİ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ödənişli avtomagistraldan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur\n\nİnzibati Xətalar Məcəlləsinə tə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
