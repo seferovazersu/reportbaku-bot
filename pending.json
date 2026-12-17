@@ -16535,7 +16535,7 @@
  },
  {
   "created": "2026-12-17T03:05:31.314865+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sumqayıt sakinləri alternativ yoldakı iritonnajlı yük maşınlarından narazıdırlar",
   "summary": "Sumqayıtın \"Stansiya Sumqayıt\" yaşayış massivinin sakinləri alternativ yoldan istifadə edən iritonnajlı yük maşınlarının təhlükə yaratdığını bildiriblər. Vətəndaşlar məhəllədaxili yolda hərəkətin çətinləşdiyini və avtobusların dayanacaqda dayana bilmədiyini qeyd ediblər.",
@@ -16548,6 +16548,10 @@
   "src_name": "Baku TV",
   "id": "20261217-065709-04-r-st",
   "kind": "story",
-  "image": "posts/20261217-065709-04-r-st.jpg"
+  "image": "posts/20261217-065709-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:14:14.074541+00:00",
+  "instagram_id": "17966417474999463",
+  "permalink": ""
  }
 ]
