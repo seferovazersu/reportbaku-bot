@@ -7522,10 +7522,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-17",
   "warn80": true,
@@ -17026,26 +17024,76 @@
   "id": "20261217-185319-u",
   "kind": "news",
   "created": "2026-12-17T14:53:19.251567+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın altında gizlədilən zərin yerini təxmin etməyi bacarıb.\nMənbə oxu.az",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb",
+  "summary": "GPT-6.3 Astra süni intellekt sisteminin təzə bacarığı maraq doğurub. Proqram stəkanın altında saxlanılan zərin yerini tapmağı bacarıb.",
+  "caption_text": "GPT-6.3 Astra süni intellekt sisteminin maraqlı xüsusiyyəti diqqət mərkəzindədir. Proqram stəkanın alt trajetória gizlədilən zərin yerini müəyyənləşdirə bilib. Sözügedən yenilik süni intellekt sahəsinin tərəqqisində önəmli məqamlardandır.",
+  "voiceover": "GPT-6.3 Astra süni intellekt sisteminin yeni bacarığı diqqət çəkib. Proqram stəkanın altında gizlədilən zərin yerini təxmin etməyi bacarıb.",
+  "hashtags": [
+   "#Süniİntellekt",
+   "#Texnologiya",
+   "#Astra"
+  ],
+  "highlight": [
+   "GPT-6.3 Astra"
+  ],
+  "source_note": "",
+  "source_title": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın altında gizlədilən zərin yerini",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "💻 GPT-6.3 Astra süni intellekt sisteminin təzə və maraqlı bacarığı diqqət çəkib. Nəticələrə əsasən, proqram stəkanın altında gizlədilən zərin yerini dəqiqliklə təxmin edə bilib. Belə imkanlar süni intellekt texnologiyalarının gücünün artdığını nümayiş etdirir.",
+  "custom_source": "Mənbə: oxu.az"
+ },
+ {
+  "created": "2026-12-17T14:54:11.549292+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb",
+  "summary": "GPT-6.3 Astra süni intellekt sisteminin təzə bacarığı maraq doğurub. Proqram stəkanın altında saxlanılan zərin yerini tapmağı bacarıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb\n\nGPT-6.3 Astra süni intellekt sisteminin maraqlı xüsusiyyəti diqqət mərkəzindədir. Proqram stəkanın alt trajetória gizlədilən zərin yerini müəyyənləşdirə bilib. Sözügedən yenilik süni intellekt sahəsinin tərəqqisində önəmli məqamlardandır.\n\nReportBaku, oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Süniİntellekt #Astra",
+  "tg_caption": "💻 GPT-6.3 Astra süni intellekt sisteminin təzə və maraqlı bacarığı diqqət çəkib. Nəticələrə əsasən, proqram stəkanın altında gizlədilən zərin yerini dəqiqliklə təxmin edə bilib. Belə imkanlar süni intellekt texnologiyalarının gücünün artdığını nümayiş etdirir.",
+  "custom_source": "Mənbə: oxu.az",
+  "src_name": "oxu.az",
+  "id": "20261217-185319-u-r",
+  "kind": "reel",
+  "video": "20261217-185319-u-r.mp4",
+  "voiceover": "GPT-6.3 Astra süni intellekt sisteminin yeni bacarığı diqqət çəkib. Proqram stəkanın altında gizlədilən zərin yerini təxmin etməyi bacarıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIZFWsj91IZxqSAxRupO66PUGYhoc5mAAICpAAC_8ohSUliwg4tCaYaPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın a",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261217-185319-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T14:54:11.549292+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb",
+  "summary": "GPT-6.3 Astra süni intellekt sisteminin təzə bacarığı maraq doğurub. Proqram stəkanın altında saxlanılan zərin yerini tapmağı bacarıb.",
   "source_note": "",
-  "source_title": "GPT-6.3 Astra süni intellekt modelinin maraqlı qabiliyyəti diqqət çəkib.\n\nModel fincanın altında gizlədilən zərin yerini",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb\n\nGPT-6.3 Astra süni intellekt sisteminin maraqlı xüsusiyyəti diqqət mərkəzindədir. Proqram stəkanın alt trajetória gizlədilən zərin yerini müəyyənləşdirə bilib. Sözügedən yenilik süni intellekt sahəsinin tərəqqisində önəmli məqamlardandır.\n\nReportBaku, oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Süniİntellekt #Astra",
+  "tg_caption": "💻 GPT-6.3 Astra süni intellekt sisteminin təzə və maraqlı bacarığı diqqət çəkib. Nəticələrə əsasən, proqram stəkanın altında gizlədilən zərin yerini dəqiqliklə təxmin edə bilib. Belə imkanlar süni intellekt texnologiyalarının gücünün artdığını nümayiş etdirir.",
+  "custom_source": "Mənbə: oxu.az",
+  "src_name": "oxu.az",
+  "id": "20261217-185319-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-185319-u-r-st.jpg"
  }
 ]
