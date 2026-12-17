@@ -16946,5 +16946,31 @@
   "id": "20261217-182651-u-s",
   "kind": "story",
   "image": "posts/20261217-182651-u-s.jpg"
+ },
+ {
+  "id": "20261217-184546-u",
+  "kind": "news",
+  "created": "2026-12-17T14:45:46.136769+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Şabranda ödənişli yolda iki yük avtomobili toqquşub, bir nəfər xəsarət alıb.\n\nRusiya vətəndaşının idarə etdiyi “Volvo” ilə Elmin Eminovun idarə etdiyi “Mercedes-Benz Atego” markalı yük avtomobilləri toqquşub.\n\nNəticədə Elmin Eminov müxtəlif dərəcəli bədən xəsarətləri alaraq Şabran Rayon Mərkəzi Xəstəxanasına müraciət edib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZEWsj9Wju4VZcn1XRZ1HbPjyKjbf9AALHH2sb_8ohSSbBxzCbKgdBAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Şabranda ödənişli yolda iki yük avtomobili toqquşub, bir nəfər xəsarət alıb.\n\nRusiya vətən",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Şabranda ödənişli yolda iki yük avtomobili toqquşub, bir nəfər xəsarət alıb.\n\nRusiya vətəndaşının idarə etdiyi “Volvo” i",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
