@@ -17383,7 +17383,7 @@
  },
  {
   "created": "2026-12-17T17:46:03.955092+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu",
   "summary": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin edilib. O, həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
@@ -17396,6 +17396,10 @@
   "src_name": "",
   "id": "20261217-214501-u-s",
   "kind": "story",
-  "image": "posts/20261217-214501-u-s.jpg"
+  "image": "posts/20261217-214501-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T17:47:27.479876+00:00",
+  "instagram_id": "18173817649483931",
+  "permalink": ""
  }
 ]
