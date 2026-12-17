@@ -17179,26 +17179,70 @@
   "id": "20261217-213732-u",
   "kind": "news",
   "created": "2026-12-17T17:37:32.511706+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIZIGskHdtAGAFPrlJsjrC_4JaLRWJEAAKEpQAC_8ohSStl0jGHM2fSPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür",
+  "summary": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "caption_text": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "voiceover": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T17:38:05.195832+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür",
+  "summary": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür\n\nYağan güclü qardan sonra Naxçıvan şəhəri belə görünür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-213732-u-r",
+  "kind": "reel",
+  "video": "20261217-213732-u-r.mp4",
+  "voiceover": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZIGskHdtAGAFPrlJsjrC_4JaLRWJEAAKEpQAC_8ohSStl0jGHM2fSPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261217-213732-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T17:38:05.195832+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür",
+  "summary": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür\n\nYağan güclü qardan sonra Naxçıvan şəhəri belə görünür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yağan güclü qardan sonra Naxçıvan şəhəri belə görünür.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-213732-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-213732-u-r-st.jpg"
  }
 ]
