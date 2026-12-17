@@ -17003,7 +17003,7 @@
  },
  {
   "created": "2026-12-17T14:47:40.785993+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şabranda ödənişli yolda iki yük avtomobili toqquşub, bir nəfər xəsarət alıb",
   "summary": "Şabranda ödənişli yolda iki yük avtomobili toqquşub, bir nəfər xəsarət alıb.\n\nRusiya vətəndaşının idarə etdiyi “Volvo” ilə Elmin Eminovun idarə etdiyi “Mercedes-Benz Atego” markalı yük avtomobilləri toqquşub.\n\nNəticədə Elmin Eminov müxtəlif dərəcəli bədən xəsarətləri alaraq Şabra",
@@ -17016,6 +17016,10 @@
   "src_name": "",
   "id": "20261217-184546-u-r-st",
   "kind": "story",
-  "image": "posts/20261217-184546-u-r-st.jpg"
+  "image": "posts/20261217-184546-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T14:52:52.409993+00:00",
+  "instagram_id": "18020434685966453",
+  "permalink": ""
  }
 ]
