@@ -9520,7 +9520,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 71,
+  "count": 72,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16731,14 +16731,14 @@
  },
  {
   "created": "2026-12-17T11:42:30.370031+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda yollarda sürət hədləri dəyişdirilir",
   "summary": "Azərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda avtomobillərin maksimal hərəkət sürəti dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi endirilir, avtomagistrallarda isə artırılır.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568873/azerbaycanda-yollarda-suret-hedleri-deyisdirilir.html",
   "sensitive": false,
-  "caption": "Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yollarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Məsələ Milli Məclisdə müzakirə edilib. Qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi saatda 60 kilometrdən 50 kilometrə endirilir. Ödənişsiz avtomagistrallarda isə minik və yüngül yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #SürətHəddi #MilliMəclis #Avtomobil",
+  "caption": "Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yollarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Məsələ Milli Məclisdə müzakirə edilib. Qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi saatda 60 kilometrdən 50 kilometrə endirilir. Ödənişsiz avtomagistrallarda isə minik və yüngül yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/672\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #SürətHəddi #MilliMəclis #Avtomobil",
   "tg_caption": "🚗 Azərbaycanda yollarda sürət hədləri dəyişdirilir\n\nAzərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda nəqliyyat vasitələrinin maksimal hərəkət sürəti dəyişdirilir. Bununla bağlı \"Yol hərəkəti haqqında\" yeni qanun layihəsi Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirəyə çıxarılıb.\n\nLayihəyə əsasən, yaşayış məntəqələrində nəqliyyat vasitələri saatda 50 kilometrdən, yaşayış zonalarında və bitişik ərazilərdə isə saatda 20 kilometrdən çox olmayan sürətlə hərəkət etməlidirlər. Qüvvədə olan qanunda yaşayış məntəqələrində sürət həddi saatda 60 kilometr nəzərdə tutulur.\n\nBundan əlavə, ödənişsiz avtomagistrallarda minik avtomobilləri və kütləsi 3500 kiloqramdan artıq olmayan yük avtomobilləri üçün sürət həddi saatda 110 kilometrdən 120 kilometrə qaldırılacaq. Yaşayış məntəqələrindən kənarda həmin nəqliyyat vasitələri ödənişsiz avtomagistrallarda saatda 120 kilometrdən, ödənişli avtomagistralla",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -16753,11 +16753,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-151939-01-r.jpg"
+  "cover": "20261217-151939-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/672",
+  "published_at": "2026-12-17T11:52:23.627408+00:00",
+  "instagram_id": "18445078615181111",
+  "permalink": "https://www.instagram.com/reel/DhDHQRIhLUL/"
  },
  {
   "created": "2026-12-17T11:42:30.370031+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda yollarda sürət hədləri dəyişdirilir",
   "summary": "Azərbaycanda yaşayış məntəqələrində və ödənişsiz avtomagistrallarda avtomobillərin maksimal hərəkət sürəti dəyişdirilir. Milli Məclisdə müzakirə edilən yeni qanun layihəsinə əsasən, yaşayış məntəqələrində sürət həddi endirilir, avtomagistrallarda isə artırılır.",
@@ -16770,6 +16775,10 @@
   "src_name": "Metbuat.az",
   "id": "20261217-151939-01-r-st",
   "kind": "story",
-  "image": "posts/20261217-151939-01-r-st.jpg"
+  "image": "posts/20261217-151939-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T11:52:35.068839+00:00",
+  "instagram_id": "18131627728867215",
+  "permalink": ""
  }
 ]
