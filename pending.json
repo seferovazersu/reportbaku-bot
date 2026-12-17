@@ -16275,5 +16275,35 @@
   "published_at": "2026-12-16T19:21:13.211265+00:00",
   "instagram_id": "18141304270660781",
   "permalink": ""
+ },
+ {
+  "id": "20261217-064000-u",
+  "kind": "news",
+  "created": "2026-12-17T02:40:00.214667+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Filippinin paytaxtı Manilada dekabrın 16-da \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi keçirilib. Müsabiqənin qalibi avstraliyalı Helena Ristevski olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYa2sjS2wHoNT8jez653IusUkssQquAAJLtQACVIMYSfAlrqHLX9YmPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIYbGsjS3B3zzA0PCrFzJsjo82d-tSIAAJNtQACVIMYSXmNZruKwwO8PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Filippinin paytaxtı Manilada dekabrın 16-da \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Filippinin paytaxtı Manilada dekabrın 16-da \"Miss Yer Kürəsi 2026\" gözəllik müsabiqəsinin final mərhələsi keçirilib. Müs",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
