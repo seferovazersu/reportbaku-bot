@@ -17319,5 +17319,31 @@
   "published_at": "2026-12-17T20:20:10.566936+00:00",
   "instagram_id": "17963914896266466",
   "permalink": ""
+ },
+ {
+  "id": "20261218-002315-u",
+  "kind": "news",
+  "created": "2026-12-17T20:23:15.131847+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Şəkidə ərzaq mağazasında partlayış olub.\n\nAPA-nın Şimal-qərb bürosunun məlumatına görə, hadisə səhər saat 06:00 radələrində Nəriman Nərimanov küçəsində yerləşən, Bəhram Cabbarova məxsus 30 kvadratmetrlik mağazada baş verib.\n\nPartlayış nəticəsində mağazanın dam örtüyü və avadanlıqları dağılıb. Xəsarət alan olmayıb.\n\nFaktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZPGskQ9qWbZusZAZZvnXqVS5hFx7SAAKZqgAC_8opSduzW3qVEwABpD0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Şəkidə ərzaq mağazasında partlayış olub.\n\nAPA-nın Şimal-qərb bürosunun məlumatına görə, ha",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Şəkidə ərzaq mağazasında partlayış olub.\n\nAPA-nın Şimal-qərb bürosunun məlumatına görə, hadisə səhər saat 06:00 radələri",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
