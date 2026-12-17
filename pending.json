@@ -16833,5 +16833,31 @@
   "published_at": "2026-12-17T13:53:55.543910+00:00",
   "instagram_id": "18026460845956794",
   "permalink": ""
+ },
+ {
+  "id": "20261217-180124-u",
+  "kind": "news",
+  "created": "2026-12-17T14:01:24.567182+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sürücülərin diqqətinə: dayanma və durma ilə bağlı yeni qayda\n\nAzərbaycanda nəqliyyat vasitələrinin dayanması və durması anlayışlarının fərqləndirilməsi üçün konkret vaxt həddinin müəyyən edilməsi təklif olunur.\n\n“Yol hərəkəti haqqında” yeni qanun layihəsinə əsasən, avtomobilin hərəkətinin 5 dəqiqəyədək dayandırılması dayanma, müəyyən istisnalar xaricində 5 dəqiqədən artıq hərəkətsiz qalması isə durma hesab ediləcək.\n\nSərnişinlərin minib-düşməsi, yüklərin yığılması və ya boşaldılması üçün zəruri hallarda 5 dəqiqədən artıq müddət də dayanma hesab olunacaq.\n\nHazırda qüvvədə olan qanunda dayanma və durmanın fərqləndirilməsi üçün konkret vaxt həddi müəyyən edilməyib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIY-Gsj6wABI-LXsigAAR1tzpTyuAaOzh8AAl6jAAL_yiFJjKGKyaZVfao9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sürücülərin diqqətinə: dayanma və durma ilə bağlı yeni qayda\n\nAzərbaycanda nəqliyyat vasit",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sürücülərin diqqətinə: dayanma və durma ilə bağlı yeni qayda\n\nAzərbaycanda nəqliyyat vasitələrinin dayanması və durması ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
