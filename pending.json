@@ -10288,7 +10288,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 58,
+  "count": 60,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16348,14 +16348,14 @@
  },
  {
   "created": "2026-12-17T03:04:19.043255+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hövsanda Türkiyə vətəndaşını maşın vurub",
   "summary": "Suraxanı rayonu ərazisində minik maşını piyadanı t<bos>2vərib. Ciddi xəsarət alan Türkiyə Respublikasının vətəndaşı tibb müəssisəsinə aparılıb.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/event/1381074.html",
   "sensitive": true,
-  "caption": "Hövsanda Türkiyə vətəndaşını maşın vurub\n\nPaytaxtın Suraxanı rayonunda ağır avtoqəza qeydə alınıb. Hövsan qəsəbəsində yerləşən MİDA-1 yaşayış massivinin ərazisində minik avtomobili piyadanı əzməklə vurub. Qəza nəticəsində 1973-cü ildə anadan olmuş Türkiyə vətəndaşı Çiçək Tuncay müxtəlif dərəcəli ağır bədən xəsarətləri alıb. O, təcili olaraq xəstəxanaya yola salınıb. Məsələ ilə əlaqədar olaraq Suraxanı Rayon Polis İdarəsində təhqiqat işləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hövsan #Suraxanı #YolQəzası",
+  "caption": "Hövsanda Türkiyə vətəndaşını maşın vurub\n\nPaytaxtın Suraxanı rayonunda ağır avtoqəza qeydə alınıb. Hövsan qəsəbəsində yerləşən MİDA-1 yaşayış massivinin ərazisində minik avtomobili piyadanı əzməklə vurub. Qəza nəticəsində 1973-cü ildə anadan olmuş Türkiyə vətəndaşı Çiçək Tuncay müxtəlif dərəcəli ağır bədən xəsarətləri alıb. O, təcili olaraq xəstəxanaya yola salınıb. Məsələ ilə əlaqədar olaraq Suraxanı Rayon Polis İdarəsində təhqiqat işləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/657\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hövsan #Suraxanı #YolQəzası",
   "tg_caption": "🚨 Bakı şəhəri Suraxanı rayonunda piyadanın vurulması ilə bitən ağır avtomobil qəzası baş verib.\n\nHadisə Hövsan qəsəbəsindəki MİDA-1 yaşayış kompleksinin həyətində qeydə alınıb. İdarə olunan minik maşını 1973-cü il təvəllüdlü Türkiyə vətəndaşı Çiçək Tuncayı vurub.\n\nAldığı güclü zərbədən ağır yaralanan şəxs xəstəxanaya çatdırılıb. Hüquq-mühafizə qurumları tərəfindən hadisə ilə əlaqədar Suraxanı Rayon Polis İdarəsində araşdırma aparılır.",
   "custom_source": "",
   "src_name": "Sia.az",
@@ -16370,11 +16370,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-065709-01-r.jpg"
+  "cover": "20261217-065709-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/657",
+  "published_at": "2026-12-17T03:07:16.874270+00:00",
+  "instagram_id": "17936434677165363",
+  "permalink": "https://www.instagram.com/reel/DhCLJ5xhVMx/"
  },
  {
   "created": "2026-12-17T03:04:19.043255+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hövsanda Türkiyə vətəndaşını maşın vurub",
   "summary": "Suraxanı rayonu ərazisində minik maşını piyadanı t<bos>2vərib. Ciddi xəsarət alan Türkiyə Respublikasının vətəndaşı tibb müəssisəsinə aparılıb.",
@@ -16387,18 +16392,22 @@
   "src_name": "Sia.az",
   "id": "20261217-065709-01-r-st",
   "kind": "story",
-  "image": "posts/20261217-065709-01-r-st.jpg"
+  "image": "posts/20261217-065709-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:07:37.264861+00:00",
+  "instagram_id": "18111620588339633",
+  "permalink": ""
  },
  {
   "created": "2026-12-17T03:04:45.745509+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İsmayıllıda Bəhliyan kəndinə gedən yolda çökmələr yaranıb, hərəkət məhdudlaşıb",
   "summary": "İsmayıllıda sürüşmə prosesi nəticəsində Şəbiyan-Bəhliyan yolunda çökmələr və çatlar əmələ gəlib. Problem səbəbindən ərazidə hərəkət məhdudlaşdırılıb, fəsadların aradan qaldırılması üçün tədbirlər görülür.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/veb-tv/i-smayillida-yol-cokub-hereket-mehdudlasib-vi-deo",
   "sensitive": false,
-  "caption": "İsmayıllıda Bəhliyan kəndinə gedən yolda çökmələr yaranıb, hərəkət məhdudlaşıb\n\nİsmayıllı rayonunun Şəbiyan-Bəhliyan avtomobil yolunda sürüşmə prosesi nəticəsində çökmələr yaranıb. Yolun hərəkət hissəsində iri çatlar və örtükdə qopmalar qeydə alınıb. Mövcud vəziyyətlə əlaqədar olaraq ərazidə hərəkət məhdudlaşıb. Avtomobil Yolları Dövlət Agentliyindən bildirilib ki, problemə səbəb son günlər rayonun müxtəlif ərazilərində müşahidə olunan sürüşmələrdir. Fəsadların aradan qaldırılması məqsədilə əraziyə texnika və işçi qüvvəsi cəlb olunub. Hazırda yolda çınqıl materialı ilə hamarlama işləri aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #YolÇökməsi #Xəbərlər",
+  "caption": "İsmayıllıda Bəhliyan kəndinə gedən yolda çökmələr yaranıb, hərəkət məhdudlaşıb\n\nİsmayıllı rayonunun Şəbiyan-Bəhliyan avtomobil yolunda sürüşmə prosesi nəticəsində çökmələr yaranıb. Yolun hərəkət hissəsində iri çatlar və örtükdə qopmalar qeydə alınıb. Mövcud vəziyyətlə əlaqədar olaraq ərazidə hərəkət məhdudlaşıb. Avtomobil Yolları Dövlət Agentliyindən bildirilib ki, problemə səbəb son günlər rayonun müxtəlif ərazilərində müşahidə olunan sürüşmələrdir. Fəsadların aradan qaldırılması məqsədilə əraziyə texnika və işçi qüvvəsi cəlb olunub. Hazırda yolda çınqıl materialı ilə hamarlama işləri aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/658\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #YolÇökməsi #Xəbərlər\n\nMənbə: Xəzər Xəbər",
   "tg_caption": "🚨 İsmayıllı rayonunun Şəbiyan-Bəhliyan avtomobil yolunda sürüşmə prosesi nəticəsində çökmələr, iri çatlar və örtükdə qopmalar yaranıb.\n\nKənd sakinləri bildirirlər ki, yolun bəzi hissələrində yaranan problemlər yağışlı havalarda gediş-gəlişi çətinləşdirir. Təxminən 300-400 metr məsafədə müşahidə olunan vəziyyət həm sürücüləri, həm də sakinləri narahat edir.\n\nAvtomobil Yolları Dövlət Agentliyindən bildirilib ki, son günlər rayonda müşahidə olunan sürüşmələr yola təsir göstərib. Yaranmış vəziyyətin aradan qaldırılması üçün əraziyə müvafiq texnika və işçi qüvvəsi cəlb edilib. Hazırda ərazinin çınqıl materialı ilə hamarlanması və avtomobillərin hərəkəti üçün mümkün şəraitin yaradılması istiqamətində zəruri tədbirlər görülür.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -16413,11 +16422,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-065709-02-r.jpg"
+  "cover": "20261217-065709-02-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/658",
+  "published_at": "2026-12-17T03:08:19.161752+00:00",
+  "instagram_id": "18136781740828509",
+  "permalink": "https://www.instagram.com/reel/DhCLR7mAe4N/"
  },
  {
   "created": "2026-12-17T03:04:45.745509+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İsmayıllıda Bəhliyan kəndinə gedən yolda çökmələr yaranıb, hərəkət məhdudlaşıb",
   "summary": "İsmayıllıda sürüşmə prosesi nəticəsində Şəbiyan-Bəhliyan yolunda çökmələr və çatlar əmələ gəlib. Problem səbəbindən ərazidə hərəkət məhdudlaşdırılıb, fəsadların aradan qaldırılması üçün tədbirlər görülür.",
@@ -16430,7 +16444,11 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261217-065709-02-r-st",
   "kind": "story",
-  "image": "posts/20261217-065709-02-r-st.jpg"
+  "image": "posts/20261217-065709-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T03:08:38.913598+00:00",
+  "instagram_id": "18042546908883573",
+  "permalink": ""
  },
  {
   "created": "2026-12-17T03:05:06.881037+00:00",
