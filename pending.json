@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 81,
+  "count": 82,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17289,20 +17289,25 @@
  },
  {
   "created": "2026-12-17T17:44:32.803526+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Balakəndə canlı yayımda söyüş söyən tiktokerlər saxlanıldı",
   "summary": "Balakəndə TikTok platformasında canlı yayımda qeyri-etik davranışlar sərgiləyən şəxslər polis tərəfindən saxlanılıb. Məhkəmənin qərarı ilə onlardan biri inzibati qaydada həbs olunub, digəri isə cərimələnib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Balakəndə canlı yayımda söyüş söyən tiktokerlər saxlanıldı\n\nBalakəndə sosial şəbəkələrdə qeyri-etik hərəkətlər edən şəxslərl bağlı tədbir görülüb. TikTok-da canlı yayım zamanı nalayiq ifadələr işlədən Ə.Kərimov və E.Qunduzov polis əməkdaşları tərəfindən saxlanılıblar.\n\nAraşdırmadan sonra məhkəməyə çıxarılan həmin şəxslər barəsində müvafiq qərarlar qəbul edilib. Qərara əsasən, E.Qunduzov inzibati qaydada həbs olunub, Ə.Kərimov isə cərimə ilə cəzalandirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Balakən #TikTok #Polis #Xəbərlər",
+  "caption": "Balakəndə canlı yayımda söyüş söyən tiktokerlər saxlanıldı\n\nBalakəndə sosial şəbəkələrdə qeyri-etik hərəkətlər edən şəxslərl bağlı tədbir görülüb. TikTok-da canlı yayım zamanı nalayiq ifadələr işlədən Ə.Kərimov və E.Qunduzov polis əməkdaşları tərəfindən saxlanılıblar.\n\nAraşdırmadan sonra məhkəməyə çıxarılan həmin şəxslər barəsində müvafiq qərarlar qəbul edilib. Qərara əsasən, E.Qunduzov inzibati qaydada həbs olunub, Ə.Kərimov isə cərimə ilə cəzalandirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/681\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Balakən #TikTok #Polis #Xəbərlər",
   "tg_caption": "🚨 Balakəndə TikTok-da canlı yayım zamanı qeyri-etik davranışlara yol verən şəxslər saxlanılıblar.\n\nPolis əməkdaşları tərəfindən həyata keçirilən tədbirlər nəticəsində Ə.Kərimov və E.Qunduzov saxlanılıblar.\n\nMəhkəmənin qərarına əsasən, E.Qunduzov inzibati qaydada həbs edilib, Ə.Kərimov isə cərimələnib. Hüquq-mühafizə orqanları tərəfindən sosial şəbəkələrdə qaydalara əməl olunması istiqamətində tədbirlər davam etdirilir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-214257-u-p",
   "kind": "post",
-  "image": "posts/20261217-214257-u-p.jpg"
+  "image": "posts/20261217-214257-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/681",
+  "published_at": "2026-12-17T17:45:32.032856+00:00",
+  "instagram_id": "17883184821562539",
+  "permalink": "https://www.instagram.com/p/DhDvtRoFAiR/"
  },
  {
   "created": "2026-12-17T17:44:32.803526+00:00",
@@ -17325,26 +17330,67 @@
   "id": "20261217-214501-u",
   "kind": "news",
   "created": "2026-12-17T17:45:01.392610+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nOxu.Az xəbər verir ki, \"Arpaçay\" karate klubunun vitse-prezidenti olan Cavid Əliyev Azərbaycan Karate Federasiyasının prezidenti Ülvi Quliyevin müvafiq əmrinə əsasən, federasiyanın Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZK2skH5eK2Gz1Xqs1y6Ly_pyRnZWCAAIpIWsb_8ohSfZ0IU3voRAlAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İDMAN",
+  "headline": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu",
+  "summary": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin edilib. O, həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
+  "caption_text": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin olunub. Bu barədə federasiya prezidenti Ülvi Quliyev müvafiq əmr imzalayıb. Qeyd edək ki, Cavid Əliyev eyni zamanda \"Arpaçay\" karate klubunun vitse-prezidenti fəaliyyətini davam etdirir.",
+  "voiceover": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub. Təyinat federasiya prezidenti Ülvi Quliyevin müvafiq əmrinə əsasən həyata keçirilib. Cavid Əliyev həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
+  "hashtags": [
+   "#Karate",
+   "#AzərbaycanKarateFederasiyası",
+   "#CavidƏliyev",
+   "#İdman"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olu",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Cavid Əliyev",
+   "Təşkilat Komitəsinin"
+  ],
   "source_note": "",
   "source_title": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nOxu.Az xəbər verir ki, \"",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🥋 Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nFederasiya prezidenti Ülvi Quliyevin müvafiq əmri ilə bu vəzifəyə gətirilən Cavid Əliyev həm də \"Arpaçay\" karate klubunun vitse-prezidentidir. Yeni təyinat federasiyanın təşkilati işlərinin gücləndirilməsi məqsədi daşıyır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T17:46:03.955092+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu",
+  "summary": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin edilib. O, həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu\n\nCavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin olunub. Bu barədə federasiya prezidenti Ülvi Quliyev müvafiq əmr imzalayıb. Qeyd edək ki, Cavid Əliyev eyni zamanda \"Arpaçay\" karate klubunun vitse-prezidenti fəaliyyətini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Karate #AzərbaycanKarateFederasiyası #CavidƏliyev #İdman",
+  "tg_caption": "🥋 Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nFederasiya prezidenti Ülvi Quliyevin müvafiq əmri ilə bu vəzifəyə gətirilən Cavid Əliyev həm də \"Arpaçay\" karate klubunun vitse-prezidentidir. Yeni təyinat federasiyanın təşkilati işlərinin gücləndirilməsi məqsədi daşıyır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-214501-u-p",
+  "kind": "post",
+  "image": "posts/20261217-214501-u-p.jpg"
+ },
+ {
+  "created": "2026-12-17T17:46:03.955092+00:00",
+  "status": "pending",
+  "category": "İDMAN",
+  "headline": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu",
+  "summary": "Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin edilib. O, həmçinin \"Arpaçay\" karate klubunun vitse-prezidentidir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cavid Əliyev Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olundu\n\nCavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini vəzifəsinə təyin olunub. Bu barədə federasiya prezidenti Ülvi Quliyev müvafiq əmr imzalayıb. Qeyd edək ki, Cavid Əliyev eyni zamanda \"Arpaçay\" karate klubunun vitse-prezidenti fəaliyyətini davam etdirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Karate #AzərbaycanKarateFederasiyası #CavidƏliyev #İdman",
+  "tg_caption": "🥋 Cavid Əliyev Azərbaycan Karate Federasiyasının Təşkilat Komitəsinin sədr müavini təyin olunub.\n\nFederasiya prezidenti Ülvi Quliyevin müvafiq əmri ilə bu vəzifəyə gətirilən Cavid Əliyev həm də \"Arpaçay\" karate klubunun vitse-prezidentidir. Yeni təyinat federasiyanın təşkilati işlərinin gücləndirilməsi məqsədi daşıyır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-214501-u-s",
+  "kind": "story",
+  "image": "posts/20261217-214501-u-s.jpg"
  }
 ]
