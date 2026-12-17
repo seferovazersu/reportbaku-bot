@@ -10613,7 +10613,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 56,
+  "count": 57,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16402,24 +16402,29 @@
  },
  {
   "created": "2026-12-17T02:43:45.010239+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib",
   "summary": "Vaşinqtonda şagirdlərə ölkəmizin tarixi və mədəniyyəti barədə məlumat təqdim olunub. Səfirlik dostluq əlaqələrini gücləndirməkdən məmnunluğunu ifadə edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib\n\nVaşinqton şəhərində şagirdlərə Azərbaycanla bağlı ətraflı məlumat verilib. Tədbir çərçivəsində gənclərə ölkəmizin tarixi və zəngin ənənələri tanıdılıb.\n\nAzərbaycanın ABŞ-dəki səfirliyindən bildirilib ki, məqsəd mədəniyyətlərarası anlaşmanı təşviq etməkdir. Eyni zamanda, xalqlar arasında uzunmüddətli dostluq əlaqələrinin möhkəmləndirilməsi vurğulanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Vaşinqton #ABŞ #Təhsil #Mədəniyyət",
+  "caption": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib\n\nVaşinqton şəhərində şagirdlərə Azərbaycanla bağlı ətraflı məlumat verilib. Tədbir çərçivəsində gənclərə ölkəmizin tarixi və zəngin ənənələri tanıdılıb.\n\nAzərbaycanın ABŞ-dəki səfirliyindən bildirilib ki, məqsəd mədəniyyətlərarası anlaşmanı təşviq etməkdir. Eyni zamanda, xalqlar arasında uzunmüddətli dostluq əlaqələrinin möhkəmləndirilməsi vurğulanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/655\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Vaşinqton #ABŞ #Təhsil #Mədəniyyət",
   "tg_caption": "🏫 Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib.\n\nTədbir gəncləri ölkəmizin tarixi və ənənələri ilə tanış etmək məqsədi daşıyıb. Azərbaycanın ABŞ-dəki səfirliyindən bildirilib: \"Şagirdləri Azərbaycanın tarixi və ənənələri ilə tanış etmək, mədəniyyətlərarası anlaşmanı təşviq etmək, həmçinin xalqlar arasında uzunmüddətli dostluq əlaqələrini möhkəmləndirməkdən məmnunuq\". Bu cür təşəbbüslər xalqlar arasında əlaqələrin inkişafına töhfə verir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-064202-u-p",
   "kind": "post",
-  "image": "posts/20261217-064202-u-p.jpg"
+  "image": "posts/20261217-064202-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/655",
+  "published_at": "2026-12-17T02:44:39.901636+00:00",
+  "instagram_id": "18513418555099917",
+  "permalink": "https://www.instagram.com/p/DhCIn9UDSEm/"
  },
  {
   "created": "2026-12-17T02:43:45.010239+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Vaşinqtonda şagirdlərə Azərbaycan haqqında məlumat verilib",
   "summary": "Vaşinqtonda şagirdlərə ölkəmizin tarixi və mədəniyyəti barədə məlumat təqdim olunub. Səfirlik dostluq əlaqələrini gücləndirməkdən məmnunluğunu ifadə edib.",
@@ -16432,6 +16437,10 @@
   "src_name": "",
   "id": "20261217-064202-u-s",
   "kind": "story",
-  "image": "posts/20261217-064202-u-s.jpg"
+  "image": "posts/20261217-064202-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T02:44:49.657359+00:00",
+  "instagram_id": "18119444753132818",
+  "permalink": ""
  }
 ]
