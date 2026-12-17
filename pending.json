@@ -16857,5 +16857,31 @@
   "published_at": "2026-12-17T12:34:32.920985+00:00",
   "instagram_id": "17960097174333440",
   "permalink": ""
+ },
+ {
+  "id": "20261217-171750-u",
+  "kind": "news",
+  "created": "2026-12-17T13:17:50.707469+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIY8Gsj4NLA-zS7A5y65st6-2CLC4qYAAL8ogAC_8ohSclU_LDx0OZ9PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sürücü şad xəbər. 5 dəqiqəyə qədər dayananda cərimə edilməyəcək.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
