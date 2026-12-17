@@ -9803,7 +9803,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 69,
+  "count": 70,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16852,24 +16852,29 @@
  },
  {
   "created": "2026-12-17T10:02:17.624188+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ödənişli yollardan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur",
   "summary": "İnzibati Xətalar Məcəlləsinə təklif edilən dəyişikliyə əsasən, ödənişli avtomagistrallardan qaydaya uyğun ödəniş etmədən istifadəyə görə cərimənin 100 manat olması nəzərdə tutulur. Hazırda bu məbləğ 150 manat təşkil edir və yeni qaydanın 2027-ci il iyunun 1-dən qüvvəyə minməsi planlaşdırılır.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ödənişli yollardan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur\n\nÖdənişli avtomagistrallardan ödənişsiz istifadəyə görə tətbiq olunan cərimənin məbləğinin azaldılması təklif edilir. İnzibati Xətalar Məcəlləsinə təklif olunan dəyişikliyə əsasən, bu pozuntuya görə cərimə 100 manat müəyyənləşdirilir. Layihədə həmçinin ödənişsiz gediş hüququ olmayan sürücülərin xidməti keçid zolağından istifadəsinə görə də 100 manat cərimə nəzərdə tutulur. Qeyd edək ki, hazırda bu maddə üzrə cərimə 150 manat təşkil edir. Dəyişikliyin 2027-ci il iyunun 1-dən qüvvəyə minməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #avtomagistral #cərimə #İnzibatiXətalarMəcəlləsi",
+  "caption": "Ödənişli yollardan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur\n\nÖdənişli avtomagistrallardan ödənişsiz istifadəyə görə tətbiq olunan cərimənin məbləğinin azaldılması təklif edilir. İnzibati Xətalar Məcəlləsinə təklif olunan dəyişikliyə əsasən, bu pozuntuya görə cərimə 100 manat müəyyənləşdirilir. Layihədə həmçinin ödənişsiz gediş hüququ olmayan sürücülərin xidməti keçid zolağından istifadəsinə görə də 100 manat cərimə nəzərdə tutulur. Qeyd edək ki, hazırda bu maddə üzrə cərimə 150 manat təşkil edir. Dəyişikliyin 2027-ci il iyunun 1-dən qüvvəyə minməsi gözlənilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/669\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #avtomagistral #cərimə #İnzibatiXətalarMəcəlləsi",
   "tg_caption": "💰 Ödənişli avtomagistrallardan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur. İnzibati Xətalar Məcəlləsinə edilən dəyişiklik layihəsinə əsasən, ödənişli yollardan qaydaya uyğun ödəniş etmədən istifadə edənlər üçün cərimənin 100 manat olması nəzərdə tutulur. Eyni zamanda, ödənişsiz gediş hüququ olmayan sürücülərin bu cür istifadəçilər üçün ayrılmış xidməti keçid zolağından istifadəsinə görə də 100 manat məbləğində cərimə tətbiqi planlaşdırılır. Xatırladaq ki, mövcud qanunvericiliyə görə bu maddə üzrə cərimə 150 manatdır. Təklif olunan dəyişikliyin 2027-ci il iyunun 1-dən qüvvəyə minməsi nəzərdə tutulur.",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-140104-u-p",
   "kind": "post",
-  "image": "posts/20261217-140104-u-p.jpg"
+  "image": "posts/20261217-140104-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/669",
+  "published_at": "2026-12-17T10:02:49.626254+00:00",
+  "instagram_id": "18344067475274485",
+  "permalink": "https://www.instagram.com/p/DhC6xBfDJ8u/"
  },
  {
   "created": "2026-12-17T10:02:17.624188+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ödənişli yollardan ödənişsiz istifadəyə görə cərimənin azaldılması təklif olunur",
   "summary": "İnzibati Xətalar Məcəlləsinə təklif edilən dəyişikliyə əsasən, ödənişli avtomagistrallardan qaydaya uyğun ödəniş etmədən istifadəyə görə cərimənin 100 manat olması nəzərdə tutulur. Hazırda bu məbləğ 150 manat təşkil edir və yeni qaydanın 2027-ci il iyunun 1-dən qüvvəyə minməsi planlaşdırılır.",
@@ -16882,6 +16887,10 @@
   "src_name": "",
   "id": "20261217-140104-u-s",
   "kind": "story",
-  "image": "posts/20261217-140104-u-s.jpg"
+  "image": "posts/20261217-140104-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T10:03:00.714923+00:00",
+  "instagram_id": "18186047416436569",
+  "permalink": ""
  }
 ]
