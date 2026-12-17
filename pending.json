@@ -16864,38 +16864,83 @@
   "id": "20261217-182651-u",
   "kind": "news",
   "created": "2026-12-17T14:26:51.003079+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Hal-hazırda yollardakı vəziyyət:\n\n 1. Bakı-Sumqayıt şosesi, “Xırdalan” dairəsi istiqamətində;\n 2. Bakı-Sumqayıt şosesi, “20 Yanvar” metro stansiyası istiqamətində;\n 3. Alı Mustafayev küçəsi, Ziya Bünyadov prospekti istiqamətində;\n 4. Tbilisi prospekti, İzmir küçəsi ilə kəsişmədən “20 Yanvar” metro stansiyası istiqamətində;\n 5. Tbilisi prospekti, “20 Yanvar” metro stansiyasından mərkəz istiqamətində;\n 6. Əbdülvahab Salamzadə küçəsi, Ziya Bünyadov prospekti istiqamətində;\n 7. Heydər Əliyev prospekti, əsas yol, mərkəz istiqamətində;\n 8. Heydər Əliyev prospekti, köməkçi yol, mərkəz istiqamətində;\n 9. Yusif Səfərov küçəsi, mərkəz istiqamətində;\n 10. Yusif Səfərov küçəsi, Heydər Əliyev prospekti istiqamətində;\n 11. Dənizkənarı küçəsi, Bayraq Meydanının qarşısından “Azneft” dairəsi istiqamətində;\n 12. Mikayıl Müşfiq küçəsi, “Badamdar” dairəsindən 20 nörməli məktəb-lisey istiqamətində;\n 13. Babək prospekti, mərkəz istiqamətində;\n 14. Atatürk prospekti, Ziya Bünyadov prospekti istiqamətində;\n 15. Koroğlu Rəhimov küçəsi, Ak. Həsən Əliyev küçəsi ilə kəsişmədən Heydər Əliyev prospekti istiqamətində;\n 16. Üzeyir Hacıbəyli küçəsi, Azadlıq prospekti ilə kəsişməyə qədər;\n 17. Neftçilər prospekti, Yusif Səfərov küçəsi istiqamətində;\n 18. 28 May küçəsi, Puşkin küçəsi ilə kəsişmədən Rəşid Behbudov küçəsi ilə kəsişməyə qədər;\n 19. Dilarə Əliyeva küçəsi, Puşkin küçəsi ilə kəsişmədən Rəşid Behbudov küçəsi ilə kəsişməyə qədər;\n 20. Mirzəağa Əliyev küçəsi, Səməd Vurğun küçəsi ilə kəsişməyədək;\n 21. Binəqədi şosesi, “Azadlıq prospekti” metro stansiyasından Binəqədi qəsəbəsi istiqamətində;\n 22. Şəmsi Bədəlbəyli küçəsi, “Qış parkı”nın qarşısından Mərkəzi Bank istiqamətində;\n 23. Rəşid Behbudov küçəsi, Mərkəzi Bank istiqamətində;\n 24. Bakıxanov küçəsi, İnşaatçılar prospekti ilə kəsişmədən “Dədə Qorqud” parkı istiqamətində sıxlıq müşahidə olunur.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZCWsj8Qft1lz9g8N34FeXpg8Dj4EqAAKrH2sb_8ohSexYA0hDa4fsAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZCmsj8QffbBoGRu8GruTqKDfVjnPuAAKsH2sb_8ohSb6hgb1ImwJFAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZC2sj8QcrEANvgs5PpjH0pozPJLX2AAKtH2sb_8ohSWQHPVEysvDHAQADAgADeAADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZDGsj8QcehLNhBxPq6CbYtII2ZQ5aAAKuH2sb_8ohSY7h53ECvII3AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Hal-hazırda yollardakı vəziyyət:\n\n 1. Bakı-Sumqayıt şosesi, “Xırdalan” dairəsi istiqamətin",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur",
+  "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində, eləcə də şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.",
+  "caption_text": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində, həmçinin əsas şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti və digər istiqamətlərdə yaranmış vəziyyətlə bağlı sürücülərə diqqətli olmaq tövsiyə edilir. Hərəkət intensivliyinin tənzimlənməsi istiqamətində müvafiq tədbirlər görülür. Sürücülərdən alternativ yollardan istifadə etmələri xahiş olunur.",
+  "voiceover": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı qeydə alınıb. Bakı-Sumqayıt şosesi, Tbilisi və Heydər Əliyev prospektləri istiqamətində hərəkət çətinləşib. Sürücülərdən yollardakı vəziyyəti nəzərə almaları xahiş olunur.",
+  "hashtags": [
+   "#BakıYolları",
+   "#Nəqliyyat",
+   "#Sıxlıq",
+   "#YolHərəkəti"
+  ],
+  "highlight": [
+   "nəqliyyat sıxlığı"
+  ],
   "source_note": "",
   "source_title": "Hal-hazırda yollardakı vəziyyət:\n\n 1. Bakı-Sumqayıt şosesi, “Xırdalan” dairəsi istiqamətində;\n 2. Bakı-Sumqayıt şosesi, ",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚗 Paytaxt yollarında nəqliyyat sıxlığı müşahidə olunur.\n\nHal-hazırda Bakı şəhərinin bir sıra əsas küçə, prospekt və şossetlərində avtomobillərin hərəkətində sıxlıq qeydə alınıb. Sıxlıq müşahidə olunan istiqamətlər arasında Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti, Yusif Səfərov küçəsi, Babək prospekti və digər mərkəzi küçələr yer alır. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə alaraq hərəkət istiqamətlərini öncədən müəyyənləşdirmələri və alternativ yollardan istifadə etmələri tövsiyə olunur. Yol hərəkəti təhlükəsizliyini təmin etmək üçün qaydalara əməl etmək vacibdir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T14:27:51.309673+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur",
+  "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində, eləcə də şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur\n\nPaytaxtın bir sıra mərkəzi küçə və prospektlərində, həmçinin əsas şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti və digər istiqamətlərdə yaranmış vəziyyətlə bağlı sürücülərə diqqətli olmaq tövsiyə edilir. Hərəkət intensivliyinin tənzimlənməsi istiqamətində müvafiq tədbirlər görülür. Sürücülərdən alternativ yollardan istifadə etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıYolları #Nəqliyyat #Sıxlıq #YolHərəkəti",
+  "tg_caption": "🚗 Paytaxt yollarında nəqliyyat sıxlığı müşahidə olunur.\n\nHal-hazırda Bakı şəhərinin bir sıra əsas küçə, prospekt və şossetlərində avtomobillərin hərəkətində sıxlıq qeydə alınıb. Sıxlıq müşahidə olunan istiqamətlər arasında Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti, Yusif Səfərov küçəsi, Babək prospekti və digər mərkəzi küçələr yer alır. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə alaraq hərəkət istiqamətlərini öncədən müəyyənləşdirmələri və alternativ yollardan istifadə etmələri tövsiyə olunur. Yol hərəkəti təhlükəsizliyini təmin etmək üçün qaydalara əməl etmək vacibdir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-182651-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261217-182651-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261217-182651-u-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261217-182651-u-c3.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261217-182651-u-c4.jpg"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-17T14:27:51.309673+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur",
+  "summary": "Paytaxtın bir sıra mərkəzi küçə və prospektlərində, eləcə də şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Paytaxtın əsas küçə və prospektlərində nəqliyyat sıxlığı müşahidə olunur\n\nPaytaxtın bir sıra mərkəzi küçə və prospektlərində, həmçinin əsas şose yollarda nəqliyyat vasitələrinin hərəkətində sıxlıq qeydə alınıb. Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti və digər istiqamətlərdə yaranmış vəziyyətlə bağlı sürücülərə diqqətli olmaq tövsiyə edilir. Hərəkət intensivliyinin tənzimlənməsi istiqamətində müvafiq tədbirlər görülür. Sürücülərdən alternativ yollardan istifadə etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıYolları #Nəqliyyat #Sıxlıq #YolHərəkəti",
+  "tg_caption": "🚗 Paytaxt yollarında nəqliyyat sıxlığı müşahidə olunur.\n\nHal-hazırda Bakı şəhərinin bir sıra əsas küçə, prospekt və şossetlərində avtomobillərin hərəkətində sıxlıq qeydə alınıb. Sıxlıq müşahidə olunan istiqamətlər arasında Bakı-Sumqayıt şosesi, Tbilisi prospekti, Heydər Əliyev prospekti, Yusif Səfərov küçəsi, Babək prospekti və digər mərkəzi küçələr yer alır. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə alaraq hərəkət istiqamətlərini öncədən müəyyənləşdirmələri və alternativ yollardan istifadə etmələri tövsiyə olunur. Yol hərəkəti təhlükəsizliyini təmin etmək üçün qaydalara əməl etmək vacibdir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-182651-u-s",
+  "kind": "story",
+  "image": "posts/20261217-182651-u-s.jpg"
  }
 ]
