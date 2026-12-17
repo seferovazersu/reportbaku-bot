@@ -9870,7 +9870,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 64,
+  "count": 66,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16544,14 +16544,14 @@
  },
  {
   "created": "2026-12-17T08:54:10.971612+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Tramp Cefri Epşteynin işi üzrə qanun layihəsinə veto qoyub",
   "summary": "ABŞ Prezidenti Donald Tramp Cefri Epşteynin işi üzrə sənədlərin əlavə açıqlanmasını nəzərdə tutan qanun layihəsinə veto qoyub. O, sənədin Konstitusiyaya zidd olduğunu və zərərçəkənlərin şəxsi həyatına təsir edə biləcəyini bildirib.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1882291.html",
   "sensitive": false,
-  "caption": "Tramp Cefri Epşteynin işi üzrə qanun layihəsinə veto qoyub\n\nABŞ Prezidenti Donald Tramp maliyyəçi Cefri Epşteynin işi üzrə əlavə sənədlərin açıqlanmasını nəzərdə tutan qanun layihəsinə veto qoyub. Tramp veto qərarını Konqresə ünvanladığı məktubda əsaslandıraraq sənədi Konstitusiyaya zidd adlandırıb. O qeyd edib ki, Ədliyyə Nazirliyi artıq iş üzrə 3,5 milyondan çox səhifə sənəd dərc edib və əlavə açıqlamalar zərərçəkənlərin şəxsi həyatının toxunulmazlığı hüququnu poza bilər. Həmçinin əlavə tələblərin nazirliyin resurslarını cinayətkarlıqla mübarizədən yayındıracağı qeyd olunub. Qanun layihəsi əvvəl Nümayəndələr Palatasında və Senatda qəbul edilmişdi. Konqres prezident vetosunu aradan qaldırmaq üçün sənədi hər iki palatada azı üçdəiki səs çoxluğu ilə yenidən qəbul etməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Tramp #Epşteyn #DünyaXəbərləri",
+  "caption": "Tramp Cefri Epşteynin işi üzrə qanun layihəsinə veto qoyub\n\nABŞ Prezidenti Donald Tramp maliyyəçi Cefri Epşteynin işi üzrə əlavə sənədlərin açıqlanmasını nəzərdə tutan qanun layihəsinə veto qoyub. Tramp veto qərarını Konqresə ünvanladığı məktubda əsaslandıraraq sənədi Konstitusiyaya zidd adlandırıb. O qeyd edib ki, Ədliyyə Nazirliyi artıq iş üzrə 3,5 milyondan çox səhifə sənəd dərc edib və əlavə açıqlamalar zərərçəkənlərin şəxsi həyatının toxunulmazlığı hüququnu poza bilər. Həmçinin əlavə tələblərin nazirliyin resurslarını cinayətkarlıqla mübarizədən yayındıracağı qeyd olunub. Qanun layihəsi əvvəl Nümayəndələr Palatasında və Senatda qəbul edilmişdi. Konqres prezident vetosunu aradan qaldırmaq üçün sənədi hər iki palatada azı üçdəiki səs çoxluğu ilə yenidən qəbul etməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/664\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Tramp #Epşteyn #DünyaXəbərləri",
   "tg_caption": "🇺🇸 ABŞ Prezidenti Donald Tramp maliyyəçi Cefri Epşteynin işi üzrə əlavə sənədlərin açıqlanmasını nəzərdə tutan qanun layihəsinə veto qoyub.\n\nQanun layihəsi dekabrın 1-də Nümayəndələr Palatasında 419 lehinə, 4 əleyhinə səslə qəbul edilib, dekabrın 2-də isə Senat tərəfindən yekdilliklə təsdiqlənmişdi. Sənəd Ədliyyə Nazirliyinin materialları açıqlamaqdan imtina etdiyi və ya onları həddindən artıq redaktə etdiyi təqdirdə zərərçəkənlərə, ştatların baş prokurorlarına və Konqres üzvlərinə federal məhkəməyə müraciət etmək hüququ verəcəkdi.\n\nTramp veto qərarını Konqresə ünvanladığı məktubda əsaslandıraraq qanun layihəsini Konstitusiyaya zidd adlandırıb. O bildirib ki, Ədliyyə Nazirliyi artıq iş üzrə 3,5 milyondan çox səhifə sənəd dərc edib və əlavə açıqlamalar zərərçəkənlərin şəxsi həyatının toxunulmazlığı hüququnu poza bilər. ABŞ prezidenti əlavə tələblərin nazirliyin resurslarını cinayətkarlıqla mübarizədən yayındıracağını da qeyd edib.\n\nBunun",
   "custom_source": "",
   "src_name": "Day.az",
@@ -16566,7 +16566,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-123535-01-r.jpg"
+  "cover": "20261217-123535-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/664",
+  "published_at": "2026-12-17T08:57:15.387463+00:00",
+  "instagram_id": "18137642005776229",
+  "permalink": "https://www.instagram.com/reel/DhCzNrrBlcr/"
  },
  {
   "created": "2026-12-17T08:54:10.971612+00:00",
@@ -16587,14 +16592,14 @@
  },
  {
   "created": "2026-12-17T08:54:38.383327+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb",
   "summary": "\"Yol hərəkəti haqqında\" Qanun layihəsi Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirəyə çıxarılıb. Yeni layihənin hazırlanmasında əsas məqsəd yol hərəkətinin təhlükəsizliyini təmin etmək və qanunvericiliyi müasir tələblərə uyğunlaşdırmaqdır.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/yol-hereketi-haqqinda-qanun-yeniden-hazirlandi-532187",
   "sensitive": false,
-  "caption": "\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb\n\n\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb və layihə Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirə edilib. Sənədin hazırlanmasında əsas məqsəd yol hərəkətinin təhlükəsizliyinin təmin edilməsi sahəsində hüquqi tənzimləməni müasir tələblərə uyğunlaşdırmaqdır. Eyni zamanda, tətbiq zamanı yaranan praktiki çətinliklərin aradan qaldırılması və yeni məsələlərin hüquqi çərçivəyə salınması nəzərdə tutulur. Qeyd edək ki, qüvvədə olan əvvəlki qanun 1998-ci ildə qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #MilliMəclis #Qanun",
+  "caption": "\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb\n\n\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb və layihə Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirə edilib. Sənədin hazırlanmasında əsas məqsəd yol hərəkətinin təhlükəsizliyinin təmin edilməsi sahəsində hüquqi tənzimləməni müasir tələblərə uyğunlaşdırmaqdır. Eyni zamanda, tətbiq zamanı yaranan praktiki çətinliklərin aradan qaldırılması və yeni məsələlərin hüquqi çərçivəyə salınması nəzərdə tutulur. Qeyd edək ki, qüvvədə olan əvvəlki qanun 1998-ci ildə qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/665\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #YolHərəkəti #MilliMəclis #Qanun",
   "tg_caption": "🏛 \"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında yeni qanun layihəsi müzakirəyə çıxarılıb. Layihənin hazırlanmasında əsas məqsəd yol hərəkətinin təhlükəsizliyinin təmin edilməsi sahəsində mövcud hüquqi tənzimləmənin müasir tələblərə uyğunlaşdırılmasıdır.\n\nSənəddə qanunvericiliyin tətbiqi zamanı yaranan praktiki çətinliklərin aradan qaldırılması, nəqliyyat münasibətlərinin inkişafı ilə əlaqədar meydana çıxan yeni məsələlərin hüquqi çərçivəyə daxil edilməsi nəzərdə tutulub. Həmçinin yol hərəkəti iştirakçılarının hüquq və vəzifələri daha dəqiq müəyyənləşdirilir. Bu məqsədlə beynəlxalq təcrübənin və müasir texnologiyaların tətbiqi imkanları nəzərə alınıb.\n\nXatırladaq ki, hazırda qüvvədə olan qanun 1998-ci ildə qəbul edilib.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -16609,11 +16614,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261217-123535-02-r.jpg"
+  "cover": "20261217-123535-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/665",
+  "published_at": "2026-12-17T08:58:06.273153+00:00",
+  "instagram_id": "18147601711613210",
+  "permalink": "https://www.instagram.com/reel/DhCzTQ_KbRg/"
  },
  {
   "created": "2026-12-17T08:54:38.383327+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"Yol hərəkəti haqqında\" Qanun yenidən hazırlanıb",
   "summary": "\"Yol hərəkəti haqqında\" Qanun layihəsi Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında müzakirəyə çıxarılıb. Yeni layihənin hazırlanmasında əsas məqsəd yol hərəkətinin təhlükəsizliyini təmin etmək və qanunvericiliyi müasir tələblərə uyğunlaşdırmaqdır.",
@@ -16626,7 +16636,11 @@
   "src_name": "Qafqazinfo",
   "id": "20261217-123535-02-r-st",
   "kind": "story",
-  "image": "posts/20261217-123535-02-r-st.jpg"
+  "image": "posts/20261217-123535-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T08:58:23.485550+00:00",
+  "instagram_id": "18086257427341644",
+  "permalink": ""
  },
  {
   "id": "20261217-125554-u",
