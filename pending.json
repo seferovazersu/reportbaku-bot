@@ -17406,26 +17406,66 @@
   "id": "20261217-214852-u",
   "kind": "news",
   "created": "2026-12-17T17:48:52.651002+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yusif Əliyev: 15 il ərzində 3 700-dən çox gənc fərdi qaydada Gənclər Fondundan qrant alıb\n\n\"Report\" xəbər verir ki, bunu Azərbaycan Respublikası Gənclər Fondunun icraçı direktoru vəzifəsini icra edən Yusif Əliyev \"Gənclər Fondu - 15 il\" xüsusi yubiley festivalında jurnalistlərə açıqlamasında deyib.\n\nOnun sözlərinə görə, gənclər təşkilatlarının 1 873 layihəsi Fond tərəfindən maliyyələşdirilib:\n\n> \"Gənclər təşkilatları ilə Fondun birgə tərəfdaşlığı çərçivəsində isə Fondun dəstəyi ilə 4 355 layihə maliyyələşdirilib və həyata keçirilib. Fondun səfər qrantı çərçivəsində 15 il ərzində 422 gəncimiz xaricdə keçirilən beynəlxalq tədbirlərdə iştirak edib. 8 gəncimizin xaricdə təhsilinə Fond tərəfindən dəstək göstərilib. Bundan başqa, 1 621 gəncin ölkədaxili təhsil xərcləri Fond tərəfindən qarşılanıb\".",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZMGskIE4sE0GkftQifadKROPgPJsbAAItIWsb_8ohSRlytJYDF1t7AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Yusif Əliyev: 15 il ərzində 3 700-dən çox gənc fərdi qaydada Gənclər Fondundan qrant alıb\n",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Yusif Əliyev: 15 il ərzində 3700-dən artıq gənc fərdi qrantla təltif olunub",
+  "summary": "Ötən 15 il müddətində Gənclər Fondu çoxsaylı gənclərin təşəbbüslərinə və təhsil xərclərinə maliyyə dəstəyi verib. Bu barədə təşkilatın icraçı direktor səlahiyyətlərini yerinə yetirən Yusif Əliyev məlumat verib.",
+  "caption_text": "Yusif Əliyevin sözlərinə görə, son 15 ildə 3 700-dən çox gənc şəxsi şəkildə Gənclər Fondundan qrant əldə edib. Həmçinin gənclər qurumlarının 1 873 layihəsi Fond tərəfindən maliyyə təminatı alıb.",
+  "voiceover": "Gənclər Fondu ötən 15 il ərzində 3 700-dən çox gəncə fərdi qaydada qrant ayırıb. Qurumun rəsmisi Yusif Əliyev bildirib ki, həmin müddətdə minlərlə layihə gerçəkləşdirilib və təhsil xərcləri qarşılanıb.",
+  "hashtags": [
+   "#GənclərFondu",
+   "#YusifƏliyev",
+   "#Gənclər",
+   "#Qrant"
+  ],
+  "highlight": [
+   "Yusif Əliyev"
+  ],
   "source_note": "",
   "source_title": "Yusif Əliyev: 15 il ərzində 3 700-dən çox gənc fərdi qaydada Gənclər Fondundan qrant alıb\n\n\"Report\" xəbər verir ki, bunu",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Yusif Əliyev qeyd edib ki, 15 il ərzində 3 700-dən artıq gənc fərdi əsaslarla Gənclər Fondundan qrant qazanıb. Gənclər təşkilatlarının 1 873 layihəsinə isə Fond tərəfindən maliyyə ayrılıb.\n\nOnun ifadəsinə görə, gənclər təşkilatları ilə qurumun əməkdaşlığı nəticəsində Fondun dəstəyilə 4 355 layihə maliyyələşdirilərək icra olunub. \"Gənclər təşkilatları ilə Fondun birgə tərəfdaşlığı çərçivəsində isə Fondun dəstəyi ilə 4 355 layihə maliyyələşdirilib və həyata keçirilib. Fondun səfər qrantı çərçivəsində 15 il ərzində 422 gəncimiz xaricdə keçirilən beynəlxalq tədbirlərdə iştirak edib. 8 gəncimizin xaricdə təhsilinə Fond tərəfindən dəstək göstərilib. Bundan başqa, 1 621 gəncin ölkədaxili təhsil xərcləri Fond tərəfindən qarşılanıb\".",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T17:51:47.321668+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yusif Əliyev: 15 il ərzində 3700-dən artıq gənc fərdi qrantla təltif olunub",
+  "summary": "Ötən 15 il müddətində Gənclər Fondu çoxsaylı gənclərin təşəbbüslərinə və təhsil xərclərinə maliyyə dəstəyi verib. Bu barədə təşkilatın icraçı direktor səlahiyyətlərini yerinə yetirən Yusif Əliyev məlumat verib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yusif Əliyev: 15 il ərzində 3700-dən artıq gənc fərdi qrantla təltif olunub\n\nYusif Əliyevin sözlərinə görə, son 15 ildə 3 700-dən çox gənc şəxsi şəkildə Gənclər Fondundan qrant əldə edib. Həmçinin gənclər qurumlarının 1 873 layihəsi Fond tərəfindən maliyyə təminatı alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #GənclərFondu #YusifƏliyev #Gənclər #Qrant",
+  "tg_caption": "🏛 Yusif Əliyev qeyd edib ki, 15 il ərzində 3 700-dən artıq gənc fərdi əsaslarla Gənclər Fondundan qrant qazanıb. Gənclər təşkilatlarının 1 873 layihəsinə isə Fond tərəfindən maliyyə ayrılıb.\n\nOnun ifadəsinə görə, gənclər təşkilatları ilə qurumun əməkdaşlığı nəticəsində Fondun dəstəyilə 4 355 layihə maliyyələşdirilərək icra olunub. \"Gənclər təşkilatları ilə Fondun birgə tərəfdaşlığı çərçivəsində isə Fondun dəstəyi ilə 4 355 layihə maliyyələşdirilib və həyata keçirilib. Fondun səfər qrantı çərçivəsində 15 il ərzində 422 gəncimiz xaricdə keçirilən beynəlxalq tədbirlərdə iştirak edib. 8 gəncimizin xaricdə təhsilinə Fond tərəfindən dəstək göstərilib. Bundan başqa, 1 621 gəncin ölkədaxili təhsil xərcləri Fond tərəfindən qarşılanıb\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-214852-u-p",
+  "kind": "post",
+  "image": "posts/20261217-214852-u-p.jpg"
+ },
+ {
+  "created": "2026-12-17T17:51:47.321668+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yusif Əliyev: 15 il ərzində 3700-dən artıq gənc fərdi qrantla təltif olunub",
+  "summary": "Ötən 15 il müddətində Gənclər Fondu çoxsaylı gənclərin təşəbbüslərinə və təhsil xərclərinə maliyyə dəstəyi verib. Bu barədə təşkilatın icraçı direktor səlahiyyətlərini yerinə yetirən Yusif Əliyev məlumat verib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yusif Əliyev: 15 il ərzində 3700-dən artıq gənc fərdi qrantla təltif olunub\n\nYusif Əliyevin sözlərinə görə, son 15 ildə 3 700-dən çox gənc şəxsi şəkildə Gənclər Fondundan qrant əldə edib. Həmçinin gənclər qurumlarının 1 873 layihəsi Fond tərəfindən maliyyə təminatı alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #GənclərFondu #YusifƏliyev #Gənclər #Qrant",
+  "tg_caption": "🏛 Yusif Əliyev qeyd edib ki, 15 il ərzində 3 700-dən artıq gənc fərdi əsaslarla Gənclər Fondundan qrant qazanıb. Gənclər təşkilatlarının 1 873 layihəsinə isə Fond tərəfindən maliyyə ayrılıb.\n\nOnun ifadəsinə görə, gənclər təşkilatları ilə qurumun əməkdaşlığı nəticəsində Fondun dəstəyilə 4 355 layihə maliyyələşdirilərək icra olunub. \"Gənclər təşkilatları ilə Fondun birgə tərəfdaşlığı çərçivəsində isə Fondun dəstəyi ilə 4 355 layihə maliyyələşdirilib və həyata keçirilib. Fondun səfər qrantı çərçivəsində 15 il ərzində 422 gəncimiz xaricdə keçirilən beynəlxalq tədbirlərdə iştirak edib. 8 gəncimizin xaricdə təhsilinə Fond tərəfindən dəstək göstərilib. Bundan başqa, 1 621 gəncin ölkədaxili təhsil xərcləri Fond tərəfindən qarşılanıb\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-214852-u-s",
+  "kind": "story",
+  "image": "posts/20261217-214852-u-s.jpg"
  }
 ]
