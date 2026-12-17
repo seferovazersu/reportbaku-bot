@@ -16730,52 +16730,143 @@
   "id": "20261217-131351-u",
   "kind": "news",
   "created": "2026-12-17T09:13:51.709330+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIYxWsjp2mhYT0ulBdo1a-v2XRUrwvIAAKhuAACVIMYSa7DIke66OUkPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda mağazanı su basdı",
+  "summary": "Paytaxtdakı ticarət obyektini su basıb. Baş verən hadisə barəsində zərərçəkən şəxs TikTok sosial şəbəkəsində video və ya məlumat paylaşıb.",
+  "caption_text": "Bakıdakı mağazalardan birini su basıb.\n\nOlaya iddia olunan zərərçəkən TikTok sosial şəbəkəsində post paylaşıb. Qəza və ya vəziyyətlə əlaqədar başqa təfərrüat açıqlanmayıb.",
+  "voiceover": "Bakıda yerləşən mağazanı su basıb. Zərərçəkən vətəndaş baş verənlərlə əlaqədar TikTok sosial şəbəkəsində paylaşım edib.",
+  "hashtags": [
+   "#Bakı",
+   "#hadisə",
+   "#mağaza"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bakıda",
+   "mağazanı su basdı"
+  ],
   "source_note": "",
   "source_title": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Bakı şəhərində yerləşən dükanı su basıb. Baş verən olayla əlaqədar zərərçəkən tərəf TikTok sosial şəbəkəsində paylaşım edib. Yayılan videoda həmin hadisə nümayiş etdirilib.",
+  "custom_source": ""
  },
  {
   "id": "20261217-131532-u",
   "kind": "news",
   "created": "2026-12-17T09:15:32.720852+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər.\nDövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər\n\"Parklama ilə bağlı daha bir yenilik nəzərdə tutulur. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həmin qurumların əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur\".\n\nReportBaku \"Unikal\"a istinadla xəbər verir ki, bunu Milli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin bu gün keçirilən iclasında Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin Təşkilati-inspektor şöbəsinin rəisi Elvin Hüseynzadə deyib.\n\n\"Bununla dövlət orqanlarında çalışan əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamalarına şərait yaranacaq\", - deyə şöbə rəisi qeyd edib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIYx2sjqCqHJglCU5jPZxPiNe4Wp-qlAAMlaxtUgxhJYTLgb8PjcYcBAAMCAAN5AAM9BA",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər",
+  "summary": "Dövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini ödənişsiz saxlamağa şərait yaradacaq.",
+  "caption_text": "Dövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin şöbə rəisi Elvin Hüseynzadə bildirib ki, bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq. Proses avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həyata keçiriləcək.",
+  "voiceover": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında əməkdaşlara elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Bu yenilik dövlət orqanlarında çalışanlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq.",
+  "hashtags": [
+   "#parklama",
+   "#dyi",
+   "#avtomobil",
+   "#xeberler"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər.\nDövlət qurumlarının əmə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər"
+  ],
   "source_note": "",
   "source_title": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər.\nDövlət qurumlarının əməkdaşları maşınlarını pulsuz pa",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "💰 Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həmin qurumların əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin Təşkilati-inspektor şöbəsinin rəisi Elvin Hüseynzadə çıxış edib. Şöbə rəisi bildirib: \"Bununla dövlət orqanlarında çalışan əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamalarına şərait yaranacaq\".",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-17T09:16:15.079707+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda mağazanı su basdı",
+  "summary": "Paytaxtdakı ticarət obyektini su basıb. Baş verən hadisə barəsində zərərçəkən şəxs TikTok sosial şəbəkəsində video və ya məlumat paylaşıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda mağazanı su basdı\n\nBakıdakı mağazalardan birini su basıb.\n\nOlaya iddia olunan zərərçəkən TikTok sosial şəbəkəsində post paylaşıb. Qəza və ya vəziyyətlə əlaqədar başqa təfərrüat açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #mağaza",
+  "tg_caption": "🚨 Bakı şəhərində yerləşən dükanı su basıb. Baş verən olayla əlaqədar zərərçəkən tərəf TikTok sosial şəbəkəsində paylaşım edib. Yayılan videoda həmin hadisə nümayiş etdirilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-131351-u-r",
+  "kind": "reel",
+  "video": "20261217-131351-u-r.mp4",
+  "voiceover": "Bakıda yerləşən mağazanı su basıb. Zərərçəkən vətəndaş baş verənlərlə əlaqədar TikTok sosial şəbəkəsində paylaşım edib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYxWsjp2mhYT0ulBdo1a-v2XRUrwvIAAKhuAACVIMYSa7DIke66OUkPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261217-131351-u-r.jpg"
+ },
+ {
+  "created": "2026-12-17T09:16:15.079707+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda mağazanı su basdı",
+  "summary": "Paytaxtdakı ticarət obyektini su basıb. Baş verən hadisə barəsində zərərçəkən şəxs TikTok sosial şəbəkəsində video və ya məlumat paylaşıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda mağazanı su basdı\n\nBakıdakı mağazalardan birini su basıb.\n\nOlaya iddia olunan zərərçəkən TikTok sosial şəbəkəsində post paylaşıb. Qəza və ya vəziyyətlə əlaqədar başqa təfərrüat açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #mağaza",
+  "tg_caption": "🚨 Bakı şəhərində yerləşən dükanı su basıb. Baş verən olayla əlaqədar zərərçəkən tərəf TikTok sosial şəbəkəsində paylaşım edib. Yayılan videoda həmin hadisə nümayiş etdirilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-131351-u-r-st",
+  "kind": "story",
+  "image": "posts/20261217-131351-u-r-st.jpg"
+ },
+ {
+  "created": "2026-12-17T09:16:43.857060+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər",
+  "summary": "Dövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini ödənişsiz saxlamağa şərait yaradacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər\n\nDövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin şöbə rəisi Elvin Hüseynzadə bildirib ki, bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq. Proses avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #parklama #dyi #avtomobil #xeberler",
+  "tg_caption": "💰 Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həmin qurumların əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin Təşkilati-inspektor şöbəsinin rəisi Elvin Hüseynzadə çıxış edib. Şöbə rəisi bildirib: \"Bununla dövlət orqanlarında çalışan əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamalarına şərait yaranacaq\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-131532-u-p",
+  "kind": "post",
+  "image": "posts/20261217-131532-u-p.jpg"
+ },
+ {
+  "created": "2026-12-17T09:16:43.857060+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər",
+  "summary": "Dövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini ödənişsiz saxlamağa şərait yaradacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər\n\nDövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin şöbə rəisi Elvin Hüseynzadə bildirib ki, bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq. Proses avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #parklama #dyi #avtomobil #xeberler",
+  "tg_caption": "💰 Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həmin qurumların əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin Təşkilati-inspektor şöbəsinin rəisi Elvin Hüseynzadə çıxış edib. Şöbə rəisi bildirib: \"Bununla dövlət orqanlarında çalışan əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamalarına şərait yaranacaq\".",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261217-131532-u-s",
+  "kind": "story",
+  "image": "posts/20261217-131532-u-s.jpg"
  }
 ]
