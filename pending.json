@@ -9192,7 +9192,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 78,
+  "count": 79,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17055,14 +17055,14 @@
  },
  {
   "created": "2026-12-17T14:54:11.549292+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb",
   "summary": "GPT-6.3 Astra süni intellekt sisteminin təzə bacarığı maraq doğurub. Proqram stəkanın altında saxlanılan zərin yerini tapmağı bacarıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb\n\nGPT-6.3 Astra süni intellekt sisteminin maraqlı xüsusiyyəti diqqət mərkəzindədir. Proqram stəkanın alt trajetória gizlədilən zərin yerini müəyyənləşdirə bilib. Sözügedən yenilik süni intellekt sahəsinin tərəqqisində önəmli məqamlardandır.\n\nReportBaku, oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Süniİntellekt #Astra",
+  "caption": "GPT-6.3 Astra süni intellekt modeli zərin harada olduğunu tapıb\n\nGPT-6.3 Astra süni intellekt sisteminin maraqlı xüsusiyyəti diqqət mərkəzindədir. Proqram stəkanın alt trajetória gizlədilən zərin yerini müəyyənləşdirə bilib. Sözügedən yenilik süni intellekt sahəsinin tərəqqisində önəmli məqamlardandır.\n\nReportBaku, oxu.az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/678\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Süniİntellekt #Astra\n\nMənbə: oxu.az",
   "tg_caption": "💻 GPT-6.3 Astra süni intellekt sisteminin təzə və maraqlı bacarığı diqqət çəkib. Nəticələrə əsasən, proqram stəkanın altında gizlədilən zərin yerini dəqiqliklə təxmin edə bilib. Belə imkanlar süni intellekt texnologiyalarının gücünün artdığını nümayiş etdirir.",
   "custom_source": "Mənbə: oxu.az",
   "src_name": "oxu.az",
@@ -17077,7 +17077,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261217-185319-u-r.jpg"
+  "cover": "20261217-185319-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/678",
+  "published_at": "2026-12-17T17:35:17.101903+00:00",
+  "instagram_id": "17920595613508387",
+  "permalink": "https://www.instagram.com/reel/DhDufJBh4Be/"
  },
  {
   "created": "2026-12-17T14:54:11.549292+00:00",
