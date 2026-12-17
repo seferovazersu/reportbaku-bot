@@ -16725,5 +16725,31 @@
   "published_at": "2026-12-17T09:05:19.611307+00:00",
   "instagram_id": "18421567258086716",
   "permalink": ""
+ },
+ {
+  "id": "20261217-131351-u",
+  "kind": "news",
+  "created": "2026-12-17T09:13:51.709330+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIYxWsjp2mhYT0ulBdo1a-v2XRUrwvIAAKhuAACVIMYSa7DIke66OUkPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakıda mağazanı su basdı. Zərərçəkən Tiktok sosial şəbəkəsində paylaşım edib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
