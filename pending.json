@@ -9868,7 +9868,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 67,
+  "count": 69,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16794,14 +16794,14 @@
  },
  {
   "created": "2026-12-17T09:16:15.079707+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda mağazanı su basdı",
   "summary": "Paytaxtdakı ticarət obyektini su basıb. Baş verən hadisə barəsində zərərçəkən şəxs TikTok sosial şəbəkəsində video və ya məlumat paylaşıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakıda mağazanı su basdı\n\nBakıdakı mağazalardan birini su basıb.\n\nOlaya iddia olunan zərərçəkən TikTok sosial şəbəkəsində post paylaşıb. Qəza və ya vəziyyətlə əlaqədar başqa təfərrüat açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #mağaza",
+  "caption": "Bakıda mağazanı su basdı\n\nBakıdakı mağazalardan birini su basıb.\n\nOlaya iddia olunan zərərçəkən TikTok sosial şəbəkəsində post paylaşıb. Qəza və ya vəziyyətlə əlaqədar başqa təfərrüat açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/667\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #mağaza",
   "tg_caption": "🚨 Bakı şəhərində yerləşən dükanı su basıb. Baş verən olayla əlaqədar zərərçəkən tərəf TikTok sosial şəbəkəsində paylaşım edib. Yayılan videoda həmin hadisə nümayiş etdirilib.",
   "custom_source": "",
   "src_name": "",
@@ -16816,11 +16816,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261217-131351-u-r.jpg"
+  "cover": "20261217-131351-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/667",
+  "published_at": "2026-12-17T09:18:11.272939+00:00",
+  "instagram_id": "18655138936029674",
+  "permalink": "https://www.instagram.com/reel/DhC1mxGuFze/"
  },
  {
   "created": "2026-12-17T09:16:15.079707+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda mağazanı su basdı",
   "summary": "Paytaxtdakı ticarət obyektini su basıb. Baş verən hadisə barəsində zərərçəkən şəxs TikTok sosial şəbəkəsində video və ya məlumat paylaşıb.",
@@ -16833,24 +16838,33 @@
   "src_name": "",
   "id": "20261217-131351-u-r-st",
   "kind": "story",
-  "image": "posts/20261217-131351-u-r-st.jpg"
+  "image": "posts/20261217-131351-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-17T09:18:31.681916+00:00",
+  "instagram_id": "18099033458185374",
+  "permalink": ""
  },
  {
   "created": "2026-12-17T09:16:43.857060+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər",
   "summary": "Dövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini ödənişsiz saxlamağa şərait yaradacaq.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər\n\nDövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin şöbə rəisi Elvin Hüseynzadə bildirib ki, bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq. Proses avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #parklama #dyi #avtomobil #xeberler",
+  "caption": "Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər\n\nDövlət qurumlarının əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur. Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin şöbə rəisi Elvin Hüseynzadə bildirib ki, bu yenilik həmin əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamağa şərait yaradacaq. Proses avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/668\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #parklama #dyi #avtomobil #xeberler",
   "tg_caption": "💰 Dövlət qurumlarının əməkdaşları maşınlarını pulsuz park edəcəklər. Avtomobil yollarının kənarında yerləşən binalarda fəaliyyət göstərən dövlət qurumlarının təqdim etdiyi siyahılar əsasında həmin qurumların əməkdaşlarına elektron qaydada xidməti və fərdi parklama talonlarının verilməsi nəzərdə tutulur.\n\nMilli Məclisin Hüquq siyasəti və dövlət quruculuğu komitəsinin iclasında Daxili İşlər Nazirliyi Baş Dövlət Yol Polisi İdarəsinin Təşkilati-inspektor şöbəsinin rəisi Elvin Hüseynzadə çıxış edib. Şöbə rəisi bildirib: \"Bununla dövlət orqanlarında çalışan əməkdaşlara nəqliyyat vasitələrini parklama yerlərində ödənişsiz saxlamalarına şərait yaranacaq\".",
   "custom_source": "",
   "src_name": "",
   "id": "20261217-131532-u-p",
   "kind": "post",
-  "image": "posts/20261217-131532-u-p.jpg"
+  "image": "posts/20261217-131532-u-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/668",
+  "published_at": "2026-12-17T09:18:44.065733+00:00",
+  "instagram_id": "18086165531373365",
+  "permalink": "https://www.instagram.com/p/DhC1uGHlCz0/"
  },
  {
   "created": "2026-12-17T09:16:43.857060+00:00",
