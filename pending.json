@@ -6664,7 +6664,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 106,
+  "count": 107,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17256,14 +17256,14 @@
  },
  {
   "created": "2026-12-18T20:16:28.968079+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Çin şaquli eniş texnologiyası üçün Firebird-6 raketini sınaqdan keçirib",
   "summary": "Çin şaquli eniş texnologiyasının sınaqları çərçivəsində Firebird-6 raketini buraxıb. Proses bu texnologiyanın yoxlanılması məqsədi daşıyır.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Çin şaquli eniş texnologiyası üçün Firebird-6 raketini sınaqdan keçirib\n\nÇin şaquli eniş texnologiyasının sınağı məqsədilə Firebird-6 raketini sınaqdan keçirib. Buraxılış texnologiyanın işləmə mexanizmini yoxlamaq üçün həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Çin #Firebird6 #Kosmos",
+  "caption": "Çin şaquli eniş texnologiyası üçün Firebird-6 raketini sınaqdan keçirib\n\nÇin şaquli eniş texnologiyasının sınağı məqsədilə Firebird-6 raketini sınaqdan keçirib. Buraxılış texnologiyanın işləmə mexanizmini yoxlamaq üçün həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/708\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Çin #Firebird6 #Kosmos",
   "tg_caption": "🚀 Çin şaquli eniş texnologiyasının sınağı üçün \"Firebird-6\" raketini sınaqdan keçirib. Yeni sınaq buraxılışı sözügedən texnologiyanın imkanlarını yoxlamaq məqsədi daşıyır. Proses zamanı raketin müvafiq sistemləri sınaqdan keçirilib.",
   "custom_source": "",
   "src_name": "",
@@ -17278,11 +17278,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-001433-u-r.jpg"
+  "cover": "20261219-001433-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/708",
+  "published_at": "2026-12-18T20:17:59.786218+00:00",
+  "instagram_id": "18082665923777080",
+  "permalink": "https://www.instagram.com/reel/DhGl6JViUY2/"
  },
  {
   "created": "2026-12-18T20:16:28.968079+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Çin şaquli eniş texnologiyası üçün Firebird-6 raketini sınaqdan keçirib",
   "summary": "Çin şaquli eniş texnologiyasının sınaqları çərçivəsində Firebird-6 raketini buraxıb. Proses bu texnologiyanın yoxlanılması məqsədi daşıyır.",
@@ -17295,6 +17300,10 @@
   "src_name": "",
   "id": "20261219-001433-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-001433-u-r-st.jpg"
+  "image": "posts/20261219-001433-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-18T20:18:13.425159+00:00",
+  "instagram_id": "18500573206128975",
+  "permalink": ""
  }
 ]
