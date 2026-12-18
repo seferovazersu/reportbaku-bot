@@ -7383,7 +7383,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 96,
+  "count": 101,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16941,14 +16941,14 @@
  },
  {
   "created": "2026-12-18T13:14:12.950592+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Beyləqanda məktəblilərlə maarifləndirici görüş keçirilib",
   "summary": "Beyləqan Rayon Polis Şöbəsinin təşkilatçılığı ilə ümumtəhsil məktəbində maarifləndirici tədbir təşkil olunub. Görüşdə narkomaniyaya qarşı mübarizə, erkən nikahın fəsadları və rəqəmsal təhlükəsizlik mövzuları müzakirə edilib.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/society/4259488.html",
   "sensitive": false,
-  "caption": "Beyləqanda məktəblilərlə maarifləndirici görüş keçirilib\n\nBeyləqan şəhərindəki 1 nömrəli tam orta ümumtəhsil məktəbində yeniyetmə və gənclərin iştirakı ilə maarifləndirici tədbir baş tutub. Tədbir narkomaniyaya qarşı mübarizə, erkən nikahın fəsadları, tütün məmulatlarının sağlamlığa mənfi təsirləri və rəqəmsal məkanda təhlükəsizlik mövzularına həsr olunub. Görüşdə çıxış edən Beyləqan Rayon Polis Şöbəsinin rəisi polis polkovniki Ceyhun Qurbanov bu cür tədbirlərin gənclərin zərərli vərdişlərdən çəkindirilməsində və sağlam həyat tərzinin təşviqində əhəmiyyətini vurğulayıb. Sonda məktəbliləri maraqlandıran suallar cavablandırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Beyləqan #Polis #Maarifləndirmə #Məktəb",
+  "caption": "Beyləqanda məktəblilərlə maarifləndirici görüş keçirilib\n\nBeyləqan şəhərindəki 1 nömrəli tam orta ümumtəhsil məktəbində yeniyetmə və gənclərin iştirakı ilə maarifləndirici tədbir baş tutub. Tədbir narkomaniyaya qarşı mübarizə, erkən nikahın fəsadları, tütün məmulatlarının sağlamlığa mənfi təsirləri və rəqəmsal məkanda təhlükəsizlik mövzularına həsr olunub. Görüşdə çıxış edən Beyləqan Rayon Polis Şöbəsinin rəisi polis polkovniki Ceyhun Qurbanov bu cür tədbirlərin gənclərin zərərli vərdişlərdən çəkindirilməsində və sağlam həyat tərzinin təşviqində əhəmiyyətini vurğulayıb. Sonda məktəbliləri maraqlandıran suallar cavablandırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/698\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Beyləqan #Polis #Maarifləndirmə #Məktəb",
   "tg_caption": "🏫 Beyləqan Rayon Polis Şöbəsinin təşkilatçılığı ilə Namiq Allahverdiyev adına 1 nömrəli tam orta ümumtəhsil məktəbində maarifləndirici tədbir təşkil olunub.\n\nNarkomaniyaya qarşı mübarizə, erkən nikahın fəsadları, tütün məmulatlarının sağlamlığa mənfi təsirləri, rəqəmsal məkanda təhlükəsizlik, eləcə də daxili işlər orqanlarında xidmət və DİN-in Polis Akademiyasında təhsilə həsr olunan görüşdə polis əməkdaşları, psixoloqlar, pedaqoji heyət və yuxarı sinif şagirdləri iştirak ediblər.\n\nBeyləqan Rayon Polis Şöbəsinin rəisi polis polkovniki Ceyhun Qurbanov bildirib ki, görüşlərin keçirilməsində başlıca məqsəd gənclərin zərərli vərdişlərdən çəkindirilməsi, onların bu vərdişlərin doğurduğu sosial və psixoloji nəticələr barədə məlumatlandırılması, sağlam həyat tərzinə üstünlük vermələrinin təşviq olunmasıdır.\n\nTədbir çərçivəsində şagirdlərə rəqəmsal platformalardan istifadə zamanı təhlükəsizlik qaydalarına əməl olunması və şəxsi məlumatların qor",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -16963,7 +16963,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-171115-01-r.jpg"
+  "cover": "20261218-171115-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/698",
+  "published_at": "2026-12-18T13:17:54.342498+00:00",
+  "instagram_id": "18107147513386994",
+  "permalink": "https://www.instagram.com/reel/DhF11gjwq9O/"
  },
  {
   "created": "2026-12-18T13:14:12.950592+00:00",
@@ -16984,14 +16989,14 @@
  },
  {
   "created": "2026-12-18T13:14:48.689031+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərişıq sədri Astara, Lənkəran və Lerik sakinləri ilə görüşüb",
   "summary": "“Azərişıq” ASC-nin sədri Vüqar Əhmədov Astarada vətəndaşları qəbul edib. Görüşdə Astara, Lənkəran və Lerik sakinləri iştirak ediblər.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/sosial/653758.html",
   "sensitive": false,
-  "caption": "Azərişıq sədri Astara, Lənkəran və Lerik sakinləri ilə görüşüb\n\n“Azərişıq” ASC-nin sədri Vüqar Əhmədov dekabrın 18-də Astarada vətəndaşlarla görüş keçirib. Astara Elektrik Şəbəkəsinin inzibati binasında baş tutan qəbul mərkəzi icra hakimiyyəti orqanları rəhbərlərinin cədvəlinə əsasən təşkil olunub. Tədbirdə Astara, Lənkəran və Lerikdən olan sakinlər iştirak ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azərişıq #VüqarƏhmədov #Astara #Lənkəran",
+  "caption": "Azərişıq sədri Astara, Lənkəran və Lerik sakinləri ilə görüşüb\n\n“Azərişıq” ASC-nin sədri Vüqar Əhmədov dekabrın 18-də Astarada vətəndaşlarla görüş keçirib. Astara Elektrik Şəbəkəsinin inzibati binasında baş tutan qəbul mərkəzi icra hakimiyyəti orqanları rəhbərlərinin cədvəlinə əsasən təşkil olunub. Tədbirdə Astara, Lənkəran və Lerikdən olan sakinlər iştirak ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/699\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azərişıq #VüqarƏhmədov #Astara #Lənkəran",
   "tg_caption": "🏛 “Azərişıq” ASC-nin sədri Vüqar Əhmədov dekabrın 18-də Astarada vətəndaşlarla görüş keçirib. Astara Elektrik Şəbəkəsinin inzibati binasında baş tutan tədbirdə Astara, Lənkəran və Lerikdən olan sakinlər iştirak ediblər. Qəbul mərkəzi icra hakimiyyəti orqanları və digər idarəetmə qurumlarının rəhbərlərinin şəhər və rayonlarda vətəndaşların qəbulu cədvəlinə əsasən təşkil olunub.\n\nGörüşdən əvvəl nümayəndə heyəti Ümummilli Lider Heydər Əliyevin Astaradakı abidəsini ziyarət edib, önünə gül dəstələri düzüblər. Tədbir zamanı qurumun fəaliyyət istiqamətlərinə uyğun müraciətlər cavablandırılıb, qaldırılan bəzi məsələlərin yerindəcə həlli ilə bağlı tədbirlər görülüb. Araşdırma tələb edən məsələlərlə əlaqədar yazılı müraciət qeydiyyata alınaraq aidiyyəti şöbələrin icraatına göndərilib.",
   "custom_source": "",
   "src_name": "Publika",
@@ -17006,7 +17011,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-171115-02-r.jpg"
+  "cover": "20261218-171115-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/699",
+  "published_at": "2026-12-18T13:18:40.938258+00:00",
+  "instagram_id": "18173257399486834",
+  "permalink": "https://www.instagram.com/reel/DhF164EthKh/"
  },
  {
   "created": "2026-12-18T13:14:48.689031+00:00",
@@ -17027,14 +17037,14 @@
  },
  {
   "created": "2026-12-18T13:15:16.568566+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Google məktəblilərin süni intellektdən istifadəsinə nəzarəti gücləndirir",
   "summary": "Google məktəblərə və valideynlərə şagirdlərin süni intellekt funksiyalarından istifadəsini məhdudlaşdırmaq üçün yeni imkanlar verəcək. Yaxın aylarda K-12 təhsil müəssisələri və valideynlər müəyyən süni intellekt vasitələrini deaktiv edə biləcəklər.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1568884/google-mekteblilerin-suni-intellektden-istifadesine-nezareti.html",
   "sensitive": false,
-  "caption": "Google məktəblilərin süni intellektdən istifadəsinə nəzarəti gücləndirir\n\nGoogle məktəblərə və valideynlərə şagirdlərin süni intellekt texnologiyalarından istifadəsini məhdudlaşdırmaq üçün əlavə imkanlar təqdim edəcək. Yeni qaydalara əsasən, uşaqların axtarış sistemindəki bəzi süni intellekt funksiyalarını deaktiv etmək mümkün olacaq. Şirkətin rəsmi bloquna istinadən bildirilir ki, bu qərar müəllimlərin, valideynlərin və siyasətçilərin rəyləri, həmçinin ABŞ Federal Ticarət Komissiyası ilə əldə olunan razılaşma əsasında verilib. Yaxın aylarda təhsil müəssisələrinin rəhbərləri və valideynlər müvafiq funksiyaları məhdudlaşdıra biləcəklər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Google #Süniİntellekt #Təhsil",
+  "caption": "Google məktəblilərin süni intellektdən istifadəsinə nəzarəti gücləndirir\n\nGoogle məktəblərə və valideynlərə şagirdlərin süni intellekt texnologiyalarından istifadəsini məhdudlaşdırmaq üçün əlavə imkanlar təqdim edəcək. Yeni qaydalara əsasən, uşaqların axtarış sistemindəki bəzi süni intellekt funksiyalarını deaktiv etmək mümkün olacaq. Şirkətin rəsmi bloquna istinadən bildirilir ki, bu qərar müəllimlərin, valideynlərin və siyasətçilərin rəyləri, həmçinin ABŞ Federal Ticarət Komissiyası ilə əldə olunan razılaşma əsasında verilib. Yaxın aylarda təhsil müəssisələrinin rəhbərləri və valideynlər müvafiq funksiyaları məhdudlaşdıra biləcəklər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/700\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Google #Süniİntellekt #Təhsil",
   "tg_caption": "💻 Google məktəblilərin süni intellekt texnologiyalarından istifadəsini məhdudlaşdırmaq üçün məktəblərə və valideynlərə əlavə imkanlar təqdim edəcək.\n\nYeni qaydalara əsasən, axtarış sistemindəki bəzi süni intellekt funksiyalarını deaktiv etmək mümkün olacaq. Qərar müəllimlərin, valideynlərin və siyasətçilərin rəyləri, eləcə də ABŞ Federal Ticarət Komissiyası ilə əldə olunan razılaşma əsasında verilib. Yaxın aylarda dünyanın müxtəlif ölkələrində K-12 təhsil müəssisələrinin rəhbərləri şagirdlər üçün “Google Search”in müəyyən funksiyaları olmayan versiyasını seçə biləcəklər. Valideynlər də “Family Link” vasitəsilə övladlarının hesablarında eyni məhdudiyyəti tətbiq edə biləcəklər.\n\nBununla yanaşı, şirkət təhsildə süni intellektdən səmərəli istifadəni dəstəkləyən yeniliklər üzərində işləyir. Sınaqdan keçirilən “Guided Learning” aləti şagirdlərə ev tapşırıqlarını addım-addım izah edəcək. Texnologiyaların istifadəsinə dair qərar məktəblərin özl",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -17049,7 +17059,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-171115-03-r.jpg"
+  "cover": "20261218-171115-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/700",
+  "published_at": "2026-12-18T13:19:25.224392+00:00",
+  "instagram_id": "17924521902467288",
+  "permalink": "https://www.instagram.com/reel/DhF2ATthR7A/"
  },
  {
   "created": "2026-12-18T13:15:16.568566+00:00",
@@ -17070,14 +17085,14 @@
  },
  {
   "created": "2026-12-18T13:15:48.688941+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Dekabr ayının pensiya ödənişləri yekunlaşıb",
   "summary": "Dövlət Sosial Müdafiə Fondu tərəfindən ölkə üzrə dekabr ayının pensiya ödənişləri başa çatıb. Prosesə Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin qurumu rəhbərlik edib.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/dekabr-ayinin-pensiya-odenisleri-yekunlasib",
   "sensitive": false,
-  "caption": "Dekabr ayının pensiya ödənişləri yekunlaşıb\n\nDövlət Sosial Müdafiə Fondu tərəfindən respublika üzrə dekabr ayının pensiya ödənişləri yekunlaşıb. Vəsaitlər təyin olunan qaydada vətəndaşların hesablarına köçürülüb. Proses Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #pensiya #DSMF #İqtisadiyyat",
+  "caption": "Dekabr ayının pensiya ödənişləri yekunlaşıb\n\nDövlət Sosial Müdafiə Fondu tərəfindən respublika üzrə dekabr ayının pensiya ödənişləri yekunlaşıb. Vəsaitlər təyin olunan qaydada vətəndaşların hesablarına köçürülüb. Proses Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində həyata keçirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/701\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #pensiya #DSMF #İqtisadiyyat",
   "tg_caption": "💰 Dövlət Sosial Müdafiə Fondu tərəfindən respublika üzrə dekabr ayının pensiya ödənişləri yekunlaşıb. Vəsaitlərin köçürülməsi Əmək və Əhalinin Sosial Müdafiəsi Nazirliyining tabeliyindəki qurum tərəfindən tam şəkildə başa çatdırılıb. Bütün pensiyaçılar vəsaitlərini müvafiq qaydada əldə edə bilərlər.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -17092,7 +17107,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-171115-04-r.jpg"
+  "cover": "20261218-171115-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/701",
+  "published_at": "2026-12-18T13:20:08.804249+00:00",
+  "instagram_id": "18135783121701197",
+  "permalink": "https://www.instagram.com/reel/DhF2F4-t_Hq/"
  },
  {
   "created": "2026-12-18T13:15:48.688941+00:00",
@@ -17113,14 +17133,14 @@
  },
  {
   "created": "2026-12-18T13:16:06.252957+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Tiflisdə Azərbaycanın ilk maarifçi qadınlarının oxuduğu məktəbin 180 illiyi tamam olub",
   "summary": "1846-cı ildə fəaliyyətə başlayan Tiflis Müqəddəs Nino Qızlar Məktəbi Azərbaycanın bir sıra ilk maarifçi qadınlarını yetişdirib. Təhsil ocağının yaranmasından 180 il ötür.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/social/azerbaycanin-ilk-maarifci-qadinlarinin-tehsil-aldigi-hesen-bey-zerdabinin-nikahina-sahidlik-etmis-tiflis-mektebi-arasdirma-1023972",
   "sensitive": false,
-  "caption": "Tiflisdə Azərbaycanın ilk maarifçi qadınlarının oxuduğu məktəbin 180 illiyi tamam olub\n\nTiflis Müqəddəs Nino Qızlar Məktəbinin yaradılmasının 180-ci ildönümü tamam olub. 1846-cı ildə qapılarını qızlar üçün açan bu təhsil müəssisəsi Azərbaycanın ilk maarifçi xanımlarından Hənifə Məlikova, Firuzə Vəkilova, Xədicə Qayıbova və Mədinə Qiyasbəyli kimi tanınmış şəxsiyyətləri yetişdirib. Zaqafqaziyanın inzibati mərkəzi olan Tiflisdə yerləşən məktəb əvvəlcə kiçik pansion kimi fəaliyyət göstərib, daha sonra Qafqazın ən nüfuzlu qızlar gimnaziyasına çevrilib. Bütün sosial təbəqələrdən olan qadınların təhsil almasına imkan yaradılan ocaqda müxtəlif millətlərin nümayəndələri təhsil alıblar. Məktəbin fəaliyyəti və tədris prosesi barədə məlumatlar tarixi sənədlərdə və nəşrlərdə əksini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Tiflis #maarif #tarix #təhsil",
+  "caption": "Tiflisdə Azərbaycanın ilk maarifçi qadınlarının oxuduğu məktəbin 180 illiyi tamam olub\n\nTiflis Müqəddəs Nino Qızlar Məktəbinin yaradılmasının 180-ci ildönümü tamam olub. 1846-cı ildə qapılarını qızlar üçün açan bu təhsil müəssisəsi Azərbaycanın ilk maarifçi xanımlarından Hənifə Məlikova, Firuzə Vəkilova, Xədicə Qayıbova və Mədinə Qiyasbəyli kimi tanınmış şəxsiyyətləri yetişdirib. Zaqafqaziyanın inzibati mərkəzi olan Tiflisdə yerləşən məktəb əvvəlcə kiçik pansion kimi fəaliyyət göstərib, daha sonra Qafqazın ən nüfuzlu qızlar gimnaziyasına çevrilib. Bütün sosial təbəqələrdən olan qadınların təhsil almasına imkan yaradılan ocaqda müxtəlif millətlərin nümayəndələri təhsil alıblar. Məktəbin fəaliyyəti və tədris prosesi barədə məlumatlar tarixi sənədlərdə və nəşrlərdə əksini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/702\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Tiflis #maarif #tarix #təhsil",
   "tg_caption": "🏛 Tiflis Müqəddəs Nino Qızlar Məktəbinin yaradılmasının 180-ci ildönümü tamam olub.\n\n1846-cı ilin mayın 5-də fəaliyyətə başlayan təhsil ocağı Azərbaycanın ilk maarifçi qadınlarından Hənifə Məlikova, Firuzə Vəkilova, Xədicə Qayıbova və Mədinə Qiyasbəyli kimi tanınmış simaları yetişdirib. Zaqafqaziyanın inzibati mərkəzində yerləşən məktəb əvvəlcə kiçik pansion kimi fəaliyyət göstərib, sonradan Qafqazın ən nüfuzlu qızlar gimnaziyasına çevrilib.\n\nArxiv sənədlərinə əsasən, məktəbdə bütün sosial təbəqələrdən olan müxtəlif millətlərin nümayəndələri təhsil alıblar. 1864-cü ildə təhsil ocağında açılan 7-ci xüsusi pedaqoji sinifdən sonra məktəbin əsas məqsədi yaxşı analar yetişdirməklə yanaşı, həm də ibtidai məktəblər üçün müəllimələr və mürəbiyyələr hazırlamaq olub.",
   "custom_source": "",
   "src_name": "APA",
@@ -17135,7 +17155,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-171115-05-r.jpg"
+  "cover": "20261218-171115-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/702",
+  "published_at": "2026-12-18T13:21:28.759858+00:00",
+  "instagram_id": "18121941779118812",
+  "permalink": "https://www.instagram.com/reel/DhF2QFfBA3R/"
  },
  {
   "created": "2026-12-18T13:16:06.252957+00:00",
