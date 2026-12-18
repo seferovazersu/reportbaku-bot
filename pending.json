@@ -17074,26 +17074,68 @@
   "id": "20261218-094952-u",
   "kind": "news",
   "created": "2026-12-18T05:49:52.054229+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən öldü\n\nFaciəvi hadisə dünən axşam saatlarında Suraxanı rayonu Yeni Günəşli qəsəbəsində yerləşən \"Atilla\" idman-sağlamlıq mərkəzində baş verib.\n\nBelə ki, 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər üzmək üçün mərkəzin hovuzuna girib.\n\nOrada istirahət edən şəxslər R.Əkbərin suyun üzərində hərəkətsiz qaldığını görərək narahatlıq keçiriblər. Təcili tibbi yardım çağırılsa da, müğənninin vəfat etdiyi məlum olub. Onun suda olarkən qıcolma keçirdiyi və bu səbəbdən vəfat etdiyi bildirilib.\n\nQeyd edək ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasında iştirakından sonra tanınmışdı.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZemskxuYle2fh1CIzGiakpqx4sNyVAAIfIWsb_8opSY25NH_pcnamAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən vəfat etdi",
+  "summary": "Bakıda idman-sağlamlıq mərkəzinin hovuzunda üzən müğənni Ravi Əkbər dünyasını dəyişib. Bildirilib ki, onun suda qıcolma keçirdiyi ehtimal olunur.",
+  "caption_text": "Bakıda yerləşən idman-sağlamlıq mərkəzində faciəvi hadisə qeydə alınıb. Suraxanı rayonu Yeni Günəşli qəsəbəsindəki mərkəzin hovuzunda üzən 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər həyatını itirib.\n\nOrada istirahət edənlər onun suyun üzərində hərəkətsiz qaldığını görüblər. Çağırılan təcili tibbi yardım briqadası onun vəfat etdiyini müəyyənləşdirib. İlkin məlumata görə, müğənninin suda olarkən qıcolma keçirdiyi bildirilib. Xatırladaq ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı iştirakı ilə tanınmışdı.",
+  "voiceover": "Bakıda idman-sağlamlıq mərkəzinin hovuzunda 43 yaşlı müğənni Ravi Əkbər vəfat edib. Hadisə Yeni Günəşli qəsəbəsində baş verib. İstirahət edənlər onun suda hərəkətsiz qaldığını görüblər. Çağırılan təcili yardım onun ölümünü təsdiqləyib. Bildirilib ki, o, suda qıcolma keçirib.",
+  "hashtags": [
+   "#RaviƏkbər",
+   "#Bakı",
+   "#Hadisə",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən öldü\n\nFaciəvi hadisə dünən axşam saatlarında Sur",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Ravi Əkbər",
+   "Bakıda",
+   "hovuzda"
+  ],
   "source_note": "",
   "source_title": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən öldü\n\nFaciəvi hadisə dünən axşam saatlarında Suraxanı rayonu Yeni Günəşli qəsə",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Bakıda idman-sağlamlıq mərkəzinin hovuzunda bədbəxt hadisə baş verib.\n\nSuraxanı rayonu Yeni Günəşli qəsəbəsində yerləşən \"Atilla\" idman-sağlamlıq mərkəzində 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər üzərkən ölüb. Orada dincələn vətəndaşlar onun suyun üzərində hərəkətsiz qaldığını görüblər.\n\nHadisə yerinə çağırılan təcili tibbi yardım həkimləri müğənninin ölümünü qeydə alıblar. Məlumata görə, onun suda olarkən qıcolma keçirdiyi bildirilib. Qeyd edək ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı çıxışı ilə tanınmışdı.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-18T05:50:18.726645+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən vəfat etdi",
+  "summary": "Bakıda idman-sağlamlıq mərkəzinin hovuzunda üzən müğənni Ravi Əkbər dünyasını dəyişib. Bildirilib ki, onun suda qıcolma keçirdiyi ehtimal olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən vəfat etdi\n\nBakıda yerləşən idman-sağlamlıq mərkəzində faciəvi hadisə qeydə alınıb. Suraxanı rayonu Yeni Günəşli qəsəbəsindəki mərkəzin hovuzunda üzən 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər həyatını itirib.\n\nOrada istirahət edənlər onun suyun üzərində hərəkətsiz qaldığını görüblər. Çağırılan təcili tibbi yardım briqadası onun vəfat etdiyini müəyyənləşdirib. İlkin məlumata görə, müğənninin suda olarkən qıcolma keçirdiyi bildirilib. Xatırladaq ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı iştirakı ilə tanınmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #RaviƏkbər",
+  "tg_caption": "🚨 Bakıda idman-sağlamlıq mərkəzinin hovuzunda bədbəxt hadisə baş verib.\n\nSuraxanı rayonu Yeni Günəşli qəsəbəsində yerləşən \"Atilla\" idman-sağlamlıq mərkəzində 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər üzərkən ölüb. Orada dincələn vətəndaşlar onun suyun üzərində hərəkətsiz qaldığını görüblər.\n\nHadisə yerinə çağırılan təcili tibbi yardım həkimləri müğənninin ölümünü qeydə alıblar. Məlumata görə, onun suda olarkən qıcolma keçirdiyi bildirilib. Qeyd edək ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı çıxışı ilə tanınmışdı.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261218-094952-u-p",
+  "kind": "post",
+  "image": "posts/20261218-094952-u-p.jpg"
+ },
+ {
+  "created": "2026-12-18T05:50:18.726645+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən vəfat etdi",
+  "summary": "Bakıda idman-sağlamlıq mərkəzinin hovuzunda üzən müğənni Ravi Əkbər dünyasını dəyişib. Bildirilib ki, onun suda qıcolma keçirdiyi ehtimal olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda müğənni Ravi Əkbər hovuzda üzərkən vəfat etdi\n\nBakıda yerləşən idman-sağlamlıq mərkəzində faciəvi hadisə qeydə alınıb. Suraxanı rayonu Yeni Günəşli qəsəbəsindəki mərkəzin hovuzunda üzən 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər həyatını itirib.\n\nOrada istirahət edənlər onun suyun üzərində hərəkətsiz qaldığını görüblər. Çağırılan təcili tibbi yardım briqadası onun vəfat etdiyini müəyyənləşdirib. İlkin məlumata görə, müğənninin suda olarkən qıcolma keçirdiyi bildirilib. Xatırladaq ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı iştirakı ilə tanınmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #RaviƏkbər",
+  "tg_caption": "🚨 Bakıda idman-sağlamlıq mərkəzinin hovuzunda bədbəxt hadisə baş verib.\n\nSuraxanı rayonu Yeni Günəşli qəsəbəsində yerləşən \"Atilla\" idman-sağlamlıq mərkəzində 43 yaşlı müğənni Ravi İmamverdi oğlu Əkbər üzərkən ölüb. Orada dincələn vətəndaşlar onun suyun üzərində hərəkətsiz qaldığını görüblər.\n\nHadisə yerinə çağırılan təcili tibbi yardım həkimləri müğənninin ölümünü qeydə alıblar. Məlumata görə, onun suda olarkən qıcolma keçirdiyi bildirilib. Qeyd edək ki, Ravi Əkbər \"O səs Türkiyə\" yarışmasındakı çıxışı ilə tanınmışdı.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261218-094952-u-s",
+  "kind": "story",
+  "image": "posts/20261218-094952-u-s.jpg"
  }
 ]
