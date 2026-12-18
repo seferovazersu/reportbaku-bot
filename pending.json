@@ -16981,5 +16981,31 @@
   "id": "20261218-092254-04-s",
   "kind": "story",
   "image": "posts/20261218-092254-04-s.jpg"
+ },
+ {
+  "id": "20261218-093005-u",
+  "kind": "news",
+  "created": "2026-12-18T05:30:05.576559+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sumqayıtda taxta sexində güclü yanğın\n\nYəhya Məmmədov küçəsində yerləşən 5 min kvadratmetrlik taxta qapı istehsalı sexində yanğın baş verib.\n\n🚒 Yanğın FHN qüvvələri tərəfindən söndürülüb, alovun yayılmasının qarşısı alınıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZdWskxNizC7cLGuci4p5tKBVLMzC-AALzrAAC_8opSaBzIHCfN9tSPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda taxta sexində güclü yanğın\n\nYəhya Məmmədov küçəsində yerləşən 5 min kvadratmetr",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sumqayıtda taxta sexində güclü yanğın\n\nYəhya Məmmədov küçəsində yerləşən 5 min kvadratmetrlik taxta qapı istehsalı sexin",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
