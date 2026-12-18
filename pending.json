@@ -17184,7 +17184,12 @@
   "created": "2026-12-18T19:56:57.408165+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZ2WslkIGr0-GJ46Ms5ZC_ZXEP5joIAALEJmsb_8oxSXsmrNTgXDm5AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Valeri Zalujnı Böyük Britaniyadakı səfir vəzifəsindən istefa vermək üçün ərizə yazıb",
   "summary": "Ukraynanın Böyük Britaniyadakı səfiri Valeri Zalujnı tutduğu vəzifədən azad olunması üçün ərizə təqdim edib. Onun mətbuat katibi Oksana Torop məlumatı təsdiqləyib.",
@@ -17208,7 +17213,8 @@
   "source_title": "Залужный уходит",
   "link": "https://haqqin.az/newsarchive/401735",
   "sensitive": false,
-  "card_id": 6612
+  "card_id": 6612,
+  "card_sent": true
  },
  {
   "id": "20261218-235657-02",
@@ -17216,7 +17222,12 @@
   "created": "2026-12-18T19:56:57.408165+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZ2mslkJPvZds7T_gjxy1vIDsSQwZkAALFJmsb_8oxSSptlIpMJhwRAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Kreml: Ukraynada İsrail texnologiyalarından istifadə ediləcəyi təqdirdə tədbir görüləcək",
   "summary": "Kremlin rəsmi nümayəndəsi Dmitri Peskov bildirib ki, Rusiya İsrailə məxsus hərbi texnologiyaların Ukraynada istifadə ediləcəyi təqdirdə müvafiq tədbirlər görəcək. Onun sözlərinə görə, Rusiya hərbçiləri belə texnologiyaların tətbiqinin izlərini aşkar edəcəklər.",
@@ -17240,7 +17251,8 @@
   "source_title": "Kreml: Ukraynada İsrail texnologiyalarından istifadə ediləcəyi təqdirdə, tədbir görüləcək",
   "link": "https://apa.az/cis-countries/kreml-ukraynada-israil-texnologiyalarindan-istifade-edileceyi-teqdirde-tedbir-gorulecek-1024011",
   "sensitive": true,
-  "card_id": 6613
+  "card_id": 6613,
+  "card_sent": true
  },
  {
   "id": "20261218-235657-03",
@@ -17248,7 +17260,12 @@
   "created": "2026-12-18T19:56:57.408165+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZ22slkKwHjENJytk8XG1hiZ6ch3a4AALGJmsb_8oxSWceGQABqV1-1wEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Gələn il Bakıda mənzillərin qiymətində bahalaşma gözlənilir",
   "summary": "2027-ci ildə Bakıda mənzil qiymətlərinin artacağı proqnozlaşdırılır. Bahalaşmanın kəskin deyil, tədricən və ərazilər üzrə fərqli templərlə baş verəcəyi gözlənilir.",
@@ -17270,7 +17287,8 @@
   "source_title": "Gələn il Bakıda mənzillərin qiymətində bahalaşma gözlənilir - PROQNOZ",
   "link": "https://sia.az/az/news/social/1381587.html",
   "sensitive": false,
-  "card_id": 6614
+  "card_id": 6614,
+  "card_sent": true
  },
  {
   "id": "20261218-235657-04",
@@ -17278,7 +17296,12 @@
   "created": "2026-12-18T19:56:57.408165+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZ3GslkMIcDA-IBzO5iJMvrzC3YK9WAALHJmsb_8oxSRGsHfq4FBjOAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Rusiya XİN Ermənistana siyasi siqnal göndərib",
   "summary": "Moskva Ermənistan əhalisinə Rusiyanın ölkənin suverenliyinə qarşı qism kimi təqdim edilməsi cəhdlərini qəbuledilməz hesab edir. Bu barədə Rusiya xarici işlər nazirinin müavini Михаил Галузин açıqlama verib.",
@@ -17300,6 +17323,7 @@
   "source_title": "Москва послала Еревану политический сигнал",
   "link": "https://news.day.az/world/1882700.html",
   "sensitive": false,
-  "card_id": 6615
+  "card_id": 6615,
+  "card_sent": true
  }
 ]
