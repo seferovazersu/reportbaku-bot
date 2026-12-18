@@ -1,117 +1,123 @@
 [
   {
+    "category": "DÜNYA",
+    "headline": "ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib",
+    "summary": "ABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar paketini açıqlayıb. Siyahıya 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib.",
+    "caption_text": "ABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib. Məhdudiyyətlər Xarici Aktivlərə Nəzarət İdarəsinin proqramları çərçivəsində həyata keçirilib.\n\nSiyahıya ümumilikdə 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib. İrana qarşı məhdudiyyətlər müxtəlif ölkələrdə qeydiyyatdan keçən şirkətləri və fiziki şəxsləri əhatə edib.",
+    "voiceover": "ABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib. Məhdudiyyətlər 22 şirkəti, 9 fiziki şəxsi və bir tankeri əhatə edir. Siyahıya neftçıxarma, maşınqayırma və digər sahələrdə fəaliyyət göstərən qurumlar daxil edilib.",
+    "tg_caption": "🌍 ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib\n\nABŞ Maliyyə Nazirliyi Xarici Aktivlərə Nəzarət İdarəsinin proqramları çərçivəsində İrana və Kubaya qarşı məhdudiyyətlər elan edib. Siyahıya ümumilikdə 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib.\n\nİranla bağlı sanksiyalar müxtəlif dövlətlərdə qeydiyyatdan keçən şirkətlərə və fiziki şəxslərə şamil olunub. Həmçinin siyahıya Barbaros bayraqlı \"Gas Concept\" tankeri də əlavə edilib. Eyni zamanda, Birləşmiş Ərəb Əmirlikləri və Marşall adalarında qeydiyyatdan keçən bəzi şirkətlər, eləcə də tankerlər sanksiya siyahısından çıxarılıb.\n\nKuba istiqamətində isə neftçıxarma, maşınqayırma, metallurgiya və maliyyə sahələrində fəaliyyət göstərən təşkilatlar məhdudiyyətlərlə üzləşib. Siyahıya \"Maniac Murder Cult\" qruplaşması da daxil edilib.",
+    "mood": "neytral",
+    "hashtags": [
+      "#ABŞ",
+      "#İran",
+      "#Kuba",
+      "#Sanksiya",
+      "#DünyaXəbərləri"
+    ],
+    "image_url": null,
+    "source_title": "Новые санкции против Ирана и Кубы",
+    "visual_keywords": [
+      "usa treasury",
+      "sanctions",
+      "iran cuba flags"
+    ],
+    "highlight": [
+      "ABŞ",
+      "İran",
+      "Kuba"
+    ],
+    "source_note": "Mənbə: Haqqin.az",
+    "link": "https://haqqin.az/newsarchive/401736",
+    "sensitive": false
+  },
+  {
+    "category": "TEXNOLOGİYA",
+    "headline": "Azərbaycana yeni NVIDIA çiplərinin növbəti partiyası gətiriləcək",
+    "summary": "AzInTelecom şirkəti Superkompüter mərkəzi üçün yeni NVIDIA qrafik prosessor modulları sifariş edib. Çiplərin 2027-ci ilin əvvəlində ölkəyə çatdırılması və quraşdırılması gözlənilir.",
+    "caption_text": "AzInTelecom şirkəti Superkompüter mərkəzinin artan hesablama resurslarına tələbatı fonunda növbəti NVIDIA qrafik prosessor modulları partiyasını sifariş edib. Hazırda mərkəzin infrastrukturunda 32 qrafik prosessor modulu mövcuddur və yeni partiyanın tədarükündən sonra ümumi sayın 100-ə yaxınlaşması gözlənilir. Yeni modulların 2027-ci ilin əvvəlində Azərbaycana gətirilərək AzInTelecom-un məlumat mərkəzlərində quraşdırılması planlaşdırılır.\n\nHazırda mərkəzin mövcud hesablama güclərindən 10 struktur istifadə edir. Əlavə resursların istifadəyə verilməsi ilə bu xidmətə çıxışın daha çox dövlət qurumu və təşkilat üçün genişləndirilməsi nəzərdə tutulur.",
+    "voiceover": "AzInTelecom Superkompüter mərkəzi üçün yeni NVIDIA qrafik prosessor modulları sifariş edib. Çiplərin 2027-ci ilin əvvəlində Azərbaycana gətirilərək quraşdırılması gözlənilir. Yeni resurslar süni intellekt texnologiyalarından istifadə imkanlarını genişləndirəcək.",
+    "tg_caption": "💻 AzInTelecom şirkəti Superkompüter mərkəzi üçün növbəti NVIDIA qrafik prosessor modulları partiyasını sifariş edib.\n\nHal-hazırda mərkəzin infrastrukturu 32 qrafik prosessor modulu ilə təchiz olunub. Növbəti partiyanın tədarükü başa çatdıqdan sonra bu göstəricinin 100-ə yaxınlaşacağı gözlənilir. Yeni modulların 2027-ci ilin əvvəlində Azərbaycana çatdırılması və AzInTelecom-un məlumat mərkəzlərində quraşdırılması planlaşdırılır.\n\nQeyd edək ki, superkompüterin xidmətlərindən mövcud güclər çərçivəsində 10 struktur yararlanır. Əlavə resursların istismara verilməsi ilə daha çox dövlət qurumu və təşkilatın bu xidmətə çıxışı təmin olunacaq.",
+    "mood": "neytral",
+    "hashtags": [
+      "#AzInTelecom",
+      "#NVIDIA",
+      "#Superkompüter",
+      "#Texnologiya",
+      "#İKT"
+    ],
+    "image_url": null,
+    "source_title": "В Азербайджан будет доставлена следующая партия чипов NVIDIA",
+    "visual_keywords": [
+      "supercomputer datacenter",
+      "microchips server",
+      "artificial intelligence technology"
+    ],
+    "highlight": [
+      "NVIDIA",
+      "Azərbaycana"
+    ],
+    "source_note": "Mənbə: Day.az",
+    "link": "https://news.day.az/hitech/1882696.html",
+    "sensitive": false
+  },
+  {
     "category": "İQTİSADİYYAT",
-    "headline": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub",
-    "summary": "Bakı Metropoliteni ISO/IEC 27001:2022 standartına uyğun olaraq sertifikat alıb. Sözügedən sənədin etibarlılıq müddəti 2029-cu il noyabrın 11-dək müəyyənləşdirilib.",
-    "caption_text": "“Bakı Metropoliteni” QSC informasiya təhlükəsizliyinin idarə edilməsi sahəsində qlobal standartın tələblərinə cavab verdiyini təsdiqləyən sənəd qazanıb. Müəssisənin qazandığı bu ilk beynəlxalq səviyyəli sənəd rəqəmsal məkanın etibarlılığını artırmağa yönəlib. 2029-cu il noyabrın 11-dək etibarlı olan bu sənəd texnoloji sistemlərin və məlumat aktivlərinin etibarlı şəkildə qorunmasını rəsmən təsdiq edir.",
-    "voiceover": "Bakı Metropoliteni informasiya təhlükəsizliyi üzrə beynəlxalq sertifikata layiq görülüb. Bu sənəd verilənlərin kiber təhlükələrdən etibarlı müdafiəsini təmin edir.",
-    "tg_caption": "🚇 “Bakı Metropoliteni” QSC İnformasiya Təhlükəsizliyi İdarəetmə Sistemi sahəsində beynəlxalq standartın meyarlarına uyğun təsdiqləmə əldə edib. TÜV AUSTRIA tərəfindən həyata keçirilən yoxlamaların yekunlarına əsasən qurum ISO/IEC 27001:2022 sertifikatına layiq görülüb.\n\n2029-cu il noyabrın 11-dək etibarlılığını qoruyacaq bu sənəd İT, əməliyyat texnologiyaları və informasiya ehtiyatlarının mühafizəsini təsdiqləyir. Bildirilib ki, geniş nəqliyyat şəbəkəsinə sahib olan bu qurum üçün həmin standartların tətbiqi göstərilən xidmətlərin dayanıqlılığına birbaşa müsbət təsir göstərir.",
+    "headline": "Azəriqaz ödəniş sistemlərində müvəqqəti fasilələr yarana bilər",
+    "summary": "Şəbəkə infrastrukturunun təhlükəsizliyini artırmaq məqsədilə texniki işlər aparılacaq. Dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək ödənişlərdə fasilələr olacaq.",
+    "caption_text": "“Azəriqaz” İB-nin məlumatına görə, qurumun ödəniş sistemlərinin fəaliyyətində müvəqqəti fasilələr yarana bilər.\n\nBuna səbəb şəbəkə infrastrukturunun modernləşdirilməsi və təhlükəsizliyinin artırılmasıdır. İşlər dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək həyata keçiriləcək.",
+    "voiceover": "Azəriqaz ödəniş sistemlərində müvəqqəti fasilələr yarana bilər. Dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək şəbəkə xidmətlərinin yeni nəsil təhlükəsizlik avadanlıqlarına miqrasiyası həyata keçiriləcək.",
+    "tg_caption": "💰 “Azəriqaz” ödəniş sistemlərində müvəqqəti fasilələr yarana bilər\n\nŞəbəkə infrastrukturunun modernləşdirilməsi və təhlükəsizliyinin artırılması məqsədilə texniki tədbirlər həyata keçirilir.\n\nDekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək şəbəkə xidmətlərinin yeni nəsil təhlükəsizlik avadanlıqlarına miqrasiyası nəzərdə tutulur. Aparılan işlər ilə əlaqədar olaraq ödəniş sistemlərinin fəaliyyətində fasilələr qeydə alınacaq.",
     "mood": "neytral",
     "hashtags": [
-      "#BakıMetropoliteni",
-      "#İnformasiyaTəhlükəsizliyi",
-      "#ISO27001",
-      "#İqtisadiyyat"
+      "#Azəriqaz",
+      "#Ödəniş",
+      "#İqtisadiyyat",
+      "#Xəbərlər"
     ],
     "image_url": null,
-    "source_title": "Bakı Metropoliteni ISO/IEC 27001:2022 standartı üzrə sertifikatlaşdırılıb",
+    "source_title": "“Azəriqaz” ödənişlərində fasilə yaranacaq",
     "visual_keywords": [
-      "subway station control room",
-      "cyber security digital interface",
-      "modern metro trains"
+      "payment system",
+      "modern technology",
+      "cyber security"
     ],
     "highlight": [
-      "Bakı Metropoliteni"
+      "Azəriqaz",
+      "ödəniş sistemlərində"
     ],
-    "source_note": "Mənbə: AZƏRTAC",
-    "link": "https://azertag.az/xeber/baki_metropoliteni_iso_iec_270012022_standarti_uzre_sertifikatlasdirilib-4559451",
+    "source_note": "Mənbə: Qafqazinfo",
+    "link": "https://www.qafqazinfo.az/news/detail/azeriqaz-odenislerinde-fasile-yaranacaq-abonentlerin-nezerine-532481",
     "sensitive": false
   },
   {
     "category": "HADİSƏ",
-    "headline": "“Bavariya”nın məşq kompleksində 20 metrlik dirəyə dırmaşan vətəndaş tutulub",
-    "summary": "Münhen hüquq-mühafizə orqanları “Bavariya” futbol klubunun düşərgəsində 20 metrlik işıqlandırma dirəyinə dırmaşan 26 yaşlı gənci tutublar. Bu insident ucbatından kollektivin Yeni il bayramı baş tutmayıb.",
-    "caption_text": "Almaniyanın “Bavariya” klubunun hazırlıq bazasında qeyri-adi insident yaşanıb. Münhen hüquq-mühafizə əməkdaşları komandanın ərazisində boyu təqribən 20 metr olan işıq dirəyinə dırmaşan 26 yaşlı gənci saxlayıblar. Dekabrın 17-də baş qaldıran hadisə zamanı xilasetmə qüvvələri həmin yerə xüsusi hava yastıqları səriblər.\n\nBir neçə saat çəkən əməliyyatın sonunda həmin şəxs salamat şəkildə yerə endirilib və heç bir xəsarət almadığı qeyd olunub. Ona ilkin tibbi müayinə göstərildikdən sonra psixi durumu nəzərə alınaraq klinikaya göndərilib. Yaşanan olay üzündən klubun 1200 nəfərin qatılması ilə baş tutmalı olan Milad şənliyi baş tutmyub.",
-    "voiceover": "“Bavariya” klubunun hazırlıq bazasında maraqlı hadisə baş verib. Münhen polisi 20 metrlik işıq dirəyinə çıxmış 26 yaşlı gənci saxlayıb. Bir neçə saat çəkən əməliyyat nəticəsində həmin şəxs təhlükəsiz şəkildə aşağı salınıb. Heç bir xəsarət almayan vətəndaş xəstəxanaya yola salınıb. Baş verən hadisə üzündən klubun Milad mərasimi təxirə düşüb.",
-    "tg_caption": "🚨 “Bavariya” klubunun məşq bazasında olduqca qəribə hadisə qeydə alınıb.\n\nMünhen polisləri komandanın düşərgəsində hündürlüyü təxminən 20 metr təşkil edən işıq dirəyinə çıxan 26 yaşlı gənci yaxalayıblar. Dekabrın 17-də baş verən bu hadisə vaxtı əraziyə gələn xilasedicilər təhlükəsizlik xatirinə dirəyin ətrafına xüsusi xilasetmə yastıqları düzüblər. Vətəndaşı öz xoşu ilə aşağı enməyə inandırmaq cəhdləri heç bir nəticə verməyib.\n\nBir neçə saat davam edən əməliyyatın yekununda o, zədə almadan aşağı endirilib. Həmin şəxsin təkrar dirəyə dırmaşmasının qarşısını almaq məqsədilə elektroşokdan yararlanıblar və xəsarət almadığı vurğulanıb. Ona ilkin tibbi yardım göstəriləndən sonra psixoloji durumu nəzərə alınaraq xəstəxanaya yatırılıb və psixiatrik müalicəyə cəlb edilib. Bu insident səbəbindən “Bavariya”nın 1200 nəfərin qatılımı ilə baş tutması nəzərdə tutulan Milad tədbiri təxirə salınıb.",
-    "mood": "narahat",
+    "headline": "Qətərdə Milli Gün paradında hərbçilər reaktiv kostyumlarla havaya qalxıb",
+    "summary": "Qətərdə Milli Gün münasibətilə təşkil edilən hərbi paradda hərbçilər reaktiv kostyumlarla uçuş nümayiş etdiriblər. Paytaxt Dohada keçirilən təntənəli mərasimdə ölkənin hərbi və təhlükəsizlik qüvvələri iştirak edib.",
+    "caption_text": "Qətərdə Milli Gün münasibətilə paytaxt Dohanın Korniş sahilində təntənəli hərbi parad təşkil olunub. Dekabrın 18-də baş tutan mərasimdə ölkənin hərbi və təhlükəsizlik qüvvələri iştirak edib.\n\nParadın ən diqqətçəkən məqamlarından biri “Lexviya” daxili təhlükəsizlik qüvvələrinin əməkdaşlarının reaktiv kostyumlarla havaya qalxması olub. Hərbçilərin qədim Misir fironlarının geyimlərini xatırladan formalarda keçidi də maraq doğurub.\n\nTədbir dövlət himninin səsləndirilməsi və 18 top atəşi ilə başlayıb. Mərasimdə Hərbi Hava Qüvvələrinin təyyarə və helikopterləri, eləcə də dəniz və quru qoşunlarının texnikası nümayiş etdirilib.",
+    "voiceover": "Qətərdə Milli Gün münasibətilə hərbi parad təşkil olunub. Paytaxt Dohada keçirilən mərasimdə hərbçilər reaktiv kostyumlarla havaya qalxıblar. Tədbirdə həmçinin hərbi texnika və aviasiya vasitələri nümayiş etdirilib.",
+    "tg_caption": "🇶🇦 Qətərdə Milli Gün münasibətilə paytaxt Dohada təntənəli hərbi parad təşkil olunub. Dekabrın 18-də Korniş sahilində keçirilən mərasimdə ölkənin hərbi və təhlükəsizlik qüvvələri iştirak edib.\n\nTədbir dövlət himninin səsləndirilməsi və 18 top atəşi ilə başlayıb. Paradın ən maraqlı məqamlarından biri “Lexviya” daxili təhlükəsizlik qüvvələrinin əməkdaşlarının reaktiv kostyumlarla havaya qalxması olub. Hərbçilərin qədim Misir fironlarının geyimlərini xatırladan formalarda keçidi də diqqətçəkən görüntülər sırasında yer alıb.\n\nMərasimə Qətər əmiri Şeyx Təmim bin Həməd Al Sani də qatılıb. Ardınca Qətər Hərbi Hava Qüvvələrinin təyyarə və helikopterləri havada nümayiş etdirilib, dəniz və quru qoşunlarının texnikası, zirehli maşınlar və hərbi bölmələrin keçidi proqramda yer alıb.",
+    "mood": "təəccüblü",
     "hashtags": [
-      "#Bavariya",
-      "#Münhen",
-      "#Polis",
-      "#Hadisə"
+      "#Qətər",
+      "#HərbiParad",
+      "#MilliGün",
+      "#Doha",
+      "#Lexviya"
     ],
     "image_url": null,
-    "source_title": "“Bavariya”nın bazasında qeyri-adi hadisə baş verib",
+    "source_title": "Qətərdə paradda hərbçilər havaya qalxdı",
     "visual_keywords": [
-      "football training ground",
-      "police operation",
-      "stadium lights"
+      "military parade",
+      "jet suit flight",
+      "Doha Qatar"
     ],
     "highlight": [
-      "“Bavariya”",
-      "20 metrlik"
+      "Qətərdə",
+      "hərbçilər",
+      "reaktiv kostyumlarla"
     ],
-    "source_note": "Mənbə: Sia.az",
-    "link": "https://sia.az/az/news/sport/1381558.html",
-    "sensitive": true
-  },
-  {
-    "category": "CƏMİYYƏT",
-    "headline": "Qusarın dağlıq zonalarında hüquq-mühafizə əməkdaşları gücləndirilmiş rejimdə çalışır",
-    "summary": "Qusar rayonunun dağlıq və kənar bölgələrində polis qüvvələri xidmətə cəlb olunub. Tədbirin əsas hədəfi ictimai qaydanın və insanların təhlükəsizliyinin qorunmasıdır.",
-    "caption_text": "Qusarın dağlıq və ucqar nöqtələrində asayiş keşikçiləri fəaliyyətini davam etdirir. Polis işçiləri bölgədə təhlükəsizliyin təmin olunması istiqamətində addımlar atır. Həyata keçirilən tədbirlər sakinlərin rahatlığının yaradılmasına xidmət edir.",
-    "voiceover": "Qusarın dağlıq və kənar hissələrində polis gücləndirilmiş iş rejimində fəaliyyət göstərir. Hüquq-mühafizə strukturları ictimai asayişə nəzarət edir. Əsas məram vətəndaşların təhlükəsizliyinin qorunub saxlanılmasıdır.",
-    "tg_caption": "❄️ Qusarın yüksək dağlıq və ucqar ərazilərində polis əməkdaşları xidmət aparır. Hüquq-mühafizə orqanları hava şəraitindən asılı olmayaraq fəaliyyətini davam etdirir. Əsas məqsəd ictimai asayişin qorunması və vətəndaşların təhlükəsizliyinin təmin olunmasıdır. Tədbirlər çərçivəsində təhlükəsizlik tədbirləri diqqətdə saxlanılır.",
-    "mood": "neytral",
-    "hashtags": [
-      "#Qusar",
-      "#Polis",
-      "#Xidmət",
-      "#Təhlükəsizlik",
-      "#Asayiş"
-    ],
-    "image_url": "https://cdn4.telesco.pe/file/loaVKzskoy2XXsxZ-5FwrtVaV9xCghnvZ1cbbKVUwWmylUy_Ov1ZheXe_wR8VDxPEcNFn1dnJWcQFp7VR-1wTi8M749ccuXWS3t3_5awQiV7FqRus4yZ8z5Xq-U6AaFI7Bfz3BcC0YhMnB0SY6ETC5r12YTQH1HzuWNFKEOn4um4RqKKjgzm2STlqd_qcK2QQx1g-KercgVVJxxAieWEU88DExAm9vFRovArULnKwzR3kvord8VsBKvFVDAdSAQvvqCTeH5bOeSJVUbfigg04yoXszOvp1YawH6HtyE-a1qa7abYqrjAzCC-yWy9q4JylUMXtgZLff84xyFyTSC0Eg.jpg",
-    "source_title": "Hava şəraitindən asılı olmayaraq, xidmətdəyik ❄️ 🚔 Qusarın yüksək dağlıq və ucqar ərazilərində polis hava şəraitindən asılı olmayaraq, ictimai asayişin və vətən",
-    "visual_keywords": [
-      "police in mountains",
-      "snowy road",
-      "winter patrol"
-    ],
-    "highlight": [
-      "Qusarın"
-    ],
-    "source_note": "Mənbə: Daxili İşlər Nazirliyi",
-    "link": "https://t.me/polisazerbaycan/7251",
+    "source_note": "Mənbə: Metbuat.az",
+    "link": "https://metbuat.az/news/1568972/qeterde-paradda-herbciler-havaya-qalxdi.html",
     "sensitive": false
-  },
-  {
-    "category": "HADİSƏ",
-    "headline": "İstanbul Hava Limanında dörd rusiyalı qadından 30 min dərman tapıldı",
-    "summary": "İstanbul Hava Limanında dörd rusiyalı qadının çamadanlarından təxminən 30 min dərman preparatı aşkarlanıb. Həmin şəxslər hava limanında saxlanılıblar.",
-    "caption_text": "İstanbul Hava Limanında dörd rusiyalı qadın saxlanılıb. Onların çamadanlarında aparılan yoxlama zamanı təxminən 30 min dərman preparatı aşkarlanıb. Faktla bağlı araşdırma aparılır.",
-    "voiceover": "İstanbul Hava Limanında dörd rusiyalı qadın saxlanılıb. Onların çamadanlarından təxminən 30 min dərman preparatı aşkarlanıb.",
-    "tg_caption": "🚨 İstanbul Hava Limanında dörd rusiyalı qadın saxlanılıb. Aparılan yoxlamalar nəticəsində onların çamadanlarında təxminən 30 min dərman preparatı aşkarlanıb. Dərmanların hansı məqsədlə daşındığı hələ ki açıqlanmır. Araşdırmalar davam etdirilir.",
-    "mood": "narahat",
-    "hashtags": [
-      "#Istanbul",
-      "#HavaLimanı",
-      "#Xəbər",
-      "#ReportBaku"
-    ],
-    "image_url": null,
-    "source_title": "İstanbul Hava Limanında 12 çamadan dərman aparan rusiyalı qadınlar saxlanıldılar - Foto",
-    "visual_keywords": [
-      "Istanbul Airport",
-      "luggage security check",
-      "police investigation"
-    ],
-    "highlight": [
-      "İstanbul Hava Limanında",
-      "dərman"
-    ],
-    "source_note": "Mənbə: Oxu.az",
-    "link": "https://oxu.az/dunya/istanbul-hava-limaninda-12-camadan-derman-aparan-rusiyali-qadinlar-saxlanildilar-foto",
-    "sensitive": true
   }
 ]
