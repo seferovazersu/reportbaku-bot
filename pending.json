@@ -6797,7 +6797,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 103,
+  "count": 106,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17032,14 +17032,14 @@
  },
  {
   "created": "2026-12-18T18:15:38.438695+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib",
   "summary": "ABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar paketini açıqlayıb. Siyahıya 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/401736",
   "sensitive": false,
-  "caption": "ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib\n\nABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib. Məhdudiyyətlər Xarici Aktivlərə Nəzarət İdarəsinin proqramları çərçivəsində həyata keçirilib. Siyahıya ümumilikdə 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib. İrana qarşı məhdudiyyətlər müxtəlif ölkələrdə qeydiyyatdan keçən şirkətləri və fiziki şəxsləri əhatə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İran #Kuba #Sanksiya",
+  "caption": "ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib\n\nABŞ Maliyyə Nazirliyi İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib. Məhdudiyyətlər Xarici Aktivlərə Nəzarət İdarəsinin proqramları çərçivəsində həyata keçirilib. Siyahıya ümumilikdə 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib. İrana qarşı məhdudiyyətlər müxtəlif ölkələrdə qeydiyyatdan keçən şirkətləri və fiziki şəxsləri əhatə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/705\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İran #Kuba #Sanksiya",
   "tg_caption": "🌍 ABŞ İrana və Kubaya qarşı yeni sanksiyalar tətbiq edib\n\nABŞ Maliyyə Nazirliyi Xarici Aktivlərə Nəzarət İdarəsinin proqramları çərçivəsində İrana və Kubaya qarşı məhdudiyyətlər elan edib. Siyahıya ümumilikdə 22 şirkət, 9 fiziki şəxs və bir tanker daxil edilib.\n\nİranla bağlı sanksiyalar müxtəlif dövlətlərdə qeydiyyatdan keçən şirkətlərə və fiziki şəxslərə şamil olunub. Həmçinin siyahıya Barbaros bayraqlı \"Gas Concept\" tankeri də əlavə edilib. Eyni zamanda, Birləşmiş Ərəb Əmirlikləri və Marşall adalarında qeydiyyatdan keçən bəzi şirkətlər, eləcə də tankerlər sanksiya siyahısından çıxarılıb.\n\nKuba istiqamətində isə neftçıxarma, maşınqayırma, metallurgiya və maliyyə sahələrində fəaliyyət göstərən təşkilatlar məhdudiyyətlərlə üzləşib. Siyahıya \"Maniac Murder Cult\" qruplaşması da daxil edilib.",
   "custom_source": "",
   "src_name": "Haqqin.az",
@@ -17054,7 +17054,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-221137-01-r.jpg"
+  "cover": "20261218-221137-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/705",
+  "published_at": "2026-12-18T18:18:55.342061+00:00",
+  "instagram_id": "18139734145596574",
+  "permalink": "https://www.instagram.com/reel/DhGYSMLN9jn/"
  },
  {
   "created": "2026-12-18T18:15:38.438695+00:00",
@@ -17075,14 +17080,14 @@
  },
  {
   "created": "2026-12-18T18:16:27.369593+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Azərbaycana yeni NVIDIA çiplərinin növbəti partiyası gətiriləcək",
   "summary": "AzInTelecom şirkəti Superkompüter mərkəzi üçün yeni NVIDIA qrafik prosessor modulları sifariş edib. Çiplərin 2027-ci ilin əvvəlində ölkəyə çatdırılması və quraşdırılması gözlənilir.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/hitech/1882696.html",
   "sensitive": false,
-  "caption": "Azərbaycana yeni NVIDIA çiplərinin növbəti partiyası gətiriləcək\n\nAzInTelecom şirkəti Superkompüter mərkəzinin artan hesablama resurslarına tələbatı fonunda növbəti NVIDIA qrafik prosessor modulları partiyasını sifariş edib. Hazırda mərkəzin infrastrukturunda 32 qrafik prosessor modulu mövcuddur və yeni partiyanın tədarükündən sonra ümumi sayın 100-ə yaxınlaşması gözlənilir. Yeni modulların 2027-ci ilin əvvəlində Azərbaycana gətirilərək AzInTelecom-un məlumat mərkəzlərində quraşdırılması planlaşdırılır. Hazırda mərkəzin mövcud hesablama güclərindən 10 struktur istifadə edir. Əlavə resursların istifadəyə verilməsi ilə bu xidmətə çıxışın daha çox dövlət qurumu və təşkilat üçün genişləndirilməsi nəzərdə tutulur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #AzInTelecom #NVIDIA #Superkompüter #İKT",
+  "caption": "Azərbaycana yeni NVIDIA çiplərinin növbəti partiyası gətiriləcək\n\nAzInTelecom şirkəti Superkompüter mərkəzinin artan hesablama resurslarına tələbatı fonunda növbəti NVIDIA qrafik prosessor modulları partiyasını sifariş edib. Hazırda mərkəzin infrastrukturunda 32 qrafik prosessor modulu mövcuddur və yeni partiyanın tədarükündən sonra ümumi sayın 100-ə yaxınlaşması gözlənilir. Yeni modulların 2027-ci ilin əvvəlində Azərbaycana gətirilərək AzInTelecom-un məlumat mərkəzlərində quraşdırılması planlaşdırılır. Hazırda mərkəzin mövcud hesablama güclərindən 10 struktur istifadə edir. Əlavə resursların istifadəyə verilməsi ilə bu xidmətə çıxışın daha çox dövlət qurumu və təşkilat üçün genişləndirilməsi nəzərdə tutulur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/706\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #AzInTelecom #NVIDIA #Superkompüter #İKT",
   "tg_caption": "💻 AzInTelecom şirkəti Superkompüter mərkəzi üçün növbəti NVIDIA qrafik prosessor modulları partiyasını sifariş edib.\n\nHal-hazırda mərkəzin infrastrukturu 32 qrafik prosessor modulu ilə təchiz olunub. Növbəti partiyanın tədarükü başa çatdıqdan sonra bu göstəricinin 100-ə yaxınlaşacağı gözlənilir. Yeni modulların 2027-ci ilin əvvəlində Azərbaycana çatdırılması və AzInTelecom-un məlumat mərkəzlərində quraşdırılması planlaşdırılır.\n\nQeyd edək ki, superkompüterin xidmətlərindən mövcud güclər çərçivəsində 10 struktur yararlanır. Əlavə resursların istismara verilməsi ilə daha çox dövlət qurumu və təşkilatın bu xidmətə çıxışı təmin olunacaq.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -17097,11 +17102,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-221137-02-r.jpg"
+  "cover": "20261218-221137-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/706",
+  "published_at": "2026-12-18T18:19:57.304708+00:00",
+  "instagram_id": "18235121299330581",
+  "permalink": "https://www.instagram.com/reel/DhGYZhMBp29/"
  },
  {
   "created": "2026-12-18T18:16:27.369593+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Azərbaycana yeni NVIDIA çiplərinin növbəti partiyası gətiriləcək",
   "summary": "AzInTelecom şirkəti Superkompüter mərkəzi üçün yeni NVIDIA qrafik prosessor modulları sifariş edib. Çiplərin 2027-ci ilin əvvəlində ölkəyə çatdırılması və quraşdırılması gözlənilir.",
@@ -17114,18 +17124,22 @@
   "src_name": "Day.az",
   "id": "20261218-221137-02-r-st",
   "kind": "story",
-  "image": "posts/20261218-221137-02-r-st.jpg"
+  "image": "posts/20261218-221137-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-18T18:20:08.523716+00:00",
+  "instagram_id": "18123670738991051",
+  "permalink": ""
  },
  {
   "created": "2026-12-18T18:17:02.737510+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azəriqaz ödəniş sistemlərində müvəqqəti fasilələr yarana bilər",
   "summary": "Şəbəkə infrastrukturunun təhlükəsizliyini artırmaq məqsədilə texniki işlər aparılacaq. Dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək ödənişlərdə fasilələr olacaq.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/azeriqaz-odenislerinde-fasile-yaranacaq-abonentlerin-nezerine-532481",
   "sensitive": false,
-  "caption": "Azəriqaz ödəniş sistemlərində müvəqqəti fasilələr yarana bilər\n\nBuna səbəb şəbəkə infrastrukturunun modernləşdirilməsi və təhlükəsizliyinin artırılmasıdır. İşlər dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azəriqaz #Ödəniş #İqtisadiyyat #Xəbərlər",
+  "caption": "Azəriqaz ödəniş sistemlərində müvəqqəti fasilələr yarana bilər\n\nBuna səbəb şəbəkə infrastrukturunun modernləşdirilməsi və təhlükəsizliyinin artırılmasıdır. İşlər dekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək həyata keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/707\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Azəriqaz #Ödəniş #İqtisadiyyat #Xəbərlər",
   "tg_caption": "💰 “Azəriqaz” ödəniş sistemlərində müvəqqəti fasilələr yarana bilər\n\nŞəbəkə infrastrukturunun modernləşdirilməsi və təhlükəsizliyinin artırılması məqsədilə texniki tədbirlər həyata keçirilir.\n\nDekabrın 18-də saat 22:00-dan ayın 19-u saat 03:00-dək şəbəkə xidmətlərinin yeni nəsil təhlükəsizlik avadanlıqlarına miqrasiyası nəzərdə tutulur. Aparılan işlər ilə əlaqədar olaraq ödəniş sistemlərinin fəaliyyətində fasilələr qeydə alınacaq.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -17140,7 +17154,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-221137-03-r.jpg"
+  "cover": "20261218-221137-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/707",
+  "published_at": "2026-12-18T18:20:49.025563+00:00",
+  "instagram_id": "18584583946073920",
+  "permalink": "https://www.instagram.com/reel/DhGYgIPN_ey/"
  },
  {
   "created": "2026-12-18T18:17:02.737510+00:00",
