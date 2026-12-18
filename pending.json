@@ -7851,7 +7851,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 93,
+  "count": 94,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17020,14 +17020,14 @@
  },
  {
   "created": "2026-12-18T05:30:38.124475+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda taxta sexində yanğın baş verib",
   "summary": "Sumqayıt şəhərində taxta qapı istehsalı sexində yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələri alovun yayılmasının qarşısını alaraq yanğını söndürüb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Sumqayıtda taxta sexində yanğın baş verib\n\nSumqayıt şəhərində yerləşən taxta qapı istehsalı sexində yanğın baş verib. Hadisə Yəhya Məmmədov küçəsindəki 5 min kvadratmetrlik ərazini əhatə edib.\n\nFövqəladə Hallar Nazirliyinin qüvvələri hadisə yerinə cəlb olunub. Alovun ətraf ərazilərə yayılmasının qarşısı alınıb və yanğın operativ şəkildə söndürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #yanğın #FHN",
+  "caption": "Sumqayıtda taxta sexində yanğın baş verib\n\nSumqayıt şəhərində yerləşən taxta qapı istehsalı sexində yanğın baş verib. Hadisə Yəhya Məmmədov küçəsindəki 5 min kvadratmetrlik ərazini əhatə edib.\n\nFövqəladə Hallar Nazirliyinin qüvvələri hadisə yerinə cəlb olunub. Alovun ətraf ərazilərə yayılmasının qarşısı alınıb və yanğın operativ şəkildə söndürülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/694\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sumqayıt #yanğın #FHN",
   "tg_caption": "🚨 Sumqayıt şəhərində yerləşən taxta qapı istehsalı sexində yanğın baş verib.\n\nHadisə Yəhya Məmmədov küçəsində qeydə alınıb. Yanğın 5 min kvadratmetrlik istehsal sahəsini əhatə edib.\n\nFövqəladə Hallar Nazirliyinin qüvvələri dərhal hadisə yerinə cəlb olunub. Görülən tədbirlər nəticəsində alovun daha da yayılmasının qarşısı alınıb və yanğın söndürülüb.",
   "custom_source": "",
   "src_name": "",
@@ -17042,11 +17042,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261218-093005-u-r.jpg"
+  "cover": "20261218-093005-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/694",
+  "published_at": "2026-12-18T05:39:29.564576+00:00",
+  "instagram_id": "18119312117158942",
+  "permalink": "https://www.instagram.com/reel/DhFBYHnBbif/"
  },
  {
   "created": "2026-12-18T05:30:38.124475+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sumqayıtda taxta sexində yanğın baş verib",
   "summary": "Sumqayıt şəhərində taxta qapı istehsalı sexində yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələri alovun yayılmasının qarşısını alaraq yanğını söndürüb.",
@@ -17059,6 +17064,10 @@
   "src_name": "",
   "id": "20261218-093005-u-r-st",
   "kind": "story",
-  "image": "posts/20261218-093005-u-r-st.jpg"
+  "image": "posts/20261218-093005-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-18T05:39:45.491802+00:00",
+  "instagram_id": "18128604047036699",
+  "permalink": ""
  }
 ]
