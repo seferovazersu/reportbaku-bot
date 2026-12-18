@@ -7121,7 +7121,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 101,
+  "count": 102,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17048,14 +17048,14 @@
  },
  {
   "created": "2026-12-18T14:18:22.956104+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub",
   "summary": "Bakı Metropoliteni ISO/IEC 27001:2022 standartına uyğun olaraq sertifikat alıb. Sözügedən sənədin etibarlılıq müddəti 2029-cu il noyabrın 11-dək müəyyənləşdirilib.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/baki_metropoliteni_iso_iec_270012022_standarti_uzre_sertifikatlasdirilib-4559451",
   "sensitive": false,
-  "caption": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub\n\n“Bakı Metropoliteni” QSC informasiya təhlükəsizliyinin idarə edilməsi sahəsində qlobal standartın tələblərinə cavab verdiyini təsdiqləyən sənəd qazanıb. Müəssisənin qazandığı bu ilk beynəlxalq səviyyəli sənəd rəqəmsal məkanın etibarlılığını artırmağa yönəlib. 2029-cu il noyabrın 11-dək etibarlı olan bu sənəd texnoloji sistemlərin və məlumat aktivlərinin etibarlı şəkildə qorunmasını rəsmən təsdiq edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #İnformasiyaTəhlükəsizliyi #ISO27001 #İqtisadiyyat",
+  "caption": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub\n\n“Bakı Metropoliteni” QSC informasiya təhlükəsizliyinin idarə edilməsi sahəsində qlobal standartın tələblərinə cavab verdiyini təsdiqləyən sənəd qazanıb. Müəssisənin qazandığı bu ilk beynəlxalq səviyyəli sənəd rəqəmsal məkanın etibarlılığını artırmağa yönəlib. 2029-cu il noyabrın 11-dək etibarlı olan bu sənəd texnoloji sistemlərin və məlumat aktivlərinin etibarlı şəkildə qorunmasını rəsmən təsdiq edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/703\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #BakıMetropoliteni #İnformasiyaTəhlükəsizliyi #ISO27001 #İqtisadiyyat",
   "tg_caption": "🚇 “Bakı Metropoliteni” QSC İnformasiya Təhlükəsizliyi İdarəetmə Sistemi sahəsində beynəlxalq standartın meyarlarına uyğun təsdiqləmə əldə edib. TÜV AUSTRIA tərəfindən həyata keçirilən yoxlamaların yekunlarına əsasən qurum ISO/IEC 27001:2022 sertifikatına layiq görülüb.\n\n2029-cu il noyabrın 11-dək etibarlılığını qoruyacaq bu sənəd İT, əməliyyat texnologiyaları və informasiya ehtiyatlarının mühafizəsini təsdiqləyir. Bildirilib ki, geniş nəqliyyat şəbəkəsinə sahib olan bu qurum üçün həmin standartların tətbiqi göstərilən xidmətlərin dayanıqlılığına birbaşa müsbət təsir göstərir.",
   "custom_source": "",
   "src_name": "AZƏRTAC",
@@ -17070,11 +17070,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261218-175930-01-r.jpg"
+  "cover": "20261218-175930-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/703",
+  "published_at": "2026-12-18T14:23:50.832745+00:00",
+  "instagram_id": "18108779699014892",
+  "permalink": "https://www.instagram.com/reel/DhF9X4jxb1x/"
  },
  {
   "created": "2026-12-18T14:18:22.956104+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub",
   "summary": "Bakı Metropoliteni ISO/IEC 27001:2022 standartına uyğun olaraq sertifikat alıb. Sözügedən sənədin etibarlılıq müddəti 2029-cu il noyabrın 11-dək müəyyənləşdirilib.",
@@ -17087,7 +17092,11 @@
   "src_name": "AZƏRTAC",
   "id": "20261218-175930-01-r-st",
   "kind": "story",
-  "image": "posts/20261218-175930-01-r-st.jpg"
+  "image": "posts/20261218-175930-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-18T14:24:07.245025+00:00",
+  "instagram_id": "17959354725284095",
+  "permalink": ""
  },
  {
   "created": "2026-12-18T14:18:41.776661+00:00",
