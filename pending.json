@@ -17325,5 +17325,31 @@
   "sensitive": false,
   "card_id": 6615,
   "card_sent": true
+ },
+ {
+  "id": "20261219-000726-u",
+  "kind": "news",
+  "created": "2026-12-18T20:07:26.096037+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Çin şaquli eniş texnologiyasının sınağı üçün \"Firebird-6\" raketini sınaqdan keçirib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZ7Gslknl1I79JzZRe7mzdL_SliZe7AAJ8rwAC_8oxSadpSSVIg2ZzPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Çin şaquli eniş texnologiyasının sınağı üçün \"Firebird-6\" raketini sınaqdan keçirib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Çin şaquli eniş texnologiyasının sınağı üçün \"Firebird-6\" raketini sınaqdan keçirib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
