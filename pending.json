@@ -7851,7 +7851,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 92,
+  "count": 93,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16945,20 +16945,25 @@
  },
  {
   "created": "2026-12-18T05:26:38.365514+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "NYMEX-də təbii qaz ucuzlaşma ilə üzləşib",
   "summary": "Nyu-York əmtəə birjasında (NYMEX) təbii qaz fyuçerslərinin dəyəri aşağı düşüb. Qazın qiyməti 0,08 faiz geriləyərək 3,6 ABŞ dollarına çatıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/bourse/nymex-emtee-birjasinda-tebii-qazin-qiymeti-azalib-1023849",
   "sensitive": false,
-  "caption": "NYMEX-də təbii qaz ucuzlaşma ilə üzləşib\n\nNyu-Yorkun NYMEX birjasında təbii qazın dəyərində enmə müşahidə olunub. Verilən məlumata görə, 2027-ci ilin yanvar ayında təslim edilməsi nəzərdə tutulan təbii qaz fyuçerslərinin qiyməti 0,08 faiz azalıb. Bunun nəticəsində 1 milyon BTU-nun qiyməti 3,6 ABŞ dollarına bərabərləşib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #NYMEX #TəbiiQaz #İqtisadiyyat #Birja",
+  "caption": "NYMEX-də təbii qaz ucuzlaşma ilə üzləşib\n\nNyu-Yorkun NYMEX birjasında təbii qazın dəyərində enmə müşahidə olunub. Verilən məlumata görə, 2027-ci ilin yanvar ayında təslim edilməsi nəzərdə tutulan təbii qaz fyuçerslərinin qiyməti 0,08 faiz azalıb. Bunun nəticəsində 1 milyon BTU-nun qiyməti 3,6 ABŞ dollarına bərabərləşib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/693\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #NYMEX #TəbiiQaz #İqtisadiyyat #Birja",
   "tg_caption": "💰 Nyu-York NYMEX birjasında təbii qaza olan fyuçers kotirovkalarının dəyəri aşağı düşüb.\n\nSon rəsmi məlumatlara əsasən, 2027-ci ilin yanvar ayında çatdırılma şərtilə təbii qazın fyuçers qiyməti 0,08% eniş nümayiş etdirib. Beləliklə, 1 milyon BTU (Britaniya istilik vahidi) üzrə qiymət 3,6 ABŞ dollarına bərabər olub. Bazardakı treyderlər qiymət tərəddüdlərini diqqətlə izləməkdədirlər.",
   "custom_source": "",
   "src_name": "APA",
   "id": "20261218-092254-04-p",
   "kind": "post",
-  "image": "posts/20261218-092254-04-p.jpg"
+  "image": "posts/20261218-092254-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/693",
+  "published_at": "2026-12-18T05:27:08.052868+00:00",
+  "instagram_id": "18109898873644445",
+  "permalink": "https://www.instagram.com/p/DhFAAjDnfzi/"
  },
  {
   "created": "2026-12-18T05:26:38.365514+00:00",
