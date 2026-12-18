@@ -17140,5 +17140,31 @@
   "id": "20261218-175930-04-r-st",
   "kind": "story",
   "image": "posts/20261218-175930-04-r-st.jpg"
+ },
+ {
+  "id": "20261218-191127-u",
+  "kind": "news",
+  "created": "2026-12-18T15:11:27.481807+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Tovuz rayon Aşağı Öysüzlü kəndində iki nəfər zəhərlənib.\n\nOxu.Az-ın məlumatına görə, rayon sakinləri - 1982-ci il təvəllüdlü G.Yusifova və anası dəm qazının zəhərlənməsi diaqnozu ilə xəstəxanaya çatdırılıblar.\nOnlara tibbi yardım göstərilib, vəziyyətləri orta ağır qiymətləndirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZtWslTOGUKYWrntPnBDMGy11-sE-tAAKnJGsb_8oxSThFYPhKjUpvAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Tovuz rayon Aşağı Öysüzlü kəndində iki nəfər zəhərlənib.\n\nOxu.Az-ın məlumatına görə, rayon",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Tovuz rayon Aşağı Öysüzlü kəndində iki nəfər zəhərlənib.\n\nOxu.Az-ın məlumatına görə, rayon sakinləri - 1982-ci il təvəll",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
