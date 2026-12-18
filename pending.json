@@ -17087,7 +17087,7 @@
   "id": "20261218-092254-01",
   "kind": "news",
   "created": "2026-12-18T05:22:54.979553+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -17112,13 +17112,14 @@
   "source_title": "Ödənişli yolda nar və kivi dolu yük maşınları aşdı",
   "link": "https://www.qafqazinfo.az/news/detail/odenisli-yolda-nar-ve-kivi-dolu-yuk-masinlari-asdi-foto-532375",
   "sensitive": true,
-  "card_id": 6507
+  "card_id": 6507,
+  "raw_text": ""
  },
  {
   "id": "20261218-092254-02",
   "kind": "news",
   "created": "2026-12-18T05:22:54.979553+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -17142,13 +17143,14 @@
   "source_title": "Yol hərəkəti qaydalarında YENİ QANUN - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/yol-hereketi-qaydalarinda-yeni-qanun-vi-deo",
   "sensitive": false,
-  "card_id": 6508
+  "card_id": 6508,
+  "raw_text": ""
  },
  {
   "id": "20261218-092254-03",
   "kind": "news",
   "created": "2026-12-18T05:22:54.979553+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "SAĞLAMLIQ",
@@ -17172,7 +17174,8 @@
   "source_title": "Tayvanda son 23 ildə ilk dəfə Zik virusuna yerli yoluxma halı aşkarlanıb",
   "link": "https://az.trend.az/other/world/4259212.html",
   "sensitive": true,
-  "card_id": 6509
+  "card_id": 6509,
+  "raw_text": ""
  },
  {
   "id": "20261218-092254-04",
@@ -17180,7 +17183,12 @@
   "created": "2026-12-18T05:22:54.979553+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZcGskw57XkzqajAWiIgWuTSO6JlFGAAIKIWsb_8opSWvtDk0mmzFeAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "NYMEX-də təbii qaz ucuzlaşma ilə üzləşib",
   "summary": "Nyu-York əmtəə birjasında (NYMEX) təbii qaz fyuçerslərinin dəyəri aşağı düşüb. Qazın qiyməti 0,08 faiz geriləyərək 3,6 ABŞ dollarına çatıb.",
@@ -17202,6 +17210,7 @@
   "source_title": "\"NYMEX\" əmtəə birjasında təbii qazın qiyməti azalıb",
   "link": "https://apa.az/bourse/nymex-emtee-birjasinda-tebii-qazin-qiymeti-azalib-1023849",
   "sensitive": false,
-  "card_id": 6510
+  "card_id": 6510,
+  "card_sent": true
  }
 ]
