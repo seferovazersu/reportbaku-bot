@@ -17185,7 +17185,12 @@
   "created": "2026-12-18T13:59:30.308206+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZq2slPjjpWeEMcB9WrHiZFgLZf50kAAJSJGsb_8oxSYeD-XY1qYfOAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Bakı Metropoliteninə beynəlxalq informasiya təhlükəsizliyi sertifikatı təqdim olunub",
   "summary": "Bakı Metropoliteni ISO/IEC 27001:2022 standartına uyğun olaraq sertifikat alıb. Sözügedən sənədin etibarlılıq müddəti 2029-cu il noyabrın 11-dək müəyyənləşdirilib.",
@@ -17206,7 +17211,8 @@
   "source_title": "Bakı Metropoliteni ISO/IEC 27001:2022 standartı üzrə sertifikatlaşdırılıb",
   "link": "https://azertag.az/xeber/baki_metropoliteni_iso_iec_270012022_standarti_uzre_sertifikatlasdirilib-4559451",
   "sensitive": false,
-  "card_id": 6566
+  "card_id": 6566,
+  "card_sent": true
  },
  {
   "id": "20261218-175930-02",
@@ -17274,7 +17280,12 @@
   "created": "2026-12-18T13:59:30.308206+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIZrGslPqWTVnGK3iiJ29g-JZUC2iE0AAJUJGsb_8oxSbuI-khhC-FkAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "İstanbul Hava Limanında dörd rusiyalı qadından 30 min dərman tapıldı",
   "summary": "İstanbul Hava Limanında dörd rusiyalı qadının çamadanlarından təxminən 30 min dərman preparatı aşkarlanıb. Həmin şəxslər hava limanında saxlanılıblar.",
@@ -17296,6 +17307,7 @@
   "source_title": "İstanbul Hava Limanında 12 çamadan dərman aparan rusiyalı qadınlar saxlanıldılar - Foto",
   "link": "https://oxu.az/dunya/istanbul-hava-limaninda-12-camadan-derman-aparan-rusiyali-qadinlar-saxlanildilar-foto",
   "sensitive": true,
-  "card_id": 6569
+  "card_id": 6569,
+  "card_sent": true
  }
 ]
