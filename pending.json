@@ -4196,7 +4196,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 117,
+  "count": 118,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15771,14 +15771,14 @@
  },
  {
   "created": "2026-12-19T15:41:56.045574+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Jan-Klod Van Damm Tacikistanda təqdim edilən çörəyi \"bismillah\" deyərək kəsib",
   "summary": "Tanınmış Hollivud aktyoru Tacikistana səfəri zamanı ona uzadılan çörəyi \"bismillah\" sözü ilə bölüb. Sənətçinin çörəyi məzənnə ilə özü ilə götürmək istəməsi maraq doğurub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Jan-Klod Van Damm Tacikistanda təqdim edilən çörəyi \"bismillah\" deyərək kəsib\n\nDünyaca məşhur döyüş sənəti ustası və Hollivud aktyoru Jan-Klod Van Damm Tacikistana səfərində diqqət çəkən hərəkətə imza atıb. Səfər zamanı ona ikram olunan çörəyi \"bismillah\" deyərək kəsib. \n\nİnternetdə yayımlanan görüntülərdən məlum olur ki, aktyor çörəyi çox bəyənib. Onun bu neməti zarafatla özü ilə bərabər aparmaq istəməsi ətrafdakıların təbəssümünə yol açıb.\n\nXatırladaq ki, tanınmış kinoulduzun gəlini azərbaycanlıdır. Onun ilk övladı, aktyor və rejissor Kristofer Van Damm azərbaycanlı pianoçu Suada Hacızadə ilə nikah bağlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #JanKlodVanDamm #Hollivud #Tacikistan #SuadaHacizade",
+  "caption": "Jan-Klod Van Damm Tacikistanda təqdim edilən çörəyi \"bismillah\" deyərək kəsib\n\nDünyaca məşhur döyüş sənəti ustası və Hollivud aktyoru Jan-Klod Van Damm Tacikistana səfərində diqqət çəkən hərəkətə imza atıb. Səfər zamanı ona ikram olunan çörəyi \"bismillah\" deyərək kəsib. \n\nİnternetdə yayımlanan görüntülərdən məlum olur ki, aktyor çörəyi çox bəyənib. Onun bu neməti zarafatla özü ilə bərabər aparmaq istəməsi ətrafdakıların təbəssümünə yol açıb.\n\nXatırladaq ki, tanınmış kinoulduzun gəlini azərbaycanlıdır. Onun ilk övladı, aktyor və rejissor Kristofer Van Damm azərbaycanlı pianoçu Suada Hacızadə ilə nikah bağlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/738\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #JanKlodVanDamm #Hollivud #Tacikistan #SuadaHacizade",
   "tg_caption": "🎬 Məşhur Hollivud ulduzu Jan-Klod Van Dammın Tacikistana səfəri maraqlı məqamlarla yadda qalıb. \n\nSəfər müddətində aktyora təqdim olunan çörək sosial medianın gündəminə çevrilib. Belə ki, Van Damm həmin çörəyi \"bismillah\" deyərək kəsib. Çörəkdən xoşu gələn məşhur aktyorun zarafatla onu özü ilə aparmağa cəhd etməsi iştirakçıların gülüşünə səbəb olub. \n\nNəzərinizə çatdıraq ki, tanınmış aktyorun gəlini azərbaycanlı xanımdır. Onun böyük oğlu, aktyor və kinorejissor Kristofer Van Damm (Kris Van Varenberq) azərbaycanlı pianoçu Suada Hacızadə ilə evlidir.",
   "custom_source": "",
   "src_name": "",
@@ -15793,11 +15793,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-194055-u-r.jpg"
+  "cover": "20261219-194055-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/738",
+  "published_at": "2026-12-19T15:44:42.285930+00:00",
+  "instagram_id": "18405472762165028",
+  "permalink": "https://www.instagram.com/reel/DhIrbRTs-ms/"
  },
  {
   "created": "2026-12-19T15:41:56.045574+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Jan-Klod Van Damm Tacikistanda təqdim edilən çörəyi \"bismillah\" deyərək kəsib",
   "summary": "Tanınmış Hollivud aktyoru Tacikistana səfəri zamanı ona uzadılan çörəyi \"bismillah\" sözü ilə bölüb. Sənətçinin çörəyi məzənnə ilə özü ilə götürmək istəməsi maraq doğurub.",
@@ -15810,6 +15815,10 @@
   "src_name": "",
   "id": "20261219-194055-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-194055-u-r-st.jpg"
+  "image": "posts/20261219-194055-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T15:44:54.446103+00:00",
+  "instagram_id": "18101426042406765",
+  "permalink": ""
  }
 ]
