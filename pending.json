@@ -5940,7 +5940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 108,
+  "count": 110,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16769,14 +16769,14 @@
  },
  {
   "created": "2026-12-19T06:19:40.054584+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
   "summary": "Sabirabad rayonunun Çığırqan kəndində təxminən 40 evin həyətyanı sahəsini su basıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb\n\nSabirabad rayonunun Çığırqan kəndində xoşagəlməz vəziyyət yaranıb. Əldə olunan məlumata görə, kənddə 40-a yaxın evin həyəti su altında qalıb. Hazırda ərazidə baş verən bu hadisə sakinlərin gündəlik həyatına çətinliklər törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabirabad #Çığırqankəndi",
+  "caption": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb\n\nSabirabad rayonunun Çığırqan kəndində xoşagəlməz vəziyyət yaranıb. Əldə olunan məlumata görə, kənddə 40-a yaxın evin həyəti su altında qalıb. Hazırda ərazidə baş verən bu hadisə sakinlərin gündəlik həyatına çətinliklər törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/711\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabirabad #Çığırqankəndi",
   "tg_caption": "🚨 Sabirabad rayonunun Çığırqan kəndində təbii durumla əlaqədar problemlər yaşanıb. Məlumata əsasən, kənd ərazisində 40-a yaxın evin həyəti su altında qalıb. Su basması nəticəsində sakinlər çətinliklərlə üzləşiblər. Aidiyyəti qurumlar tərəfindən vəziyyətin aradan qaldırılması üçün tədbirlərin görülməsi gözlənilir.",
   "custom_source": "",
   "src_name": "",
@@ -16823,11 +16823,16 @@
     "type": "image",
     "path": "posts/20261219-101727-u-c10.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/711",
+  "published_at": "2026-12-19T06:21:00.983926+00:00",
+  "instagram_id": "18117128663520615",
+  "permalink": "https://www.instagram.com/p/DhHq-M7FOAD/"
  },
  {
   "created": "2026-12-19T06:19:40.054584+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
   "summary": "Sabirabad rayonunun Çığırqan kəndində təxminən 40 evin həyətyanı sahəsini su basıb.",
@@ -16840,28 +16845,37 @@
   "src_name": "",
   "id": "20261219-101727-u-s",
   "kind": "story",
-  "image": "posts/20261219-101727-u-s.jpg"
+  "image": "posts/20261219-101727-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T06:21:19.012944+00:00",
+  "instagram_id": "18128125298284756",
+  "permalink": ""
  },
  {
   "created": "2026-12-19T06:19:49.097878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Göyçayda ikimərtəbəli evdə yanğın olub",
   "summary": "Göyçay rayonunun Bığır kəndində ikimərtəbəli evdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb, xəsarət alan yoxdur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nGöyçay rayonunun Bığır kəndində yerləşən ikimərtəbəli evdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələrinin müdaxiləsi nəticəsində 260 kvadratmetrlik tikilinin ikinci mərtəbəsindəki alov qısa müddətdə söndürülüb.\n\nHadisə nəticəsində iki otaqda mebel, televizor və kondisioner yanıb. Görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə zamanı xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Göyçay #FHN #Yanğın",
+  "caption": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nGöyçay rayonunun Bığır kəndində yerləşən ikimərtəbəli evdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələrinin müdaxiləsi nəticəsində 260 kvadratmetrlik tikilinin ikinci mərtəbəsindəki alov qısa müddətdə söndürülüb.\n\nHadisə nəticəsində iki otaqda mebel, televizor və kondisioner yanıb. Görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə zamanı xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/721\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Göyçay #FHN #Yanğın",
   "tg_caption": "🚨 Göyçay rayonunun Bığır kəndində ikimərtəbəli yaşayış evində yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsində qeydə alınan alov qısa müddətdə söndürülüb. Yanğın nəticəsində iki otaqda mebel, televizor və kondisioner yararsız hala düşüb. Vaxtında görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə nəticəsində xəsarət alan yoxdur.",
   "custom_source": "",
   "src_name": "",
   "id": "20261219-101846-u-p",
   "kind": "post",
-  "image": "posts/20261219-101846-u-p.jpg"
+  "image": "posts/20261219-101846-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/721",
+  "published_at": "2026-12-19T06:21:30.522086+00:00",
+  "instagram_id": "17879882136638709",
+  "permalink": "https://www.instagram.com/p/DhHrB1kh-cR/"
  },
  {
   "created": "2026-12-19T06:19:49.097878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Göyçayda ikimərtəbəli evdə yanğın olub",
   "summary": "Göyçay rayonunun Bığır kəndində ikimərtəbəli evdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb, xəsarət alan yoxdur.",
@@ -16874,6 +16888,10 @@
   "src_name": "",
   "id": "20261219-101846-u-s",
   "kind": "story",
-  "image": "posts/20261219-101846-u-s.jpg"
+  "image": "posts/20261219-101846-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T06:21:40.914414+00:00",
+  "instagram_id": "17905028742655139",
+  "permalink": ""
  }
 ]
