@@ -17305,5 +17305,31 @@
   "published_at": "2026-12-18T20:18:13.425159+00:00",
   "instagram_id": "18500573206128975",
   "permalink": ""
+ },
+ {
+  "id": "20261219-101537-u",
+  "kind": "news",
+  "created": "2026-12-19T06:15:37.347026+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Rumıniya sahillərində tankerə hücum: Heyət üzvləri arasında azərbaycanlı da var",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIZ92smIP4zykCy_ZfYRjZNbok5XbmSAAJouQAC1OEwSUa3rhBr91OAPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Rumıniya sahillərində tankerə hücum: Heyət üzvləri arasında azərbaycanlı da var",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Rumıniya sahillərində tankerə hücum: Heyət üzvləri arasında azərbaycanlı da var",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
