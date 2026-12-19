@@ -16652,7 +16652,7 @@
  },
  {
   "created": "2026-12-19T06:16:39.490063+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Rumıniya sahillərində tankerə hücum: Heyət üzvləri arasında azərbaycanlı da var",
   "summary": "Rumıniya sahillərində tankerə hücum edilib. Hadisə zamanı heyət üzvləri arasında bir azərbaycanlı vətəndaşın da olduğu bildirilib.",
@@ -16665,7 +16665,11 @@
   "src_name": "",
   "id": "20261219-101537-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-101537-u-r-st.jpg"
+  "image": "posts/20261219-101537-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T06:18:56.449163+00:00",
+  "instagram_id": "18131036236918626",
+  "permalink": ""
  },
  {
   "id": "20261219-101727-u",
@@ -16730,6 +16734,32 @@
   "groups": [
    "14381288197288330"
   ],
+  "card_sent": true
+ },
+ {
+  "id": "20261219-101846-u",
+  "kind": "news",
+  "created": "2026-12-19T06:18:46.976811+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsindəki yanğın qısa müddətdə söndürülüb.\n\n🔥 İki otaqda mebel, televizor və kondisioner yanıb. Evin böyük hissəsi yanğından mühafizə olunub.\n\nXəsarət alan olmayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaBmsmIYjtIbx9SCM2N3OAPNBiLahcAAKKI2sb1OEwSRpmjtbMAuWdAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in m",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in müdaxiləsi ilə 260 kvadratmetrl",
+  "link": "",
+  "sensitive": false,
   "card_sent": true
  }
 ]
