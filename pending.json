@@ -3387,7 +3387,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 122,
+  "count": 123,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15375,7 +15375,7 @@
  },
  {
   "created": "2026-12-19T20:56:41.394158+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Fransada nümayişlər asayiş keşikçiləri ilə qarşıdurma ilə nəticələnib",
   "summary": "Fransa ərazisindəki bir sıra yaşayış məntəqələrində təşkil olunan etirazlar zamanı polislə insidentlər yaşanıb. Asayişi təmin etmək üçün respublika üzrə 70 min polis qüvvəsi səfərbər edilib.",
@@ -15397,11 +15397,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-005435-u-r.jpg"
+  "cover": "20261220-005435-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T21:00:49.908856+00:00",
+  "instagram_id": "18141373111628789",
+  "permalink": "https://www.instagram.com/reel/DhJPnAWBvg0/"
  },
  {
   "created": "2026-12-19T20:56:41.394158+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Fransada nümayişlər asayiş keşikçiləri ilə qarşıdurma ilə nəticələnib",
   "summary": "Fransa ərazisindəki bir sıra yaşayış məntəqələrində təşkil olunan etirazlar zamanı polislə insidentlər yaşanıb. Asayişi təmin etmək üçün respublika üzrə 70 min polis qüvvəsi səfərbər edilib.",
@@ -15414,6 +15418,10 @@
   "src_name": "",
   "id": "20261220-005435-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-005435-u-r-st.jpg"
+  "image": "posts/20261220-005435-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T21:01:03.092094+00:00",
+  "instagram_id": "18107520398409625",
+  "permalink": ""
  }
 ]
