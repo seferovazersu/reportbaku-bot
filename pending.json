@@ -4196,7 +4196,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 118,
+  "count": 119,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15857,24 +15857,29 @@
  },
  {
   "created": "2026-12-19T15:47:09.429720+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib",
   "summary": "Xocalı rayonunda qadına yüngül xəsarət yetirən şəxs şikayət əsasında saxlanılıb. Məhkəmənin qərarı ilə o, 20 gün müddətinə inzibati qaydada azadlıqdan məhrum edilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib\n\nXocalıda qadına yüngül xəsarət yetirən şəxs məhkəmə qərarı ilə cəzalandırılıb. Xanyurdu-Ballıca avtomobil yolunda baş verən hadisədən sonra zərərçəkən qadın şikayət edib.\n\nŞikayət əsasında saxlanılan Yusif Rzayev barəsində məhkəmə tərəfindən qərar qəbul olunub. Qərara əsasən, o, 20 gün müddətinə inzibati qaydada həbs edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xocalı #Həbs #Polis",
+  "caption": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib\n\nXocalıda qadına yüngül xəsarət yetirən şəxs məhkəmə qərarı ilə cəzalandırılıb. Xanyurdu-Ballıca avtomobil yolunda baş verən hadisədən sonra zərərçəkən qadın şikayət edib.\n\nŞikayət əsasında saxlanılan Yusif Rzayev barəsində məhkəmə tərəfindən qərar qəbul olunub. Qərara əsasən, o, 20 gün müddətinə inzibati qaydada həbs edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/739\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xocalı #Həbs #Polis",
   "tg_caption": "🚨 Xocalıda qadına xəsarət yetirən şəxs məhkəmənin qərarı ilə cəzalandırılıb.\n\nXanyurdu-Ballıca avtomobil yolunda 50 yaşlı Yusif Rzayev qadına yüngül xəsarət yetirib. Hadisədən sonra qadın hüquq-mühafizə orqanlarına şikayət ünvanlayıb.\n\nAparılan araşdırmalar nəticəsində həmin şəxs saxlanılaraq məhkəmə qarşısına çıxarılıb. Məhkəmənin qərarı ilə Yusif Rzayev 20 gün müddətinə inzibati qaydada həbs edilib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261219-194525-u-p",
   "kind": "post",
-  "image": "posts/20261219-194525-u-p.jpg"
+  "image": "posts/20261219-194525-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/739",
+  "published_at": "2026-12-19T15:47:43.894504+00:00",
+  "instagram_id": "18117276989335817",
+  "permalink": "https://www.instagram.com/p/DhIr0y9BLap/"
  },
  {
   "created": "2026-12-19T15:47:09.429720+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib",
   "summary": "Xocalı rayonunda qadına yüngül xəsarət yetirən şəxs şikayət əsasında saxlanılıb. Məhkəmənin qərarı ilə o, 20 gün müddətinə inzibati qaydada azadlıqdan məhrum edilib.",
@@ -15887,6 +15892,10 @@
   "src_name": "",
   "id": "20261219-194525-u-s",
   "kind": "story",
-  "image": "posts/20261219-194525-u-s.jpg"
+  "image": "posts/20261219-194525-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T15:47:53.157572+00:00",
+  "instagram_id": "17970592386215108",
+  "permalink": ""
  }
 ]
