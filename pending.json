@@ -16675,91 +16675,205 @@
   "id": "20261219-101727-u",
   "kind": "news",
   "created": "2026-12-19T06:17:27.405540+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIZ_GsmIWDIScgfmiGaE0I1meA8ddnYAAKAI2sb1OEwSamQsvDLMP2bAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZ_WsmIWAcAVnAN8MGBsHWyNWq5DqEAAKBI2sb1OEwSeRPvS8W70_0AQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZ_msmIWB-9Cpt-hQXA14PXfa3_gSqAAKCI2sb1OEwSVDL96nnBN4mAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIZ_2smIWCDBfNbzYT7HEy07l3Zjvn6AAKDI2sb1OEwSa3h_3Lz9s0IAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaAAFrJiFgcZroxK0j5vWfHAzRAbLuawAChCNrG9ThMElAJ4cf3FLpMAEAAwIAA3kAAz0E",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaAWsmIWALs4KzrAEgBUx92HFSwTBnAAKFI2sb1OEwSbhn4odzOfgQAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaAmsmIWBYuhSB_li5eT4OmYrUpIHMAAKGI2sb1OEwSREPcz6UFeYPAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaA2smIWAOI_gFqqOZ5F8Dv5iDj8jZAAKHI2sb1OEwSbAiwPswUKWqAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaBGsmIWBjN_TlovzZ96APoMm9i4vdAAKII2sb1OEwSew4A2xlgrfTAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaBWsmIWAadWUx6Nfvmhw2lyVvO7YOAAKJI2sb1OEwSaEH_y2dyHfBAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
-  "category": "CƏMİYYƏT",
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
   "headline": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "summary": "Sabirabad rayonunun Çığırqan kəndində təxminən 40 evin həyətyanı sahəsini su basıb.",
+  "caption_text": "Sabirabad rayonunun Çığırqan kəndində xoşagəlməz vəziyyət yaranıb. Əldə olunan məlumata görə, kənddə 40-a yaxın evin həyəti su altında qalıb. Hazırda ərazidə baş verən bu hadisə sakinlərin gündəlik həyatına çətinliklər törədir.",
+  "voiceover": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb. Su basması sakinlərin gündəlik həyatına çətinliklər yaradıb.",
+  "hashtags": [
+   "#Sabirabad",
+   "#Çığırqankəndi",
+   "#Hadisə",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Sabirabadın",
+   "Çığırqan kəndində",
+   "40-a yaxın"
+  ],
   "source_note": "",
   "source_title": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "groups": [
    "14381288197288330"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Sabirabad rayonunun Çığırqan kəndində təbii durumla əlaqədar problemlər yaşanıb. Məlumata əsasən, kənd ərazisində 40-a yaxın evin həyəti su altında qalıb. Su basması nəticəsində sakinlər çətinliklərlə üzləşiblər. Aidiyyəti qurumlar tərəfindən vəziyyətin aradan qaldırılması üçün tədbirlərin görülməsi gözlənilir.",
+  "custom_source": ""
  },
  {
   "id": "20261219-101846-u",
   "kind": "news",
   "created": "2026-12-19T06:18:46.976811+00:00",
+  "status": "built",
+  "custom": true,
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Göyçayda ikimərtəbəli evdə yanğın olub",
+  "summary": "Göyçay rayonunun Bığır kəndində ikimərtəbəli evdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb, xəsarət alan yoxdur.",
+  "caption_text": "Göyçay rayonunun Bığır kəndində yerləşən ikimərtəbəli evdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələrinin müdaxiləsi nəticəsində 260 kvadratmetrlik tikilinin ikinci mərtəbəsindəki alov qısa müddətdə söndürülüb.\n\nHadisə nəticəsində iki otaqda mebel, televizor və kondisioner yanıb. Görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə zamanı xəsarət alan olmayıb.",
+  "voiceover": "Göyçayda ikimərtəbəli evdə yanğın olub. Hadisə Bığır kəndində qeydə alınıb. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb. Evin iki otağında mebel, televizor və kondisioner yanıb. Xəsarət alan yoxdur.",
+  "hashtags": [
+   "#Göyçay",
+   "#FHN",
+   "#Yanğın",
+   "#Hadisə"
+  ],
+  "highlight": [
+   "Göyçayda",
+   "evdə yanğın"
+  ],
+  "source_note": "",
+  "source_title": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in müdaxiləsi ilə 260 kvadratmetrl",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Göyçay rayonunun Bığır kəndində ikimərtəbəli yaşayış evində yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsində qeydə alınan alov qısa müddətdə söndürülüb. Yanğın nəticəsində iki otaqda mebel, televizor və kondisioner yararsız hala düşüb. Vaxtında görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261219-101923-u",
+  "kind": "news",
+  "created": "2026-12-19T06:19:23.081816+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsindəki yanğın qısa müddətdə söndürülüb.\n\n🔥 İki otaqda mebel, televizor və kondisioner yanıb. Evin böyük hissəsi yanğından mühafizə olunub.\n\nXəsarət alan olmayıb.",
+  "raw_text": "Narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə davam edir 🚨\n\n📍 Nizami rayonunda polisin keçirdiyi əməliyyat nəticəsində 3️⃣1️⃣ kiloqram narkotik vasitənin satışının qarşısı alınıb.\n\nℹ️ Qeyd edək ki, cari il ərzində Nizami rayonunda polisin keçirdiyi əməliyyatlar zamanı 170 kiloqrama yaxın narkotik vasitə aşkarlanaraq qanunsuz dövriyyədən çıxarılıb.",
   "media": [
    {
-    "file_id": "AgACAgIAAxkBAAIaBmsmIYjtIbx9SCM2N3OAPNBiLahcAAKKI2sb1OEwSRpmjtbMAuWdAQADAgADeAADPQQ",
-    "type": "photo"
+    "file_id": "BAACAgIAAxkBAAIaCmsmIddA-zQOn0wAAfr26En6BWWbZQACbbkAAtThMEnVfRY42aQ5Jj0E",
+    "type": "video"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in m",
+  "headline": "Narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə davam edir 🚨\n\n📍 Nizami rayonunda",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
-  "source_title": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nHadisə rayonun Bığır kəndində baş verib.\n\nFHN-in müdaxiləsi ilə 260 kvadratmetrl",
+  "source_title": "Narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə davam edir 🚨\n\n📍 Nizami rayonunda polisin keçirdiyi əməliyyat n",
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-19T06:19:40.054584+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
+  "summary": "Sabirabad rayonunun Çığırqan kəndində təxminən 40 evin həyətyanı sahəsini su basıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb\n\nSabirabad rayonunun Çığırqan kəndində xoşagəlməz vəziyyət yaranıb. Əldə olunan məlumata görə, kənddə 40-a yaxın evin həyəti su altında qalıb. Hazırda ərazidə baş verən bu hadisə sakinlərin gündəlik həyatına çətinliklər törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabirabad #Çığırqankəndi",
+  "tg_caption": "🚨 Sabirabad rayonunun Çığırqan kəndində təbii durumla əlaqədar problemlər yaşanıb. Məlumata əsasən, kənd ərazisində 40-a yaxın evin həyəti su altında qalıb. Su basması nəticəsində sakinlər çətinliklərlə üzləşiblər. Aidiyyəti qurumlar tərəfindən vəziyyətin aradan qaldırılması üçün tədbirlərin görülməsi gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-101727-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c3.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c4.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c5.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c6.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c7.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c8.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c9.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-101727-u-c10.jpg"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-19T06:19:40.054584+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb",
+  "summary": "Sabirabad rayonunun Çığırqan kəndində təxminən 40 evin həyətyanı sahəsini su basıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Sabirabadın Çığırqan kəndində 40-a yaxın evin həyəti su altında qalıb\n\nSabirabad rayonunun Çığırqan kəndində xoşagəlməz vəziyyət yaranıb. Əldə olunan məlumata görə, kənddə 40-a yaxın evin həyəti su altında qalıb. Hazırda ərazidə baş verən bu hadisə sakinlərin gündəlik həyatına çətinliklər törədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabirabad #Çığırqankəndi",
+  "tg_caption": "🚨 Sabirabad rayonunun Çığırqan kəndində təbii durumla əlaqədar problemlər yaşanıb. Məlumata əsasən, kənd ərazisində 40-a yaxın evin həyəti su altında qalıb. Su basması nəticəsində sakinlər çətinliklərlə üzləşiblər. Aidiyyəti qurumlar tərəfindən vəziyyətin aradan qaldırılması üçün tədbirlərin görülməsi gözlənilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-101727-u-s",
+  "kind": "story",
+  "image": "posts/20261219-101727-u-s.jpg"
+ },
+ {
+  "created": "2026-12-19T06:19:49.097878+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Göyçayda ikimərtəbəli evdə yanğın olub",
+  "summary": "Göyçay rayonunun Bığır kəndində ikimərtəbəli evdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb, xəsarət alan yoxdur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nGöyçay rayonunun Bığır kəndində yerləşən ikimərtəbəli evdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələrinin müdaxiləsi nəticəsində 260 kvadratmetrlik tikilinin ikinci mərtəbəsindəki alov qısa müddətdə söndürülüb.\n\nHadisə nəticəsində iki otaqda mebel, televizor və kondisioner yanıb. Görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə zamanı xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Göyçay #FHN #Yanğın",
+  "tg_caption": "🚨 Göyçay rayonunun Bığır kəndində ikimərtəbəli yaşayış evində yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsində qeydə alınan alov qısa müddətdə söndürülüb. Yanğın nəticəsində iki otaqda mebel, televizor və kondisioner yararsız hala düşüb. Vaxtında görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-101846-u-p",
+  "kind": "post",
+  "image": "posts/20261219-101846-u-p.jpg"
+ },
+ {
+  "created": "2026-12-19T06:19:49.097878+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Göyçayda ikimərtəbəli evdə yanğın olub",
+  "summary": "Göyçay rayonunun Bığır kəndində ikimərtəbəli evdə yanğın baş verib. Fövqəladə Hallar Nazirliyinin müdaxiləsi ilə alov söndürülüb, xəsarət alan yoxdur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Göyçayda ikimərtəbəli evdə yanğın olub\n\nGöyçay rayonunun Bığır kəndində yerləşən ikimərtəbəli evdə yanğın qeydə alınıb. Fövqəladə Hallar Nazirliyinin qüvvələrinin müdaxiləsi nəticəsində 260 kvadratmetrlik tikilinin ikinci mərtəbəsindəki alov qısa müddətdə söndürülüb.\n\nHadisə nəticəsində iki otaqda mebel, televizor və kondisioner yanıb. Görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə zamanı xəsarət alan olmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Göyçay #FHN #Yanğın",
+  "tg_caption": "🚨 Göyçay rayonunun Bığır kəndində ikimərtəbəli yaşayış evində yanğın baş verib.\n\nFövqəladə Hallar Nazirliyinin müdaxiləsi ilə 260 kvadratmetrlik evin ikinci mərtəbəsində qeydə alınan alov qısa müddətdə söndürülüb. Yanğın nəticəsində iki otaqda mebel, televizor və kondisioner yararsız hala düşüb. Vaxtında görülən tədbirlər sayəsində evin böyük hissəsi yanğından mühafizə olunub. Hadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-101846-u-s",
+  "kind": "story",
+  "image": "posts/20261219-101846-u-s.jpg"
  }
 ]
