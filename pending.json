@@ -3387,7 +3387,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 120,
+  "count": 121,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15210,24 +15210,29 @@
  },
  {
   "created": "2026-12-19T20:49:53.090391+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Cennifer Lopes Azərbaycanda konsert verəcək",
   "summary": "Dünyaşöhrətli amerikalı müğənni Cennifer Lopes Azərbaycanda konsert verəcək. Tədbir \"Space Angel Summer Tour 2027\" yay turnesi çərçivəsində baş tutacaq.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Cennifer Lopes Azərbaycanda konsert verəcək\n\nDünyaşöhrətli amerikalı müğənni Cennifer Lopes Azərbaycanda konsert proqramı ilə çıxış edəcək. Sənətçinin çıxışı \"Space Angel Summer Tour 2027\" adlı yay turnesi çərçivəsində reallaşacaq.\n\nVerilən məlumata əsasən, tanınmış ifaçı 2027-ci il iyulun 22-də səhnəyə çıxacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #CenniferLopes #Konsert #SpaceAngelSummerTour2027",
+  "caption": "Cennifer Lopes Azərbaycanda konsert verəcək\n\nDünyaşöhrətli amerikalı müğənni Cennifer Lopes Azərbaycanda konsert proqramı ilə çıxış edəcək. Sənətçinin çıxışı \"Space Angel Summer Tour 2027\" adlı yay turnesi çərçivəsində reallaşacaq.\n\nVerilən məlumata əsasən, tanınmış ifaçı 2027-ci il iyulun 22-də səhnəyə çıxacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/742\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #CenniferLopes #Konsert #SpaceAngelSummerTour2027",
   "tg_caption": "🎵 Dünyaşöhrətli amerikalı müğənni Cennifer Lopes Azərbaycanda konsert verəcək.\n\nBu musiqili tədbir sənətçinin \"Space Angel Summer Tour 2027\" adlı yay turnesi çərçivəsində baş tutacaq. Məlumata görə, tanınmış ifaçı 2027-ci il iyulun 22-də azərbaycanlı pəravəndənləri üçün səhnəyə çıxacaq. Konsert ölkənin mədəni həyatında mühüm hadisələrdən biri olaraq gözlənilir. Turne çərçivəsində digər detallar hələ ki açıqlanmır.",
   "custom_source": "",
   "src_name": "",
   "id": "20261220-004919-u-p",
   "kind": "post",
-  "image": "posts/20261220-004919-u-p.jpg"
+  "image": "posts/20261220-004919-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/742",
+  "published_at": "2026-12-19T20:50:36.643168+00:00",
+  "instagram_id": "18043377452903138",
+  "permalink": "https://www.instagram.com/p/DhJOfPihofP/"
  },
  {
   "created": "2026-12-19T20:49:53.090391+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Cennifer Lopes Azərbaycanda konsert verəcək",
   "summary": "Dünyaşöhrətli amerikalı müğənni Cennifer Lopes Azərbaycanda konsert verəcək. Tədbir \"Space Angel Summer Tour 2027\" yay turnesi çərçivəsində baş tutacaq.",
@@ -15240,6 +15245,36 @@
   "src_name": "",
   "id": "20261220-004919-u-s",
   "kind": "story",
-  "image": "posts/20261220-004919-u-s.jpg"
+  "image": "posts/20261220-004919-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T20:50:46.711762+00:00",
+  "instagram_id": "18456790534124321",
+  "permalink": ""
+ },
+ {
+  "id": "20261220-005023-u",
+  "kind": "news",
+  "created": "2026-12-19T20:50:23.556789+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaWmsm7fn_dIi4FKngDM5pbgb0lGpyAAJOuAAC1OE4ScXlpoORIXZYPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
