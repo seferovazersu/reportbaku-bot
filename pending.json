@@ -15897,5 +15897,31 @@
   "published_at": "2026-12-19T15:47:53.157572+00:00",
   "instagram_id": "17970592386215108",
   "permalink": ""
+ },
+ {
+  "id": "20261220-004539-u",
+  "kind": "news",
+  "created": "2026-12-19T20:45:39.938518+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Xaçmaz-Quba avtomobil yolunun birinci kilometrliyində VAZ-2106 markalı avtomobil 72 yaşlı Yergüc kənd sakini Sədrəddin Dadaşovu vurub. Ağır xəsarət alan piyada xəstəxanaya çatdırılaraq əməliyyata götürülüb. Hadisə ilə bağlı araşdırma aparılır.\nMənbə : Azərtac",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaT2sm7MK7Fa_EKVLEtE3GccrmS7aaAAI9uAAC1OE4SVYLMdM95OmWPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Xaçmaz-Quba avtomobil yolunun birinci kilometrliyində VAZ-2106 markalı avtomobil 72 yaşlı ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Xaçmaz-Quba avtomobil yolunun birinci kilometrliyində VAZ-2106 markalı avtomobil 72 yaşlı Yergüc kənd sakini Sədrəddin D",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
