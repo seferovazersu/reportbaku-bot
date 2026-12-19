@@ -5940,7 +5940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 110,
+  "count": 111,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -16906,14 +16906,14 @@
  },
  {
   "created": "2026-12-19T06:32:27.045462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Nizami rayonunda 31 kiloqram narkotik vasitənin satışının qarşısı alınıb",
   "summary": "Nizami rayonunda polisin keçirdiyi əməliyyat nəticəsində 31 kiloqram narkotik vasitənin satışı önlənilib. Cari il ərzində rayonda ümumilikdə 170 kiloqrama yaxın narkotik dövriyyədən çıxarılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Nizami rayonunda 31 kiloqram narkotik vasitənin satışının qarşısı alınıb\n\nNizami rayonunda polisin həyata keçirdiyi əməliyyat tədbiri nəticəsində 31 kiloqram narkotik vasitənin satışı dayandırılıb. Cari il ərzində bu rayonda keçirilən tədbirlər zamanı təxminən 170 kiloqram narkotik vasitə aşkarlanaraq qanunsuz dövriyyədən çıxarılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NizamiRayonu #Polis #NarkotikləMübarizə #Xəbərlər",
+  "caption": "Nizami rayonunda 31 kiloqram narkotik vasitənin satışının qarşısı alınıb\n\nNizami rayonunda polisin həyata keçirdiyi əməliyyat tədbiri nəticəsində 31 kiloqram narkotik vasitənin satışı dayandırılıb. Cari il ərzində bu rayonda keçirilən tədbirlər zamanı təxminən 170 kiloqram narkotik vasitə aşkarlanaraq qanunsuz dövriyyədən çıxarılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/722\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NizamiRayonu #Polis #NarkotikləMübarizə #Xəbərlər",
   "tg_caption": "🚨 Nizami rayonunda polisin keçirdiyi əməliyyat nəticəsində 31 kiloqram narkotik vasitənin satışının qarşısı alınıb.\n\nCari il ərzində Nizami rayonunda polisin keçirdiyi əməliyyatlar zamanı 170 kiloqrama yaxın narkotik vasitə aşkarlanaraq qanunsuz dövriyyədən çıxarılıb. Hüquq-mühafizə orqanları tərəfindən bu istiqamətdə tədbirlər davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -16928,11 +16928,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-101923-u-r.jpg"
+  "cover": "20261219-101923-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/722",
+  "published_at": "2026-12-19T06:34:37.167637+00:00",
+  "instagram_id": "17930361534205982",
+  "permalink": "https://www.instagram.com/reel/DhHseX2J_xl/"
  },
  {
   "created": "2026-12-19T06:32:27.045462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Nizami rayonunda 31 kiloqram narkotik vasitənin satışının qarşısı alınıb",
   "summary": "Nizami rayonunda polisin keçirdiyi əməliyyat nəticəsində 31 kiloqram narkotik vasitənin satışı önlənilib. Cari il ərzində rayonda ümumilikdə 170 kiloqrama yaxın narkotik dövriyyədən çıxarılıb.",
@@ -16945,6 +16950,55 @@
   "src_name": "",
   "id": "20261219-101923-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-101923-u-r-st.jpg"
+  "image": "posts/20261219-101923-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T06:34:52.991493+00:00",
+  "instagram_id": "18354731158283814",
+  "permalink": ""
+ },
+ {
+  "id": "20261219-103343-u",
+  "kind": "news",
+  "created": "2026-12-19T06:33:43.164288+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrallardan müəyyən olunmuş qaydada ödəniş etmədən istifadəyə görə cərimənin məbləği azaldilacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaFmsmJSXaz9E-2EOtgg_m2z6XZ4tcAAKuI2sb1OEwSYQkU0RwWakbAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaF2smJSUUd1YoS6CuTT4lpNN6_GFMAAKvI2sb1OEwSQXL0kGl4HZbAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaGGsmJSW9QYjyKJnNQkaC2bEl-D1AAAKwI2sb1OEwSebdlxYjGeFvAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaGWsmJSXTR5f5UcZ53LRqUUbVe9FCAAKxI2sb1OEwSZ6fCVoy5thzAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaGmsmJSU2lp7vIuQfFd9StsFqZ9sqAAKyI2sb1OEwSSGG7Uxumi5PAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrall",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrallardan müəyyən olunmuş qaydada ",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14381295917934930"
+  ],
+  "card_sent": true
  }
 ]
