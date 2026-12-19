@@ -3387,7 +3387,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 123,
+  "count": 124,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15460,14 +15460,14 @@
  },
  {
   "created": "2026-12-19T21:13:39.912104+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Müğənni Xuraman Şuşalı hicabını açıb",
   "summary": "Uzun müddətdir baş örtüyü ilə tanınan ifaçı Xuraman Şuşalı hicabdan imtina edib. Onun bu cür mediada görünməsi sosial şəbəkə istifadəçiləri tərəfindən heç də gözlənilməyən addım kimi qiymətləndirilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Müğənni Xuraman Şuşalı hicabını açıb\n\nMüğənni Xuraman Şuşalı hicabını açıb. Qeyd edək ki, sənətçi uzun illərdir hicabda idi. Müğənninin hicabsız şəkildə görüntülənməsi izləyiciləri üçün gözlənilməz olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #XuramanŞuşalı #müğənni",
+  "caption": "Müğənni Xuraman Şuşalı hicabını açıb\n\nMüğənni Xuraman Şuşalı hicabını açıb. Qeyd edək ki, sənətçi uzun illərdir hicabda idi. Müğənninin hicabsız şəkildə görüntülənməsi izləyiciləri üçün gözlənilməz olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/744\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #XuramanŞuşalı #müğənni",
   "tg_caption": "İfaçı Xuraman Şuşalı hicabını çıxarıb. Xatırladaq ki, o, xeyli müddət hicabda yaşayıb. Məşhur simanın bu cür formada linzaə gəlməsi izləyənlərdə təəccüb doğurub.",
   "custom_source": "",
   "src_name": "",
@@ -15482,11 +15482,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-011241-u-r.jpg"
+  "cover": "20261220-011241-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/744",
+  "published_at": "2026-12-19T21:16:07.514808+00:00",
+  "instagram_id": "18142292461634675",
+  "permalink": "https://www.instagram.com/reel/DhJRWuWpZWt/"
  },
  {
   "created": "2026-12-19T21:13:39.912104+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Müğənni Xuraman Şuşalı hicabını açıb",
   "summary": "Uzun müddətdir baş örtüyü ilə tanınan ifaçı Xuraman Şuşalı hicabdan imtina edib. Onun bu cür mediada görünməsi sosial şəbəkə istifadəçiləri tərəfindən heç də gözlənilməyən addım kimi qiymətləndirilib.",
@@ -15499,6 +15504,10 @@
   "src_name": "",
   "id": "20261220-011241-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-011241-u-r-st.jpg"
+  "image": "posts/20261220-011241-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T21:16:21.909720+00:00",
+  "instagram_id": "18126289030980372",
+  "permalink": ""
  }
 ]
