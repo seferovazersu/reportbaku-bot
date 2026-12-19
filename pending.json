@@ -5940,7 +5940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 112,
+  "count": 113,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -17085,14 +17085,14 @@
  },
  {
   "created": "2026-12-19T06:44:58.248962+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb",
   "summary": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb\n\nAzərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb\n\nAzərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/728\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
   "custom_source": "",
   "src_name": "",
@@ -17119,11 +17119,16 @@
     "type": "image",
     "path": "posts/20261219-104434-u-c5.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/728",
+  "published_at": "2026-12-19T06:46:24.002480+00:00",
+  "instagram_id": "18139316737688258",
+  "permalink": "https://www.instagram.com/p/DhHt31bhNvy/"
  },
  {
   "created": "2026-12-19T06:44:58.248962+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb",
   "summary": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
@@ -17136,6 +17141,10 @@
   "src_name": "",
   "id": "20261219-104434-u-s",
   "kind": "story",
-  "image": "posts/20261219-104434-u-s.jpg"
+  "image": "posts/20261219-104434-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T06:46:36.658585+00:00",
+  "instagram_id": "18124243999778143",
+  "permalink": ""
  }
 ]
