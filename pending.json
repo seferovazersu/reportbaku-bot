@@ -15957,5 +15957,31 @@
   "published_at": "2026-12-19T12:46:22.190631+00:00",
   "instagram_id": "18125491558984028",
   "permalink": ""
+ },
+ {
+  "id": "20261219-174740-u",
+  "kind": "news",
+  "created": "2026-12-19T13:47:40.985410+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İntensiv yağışlar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonları və Şirvan şəhərində bəzi əraziləri su basıb.\n\nFHN suyun çəkilməsi və təhlükəsizliyin təmin olunması istiqamətində tədbirlər görür.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaL2smiqjRwq6e_PvNHhNyr1pBPghsAAKcsgAC1OE4SVsV4ncWZi4VPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İntensiv yağışlar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonları və ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İntensiv yağışlar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonları və Şirvan şəhərində bəzi ərazilər",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
