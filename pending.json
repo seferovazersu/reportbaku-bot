@@ -15423,5 +15423,31 @@
   "published_at": "2026-12-19T21:01:03.092094+00:00",
   "instagram_id": "18107520398409625",
   "permalink": ""
+ },
+ {
+  "id": "20261220-011241-u",
+  "kind": "news",
+  "created": "2026-12-19T21:12:41.644906+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Müğənni Xuraman Şuşalı hicabını açıb.\n\nQeyd edək ki, Xuraman Şuşalı uzun illər hicabda olub. Müğənninin hicabsız görüntülənməsi izləyiciləri üçün gözlənilməz olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaZ2sm8xp_My1GQewwDhAv9FudKuIkAAJyuAAC1OE4Sdh323uCp4d9PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Müğənni Xuraman Şuşalı hicabını açıb.\n\nQeyd edək ki, Xuraman Şuşalı uzun illər hicabda olu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Müğənni Xuraman Şuşalı hicabını açıb.\n\nQeyd edək ki, Xuraman Şuşalı uzun illər hicabda olub. Müğənninin hicabsız görüntü",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
