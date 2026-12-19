@@ -15820,5 +15820,31 @@
   "published_at": "2026-12-19T15:44:54.446103+00:00",
   "instagram_id": "18101426042406765",
   "permalink": ""
+ },
+ {
+  "id": "20261219-194525-u",
+  "kind": "news",
+  "created": "2026-12-19T15:45:25.954007+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib\n\nXocalıda Xanyurdu-Ballıca avtomobil yolunda 50 yaşlı Yusif Rzayev qadına yüngül xəsarət yetirib. O, qadının şikayəti əsasında saxlanılıb.\n\nMəhkəmənin qərarı ilə Yusif Rzayev 20 gün müddətinə inzibati qaydada həbs edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaSWsmpmrbjg6Ut2YWqNiRWc0tNBrEAAIqKWsb1OE4SckvbQirrEAAAQEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib\n\nXocalıda Xanyurdu-Ballıca avtomob",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Xocalıda qadına xəsarət yetirən şəxs 20 gün həbs edilib\n\nXocalıda Xanyurdu-Ballıca avtomobil yolunda 50 yaşlı Yusif Rzay",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
