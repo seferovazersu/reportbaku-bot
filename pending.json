@@ -4460,7 +4460,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 114,
+  "count": 115,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15790,14 +15790,14 @@
  },
  {
   "created": "2026-12-19T14:04:12.726454+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Güclü yağışlar bir neçə rayonda və Şirvan şəhərində su basmalarına səbəb olub",
   "summary": "İntensiv yağıntılar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonlarında və Şirvan şəhərində bəzi əraziləri su basıb. Fövqəladə Hallar Nazirliyi suyun kənarlaşdırılması və təhlükəsizliyin qorunması istiqamətində işlər həyata keçirir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Güclü yağışlar bir neçə rayonda və Şirvan şəhərində su basmalarına səbəb olub\n\nİntensiv yağışlar səbəbindən ölkənin bir sıra bölgələrində su basması halları qeydə alınıb. Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonları və Şirvan şəhərinin bəzi əraziləri su altında qalıb. Fövqəladə Hallar Nazirliyi tərəfindən suyun çəkilməsi və təhlükəsizliyin təmin olunması istiqamətində zəruri tədbirlər görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Zərdab #Kürdəmir #Sabirabad #FHN",
+  "caption": "Güclü yağışlar bir neçə rayonda və Şirvan şəhərində su basmalarına səbəb olub\n\nİntensiv yağışlar səbəbindən ölkənin bir sıra bölgələrində su basması halları qeydə alınıb. Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonları və Şirvan şəhərinin bəzi əraziləri su altında qalıb. Fövqəladə Hallar Nazirliyi tərəfindən suyun çəkilməsi və təhlükəsizliyin təmin olunması istiqamətində zəruri tədbirlər görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/735\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Zərdab #Kürdəmir #Sabirabad #FHN",
   "tg_caption": "🚨 İntensiv yağışlar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonlarında və Şirvan şəhərində bəzi əraziləri su basıb. Yaranmış vəziyyətlə əlaqədar olaraq Fövqəladə Hallar Nazirliyi tərəfindən ərazidə zəruri işlərə başlanılıb. Qurum suyun çəkilməsi və vətəndaşların təhlükəsizliyinin təmin olunması istiqamətində müvafiq tədbirlər görür.",
   "custom_source": "",
   "src_name": "",
@@ -15812,11 +15812,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-174740-u-r.jpg"
+  "cover": "20261219-174740-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/735",
+  "published_at": "2026-12-19T14:07:06.038408+00:00",
+  "instagram_id": "18126034045971522",
+  "permalink": "https://www.instagram.com/reel/DhIgOZ2ABXe/"
  },
  {
   "created": "2026-12-19T14:04:12.726454+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Güclü yağışlar bir neçə rayonda və Şirvan şəhərində su basmalarına səbəb olub",
   "summary": "İntensiv yağıntılar nəticəsində Zərdab, Kürdəmir, Sabirabad, İmişli, Hacıqabul rayonlarında və Şirvan şəhərində bəzi əraziləri su basıb. Fövqəladə Hallar Nazirliyi suyun kənarlaşdırılması və təhlükəsizliyin qorunması istiqamətində işlər həyata keçirir.",
@@ -15829,6 +15834,10 @@
   "src_name": "",
   "id": "20261219-174740-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-174740-u-r-st.jpg"
+  "image": "posts/20261219-174740-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T14:07:17.042006+00:00",
+  "instagram_id": "18086453237738278",
+  "permalink": ""
  }
 ]
