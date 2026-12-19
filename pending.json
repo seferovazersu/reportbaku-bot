@@ -17146,5 +17146,31 @@
   "published_at": "2026-12-19T06:46:36.658585+00:00",
   "instagram_id": "18124243999778143",
   "permalink": ""
+ },
+ {
+  "id": "20261219-153652-u",
+  "kind": "news",
+  "created": "2026-12-19T11:36:52.788057+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Fulya Öztürk Azərbaycandan, Qəbələdəki istirahət mərkəzindən paylaşım edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaKWsmbFNi5mvMgdhv4buQQrO3XNirAAJisQAC1OE4SYzkJ7Vgh2LUPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Fulya Öztürk Azərbaycandan, Qəbələdəki istirahət mərkəzindən paylaşım edib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Fulya Öztürk Azərbaycandan, Qəbələdəki istirahət mərkəzindən paylaşım edib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
