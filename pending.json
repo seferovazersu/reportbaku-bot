@@ -15851,5 +15851,31 @@
   "id": "20261219-190121-u-r-st",
   "kind": "story",
   "image": "posts/20261219-190121-u-r-st.jpg"
+ },
+ {
+  "id": "20261219-190241-u",
+  "kind": "news",
+  "created": "2026-12-19T15:02:41.870131+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaOGsmnGa2HaTkgKsoQVOUEl1n57-xAAK4KGsb1OE4Sd417la6AAEGjgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxr",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
