@@ -16960,38 +16960,24 @@
   "id": "20261219-103343-u",
   "kind": "news",
   "created": "2026-12-19T06:33:43.164288+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrallardan müəyyən olunmuş qaydada ödəniş etmədən istifadəyə görə cərimənin məbləği azaldilacaq.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIaFmsmJSXaz9E-2EOtgg_m2z6XZ4tcAAKuI2sb1OEwSYQkU0RwWakbAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaF2smJSUUd1YoS6CuTT4lpNN6_GFMAAKvI2sb1OEwSQXL0kGl4HZbAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaGGsmJSW9QYjyKJnNQkaC2bEl-D1AAAKwI2sb1OEwSebdlxYjGeFvAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaGWsmJSXTR5f5UcZ53LRqUUbVe9FCAAKxI2sb1OEwSZ6fCVoy5thzAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIaGmsmJSU2lp7vIuQfFd9StsFqZ9sqAAKyI2sb1OEwSSGG7Uxumi5PAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək",
+  "summary": "Ödənişli avtomagistrallardan ödəniş etmədən istifadəyə görə cərimə məbləği endiriləcək. Dəyişiklik ödənişli yollarla bağlı yeni qaydalar çərçivəsində tətbiq olunacaq.",
+  "caption_text": "Azərbaycanda ödənişli avtomagistrallardan istifadə qaydaları ilə bağlı dəyişikliklər nəzərdə tutulub. Belə ki, yollardan müəyyən edilmiş qaydada ödəniş etmədən keçən sürücülər üçün tətbiq olunan cərimənin məbləği azaldılacaq.\n\nYaxın vaxtlarda qüvvəyə minəcək yeni qaydalar ödənişli yolların istifadəsi prosesini tənzimləyəcək. Qərara əsasən, sürücülərin öhdəliklərinə və cərimə mexanizmlərinə yenidən baxılaraq yumşaldılır.",
+  "voiceover": "Azərbaycanda ödənişli avtomagistrallardan müəyyən olunmuş qaydada ödəniş etmədən istifadəyə görə cərimənin məbləği azaldılacaq. Dəyişiklik ödənişli yollarla bağlı yeni qaydaların qüvvəyə minməsi ilə tətbiq ediləcək.",
+  "hashtags": [
+   "#ÖdənişliYollar",
+   "#Avtomagistral",
+   "#Cərimə",
+   "#İqtisadiyyat"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrall",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "ödənişli yollar"
+  ],
   "source_note": "",
   "source_title": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\nÖdənişli avtomagistrallardan müəyyən olunmuş qaydada ",
   "link": "",
@@ -16999,6 +16985,65 @@
   "groups": [
    "14381295917934930"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "💰 Azərbaycanda ödənişli avtomagistrallardan istifadə qaydalarında dəyişikliklər edilir.\n\nYaxın vaxtlarda qüvvəyə minəcək yeniliklərə əsasən, ödənişli yollardan müəyyən olunmuş qaydada ödəniş etmədən istifadə edən şəxslər üçün cərimənin məbləği azaldılacaq.\n\nBu dəyişiklik ödənişli yolların idarə olunması və tənzimlənməsi mexanizminin təkmilləşdirilməsinə xidmət edir. Sürücülərin bu yollardan istifadə zamanı qarşılaşdıqları maliyyə tənbeh tədbirləri yeni qaydalar əsasında tənzimlənəcək.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-19T06:36:51.078642+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək",
+  "summary": "Ödənişli avtomagistrallardan ödəniş etmədən istifadəyə görə cərimə məbləği endiriləcək. Dəyişiklik ödənişli yollarla bağlı yeni qaydalar çərçivəsində tətbiq olunacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\n\nAzərbaycanda ödənişli avtomagistrallardan istifadə qaydaları ilə bağlı dəyişikliklər nəzərdə tutulub. Belə ki, yollardan müəyyən edilmiş qaydada ödəniş etmədən keçən sürücülər üçün tətbiq olunan cərimənin məbləği azaldılacaq.\n\nYaxın vaxtlarda qüvvəyə minəcək yeni qaydalar ödənişli yolların istifadəsi prosesini tənzimləyəcək. Qərara əsasən, sürücülərin öhdəliklərinə və cərimə mexanizmlərinə yenidən baxılaraq yumşaldılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ÖdənişliYollar #Avtomagistral #Cərimə #İqtisadiyyat",
+  "tg_caption": "💰 Azərbaycanda ödənişli avtomagistrallardan istifadə qaydalarında dəyişikliklər edilir.\n\nYaxın vaxtlarda qüvvəyə minəcək yeniliklərə əsasən, ödənişli yollardan müəyyən olunmuş qaydada ödəniş etmədən istifadə edən şəxslər üçün cərimənin məbləği azaldılacaq.\n\nBu dəyişiklik ödənişli yolların idarə olunması və tənzimlənməsi mexanizminin təkmilləşdirilməsinə xidmət edir. Sürücülərin bu yollardan istifadə zamanı qarşılaşdıqları maliyyə tənbeh tədbirləri yeni qaydalar əsasında tənzimlənəcək.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-103343-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261219-103343-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-103343-u-c2.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-103343-u-c3.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-103343-u-c4.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261219-103343-u-c5.jpg"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-19T06:36:51.078642+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək",
+  "summary": "Ödənişli avtomagistrallardan ödəniş etmədən istifadəyə görə cərimə məbləği endiriləcək. Dəyişiklik ödənişli yollarla bağlı yeni qaydalar çərçivəsində tətbiq olunacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda ödənişli yollarla bağlı yeni qaydalar qüvvəyə minəcək\n\nAzərbaycanda ödənişli avtomagistrallardan istifadə qaydaları ilə bağlı dəyişikliklər nəzərdə tutulub. Belə ki, yollardan müəyyən edilmiş qaydada ödəniş etmədən keçən sürücülər üçün tətbiq olunan cərimənin məbləği azaldılacaq.\n\nYaxın vaxtlarda qüvvəyə minəcək yeni qaydalar ödənişli yolların istifadəsi prosesini tənzimləyəcək. Qərara əsasən, sürücülərin öhdəliklərinə və cərimə mexanizmlərinə yenidən baxılaraq yumşaldılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #ÖdənişliYollar #Avtomagistral #Cərimə #İqtisadiyyat",
+  "tg_caption": "💰 Azərbaycanda ödənişli avtomagistrallardan istifadə qaydalarında dəyişikliklər edilir.\n\nYaxın vaxtlarda qüvvəyə minəcək yeniliklərə əsasən, ödənişli yollardan müəyyən olunmuş qaydada ödəniş etmədən istifadə edən şəxslər üçün cərimənin məbləği azaldılacaq.\n\nBu dəyişiklik ödənişli yolların idarə olunması və tənzimlənməsi mexanizminin təkmilləşdirilməsinə xidmət edir. Sürücülərin bu yollardan istifadə zamanı qarşılaşdıqları maliyyə tənbeh tədbirləri yeni qaydalar əsasında tənzimlənəcək.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-103343-u-s",
+  "kind": "story",
+  "image": "posts/20261219-103343-u-s.jpg"
  }
 ]
