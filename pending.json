@@ -3387,7 +3387,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 121,
+  "count": 122,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15289,14 +15289,14 @@
  },
  {
   "created": "2026-12-19T20:53:44.128522+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb",
   "summary": "Almaniya ərazisində 400 nəfərlik sərnişin qatarında yanğın baş verdiyi qeydə alınıb. İnsident zamanı yaralananların olduğu diqqətə çatdırılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb\n\nAlmaniyada dörddüz yüz sərnişinin olduğu sürət qatarında yanğın hadisəsi baş verib. Hadisə nəticəsində xəsarət alanların olduğu açıqlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #qatar #yanğın",
+  "caption": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb\n\nAlmaniyada dörddüz yüz sərnişinin olduğu sürət qatarında yanğın hadisəsi baş verib. Hadisə nəticəsində xəsarət alanların olduğu açıqlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/743\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #qatar #yanğın",
   "tg_caption": "🚨 Almaniyada dörddüz sərnişinin olduğu sürət qatarında yanğın qeydə alınıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu bildirilib. Qəza ilə bağlı digər təfərrüatlar hələlik açıqlanmayıb.",
   "custom_source": "",
   "src_name": "",
@@ -15311,11 +15311,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-005023-u-r.jpg"
+  "cover": "20261220-005023-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/743",
+  "published_at": "2026-12-19T20:55:22.794919+00:00",
+  "instagram_id": "18038806589859978",
+  "permalink": "https://www.instagram.com/reel/DhJO-xmNVMV/"
  },
  {
   "created": "2026-12-19T20:53:44.128522+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb",
   "summary": "Almaniya ərazisində 400 nəfərlik sərnişin qatarında yanğın baş verdiyi qeydə alınıb. İnsident zamanı yaralananların olduğu diqqətə çatdırılıb.",
@@ -15328,6 +15333,36 @@
   "src_name": "",
   "id": "20261220-005023-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-005023-u-r-st.jpg"
+  "image": "posts/20261220-005023-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T20:55:37.031950+00:00",
+  "instagram_id": "17916005001307744",
+  "permalink": ""
+ },
+ {
+  "id": "20261220-005435-u",
+  "kind": "news",
+  "created": "2026-12-19T20:54:35.044955+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Fransada etirazlar polislə toqquşmalara çevrilib\n\nFransanın Paris, Marsel, Lion və digər şəhərlərində dekabrın 19-da keçirilən etiraz aksiyaları zamanı polis gözyaşardıcı qazdan istifadə edib, bir neçə nümayişçi saxlanılıb.\n\nÖlkə üzrə təhlükəsizliyi təmin etmək üçün 70 min polis və jandarm əməkdaşı səfərbər olunub. Etirazçılar təhsil, əməkhaqqı, pensiyalar və yaşayış xərcləri ilə bağlı narazılıqlarını bildiriblər.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIaXmsm7s8jEp3Yh4vLflhYKqCCeR0RAAJVuAAC1OE4SSlvWxlR61SXPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Fransada etirazlar polislə toqquşmalara çevrilib\n\nFransanın Paris, Marsel, Lion və digər ş",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Fransada etirazlar polislə toqquşmalara çevrilib\n\nFransanın Paris, Marsel, Lion və digər şəhərlərində dekabrın 19-da keç",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
