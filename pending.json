@@ -3387,7 +3387,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 119,
+  "count": 120,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15125,14 +15125,14 @@
  },
  {
   "created": "2026-12-19T20:46:41.027269+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xaçmazda minik avtomobili piyadanı vurub",
   "summary": "Xaçmaz-Quba yolunda VAZ-2106 markalı avtomobilin vurduğu 72 yaşlı piyada xəstəxanaya yerləşdirilib. Ağır xəsarət alan şəxs əməliyyat olunub, araşdırma aparılır.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xaçmazda minik avtomobili piyadanı vurub\n\nXaçmaz-Quba avtomobil yolunun birinci kilometrliyində minik avtomobili piyadanı vurub. VAZ-2106 markalı nəqliyyat vasitəsinin vurduğu 72 yaşlı Yergüc kənd sakini ağır xəsarətlərlə xəstəxanaya çatdırılıb və əməliyyata götürülüb. Faktla bağlı araşdırma aparılır.\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xaçmaz #YolQəzası #Xəbərlər",
+  "caption": "Xaçmazda minik avtomobili piyadanı vurub\n\nXaçmaz-Quba avtomobil yolunun birinci kilometrliyində minik avtomobili piyadanı vurub. VAZ-2106 markalı nəqliyyat vasitəsinin vurduğu 72 yaşlı Yergüc kənd sakini ağır xəsarətlərlə xəstəxanaya çatdırılıb və əməliyyata götürülüb. Faktla bağlı araşdırma aparılır.\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/741\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xaçmaz #YolQəzası #Xəbərlər",
   "tg_caption": "🚨 Xaçmaz-Quba avtomobil yolunda piyadanın vurulması ilə nəticələnən yol-nəqliyyat hadisəsi baş verib. Yolun birinci kilometrliyində hərəkətdə olan VAZ-2106 markalı avtomobil 72 yaşlı Yergüc kənd sakini Sədrəddin Dadaşovu vurub. Qəza nəticəsində ağır xəsarət alan piyada dərhal xəstəxanaya çatdırılaraq əməliyyata götürülüb. Hadisənin başvermə səbəbləri və təfərrüatları ilə bağlı araşdırma aparılır.",
   "custom_source": "Mənbə: Azərtac",
   "src_name": "Azərtac",
@@ -15147,11 +15147,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-004539-u-r.jpg"
+  "cover": "20261220-004539-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/741",
+  "published_at": "2026-12-19T20:48:33.531240+00:00",
+  "instagram_id": "18176923516420723",
+  "permalink": "https://www.instagram.com/reel/DhJOMzKhue8/"
  },
  {
   "created": "2026-12-19T20:46:41.027269+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xaçmazda minik avtomobili piyadanı vurub",
   "summary": "Xaçmaz-Quba yolunda VAZ-2106 markalı avtomobilin vurduğu 72 yaşlı piyada xəstəxanaya yerləşdirilib. Ağır xəsarət alan şəxs əməliyyat olunub, araşdırma aparılır.",
@@ -15164,6 +15169,10 @@
   "src_name": "Azərtac",
   "id": "20261220-004539-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-004539-u-r-st.jpg"
+  "image": "posts/20261220-004539-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T20:48:52.712606+00:00",
+  "instagram_id": "17987070954137213",
+  "permalink": ""
  }
 ]
