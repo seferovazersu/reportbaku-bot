@@ -17054,5 +17054,50 @@
   "published_at": "2026-12-19T06:42:47.584043+00:00",
   "instagram_id": "18111876073976821",
   "permalink": ""
+ },
+ {
+  "id": "20261219-104434-u",
+  "kind": "news",
+  "created": "2026-12-19T06:44:34.162850+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaIGsmJ8n0gfNyE27xCijwWmiS2D4LAAK4I2sb1OEwSde1oVwsa1XRAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaIWsmJ8nffcaZFbGAwjDk2GxZ9TyvAAK5I2sb1OEwSaGUG_OlW1ieAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaImsmJ8nK0Xn5uIq4yd94LhDjkYtSAAK6I2sb1OEwSUWCtRh6-MwRAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaI2smJ8nyS3bXuR4XtpUVqyRVqwsTAAK7I2sb1OEwSbxcX61xUpuvAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIaJGsmJ8l-hxSiIjxWgiL-zBFgiAOzAAK8I2sb1OEwScUDNgQ0Pyl4AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14381301323051162"
+  ],
+  "card_sent": true
  }
 ]
