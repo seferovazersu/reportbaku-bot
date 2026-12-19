@@ -15255,26 +15255,79 @@
   "id": "20261220-005023-u",
   "kind": "news",
   "created": "2026-12-19T20:50:23.556789+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb",
+  "summary": "Almaniya ərazisində 400 nəfərlik sərnişin qatarında yanğın baş verdiyi qeydə alınıb. İnsident zamanı yaralananların olduğu diqqətə çatdırılıb.",
+  "caption_text": "Almaniyada dörddüz yüz sərnişinin olduğu sürət qatarında yanğın hadisəsi baş verib. Hadisə nəticəsində xəsarət alanların olduğu açıqlanıb.",
+  "voiceover": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın baş verib. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "hashtags": [
+   "#Almaniya",
+   "#qatar",
+   "#yanğın",
+   "#hadisə"
+  ],
+  "highlight": [
+   "Almaniyada",
+   "400",
+   "yanğın"
+  ],
+  "source_note": "",
+  "source_title": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Almaniyada dörddüz sərnişinin olduğu sürət qatarında yanğın qeydə alınıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu bildirilib. Qəza ilə bağlı digər təfərrüatlar hələlik açıqlanmayıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-19T20:53:44.128522+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb",
+  "summary": "Almaniya ərazisində 400 nəfərlik sərnişin qatarında yanğın baş verdiyi qeydə alınıb. İnsident zamanı yaralananların olduğu diqqətə çatdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb\n\nAlmaniyada dörddüz yüz sərnişinin olduğu sürət qatarında yanğın hadisəsi baş verib. Hadisə nəticəsində xəsarət alanların olduğu açıqlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #qatar #yanğın",
+  "tg_caption": "🚨 Almaniyada dörddüz sərnişinin olduğu sürət qatarında yanğın qeydə alınıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu bildirilib. Qəza ilə bağlı digər təfərrüatlar hələlik açıqlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-005023-u-r",
+  "kind": "reel",
+  "video": "20261220-005023-u-r.mp4",
+  "voiceover": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın baş verib. Hadisə nəticəsində xəsarət alanların olduğu bildirilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIaWmsm7fn_dIi4FKngDM5pbgb0lGpyAAJOuAAC1OE4ScXlpoORIXZYPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261220-005023-u-r.jpg"
+ },
+ {
+  "created": "2026-12-19T20:53:44.128522+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb",
+  "summary": "Almaniya ərazisində 400 nəfərlik sərnişin qatarında yanğın baş verdiyi qeydə alınıb. İnsident zamanı yaralananların olduğu diqqətə çatdırılıb.",
   "source_note": "",
-  "source_title": "Almaniyada 400 sərnişinin olduğu sürət qatarında yanğın: Xəsarət alanlar var",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Almaniyada 400 sərnişin daşıyan ekspress qatarda yanğın çıxıb\n\nAlmaniyada dörddüz yüz sərnişinin olduğu sürət qatarında yanğın hadisəsi baş verib. Hadisə nəticəsində xəsarət alanların olduğu açıqlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #qatar #yanğın",
+  "tg_caption": "🚨 Almaniyada dörddüz sərnişinin olduğu sürət qatarında yanğın qeydə alınıb. Hadisə nəticəsində xəsarət alan şəxslərin olduğu bildirilib. Qəza ilə bağlı digər təfərrüatlar hələlik açıqlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-005023-u-r-st",
+  "kind": "story",
+  "image": "posts/20261220-005023-u-r-st.jpg"
  }
 ]
