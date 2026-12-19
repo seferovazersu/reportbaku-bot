@@ -1,66 +1,5 @@
 [
  {
-  "id": "20261212-190425-u",
-  "kind": "news",
-  "created": "2026-12-12T15:04:25.912108+00:00",
-  "status": "failed",
-  "custom": true,
-  "raw_text": "=🇧🇪 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib. Baş nazir büdcə danışıqları uğursuz başa çatdıqdan sonra istefa ərizəsini təqdim edib. Kral isə istefanı qəbul edərək hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIVTWsdYigxdhkEnz8x9oBSzjYo9jucAALNKWsbJdfwSLgZpfwOWBflAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
-  "category": "CƏMİYYƏT",
-  "headline": "=🇧🇪 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "=🇧🇪 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim ",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true,
-  "want_post": true,
-  "want_reel": false
- },
- {
-  "id": "20261212-190518-u",
-  "kind": "news",
-  "created": "2026-12-12T15:05:18.616590+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "SİYASƏT",
-  "headline": "Belçikanın Baş naziri Bart De Vever istefa verib",
-  "summary": "Belçikanın Baş naziri Bart De Vever gələn ilin büdcəsi üzrə yaranan fikir ayrılıqları fonunda istefa verib. Kral istefanı qəbul edərək hökumətə cari məsələlərin idarə olunmasını tapşırıb.",
-  "caption_text": "Belçikanın Baş naziri Bart De Vever istefa ərizəsini təqdim edib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib.\n\nBüdcə danışıqları uğursuz başa çatdıqdan sonra baş nazir istefa vermək qərarına gəlib. Kral isə bu istefanı qəbul edib və hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb.",
-  "voiceover": "Belçikanın Baş naziri Bart De Vever istefa verib. Beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları hökumətin süqutuna səbəb olub. Kral istefanı qəbul edərək hökumətə cari məsələlərin idarə olunmasını tapşırıb.",
-  "hashtags": [
-   "#Belçika",
-   "#Başnazir",
-   "#İstefa",
-   "#Siyasət"
-  ],
-  "highlight": [
-   "Bart De Vever",
-   "Belçika"
-  ],
-  "source_note": "",
-  "source_title": "Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koal",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true,
-  "want_post": true,
-  "want_reel": false,
-  "tg_caption": "🏛 Belçikanın Baş naziri Bart De Vever istefa verib. Kral Sarayının yaydığı məlumata görə, beş partiyadan ibarət hakim koalisiyada gələn ilin dövlət büdcəsi ilə bağlı yaranan fikir ayrılıqları siyasi böhranı dərinləşdirib və nəticədə hökumət süqut edib. Baş nazir büdcə danışıqları uğursuz başa çatdıqdan sonra istefa ərizəsini təqdim edib. Ölkə kralı isə istefanı qəbul edərək hökumətə yalnız cari məsələlərin idarə olunmasını tapşırıb. Bu addım ölkədəki siyasi vəziyyətin gərginləşməsi fonunda atılıb.",
-  "custom_source": ""
- },
- {
   "created": "2026-12-12T15:06:10.126702+00:00",
   "status": "published",
   "category": "SİYASƏT",
@@ -4394,7 +4333,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 115,
+  "count": 116,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15811,14 +15750,14 @@
  },
  {
   "created": "2026-12-19T15:01:59.127907+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Moskvada iaşə obyektində yanğın: Ən azı 10 nəfər yaralanıb",
   "summary": "Rusiya paytaxtındakı yeməkxanalardan birində çıxan alov səbəbindən azı 10 nəfər müxtəlif dərəcəli xəsarətlər alıb. Dərhal əraziyə xilasedicilər və həkim qrupları yönləndirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Moskvada iaşə obyektində yanğın: Ən azı 10 nəfər yaralanıb\n\nMoskvanın mərkəzində yerləşən “Butler” restoranında alov püskürüb. Fəlakət nəticəsində ən azı 10 nəfər zərər çəkib.\n\nGüman edilir ki, azyaşlılar tikilinin içində çıxılmaz durumda qalıblar. Yanğınla mübarizə və təcili yardım briqadaları dərhal hadisə məkanına yola düşüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Moskva #Yanğın",
+  "caption": "Moskvada iaşə obyektində yanğın: Ən azı 10 nəfər yaralanıb\n\nMoskvanın mərkəzində yerləşən “Butler” restoranında alov püskürüb. Fəlakət nəticəsində ən azı 10 nəfər zərər çəkib.\n\nGüman edilir ki, azyaşlılar tikilinin içində çıxılmaz durumda qalıblar. Yanğınla mübarizə və təcili yardım briqadaları dərhal hadisə məkanına yola düşüblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/736\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Moskva #Yanğın",
   "tg_caption": "🚨 Moskvanın ürəyində yerləşən “Butler” restoranında güclü yanğın qeydə alınıb.\n\nİnsident üzündən azı 10 nəfər xəsarət alıb. İlkin ehtimallara əsasən, azyaşlılar obyektin içində çarəsiz vəziyyətdə qalmış ola bilərlər. Təxirəsalınmaz olaraq bölgəyə yanğınsöndürmə maşınları və tibbi yardım briqadaları səfərbər edilib.",
   "custom_source": "",
   "src_name": "",
@@ -15833,7 +15772,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-190121-u-r.jpg"
+  "cover": "20261219-190121-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/736",
+  "published_at": "2026-12-19T15:05:45.745600+00:00",
+  "instagram_id": "18110108987159383",
+  "permalink": "https://www.instagram.com/reel/DhIm9uxoxQW/"
  },
  {
   "created": "2026-12-19T15:01:59.127907+00:00",
@@ -15856,26 +15800,67 @@
   "id": "20261219-190241-u",
   "kind": "news",
   "created": "2026-12-19T15:02:41.870131+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIaOGsmnGa2HaTkgKsoQVOUEl1n57-xAAK4KGsb1OE4Sd417la6AAEGjgEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Dinarə Əliyeva Rusiyanın “Əməkdar artisti” adına layiq görülüb",
+  "summary": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adını alıb. O, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "caption_text": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "voiceover": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. O, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "hashtags": [
+   "#DinarəƏliyeva",
+   "#Mədəniyyət",
+   "#Opera",
+   "#Azərbaycan"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxr",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Dinarə Əliyeva",
+   "Əməkdar artisti"
+  ],
   "source_note": "",
   "source_title": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🎵 Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nQeyd olunan ada sahib olan ilk azərbaycanlı opera müğənnisi məhz Dinarə Əliyevadır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-19T15:05:52.744638+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Dinarə Əliyeva Rusiyanın “Əməkdar artisti” adına layiq görülüb",
+  "summary": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adını alıb. O, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dinarə Əliyeva Rusiyanın “Əməkdar artisti” adına layiq görülüb\n\nAzərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #DinarəƏliyeva #Opera",
+  "tg_caption": "🎵 Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nQeyd olunan ada sahib olan ilk azərbaycanlı opera müğənnisi məhz Dinarə Əliyevadır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-190241-u-p",
+  "kind": "post",
+  "image": "posts/20261219-190241-u-p.jpg"
+ },
+ {
+  "created": "2026-12-19T15:05:52.744638+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Dinarə Əliyeva Rusiyanın “Əməkdar artisti” adına layiq görülüb",
+  "summary": "Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adını alıb. O, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dinarə Əliyeva Rusiyanın “Əməkdar artisti” adına layiq görülüb\n\nAzərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nO, bu ada layiq görülən ilk azərbaycanlı opera müğənnisidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #DinarəƏliyeva #Opera",
+  "tg_caption": "🎵 Azərbaycanın Xalq artisti, opera müğənnisi Dinarə Əliyeva Rusiyanın “Əməkdar artisti” fəxri adına layiq görülüb. \n\nQeyd olunan ada sahib olan ilk azərbaycanlı opera müğənnisi məhz Dinarə Əliyevadır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261219-190241-u-s",
+  "kind": "story",
+  "image": "posts/20261219-190241-u-s.jpg"
  }
 ]
