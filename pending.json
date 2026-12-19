@@ -4665,7 +4665,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 113,
+  "count": 114,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15908,14 +15908,14 @@
  },
  {
   "created": "2026-12-19T12:43:40.433631+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Fulya Öztürk Qəbələdəki istirahət mərkəzindən paylaşım edib",
   "summary": "Tanınmış sima Fulya Öztürk Azərbaycandan paylaşımlar edib. O, Qəbələ rayonunda yerləşən istirahət mərkəzindən görüntülər paylaşıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Fulya Öztürk Qəbələdəki istirahət mərkəzindən paylaşım edib\n\nTanınmış sima Fulya Öztürk Azərbaycana səfəri çərçivəsində paylaşımlar edib. O, ölkəmizin strukturuna və təbiətinə malik Qəbələ rayonundakı istirahət mərkəzindən görüntülər paylaşıb. Paylaşım izləyicilərin diqqətini çəkib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #FulyaÖztürk #Qəbələ",
+  "caption": "Fulya Öztürk Qəbələdəki istirahət mərkəzindən paylaşım edib\n\nTanınmış sima Fulya Öztürk Azərbaycana səfəri çərçivəsində paylaşımlar edib. O, ölkəmizin strukturuna və təbiətinə malik Qəbələ rayonundakı istirahət mərkəzindən görüntülər paylaşıb. Paylaşım izləyicilərin diqqətini çəkib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/734\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #FulyaÖztürk #Qəbələ",
   "tg_caption": "📷 Tanınmış sima Fulya Öztürk Azərbaycandan yeni paylaşımlar edib. O, Qəbələ rayonunda yerləşən istirahət mərkəzindən kadrlar yayımlayıb. Paylaşılan görüntülər izləyicilər tərəfindən maraqla qarşılanıb.",
   "custom_source": "",
   "src_name": "",
@@ -15930,11 +15930,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261219-153652-u-r.jpg"
+  "cover": "20261219-153652-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/734",
+  "published_at": "2026-12-19T12:46:10.126839+00:00",
+  "instagram_id": "17971064787210783",
+  "permalink": "https://www.instagram.com/reel/DhIW9pThfmP/"
  },
  {
   "created": "2026-12-19T12:43:40.433631+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Fulya Öztürk Qəbələdəki istirahət mərkəzindən paylaşım edib",
   "summary": "Tanınmış sima Fulya Öztürk Azərbaycandan paylaşımlar edib. O, Qəbələ rayonunda yerləşən istirahət mərkəzindən görüntülər paylaşıb.",
@@ -15947,6 +15952,10 @@
   "src_name": "",
   "id": "20261219-153652-u-r-st",
   "kind": "story",
-  "image": "posts/20261219-153652-u-r-st.jpg"
+  "image": "posts/20261219-153652-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-19T12:46:22.190631+00:00",
+  "instagram_id": "18125491558984028",
+  "permalink": ""
  }
 ]
