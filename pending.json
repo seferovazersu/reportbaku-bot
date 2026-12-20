@@ -783,7 +783,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 142,
+  "count": 143,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14656,14 +14656,14 @@
  },
  {
   "created": "2026-12-20T20:10:15.478010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib",
   "summary": "Müdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə rəqəmsal ordu modelinin formalaşdırılması barədə tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında bildirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib\n\nMüdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə rəqəmsal ordu modelinin formalaşdırılması ilə bağlı tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında məlumat verilib. İclasda ordu quruculuğunun yeni mərhələsi və institusional islahatlar müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüdafiəNazirliyi #ZakirHəsənov #Ordu",
+  "caption": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib\n\nMüdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə rəqəmsal ordu modelinin formalaşdırılması ilə bağlı tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında məlumat verilib. İclasda ordu quruculuğunun yeni mərhələsi və institusional islahatlar müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/765\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüdafiəNazirliyi #ZakirHəsənov #Ordu",
   "tg_caption": "🏛 Müdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə müasir rəqəmsal ordu modelinin formalaşdırılması ilə bağlı tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında bildirilib. İclasda müasir dövrün çağırışları, ordu quruculuğunun yeni mərhələsi, institusional islahatlar və təkmilləşmə müzakirə edilib. Həmçinin operativ idarəetmə sisteminin inkişafı və süni intellekt təminatlı innovasiyaların tətbiqi üzrə son illərin nəticələri təhlil olunub, qarşıdakı tapşırıqlar nəzərdən keçirilib.",
   "custom_source": "",
   "src_name": "",
@@ -14678,11 +14678,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-000937-u-r.jpg"
+  "cover": "20261221-000937-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/765",
+  "published_at": "2026-12-20T20:12:42.950516+00:00",
+  "instagram_id": "18028489313926532",
+  "permalink": "https://www.instagram.com/reel/DhLu4hzKH_l/"
  },
  {
   "created": "2026-12-20T20:10:15.478010+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib",
   "summary": "Müdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə rəqəmsal ordu modelinin formalaşdırılması barədə tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında bildirilib.",
@@ -14695,6 +14700,36 @@
   "src_name": "",
   "id": "20261221-000937-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-000937-u-r-st.jpg"
+  "image": "posts/20261221-000937-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T20:12:54.100524+00:00",
+  "instagram_id": "18502058092111918",
+  "permalink": ""
+ },
+ {
+  "id": "20261221-001108-u",
+  "kind": "news",
+  "created": "2026-12-20T20:11:08.543953+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIa8msoNidlpfKMjE6H_IWN738mLwsxAALxKGsbPBZBSeucyzzKKixLAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bəd",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödəniş",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
