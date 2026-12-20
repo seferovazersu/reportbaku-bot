@@ -14458,10 +14458,8 @@
   "date": "2026-12-21",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14710,26 +14708,93 @@
   "id": "20261221-001108-u",
   "kind": "news",
   "created": "2026-12-20T20:11:08.543953+00:00",
+  "status": "built",
+  "custom": true,
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq",
+  "summary": "Prezident İlham Əliyevin doğum günü münasibətilə 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda pulsuz nümayiş etdiriləcək. Filmi tamaşaçılar heç bir ödəniş etmədən izləyə biləcəklər.",
+  "caption_text": "Prezident İlham Əliyevin doğum günü münasibətilə ölkə kinoteatrlarında xüsusi nümayişlər təşkil olunacaq. Qeyd olunan tarixlərdə ekran işi hər kəs üçün sərbəst şəkildə izlənilə biləcək. 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.",
+  "voiceover": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq. Ekran əsərini bu tarixlərdə pulsuz izləmək mümkündür.",
+  "hashtags": [
+   "#Prezident",
+   "#İlhamƏliyev",
+   "#44filmi",
+   "#kinoteatr",
+   "#mədəniyyət"
+  ],
+  "highlight": [
+   "Prezident İlham Əliyev"
+  ],
+  "source_note": "",
+  "source_title": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödəniş",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🎬 Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq. Vətəndaşlar bu tarixlərdə kinoteatrlara gedərək filmə heç bir ödəniş etmədən baxa bilərlər. Xüsusi nümayişlər üç gün davam edəcək.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261221-001328-u",
+  "kind": "news",
+  "created": "2026-12-20T20:13:28.072134+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.",
+  "raw_text": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, tankerlər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına toxunub.",
   "media": [
    {
-    "file_id": "AgACAgIAAxkBAAIa8msoNidlpfKMjE6H_IWN738mLwsxAALxKGsbPBZBSeucyzzKKixLAQADAgADeQADPQQ",
-    "type": "photo"
+    "file_id": "BAACAgIAAxkBAAIa92soNtoZTOyszOAnrUDYo1aQcj-1AAJHswACPBZBSbUToFoQjcu2PQQ",
+    "type": "video"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bəd",
+  "headline": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, t",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
-  "source_title": "Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödəniş",
+  "source_title": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, tankerlər İranla razılaşdırılma",
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-20T20:13:35.670403+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq",
+  "summary": "Prezident İlham Əliyevin doğum günü münasibətilə 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda pulsuz nümayiş etdiriləcək. Filmi tamaşaçılar heç bir ödəniş etmədən izləyə biləcəklər.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq\n\nPrezident İlham Əliyevin doğum günü münasibətilə ölkə kinoteatrlarında xüsusi nümayişlər təşkil olunacaq. Qeyd olunan tarixlərdə ekran işi hər kəs üçün sərbəst şəkildə izlənilə biləcək. 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #44filmi #kinoteatr",
+  "tg_caption": "🎬 Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq. Vətəndaşlar bu tarixlərdə kinoteatrlara gedərək filmə heç bir ödəniş etmədən baxa bilərlər. Xüsusi nümayişlər üç gün davam edəcək.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001108-u-p",
+  "kind": "post",
+  "image": "posts/20261221-001108-u-p.jpg"
+ },
+ {
+  "created": "2026-12-20T20:13:35.670403+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq",
+  "summary": "Prezident İlham Əliyevin doğum günü münasibətilə 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda pulsuz nümayiş etdiriləcək. Filmi tamaşaçılar heç bir ödəniş etmədən izləyə biləcəklər.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq\n\nPrezident İlham Əliyevin doğum günü münasibətilə ölkə kinoteatrlarında xüsusi nümayişlər təşkil olunacaq. Qeyd olunan tarixlərdə ekran işi hər kəs üçün sərbəst şəkildə izlənilə biləcək. 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #44filmi #kinoteatr",
+  "tg_caption": "🎬 Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq. Vətəndaşlar bu tarixlərdə kinoteatrlara gedərək filmə heç bir ödəniş etmədən baxa bilərlər. Xüsusi nümayişlər üç gün davam edəcək.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001108-u-s",
+  "kind": "story",
+  "image": "posts/20261221-001108-u-s.jpg"
  }
 ]
