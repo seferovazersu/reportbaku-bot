@@ -14957,5 +14957,31 @@
   "id": "20261220-163939-05-r-st",
   "kind": "story",
   "image": "posts/20261220-163939-05-r-st.jpg"
+ },
+ {
+  "id": "20261220-172445-u",
+  "kind": "news",
+  "created": "2026-12-20T13:24:45.603184+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında 3 avtomobil yanaraq yararsız hala düşüb.\n\nİddiaya görə, hadisəyə uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIatmsn1vETe9uLG13cmo_RtHDg5KE7AAKjrwACPBZBSVspN_dDrYj3PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında 3 avtomobil yanaraq y",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında 3 avtomobil yanaraq yararsız hala düşüb.\n\nİddiaya g",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
