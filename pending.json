@@ -15195,5 +15195,31 @@
   "id": "20261220-175125-u-r-st",
   "kind": "story",
   "image": "posts/20261220-175125-u-r-st.jpg"
+ },
+ {
+  "id": "20261220-184700-u",
+  "kind": "news",
+  "created": "2026-12-20T14:47:00.391777+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində öldürülüb.\n\nHadisənin bu gün Səfadaşd bölgəsində baş verdiyi bildirilir. Hücum zamanı onun sürücüsü də həyatını itirib.\n\nHadisədə İsrailin əli olması hələlik təsdiqlənməyib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIayGsn6iICPEH7YbKyako-U6c-F8xCAALCJmsbPBZBSfTELGdizGj6AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fəraha",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində öldürü",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
