@@ -783,7 +783,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 144,
+  "count": 145,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14847,14 +14847,14 @@
  },
  {
   "created": "2026-12-20T20:16:54.681862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb",
   "summary": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilərin təsdiqlənməmiş xətlərlə irəliləməsi səbəbindən qeydə alınıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb\n\nHörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hörmüzboğazı #nefttankeri",
+  "caption": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb\n\nHörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/767\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hörmüzboğazı #nefttankeri",
   "tg_caption": "🚨 Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.",
   "custom_source": "",
   "src_name": "",
@@ -14869,11 +14869,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261221-001328-u-r.jpg"
+  "cover": "20261221-001328-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/767",
+  "published_at": "2026-12-20T20:19:44.961520+00:00",
+  "instagram_id": "17897148636687565",
+  "permalink": "https://www.instagram.com/reel/DhLvr8RtcxA/"
  },
  {
   "created": "2026-12-20T20:16:54.681862+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb",
   "summary": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilərin təsdiqlənməmiş xətlərlə irəliləməsi səbəbindən qeydə alınıb.",
@@ -14886,7 +14891,11 @@
   "src_name": "",
   "id": "20261221-001328-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-001328-u-r-st.jpg"
+  "image": "posts/20261221-001328-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T20:19:59.820276+00:00",
+  "instagram_id": "18143388211637525",
+  "permalink": ""
  },
  {
   "created": "2026-12-20T20:17:26.777235+00:00",
