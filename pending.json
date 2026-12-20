@@ -15259,7 +15259,7 @@
  },
  {
   "created": "2026-12-20T14:48:24.829958+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü",
   "summary": "İranın daxili imkanlarla hazırlanan ilk “Omid” peyk proqramının rəhbəri Dr. Hüseyn Şəhrabi Fərahani terror qurbanı olub. Səfadaşd ərazisində qeydə alınan basqın zamanı onun sürücüsü də həlak olub.",
@@ -15272,6 +15272,10 @@
   "src_name": "",
   "id": "20261220-184700-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-184700-u-r-st.jpg"
+  "image": "posts/20261220-184700-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T14:49:28.485739+00:00",
+  "instagram_id": "18109972394356458",
+  "permalink": ""
  }
 ]
