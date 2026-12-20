@@ -1890,7 +1890,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 136,
+  "count": 137,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15233,14 +15233,14 @@
  },
  {
   "created": "2026-12-20T14:48:24.829958+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü",
   "summary": "İranın daxili imkanlarla hazırlanan ilk “Omid” peyk proqramının rəhbəri Dr. Hüseyn Şəhrabi Fərahani terror qurbanı olub. Səfadaşd ərazisində qeydə alınan basqın zamanı onun sürücüsü də həlak olub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü\n\nİranın yerli istehsal olan ilk “Omid” peyk layihəsinə rəhbərlik edən Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində həyatını itirib. Qətlə yetirilən alimin Səfadaşd rayonunda hücuma məruz qaldığı qeyd olunur. Təcavüz zamanı maşını idarə edən şəxs də dünyasını dəyişib. Hücumun arxasında İsrailin dayandığı hələ ki rəsmi olaraq təsdiqini tapmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Iran #Omid #DünyaXəbərləri",
+  "caption": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü\n\nİranın yerli istehsal olan ilk “Omid” peyk layihəsinə rəhbərlik edən Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində həyatını itirib. Qətlə yetirilən alimin Səfadaşd rayonunda hücuma məruz qaldığı qeyd olunur. Təcavüz zamanı maşını idarə edən şəxs də dünyasını dəyişib. Hücumun arxasında İsrailin dayandığı hələ ki rəsmi olaraq təsdiqini tapmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/758\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Iran #Omid #DünyaXəbərləri",
   "tg_caption": "🚨 İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində qətlə yetirilib. \n\nMəlumata görə, insident bu gün Səfadaşd rayonunda qeydə alınıb. Basqın zamanı mütəxəssisin sürücüsü də ölüb. \n\nBildirilir ki, hadisədə İsrailin əlinin olması hələlik öz təsdiqini tapmayıb.",
   "custom_source": "",
   "src_name": "",
@@ -15255,7 +15255,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261220-184700-u-r.jpg"
+  "cover": "20261220-184700-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/758",
+  "published_at": "2026-12-20T14:50:49.392431+00:00",
+  "instagram_id": "18121982030042726",
+  "permalink": "https://www.instagram.com/reel/DhLKDJMCltd/"
  },
  {
   "created": "2026-12-20T14:48:24.829958+00:00",
