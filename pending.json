@@ -2692,7 +2692,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 125,
+  "count": 126,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14964,14 +14964,14 @@
  },
  {
   "created": "2026-12-20T06:46:17.029323+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb",
   "summary": "Neftçilər prospektində baş verən yol-nəqliyyat hadisəsi zamanı avtomobil dirəyə çırpılıb. Qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb\n\nPaytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi qeydə alınıb. Yüksək sürətlə hərəkət edən nəqliyyat vasitəsinin qarşısına başqa bir avtomobil qəfil manevr edərək çıxıb.\n\nToqquşmadan yayınmağa çalışan sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni itirərək yol kənarındakı dirəyə çırpılıb. İlkin məlumata əsasən, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #xeberler",
+  "caption": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb\n\nPaytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi qeydə alınıb. Yüksək sürətlə hərəkət edən nəqliyyat vasitəsinin qarşısına başqa bir avtomobil qəfil manevr edərək çıxıb.\n\nToqquşmadan yayınmağa çalışan sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni itirərək yol kənarındakı dirəyə çırpılıb. İlkin məlumata əsasən, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/746\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #xeberler",
   "tg_caption": "🚨 Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib.\n\n\"Crescent Mall\"un yaxınlığında başqa bir nəqliyyat vasitəsi yüksək sürətlə hərəkət edən avtomobilin qarşısına qəfil manevr edərək çıxıb. Toqquşmadan yayınmaq istəyən sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni saxlaya bilməyərək yol kənarındakı dirəyə çırpılıb.\n\nİlkin məlumata görə, qəza nəticəsində avtomobilin sürücüsü və sərnişini ağır xəsarət alıblar. Hadisə yüksək sürət və yolda diqqətsizliyin ağır nəticələrə səbəb ola biləcəyini bir daha göstərir.",
   "custom_source": "",
   "src_name": "",
@@ -14986,11 +14986,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-104540-u-r.jpg"
+  "cover": "20261220-104540-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/746",
+  "published_at": "2026-12-20T06:48:45.298692+00:00",
+  "instagram_id": "18129385054930046",
+  "permalink": "https://www.instagram.com/reel/DhKS5arBlaF/"
  },
  {
   "created": "2026-12-20T06:46:17.029323+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb",
   "summary": "Neftçilər prospektində baş verən yol-nəqliyyat hadisəsi zamanı avtomobil dirəyə çırpılıb. Qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
@@ -15003,6 +15008,10 @@
   "src_name": "",
   "id": "20261220-104540-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-104540-u-r-st.jpg"
+  "image": "posts/20261220-104540-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T06:48:56.169476+00:00",
+  "instagram_id": "18092620805705700",
+  "permalink": ""
  }
 ]
