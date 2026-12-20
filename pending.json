@@ -218,8 +218,10 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30,
   "date": "2026-12-20",
   "warn80": false,
@@ -15200,26 +15202,76 @@
   "id": "20261220-184700-u",
   "kind": "news",
   "created": "2026-12-20T14:47:00.391777+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində öldürülüb.\n\nHadisənin bu gün Səfadaşd bölgəsində baş verdiyi bildirilir. Hücum zamanı onun sürücüsü də həyatını itirib.\n\nHadisədə İsrailin əli olması hələlik təsdiqlənməyib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü",
+  "summary": "İranın daxili imkanlarla hazırlanan ilk “Omid” peyk proqramının rəhbəri Dr. Hüseyn Şəhrabi Fərahani terror qurbanı olub. Səfadaşd ərazisində qeydə alınan basqın zamanı onun sürücüsü də həlak olub.",
+  "caption_text": "İranın yerli istehsal olan ilk “Omid” peyk layihəsinə rəhbərlik edən Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində həyatını itirib. Qətlə yetirilən alimin Səfadaşd rayonunda hücuma məruz qaldığı qeyd olunur. Təcavüz zamanı maşını idarə edən şəxs də dünyasını dəyişib. Hücumun arxasında İsrailin dayandığı hələ ki rəsmi olaraq təsdiqini tapmayıb.",
+  "voiceover": "İranın yerli istehsal olan ilk “Omid” peyk layihəsinin başçısı Dr. Hüseyn Şəhrabi Fərahani törədilən sui-qəsd nəticəsində ölüb. Səfadaşd bölgəsində gerçəkləşən hücum nəticəsində onun sürücüsü də dünyasını dəyişib. Olayda İsrailin əli olması məsələsi hələlik təsdiq olunmayıb.",
+  "hashtags": [
+   "#Iran",
+   "#Omid",
+   "#Xəbər",
+   "#DünyaXəbərləri"
+  ],
+  "highlight": [
+   "Dr. Hüseyn Şəhrabi Fərahani"
+  ],
+  "source_note": "",
+  "source_title": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində öldürü",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində qətlə yetirilib. \n\nMəlumata görə, insident bu gün Səfadaşd rayonunda qeydə alınıb. Basqın zamanı mütəxəssisin sürücüsü də ölüb. \n\nBildirilir ki, hadisədə İsrailin əlinin olması hələlik öz təsdiqini tapmayıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T14:48:24.829958+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü",
+  "summary": "İranın daxili imkanlarla hazırlanan ilk “Omid” peyk proqramının rəhbəri Dr. Hüseyn Şəhrabi Fərahani terror qurbanı olub. Səfadaşd ərazisində qeydə alınan basqın zamanı onun sürücüsü də həlak olub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü\n\nİranın yerli istehsal olan ilk “Omid” peyk layihəsinə rəhbərlik edən Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində həyatını itirib. Qətlə yetirilən alimin Səfadaşd rayonunda hücuma məruz qaldığı qeyd olunur. Təcavüz zamanı maşını idarə edən şəxs də dünyasını dəyişib. Hücumun arxasında İsrailin dayandığı hələ ki rəsmi olaraq təsdiqini tapmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Iran #Omid #DünyaXəbərləri",
+  "tg_caption": "🚨 İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində qətlə yetirilib. \n\nMəlumata görə, insident bu gün Səfadaşd rayonunda qeydə alınıb. Basqın zamanı mütəxəssisin sürücüsü də ölüb. \n\nBildirilir ki, hadisədə İsrailin əlinin olması hələlik öz təsdiqini tapmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-184700-u-r",
+  "kind": "reel",
+  "video": "20261220-184700-u-r.mp4",
+  "voiceover": "İranın yerli istehsal olan ilk “Omid” peyk layihəsinin başçısı Dr. Hüseyn Şəhrabi Fərahani törədilən sui-qəsd nəticəsində ölüb. Səfadaşd bölgəsində gerçəkləşən hücum nəticəsində onun sürücüsü də dünyasını dəyişib. Olayda İsrailin əli olması məsələsi hələlik təsdiq olunmayıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIayGsn6iICPEH7YbKyako-U6c-F8xCAALCJmsbPBZBSfTELGdizGj6AQADAgADdwADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fəraha",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261220-184700-u-r.jpg"
+ },
+ {
+  "created": "2026-12-20T14:48:24.829958+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü",
+  "summary": "İranın daxili imkanlarla hazırlanan ilk “Omid” peyk proqramının rəhbəri Dr. Hüseyn Şəhrabi Fərahani terror qurbanı olub. Səfadaşd ərazisində qeydə alınan basqın zamanı onun sürücüsü də həlak olub.",
   "source_note": "",
-  "source_title": "İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində öldürü",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Dr. Hüseyn Şəhrabi Fərahani qəsdən öldürüldü\n\nİranın yerli istehsal olan ilk “Omid” peyk layihəsinə rəhbərlik edən Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində həyatını itirib. Qətlə yetirilən alimin Səfadaşd rayonunda hücuma məruz qaldığı qeyd olunur. Təcavüz zamanı maşını idarə edən şəxs də dünyasını dəyişib. Hücumun arxasında İsrailin dayandığı hələ ki rəsmi olaraq təsdiqini tapmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Iran #Omid #DünyaXəbərləri",
+  "tg_caption": "🚨 İranın ilk yerli istehsalı olan “Omid” peyk layihəsinin rəhbəri, Dr. Hüseyn Şəhrabi Fərahani sui-qəsd nəticəsində qətlə yetirilib. \n\nMəlumata görə, insident bu gün Səfadaşd rayonunda qeydə alınıb. Basqın zamanı mütəxəssisin sürücüsü də ölüb. \n\nBildirilir ki, hadisədə İsrailin əlinin olması hələlik öz təsdiqini tapmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-184700-u-r-st",
+  "kind": "story",
+  "image": "posts/20261220-184700-u-r-st.jpg"
  }
 ]
