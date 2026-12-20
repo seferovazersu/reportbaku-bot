@@ -1888,7 +1888,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 134,
+  "count": 135,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15074,20 +15074,25 @@
  },
  {
   "created": "2026-12-20T13:38:25.759708+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib",
   "summary": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problem səbəbindən xəstəxanaya aparılıb. Qanaxmanın dayanmaması ilə əlaqədar o, bağırsağından təcili əməliyyat olunub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Məlumata əsasən, qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat həyata keçirilib.\n\nHazırda aparıcının səhhətinin qənaətbəxş olduğu qeyd edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #MikayilGuleddinoglu #xestevesehhet #xeberler",
+  "caption": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Məlumata əsasən, qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat həyata keçirilib.\n\nHazırda aparıcının səhhətinin qənaətbəxş olduğu qeyd edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/756\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #MikayilGuleddinoglu #xestevesehhet #xeberler",
   "tg_caption": "🏥 Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemlə əlaqədar xəstəxanaya yerləşdirilib. Bildirilir ki, qanaxmanı dayandırmaq mümkün olmadığından o, bağırsağından təcili cərrahiyyə əməliyyatına alınıb. Həkimlərin müdaxiləsindən sonra aparıcının hazırkı vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
   "custom_source": "",
   "src_name": "",
   "id": "20261220-173651-u-p",
   "kind": "post",
-  "image": "posts/20261220-173651-u-p.jpg"
+  "image": "posts/20261220-173651-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/756",
+  "published_at": "2026-12-20T13:38:57.742436+00:00",
+  "instagram_id": "18137520829745082",
+  "permalink": "https://www.instagram.com/p/DhLB4i2h1qj/"
  },
  {
   "created": "2026-12-20T13:38:25.759708+00:00",
