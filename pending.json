@@ -1888,7 +1888,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 135,
+  "count": 136,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15150,14 +15150,14 @@
  },
  {
   "created": "2026-12-20T13:52:09.283807+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda konsert zamanı kütləvi dava düşüb",
   "summary": "Bakıda Crystal Hall-da keçirilən konsertdə tamaşaçılar arasında mübahisə yaranıb. İştirakçıların sözlərinə görə, insident qız üstündə baş verib və əlbəyaxa davaya çevrilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda konsert zamanı kütləvi dava düşüb\n\nBakıda Crystal Hall-da ifaçı Cahid Hüseynlinin konserti zamanı tamaşaçılar arasında mübahisə yaranıb. Mübahisə əlbəyaxa davaya çevrilib və tərəflərdən biri digərinə yumruq zərbəsi endirib.\n\nKonsert iştirakçılarından birinin lentə aldığı videogörüntülərdən məlum olub ki, orada çalışan əməkdaşlar mübahisə edən şəxsləri ayıraraq sakitləşdirməyə çalışıblar. İştirakçılar isə mübahisənin qız üstündə yarandığını bildiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #CrystalHall #dava #konsert",
+  "caption": "Bakıda konsert zamanı kütləvi dava düşüb\n\nBakıda Crystal Hall-da ifaçı Cahid Hüseynlinin konserti zamanı tamaşaçılar arasında mübahisə yaranıb. Mübahisə əlbəyaxa davaya çevrilib və tərəflərdən biri digərinə yumruq zərbəsi endirib.\n\nKonsert iştirakçılarından birinin lentə aldığı videogörüntülərdən məlum olub ki, orada çalışan əməkdaşlar mübahisə edən şəxsləri ayıraraq sakitləşdirməyə çalışıblar. İştirakçılar isə mübahisənin qız üstündə yarandığını bildiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/757\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #CrystalHall #dava #konsert",
   "tg_caption": "🚨 Bakıda Crystal Hall-da ifaçı Cahid Hüseynlinin konserti zamanı tamaşaçılar arasında mübahisə yaranıb.\n\nMübahisə qısa müddətdə əlbəyaxa davaya çevrilib və tərəflərdən biri digərinə yumruq zərbəsi endirib. Konsertdə iştirak edən şəxslərdən birinin lentə aldığı videogörüntülərdən aydın olur ki, tədbirdə çalışan əməkdaşlar dərhal müdaxilə edərək mübahisə edən tərəfləri ayırıblar və onları sakitləşdirməyə çalışıblar.\n\nKonsert iştirakçılarından bəziləri isə baş verən insidentin qız üstündə yarandığını bildiriblər.",
   "custom_source": "",
   "src_name": "",
@@ -15172,7 +15172,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-175125-u-r.jpg"
+  "cover": "20261220-175125-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/757",
+  "published_at": "2026-12-20T13:54:07.104329+00:00",
+  "instagram_id": "18119612900324528",
+  "permalink": "https://www.instagram.com/reel/DhLDjrPo4mk/"
  },
  {
   "created": "2026-12-20T13:52:09.283807+00:00",
