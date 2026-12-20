@@ -1888,7 +1888,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 133,
+  "count": 134,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14990,14 +14990,14 @@
  },
  {
   "created": "2026-12-20T13:25:25.908567+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda üç avtomobil yanaraq yararsız hala düşüb",
   "summary": "Xətai rayonunda baş verən yanğın nəticəsində üç nəqliyyat vasitəsi sıradan çıxıb. İddiaya görə, hadisəyə uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda üç avtomobil yanaraq yararsız hala düşüb\n\nBakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında yanğın hadisəsi qeydə alınıb. Hadisə nəticəsində 3 avtomobil yanaraq tamamilə yararsız hala düşüb.\n\nİddiaya görə, yanğına uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xətai #Yanğın",
+  "caption": "Bakıda üç avtomobil yanaraq yararsız hala düşüb\n\nBakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında yanğın hadisəsi qeydə alınıb. Hadisə nəticəsində 3 avtomobil yanaraq tamamilə yararsız hala düşüb.\n\nİddiaya görə, yanğına uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/755\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xətai #Yanğın",
   "tg_caption": "🚨 Bakının Xətai rayonunda, “Həzi Aslanov” metrostansiyası yaxınlığında xoşagəlməz hadisə baş verib. Ərazidə park edilən 3 avtomobil yanaraq tamamilə yararsız hala düşüb.\n\nİlkin iddiaya görə, yanğın hadisəsinə uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub. Yanğın nəticəsində nəqliyyat vasitələrinə ciddi ziyan dəyib. Hazırda faktla bağlı müvafiq araşdırmalar aparılır.",
   "custom_source": "",
   "src_name": "",
@@ -15012,11 +15012,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-172445-u-r.jpg"
+  "cover": "20261220-172445-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/755",
+  "published_at": "2026-12-20T13:28:02.524687+00:00",
+  "instagram_id": "18023455775995768",
+  "permalink": "https://www.instagram.com/reel/DhLAk9iK3Z5/"
  },
  {
   "created": "2026-12-20T13:25:25.908567+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda üç avtomobil yanaraq yararsız hala düşüb",
   "summary": "Xətai rayonunda baş verən yanğın nəticəsində üç nəqliyyat vasitəsi sıradan çıxıb. İddiaya görə, hadisəyə uşaqların avtomobillərdən birinin salonuna pirotexniki vasitə atması səbəb olub.",
@@ -15029,6 +15034,10 @@
   "src_name": "",
   "id": "20261220-172445-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-172445-u-r-st.jpg"
+  "image": "posts/20261220-172445-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T13:28:14.409769+00:00",
+  "instagram_id": "18138364246782374",
+  "permalink": ""
  }
 ]
