@@ -14930,7 +14930,12 @@
   "created": "2026-12-20T12:39:39.615711+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIan2snzJ8Sk0gzE-HUA4tB-CiiD3boAALJJWsbPBZBSRQj0zREG3fUAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Respublikamızın ayrı-ayrı bölgələrində dumanlı hava və buzlanma yaranacağı barədə xəbərdarlıq yayıldı",
   "summary": "Milli Hidrometeorologiya Xidməti respublikanın müəyyən bölgələrində dumanın görünürlülük məsafəsini azaldacağını açıqlayıb. Səhər və gecə saatlarında yollarda buz bağlama təhlükəsi mövcuddur.",
@@ -14952,7 +14957,8 @@
   "source_title": "Водителей Азербайджана предупредили о гололеде и тумане",
   "link": "https://minval.az/news/124568012",
   "sensitive": true,
-  "card_id": 6809
+  "card_id": 6809,
+  "card_sent": true
  },
  {
   "id": "20261220-163939-02",
@@ -14960,7 +14966,12 @@
   "created": "2026-12-20T12:39:39.615711+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaoGsnzLOArfdPzpy8qlVQeOY-qwMHAALKJWsbPBZBSXnb623veaPJAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Avropa ölkələrinin kəşfiyyat xidmətləri ABŞ-dən məlumatları gizlədir",
   "summary": "Vaşinqtonun Rusiya-Ukrayna müharibəsini dayandırmaq cəhdləri fonunda Avropa ölkələrinin ABŞ-yə etimadı azalır. Bu səbəbdən Qərb xüsusi xidmət orqanları amerikalı həmkarları ilə məlumat mübadiləsində ehtiyatlı davranmağa başlayıblar.",
@@ -14984,7 +14995,8 @@
   "source_title": "Спецслужбы Европы прячут данные от США",
   "link": "https://haqqin.az/newsarchive/401830",
   "sensitive": true,
-  "card_id": 6810
+  "card_id": 6810,
+  "card_sent": true
  },
  {
   "id": "20261220-163939-03",
@@ -14992,7 +15004,12 @@
   "created": "2026-12-20T12:39:39.615711+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaoWsnzMAI45tN7P0prgKIU7u9Lsd3AALMJWsbPBZBSR36Qt64KKK-AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "Qurban Berdıyev «Lokomotiv»lə ilkin müqavilə imzaladı",
   "summary": "Məşqçi Qurban Berdıyev “Lokomotiv” klubu ilə əməkdaşlıq şərtləri üzrə razılığa gəlib və ilkin müqavilə imzalayıb. Onun təyinatı ilə bağlı qərarın gələn həftə direktorlar şurası tərəfindən təsdiqlənməsi gözlənilir.",
@@ -15014,13 +15031,14 @@
   "source_title": "Qurban Berdıyev “dəmiryolçular”la ilkin müqavilə imzaladı",
   "link": "https://publika.az/news/idman/653978.html",
   "sensitive": false,
-  "card_id": 6811
+  "card_id": 6811,
+  "card_sent": true
  },
  {
   "id": "20261220-163939-04",
   "kind": "news",
   "created": "2026-12-20T12:39:39.615711+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -15044,7 +15062,8 @@
   "source_title": "Dağlıq və dağətəyi rayonlarda yollar buz bağlayacaq",
   "link": "https://metbuat.az/news/1569029/dagliq-ve-dageteyi-rayonlarda-yollar-buz-baglayacaq.html",
   "sensitive": false,
-  "card_id": 6812
+  "card_id": 6812,
+  "raw_text": ""
  },
  {
   "id": "20261220-163939-05",
@@ -15052,7 +15071,12 @@
   "created": "2026-12-20T12:39:39.615711+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIaomsnzOf95DPUUMENoGtqSjLIPnvjAALPJWsbPBZBSTVO5HBH4aX3AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 21-nə olan hava proqnozu məlum olub",
   "summary": "Sabah Abşeron yarımadasında və paytaxtda dəyişkən buludluluq müşahidə olunacaq, əsasən yağmursuz hava qeydə alınacaq. Respublika ərazisinin bölgələrində də yağıntısız hava gözlənilir, səhər və gecə saatlarında bəzi məntəqələrdə duman düşəcək.",
@@ -15071,6 +15095,7 @@
   "source_title": "Sabahın hava proqnozu açıqlanıb",
   "link": "https://az.trend.az/azerbaijan/society/4259855.html",
   "sensitive": false,
-  "card_id": 6813
+  "card_id": 6813,
+  "card_sent": true
  }
 ]
