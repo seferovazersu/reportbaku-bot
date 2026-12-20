@@ -218,9 +218,9 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-13T18:21:11.748843+00:00",
-  "count": 2,
+  "count": 1,
   "by": {
-   "reel": 2
+   "reel": 1
   },
   "limit": 30,
   "date": "2026-12-20",
@@ -15287,26 +15287,77 @@
   "id": "20261220-194740-u",
   "kind": "news",
   "created": "2026-12-20T15:47:40.470283+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Təqaüdə çıxmağa hazırlaşan müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib.\n\nO, bu il yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Şəmkir şəhərində müəllim vəfat etdi",
+  "summary": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. O, bu il yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış.",
+  "caption_text": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Mərhum bu il yaş həddinə çatdığı səbəbilə pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Kollektiv və yaxınları onun itkisindən kədərləniblər.",
+  "voiceover": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. O, bu il yaş həddinə çatdığı üçün təqaüdə çıxmağa hazırlaşırmış.",
+  "hashtags": [
+   "#Şəmkir",
+   "#müəllim",
+   "#xəbər",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Şəmkir",
+   "müəllim"
+  ],
+  "source_note": "",
+  "source_title": "Təqaüdə çıxmağa hazırlaşan müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nə",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚨 Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Bildirilib ki, o, cari ildə yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Mərhum müəllimin vəfatı təhsil ictimaiyyətində üzüntü ilə qarşılanıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T15:57:12.754256+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Şəmkir şəhərində müəllim vəfat etdi",
+  "summary": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. O, bu il yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Şəmkir şəhərində müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Mərhum bu il yaş həddinə çatdığı səbəbilə pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Kollektiv və yaxınları onun itkisindən kədərləniblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şəmkir #müəllim",
+  "tg_caption": "🚨 Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Bildirilib ki, o, cari ildə yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Mərhum müəllimin vəfatı təhsil ictimaiyyətində üzüntü ilə qarşılanıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-194740-u-r",
+  "kind": "reel",
+  "video": "20261220-194740-u-r.mp4",
+  "voiceover": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. O, bu il yaş həddinə çatdığı üçün təqaüdə çıxmağa hazırlaşırmış.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIazmsn-GY2prKpehezmHQBnc24s2R3AAI4J2sbPBZBSQntx2znTuCXAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
+  "cover": "20261220-194740-u-r.jpg"
+ },
+ {
+  "created": "2026-12-20T15:57:12.754256+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "Təqaüdə çıxmağa hazırlaşan müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta mək",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Şəmkir şəhərində müəllim vəfat etdi",
+  "summary": "Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. O, bu il yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış.",
   "source_note": "",
-  "source_title": "Təqaüdə çıxmağa hazırlaşan müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nə",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Şəmkir şəhərində müəllim vəfat etdi\n\nŞəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Mərhum bu il yaş həddinə çatdığı səbəbilə pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Kollektiv və yaxınları onun itkisindən kədərləniblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Şəmkir #müəllim",
+  "tg_caption": "🚨 Şəmkir şəhər Əhməd Cavad adına tam orta məktəbin ingilis dili müəllimi Nəhayət Əliyeva dünyasını dəyişib. Bildirilib ki, o, cari ildə yaş həddinə çatdığı üçün pedaqoji fəaliyyətini başa vuraraq təqaüdə çıxmağa hazırlaşırmış. Mərhum müəllimin vəfatı təhsil ictimaiyyətində üzüntü ilə qarşılanıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-194740-u-r-st",
+  "kind": "story",
+  "image": "posts/20261220-194740-u-r-st.jpg"
  }
 ]
