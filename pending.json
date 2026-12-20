@@ -15039,5 +15039,31 @@
   "published_at": "2026-12-20T13:28:14.409769+00:00",
   "instagram_id": "18138364246782374",
   "permalink": ""
+ },
+ {
+  "id": "20261220-173651-u",
+  "kind": "news",
+  "created": "2026-12-20T13:36:51.522702+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat olunduğu bildirilir.\n\nHazırda vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIavGsn2c6IzFFnJ4hQTKTkqyfU3xXLAAIqJmsbPBZBSVixifnId9VqAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
