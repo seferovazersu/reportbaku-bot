@@ -14393,8 +14393,10 @@
   "date": "2026-12-21",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -15063,26 +15065,78 @@
   "id": "20261221-003440-u",
   "kind": "news",
   "created": "2026-12-20T20:34:40.896115+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barədə \"Politico\" mənbələrinə istinadən məlumat yayıb.\n\nMənbələrin bildirdiyinə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu deyib. Nəşr dövlət katibi Marko Rubionun namizədliyini irəli sürəcəyinə isə şübhə ilə yanaşır.\n\nQeyd edək ki, Donald Tramp daha əvvəl Vens və Rubionun seçkilərdə birgə namizəd olmasını dəstəklədiyini bildirib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Cey.Di.Vensin 2028-ci il prezident seçkisində namizəd olacağı gözlənilir",
+  "summary": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Bu barədə mənbələrə istinadən məlumat yayılıb.",
+  "caption_text": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Mənbələrə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu bildirib.",
+  "voiceover": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Mənbələrin bildirdiyinə görə, o, yaxın ətrafına yarışda iştirak etməyə hazır olduğunu deyib.",
+  "hashtags": [
+   "#ABŞ",
+   "#CeyDiVens",
+   "#Seçki2028",
+   "#Politico"
+  ],
+  "highlight": [
+   "Cey.Di.Vensin",
+   "2028-ci il",
+   "prezident seçkisində"
+  ],
+  "source_note": "",
+  "source_title": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏛 ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barədə \"Politico\" mənbələrinə istinadən məlumat yayıb. Mənbələrin bildirdiyinə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu deyib. Nəşr dövlət katibi Marko Rubionun namizədliyini irəli sürəcəyinə isə şübhə ilə yanaşır.\n\nXatırladaq ki, Donald Tramp daha əvvəl Vens və Rubionun seçkilərdə birgə namizəd olmasını dəstəklədiyini bildirib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T20:35:17.367802+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Cey.Di.Vensin 2028-ci il prezident seçkisində namizəd olacağı gözlənilir",
+  "summary": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Bu barədə mənbələrə istinadən məlumat yayılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cey.Di.Vensin 2028-ci il prezident seçkisində namizəd olacağı gözlənilir\n\nABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Mənbələrə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #CeyDiVens #Seçki2028 #Politico",
+  "tg_caption": "🏛 ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barədə \"Politico\" mənbələrinə istinadən məlumat yayıb. Mənbələrin bildirdiyinə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu deyib. Nəşr dövlət katibi Marko Rubionun namizədliyini irəli sürəcəyinə isə şübhə ilə yanaşır.\n\nXatırladaq ki, Donald Tramp daha əvvəl Vens və Rubionun seçkilərdə birgə namizəd olmasını dəstəklədiyini bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-003440-u-r",
+  "kind": "reel",
+  "video": "20261221-003440-u-r.mp4",
+  "voiceover": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Mənbələrin bildirdiyinə görə, o, yaxın ətrafına yarışda iştirak etməyə hazır olduğunu deyib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIbEGsoO0OPAZfGB7CXU_gZsZOdwqI6AAIbKWsbPBZBSe3DjqpcOMvSAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261221-003440-u-r.jpg"
+ },
+ {
+  "created": "2026-12-20T20:35:17.367802+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Cey.Di.Vensin 2028-ci il prezident seçkisində namizəd olacağı gözlənilir",
+  "summary": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Bu barədə mənbələrə istinadən məlumat yayılıb.",
   "source_note": "",
-  "source_title": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barə",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Cey.Di.Vensin 2028-ci il prezident seçkisində namizəd olacağı gözlənilir\n\nABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir. Mənbələrə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #CeyDiVens #Seçki2028 #Politico",
+  "tg_caption": "🏛 ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barədə \"Politico\" mənbələrinə istinadən məlumat yayıb. Mənbələrin bildirdiyinə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu deyib. Nəşr dövlət katibi Marko Rubionun namizədliyini irəli sürəcəyinə isə şübhə ilə yanaşır.\n\nXatırladaq ki, Donald Tramp daha əvvəl Vens və Rubionun seçkilərdə birgə namizəd olmasını dəstəklədiyini bildirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-003440-u-r-st",
+  "kind": "story",
+  "image": "posts/20261221-003440-u-r-st.jpg"
  }
 ]
