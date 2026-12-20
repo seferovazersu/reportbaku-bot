@@ -15020,7 +15020,12 @@
   "created": "2026-12-20T07:03:04.517337+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIagWsnfy5bHwp54VIuAuZnq78uyTZgAAKtJGsb1OFASVCluVRfUZs-AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "QHT-lərə Dövlət Dəstəyi Agentliyinin qrant müsabiqəsinə layihələrin qəbulu yekunlaşır",
   "summary": "QHT-lərə Dövlət Dəstəyi Agentliyinin 2027-ci il üçün qrant müsabiqələrinə layihə təqdimatı bu gün saat 23:59-da başa çatır. Sənədlər yalnız elektron xidmətlər portalı vasitəsilə qəbul olunur.",
@@ -15042,7 +15047,8 @@
   "source_title": "QHT-lərə Dövlət Dəstəyi Agentliyinin 2027-ci il üzrə qrant müsabiqəsinə layihə qəbulu bu gün başa çatır",
   "link": "https://apa.az/social/qht-lere-dovlet-desteyi-agentliyinin-2027-ci-il-uzre-qrant-musabiqesine-layihe-qebulu-bu-gun-basa-catir-1024314",
   "sensitive": false,
-  "card_id": 6779
+  "card_id": 6779,
+  "card_sent": true
  },
  {
   "id": "20261220-110304-02",
@@ -15050,7 +15056,12 @@
   "created": "2026-12-20T07:03:04.517337+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIagmsnf0o3LH6Q2NBMz0452pa1CheZAAKuJGsb1OFASaYXWn_iBee-AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Türkiyədə 7 bal gücündə zəlzələ baş verib, Naxçıvanda da hiss olunub",
   "summary": "Türkiyənin Van vilayətinin Muradiyə rayonunda 7 bal gücündə zəlzələ qeydə alınıb. Yeraltı təkanlar Azərbaycanın sərhədyanı rayonlarında və Naxçıvanda 3-4 bala qədər hiss edilib.",
@@ -15072,13 +15083,14 @@
   "source_title": "Türkiyədə 7 bal gücündə zəlzələ baş verib, Naxçıvanda da hiss olunub",
   "link": "https://az.trend.az/azerbaijan/society/4259834.html",
   "sensitive": true,
-  "card_id": 6780
+  "card_id": 6780,
+  "card_sent": true
  },
  {
   "id": "20261220-110304-03",
   "kind": "news",
   "created": "2026-12-20T07:03:04.517337+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -15102,7 +15114,8 @@
   "source_title": "Prospektdə yol qəzası",
   "link": "https://www.qafqazinfo.az/news/detail/prospektde-yol-qezasi-2-istiqametde-sixliq-var-532585",
   "sensitive": true,
-  "card_id": 6781
+  "card_id": 6781,
+  "raw_text": ""
  },
  {
   "id": "20261220-110304-04",
@@ -15110,7 +15123,12 @@
   "created": "2026-12-20T07:03:04.517337+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIag2snf2RfJZ5ngVWI6c_3NoxmGVWFAAKvJGsb1OFASejGkafKCmfEAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 20-də ölkə ərazisində yağıntısız hava şəraitinin olacağı proqnozlaşdırılır",
   "summary": "Ayın 20-də respublikamızda havanın ümumən yağıntısız keçəcəyi gözlənilir. Səhər və gecə saatlarında ayrı-ayrı dağlıq və dağətəyi zonalarda yolların buzlaşması ehtimal edilir.",
@@ -15129,7 +15147,8 @@
   "source_title": "Yollar buz bağlayacaq",
   "link": "https://publika.az/news/ekologiya2/653850.html",
   "sensitive": false,
-  "card_id": 6782
+  "card_id": 6782,
+  "card_sent": true
  },
  {
   "id": "20261220-110304-05",
@@ -15137,7 +15156,12 @@
   "created": "2026-12-20T07:03:04.517337+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIahGsnf3RCudjh_qj7lHTCTUpXZcafAAKwJGsb1OFASerL3Pdu9S-yAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Naxçıvanda məktəbəqədər təhsil işçilərinin sertifikatlaşdırılması prosesinə başlanılıb",
   "summary": "Naxçıvanda dövlət məktəbəqədər təhsil müəssisələrində çalışan tərbiyəçi-müəllim və metodistlərin sertifikatlaşdırılması prosesinin test imtahanı mərhələsinə başlanılıb. Dekabrın 19-20-ni əhatə edən imtahanda 257 nəfərin iştirakı nəzərdə tutulub.",
@@ -15160,6 +15184,7 @@
   "source_title": "Naxçıvanda məktəbəqədər təhsil işçilərinin sertifikatlaşdırılması prosesinə başlanılıb",
   "link": "https://xezerxeber.az/az/region/naxcivanda-mektebeqeder-tehsil-iscilerinin-sertifikatlasdirilmasi-prosesine-baslanilib",
   "sensitive": false,
-  "card_id": 6783
+  "card_id": 6783,
+  "card_sent": true
  }
 ]
