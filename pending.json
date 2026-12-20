@@ -14986,5 +14986,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261221-002539-u",
+  "kind": "news",
+  "created": "2026-12-20T20:25:39.567544+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilən MMA üzrə \"CORE FC 3\" turnirində dörd Azərbaycan təmsilçisi qələbə qazanıb. 59 kq çəki dərəcəsində Fərid Əlibabazadə iranlı Mehdi Əhmədi Əmuəinini məğlub edib.\n\n61,2 kq-da Asaf İbrahimov türkmənistanlı Atabek Ravşanovu, Sahil Şakirov isə iranlı Əmir Məhəmməd Əhmədini üstələyib. 77,1 kq çəki dərəcəsində İsmail Ələsgərov özbəkistanlı Xumoyun İbrahimova qalib gəlib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbBGsoOA36WPW7Vlw0TzfpzfxkdKqKAAICKWsbPBZBSU4djwtiOzEVAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilən MMA üzrə \"CORE FC 3\" turniri",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
