@@ -1,70 +1,5 @@
 [
  {
-  "id": "20261213-104122-u",
-  "kind": "news",
-  "created": "2026-12-13T06:41:22.767390+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "HADİSƏ",
-  "headline": "Paytaxtda yanğından ziyan çəkən “Kişmiş” restoranı yenidən qurulur",
-  "summary": "Ötən ayın 16-da şəhərimizdə baş vermіş yanğın nəticəsində sıradan çıxan ictimai iaşə müəssisəsi bərpa edilir. Hazırda həmin ünvanda təmir işləri aparılmaqdadır.",
-  "caption_text": "Bakı şəhərində noyabrın 16-da qeydə alınan yanğın səbəbindən yararsız duruma gələn “Kişmiş” restoranının yenidən qurulmasına başlanıb. Hadisədən zərər görən iaşə obyektində indi bərpa prosesi gedir. Müəssisənin əvvəlki görkəminin bərpası məqsədilə zəruri addımlar atılır.\n\nRestoranın daxilində və çölündə təmir tədbirləri davam etdirilir. Yanğının fəsadlarının aradan qaldırılması istiqamətində işlər sürətlə icra olunur.",
-  "voiceover": "Bakıda baş verən yanğın ucbatından yararsız vəziyyətə gələn “Kişmiş” restoranı yenidən təmir olunur. Noyabrın 16-dakı hadisədən dərhal sonra obyektdə bərpa işlərinə start verilib. Hazırda restoranın binasında təmir işləri aparılır.",
-  "hashtags": [
-   "#Bakı",
-   "#KişmişRestoranı",
-   "#Yanğın",
-   "#Təmir"
-  ],
-  "highlight": [
-   "Kişmiş"
-  ],
-  "source_note": "",
-  "source_title": "Noyabrın ayının 16-da Bakıda yanğın nəticəsində yararsız hala düşən “Kişmiş” restoranı təmir olunur.",
-  "link": "",
-  "sensitive": false,
-  "card_sent": true,
-  "want_post": false,
-  "want_reel": true,
-  "build_mode": "orig",
-  "original_audio": true,
-  "tg_caption": "🚨 Bakıda noyabrın 16-da baş qaldıran yanğın ucbatından yararsız hala düşən “Kişmiş” restoranı təmir edilir. Yanğından güclü zərər çəkən iaşə obyektində bərpa işlərinə başlanılıb.\n\nVerilən məlumata görə, müəssisədə təmir işləri sürətlə irəliləyir. Yanğının vurduğu ziyanın aradan qaldırılması və restoranın qapılarını yenidən müştərilərin üzünə açması üçün müvafiq addımlar atılır. Hüqquqi və texniki bərpa tədbirləri davam edir.",
-  "custom_source": ""
- },
- {
-  "created": "2026-12-13T06:42:12.283430+00:00",
-  "status": "published",
-  "category": "HADİSƏ",
-  "headline": "Paytaxtda yanğından ziyan çəkən “Kişmiş” restoranı yenidən qurulur",
-  "summary": "Ötən ayın 16-da şəhərimizdə baş vermіş yanğın nəticəsində sıradan çıxan ictimai iaşə müəssisəsi bərpa edilir. Hazırda həmin ünvanda təmir işləri aparılmaqdadır.",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "Paytaxtda yanğından ziyan çəkən “Kişmiş” restoranı yenidən qurulur\n\nBakı şəhərində noyabrın 16-da qeydə alınan yanğın səbəbindən yararsız duruma gələn “Kişmiş” restoranının yenidən qurulmasına başlanıb. Hadisədən zərər görən iaşə obyektində indi bərpa prosesi gedir. Müəssisənin əvvəlki görkəminin bərpası məqsədilə zəruri addımlar atılır.\n\nRestoranın daxilində və çölündə təmir tədbirləri davam etdirilir. Yanğının fəsadlarının aradan qaldırılması istiqamətində işlər sürətlə icra olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/553\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KişmişRestoranı #Yanğın #Təmir",
-  "tg_caption": "🚨 Bakıda noyabrın 16-da baş qaldıran yanğın ucbatından yararsız hala düşən “Kişmiş” restoranı təmir edilir. Yanğından güclü zərər çəkən iaşə obyektində bərpa işlərinə başlanılıb.\n\nVerilən məlumata görə, müəssisədə təmir işləri sürətlə irəliləyir. Yanğının vurduğu ziyanın aradan qaldırılması və restoranın qapılarını yenidən müştərilərin üzünə açması üçün müvafiq addımlar atılır. Hüqquqi və texniki bərpa tədbirləri davam edir.",
-  "custom_source": "",
-  "src_name": "",
-  "id": "20261213-104122-u-r",
-  "kind": "reel",
-  "video": "20261213-104122-u-r.mp4",
-  "voiceover": "Bakıda baş verən yanğın ucbatından yararsız vəziyyətə gələn “Kişmiş” restoranı yenidən təmir olunur. Noyabrın 16-dakı hadisədən dərhal sonra obyektdə bərpa işlərinə start verilib. Hazırda restoranın binasında təmir işləri aparılır.",
-  "mood": "neytral",
-  "media_fids": [
-   {
-    "file_id": "BAACAgIAAxkBAAIVx2sePRReiR1YB1I6ctIMf2LjfxxhAALksQACy97wSLPYAYbxTyvWPQQ",
-    "type": "video"
-   }
-  ],
-  "cover": "20261213-104122-u-r.jpg",
-  "with_source": false,
-  "tg_link": "https://t.me/reportbaku_news/553",
-  "published_at": "2026-12-13T06:43:30.204917+00:00",
-  "instagram_id": "18125139152069770",
-  "permalink": "https://www.instagram.com/reel/Dg4QvedhQf-/"
- },
- {
   "id": "20261213-104927-u",
   "kind": "news",
   "created": "2026-12-13T06:49:27.688157+00:00",
@@ -14996,26 +14931,78 @@
   "id": "20261220-104540-u",
   "kind": "news",
   "created": "2026-12-20T06:45:40.748127+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakıda ağır qəza – Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpıldı, iki nəfər yaralandı\n\nPaytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib.\n\nVideodan görünür ki, yüksək sürətlə hərəkət edən avtomobilin qarşısına “Crescent Mall”un yaxınlığında başqa bir nəqliyyat vasitəsi qəfil manevr edərək çıxıb. Toqquşmadan yayınmağa çalışan sürücü avtomobili sağa yönəltsə də, idarəetməni saxlaya bilməyərək yol kənarındakı dirəyə çırpılıb.\n\nİlkin məlumata görə, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.\n\nHadisə bir daha göstərir ki, yüksək sürət və yolda diqqətsizlik ağır nəticələrə səbəb ola bilər.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb",
+  "summary": "Neftçilər prospektində baş verən yol-nəqliyyat hadisəsi zamanı avtomobil dirəyə çırpılıb. Qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
+  "caption_text": "Paytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi qeydə alınıb. Yüksək sürətlə hərəkət edən nəqliyyat vasitəsinin qarşısına başqa bir avtomobil qəfil manevr edərək çıxıb.\n\nToqquşmadan yayınmağa çalışan sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni itirərək yol kənarındakı dirəyə çırpılıb. İlkin məlumata əsasən, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
+  "voiceover": "Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib. Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpılıb. Qəza nəticəsində iki nəfər ağır xəsarət alıb.",
+  "hashtags": [
+   "#Bakı",
+   "#qəza",
+   "#xeberler",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Bakı",
+   "iki nəfər"
+  ],
+  "source_note": "",
+  "source_title": "Bakıda ağır qəza – Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpıldı, iki nəfər yaralandı\n\nPaytaxtın Neftçilər prosp",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib.\n\n\"Crescent Mall\"un yaxınlığında başqa bir nəqliyyat vasitəsi yüksək sürətlə hərəkət edən avtomobilin qarşısına qəfil manevr edərək çıxıb. Toqquşmadan yayınmaq istəyən sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni saxlaya bilməyərək yol kənarındakı dirəyə çırpılıb.\n\nİlkin məlumata görə, qəza nəticəsində avtomobilin sürücüsü və sərnişini ağır xəsarət alıblar. Hadisə yüksək sürət və yolda diqqətsizliyin ağır nəticələrə səbəb ola biləcəyini bir daha göstərir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T06:46:17.029323+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb",
+  "summary": "Neftçilər prospektində baş verən yol-nəqliyyat hadisəsi zamanı avtomobil dirəyə çırpılıb. Qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb\n\nPaytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi qeydə alınıb. Yüksək sürətlə hərəkət edən nəqliyyat vasitəsinin qarşısına başqa bir avtomobil qəfil manevr edərək çıxıb.\n\nToqquşmadan yayınmağa çalışan sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni itirərək yol kənarındakı dirəyə çırpılıb. İlkin məlumata əsasən, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #xeberler",
+  "tg_caption": "🚨 Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib.\n\n\"Crescent Mall\"un yaxınlığında başqa bir nəqliyyat vasitəsi yüksək sürətlə hərəkət edən avtomobilin qarşısına qəfil manevr edərək çıxıb. Toqquşmadan yayınmaq istəyən sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni saxlaya bilməyərək yol kənarındakı dirəyə çırpılıb.\n\nİlkin məlumata görə, qəza nəticəsində avtomobilin sürücüsü və sərnişini ağır xəsarət alıblar. Hadisə yüksək sürət və yolda diqqətsizliyin ağır nəticələrə səbəb ola biləcəyini bir daha göstərir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-104540-u-r",
+  "kind": "reel",
+  "video": "20261220-104540-u-r.mp4",
+  "voiceover": "Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib. Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpılıb. Qəza nəticəsində iki nəfər ağır xəsarət alıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIadGsneTBZzCh_zHb9gjNoU3nvGVLtAALNqAAC1OFASaN7rsjVBlrXPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Bakıda ağır qəza – Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpıldı, iki nəfər yarala",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261220-104540-u-r.jpg"
+ },
+ {
+  "created": "2026-12-20T06:46:17.029323+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb",
+  "summary": "Neftçilər prospektində baş verən yol-nəqliyyat hadisəsi zamanı avtomobil dirəyə çırpılıb. Qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.",
   "source_note": "",
-  "source_title": "Bakıda ağır qəza – Yüksək sürətlə hərəkət edən avtomobil dirəyə çırpıldı, iki nəfər yaralandı\n\nPaytaxtın Neftçilər prosp",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Bakıda yüksək sürətlə hərəkət edən avtomobilin dirəyə çırpılması nəticəsində iki nəfər yaralanıb\n\nPaytaxtın Neftçilər prospektində ağır yol-nəqliyyat hadisəsi qeydə alınıb. Yüksək sürətlə hərəkət edən nəqliyyat vasitəsinin qarşısına başqa bir avtomobil qəfil manevr edərək çıxıb.\n\nToqquşmadan yayınmağa çalışan sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni itirərək yol kənarındakı dirəyə çırpılıb. İlkin məlumata əsasən, qəza nəticəsində sürücü və sərnişin ağır xəsarət alıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #xeberler",
+  "tg_caption": "🚨 Bakıda Neftçilər prospektində ağır yol-nəqliyyat hadisəsi baş verib.\n\n\"Crescent Mall\"un yaxınlığında başqa bir nəqliyyat vasitəsi yüksək sürətlə hərəkət edən avtomobilin qarşısına qəfil manevr edərək çıxıb. Toqquşmadan yayınmaq istəyən sürücü avtomobili sağa istiqamətləndirsə də, idarəetməni saxlaya bilməyərək yol kənarındakı dirəyə çırpılıb.\n\nİlkin məlumata görə, qəza nəticəsində avtomobilin sürücüsü və sərnişini ağır xəsarət alıblar. Hadisə yüksək sürət və yolda diqqətsizliyin ağır nəticələrə səbəb ola biləcəyini bir daha göstərir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-104540-u-r-st",
+  "kind": "story",
+  "image": "posts/20261220-104540-u-r-st.jpg"
  }
 ]
