@@ -783,7 +783,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 145,
+  "count": 146,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14899,20 +14899,25 @@
  },
  {
   "created": "2026-12-20T20:17:26.777235+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tanınmış jurnalist Tofiq Türkel vəfat edib",
   "summary": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nTanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TofiqTürkel #jurnalist",
+  "caption": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nTanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/768\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TofiqTürkel #jurnalist",
   "tg_caption": "🚨 Tanınmış jurnalist Tofiq Türkel vəfat edib.\n\nBu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261221-001627-u-p",
   "kind": "post",
-  "image": "posts/20261221-001627-u-p.jpg"
+  "image": "posts/20261221-001627-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/768",
+  "published_at": "2026-12-20T20:20:43.389765+00:00",
+  "instagram_id": "18193149514411070",
+  "permalink": "https://www.instagram.com/p/DhLv3IYhGNm/"
  },
  {
   "created": "2026-12-20T20:17:26.777235+00:00",
@@ -14930,5 +14935,56 @@
   "id": "20261221-001627-u-s",
   "kind": "story",
   "image": "posts/20261221-001627-u-s.jpg"
+ },
+ {
+  "id": "20261221-002044-u",
+  "kind": "news",
+  "created": "2026-12-20T20:20:44.277536+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilən MMA üzrə \"CORE FC 3\" turnirində dörd Azərbaycan təmsilçisi qələbə qazanıb. 59 kq çəki dərəcəsində Fərid Əlibabazadə iranlı Mehdi Əhmədi Əmuəinini məğlub edib.\n\n61,2 kq-da Asaf İbrahimov türkmənistanlı Atabek Ravşanovu, Sahil Şakirov isə iranlı Əmir Məhəmməd Əhmədini üstələyib. 77,1 kq çəki dərəcəsində İsmail Ələsgərov özbəkistanlı Xumoyun İbrahimova qalib gəlib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbBGsoOA36WPW7Vlw0TzfpzfxkdKqKAAICKWsbPBZBSU4djwtiOzEVAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan təmsilçiləri İstanbulda MMA turnirində dörd qələbə qazanıb\n\nİstanbulda keçirilən MMA üzrə \"CORE FC 3\" turniri",
+  "link": "",
+  "sensitive": false
+ },
+ {
+  "id": "20261221-002044-u",
+  "kind": "news",
+  "created": "2026-12-20T20:20:44.551276+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İspanya'da yüzlerce elektrikli araç yandı.\n\nGijon Limanı'nda şiddetli fırtınanın liman koruma duvarını yıkmasının ardından başlayan yangında 300'den fazla araç hasar gördü.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbBmsoOIcQZIwKEKhorqt7eoKCjAmSAAJRswACPBZBSUVhitqABRvZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İspanya'da yüzlerce elektrikli araç yandı.\n\nGijon Limanı'nda şiddetli fırtınanın liman kor",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İspanya'da yüzlerce elektrikli araç yandı.\n\nGijon Limanı'nda şiddetli fırtınanın liman koruma duvarını yıkmasının ardınd",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
