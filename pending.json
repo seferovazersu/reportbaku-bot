@@ -15110,5 +15110,31 @@
   "id": "20261220-173651-u-s",
   "kind": "story",
   "image": "posts/20261220-173651-u-s.jpg"
+ },
+ {
+  "id": "20261220-175125-u",
+  "kind": "news",
+  "created": "2026-12-20T13:51:25.983533+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakıda konsertdə qız üstündə dava düşüb\n\nBakıda keçirilən konsertdə tamaşaçılar arasında mübahisə yaranıb.\n\nOxu.Az-ın məlumatına görə, hadisə \"Crystal Hall\"da Jony (Coni) ləqəbi ilə məşhurlaşan ifaçı Cahid Hüseynlinin konserti zamanı baş verib.\n\nMübahisə əlbəyaxa davaya çevrilib və tərəflərdən biri digərinə yumruq zərbəsi endirib.\n\nKonsertdə iştirak edən tamaşaçılardan birinin lentə aldığı videogörüntülərdən aydın olur ki, orada çalışan əməkdaşlar mübahisə edən şəxsləri ayıraraq onları sakitləşdirməyə çalışıblar.\n\nQeyd edək ki, konsert iştirakçılarından bəziləri mübahisənin qız üstündə yarandığını bildiriblər.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIawmsn3TlmTij_HlI-2JpQhEwjRNDrAALjrwACPBZBSVXDqquWEYmRPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda konsertdə qız üstündə dava düşüb\n\nBakıda keçirilən konsertdə tamaşaçılar arasında m",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakıda konsertdə qız üstündə dava düşüb\n\nBakıda keçirilən konsertdə tamaşaçılar arasında mübahisə yaranıb.\n\nOxu.Az-ın mə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
