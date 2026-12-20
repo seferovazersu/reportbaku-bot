@@ -2757,7 +2757,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 124,
+  "count": 125,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14916,14 +14916,14 @@
  },
  {
   "created": "2026-12-20T06:38:55.370239+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Türkiyədə baş verən zəlzələ zamanı sakinlər küçələrə çıxıblar",
   "summary": "Türkiyədə yeraltı təkanların qeydə alınması səbəbindən sakinlər olduqları məkanları tərk edərək küçəyə çıxıblar. Hadisə zamanı insanların təşviş içində bayıra axın etdiyi bildirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Türkiyədə baş verən zəlzələ zamanı sakinlər küçələrə çıxıblar\n\nTürkiyədə yeraltı təkanların qeydə alınması ilə əlaqədar sakinlər təhlükəsizlik məqsədilə küçələrə çıxıblar. Zəlzələnin baş verdiyi anda vətəndaşlar qapalı məkanları tərk edərək açıq havaya üz tutublar. Hadisə bölgəsində yaşayanlar təbii fəlakətin anını küçələrdə keçiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #Zəlzələ #YeraltıTəkan",
+  "caption": "Türkiyədə baş verən zəlzələ zamanı sakinlər küçələrə çıxıblar\n\nTürkiyədə yeraltı təkanların qeydə alınması ilə əlaqədar sakinlər təhlükəsizlik məqsədilə küçələrə çıxıblar. Zəlzələnin baş verdiyi anda vətəndaşlar qapalı məkanları tərk edərək açıq havaya üz tutublar. Hadisə bölgəsində yaşayanlar təbii fəlakətin anını küçələrdə keçiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/745\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #Zəlzələ #YeraltıTəkan",
   "tg_caption": "🚨 Türkiyədə yeraltı təkanlar baş verən zaman sakinlər olduqları məkanlardan küçələrə çıxıblar. Təbii fəlakət anında insanların təşviş içində qapalı yerləri tərk edərək bayıra axın etdiyi qeyd olunub. Zəlzələnin şiddəti və törətdiyi digər fəsadlar barədə hələlik ətraflı məlumat verilməyib.",
   "custom_source": "",
   "src_name": "",
@@ -14938,11 +14938,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261220-103732-u-r.jpg"
+  "cover": "20261220-103732-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/745",
+  "published_at": "2026-12-20T06:42:46.577174+00:00",
+  "instagram_id": "18115489592250378",
+  "permalink": "https://www.instagram.com/reel/DhKSNLNJGPS/"
  },
  {
   "created": "2026-12-20T06:38:55.370239+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Türkiyədə baş verən zəlzələ zamanı sakinlər küçələrə çıxıblar",
   "summary": "Türkiyədə yeraltı təkanların qeydə alınması səbəbindən sakinlər olduqları məkanları tərk edərək küçəyə çıxıblar. Hadisə zamanı insanların təşviş içində bayıra axın etdiyi bildirilib.",
@@ -14955,6 +14960,10 @@
   "src_name": "",
   "id": "20261220-103732-u-r-st",
   "kind": "story",
-  "image": "posts/20261220-103732-u-r-st.jpg"
+  "image": "posts/20261220-103732-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T06:42:58.047299+00:00",
+  "instagram_id": "18096026726236264",
+  "permalink": ""
  }
 ]
