@@ -15509,5 +15509,31 @@
   "published_at": "2026-12-19T21:16:21.909720+00:00",
   "instagram_id": "18126289030980372",
   "permalink": ""
+ },
+ {
+  "id": "20261220-103732-u",
+  "kind": "news",
+  "created": "2026-12-20T06:37:32.682482+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Zəlzələ ANI\n\nTürkiyədə yeraltı təkanlar baş verən zaman insanlar olduqları məkanlardan küçəyə çıxıblar❗️",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIabWsnd3IqObBMGZ_HYu0lenIVpspkAAK_qAAC1OFASfj1gGBzeZbEPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Zəlzələ ANI\n\nTürkiyədə yeraltı təkanlar baş verən zaman insanlar olduqları məkanlardan küç",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Zəlzələ ANI\n\nTürkiyədə yeraltı təkanlar baş verən zaman insanlar olduqları məkanlardan küçəyə çıxıblar❗️",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
