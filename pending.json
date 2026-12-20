@@ -783,7 +783,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 143,
+  "count": 144,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -14765,24 +14765,29 @@
  },
  {
   "created": "2026-12-20T20:13:35.670403+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq",
   "summary": "Prezident İlham Əliyevin doğum günü münasibətilə 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda pulsuz nümayiş etdiriləcək. Filmi tamaşaçılar heç bir ödəniş etmədən izləyə biləcəklər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq\n\nPrezident İlham Əliyevin doğum günü münasibətilə ölkə kinoteatrlarında xüsusi nümayişlər təşkil olunacaq. Qeyd olunan tarixlərdə ekran işi hər kəs üçün sərbəst şəkildə izlənilə biləcək. 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #44filmi #kinoteatr",
+  "caption": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq\n\nPrezident İlham Əliyevin doğum günü münasibətilə ölkə kinoteatrlarında xüsusi nümayişlər təşkil olunacaq. Qeyd olunan tarixlərdə ekran işi hər kəs üçün sərbəst şəkildə izlənilə biləcək. 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/766\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #44filmi #kinoteatr",
   "tg_caption": "🎬 Prezident İlham Əliyevin doğum günü ilə əlaqədar 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda ödənişsiz nümayiş olunacaq. Vətəndaşlar bu tarixlərdə kinoteatrlara gedərək filmə heç bir ödəniş etmədən baxa bilərlər. Xüsusi nümayişlər üç gün davam edəcək.",
   "custom_source": "",
   "src_name": "",
   "id": "20261221-001108-u-p",
   "kind": "post",
-  "image": "posts/20261221-001108-u-p.jpg"
+  "image": "posts/20261221-001108-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/766",
+  "published_at": "2026-12-20T20:14:28.230707+00:00",
+  "instagram_id": "17993085885094162",
+  "permalink": "https://www.instagram.com/p/DhLvJY9HEH8/"
  },
  {
   "created": "2026-12-20T20:13:35.670403+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Prezident İlham Əliyevin doğum günü ilə əlaqədar “44” filmi ödənişsiz nümayiş olunacaq",
   "summary": "Prezident İlham Əliyevin doğum günü münasibətilə 23, 24 və 25 dekabr tarixlərində “44” bədii filmi kinoteatrlarda pulsuz nümayiş etdiriləcək. Filmi tamaşaçılar heç bir ödəniş etmədən izləyə biləcəklər.",
@@ -14795,6 +14800,10 @@
   "src_name": "",
   "id": "20261221-001108-u-s",
   "kind": "story",
-  "image": "posts/20261221-001108-u-s.jpg"
+  "image": "posts/20261221-001108-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T20:14:39.059836+00:00",
+  "instagram_id": "18122111975584415",
+  "permalink": ""
  }
 ]
