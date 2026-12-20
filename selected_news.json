@@ -1,42 +1,42 @@
 [
   {
-    "source": "Minval.az",
-    "title": "Водителей Азербайджана предупредили о гололеде и тумане",
-    "snippet": "В ряде районов Азербайджана ожидается ухудшение видимости из-за тумана и гололед на дорогах. Об этом сообщает Национальная служба гидрометеорологии. Ночью и утром в отдельных местах...",
-    "needs_fulltext": false,
-    "link": "https://minval.az/news/124568012",
-    "published": "2026-12-20T12:21:59+00:00"
-  },
-  {
     "source": "Haqqin.az",
-    "title": "Спецслужбы Европы прячут данные от США",
-    "snippet": "Недоверие европейских стран к США продолжает расти на фоне попыток Вашингтона прекратить российско-украинскую войну. Это повлияло и на отношение между спецслужбами союзников по НАТО, говорится в матер...",
+    "title": "Остров Свободы грозит «адом на земле»",
+    "snippet": "На фоне сообщений о планах Соединенных Штатов провести операцию президент Кубы Мигель Диас-Канель предупредил, что любого, кто нападет на остров, ждет «ад на земле». По его словам, Куба не...",
     "needs_fulltext": false,
-    "link": "https://haqqin.az/newsarchive/401830",
-    "published": "2026-12-20T12:36:00+00:00"
-  },
-  {
-    "source": "Publika",
-    "title": "Qurban Berdıyev “dəmiryolçular”la ilkin müqavilə imzaladı",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://publika.az/news/idman/653978.html",
-    "published": "2026-12-20T10:28:00+00:00"
-  },
-  {
-    "source": "Metbuat.az",
-    "title": "Dağlıq və dağətəyi rayonlarda yollar buz bağlayacaq",
-    "snippet": "Azərbaycanın avtomobil yollarında dekabrın 21-də müşahidə ediləcək vəziyyət açıqlanıb.Metbuat.az xəbər verir ki, bu barədə Milli Hidrometeorologiya Xidmətindən məlumat verilib.Qeyd olunub ki, gecə və səhər saatlarında bəzi rayonlarda dumanlı hava şəraiti ilə əlaqədar magistral avtomobil yollarında g...",
-    "needs_fulltext": false,
-    "link": "https://metbuat.az/news/1569029/dagliq-ve-dageteyi-rayonlarda-yollar-buz-baglayacaq.html",
-    "published": "2026-12-20T11:14:00+00:00"
+    "link": "https://haqqin.az/newsarchive/401849",
+    "published": "2026-12-20T17:22:43+00:00"
   },
   {
     "source": "Trend.az",
-    "title": "Sabahın hava proqnozu açıqlanıb",
+    "title": "Koçaryanın səhhəti pisləşib - Ölə bilər",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://az.trend.az/azerbaijan/society/4259855.html",
-    "published": "2026-12-20T08:24:00+00:00"
+    "link": "https://az.trend.az/other/world/4259892.html",
+    "published": "2026-12-20T16:57:00+00:00"
+  },
+  {
+    "source": "APA",
+    "title": "Türkiyə Qara dəniz üzərində hava məkanının bir hissəsini müvəqqəti bağlayacaq",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://apa.az/asia/turkiye-qara-deniz-uzerinde-hava-mekaninin-bir-hissesini-muveqqeti-baglayacaq-1024380",
+    "published": "2026-12-20T17:08:43+00:00"
+  },
+  {
+    "source": "Xəzər Xəbər",
+    "title": "Bakıda tikinti şirkəti ilə sakinlər arasında münaqişə yaşanır - VİDEO",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://xezerxeber.az/az/veb-tv/bakida-tikinti-sirketi-ile-sakinler-arasinda-munaqise-yasanir-vi-deo",
+    "published": "2026-12-20T17:02:00+00:00"
+  },
+  {
+    "source": "Qafqazinfo",
+    "title": "Vandakı zəlzələyə görə məktəblər bağlandı",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://www.qafqazinfo.az/news/detail/vandaki-zelzeleye-gore-mektebler-baglandi-532654",
+    "published": "2026-12-20T17:45:00+00:00"
   }
 ]

@@ -1,146 +1,114 @@
 [
   {
-    "category": "CƏMİYYƏT",
-    "headline": "Respublikamızın ayrı-ayrı bölgələrində dumanlı hava və buzlanma yaranacağı barədə xəbərdarlıq yayıldı",
-    "summary": "Milli Hidrometeorologiya Xidməti respublikanın müəyyən bölgələrində dumanın görünürlülük məsafəsini azaldacağını açıqlayıb. Səhər və gecə saatlarında yollarda buz bağlama təhlükəsi mövcuddur.",
-    "caption_text": "Ölkəmizin bəzi rayonlarında dumanın mənzərəni məhdudlaşdıracağı və yollarda buzlaşma müşahidə ediləcəyi gözlənilir.\n\nMilli Hidrometeorologiya Xidmətinin verdiyi xəbərə əsasən, səhər və gecə vaxtlarında ayrı-ayrı məntəqələrdə atmosfer şəraitinin əlverişsiz olacağı proqnozlaşdırılır.\n\nSürücülərdən diqqətli olmağı və yolda təhlükəsizlik tədbirlərinə əməl etmələri xahiş olunur.",
-    "voiceover": "Azərbaycanın ayrı-ayrı bölgələrində duman səbəbindən görünmə məsafəsi qısalacaq. Milli Hidrometeorologiya Xidmətinin açıqlamasına görə, səhər və gecə saatlarında magistrallarda buzlanma riski var.",
-    "tg_caption": "🌦 Azərbaycanın bəzi rayonlarında duman və buzlanma gözlənilir\n\nMilli Hidrometeorologiya Xidməti ölkə ərazisində gözlənilən hava şəraiti ilə bağlı xəbərdarlıq yayıb. Qurumun məlumatına əsasən, ölkənin bəzi rayonlarında duman səbəbindən görünüş məsafəsinin məhdudlaşacağı gözlənilir. Eyni zamanda gecə və səhər saatlarında ayrı-ayrı yerlərdə yollarda buzlanma ehtimalı var.",
-    "mood": "ehtiyatlı",
+    "category": "DÜNYA",
+    "headline": "Kuba prezidentindən ABŞ-yə xəbərdarlıq",
+    "summary": "Kuba prezidenti Miqel Dias-Kanel ölkəsinə hücum edənləri \"cəhənnəm\"lə hədələyib. O, Vaşinqtonla dialoqu dəstəklədiklərini, lakin suverenlikdən vaz keçməyəcəklərini bildirib.",
+    "caption_text": "Kuba prezidenti Miqel Dias-Kanel ölkəsinə hücum edəcək hər kəsi \"cəhənnəm\"lə hədələyib. O, Amerikanın mümkün əməliyyat planları fonunda Havananın hərbi əməliyyatlar teatrını istənilən işğalçı üçün cəhənnəmə çevirmək məqsədilə hazırlaşdığını qeyd edib. Dias-Kanel dialoq tərəfdarı olduqlarını, lakin sosializmdən və suverenlikdən əl çəkməyəcəklərini vurğulayıb.",
+    "voiceover": "Kuba prezidenti Miqel Dias-Kanel ölkəsinə hücum edənləri cəhənnəmlə hədələyib. O, ABŞ ilə hərbi qarşıdurma istəmədiklərini, lakin suverenlikdən vaz keçməyəcəklərini bildirib.",
+    "tg_caption": "🌍 Kuba prezidenti Miqel Dias-Kanel ölkəsinə hücum edənləri \"cəhənnəm\"lə hədələyib.\n\nAmerikanın mümkün hərbi əməliyyat planları fonunda danışan dövlət başçısı bildirib ki, Kuba hərbi əməliyyatlar teatrını istənilən işğalçı üçün dözülməz məkana çevirmək məqsədilə ciddi hazırlıq görüb. O, Birləşmiş Ştatlarla hərbi qarşıdurma arzusunda olmadıqlarını, lakin suverenlikdən və sosializmdən vaz keçməyəcəklərini qeyd edib. Xatırladaq ki, bundan əvvəl ABŞ mediası Pentaqonun Quantanamo bazasına əlavə hərbi qüvvə göndərməyi planlaşdırdığını yazmışdı.",
+    "mood": "narahat",
     "hashtags": [
-      "#duman",
-      "#buzlanma",
-      "#hava",
-      "#xəbərdarlıq"
+      "#Kuba",
+      "#ABŞ",
+      "#MiqelDiasKanel",
+      "#DünyaXəbərləri"
     ],
     "image_url": null,
-    "source_title": "Водителей Азербайджана предупредили о гололеде и тумане",
+    "source_title": "Остров Свободы грозит «адом на земле»",
     "visual_keywords": [
-      "foggy road",
-      "winter driving",
-      "icy road"
+      "cuba flag",
+      "military base",
+      "washington skyline"
     ],
     "highlight": [
-      "duman",
-      "buzlanma"
+      "Kuba prezidenti"
     ],
-    "source_note": "Mənbə: Minval.az",
-    "link": "https://minval.az/news/124568012",
+    "source_note": "Mənbə: Haqqin.az",
+    "link": "https://haqqin.az/newsarchive/401849",
     "sensitive": true
   },
   {
     "category": "DÜNYA",
-    "headline": "Avropa ölkələrinin kəşfiyyat xidmətləri ABŞ-dən məlumatları gizlədir",
-    "summary": "Vaşinqtonun Rusiya-Ukrayna müharibəsini dayandırmaq cəhdləri fonunda Avropa ölkələrinin ABŞ-yə etimadı azalır. Bu səbəbdən Qərb xüsusi xidmət orqanları amerikalı həmkarları ilə məlumat mübadiləsində ehtiyatlı davranmağa başlayıblar.",
-    "caption_text": "Vaşinqtonun Rusiya-Ukrayna müharibəsini dayandırmaq cəhdləri fonunda Avropa ölkələrinin ABŞ-yə etimadı azalır. Bu vəziyyət NATO müttəfiqlərinin kəşfiyyat xidmətləri arasındakı münasibətlərə də təsir göstərib. Kəşfiyyat rəhbərlərinin sözlərinə görə, Qərb xüsusi xidmət orqanları amerikalı həmkarları ilə informasiya mübadiləsində daha ehtiyatlı olmağa başlayıblar. Bəzi Avropa qurumları Ukraynanın planlaşdırdığı zərbələr barədə kəşfiyyat məlumatlarını gizlətməyə üstünlük verirlər.\n\nBuna səbəb Donald Tramp administrasiyasının həmin planlara qarşı çıxa biləcəyi və ya məlumatları Rusiya tərəfinə ötürə biləcəyi qorxusudur. Avropa liderləri təhlükəsizlik arxitekturasının müzakirələrindən xəbərsiz qaldıqlarından narahatlıq keçirirlər. Noyabr ayında Əbu-Dabidə keçirilən danışıqlar zamanı tərəflər arasında gərginlik pik həddə çatıb.",
-    "voiceover": "Vaşinqtonun Rusiya-Ukrayna müharibəsini dayandırmaq cəhdləri fonunda Avropa ölkələrinin ABŞ-yə etimadı azalır. Kəşfiyyat rəhbərlərinin sözlərinə görə, Qərb xüsusi xidmət orqanları amerikalı həmkarları ilə məlumat mübadiləsində daha ehtiyatlı olmağa başlayıblar. Bəzi Avropa qurumları Ukraynanın planlaşdırdığı zərbələr barədə məlumatları gizlədirlər.",
-    "tg_caption": "🌍 Vaşinqtonun Rusiya-Ukrayna müharibəsini dayandırmaq cəhdləri fonunda Avropa ölkələrinin ABŞ-yə etimadı getdikcə azalır. Bu tendensiya NATO müttəfiqlərinin kəşfiyyat xidmətləri arasındakı münasibətlərə də təsir edib.\n\nKəşfiyyat rəhbərlərinin məlumatına görə, Qərb xüsusi xidmət orqanları amerikalı həmkarları ilə məlumat mübadiləsində daha ehtiyatlı davranırlar. Bəzi Avropa qurumları Ukraynanın planlaşdırdığı zərbələr barədə məlumatları gizlətməyə başlayıblar. Buna səbəb Donald Tramp administrasiyasının bu addımlara qarşı çıxa biləcəyi və ya həmin məlumatları Rusiya tərəfinə ötürə biləcəyi ehtimalıdır.\n\nMənbəyə görə, sentyabr ayında amerikalı nümayəndə Cared Kuşner Kremlə səfəri zamanı Avropanın təhlükəsizlik arxitekturasının yenidən nəzərdən keçirilməsini təklif edib. Vladimir Putin bu təklifi müsbət qarşılayıb. Avropa liderləri isə bu təklifdən yalnız həftələr sonra xəbər tutublar və Amerikanın onların tərəfində olub-olmadığını müzakir",
+    "headline": "Robert Koçaryanın səhhəti pisləşib, xəstəxanaya yerləşdirilib",
+    "summary": "Ermənistanın sabiq prezidenti Robert Koçaryanın səhhəti kəskin pisləşib. O, saxlanıldığı təcridxanadan İrəvandakı tibb mərkəzinə aparılıb.",
+    "caption_text": "Ermənistanın sabiq prezidenti Robert Koçaryanın səhhəti kəskin pisləşib. O, saxlanıldığı təcridxanadan İrəvandakı “Erebuni” tibb mərkəzinə köçürülüb.\n\nErmənistan Ədliyyə Nazirliyinin məlumatına görə, saat 17:35 radələrində təcili tibbi yardım çağırılıb və tibbi göstəriş əsasında o, xəstəxanaya çatdırılıb. Hazırda həkimlərin nəzarəti altında müvafiq tibbi yardım alır.",
+    "voiceover": "Ermənistanın sabiq prezidenti Robert Koçaryanın səhhəti kəskin pisləşib. O, saxlanıldığı təcridxanadan İrəvandakı tibb mərkəzinə aparılıb. Ədliyyə Nazirliyinin məlumatına görə, ona təcili tibbi yardım çağırılıb. Hazırda həkimlərin nəzarəti altındadır.",
+    "tg_caption": "🚨 Ermənistanın sabiq prezidenti Robert Koçaryanın səhhəti kəskin pisləşib. O, saxlanıldığı təcridxanadan İrəvandakı “Erebuni” tibb mərkəzinə aparılıb.\n\nErmənistan Ədliyyə Nazirliyinin yaydığı məlumata əsasən, səhhətinin pisləşməsi səbəbindən saat 17:35 radələrində təcili tibbi yardım çağırılıb. Tibbi göstəriş əsasında o, əlavə müayinələrdən keçmək üçün xəstəxanaya çatdırılıb. Hazırda həkimlərin nəzarəti altında müvafiq tibbi yardım alır.",
     "mood": "narahat",
     "hashtags": [
-      "#ABŞ",
-      "#Avropa",
-      "#Kəşfiyyat",
-      "#NATO",
-      "#Ukrayna"
+      "#RobertKoçaryan",
+      "#Ermənistan",
+      "#Xəstəxana"
     ],
     "image_url": null,
-    "source_title": "Спецслужбы Европы прячут данные от США",
+    "source_title": "Koçaryanın səhhəti pisləşib - Ölə bilər",
     "visual_keywords": [
-      "intelligence agency building",
-      "nato flags",
-      "politicians meeting"
+      "hospital building",
+      "medical center",
+      "ambulance"
     ],
     "highlight": [
-      "Avropa ölkələrinin",
-      "kəşfiyyat xidmətləri",
-      "ABŞ-dən"
+      "Robert Koçaryan"
     ],
-    "source_note": "Mənbə: Haqqin.az",
-    "link": "https://haqqin.az/newsarchive/401830",
+    "source_note": "Mənbə: Trend.az",
+    "link": "https://az.trend.az/other/world/4259892.html",
     "sensitive": true
   },
   {
-    "category": "İDMAN",
-    "headline": "Qurban Berdıyev «Lokomotiv»lə ilkin müqavilə imzaladı",
-    "summary": "Məşqçi Qurban Berdıyev “Lokomotiv” klubu ilə əməkdaşlıq şərtləri üzrə razılığa gəlib və ilkin müqavilə imzalayıb. Onun təyinatı ilə bağlı qərarın gələn həftə direktorlar şurası tərəfindən təsdiqlənməsi gözlənilir.",
-    "caption_text": "Qurban Berdıyevin “Lokomotiv”in baş məşqçisi təyin olunması ehtimalı ilə bağlı yeni məlumatlar ortaya çıxıb. Klub və mütəxəssis artıq əməkdaşlıq şərtləri barədə razılığa gələrək ilkin müqavilə imzalayıblar. Qərarın gələn həftə direktorlar şurası tərəfindən təsdiqlənməsi gözlənilir. Komanda turnir cədvəlində 11-ci yerdə qərarlaşıb.",
-    "voiceover": "Qurban Berdıyev “Lokomotiv” klubu ilə ilkin müqavilə imzalayıb. Təyinatla bağlı qərarın gələn həftə direktorlar şurası tərəfindən təsdiqlənməsi gözlənilir. Komanda hazırda turnir cədvəlində 11-ci yerdə qərarlaşıb.",
-    "tg_caption": "⚽️ Qurban Berdıyevin “Lokomotiv”in baş məşqçisi təyin olunması ilə bağlı yenilənmiş məlumatlar açıqlanıb.\n\nKlub və mütəxəssis əməkdaşlıq şərtləri barədə razılığa gəliblər. Berdıyev “dəmiryolçular”la ilkin müqavilə imzalayıb. Təyinatla bağlı qərarın gələn həftə klubun direktorlar şurası tərəfindən təsdiqlənməsi gözlənilir.\n\nQeyd edək ki, “Lokomotiv” Rusiya çempionatının turnir cədvəlində 17 turdan sonra 11-ci yerdədir. Komanda 2027-ci ilin ilk rəsmi oyununu fevralın 27-də “Krılya Sovetov”a qarşı keçirəcək.",
+    "category": "DÜNYA",
+    "headline": "Türkiyə Qara dəniz üzərində hava məkanının bir hissəsini müvəqqəti bağlayacaq",
+    "summary": "Türkiyə hərbi atış təlimləri ilə əlaqədar Qara dəniz üzərindəki hava məkanının bir hissəsini müvəqqəti bağlayacaq. Təlimlərin 23, 24 və 27–29 dekabra planlaşdırıldığı bildirilib.",
+    "caption_text": "Türkiyə hərbi atış təlimləri səbəbindən Qara dəniz üzərindəki hava məkanının bir hissəsini müvəqqəti məhdudlaşdıracaq. Təlimlərin 23, 24 və 27–29 dekabr tarixlərində keçirilməsi nəzərdə tutulur.\n\nAtışların Kırklarelinin İğneada sahillərindən Sinopun şərqinə qədər olan ərazidə, hər gün yerli vaxtla 09:30–10:45 arasında təşkil ediləcəyi açıqlanıb. Bu müddətdə 30-dan çox hava dəhlizinin istifadəsi məhdudlaşdırılacaq və İstanbul ilə Sabiha Gökçen hava limanlarına uçuş marşrutlarında dəyişikliklər olacaq.",
+    "voiceover": "Türkiyə hərbi atış təlimləri ilə əlaqədar Qara dəniz üzərindəki hava məkanının bir hissəsini müvəqqəti bağlayacaq. Təlimlər 23, 24 və 27–29 dekabr tarixlərinə planlaşdırılıb. Bu müddətdə otuzdan çox hava dəhlizinin istifadəsi məhdudlaşdırılacaq və bəzi uçuş marşrutlarında dəyişikliklər olacaq.",
+    "tg_caption": "✈️ Türkiyə Qara dəniz üzərində hava məkanının bir hissəsini müvəqqəti bağlayacaq.\n\nTürkiyə hərbi atış təlimləri ilə əlaqədar Qara dəniz üzərindəki hava məkanının bir hissəsini müvəqqəti bağlayacaq. Pilotlara və aviasiya heyətinə verilən rəsmi operativ bildirişə əsasən, təlimlər 23, 24 və 27–29 dekabra planlaşdırılıb.\n\nAtışlar Kırklarelinin İğneada sahillərindən Sinopun şərqinə qədər uzanan ərazidə keçiriləcək və hər gün yerli vaxtla 09:30–10:45 arasında davam edəcək. Qeyd olunan müddətdə Qara dəniz üzərindəki 30-dan çox hava dəhlizinin istifadəsi müvəqqəti məhdudlaşdırılacaq. Eyni zamanda, İstanbul və Sabiha Gökçen hava limanlarına uçuşların marşrutlarında da dəyişikliklərin edilməsi nəzərdə tutulur.",
     "mood": "neytral",
     "hashtags": [
-      "#QurbanBerdıyev",
-      "#Lokomotiv",
-      "#futbol",
-      "#idman"
+      "#Türkiyə",
+      "#Qaradəniz",
+      "#aviaasiya",
+      "#xəbər"
     ],
     "image_url": null,
-    "source_title": "Qurban Berdıyev “dəmiryolçular”la ilkin müqavilə imzaladı",
+    "source_title": "Türkiyə Qara dəniz üzərində hava məkanının bir hissəsini müvəqqəti bağlayacaq",
     "visual_keywords": [
-      "football coach",
-      "stadium",
-      "soccer match"
+      "Black Sea",
+      "airplane in sky",
+      "military training"
     ],
     "highlight": [
-      "Qurban Berdıyev",
-      "Lokomotiv"
+      "Türkiyə",
+      "Qara dəniz"
     ],
-    "source_note": "Mənbə: Publika",
-    "link": "https://publika.az/news/idman/653978.html",
+    "source_note": "Mənbə: APA",
+    "link": "https://apa.az/asia/turkiye-qara-deniz-uzerinde-hava-mekaninin-bir-hissesini-muveqqeti-baglayacaq-1024380",
     "sensitive": false
   },
   {
-    "category": "CƏMİYYƏT",
-    "headline": "Dağlıq və dağətəyi rayonlarda yollar buz bağlayacaq",
-    "summary": "Azərbaycanda dekabrın 21-də yollarda gözlənilən hava şəraiti açıqlanıb. Gecə və səhər saatlarında bəzi magistral yollarda duman səbəbindən görünüş məsafəsi məhdudlaşacaq, dağlıq və dağətəyi rayonlarda isə yollar buz bağlayacaq.",
-    "caption_text": "Azərbaycanın avtomobil yollarında dekabrın 21-də müşahidə ediləcək vəziyyət açıqlanıb. Milli Hidrometeorologiya Xidmətindən verilən məlumata görə, gecə və səhər saatlarında bəzi rayonlarda dumanlı hava şəraiti ilə əlaqədar magistral avtomobil yollarında görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq. Şaxtalı hava şəraiti ilə əlaqədar gecə və səhər bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlayacağı ehtimalı var.",
-    "voiceover": "Dekabrın 21-də Azərbaycanın magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Gecə və səhər saatlarında görünüş məsafəsinin 500-1000 metrədək məhdudlaşacağı gözlənilir. Şaxtalı hava şəraiti ilə əlaqədar bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlayacağı ehtimalı var.",
-    "tg_caption": "🌦 Azərbaycanda avtomobil yollarının dekabrın 21-dəki vəziyyəti açıqlanıb.\n\nMilli Hidrometeorologiya Xidmətinin məlumatına əsasən, gecə və səhər saatlarında bəzi rayonlarda dumanlı hava şəraiti müşahidə olunacaq. Bununla əlaqədar olaraq magistral avtomobil yollarında görünüş məsafəsinin 500-1000 metrədək məhdudlaşacağı gözlənilir. Həmçinin şaxtalı hava şəraiti ilə əlaqədar gecə və səhər saatlarında bəzi dağlıq və dağətəyi rayonlarda yolların buz bağlayacağı ehtimalı var.",
-    "mood": "ehtiyatlı",
+    "category": "DÜNYA",
+    "headline": "Vandakı zəlzələ səbəbindən məktəblərin fəaliyyəti dayandırılıb",
+    "summary": "Türkiyənin Van vilayətinin Muradiye qəsəbəsində qeydə alınan 5,7 bal gücündə yeraltı təkanlardan dərhal sonra təhsil prosesi yubanmadan dayandırılıb. Əhalinin təhlükəsizliyi məqsədilə bütün təhsil ocaqlarında dərslər 2 gün müddətinə – 21–22 dekabr tarixlərində baş tutmayacaq.",
+    "caption_text": "Türkiyənin Van bölgəsinin Muradiye rayonunda 5,7 bal gücündə zəlzələ baş verib. Zəlzələdən dərhal sonra ərazidə qabaqlayıcı təhlükəsizlik tədbirləri həyata keçirilməyə başlanıb.\n\nRayon rəhbərliyinin yaydığı məlumata əsasən, məktəblərdə tədris müvəqqəti olaraq dayandırılıb. İnsanların təhlükəsizliyini təmin etmək üçün bütün təhsil müəssisələrində dərslər 21-22 dekabr tarixlərində keçirilməyəcək.",
+    "voiceover": "Türkiyənin Van vilayətinin Muradiye rayonunda 5,7 bal gücündə zəlzələ qeydə alınıb. Təbii fəlakətin ardından görülən təhlükəsizlik tədbirləri çərçivəsində məktəblərdə dərslər 2 gün müddətinə dayandırılıb.",
+    "tg_caption": "🚨 Türkiyənin Van vilayətinin Muradiye rayonunda 5,7 bal gücündə zəlzələ qeydə alınıb. Baş verən təbii fəlakətdən sonra ərazidə təhlükəsizlik tədbirləri görülərək məktəblərin işi dayandırılıb.\n\nRayon rəhbərliyinin sosial şəbəkədəki səhifəsində yayılan açıqlamaya görə, vətəndaşların təhlükəsizliyini qorumaq xatirinə rayondakı bütün təhsil ocaqlarında dərslərə müvəqqəti fasilə verilib. Vurğulanıb ki, tədris 2 gün – 21–22 dekabr tarixlərində təşkil olunmayacaq.",
+    "mood": "narahat",
     "hashtags": [
-      "#Yollar",
-      "#HavaProqnozu",
-      "#Buzlanma",
-      "#Duman",
-      "#ReportBaku"
+      "#Türkiyə",
+      "#Van",
+      "#Zəlzələ",
+      "#Muradiye"
     ],
     "image_url": null,
-    "source_title": "Dağlıq və dağətəyi rayonlarda yollar buz bağlayacaq",
+    "source_title": "Vandakı zəlzələyə görə məktəblər bağlandı",
     "visual_keywords": [
-      "foggy road",
-      "icy mountain road",
-      "winter driving"
+      "earthquake damage",
+      "school building turkey",
+      "emergency response"
     ],
     "highlight": [
-      "yollar buz bağlayacaq"
+      "Van"
     ],
-    "source_note": "Mənbə: Metbuat.az",
-    "link": "https://metbuat.az/news/1569029/dagliq-ve-dageteyi-rayonlarda-yollar-buz-baglayacaq.html",
-    "sensitive": false
-  },
-  {
-    "category": "CƏMİYYƏT",
-    "headline": "Dekabrın 21-nə olan hava proqnozu məlum olub",
-    "summary": "Sabah Abşeron yarımadasında və paytaxtda dəyişkən buludluluq müşahidə olunacaq, əsasən yağmursuz hava qeydə alınacaq. Respublika ərazisinin bölgələrində də yağıntısız hava gözlənilir, səhər və gecə saatlarında bəzi məntəqələrdə duman düşəcək.",
-    "caption_text": "Sabah Bakı şəhəri və Abşeron yarımadasında buludlu havanın dəyişkən olacağı, zaman-zaman tutulacağı və ümumən yağmursuz keçəcəyi gözlənilir. Səhər saatlarında ayrı-ayrı məntəqələrdə zəif duman və zəif çiskin ehtimalı var. Şimal küləyinin üstünlük təşkil edəcəyi havada termometrlər gecə 0-3°, gündüz isə 6-10° isti göstərəcək. Ölkənin bölgələrində də hava şəraitinin əsasən yağmursuz olacağı proqnozlaşdırılır. Gecə və səhər duman müşahidə ediləcək, qərb küləyi əsəcək. Regionlarda gecə 2° şaxtadan 3°-dək isti, gündüz 7-11° isti, dağlıq zonada isə gecə 5-10° şaxta, gündüz 3° şaxtadan 2°-dək isti qeydə alınacaq.",
-    "voiceover": "Dekabrın 21-i üçün hava proqnozu ictimaiyyətə təqdim olunub. Bakıda və Abşeron yarımadasında buludlu havanın dəyişkən olacağı, yağıntı gözlənilmədiyi bildirilir. Səhər saatlarında ayrı-ayrı yerlərdə zəif duman və çiskin ehtimal olunur. Şəhərdə havanın temperaturu gecə 0-3, gündüz isə 6-10 dərəcə isti olacaq. Bölgələrdə də yağıntısız hava şəraitinin hökm sürəcəyi, dağlıq sahələrdə gecə 5-10 dərəcə şaxta olacağı proqnozlaşdırılır.",
-    "tg_caption": "🌦 Dekabrın 21-də gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, arabir tutulacağı və əsasən yağmursuz keçəcəyi gözlənilir. Səhər bəzi yerlərdə zəif duman və az çiskin olacaq. Şimal küləyi əsəcək, temperatur gecə 0-3°, gündüz 6-10° isti təşkil edəcək. Atmosfer təzyiqi 771 mm civə sütunundan 774 mm civə sütununa yüksələcək, nisbi rütubət 60-65 faiz olacaq. Azərbaycanın rayonlarında da havanın əsasən yağmursuz keçəcəyi, gecə və səhər bəzi yerlərdə duman müşahidə ediləcəyi proqnozlaşdırılır. Qərb küləyi əsəcək, temperatur gecə 2° şaxtadan 3°-dək isti, gündüz 7-11° isti, dağlıq ərazilərdə isə gecə 5-10° şaxta, gündüz 3° şaxtadan 2°-dək isti olacaq.",
-    "mood": "neytral",
-    "hashtags": [
-      "#havaproqnozu",
-      "#bakı",
-      "#xəbərlər",
-      "#təbiət"
-    ],
-    "image_url": null,
-    "source_title": "Sabahın hava proqnozu açıqlanıb",
-    "visual_keywords": [
-      "cloudy sky",
-      "weather forecast",
-      "Baku city"
-    ],
-    "highlight": [],
-    "source_note": "Mənbə: Trend.az",
-    "link": "https://az.trend.az/azerbaijan/society/4259855.html",
-    "sensitive": false
+    "source_note": "Mənbə: Qafqazinfo",
+    "link": "https://www.qafqazinfo.az/news/detail/vandaki-zelzeleye-gore-mektebler-baglandi-532654",
+    "sensitive": true
   }
 ]
