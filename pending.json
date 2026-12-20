@@ -15455,5 +15455,31 @@
   "published_at": "2026-12-20T18:59:39.586219+00:00",
   "instagram_id": "18462621364126170",
   "permalink": ""
+ },
+ {
+  "id": "20261221-000937-u",
+  "kind": "news",
+  "created": "2026-12-20T20:09:37.032695+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib\n\nMüdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə müasir rəqəmsal ordu modelinin formalaşdırılması ilə bağlı tapşırıq verib. Bu barədə 2026-cı ilin yekunlarına dair Müdafiə Nazirliyinin Kollegiya iclasında bildirilib.\n\nİclasda müasir dövrün çağırışları, ordu quruculuğunun yeni mərhələsi, institusional islahatlar və təkmilləşmə müzakirə edilib. Həmçinin operativ idarəetmə sisteminin inkişafı və süni intellekt təminatlı innovasiyaların tətbiqi üzrə son illərin nəticələri təhlil olunub, qarşıdakı tapşırıqlar müzakirə edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIa72soNctLh9o-5zt2-IYCGRzhSo9iAALwKGsbPBZBSfz178dQBaXEAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib\n\nMüdafiə naziri Zakir Həsənov Si",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Müdafiə naziri rəqəmsal ordu modelinə dair tapşırıq verib\n\nMüdafiə naziri Zakir Həsənov Silahlı Qüvvələrdə müasir rəqəms",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
