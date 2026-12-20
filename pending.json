@@ -718,7 +718,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 147,
+  "count": 148,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15009,14 +15009,14 @@
  },
  {
   "created": "2026-12-20T20:30:43.158447+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İspaniyada şiddətli fırtına 300-dən artıq elektrik mühərrikli maşının yanmasına səbəb olub",
   "summary": "Gijon Limanında qopan fırtına dalğağıran divarı dağıdıb. Qəza nəticəsində çıxan alovda 300-dən çox elektrikli avtomobil yanıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İspaniyada şiddətli fırtına 300-dən artıq elektrik mühərrikli maşının yanmasına səbəb olub\n\nİspaniya ərazisində baş qaldıran güclü tufan ciddi ziyan vurub. Gijon Limanında təbii fəlakət səbəbindən mühafizə divarı dağılıb.\n\nDivarın uçması ilə birlikdə bölgədə alovlanma qeydə alınıb. Hadisənin nəticəsində 300-dən çox elektrikli avtomobil xarab olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İspaniya #yanğın #fırtına #avtomobil",
+  "caption": "İspaniyada şiddətli fırtına 300-dən artıq elektrik mühərrikli maşının yanmasına səbəb olub\n\nİspaniya ərazisində baş qaldıran güclü tufan ciddi ziyan vurub. Gijon Limanında təbii fəlakət səbəbindən mühafizə divarı dağılıb.\n\nDivarın uçması ilə birlikdə bölgədə alovlanma qeydə alınıb. Hadisənin nəticəsində 300-dən çox elektrikli avtomobil xarab olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/770\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İspaniya #yanğın #fırtına #avtomobil",
   "tg_caption": "🚨 İspaniyada şiddətli fırtına ucbatından təhlükəli olay yaşanıb. Gijon Limanında təbii fəlakət zamanı mühafizə divarı yerlə-yeksan olub.\n\nDivarın çökməsindən dərhal sonra ərazidə yanğın alovlanıb. Fəlakətin miqyası üzündən 300-dən artıq elektrikli avtomobil sıradan çıxaraq zərər çəkib.",
   "custom_source": "",
   "src_name": "",
@@ -15031,11 +15031,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261221-002044-u-r.jpg"
+  "cover": "20261221-002044-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/770",
+  "published_at": "2026-12-20T20:34:28.300845+00:00",
+  "instagram_id": "18587263165077833",
+  "permalink": "https://www.instagram.com/reel/DhLxYwdgZ3F/"
  },
  {
   "created": "2026-12-20T20:30:43.158447+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İspaniyada şiddətli fırtına 300-dən artıq elektrik mühərrikli maşının yanmasına səbəb olub",
   "summary": "Gijon Limanında qopan fırtına dalğağıran divarı dağıdıb. Qəza nəticəsində çıxan alovda 300-dən çox elektrikli avtomobil yanıb.",
@@ -15048,6 +15053,36 @@
   "src_name": "",
   "id": "20261221-002044-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-002044-u-r-st.jpg"
+  "image": "posts/20261221-002044-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-20T20:34:40.620416+00:00",
+  "instagram_id": "18665719306057299",
+  "permalink": ""
+ },
+ {
+  "id": "20261221-003440-u",
+  "kind": "news",
+  "created": "2026-12-20T20:34:40.896115+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barədə \"Politico\" mənbələrinə istinadən məlumat yayıb.\n\nMənbələrin bildirdiyinə görə, Vens yaxın ətrafına prezidentlik yarışında iştirak etməyə hazır olduğunu deyib. Nəşr dövlət katibi Marko Rubionun namizədliyini irəli sürəcəyinə isə şübhə ilə yanaşır.\n\nQeyd edək ki, Donald Tramp daha əvvəl Vens və Rubionun seçkilərdə birgə namizəd olmasını dəstəklədiyini bildirib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbEGsoO0OPAZfGB7CXU_gZsZOdwqI6AAIbKWsbPBZBSe3DjqpcOMvSAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABŞ-nin vitse-prezidenti Cey.Di.Vensin 2028-ci il prezident seçkisində namizədliyini irəli sürəcəyi gözlənilir.\n\nBu barə",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
