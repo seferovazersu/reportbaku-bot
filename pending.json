@@ -14741,27 +14741,35 @@
   "id": "20261221-001328-u",
   "kind": "news",
   "created": "2026-12-20T20:13:28.072134+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, tankerlər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına toxunub.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIa92soNtoZTOyszOAnrUDYo1aQcj-1AAJHswACPBZBSbUToFoQjcu2PQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb",
+  "summary": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilərin təsdiqlənməmiş xətlərlə irəliləməsi səbəbindən qeydə alınıb.",
+  "caption_text": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.",
+  "voiceover": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyib.",
+  "hashtags": [
+   "#Hörmüzboğazı",
+   "#nefttankeri",
+   "#hadisə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, t",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Hörmüz boğazında",
+   "neft tankeri"
+  ],
   "source_note": "",
   "source_title": "Hörmüz boğazında iki neft tankeri minaya düşərək alovlanıb\n\n🇮🇷 SEPAH-ın məlumatına görə, tankerlər İranla razılaşdırılma",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-20T20:13:35.670403+00:00",
@@ -14810,26 +14818,108 @@
   "id": "20261221-001627-u",
   "kind": "news",
   "created": "2026-12-20T20:16:27.272050+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nBu barədə onun yaxınları məlumat yayıblar.\n\nQeyd edək ki, Tofiq Türkel uzun illər “Turan” İnformasiya Agentliyində fəaliyyət göstərib.\n\nAllah rəhmət eləsin!",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIa_GsoNy53kAJyM2oPFRoT8GiZJ6LYAAL5KGsbPBZBSYiGb1pB1CKaAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nBu barədə onun yaxınları məlumat yayıblar.\n\nQe",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Tanınmış jurnalist Tofiq Türkel vəfat edib",
+  "summary": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar.",
+  "caption_text": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
+  "voiceover": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. O, uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
+  "hashtags": [
+   "#TofiqTürkel",
+   "#jurnalist",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Tofiq Türkel"
+  ],
   "source_note": "",
   "source_title": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nBu barədə onun yaxınları məlumat yayıblar.\n\nQeyd edək ki, Tofiq Türkel uzun ",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Tanınmış jurnalist Tofiq Türkel vəfat edib.\n\nBu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T20:16:54.681862+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb",
+  "summary": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilərin təsdiqlənməmiş xətlərlə irəliləməsi səbəbindən qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb\n\nHörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hörmüzboğazı #nefttankeri",
+  "tg_caption": "🚨 Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001328-u-r",
+  "kind": "reel",
+  "video": "20261221-001328-u-r.mp4",
+  "voiceover": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIa92soNtoZTOyszOAnrUDYo1aQcj-1AAJHswACPBZBSbUToFoQjcu2PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261221-001328-u-r.jpg"
+ },
+ {
+  "created": "2026-12-20T20:16:54.681862+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb",
+  "summary": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilərin təsdiqlənməmiş xətlərlə irəliləməsi səbəbindən qeydə alınıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb\n\nHörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hörmüzboğazı #nefttankeri",
+  "tg_caption": "🚨 Hörmüz boğazında iki neft tankeri mina ilə toqquşaraq yanıb. SEPAH-ın yaydığı açıqlamaya əsasən, insident gəmilər İranla razılaşdırılmamış marşrutlarla hərəkət edərkən dəniz minalarına dəyməsi nəticəsində baş verib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001328-u-r-st",
+  "kind": "story",
+  "image": "posts/20261221-001328-u-r-st.jpg"
+ },
+ {
+  "created": "2026-12-20T20:17:26.777235+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Tanınmış jurnalist Tofiq Türkel vəfat edib",
+  "summary": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nTanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TofiqTürkel #jurnalist",
+  "tg_caption": "🚨 Tanınmış jurnalist Tofiq Türkel vəfat edib.\n\nBu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001627-u-p",
+  "kind": "post",
+  "image": "posts/20261221-001627-u-p.jpg"
+ },
+ {
+  "created": "2026-12-20T20:17:26.777235+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Tanınmış jurnalist Tofiq Türkel vəfat edib",
+  "summary": "Tanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Tanınmış jurnalist Tofiq Türkel vəfat edib\n\nTanınmış jurnalist Tofiq Türkel vəfat edib. Bu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #TofiqTürkel #jurnalist",
+  "tg_caption": "🚨 Tanınmış jurnalist Tofiq Türkel vəfat edib.\n\nBu barədə onun yaxınları məlumat yayıblar. Qeyd edək ki, Tofiq Türkel uzun illər \"Turan\" İnformasiya Agentliyində fəaliyyət göstərib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-001627-u-s",
+  "kind": "story",
+  "image": "posts/20261221-001627-u-s.jpg"
  }
 ]
