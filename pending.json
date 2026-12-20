@@ -15044,26 +15044,66 @@
   "id": "20261220-173651-u",
   "kind": "news",
   "created": "2026-12-20T13:36:51.522702+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat olunduğu bildirilir.\n\nHazırda vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIavGsn2c6IzFFnJ4hQTKTkqyfU3xXLAAIqJmsbPBZBSVixifnId9VqAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SAĞLAMLIQ",
+  "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib",
+  "summary": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problem səbəbindən xəstəxanaya aparılıb. Qanaxmanın dayanmaması ilə əlaqədar o, bağırsağından təcili əməliyyat olunub.",
+  "caption_text": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Məlumata əsasən, qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat həyata keçirilib.\n\nHazırda aparıcının səhhətinin qənaətbəxş olduğu qeyd edilir.",
+  "voiceover": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya yerləşdirilib. Qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat olunduğu bildirilir. Hazırda vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
+  "hashtags": [
+   "#MikayilGuleddinoglu",
+   "#xestevesehhet",
+   "#xeberler"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Mikayıl Güləddinoğlu",
+   "xəstəxanaya"
+  ],
   "source_note": "",
   "source_title": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xə",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏥 Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemlə əlaqədar xəstəxanaya yerləşdirilib. Bildirilir ki, qanaxmanı dayandırmaq mümkün olmadığından o, bağırsağından təcili cərrahiyyə əməliyyatına alınıb. Həkimlərin müdaxiləsindən sonra aparıcının hazırkı vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-20T13:38:25.759708+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib",
+  "summary": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problem səbəbindən xəstəxanaya aparılıb. Qanaxmanın dayanmaması ilə əlaqədar o, bağırsağından təcili əməliyyat olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Məlumata əsasən, qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat həyata keçirilib.\n\nHazırda aparıcının səhhətinin qənaətbəxş olduğu qeyd edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #MikayilGuleddinoglu #xestevesehhet #xeberler",
+  "tg_caption": "🏥 Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemlə əlaqədar xəstəxanaya yerləşdirilib. Bildirilir ki, qanaxmanı dayandırmaq mümkün olmadığından o, bağırsağından təcili cərrahiyyə əməliyyatına alınıb. Həkimlərin müdaxiləsindən sonra aparıcının hazırkı vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-173651-u-p",
+  "kind": "post",
+  "image": "posts/20261220-173651-u-p.jpg"
+ },
+ {
+  "created": "2026-12-20T13:38:25.759708+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib",
+  "summary": "Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problem səbəbindən xəstəxanaya aparılıb. Qanaxmanın dayanmaması ilə əlaqədar o, bağırsağından təcili əməliyyat olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Aparıcı Mikayıl Güləddinoğlu xəstəxanaya yerləşdirilib\n\nAparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemə görə xəstəxanaya aparılıb. Məlumata əsasən, qanaxmanı dayandırmaq mümkün olmadığından onun bağırsağından təcili əməliyyat həyata keçirilib.\n\nHazırda aparıcının səhhətinin qənaətbəxş olduğu qeyd edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #MikayilGuleddinoglu #xestevesehhet #xeberler",
+  "tg_caption": "🏥 Aparıcı Mikayıl Güləddinoğlu səhhətində yaranan problemlə əlaqədar xəstəxanaya yerləşdirilib. Bildirilir ki, qanaxmanı dayandırmaq mümkün olmadığından o, bağırsağından təcili cərrahiyyə əməliyyatına alınıb. Həkimlərin müdaxiləsindən sonra aparıcının hazırkı vəziyyətinin qənaətbəxş olduğu qeyd edilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261220-173651-u-s",
+  "kind": "story",
+  "image": "posts/20261220-173651-u-s.jpg"
  }
 ]
