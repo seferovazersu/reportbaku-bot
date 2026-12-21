@@ -14298,7 +14298,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 11,
+  "count": 12,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15296,14 +15296,14 @@
  },
  {
   "created": "2026-12-21T14:01:59.708968+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi",
   "summary": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi\n\nMeymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi\n\nMeymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/793\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi",
   "custom_source": "",
   "src_name": "",
@@ -15318,11 +15318,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261221-175859-u-r.jpg"
+  "cover": "20261221-175859-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/793",
+  "published_at": "2026-12-21T14:17:01.250561+00:00",
+  "instagram_id": "18133634152854641",
+  "permalink": "https://www.instagram.com/reel/DhNq_bmqOtu/"
  },
  {
   "created": "2026-12-21T14:01:59.708968+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi",
   "summary": "Meymun “Panç”dan sonra Çindən olan ayı balası yumşaq oyuncaq sevgisi ilə interneti fəth etdi",
@@ -15335,6 +15340,10 @@
   "src_name": "",
   "id": "20261221-175859-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-175859-u-r-st.jpg"
+  "image": "posts/20261221-175859-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T14:17:12.960417+00:00",
+  "instagram_id": "18003049596025198",
+  "permalink": ""
  }
 ]
