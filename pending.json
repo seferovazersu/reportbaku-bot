@@ -78,7 +78,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 155,
+  "count": 156,
   "created": "2026-12-14T07:46:24.690525+00:00"
  },
  {
@@ -15205,24 +15205,29 @@
  },
  {
   "created": "2026-12-21T06:57:33.324319+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Amerikalı aktyor Lens Henriksen 86 yaşında vəfat edib",
   "summary": "Amerikalı aktyor Lens Henriksen 86 yaşında dünyasını dəyişib. Sənətçinin ölüm xəbəri rəsmi olaraq təsdiqlənib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Amerikalı aktyor Lens Henriksen 86 yaşında vəfat edib\n\nAmerikalı aktyor Lens Henriksen 86 yaşında vəfat edib. Tanınmış sənətçinin həyatını itirməsi filmsevərləri kədərləndirib. Onun uzun sürən sənət yolu bir çox uğurlu layihələrlə yadda qalıb. Aktyorun ölümü ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #LensHenriksen #kino #aktyor #dunya",
+  "caption": "Amerikalı aktyor Lens Henriksen 86 yaşında vəfat edib\n\nAmerikalı aktyor Lens Henriksen 86 yaşında vəfat edib. Tanınmış sənətçinin həyatını itirməsi filmsevərləri kədərləndirib. Onun uzun sürən sənət yolu bir çox uğurlu layihələrlə yadda qalıb. Aktyorun ölümü ilə bağlı əlavə təfərrüatlar hələlik açıqlanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/781\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #LensHenriksen #kino #aktyor #dunya",
   "tg_caption": "🎬 Amerikalı aktyor Lens Henriksen 86 yaşında vəfat edib. Kinematoqrafiya sahəsində tanınan sənətçinin həyatını itirməsi mədəniyyət ictimaiyyətində kədərlə qarşılanıb. Uzun illər müxtəlif layihələrdə iştirak edən aktyor ekran işləri ilə yaddaşlarda qalıb. Mərhumun sənət irsi və çəkildiyi filmlər hər zaman xatırlanacaq. Yaxınları və pərəstişkarları onun vəfatından üzüntü duyduqlarını bildiriblər.",
   "custom_source": "",
   "src_name": "",
   "id": "20261221-104944-u-p",
   "kind": "post",
-  "image": "posts/20261221-104944-u-p.jpg"
+  "image": "posts/20261221-104944-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/781",
+  "published_at": "2026-12-21T07:16:20.810438+00:00",
+  "instagram_id": "18353232952283879",
+  "permalink": "https://www.instagram.com/p/DhM65TmQ4E2/"
  },
  {
   "created": "2026-12-21T06:57:33.324319+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Amerikalı aktyor Lens Henriksen 86 yaşında vəfat edib",
   "summary": "Amerikalı aktyor Lens Henriksen 86 yaşında dünyasını dəyişib. Sənətçinin ölüm xəbəri rəsmi olaraq təsdiqlənib.",
@@ -15235,6 +15240,10 @@
   "src_name": "",
   "id": "20261221-104944-u-s",
   "kind": "story",
-  "image": "posts/20261221-104944-u-s.jpg"
+  "image": "posts/20261221-104944-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T07:16:28.932035+00:00",
+  "instagram_id": "18169149358499608",
+  "permalink": ""
  }
 ]
