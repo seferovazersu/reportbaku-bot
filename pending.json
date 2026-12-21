@@ -15245,7 +15245,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 1,
+  "count": 2,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15285,7 +15285,7 @@
  },
  {
   "created": "2026-12-21T10:02:52.642878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İğdırda sərnişin avtobusu qəzaya uğrayıb, Azərbaycan vətəndaşları da yaralanıb",
   "summary": "Türkiyənin İğdır bölgəsində sərnişin daşıyan avtobusun devrilməsi nəticəsində 11 nəfər yaralanıb. Zərərçəkənlərdən 9 nəfəri Azərbaycan Respublikasının vətəndaşıdır.",
@@ -15307,11 +15307,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261221-134903-u-r.jpg"
+  "cover": "20261221-134903-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T11:01:02.913945+00:00",
+  "instagram_id": "18079914188777090",
+  "permalink": "https://www.instagram.com/reel/DhNUj6jwFxL/"
  },
  {
   "created": "2026-12-21T10:02:52.642878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İğdırda sərnişin avtobusu qəzaya uğrayıb, Azərbaycan vətəndaşları da yaralanıb",
   "summary": "Türkiyənin İğdır bölgəsində sərnişin daşıyan avtobusun devrilməsi nəticəsində 11 nəfər yaralanıb. Zərərçəkənlərdən 9 nəfəri Azərbaycan Respublikasının vətəndaşıdır.",
@@ -15324,32 +15328,79 @@
   "src_name": "",
   "id": "20261221-134903-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-134903-u-r-st.jpg"
+  "image": "posts/20261221-134903-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T11:01:18.345083+00:00",
+  "instagram_id": "17988504437901829",
+  "permalink": ""
  },
  {
   "id": "20261221-140434-u",
   "kind": "news",
   "created": "2026-12-21T10:04:34.666502+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib.\n\nMahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIbV2so-WvSGQMXIjHSqpycDMOFyimqAAIyI2sbPBZJSSZR9DWIgZD0AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb",
+  "summary": "Baş prokuror Qubadlı və Kəlbəcər hərbi prokurorlarının təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov Qubadlı, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər.",
+  "caption_text": "Baş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib. Eyni zamanda, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.",
+  "voiceover": "Baş prokuror Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb. Natiq Abbasov Qubadlı hərbi prokuroru, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər. Mahir Bayramov və Elşən Mürsəlov isə səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad olunublar.",
+  "hashtags": [
+   "#BaşProkurorluq",
+   "#HərbiProkurorluq",
+   "#Təyinat",
+   "#Qubadlı",
+   "#Kəlbəcər"
+  ],
+  "highlight": [
+   "Kamran Əliyev",
+   "Qubadlı",
+   "Kəlbəcər"
+  ],
   "source_note": "",
   "source_title": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadl",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Baş prokuror Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb.\n\nİmzalanan sənədlərə əsasən, Natiq Abbasov Qubadlı hərbi prokuroru, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru vəzifələrinə təyin olunublar. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini vəzifəsində çalışıb. Bayram İsmayılov isə təyinatdan əvvəl Qubadlı hərbi prokurorunun müavini işləyib.\n\nBundan başqa, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar tutduqları vəzifələrdən azad olunublar.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-21T11:01:29.886348+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb",
+  "summary": "Baş prokuror Qubadlı və Kəlbəcər hərbi prokurorlarının təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov Qubadlı, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib. Eyni zamanda, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #HərbiProkurorluq #Təyinat #Qubadlı",
+  "tg_caption": "🏛 Baş prokuror Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb.\n\nİmzalanan sənədlərə əsasən, Natiq Abbasov Qubadlı hərbi prokuroru, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru vəzifələrinə təyin olunublar. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini vəzifəsində çalışıb. Bayram İsmayılov isə təyinatdan əvvəl Qubadlı hərbi prokurorunun müavini işləyib.\n\nBundan başqa, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar tutduqları vəzifələrdən azad olunublar.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-140434-u-p",
+  "kind": "post",
+  "image": "posts/20261221-140434-u-p.jpg"
+ },
+ {
+  "created": "2026-12-21T11:01:29.886348+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb",
+  "summary": "Baş prokuror Qubadlı və Kəlbəcər hərbi prokurorlarının təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov Qubadlı, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib. Eyni zamanda, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #HərbiProkurorluq #Təyinat #Qubadlı",
+  "tg_caption": "🏛 Baş prokuror Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb.\n\nİmzalanan sənədlərə əsasən, Natiq Abbasov Qubadlı hərbi prokuroru, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru vəzifələrinə təyin olunublar. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini vəzifəsində çalışıb. Bayram İsmayılov isə təyinatdan əvvəl Qubadlı hərbi prokurorunun müavini işləyib.\n\nBundan başqa, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar tutduqları vəzifələrdən azad olunublar.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-140434-u-s",
+  "kind": "story",
+  "image": "posts/20261221-140434-u-s.jpg"
  }
 ]
