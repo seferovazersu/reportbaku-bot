@@ -15555,5 +15555,31 @@
   "id": "20261221-154737-u-r-st",
   "kind": "story",
   "image": "posts/20261221-154737-u-r-st.jpg"
+ },
+ {
+  "id": "20261221-155647-u",
+  "kind": "news",
+  "created": "2026-12-21T11:56:47.673160+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Abşeron rayonu, Xirdalan şəhər 2 nömrəli tam orta\nməktəbdə 8 şagirdin vərəma yoluxduğu iddia edilib.\nBildirilib ki, müəllimlərdən biri vərəmə yoluxmağına\nbaxmayaraq, təhsil müəssisəsinə gəlmayyə davam\nedib:\n\"Dekabrin 2-də aparilan tibbi yoxlama zamanı bu fakt\naşkarlanib. 8 şagird də vərəmə yoluxub.\nHəmçinin məktəb rəhbərliyi şagirdlərin vərəmə qarşı\npeyvənd olunmasını tələb edib və onlara valideynlərin\nməlumatı və razıliġi olmadan peyvənd vurulub\".\nTəhsil ocağının rəhbarliyinin hadisəni aidiyyəti\nqurumlardan gizlətməyə çalişdiğı, direktor Gülnaz\nKərimovanın kollektiv üzvlərini təhqir etdiyi baredə də\nşikayətlər var.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbZmspCfawKxPhGFXZoV6EuCM8q6cmAAKXI2sbPBZJSYn-Fxse0GTcAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Abşeron rayonu, Xirdalan şəhər 2 nömrəli tam orta\nməktəbdə 8 şagirdin vərəma yoluxduğu idd",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Abşeron rayonu, Xirdalan şəhər 2 nömrəli tam orta\nməktəbdə 8 şagirdin vərəma yoluxduğu iddia edilib.\nBildirilib ki, müəl",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
