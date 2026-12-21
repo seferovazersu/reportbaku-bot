@@ -15321,7 +15321,7 @@
   "id": "20261221-090452-01",
   "kind": "news",
   "created": "2026-12-21T05:04:52.203926+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -15344,13 +15344,17 @@
   "source_title": "Будущее, которого нет на карте",
   "link": "https://haqqin.az/newsarchive/401836",
   "sensitive": false,
-  "card_id": 6965
+  "card_id": 6965,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261221-090452-02",
   "kind": "news",
   "created": "2026-12-21T05:04:52.203926+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -15373,7 +15377,11 @@
   "source_title": "Ağcabədidə 11-ci sinif şagirdi ürəktutmasından vəfat edib",
   "link": "https://sia.az/az/news/event/1381750.html",
   "sensitive": true,
-  "card_id": 6966
+  "card_id": 6966,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261221-090452-03",
@@ -15381,7 +15389,12 @@
   "created": "2026-12-21T05:04:52.203926+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbPGsos_nkAedkI0WAAAFYiEVF9Q7F1QACKyJrGzwWSUkadVihmHspbAEAAwIAA3gAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycan və ABŞ-nin ticarət dövriyyəsi 896 milyon dolları keçib",
   "summary": "Yanvar-noyabr müddətində Azərbaycan ilə Birləşmiş Ştatlar arasında ticarət dövriyyəsinin həcmi 896,1 milyon dollara bərabər olub. Həmin zaman kəsiyində ölkənin ümumi xarici ticarət dövriyyəsi 48 milyard 33,3 milyon dollara çatıb.",
@@ -15404,13 +15417,14 @@
   "source_title": "В январе-ноябре торговый оборот между Азербайджаном и США составил $896,1 млн",
   "link": "https://news.day.az/economy/1882952.html",
   "sensitive": false,
-  "card_id": 6967
+  "card_id": 6967,
+  "card_sent": true
  },
  {
   "id": "20261221-090452-04",
   "kind": "news",
   "created": "2026-12-21T05:04:52.203926+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -15433,6 +15447,75 @@
   "source_title": "Bu yollarda tıxac var",
   "link": "https://www.qafqazinfo.az/news/detail/bu-yollarda-tixac-var-siyahi-532671",
   "sensitive": false,
-  "card_id": 6968
+  "card_id": 6968,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-21T05:08:30.333084+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Analitik mərkəzlər və ekspertlər 2027-ci ilə dair proqnozlarını açıqlayıblar",
+  "summary": "Beynəlxalq qurumlar və analitik mərkəzlər 2027-ci ilə dair iqtisadi və siyasi proqnozlarını təqdim ediblər. Beynəlxalq Valyuta Fondu qlobal iqtisadi artımın təxminən 3,4 faiz olacağını proqnozlaşdırır.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/401836",
+  "sensitive": false,
+  "caption": "Analitik mərkəzlər və ekspertlər 2027-ci ilə dair proqnozlarını açıqlayıblar\n\nAnalitik mərkəzlər və beynəlxalq qurumlar 2027-ci ilə dair proqnozlarını açıqlayıblar. Yeni dövrə dair hazırlanan ssenarilərdə qlobal iqtisadiyyat və siyasi proseslərlə bağlı gözləntilər yer alıb. Beynəlxalq Valyuta Fondu qarşıdakı ildə qlobal iqtisadi artımın təxminən 3,4 faiz səviyyəsində olacağını proqnozlaşdırır. İqtisadi aktivliyin qorunub saxlanılmasında süni intellekt və texnologiya sahəsinə yönələn kapital yatırımları əsas rol oynayır. Bununla yanaşı, siyasi ekspertlər Avropada gərgin seçki prosesləri və siyasi sınaqların gözlənildiyini bildirirlər. Fransa, Polşa, İtaliya və Almaniyada keçiriləcək seçkilərin siyasi mənzərəyə təsir edəcəyi qeyd olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İqtisadiyyat #Proqnoz #Siyasət",
+  "tg_caption": "🌍 Beynəlxalq analitik mərkəzlər 2027-ci ilə dair proqnozlarını və risk qiymətləndirmələrini təqdim ediblər.\n\nMütəxəssislərin hesablamalarına görə, qarşıdakı ildə qlobal iqtisadiyyatda müəyyən irəliləyişlər gözlənilir. Beynəlxalq Valyuta Fondu qlobal iqtisadi artımın təxminən 3,4 faiz ətrafında olacağını proqnozlaşdırır. İqtisadi artımın əsas hərverici qüvvəsi kimi süni intellekt və texnologiya sahələrinə axan sərmayələr göstərilir.\n\nSiyasi sahədə isə Avropa ölkələrini ciddi sınaqların gözlədiyi bildirilir. Xüsusilə Fransa, Polşa, İtaliya və Almaniyada keçiriləcək seçki proseslərinin mövcud siyasi landşafta ciddi təsir göstərəcəyi ehtimal olunur. Avropa İttifaqının rəsmi sənədlərində də qitənin demoqrafik problemlər və miqrasiya təzyiqləri ilə üzləşməyə davam etdiyi vurğulanır.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261221-090452-01-p",
+  "kind": "post",
+  "image": "posts/20261221-090452-01-p.jpg"
+ },
+ {
+  "created": "2026-12-21T05:08:30.333084+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Analitik mərkəzlər və ekspertlər 2027-ci ilə dair proqnozlarını açıqlayıblar",
+  "summary": "Beynəlxalq qurumlar və analitik mərkəzlər 2027-ci ilə dair iqtisadi və siyasi proqnozlarını təqdim ediblər. Beynəlxalq Valyuta Fondu qlobal iqtisadi artımın təxminən 3,4 faiz olacağını proqnozlaşdırır.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/401836",
+  "sensitive": false,
+  "caption": "Analitik mərkəzlər və ekspertlər 2027-ci ilə dair proqnozlarını açıqlayıblar\n\nAnalitik mərkəzlər və beynəlxalq qurumlar 2027-ci ilə dair proqnozlarını açıqlayıblar. Yeni dövrə dair hazırlanan ssenarilərdə qlobal iqtisadiyyat və siyasi proseslərlə bağlı gözləntilər yer alıb. Beynəlxalq Valyuta Fondu qarşıdakı ildə qlobal iqtisadi artımın təxminən 3,4 faiz səviyyəsində olacağını proqnozlaşdırır. İqtisadi aktivliyin qorunub saxlanılmasında süni intellekt və texnologiya sahəsinə yönələn kapital yatırımları əsas rol oynayır. Bununla yanaşı, siyasi ekspertlər Avropada gərgin seçki prosesləri və siyasi sınaqların gözlənildiyini bildirirlər. Fransa, Polşa, İtaliya və Almaniyada keçiriləcək seçkilərin siyasi mənzərəyə təsir edəcəyi qeyd olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İqtisadiyyat #Proqnoz #Siyasət",
+  "tg_caption": "🌍 Beynəlxalq analitik mərkəzlər 2027-ci ilə dair proqnozlarını və risk qiymətləndirmələrini təqdim ediblər.\n\nMütəxəssislərin hesablamalarına görə, qarşıdakı ildə qlobal iqtisadiyyatda müəyyən irəliləyişlər gözlənilir. Beynəlxalq Valyuta Fondu qlobal iqtisadi artımın təxminən 3,4 faiz ətrafında olacağını proqnozlaşdırır. İqtisadi artımın əsas hərverici qüvvəsi kimi süni intellekt və texnologiya sahələrinə axan sərmayələr göstərilir.\n\nSiyasi sahədə isə Avropa ölkələrini ciddi sınaqların gözlədiyi bildirilir. Xüsusilə Fransa, Polşa, İtaliya və Almaniyada keçiriləcək seçki proseslərinin mövcud siyasi landşafta ciddi təsir göstərəcəyi ehtimal olunur. Avropa İttifaqının rəsmi sənədlərində də qitənin demoqrafik problemlər və miqrasiya təzyiqləri ilə üzləşməyə davam etdiyi vurğulanır.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261221-090452-01-s",
+  "kind": "story",
+  "image": "posts/20261221-090452-01-s.jpg"
+ },
+ {
+  "created": "2026-12-21T05:08:36.267155+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Ağcabədidə 11-ci sinif şagirdi ürəktutmasından vəfat edib",
+  "summary": "Ağcabədi rayonunda şagird gözlənilmədən həyatını itirib. Məlumata əsasən, 11-ci sinifdə oxuyan Sərhad Bünyadov infarktdan dünyasını dəyişib.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/event/1381750.html",
+  "sensitive": true,
+  "caption": "Ağcabədidə 11-ci sinif şagirdi ürəktutmasından vəfat edib\n\nAğcabədi rayonunda məktəbli gənc qəflətən vəfat edib. Yerli sakin Sərhad Bünyadovun ürəktutması səbəbindən həyatını itirdiyi qeyd olunur. Verilən xəbərə görə, S.Bünyadov 11-ci sinif şagirdi idi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ağcabədi #məktəbli",
+  "tg_caption": "🚨 Ağcabədi rayonunda məktəbli qəfil dünyasını dəyişib. \n\nRayon sakini Sərhad Bünyadov qəfil vəfat edib. Bildirilib ki, onun ölümünə ürəktutması səbəb olub. Qeyd edək ki, S.Bünyadov 11-ci sinif şagirdi idi.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261221-090452-02-p",
+  "kind": "post",
+  "image": "posts/20261221-090452-02-p.jpg"
+ },
+ {
+  "created": "2026-12-21T05:08:36.267155+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Ağcabədidə 11-ci sinif şagirdi ürəktutmasından vəfat edib",
+  "summary": "Ağcabədi rayonunda şagird gözlənilmədən həyatını itirib. Məlumata əsasən, 11-ci sinifdə oxuyan Sərhad Bünyadov infarktdan dünyasını dəyişib.",
+  "source_note": "Mənbə: Sia.az",
+  "link": "https://sia.az/az/news/event/1381750.html",
+  "sensitive": true,
+  "caption": "Ağcabədidə 11-ci sinif şagirdi ürəktutmasından vəfat edib\n\nAğcabədi rayonunda məktəbli gənc qəflətən vəfat edib. Yerli sakin Sərhad Bünyadovun ürəktutması səbəbindən həyatını itirdiyi qeyd olunur. Verilən xəbərə görə, S.Bünyadov 11-ci sinif şagirdi idi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ağcabədi #məktəbli",
+  "tg_caption": "🚨 Ağcabədi rayonunda məktəbli qəfil dünyasını dəyişib. \n\nRayon sakini Sərhad Bünyadov qəfil vəfat edib. Bildirilib ki, onun ölümünə ürəktutması səbəb olub. Qeyd edək ki, S.Bünyadov 11-ci sinif şagirdi idi.",
+  "custom_source": "",
+  "src_name": "Sia.az",
+  "id": "20261221-090452-02-s",
+  "kind": "story",
+  "image": "posts/20261221-090452-02-s.jpg"
  }
 ]
