@@ -15247,5 +15247,31 @@
   "status": "ok",
   "count": 1,
   "created": "2026-12-21T09:05:51.937707+00:00"
+ },
+ {
+  "id": "20261221-134903-u",
+  "kind": "news",
+  "created": "2026-12-21T09:49:03.818127+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Türkiyənin İğdır şəhərində sərnişin avtobusu aşıb, 11 nəfər xəsarət alıb.\n\nYaralılardan 9-u Azərbaycan vətəndaşıdır.\n\nAvtobusda 20 sərnişin olub. Xəsarət alanlar xəstəxanaya yerləşdirilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbVGso9en1cFfT_BnchxhsVCxiT0J5AALKrAACPBZJSbtq7u5jQpC2PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Türkiyənin İğdır şəhərində sərnişin avtobusu aşıb, 11 nəfər xəsarət alıb.\n\nYaralılardan 9-",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Türkiyənin İğdır şəhərində sərnişin avtobusu aşıb, 11 nəfər xəsarət alıb.\n\nYaralılardan 9-u Azərbaycan vətəndaşıdır.\n\nAv",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
