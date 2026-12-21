@@ -15446,5 +15446,31 @@
   "id": "20261221-151514-u-r-st",
   "kind": "story",
   "image": "posts/20261221-151514-u-r-st.jpg"
+ },
+ {
+  "id": "20261221-152724-u",
+  "kind": "news",
+  "created": "2026-12-21T11:27:24.658940+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İndoneziyada təyyarə uçuş zolağından çıxdı",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbamspDMCHtCuzVbY8tajJk7uT3NrgAALVrQACPBZJSQuX7gUL91-wPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İndoneziyada təyyarə uçuş zolağından çıxdı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İndoneziyada təyyarə uçuş zolağından çıxdı",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
