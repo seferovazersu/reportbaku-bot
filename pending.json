@@ -15200,24 +15200,29 @@
  },
  {
   "created": "2026-12-21T08:43:19.042259+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda torpaqları qanunsuz zəbt edən Qədəm Tarverdiyeva 6 il 5 ay 16 gün müddətinə azadlıqdan məhrum edilib",
   "summary": "Paytaxtda əraziləri qeyri-qanuni zəbt etmə və məişət əşyalarını talamaqda günahlandırılan qadına hökm çıxarılıb. O, daha əvvəl dələduzluq əməlinə görə məhkum olunmuşdu.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda torpaqları qanunsuz zəbt edən Qədəm Tarverdiyeva 6 il 5 ay 16 gün müddətinə azadlıqdan məhrum edilib\n\nBakı şəhərində torpaq sahələrini qanunsuz olaraq ələ keçirməkdə və 17 600 manat dəyərində məişət əşyaları oğurlamaqda suçlanan Qədəm Tarverdiyevaya məhkəmənin hökmü ilə 6 il 5 ay 16 gün həbs cəzası verilib.\n\nCinayət işinin materiallarına görə, həmin qadın Binəqədi rayonu ərazisində qanunsuz əməllər törədib. Xatırladaq ki, o, 2017-ci ildə dələduzluq ittihamı ilə 10 il müddətinə həbs edilmiş, ancaq 2020-ci ildə imzalanan əfv sərəncamı ilə azadlığa buraxılmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Binəqədi #məhkəmə #xəbərlər",
+  "caption": "Bakıda torpaqları qanunsuz zəbt edən Qədəm Tarverdiyeva 6 il 5 ay 16 gün müddətinə azadlıqdan məhrum edilib\n\nBakı şəhərində torpaq sahələrini qanunsuz olaraq ələ keçirməkdə və 17 600 manat dəyərində məişət əşyaları oğurlamaqda suçlanan Qədəm Tarverdiyevaya məhkəmənin hökmü ilə 6 il 5 ay 16 gün həbs cəzası verilib.\n\nCinayət işinin materiallarına görə, həmin qadın Binəqədi rayonu ərazisində qanunsuz əməllər törədib. Xatırladaq ki, o, 2017-ci ildə dələduzluq ittihamı ilə 10 il müddətinə həbs edilmiş, ancaq 2020-ci ildə imzalanan əfv sərəncamı ilə azadlığa buraxılmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/782\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Binəqədi #məhkəmə #xəbərlər",
   "tg_caption": "🚨 Paytaxtda torpaq sahələrini qeyri-qanuni zəbt etməkdə və oğurluqda ittiham olunan şəxs barəsində məhkəmə qərarı elan olunub.\n\nİstintaq materiallarına əsasən, 74 yaşlı Qədəm Tarverdiyeva Binəqədi rayonunda torpaq sahələrini qanunsuz zəbt etməkdə və 17 600 manatlıq müxtəlif məişət əşyaları oğurlamaqda günahkar bilinib. Məhkəmənin hökmü ilə o, 6 il 5 ay 16 gün müddətinə azadlıqdan məhrum edilib.\n\nVerilən məlumata görə, həmin şəxs əvvəllər də cinayət törədib. Belə ki, Qədəm Tarverdiyeva 2017-ci ildə dələduzluq əməlinə görə 10 il müddətinə həbsə məhkum olunmuşdu. Lakin 2020-ci ildə əfv fərmanı ilə azadlığa çıxmışdı.",
   "custom_source": "",
   "src_name": "",
   "id": "20261221-124206-u-p",
   "kind": "post",
-  "image": "posts/20261221-124206-u-p.jpg"
+  "image": "posts/20261221-124206-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/782",
+  "published_at": "2026-12-21T09:05:51.919613+00:00",
+  "instagram_id": "18001484004075341",
+  "permalink": "https://www.instagram.com/p/DhNHbVjndhO/"
  },
  {
   "created": "2026-12-21T08:43:19.042259+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda torpaqları qanunsuz zəbt edən Qədəm Tarverdiyeva 6 il 5 ay 16 gün müddətinə azadlıqdan məhrum edilib",
   "summary": "Paytaxtda əraziləri qeyri-qanuni zəbt etmə və məişət əşyalarını talamaqda günahlandırılan qadına hökm çıxarılıb. O, daha əvvəl dələduzluq əməlinə görə məhkum olunmuşdu.",
@@ -15230,6 +15235,17 @@
   "src_name": "",
   "id": "20261221-124206-u-s",
   "kind": "story",
-  "image": "posts/20261221-124206-u-s.jpg"
+  "image": "posts/20261221-124206-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T09:06:02.575103+00:00",
+  "instagram_id": "17985444951139182",
+  "permalink": ""
+ },
+ {
+  "id": "meta-quota",
+  "kind": "meta",
+  "status": "ok",
+  "count": 1,
+  "created": "2026-12-21T09:05:51.937707+00:00"
  }
 ]
