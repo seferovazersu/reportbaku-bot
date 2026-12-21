@@ -15245,7 +15245,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 2,
+  "count": 3,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15371,24 +15371,29 @@
  },
  {
   "created": "2026-12-21T11:01:29.886348+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb",
   "summary": "Baş prokuror Qubadlı və Kəlbəcər hərbi prokurorlarının təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov Qubadlı, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib. Eyni zamanda, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #HərbiProkurorluq #Təyinat #Qubadlı",
+  "caption": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb\n\nBaş prokuror Kamran Əliyev Qubadlı hərbi prokuroru vəzifəsinə Natiq Abbasovun, Kəlbəcər hərbi prokuroru vəzifəsinə isə Bayram İsmayılovun təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini, Bayram İsmayılov isə Qubadlı hərbi prokurorunun müavini işləyib. Eyni zamanda, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar vəzifələrindən azad ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/784\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BaşProkurorluq #HərbiProkurorluq #Təyinat #Qubadlı",
   "tg_caption": "🏛 Baş prokuror Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb.\n\nİmzalanan sənədlərə əsasən, Natiq Abbasov Qubadlı hərbi prokuroru, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru vəzifələrinə təyin olunublar. Natiq Abbasov bu təyinata qədər Bakı hərbi prokurorunun müavini vəzifəsində çalışıb. Bayram İsmayılov isə təyinatdan əvvəl Qubadlı hərbi prokurorunun müavini işləyib.\n\nBundan başqa, Mahir Bayramov və Elşən Mürsəlov səlahiyyət müddətlərinin başa çatması ilə əlaqədar tutduqları vəzifələrdən azad olunublar.",
   "custom_source": "",
   "src_name": "",
   "id": "20261221-140434-u-p",
   "kind": "post",
-  "image": "posts/20261221-140434-u-p.jpg"
+  "image": "posts/20261221-140434-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/784",
+  "published_at": "2026-12-21T11:02:13.904470+00:00",
+  "instagram_id": "18200918569403435",
+  "permalink": "https://www.instagram.com/p/DhNUvgIhHE_/"
  },
  {
   "created": "2026-12-21T11:01:29.886348+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Kamran Əliyev Qubadlı və Kəlbəcərə hərbi prokuror təyinatı ilə bağlı əmrlər imzalayıb",
   "summary": "Baş prokuror Qubadlı və Kəlbəcər hərbi prokurorlarının təyin olunması barədə əmrlər imzalayıb. Natiq Abbasov Qubadlı, Bayram İsmayılov isə Kəlbəcər hərbi prokuroru təyin ediliblər.",
@@ -15401,6 +15406,36 @@
   "src_name": "",
   "id": "20261221-140434-u-s",
   "kind": "story",
-  "image": "posts/20261221-140434-u-s.jpg"
+  "image": "posts/20261221-140434-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T11:02:24.849492+00:00",
+  "instagram_id": "17928153591223887",
+  "permalink": ""
+ },
+ {
+  "id": "20261221-150159-u",
+  "kind": "news",
+  "created": "2026-12-21T11:01:59.702051+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakimetropolitenin sosial şəbəkəsində  Relslərin arasına düșsən əgər nə etməlisən, marifləndirici video paylaşıb. Qatar gəlir. Nedəcəksən?\nÇoxu ilk saniyada yuxari dirmaşmağa çalişir. Bu isa e\ntehlükeli sehvdir\nDüzgün addimlar videoda\nYadda saxla və yaxinlarina gönder.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbXGspBwgqRhEqWDBt15e0XDPj8v69AAKNrQACPBZJSZvODjXGd9k2PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakimetropolitenin sosial şəbəkəsində  Relslərin arasına düșsən əgər nə etməlisən, mariflə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakimetropolitenin sosial şəbəkəsində  Relslərin arasına düșsən əgər nə etməlisən, marifləndirici video paylaşıb. Qatar ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
