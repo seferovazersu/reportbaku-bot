@@ -14300,7 +14300,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 8,
+  "count": 11,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15115,14 +15115,14 @@
  },
  {
   "created": "2026-12-21T13:51:39.185984+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Bakıda və bölgələrdə gözlənilən hava şəraiti açıqlanıb",
   "summary": "Dekabrın 22-də ölkə ərazisində havanın əsasən yağmursuz keçəcəyi, bəzi yerlərdə duman və yağıntı müşahidə olunacağı gözlənilir. Havanın temperaturu Bakıda gecə 1-5, gündüz 7-11 dərəcə isti olacaq.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/sabah-hava-esasen-yagmursuz-kececek-bezi-yerlerde-duman-olacaq",
   "sensitive": false,
-  "caption": "Sabah Bakıda və bölgələrdə gözlənilən hava şəraiti açıqlanıb\n\nAzərbaycanda dekabrın 22-nə gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətindən bildirilib ki, sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir. Gündüz bəzi yerlərdə qısamüddətli yağıntı ehtimalı var, gecə və səhər isə duman müşahidə ediləcək. Temperatur gecə 1-5, gündüz 7-11 dərəcə isti təşkil edəcək. Rayonlarda da havanın əsasən yağmursuz keçəcəyi, gündüz bəzi şərq rayonlarında fasilələrlə yağıntılı olacağı gözlənilir. Dağlıq ərazilərdə gecə və səhər yolların buz bağlayacağı ehtimal olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #havaxəbəri #proqnoz",
+  "caption": "Sabah Bakıda və bölgələrdə gözlənilən hava şəraiti açıqlanıb\n\nAzərbaycanda dekabrın 22-nə gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətindən bildirilib ki, sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir. Gündüz bəzi yerlərdə qısamüddətli yağıntı ehtimalı var, gecə və səhər isə duman müşahidə ediləcək. Temperatur gecə 1-5, gündüz 7-11 dərəcə isti təşkil edəcək. Rayonlarda da havanın əsasən yağmursuz keçəcəyi, gündüz bəzi şərq rayonlarında fasilələrlə yağıntılı olacağı gözlənilir. Dağlıq ərazilərdə gecə və səhər yolların buz bağlayacağı ehtimal olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/790\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #havaxəbəri #proqnoz",
   "tg_caption": "🌦 Azərbaycanda dekabrın 22-nə gözlənilən hava şəraiti açıqlanıb. Milli Hidrometeorologiya Xidmətindən bildirilib ki, sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir.\n\nBununla belə, gündüz bəzi yerlərdə qısamüddətli yağıntılı olacağı ehtimalı var. Gecə və səhər saatlarında bəzi yerlərdə duman müşahidə ediləcək, cənub-şərq küləyi əsəcək. Bakıda havanın temperaturu gecə 1-5, gündüz 7-11 dərəcə isti olacaq.\n\nRespublikanın rayonlarında havanın əsasən yağmursuz keçəcəyi, lakin gündüz bəzi şərq rayonlarında fasilələrlə yağıntılı olacağı gözlənilir. Qərb küləyi bəzi dağlıq və dağətəyi rayonlarda arabir güclənəcək. Havanın temperaturu rayonlarda gecə 4 dərəcə şaxtadan 1 dərəcəyədək isti, gündüz 5-10 dərəcə isti, dağlarda isə gecə 3-8 dərəcə şaxta, gündüz 3 dərəcə şaxtadan 2 dərəcəyədək isti olacaq. Gecə və səhər bəzi dağlıq ərazilərdə yolların buz bağlayacağı ehtimalı var.",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -15137,11 +15137,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-174633-01-r.jpg"
+  "cover": "20261221-174633-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/790",
+  "published_at": "2026-12-21T13:54:40.871167+00:00",
+  "instagram_id": "18423660490080919",
+  "permalink": "https://www.instagram.com/reel/DhNobf4TbH7/"
  },
  {
   "created": "2026-12-21T13:51:39.185984+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Bakıda və bölgələrdə gözlənilən hava şəraiti açıqlanıb",
   "summary": "Dekabrın 22-də ölkə ərazisində havanın əsasən yağmursuz keçəcəyi, bəzi yerlərdə duman və yağıntı müşahidə olunacağı gözlənilir. Havanın temperaturu Bakıda gecə 1-5, gündüz 7-11 dərəcə isti olacaq.",
@@ -15154,18 +15159,22 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261221-174633-01-r-st",
   "kind": "story",
-  "image": "posts/20261221-174633-01-r-st.jpg"
+  "image": "posts/20261221-174633-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T13:54:52.566155+00:00",
+  "instagram_id": "18137976542491898",
+  "permalink": ""
  },
  {
   "created": "2026-12-21T13:52:12.383501+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukrayna naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib",
   "summary": "Ukraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib. O, hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/654157.html",
   "sensitive": true,
-  "caption": "Ukrayna naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib\n\nUkraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq və hərbi xidmət keçmək qərarına gəlib. Bu barədə o, özünün teleqram kanalında məlumat paylaşıb. Ukraynalı nazir hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır. O, gələcək xidmət yeri ilə bağlı Dəniz Piyadaları Qoşunlarının komandanı Vadim Suxarevski ilə də müzakirə apardığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #VitaliKim #SilahlıQüvvələr",
+  "caption": "Ukrayna naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib\n\nUkraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq və hərbi xidmət keçmək qərarına gəlib. Bu barədə o, özünün teleqram kanalında məlumat paylaşıb. Ukraynalı nazir hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır. O, gələcək xidmət yeri ilə bağlı Dəniz Piyadaları Qoşunlarının komandanı Vadim Suxarevski ilə də müzakirə apardığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/791\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #VitaliKim #SilahlıQüvvələr",
   "tg_caption": "🏛 Ukraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq və hərbi xidmət keçmək qərarına gəlib. O, bu barədə özünün teleqram kanalında məlumat verib. Ukraynalı nazir hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır. Kim gələcək xidmət yeri ilə bağlı Dəniz Piyadaları Qoşunlarının komandanı Vadim Suxarevski ilə də müzakirə apardığını bildirib. Xatırladaq ki, 2026-cı ilin payızında Vitali Kim hərbçilərin cəbhədən qayıtmasının cinayətkarlığın və sosial gərginliyin artmasına səbəb ola biləcəyini bildirmişdi.",
   "custom_source": "",
   "src_name": "Publika",
@@ -15180,11 +15189,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-174633-03-r.jpg"
+  "cover": "20261221-174633-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/791",
+  "published_at": "2026-12-21T13:55:34.820663+00:00",
+  "instagram_id": "18351530779262693",
+  "permalink": "https://www.instagram.com/reel/DhNoiHApEiq/"
  },
  {
   "created": "2026-12-21T13:52:12.383501+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukrayna naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib",
   "summary": "Ukraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib. O, hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır.",
@@ -15197,18 +15211,22 @@
   "src_name": "Publika",
   "id": "20261221-174633-03-r-st",
   "kind": "story",
-  "image": "posts/20261221-174633-03-r-st.jpg"
+  "image": "posts/20261221-174633-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T13:55:47.751157+00:00",
+  "instagram_id": "17920039575559979",
+  "permalink": ""
  },
  {
   "created": "2026-12-21T13:52:41.080215+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda 2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək",
   "summary": "2027-ci il yanvarın 1-dən etibarən ölkədə qazın paylanması üçün ayrıca tarifin tətbiqinə başlanılacaq. Tarif Şurası tənzimləmə prosesini 2028-ci il iyulun 1-dək həyata keçirəcək.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/iqtisadiyyat/2027-ci-ilden-qazin-paylanmasina-ayrica-tarif-tetbiq-edilecek-qiymetler-deyisecek",
   "sensitive": false,
-  "caption": "Azərbaycanda 2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək\n\nAzərbaycanda qazın paylanması sahəsində yeni tarif tənzimlənməsi həyata keçiriləcək. 2027-ci il yanvarın 1-dən etibarən qazın paylanması üçün ayrıca tarif tətbiq olunacaq. Tarif Şurası bu istiqamətdə tənzimləmə işlərini 2028-ci il iyulun 1-dək yekunlaşdıracaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #TarifŞurası #Qaz #İqtisadiyyat",
+  "caption": "Azərbaycanda 2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək\n\nAzərbaycanda qazın paylanması sahəsində yeni tarif tənzimlənməsi həyata keçiriləcək. 2027-ci il yanvarın 1-dən etibarən qazın paylanması üçün ayrıca tarif tətbiq olunacaq. Tarif Şurası bu istiqamətdə tənzimləmə işlərini 2028-ci il iyulun 1-dək yekunlaşdıracaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/792\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #TarifŞurası #Qaz #İqtisadiyyat",
   "tg_caption": "💰 Azərbaycanda qazın paylanması üçün ayrıca tarif tətbiq ediləcək.\n\n2027-ci il yanvarın 1-dən etibarən ölkədə qazın paylanması üçün ayrıca tarifin tətbiqinə başlanılması nəzərdə tutulur. Tarif Şurası tənzimləmə prosesini 2028-ci il iyulun 1-dək həyata keçirəcək.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -15223,11 +15241,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-174633-05-r.jpg"
+  "cover": "20261221-174633-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/792",
+  "published_at": "2026-12-21T13:56:42.378820+00:00",
+  "instagram_id": "17925732234463598",
+  "permalink": "https://www.instagram.com/reel/DhNoqyQgTeu/"
  },
  {
   "created": "2026-12-21T13:52:41.080215+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda 2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək",
   "summary": "2027-ci il yanvarın 1-dən etibarən ölkədə qazın paylanması üçün ayrıca tarifin tətbiqinə başlanılacaq. Tarif Şurası tənzimləmə prosesini 2028-ci il iyulun 1-dək həyata keçirəcək.",
@@ -15240,6 +15263,10 @@
   "src_name": "Oxu.az",
   "id": "20261221-174633-05-r-st",
   "kind": "story",
-  "image": "posts/20261221-174633-05-r-st.jpg"
+  "image": "posts/20261221-174633-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T13:56:54.148621+00:00",
+  "instagram_id": "17985157836153549",
+  "permalink": ""
  }
 ]
