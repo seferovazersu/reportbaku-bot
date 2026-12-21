@@ -15350,26 +15350,77 @@
   "id": "20261221-205944-u",
   "kind": "news",
   "created": "2026-12-21T16:59:44.275993+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakı-Quba yolunda yük avtomobili aşıb",
+  "summary": "Bakı-Quba avtomobil yolunda yük maşını qəzaya uğrayıb. Hadisə nəticəsində nəqliyyat vasitəsi aşaraq yanı üstə düşüb.",
+  "caption_text": "Bakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol hadisəsi qeydə alınıb. Qəza zamanı yük maşını idarəetmədən çıxaraq yolda yanı üstə çۆرülüb. Hadisə yerində müvafiq qurumlar tərəfindən araşdırma aparılır. Qəzanın başvermə səbəbləri hələ ki dəqiqləşdirilir.",
+  "voiceover": "Bakı-Quba yolunda yük avtomobili aşıb. Qəza nəticəsində nəqliyyat vasitəsi idarəetmədən çıxaraq yanı üstə düşüb. Hadisənin səbəbləri araşdırılır.",
+  "hashtags": [
+   "#BakıQubaYolu",
+   "#YükAvtomobili",
+   "#YolQəzası",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Bakı-Quba"
+  ],
+  "source_note": "",
+  "source_title": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Bakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol-nəqliyyat hadisəsi baş verib.\n\nƏldə olunan məlumata görə, hərəkətdə olan yük maşını idarəetməni itirərək yolda yanı üstə aşıb. Qəza səbəbindən yolun həmin hissəsində hərəkət iştirakçıları çətinliklərlə üzləşiblər. Hadisənin başvermə səbəblərinin müəyyənləşdirilməsi istiqamətində işlər görülür. Məsul qurumlar tərəfindən ərazidə təhlükəsizlik tədbirləri həyata keçirilib.",
+  "custom_source": "Mənbə: Azərtac"
+ },
+ {
+  "created": "2026-12-21T17:08:21.481016+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakı-Quba yolunda yük avtomobili aşıb",
+  "summary": "Bakı-Quba avtomobil yolunda yük maşını qəzaya uğrayıb. Hadisə nəticəsində nəqliyyat vasitəsi aşaraq yanı üstə düşüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakı-Quba yolunda yük avtomobili aşıb\n\nBakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol hadisəsi qeydə alınıb. Qəza zamanı yük maşını idarəetmədən çıxaraq yolda yanı üstə çۆرülüb. Hadisə yerində müvafiq qurumlar tərəfindən araşdırma aparılır. Qəzanın başvermə səbəbləri hələ ki dəqiqləşdirilir.\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakıQubaYolu #YükAvtomobili #YolQəzası",
+  "tg_caption": "🚨 Bakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol-nəqliyyat hadisəsi baş verib.\n\nƏldə olunan məlumata görə, hərəkətdə olan yük maşını idarəetməni itirərək yolda yanı üstə aşıb. Qəza səbəbindən yolun həmin hissəsində hərəkət iştirakçıları çətinliklərlə üzləşiblər. Hadisənin başvermə səbəblərinin müəyyənləşdirilməsi istiqamətində işlər görülür. Məsul qurumlar tərəfindən ərazidə təhlükəsizlik tədbirləri həyata keçirilib.",
+  "custom_source": "Mənbə: Azərtac",
+  "src_name": "Azərtac",
+  "id": "20261221-205944-u-r",
+  "kind": "reel",
+  "video": "20261221-205944-u-r.mp4",
+  "voiceover": "Bakı-Quba yolunda yük avtomobili aşıb. Qəza nəticəsində nəqliyyat vasitəsi idarəetmədən çıxaraq yanı üstə düşüb. Hadisənin səbəbləri araşdırılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIbomspWtXZBJjsR-oKHqxFzyoGOpfVAAItqAACPBZRSU62IqBCHfm7PQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261221-205944-u-r.jpg"
+ },
+ {
+  "created": "2026-12-21T17:08:21.481016+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakı-Quba yolunda yük avtomobili aşıb",
+  "summary": "Bakı-Quba avtomobil yolunda yük maşını qəzaya uğrayıb. Hadisə nəticəsində nəqliyyat vasitəsi aşaraq yanı üstə düşüb.",
   "source_note": "",
-  "source_title": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Bakı-Quba yolunda yük avtomobili aşıb\n\nBakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol hadisəsi qeydə alınıb. Qəza zamanı yük maşını idarəetmədən çıxaraq yolda yanı üstə çۆرülüb. Hadisə yerində müvafiq qurumlar tərəfindən araşdırma aparılır. Qəzanın başvermə səbəbləri hələ ki dəqiqləşdirilir.\n\nReportBaku, Azərtac xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BakıQubaYolu #YükAvtomobili #YolQəzası",
+  "tg_caption": "🚨 Bakı-Quba avtomobil yolunda yük avtomobilinin aşması ilə nəticələnən yol-nəqliyyat hadisəsi baş verib.\n\nƏldə olunan məlumata görə, hərəkətdə olan yük maşını idarəetməni itirərək yolda yanı üstə aşıb. Qəza səbəbindən yolun həmin hissəsində hərəkət iştirakçıları çətinliklərlə üzləşiblər. Hadisənin başvermə səbəblərinin müəyyənləşdirilməsi istiqamətində işlər görülür. Məsul qurumlar tərəfindən ərazidə təhlükəsizlik tədbirləri həyata keçirilib.",
+  "custom_source": "Mənbə: Azərtac",
+  "src_name": "Azərtac",
+  "id": "20261221-205944-u-r-st",
+  "kind": "story",
+  "image": "posts/20261221-205944-u-r-st.jpg"
  }
 ]
