@@ -15143,7 +15143,7 @@
   "id": "20261221-064608-01",
   "kind": "news",
   "created": "2026-12-21T02:46:08.874616+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -15166,7 +15166,8 @@
   "source_title": "Hörmüz boğazında kommersiya yük gəmisi hücuma məruz qalıb",
   "link": "https://az.trend.az/other/world/4259926.html",
   "sensitive": true,
-  "card_id": 6934
+  "card_id": 6934,
+  "raw_text": ""
  },
  {
   "id": "20261221-064608-02",
@@ -15174,7 +15175,12 @@
   "created": "2026-12-21T02:46:08.874616+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbG2solcFDhs0hHsVJnewCeL-AnL8-AALZIWsbPBZJScdSeDIfeOnfAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Mariya Zaxarova Volodimir Zelenskini qanlı Coker adlandırıb",
   "summary": "Rusiya Xarici İşlər Nazirliyinin sözçüsü Mariya Zaxarova Ukrayna prezidenti Volodimir Zelenskinin fəaliyyətini sərt tənqid edib. O, Zelenskinin hakimiyyətə gəlişini və keçmiş fəaliyyətini ittiham edib.",
@@ -15197,13 +15203,14 @@
   "source_title": "“Oliqarxları əyləndirən qanlı Coker”",
   "link": "https://publika.az/news/mdb/654045.html",
   "sensitive": true,
-  "card_id": 6935
+  "card_id": 6935,
+  "card_sent": true
  },
  {
   "id": "20261221-064608-03",
   "kind": "news",
   "created": "2026-12-21T02:46:08.874616+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "İDMAN",
@@ -15228,7 +15235,8 @@
   "source_title": "Berdıyev “Turan Tovuz”u yarı yolda qoyur: buna dəyərdimi? – İDMAN.BİZ-in TƏHLİLİ",
   "link": "https://news.day.az/azerinews/1882935.html",
   "sensitive": false,
-  "card_id": 6936
+  "card_id": 6936,
+  "raw_text": ""
  },
  {
   "id": "20261221-064608-04",
@@ -15236,7 +15244,12 @@
   "created": "2026-12-21T02:46:08.874616+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbHGsolf_5I_LbVBiu3ODj6LmVYjBhAALbIWsbPBZJSVKn9TbHx1nLAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Bakıda \"Oba” MTK-nın binasında su borusu partlayıb, sakinlər narazıdır",
   "summary": "Binəqdi rayonunda yerləşən yaşayış kompleksində su borusunun partlaması nəticəsində qarajları su basıb və divarlar uçquna məruz qalıb. Sakinlər iddia edirlər ki, iki həftədir problemlə bağlı müraciət etsələr də, nəticəsi yoxdur.",
@@ -15259,6 +15272,7 @@
   "source_title": "Sakinlər \"Oba” MTK-dan şikayətçidirlər - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/sakinler-oba-mtk-dan-sikayetcidirler-vi-deo",
   "sensitive": false,
-  "card_id": 6937
+  "card_id": 6937,
+  "card_sent": true
  }
 ]
