@@ -15507,5 +15507,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261221-154737-u",
+  "kind": "news",
+  "created": "2026-12-21T11:47:37.156346+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı qeydə alınmayib.\nBu barəde BAKU.WS-e Tibbi Ərazi Bölmələrini idarəetmə Birliyindən (TƏBİB) bildirilib.\nQeyd edilib ki, Ağciyər Xəstəlikləri Mərkəzi tərəfindən Abșeron rayonu, Xirdalan șəhəri 2 nömrəli tam orta məktəbdə müəllim işləyən şəxsdə vərəm xəstəliyi aşkar edildikdən sonra müəyyən edilmis protokola uyğun olaraq həmin șəxslə təmasda olan șəxslərin tibbi müayinəsi təşkil edilib.\n2-7 dekabr 2026-ci il tarixləri ərzində sözügedən şəxslə təmasda olmuş ümumilikdə 163 nəfər (ailə üzvləri, müəllimlər, șagirdlər və texniki heyət) zəruri tibbi müayinələrə cəlb olunub.\nQeyd edək ki, müayinələrin aparılması üçün öncədən șagirdlərin valideynlərinə məlumat verilib və razılığı alınan ușaqlar zəruri testlərdən keçirilib. Müayinələrə cəlb olunanlar arasinda heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbZmspCfawKxPhGFXZoV6EuCM8q6cmAAKXI2sbPBZJSYn-Fxse0GTcAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı qeydə alınmayib.\nBu barəde BAK",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
