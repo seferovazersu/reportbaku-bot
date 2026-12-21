@@ -19,7 +19,7 @@ from pathlib import Path
 
 import requests
 
-from make_post import make_post
+from make_post import make_post, make_collage
 from build_video import make_video, make_cover_image, VW, VH
 from build_posts import build_caption, cleanup
 
@@ -215,6 +215,11 @@ def build_for(e, pending):
     if e.get("media") and not (photos or videos):
         raise RuntimeError("Göndərdiyiniz media yüklənmədi, yenidən göndərin")
     photo = photos[0] if photos else None
+    if e.get("combine") and len(photos) >= 2:
+        try:
+            photo = make_collage(photos[:3], str(POSTS_DIR / (e["id"] + "-combo.jpg")))
+        except Exception as ex:
+            print("  Birləşdirmə alınmadı:", str(ex)[:100])
     video = videos[0] if videos else None
     if video and not photo:
         frame = INCOMING / e["id"] / "frame.jpg"

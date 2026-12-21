@@ -329,11 +329,14 @@ def handle_message(m, pending, by_id, touched):
     touched.setdefault("entries", {})[entry["id"]] = entry
 
 
-def kb_rows(id_, vids):
-    """Xəbər düymələri: foto post və ya Reels seçimi, mənbə və ləğv."""
-    return [[{"text": "🖼 Foto post", "callback_data": "photo:" + id_},
-             {"text": "🎬 Reels", "callback_data": "reelq:" + id_}],
-            [{"text": "❌ Ləğv et", "callback_data": "del:" + id_}]]
+def kb_rows(id_, vids, photos=0):
+    """Xəbər düymələri: foto post və ya Reels seçimi, (2+ şəkil varsa) birləşdirmə, ləğv."""
+    rows = [[{"text": "🖼 Foto post", "callback_data": "photo:" + id_},
+             {"text": "🎬 Reels", "callback_data": "reelq:" + id_}]]
+    if photos >= 2:
+        rows.append([{"text": "🧩 Birləşdirilmiş foto post", "callback_data": "combo:" + id_}])
+    rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + id_}])
+    return rows
 
 
 def send_touch_messages(touched):
@@ -341,7 +344,8 @@ def send_touch_messages(touched):
     for e in (touched.get("entries") or {}).values():
         n = len(e["media"])
         vids = sum(1 for m in e["media"] if m["type"] == "video")
-        rows = kb_rows(e["id"], vids)
+        nph = sum(1 for m in e["media"] if m["type"] == "photo")
+        rows = kb_rows(e["id"], vids, nph)
         head = "📝 Sizin xəbəriniz qəbul edildi:\n\n%s\n\n" % e["raw_text"][:400] if (e.get("custom") and not e.get("card_sent")) else ""
         e["card_sent"] = True
         try:
@@ -389,6 +393,10 @@ def handle_news_action(cq, action, e, pending):
             and not e.get("nomedia_ok") and action != "reelq":
         answer(cq, "Əvvəl şəkil/video göndərin (karta REPLY edərək), sonra düyməyə basın. Media istəmirsinizsə ⏭ Mediasız basın.")
         return
+    if action == "combo":
+        e["combine"] = True
+        e["want_post"], e["want_reel"] = True, False
+        action = "build"
     if action == "photo":
         e["want_post"], e["want_reel"] = True, False
         action = "build"

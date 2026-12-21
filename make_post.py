@@ -179,6 +179,33 @@ def branded_background(size, base_y):
     return img.convert("RGB")
 
 
+def make_collage(paths, out, size=(1080, 1080)):
+    """2-3 şəkildən bir kompozisiya: 2 şəkil diaqonal bölgü ilə, 3 şəkil 1 böyük + 2 kiçik."""
+    W, H = size
+    imgs = [Image.open(p).convert("RGB") for p in paths[:3]]
+    if len(imgs) == 1:
+        return paths[0]
+    if len(imgs) == 2:
+        base = cover(imgs[1], (W, H)).copy()
+        left = cover(imgs[0], (W, H))
+        mask = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(mask).polygon([(0, 0), (int(W * 0.56), 0), (int(W * 0.44), H), (0, H)], fill=255)
+        base.paste(left, (0, 0), mask)
+        ln = ImageDraw.Draw(base)
+        ln.line([(int(W * 0.56), 0), (int(W * 0.44), H)], fill=(255, 255, 255), width=6)
+    else:
+        split = int(W * 0.6)
+        base = Image.new("RGB", (W, H), NAVY_DEEP)
+        base.paste(cover(imgs[0], (split, H)), (0, 0))
+        base.paste(cover(imgs[1], (W - split, H // 2)), (split, 0))
+        base.paste(cover(imgs[2], (W - split, H - H // 2)), (split, H // 2))
+        ln = ImageDraw.Draw(base)
+        ln.line([(split, 0), (split, H)], fill=(255, 255, 255), width=6)
+        ln.line([(split, H // 2), (W, H // 2)], fill=(255, 255, 255), width=6)
+    base.save(out, quality=93)
+    return out
+
+
 def cover(img, size):
     tw, th = size
     w, h = img.size
