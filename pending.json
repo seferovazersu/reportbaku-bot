@@ -15481,5 +15481,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261221-153341-u",
+  "kind": "news",
+  "created": "2026-12-21T11:33:41.872646+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Burak Özçivit tədbirə ağ atla gəldi. Bu görüntülər sosial şəbəkədə maraqla qarşılandı",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbcGspDdrbMLhRSiVRt3md2Hr4a8rlAALgrQACPBZJSXA_gBOH3zeaPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Burak Özçivit tədbirə ağ atla gəldi. Bu görüntülər sosial şəbəkədə maraqla qarşılandı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Burak Özçivit tədbirə ağ atla gəldi. Bu görüntülər sosial şəbəkədə maraqla qarşılandı",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
