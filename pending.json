@@ -14995,7 +14995,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 6,
+  "count": 7,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15510,14 +15510,14 @@
  },
  {
   "created": "2026-12-21T11:51:08.729196+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb",
   "summary": "Abşeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə aparılan tibbi müayinələr zamanı şagirdlərdə vərəmə yoluxma halı aşkarlanmayıb. Bu barədə TƏBİB məlumat yayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb\n\nXırdalan şəhər 2 nömrəli tam orta məktəbdə 8 şagirdin vərəmə yoluxması ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. TƏBİB-dən bildirilib ki, təhsil müəssisəsində müəllimdə vərəm aşkarlandıqdan sonra təmasda olan şəxslər müayinəyə cəlb olunub. Ümumilikdə 163 nəfər tibbi yoxlamadan keçib və heç bir aktiv vərəm halı qeydə alınmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Xırdalan #TƏBİB #vərəm #məktəb",
+  "caption": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb\n\nXırdalan şəhər 2 nömrəli tam orta məktəbdə 8 şagirdin vərəmə yoluxması ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. TƏBİB-dən bildirilib ki, təhsil müəssisəsində müəllimdə vərəm aşkarlandıqdan sonra təmasda olan şəxslər müayinəyə cəlb olunub. Ümumilikdə 163 nəfər tibbi yoxlamadan keçib və heç bir aktiv vərəm halı qeydə alınmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/788\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Xırdalan #TƏBİB #vərəm #məktəb",
   "tg_caption": "🏥 Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması ilə bağlı yayılan iddialar təkzib edilib. TƏBİB-in məlumatına görə, məktəbdə müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra protokola uyğun olaraq təmasda olan şəxslərin tibbi müayinəsi təşkil olunub. Dekabrın 2-dən 7-dək ailə üzvləri, müəllimlər, şagirdlər və texniki heyət olmaqla 163 nəfər zəruri müayinələrə cəlb edilib. Valideynlərin razılığı ilə aparılan yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
   "custom_source": "",
   "src_name": "",
@@ -15532,7 +15532,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-154737-u-r.jpg"
+  "cover": "20261221-154737-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/788",
+  "published_at": "2026-12-21T11:56:24.966255+00:00",
+  "instagram_id": "17945251962407718",
+  "permalink": "https://www.instagram.com/reel/DhNa50nOEth/"
  },
  {
   "created": "2026-12-21T11:51:08.729196+00:00",
