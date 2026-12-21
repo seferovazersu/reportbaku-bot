@@ -15345,5 +15345,31 @@
   "published_at": "2026-12-21T14:17:12.960417+00:00",
   "instagram_id": "18003049596025198",
   "permalink": ""
+ },
+ {
+  "id": "20261221-205944-u",
+  "kind": "news",
+  "created": "2026-12-21T16:59:44.275993+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIbomspWtXZBJjsR-oKHqxFzyoGOpfVAAItqAACPBZRSU62IqBCHfm7PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı-Quba yolunda yük avtomobili aşıb.\n\nMənbə: Azərtac",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
