@@ -15442,7 +15442,12 @@
   "created": "2026-12-21T13:46:33.424100+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbiGspLemafZytRCMWmj_eovcRb63mAAKQJGsbPBZJSXeX7DtCxFlpAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Sabah Bakıda və bölgələrdə gözlənilən hava şəraiti açıqlanıb",
   "summary": "Dekabrın 22-də ölkə ərazisində havanın əsasən yağmursuz keçəcəyi, bəzi yerlərdə duman və yağıntı müşahidə olunacağı gözlənilir. Havanın temperaturu Bakıda gecə 1-5, gündüz 7-11 dərəcə isti olacaq.",
@@ -15465,13 +15470,14 @@
   "source_title": "Sabah hava əsasən yağmursuz keçəcək, bəzi yerlərdə duman olacaq",
   "link": "https://xezerxeber.az/az/cemiyyet/sabah-hava-esasen-yagmursuz-kececek-bezi-yerlerde-duman-olacaq",
   "sensitive": false,
-  "card_id": 7042
+  "card_id": 7042,
+  "card_sent": true
  },
  {
   "id": "20261221-174633-02",
   "kind": "news",
   "created": "2026-12-21T13:46:33.424100+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -15494,7 +15500,9 @@
   "source_title": "Hava şəraiti ilə bağlı sarı xəbərdarlıq elan edildi",
   "link": "https://metbuat.az/news/1569096/hava-seraiti-ile-bagli-sari-xeberdarliq-elan-edildi.html",
   "sensitive": false,
-  "card_id": 7043
+  "card_id": 7043,
+  "raw_text": "",
+  "card_sent": true
  },
  {
   "id": "20261221-174633-03",
@@ -15502,7 +15510,12 @@
   "created": "2026-12-21T13:46:33.424100+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbimspLk8lc53k8u0efDbsaR6_NTekAAKWJGsbPBZJSShFljMOYR4gAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Ukrayna naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib",
   "summary": "Ukraynanın veteranlarla iş üzrə naziri Vitali Kim Silahlı Qüvvələrə qoşulmaq qərarına gəlib. O, hərbi hazırlıq keçdikdən sonra Dəniz Piyadaları bölməsində xidmət etməyi planlaşdırır.",
@@ -15523,13 +15536,14 @@
   "source_title": "Nazir hərbiyə yollanır: Xidmət yerini də açıqladı",
   "link": "https://publika.az/news/dunya/654157.html",
   "sensitive": true,
-  "card_id": 7044
+  "card_id": 7044,
+  "card_sent": true
  },
  {
   "id": "20261221-174633-04",
   "kind": "news",
   "created": "2026-12-21T13:46:33.424100+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -15551,7 +15565,8 @@
   "source_title": "📊 Dekabrın 19-da və 20-də polis tərəfindən: - 45 cinayətin açılması təmin olunub (44-ü cari, 1-i əvvəlki dövrlərdən).",
   "link": "https://t.me/polisazerbaycan/7273",
   "sensitive": true,
-  "card_id": 7045
+  "card_id": 7045,
+  "raw_text": ""
  },
  {
   "id": "20261221-174633-05",
@@ -15559,7 +15574,12 @@
   "created": "2026-12-21T13:46:33.424100+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbi2spLme8W0DuIjy1xyvTxHyt5I02AAKXJGsbPBZJSeIwDgj1ZgoaAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda 2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək",
   "summary": "2027-ci il yanvarın 1-dən etibarən ölkədə qazın paylanması üçün ayrıca tarifin tətbiqinə başlanılacaq. Tarif Şurası tənzimləmə prosesini 2028-ci il iyulun 1-dək həyata keçirəcək.",
@@ -15580,6 +15600,7 @@
   "source_title": "2027-ci ildən qazın paylanmasına ayrıca tarif tətbiq ediləcək - Qiymətlər dəyişəcək?",
   "link": "https://oxu.az/iqtisadiyyat/2027-ci-ilden-qazin-paylanmasina-ayrica-tarif-tetbiq-edilecek-qiymetler-deyisecek",
   "sensitive": false,
-  "card_id": 7046
+  "card_id": 7046,
+  "card_sent": true
  }
 ]
