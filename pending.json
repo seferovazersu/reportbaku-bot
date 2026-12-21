@@ -15246,26 +15246,66 @@
   "id": "20261221-084026-u",
   "kind": "news",
   "created": "2026-12-21T04:40:26.579543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❗️ Gədəbəydə qadın qətlə yetirilib.\n\nHadisə rayonun Söyüdlü kəndində qeydə alınıb.\n\nİlkin məlumata görə, kənd sakini anasını boğaraq qətlə yetirib.\n\nHadisəni törətməkdə şübhəli bilinən şəxs saxlanılı",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIbL2sorVHqN9Q3LAJPsasJrZ5vCJZIAAIUImsbPBZJSfEHeZc0pGtOAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Gədəbəydə qadın qətlə yetirilib",
+  "summary": "Gədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin ehtimala görə, kənd sakini anasını boğaraq öldürüb.",
+  "caption_text": "Gədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs saxlanılıb. Faktla bağlı araşdırma aparılır.",
+  "voiceover": "Gədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin məlumata əsasən, kənd sakini anasını boğaraq öldürüb. Cinayəti törətməkdə şübhəli bilinən şəxs saxlanılıb.",
+  "hashtags": [
+   "#Gədəbəy",
+   "#Hadisə",
+   "#Xəbər",
+   "#ReportBaku"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "❗️ Gədəbəydə qadın qətlə yetirilib.\n\nHadisə rayonun Söyüdlü kəndində qeydə alınıb.\n\nİlkin ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Gədəbəy"
+  ],
   "source_note": "",
   "source_title": "❗️ Gədəbəydə qadın qətlə yetirilib.\n\nHadisə rayonun Söyüdlü kəndində qeydə alınıb.\n\nİlkin məlumata görə, kənd sakini ana",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Gədəbəy rayonunun Söyüdlü kəndində qətl hadisəsi qeydə alınıb. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs hüquq-mühafizə orqanları tərəfindən saxlanılıb. Hazırda faktla əlaqədar araşdırmalar davam etdirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-21T04:43:02.184917+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Gədəbəydə qadın qətlə yetirilib",
+  "summary": "Gədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin ehtimala görə, kənd sakini anasını boğaraq öldürüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Gədəbəydə qadın qətlə yetirilib\n\nGədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs saxlanılıb. Faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gədəbəy",
+  "tg_caption": "🚨 Gədəbəy rayonunun Söyüdlü kəndində qətl hadisəsi qeydə alınıb. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs hüquq-mühafizə orqanları tərəfindən saxlanılıb. Hazırda faktla əlaqədar araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-084026-u-p",
+  "kind": "post",
+  "image": "posts/20261221-084026-u-p.jpg"
+ },
+ {
+  "created": "2026-12-21T04:43:02.184917+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Gədəbəydə qadın qətlə yetirilib",
+  "summary": "Gədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin ehtimala görə, kənd sakini anasını boğaraq öldürüb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Gədəbəydə qadın qətlə yetirilib\n\nGədəbəy rayonunun Söyüdlü kəndində qadın qətlə yetirilib. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs saxlanılıb. Faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gədəbəy",
+  "tg_caption": "🚨 Gədəbəy rayonunun Söyüdlü kəndində qətl hadisəsi qeydə alınıb. İlkin məlumata görə, kənd sakini anasını boğaraq öldürüb.\n\nHadisəni törətməkdə şübhəli bilinən şəxs hüquq-mühafizə orqanları tərəfindən saxlanılıb. Hazırda faktla əlaqədar araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-084026-u-s",
+  "kind": "story",
+  "image": "posts/20261221-084026-u-s.jpg"
  }
 ]
