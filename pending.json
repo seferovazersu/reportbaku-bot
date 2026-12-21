@@ -13419,8 +13419,10 @@
   "date": "2026-12-21",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -14993,7 +14995,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 5,
+  "count": 6,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15423,38 +15425,47 @@
   "id": "20261221-154737-u",
   "kind": "news",
   "created": "2026-12-21T11:47:37.156346+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı qeydə alınmayib.\nBu barəde BAKU.WS-e Tibbi Ərazi Bölmələrini idarəetmə Birliyindən (TƏBİB) bildirilib.\nQeyd edilib ki, Ağciyər Xəstəlikləri Mərkəzi tərəfindən Abșeron rayonu, Xirdalan șəhəri 2 nömrəli tam orta məktəbdə müəllim işləyən şəxsdə vərəm xəstəliyi aşkar edildikdən sonra müəyyən edilmis protokola uyğun olaraq həmin șəxslə təmasda olan șəxslərin tibbi müayinəsi təşkil edilib.\n2-7 dekabr 2026-ci il tarixləri ərzində sözügedən şəxslə təmasda olmuş ümumilikdə 163 nəfər (ailə üzvləri, müəllimlər, șagirdlər və texniki heyət) zəruri tibbi müayinələrə cəlb olunub.\nQeyd edək ki, müayinələrin aparılması üçün öncədən șagirdlərin valideynlərinə məlumat verilib və razılığı alınan ușaqlar zəruri testlərdən keçirilib. Müayinələrə cəlb olunanlar arasinda heç bir aktiv vərəm halı aşkarlanmayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIbZmspCfawKxPhGFXZoV6EuCM8q6cmAAKXI2sbPBZJSYn-Fxse0GTcAQADAgADdwADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SAĞLAMLIQ",
+  "headline": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb",
+  "summary": "Abşeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə aparılan tibbi müayinələr zamanı şagirdlərdə vərəmə yoluxma halı aşkarlanmayıb. Bu barədə TƏBİB məlumat yayıb.",
+  "caption_text": "Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 şagirdin vərəmə yoluxması ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. TƏBİB-dən bildirilib ki, təhsil müəssisəsində müəllimdə vərəm aşkarlandıqdan sonra təmasda olan şəxslər müayinəyə cəlb olunub. Ümumilikdə 163 nəfər tibbi yoxlamadan keçib və heç bir aktiv vərəm halı qeydə alınmayıb.",
+  "voiceover": "Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması qeydə alınmayıb. TƏBİB-in məlumatına görə, müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra 163 nəfər tibbi müayinədən keçib. Yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "hashtags": [
+   "#Xırdalan",
+   "#TƏBİB",
+   "#vərəm",
+   "#məktəb",
+   "#sağlamlıq"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Xırdalan",
+   "vərəm"
+  ],
   "source_note": "",
   "source_title": "Abșeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə 8 șagirdin vərəmə yoluxma halı qeydə alınmayib.\nBu barəde BAK",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏥 Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması ilə bağlı yayılan iddialar təkzib edilib. TƏBİB-in məlumatına görə, məktəbdə müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra protokola uyğun olaraq təmasda olan şəxslərin tibbi müayinəsi təşkil olunub. Dekabrın 2-dən 7-dək ailə üzvləri, müəllimlər, şagirdlər və texniki heyət olmaqla 163 nəfər zəruri müayinələrə cəlb edilib. Valideynlərin razılığı ilə aparılan yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-21T11:48:18.040640+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Burak Özçivit tədbirə ağ atla gəldi",
   "summary": "Sənətçi Burak Özçivit mərasimə ağ at minərək qatılıb. Həmin kadrlar sosial mediada böyük maraq doğurub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Burak Özçivit tədbirə ağ atla gəldi\n\nMəşhur aktyor Burak Özçivit iştirak etdiyi tədbirdə maraqlı performans sərgiləyib. O, əraziyə ağ atın belində gəlib. Sənətçinin bu davranışı sosial şəbəkələrdə izləyicilərin diqqətini çəkərək müzakirələrə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BurakOzcivit #aktyor #sosialsebeke #tedbir",
+  "caption": "Burak Özçivit tədbirə ağ atla gəldi\n\nMəşhur aktyor Burak Özçivit iştirak etdiyi tədbirdə maraqlı performans sərgiləyib. O, əraziyə ağ atın belində gəlib. Sənətçinin bu davranışı sosial şəbəkələrdə izləyicilərin diqqətini çəkərək müzakirələrə səbəb olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/787\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BurakOzcivit #aktyor #sosialsebeke #tedbir",
   "tg_caption": "🎬 Məşhur aktyor Burak Özçivit qatıldığı tədbirə ağ atla gəlib. Onun bu cür gəlişi sosial şəbəkə istifadəçilərinin marağına səbəb olub və müzakirə mövzusuna çevrilib. Kadrlar qısa zamanda diqqət çəkib.",
   "custom_source": "",
   "src_name": "",
@@ -15469,11 +15480,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261221-153341-u-r.jpg"
+  "cover": "20261221-153341-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/787",
+  "published_at": "2026-12-21T11:50:51.560795+00:00",
+  "instagram_id": "18363549340175336",
+  "permalink": "https://www.instagram.com/reel/DhNaOgzNCqY/"
  },
  {
   "created": "2026-12-21T11:48:18.040640+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Burak Özçivit tədbirə ağ atla gəldi",
   "summary": "Sənətçi Burak Özçivit mərasimə ağ at minərək qatılıb. Həmin kadrlar sosial mediada böyük maraq doğurub.",
@@ -15486,6 +15502,53 @@
   "src_name": "",
   "id": "20261221-153341-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-153341-u-r-st.jpg"
+  "image": "posts/20261221-153341-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T11:51:03.898935+00:00",
+  "instagram_id": "18113789519363143",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-21T11:51:08.729196+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb",
+  "summary": "Abşeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə aparılan tibbi müayinələr zamanı şagirdlərdə vərəmə yoluxma halı aşkarlanmayıb. Bu barədə TƏBİB məlumat yayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb\n\nXırdalan şəhər 2 nömrəli tam orta məktəbdə 8 şagirdin vərəmə yoluxması ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. TƏBİB-dən bildirilib ki, təhsil müəssisəsində müəllimdə vərəm aşkarlandıqdan sonra təmasda olan şəxslər müayinəyə cəlb olunub. Ümumilikdə 163 nəfər tibbi yoxlamadan keçib və heç bir aktiv vərəm halı qeydə alınmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Xırdalan #TƏBİB #vərəm #məktəb",
+  "tg_caption": "🏥 Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması ilə bağlı yayılan iddialar təkzib edilib. TƏBİB-in məlumatına görə, məktəbdə müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra protokola uyğun olaraq təmasda olan şəxslərin tibbi müayinəsi təşkil olunub. Dekabrın 2-dən 7-dək ailə üzvləri, müəllimlər, şagirdlər və texniki heyət olmaqla 163 nəfər zəruri müayinələrə cəlb edilib. Valideynlərin razılığı ilə aparılan yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-154737-u-r",
+  "kind": "reel",
+  "video": "20261221-154737-u-r.mp4",
+  "voiceover": "Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması qeydə alınmayıb. TƏBİB-in məlumatına görə, müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra 163 nəfər tibbi müayinədən keçib. Yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIbZmspCfawKxPhGFXZoV6EuCM8q6cmAAKXI2sbPBZJSYn-Fxse0GTcAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261221-154737-u-r.jpg"
+ },
+ {
+  "created": "2026-12-21T11:51:08.729196+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb",
+  "summary": "Abşeron rayonu, Xırdalan şəhər 2 nömrəli tam orta məktəbdə aparılan tibbi müayinələr zamanı şagirdlərdə vərəmə yoluxma halı aşkarlanmayıb. Bu barədə TƏBİB məlumat yayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Xırdalan məktəbində şagirdlərdə vərəmə yoluxma halı qeydə alınmayıb\n\nXırdalan şəhər 2 nömrəli tam orta məktəbdə 8 şagirdin vərəmə yoluxması ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. TƏBİB-dən bildirilib ki, təhsil müəssisəsində müəllimdə vərəm aşkarlandıqdan sonra təmasda olan şəxslər müayinəyə cəlb olunub. Ümumilikdə 163 nəfər tibbi yoxlamadan keçib və heç bir aktiv vərəm halı qeydə alınmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Xırdalan #TƏBİB #vərəm #məktəb",
+  "tg_caption": "🏥 Xırdalan şəhər 2 nömrəli tam orta məktəbdə şagirdlərin vərəmə yoluxması ilə bağlı yayılan iddialar təkzib edilib. TƏBİB-in məlumatına görə, məktəbdə müəllimdə vərəm xəstəliyi aşkarlandıqdan sonra protokola uyğun olaraq təmasda olan şəxslərin tibbi müayinəsi təşkil olunub. Dekabrın 2-dən 7-dək ailə üzvləri, müəllimlər, şagirdlər və texniki heyət olmaqla 163 nəfər zəruri müayinələrə cəlb edilib. Valideynlərin razılığı ilə aparılan yoxlamalar nəticəsində heç bir aktiv vərəm halı aşkarlanmayıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261221-154737-u-r-st",
+  "kind": "story",
+  "image": "posts/20261221-154737-u-r-st.jpg"
  }
 ]
