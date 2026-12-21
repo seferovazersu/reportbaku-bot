@@ -14787,7 +14787,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 7,
+  "count": 8,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15386,14 +15386,14 @@
  },
  {
   "created": "2026-12-21T12:08:05.481596+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Xırdalanda məktəbdə 8 şagirdin vərəma yoluxduğu iddia olunub",
   "summary": "Abşeron rayonu Xırdalan şəhər 2 nömrəli tam orta məktəbində 8 şagirdin vərəma yoluxduğu iddia edilib. Müəllimlərdən birinin xəstəliyə baxmayaraq dərsə gəldiyi bildirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xırdalanda məktəbdə 8 şagirdin vərəma yoluxduğu iddia olunub\n\nAbşeron rayonu Xırdalan şəhər 2 nömrəli tam orta məktəbində şagirdlərin vərəma yoluxduğu iddia olunur. İddialara görə, təhsil müəssisəsində müəllimlərdən biri xəstə olmasına baxmayaraq dərslərə gəlməyə davam edib və aparılan tibbi yoxlama zamanı 8 şagirddə də bu xəstəlik aşkarlanlb. Həmçinin məktəb rəhbərliyinin valideynlərin xəbəri və razılığı olmadan şagirdlərə peyvənd vurdurduğu bildirilib. Kollektiv üzvlərinin direktor Gülnaz Kərimova tərəfindən təhqir olunduğu və hadisənin aidiyyəti qurumlardan gizlətməyə çalışıldığı barədə də şikayətlər daxil olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Xırdalan #məktəb #vərəm #Abşeron",
+  "caption": "Xırdalanda məktəbdə 8 şagirdin vərəma yoluxduğu iddia olunub\n\nAbşeron rayonu Xırdalan şəhər 2 nömrəli tam orta məktəbində şagirdlərin vərəma yoluxduğu iddia olunur. İddialara görə, təhsil müəssisəsində müəllimlərdən biri xəstə olmasına baxmayaraq dərslərə gəlməyə davam edib və aparılan tibbi yoxlama zamanı 8 şagirddə də bu xəstəlik aşkarlanlb. Həmçinin məktəb rəhbərliyinin valideynlərin xəbəri və razılığı olmadan şagirdlərə peyvənd vurdurduğu bildirilib. Kollektiv üzvlərinin direktor Gülnaz Kərimova tərəfindən təhqir olunduğu və hadisənin aidiyyəti qurumlardan gizlətməyə çalışıldığı barədə də şikayətlər daxil olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/789\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Xırdalan #məktəb #vərəm #Abşeron",
   "tg_caption": "🚨 Xırdalan şəhər 2 nömrəli tam orta məktəbində 8 şagirdin vərəma yoluxduğu iddia edilib.\n\nBildirilib ki, müəllimlərdən biri xəstəliyə baxmayaraq təhsil müəssisəsinə gəlməyə davam edib. Dekabrın 2-də aparılan tibbi yoxlama zamanı həmin fakt aşkarlanıb və 8 şagirddə də vərəm aşkarlanıb.\n\nMəktəb rəhbərliyinin şagirdlərin vərəmə qarşı peyvənd olunmasını tələb etdiyi və valideynlərin razılığı olmadan onlara peyvənd vurulduğu qeyd olunub. Eyni zamanda, rəhbərliyin hadisəni aidiyyəti qurumlardan gizlətməyə çalışdığı və direktor Gülnaz Kərimovanın kollektiv üzvlərini təhqir etdiyi barədə şikayətlər mövcuddur.",
   "custom_source": "",
   "src_name": "",
@@ -15408,11 +15408,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261221-155647-u-r.jpg"
+  "cover": "20261221-155647-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/789",
+  "published_at": "2026-12-21T12:10:19.321816+00:00",
+  "instagram_id": "18141156595662998",
+  "permalink": "https://www.instagram.com/reel/DhNcfGsuYl8/"
  },
  {
   "created": "2026-12-21T12:08:05.481596+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Xırdalanda məktəbdə 8 şagirdin vərəma yoluxduğu iddia olunub",
   "summary": "Abşeron rayonu Xırdalan şəhər 2 nömrəli tam orta məktəbində 8 şagirdin vərəma yoluxduğu iddia edilib. Müəllimlərdən birinin xəstəliyə baxmayaraq dərsə gəldiyi bildirilib.",
@@ -15425,6 +15430,10 @@
   "src_name": "",
   "id": "20261221-155647-u-r-st",
   "kind": "story",
-  "image": "posts/20261221-155647-u-r-st.jpg"
+  "image": "posts/20261221-155647-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-21T12:10:28.473282+00:00",
+  "instagram_id": "17925069075469625",
+  "permalink": ""
  }
 ]
