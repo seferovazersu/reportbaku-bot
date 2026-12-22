@@ -11546,7 +11546,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 29,
+  "count": 30,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14432,14 +14432,14 @@
  },
  {
   "created": "2026-12-22T19:25:22.552578+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Lənkəranda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb",
   "summary": "Köhnə Ələt-Astara magistralının Lənkəranın Ürgə kəndi ərazisində iki minik maşını toqquşub. Qəza nəticəsində 5 nəfər müxtəlif dərəcəli bədən xəsarətləri alaraq xəstəxanaya çatdırılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Lənkəranda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb\n\nLənkəran rayonunda köhnə Ələt-Astara magistralının Ürgə kəndi ərazisindən keçən hissəsində ağır yol qəzası qeydə alınıb. Hərəkətdə olan \"Niva\" və \"Mercedes\" markalı minik avtomobillərinin toqquşması nəticəsində 5 nəfər xəsarət alıb. Yaralılardan üçünün eyni ailənin üzvləri olduğu bildirilir.\n\nHadisə yerinə cəlb olunan xidmətlər yaralıları Lənkəran Rayon Mərkəzi Xəstəxanasının Təcili yardım şöbəsinə çatdırıblar. Xəsarət alan şəxslərdən biri vəziyyətinə uyğun olaraq Masallı rayonundakı özəl klinikalardan birinə göndərilib, digərlərinin müalicəsi isə xəstəxanalarda davam etdirilir. Faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Lənkəran #YolQəzası",
+  "caption": "Lənkəranda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb\n\nLənkəran rayonunda köhnə Ələt-Astara magistralının Ürgə kəndi ərazisindən keçən hissəsində ağır yol qəzası qeydə alınıb. Hərəkətdə olan \"Niva\" və \"Mercedes\" markalı minik avtomobillərinin toqquşması nəticəsində 5 nəfər xəsarət alıb. Yaralılardan üçünün eyni ailənin üzvləri olduğu bildirilir.\n\nHadisə yerinə cəlb olunan xidmətlər yaralıları Lənkəran Rayon Mərkəzi Xəstəxanasının Təcili yardım şöbəsinə çatdırıblar. Xəsarət alan şəxslərdən biri vəziyyətinə uyğun olaraq Masallı rayonundakı özəl klinikalardan birinə göndərilib, digərlərinin müalicəsi isə xəstəxanalarda davam etdirilir. Faktla bağlı araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/817\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Lənkəran #YolQəzası",
   "tg_caption": "🚨 Lənkəran rayonunda iki minik avtomobilinin iştirakı ilə ağır yol nəqliyyat hadisəsi baş verib.\n\nQəza köhnə Ələt-Astara magistralının Ürgə kəndi ərazisindən keçən hissəsində qeydiyyata alınıb. Hərəkətdə olan \"Niva\" və \"Mercedes\" markalı nəqliyyat vasitələri toqquşub.\n\nİnsident nəticəsində 5 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb. Məlumata görə, yaralılardan üçü eyni ailənin üzvləridir. Xəsarət alanlar Lənkəran Rayon Mərkəzi Xəstəxanasının Təcili yardım şöbəsinə yerləşdiriliblər. Onlardan birinin vəziyyəti ilə əlaqədar Masallı rayonundakı özəl klinikalardan birinə köçürüldüyü, qalan şəxslərin isə müalicəsinin davam etdirildiyi bildirilir.\n\nHadisə ilə əlaqədar olaraq müvafiq araşdırmalara başlanılıb.",
   "custom_source": "",
   "src_name": "",
@@ -14458,7 +14458,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261222-232316-u-r.jpg"
+  "cover": "20261222-232316-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/817",
+  "published_at": "2026-12-22T19:34:38.556254+00:00",
+  "instagram_id": "18079933511727269",
+  "permalink": "https://www.instagram.com/reel/DhQ0IFXBOG_/"
  },
  {
   "created": "2026-12-22T19:25:22.552578+00:00",
