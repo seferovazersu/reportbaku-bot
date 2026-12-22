@@ -14582,5 +14582,38 @@
   "published_at": "2026-12-22T18:16:24.392078+00:00",
   "instagram_id": "18096368198214729",
   "permalink": ""
+ },
+ {
+  "id": "20261222-232316-u",
+  "kind": "news",
+  "created": "2026-12-22T19:23:16.202631+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Lənkəran rayonunda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb. Yaralılardan üçü eyni ailənin üzvləridir.\nHadisə köhnə Ələt-Astara magistralının rayonun Ürgə kəndi ərazisindən keçən hissəsində qeydə alınıb. Hərəkətdə olan “Niva” markalı minik avtomobili “Mercedes” markalı nəqliyyat vasitəsilə toqquşub.\nQəza nəticəsində Lerik rayon sakinləri – 1985-ci il təvəllüdlü Şahmar Ələddin oğlu Şahmarov, həyat yoldaşı, 1988-ci il təvəllüdlü Aysel Firudin qızı Şahmarova və övladları, 2014-cü il təvəllüdlü E.Şahmarov, eləcə də Lənkəran rayonunun Liman şəhər sakini, 1992-ci il təvəllüdlü Tural Rüfət oğlu Səfərli və Balıqçılar qəsəbə sakini, 1993-cü il təvəllüdlü Vasif Mirzəmməd oğlu Tağızadə müxtəlif dərəcəli bədən xəsarətləri alıblar.\nYaralılar Lənkəran Rayon Mərkəzi Xəstəxanasının Təcili yardım şöbəsinə çatdırılıblar. Onlardan biri vəziyyətinə uyğun olaraq Masallı rayonundakı özəl klinikalardan birinə göndərilib. Digər yaralıların müalicəsi xəstəxanada davam etdirilir.Faktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcM2sqzfi5v7twp95qmkzNNUjmUtrcAAK9MGsblRRYSbhp6e9FTB3BAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIcNGsqzfi8Rd27Beesnsz3LdKMnZNsAAK-MGsblRRYScQLYzoR8Np_AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Lənkəran rayonunda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb. Yaralılardan üçü e",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Lənkəran rayonunda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb. Yaralılardan üçü eyni ailənin üzvləridir.\nHadisə",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14383738817633194"
+  ],
+  "card_sent": true
  }
 ]
