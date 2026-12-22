@@ -14529,5 +14529,31 @@
   "published_at": "2026-12-22T19:54:19.789976+00:00",
   "instagram_id": "18105491822536071",
   "permalink": ""
+ },
+ {
+  "id": "20261222-235553-u",
+  "kind": "news",
+  "created": "2026-12-22T19:55:53.766578+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ermənistanın baş naziri Nikol Paşinyan Sankt-Peterburqa səfəri zamanı Rusiyanın \"Aurus\" markalı avtomobilini yüksək qiymətləndirib.\n\nO, avtomobilin salonunda çəkdiyi videonu \"Telegram\" kanalında paylaşaraq nəqliyyat vasitəsini \"Rusiya istehsalı olan çox yaxşı avtomobil\" adlandırıb.\nPaşinyan həmçinin arxa oturacaqlardakı sərnişinlər üçün nəzərdə tutulan avtomatik pərdələrin iş prinsipini nümayiş etdirib.\nQeyd edək ki, \"Aurus\" Rusiyanın lüks avtomobil markasıdır. Bu markanın avtomobillərindən Rusiya prezidentinin səfərləri zamanı da istifadə olunur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcR2sq1cCndsPRdmOfz5bdjnFZOaQFAAKZsgAClRRYSWqebp3G-HSlPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ermənistanın baş naziri Nikol Paşinyan Sankt-Peterburqa səfəri zamanı Rusiyanın \"Aurus\" ma",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ermənistanın baş naziri Nikol Paşinyan Sankt-Peterburqa səfəri zamanı Rusiyanın \"Aurus\" markalı avtomobilini yüksək qiym",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
