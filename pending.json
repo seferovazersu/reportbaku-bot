@@ -14483,7 +14483,7 @@
   "id": "20261222-220648-u",
   "kind": "news",
   "created": "2026-12-22T18:06:48.939869+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Turan Tovuz Andrei Martinlə 1,5 illik müqavilə imzalayıb\n\n\"Turan Tovuz\" moldovalı mütəxəssis Andrei Martinlə 1,5 illik müqavilə imzalayıb. 52 yaşlı baş məşqçi son olaraq Qazaxıstanın \"Ordabası\" klubunda çalışıb.\n\nAndrei Martin bundan əvvəl \"Daçiya-Buyukan\" və \"Petrokub\" komandalarına rəhbərlik edib. O, 2022/2023-cü illər mövsümündə \"Daçiya-Buyukan\"la Moldova Birinci Liqasının, 2023/2024-cü illər mövsümündə isə \"Petrokub\"la Moldova Super Liqasının qalibi olub.",
   "media": [
@@ -14503,6 +14503,8 @@
   "source_title": "Turan Tovuz Andrei Martinlə 1,5 illik müqavilə imzalayıb\n\n\"Turan Tovuz\" moldovalı mütəxəssis Andrei Martinlə 1,5 illik m",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false
  }
 ]
