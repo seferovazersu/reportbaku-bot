@@ -9970,10 +9970,8 @@
   "date": "2026-12-22",
   "warn80": true,
   "warn100": true,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14490,26 +14488,68 @@
   "id": "20261222-233512-u",
   "kind": "news",
   "created": "2026-12-22T19:35:12.855802+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda baş vermiş partlayışda ölənlərin sayı 20 nəfər olub. Serbiyanın daxili işlər naziri İvitsa Daçiç bildirib ki, Zemun xəstəxanasında bir yaralı ölüb, ekspertiza isə daha əvvəl həlak olan dörd nəfərdən üçünün bu partlayışın qurbanı olduğunu təsdiqləyib.\n\nPartlayış dekabrın 12-də baş verib. Hadisədə 1,7 mindən çox insan yaralanıb, səbəbləri isə mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq araşdırır.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIcOWsq0MT_EhG73fTmhKm69yhCG3vfAALXMGsblRRYSfuTJZBoi5kLAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Serbiyada zavod partlayışında ölənlərin sayı 20-yə çatıb",
+  "summary": "Serbiyanın Bariç şəhərindəki zavodda baş verən partlayış nəticəsində həlak olanların sayı artıb. Hadisə zamanı min yeddi yüzdən çox insan xəsarət alıb.",
+  "caption_text": "Serbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda baş vermiş partlayış qurbanlarının sayı 20 nəfərə çatıb.\n\nDaxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının vəfat etdiyini, ekspertizanın isə daha əvvəl həlak olan dörd nəfərdən üçünün bu partlayışın qurbanı olduğunu təsdiqlədiyini bildirib. Xatırladaq ki, dekabrın 12-də baş tutan hadisədə 1,7 mindən çox insan yaralanıb.\n\nFaktla bağlı araşdırmaları mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq həyata keçirir.",
+  "voiceover": "Serbiyanın Bariç şəhərindəki zavodda baş verən partlayışda ölənlərin sayı 20 nəfərə çatıb. Daxili işlər naziri İvitsa Daçiç xəstəxanalarda və ekspertizanın yekununda yeni təsdiqlənən rəqəmləri açıqlayıb. Dekabrın 12-də qeydə alınan hadisədə min yeddi yüzdən çox insan yaralanıb, araşdırmalar davam edir.",
+  "hashtags": [
+   "#Serbiya",
+   "#Partlayış",
+   "#Hadisə",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhər",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Serbiyada",
+   "zavod partlayışında",
+   "20-yə çatıb"
+  ],
   "source_note": "",
   "source_title": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda ",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚨 Serbiyanın Bariç şəhərində yerləşən \"Prva Iskra\" zavodundakı partlayışda ölənlərin sayı 20 nəfərə çatıb.\n\nÖlkənin daxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının dünyasını dəyişdiyini açıqlayıb. Eyni zamanda, ekspertiza daha əvvəl həlak olan dörd nəfərdən üçünün məhz bu partlayışın qurbanı olduğunu müəyyənləşdirib.\n\nQeyd edək ki, dekabrın 12-də qeydə alınan partlayış nəticəsində 1,7 mindən çox insan yaralanıb. Hadisənin səbəbləri mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq tərəfindən araşdırılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-22T19:36:10.866969+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Serbiyada zavod partlayışında ölənlərin sayı 20-yə çatıb",
+  "summary": "Serbiyanın Bariç şəhərindəki zavodda baş verən partlayış nəticəsində həlak olanların sayı artıb. Hadisə zamanı min yeddi yüzdən çox insan xəsarət alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Serbiyada zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda baş vermiş partlayış qurbanlarının sayı 20 nəfərə çatıb.\n\nDaxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının vəfat etdiyini, ekspertizanın isə daha əvvəl həlak olan dörd nəfərdən üçünün bu partlayışın qurbanı olduğunu təsdiqlədiyini bildirib. Xatırladaq ki, dekabrın 12-də baş tutan hadisədə 1,7 mindən çox insan yaralanıb.\n\nFaktla bağlı araşdırmaları mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq həyata keçirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Serbiya #Partlayış",
+  "tg_caption": "🚨 Serbiyanın Bariç şəhərində yerləşən \"Prva Iskra\" zavodundakı partlayışda ölənlərin sayı 20 nəfərə çatıb.\n\nÖlkənin daxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının dünyasını dəyişdiyini açıqlayıb. Eyni zamanda, ekspertiza daha əvvəl həlak olan dörd nəfərdən üçünün məhz bu partlayışın qurbanı olduğunu müəyyənləşdirib.\n\nQeyd edək ki, dekabrın 12-də qeydə alınan partlayış nəticəsində 1,7 mindən çox insan yaralanıb. Hadisənin səbəbləri mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq tərəfindən araşdırılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261222-233512-u-p",
+  "kind": "post",
+  "image": "posts/20261222-233512-u-p.jpg"
+ },
+ {
+  "created": "2026-12-22T19:36:10.866969+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Serbiyada zavod partlayışında ölənlərin sayı 20-yə çatıb",
+  "summary": "Serbiyanın Bariç şəhərindəki zavodda baş verən partlayış nəticəsində həlak olanların sayı artıb. Hadisə zamanı min yeddi yüzdən çox insan xəsarət alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Serbiyada zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda baş vermiş partlayış qurbanlarının sayı 20 nəfərə çatıb.\n\nDaxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının vəfat etdiyini, ekspertizanın isə daha əvvəl həlak olan dörd nəfərdən üçünün bu partlayışın qurbanı olduğunu təsdiqlədiyini bildirib. Xatırladaq ki, dekabrın 12-də baş tutan hadisədə 1,7 mindən çox insan yaralanıb.\n\nFaktla bağlı araşdırmaları mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq həyata keçirir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Serbiya #Partlayış",
+  "tg_caption": "🚨 Serbiyanın Bariç şəhərində yerləşən \"Prva Iskra\" zavodundakı partlayışda ölənlərin sayı 20 nəfərə çatıb.\n\nÖlkənin daxili işlər naziri İvitsa Daçiç Zemun xəstəxanasında bir yaralının dünyasını dəyişdiyini açıqlayıb. Eyni zamanda, ekspertiza daha əvvəl həlak olan dörd nəfərdən üçünün məhz bu partlayışın qurbanı olduğunu müəyyənləşdirib.\n\nQeyd edək ki, dekabrın 12-də qeydə alınan partlayış nəticəsində 1,7 mindən çox insan yaralanıb. Hadisənin səbəbləri mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq tərəfindən araşdırılır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261222-233512-u-s",
+  "kind": "story",
+  "image": "posts/20261222-233512-u-s.jpg"
  }
 ]
