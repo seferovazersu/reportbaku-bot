@@ -14621,26 +14621,66 @@
   "id": "20261223-000152-u",
   "kind": "news",
   "created": "2026-12-22T20:01:52.959386+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində fəaliyyət göstərən Dövlət Sosial Müdafiə Fonduna (DSMF) yeni sədr müavini təyin olunub.\n\nOxu.Az xəbər verir ki, Naxçıvan Muxtar Respublikasının əmək və əhalinin sosial müdafiəsi nazirinin müvafiq əmri ilə Zahir İdris oğlu Vəliyev DSMF-nin İdarə Heyətinin sədr müavini vəzifəsinə təyin edilib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIcSmsq1hQH_VWbciWMWeqSLuWRCxZ0AAL5MGsblRRYSRqbsfdShYGzAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin olundu",
+  "summary": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyindəki Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin edilib. Nazirin müvafiq əmri ilə bu vəzifəyə Zahir İdris oğlu Vəliyev gətirilib.",
+  "caption_text": "Naxçıvanda Dövlət Sosial Müdafiə Fondunun İdarə Heyətinə yeni sədr müavini təyin olunub. Nazirlikdən verilən məlumata əsasən, bu vəzifəyə Zahir İdris oğlu Vəliyev təyin edilib. Təyinat nazirin müvafiq əmri ilə reallaşıb.",
+  "voiceover": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin edilib. Zahir İdris oğlu Vəliyev nazirin müvafiq əmri ilə bu vəzifəyə gətirilib.",
+  "hashtags": [
+   "#Naxçıvan",
+   "#DSMF",
+   "#Təyinat",
+   "#SosialMüdafiəNazirliyi"
+  ],
+  "highlight": [
+   "Dövlət Sosial Müdafiə Fonduna"
+  ],
   "source_note": "",
   "source_title": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində fəaliyyət göstərən Dövlət Sos",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Naxçıvan Muxtar Respublikasında Dövlət Sosial Müdafiə Fondunun İdarə Heyətinin sədr müavini vəzifəsində dəyişiklik olub. Naxçıvan Muxtar Respublikasının əmək və əhalinin sosial müdafiəsi nazirinin müvafiq əmri ilə Zahir İdris oğlu Vəliyev qurumun sədr müavini təyin edilib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-22T20:03:36.848107+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin olundu",
+  "summary": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyindəki Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin edilib. Nazirin müvafiq əmri ilə bu vəzifəyə Zahir İdris oğlu Vəliyev gətirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin olundu\n\nNaxçıvanda Dövlət Sosial Müdafiə Fondunun İdarə Heyətinə yeni sədr müavini təyin olunub. Nazirlikdən verilən məlumata əsasən, bu vəzifəyə Zahir İdris oğlu Vəliyev təyin edilib. Təyinat nazirin müvafiq əmri ilə reallaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Naxçıvan #DSMF #Təyinat #SosialMüdafiəNazirliyi",
+  "tg_caption": "🏛 Naxçıvan Muxtar Respublikasında Dövlət Sosial Müdafiə Fondunun İdarə Heyətinin sədr müavini vəzifəsində dəyişiklik olub. Naxçıvan Muxtar Respublikasının əmək və əhalinin sosial müdafiəsi nazirinin müvafiq əmri ilə Zahir İdris oğlu Vəliyev qurumun sədr müavini təyin edilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-000152-u-p",
+  "kind": "post",
+  "image": "posts/20261223-000152-u-p.jpg"
+ },
+ {
+  "created": "2026-12-22T20:03:36.848107+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin olundu",
+  "summary": "Naxçıvan Muxtar Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyindəki Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin edilib. Nazirin müvafiq əmri ilə bu vəzifəyə Zahir İdris oğlu Vəliyev gətirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Naxçıvanda Dövlət Sosial Müdafiə Fonduna yeni sədr müavini təyin olundu\n\nNaxçıvanda Dövlət Sosial Müdafiə Fondunun İdarə Heyətinə yeni sədr müavini təyin olunub. Nazirlikdən verilən məlumata əsasən, bu vəzifəyə Zahir İdris oğlu Vəliyev təyin edilib. Təyinat nazirin müvafiq əmri ilə reallaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Naxçıvan #DSMF #Təyinat #SosialMüdafiəNazirliyi",
+  "tg_caption": "🏛 Naxçıvan Muxtar Respublikasında Dövlət Sosial Müdafiə Fondunun İdarə Heyətinin sədr müavini vəzifəsində dəyişiklik olub. Naxçıvan Muxtar Respublikasının əmək və əhalinin sosial müdafiəsi nazirinin müvafiq əmri ilə Zahir İdris oğlu Vəliyev qurumun sədr müavini təyin edilib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-000152-u-s",
+  "kind": "story",
+  "image": "posts/20261223-000152-u-s.jpg"
  }
 ]
