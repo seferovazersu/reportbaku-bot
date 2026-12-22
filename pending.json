@@ -14370,7 +14370,7 @@
  },
  {
   "created": "2026-12-22T17:59:13.436066+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb",
   "summary": "Xırdalanda 16 mərtəbəli yaşayış binasında baş verən yanğın FHN tərəfindən söndürülüb. Sakinlər təxliyə edilib, xəsarət alan yoxdur.",
@@ -14383,6 +14383,10 @@
   "src_name": "",
   "id": "20261222-215742-u-r-st",
   "kind": "story",
-  "image": "posts/20261222-215742-u-r-st.jpg"
+  "image": "posts/20261222-215742-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T18:02:16.060985+00:00",
+  "instagram_id": "17962831266335618",
+  "permalink": ""
  }
 ]
