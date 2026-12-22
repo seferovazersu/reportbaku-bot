@@ -12831,7 +12831,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 20,
+  "count": 21,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14805,24 +14805,29 @@
  },
  {
   "created": "2026-12-22T04:52:08.345568+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb",
   "summary": "Böyük Qayıdış çərçivəsində Ağdərə, Xocalı və Xocavənd rayonlarının müxtəlif yaşayış məntəqələrinə növbəti köç karvanları yola salınıb. Bu mərhələdə ümumilikdə 56 ailənin doğma yurdlarına qayıdışı təmin edilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb\n\nBöyük Qayıdış proqramı çərçivəsində Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb. Bu mərhələdə Ağdərənin Aşağı Oratağ kəndinə 16 ailə (57 nəfər) köçürülüb.\n\nEyni zamanda, Xocalının Xanabad kəndinə 2 ailə (7 nəfər) və Təzəbinə kəndinə 20 ailə (70 nəfər) yola salınıb. Xocavənd şəhərinə 8 ailə (27 nəfər), Quzeyxırman kəndinə 6 ailə (28 nəfər) və Qırmızı Bazar qəsəbəsinə 4 ailə (16 nəfər) daimi yaşayış məntəqələrinə çatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BöyükQayıdış #Ağdərə #Xocalı #Xocavənd",
+  "caption": "Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb\n\nBöyük Qayıdış proqramı çərçivəsində Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb. Bu mərhələdə Ağdərənin Aşağı Oratağ kəndinə 16 ailə (57 nəfər) köçürülüb.\n\nEyni zamanda, Xocalının Xanabad kəndinə 2 ailə (7 nəfər) və Təzəbinə kəndinə 20 ailə (70 nəfər) yola salınıb. Xocavənd şəhərinə 8 ailə (27 nəfər), Quzeyxırman kəndinə 6 ailə (28 nəfər) və Qırmızı Bazar qəsəbəsinə 4 ailə (16 nəfər) daimi yaşayış məntəqələrinə çatıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/803\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BöyükQayıdış #Ağdərə #Xocalı #Xocavənd",
   "tg_caption": "🚗 Böyük Qayıdış proqramı çərçivəsində Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb. \n\nBu mərhələdə Ağdərə rayonunun Aşağı Oratağ kəndinə 16 ailə olmaqla 57 nəfər köçürülüb. Xocalı rayonunun Xanabad kəndinə 2 ailə (7 nəfər), Təzəbinə kəndinə isə 20 ailə (70 nəfər) göndərilib.\n\nHəmçinin Xocavənd şəhərinə 8 ailə (27 nəfər), rayonun Quzeyxırman kəndinə 6 ailə (28 nəfər) və Qırmızı Bazar qəsəbəsinə 4 ailə (16 nəfər) yola salınıb. Köçürülən sakinlərin doğma yurdlarında normal yaşamaları üçün müvafiq şərait yaradılıb.",
   "custom_source": "",
   "src_name": "",
   "id": "20261222-085108-u-p",
   "kind": "post",
-  "image": "posts/20261222-085108-u-p.jpg"
+  "image": "posts/20261222-085108-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/803",
+  "published_at": "2026-12-22T04:52:35.598814+00:00",
+  "instagram_id": "18083925071418183",
+  "permalink": "https://www.instagram.com/p/DhPPPSBhDxQ/"
  },
  {
   "created": "2026-12-22T04:52:08.345568+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ağdərə, Xocalı və Xocavənd rayonlarına növbəti köç karvanları yola salınıb",
   "summary": "Böyük Qayıdış çərçivəsində Ağdərə, Xocalı və Xocavənd rayonlarının müxtəlif yaşayış məntəqələrinə növbəti köç karvanları yola salınıb. Bu mərhələdə ümumilikdə 56 ailənin doğma yurdlarına qayıdışı təmin edilib.",
@@ -14835,6 +14840,36 @@
   "src_name": "",
   "id": "20261222-085108-u-s",
   "kind": "story",
-  "image": "posts/20261222-085108-u-s.jpg"
+  "image": "posts/20261222-085108-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T04:52:44.708570+00:00",
+  "instagram_id": "18093297491295457",
+  "permalink": ""
+ },
+ {
+  "id": "20261222-085224-u",
+  "kind": "news",
+  "created": "2026-12-22T04:52:24.592062+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Öz yolunuzla gedin\n\n🛴🏍️🚲 Əks istiqamətdə hərəkət etmək qəzanın baş vermə riskini artırır, hərəkət iştirakçıları üçün təhlükə yaradır.\n\n☑️ Hərəkət zamanı yol nişanları və nişanlanma xətlərinin tələblərinə əməl edilməli, qaydalar pozulmamalıdır.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIb72sqAfnpp10iqAhZJaIKPhKiNAh-AAItrwAClRRQSau9Da7df1aYPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Öz yolunuzla gedin\n\n🛴🏍️🚲 Əks istiqamətdə hərəkət etmək qəzanın baş vermə riskini artırır, ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Öz yolunuzla gedin\n\n🛴🏍️🚲 Əks istiqamətdə hərəkət etmək qəzanın baş vermə riskini artırır, hərəkət iştirakçıları üçün təh",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
