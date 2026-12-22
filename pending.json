@@ -14467,7 +14467,7 @@
  },
  {
   "created": "2026-12-22T19:25:22.552578+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Lənkəranda iki minik avtomobili toqquşub, 5 nəfər xəsarət alıb",
   "summary": "Köhnə Ələt-Astara magistralının Lənkəranın Ürgə kəndi ərazisində iki minik maşını toqquşub. Qəza nəticəsində 5 nəfər müxtəlif dərəcəli bədən xəsarətləri alaraq xəstəxanaya çatdırılıb.",
@@ -14480,6 +14480,36 @@
   "src_name": "",
   "id": "20261222-232316-u-r-st",
   "kind": "story",
-  "image": "posts/20261222-232316-u-r-st.jpg"
+  "image": "posts/20261222-232316-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T19:35:12.496555+00:00",
+  "instagram_id": "18664398166017453",
+  "permalink": ""
+ },
+ {
+  "id": "20261222-233512-u",
+  "kind": "news",
+  "created": "2026-12-22T19:35:12.855802+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda baş vermiş partlayışda ölənlərin sayı 20 nəfər olub. Serbiyanın daxili işlər naziri İvitsa Daçiç bildirib ki, Zemun xəstəxanasında bir yaralı ölüb, ekspertiza isə daha əvvəl həlak olan dörd nəfərdən üçünün bu partlayışın qurbanı olduğunu təsdiqləyib.\n\nPartlayış dekabrın 12-də baş verib. Hadisədə 1,7 mindən çox insan yaralanıb, səbəbləri isə mütəşəkkil cinayətkarlıqla mübarizə üzrə prokurorluq araşdırır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcOWsq0MT_EhG73fTmhKm69yhCG3vfAALXMGsblRRYSfuTJZBoi5kLAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Serbiyada Bariçdəki zavod partlayışında ölənlərin sayı 20-yə çatıb\n\nSerbiyanın Bariç şəhərindəki \"Prva Iskra\" zavodunda ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
