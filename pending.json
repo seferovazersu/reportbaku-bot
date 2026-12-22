@@ -10163,10 +10163,8 @@
   "date": "2026-12-22",
   "warn80": true,
   "warn100": true,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14308,26 +14306,78 @@
   "id": "20261222-215742-u",
   "kind": "news",
   "created": "2026-12-22T17:57:42.241918+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. FHN-in məlumatına görə, sakinlər təxliyə olunub, xəsarət alan yoxdur.\n\nŞaxta boyunca elektrik naqilləri və sayğaclar yanıb. Alov mənzillərə keçməyib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb",
+  "summary": "Xırdalanda 16 mərtəbəli yaşayış binasında baş verən yanğın FHN tərəfindən söndürülüb. Sakinlər təxliyə edilib, xəsarət alan yoxdur.",
+  "caption_text": "Xırdalanda yerləşən 16 mərtəbəli yaşayış binasının elektrik şaxtasında yanğın qeydə alınıb. Hadisə yerinə cəlb olunan qüvvələr alovun qarşısını alaraq yanğını söndürüblər.\n\nFövqəladə Hallar Nazirliyinin məlumatına əsasən, binanın sakinləri təxliyə olunub. Hadisə nəticəsində xəsarət alan olmayıb.\n\nYanğın zamanı şaxta boyunca elektrik naqilləri və sayğaclar yanıb. Alovun mənzillərə keçməsinin qarşısı alınıb.",
+  "voiceover": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. Fövqəladə Hallar Nazirliyinin məlumatına görə, sakinlər təxliyə olunub, xəsarət alan yoxdur. Şaxta boyunca elektrik naqilləri və sayğaclar yanıb, lakin alov mənzillərə keçməyib.",
+  "hashtags": [
+   "#Xırdalan",
+   "#FHN",
+   "#yanğın",
+   "#xəbərlər"
+  ],
+  "highlight": [
+   "Xırdalanda",
+   "yanğın"
+  ],
+  "source_note": "",
+  "source_title": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. FHN-in məlumatına görə, sakin",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb.\n\nFövqəladə Hallar Nazirliyindən verilən məlumata görə, hadisə yerinə dərhal qüvvələr cəlb olunub. Binanın sakinləri təhlükəsizlik məqsədilə təxliyə ediliblər.\n\nAraşdırmalar zamanı məlum olub ki, şaxta boyunca elektrik naqilləri və sayğaclar yanmış haldadır. Xoşbəxtlikdən alov mənzillərə keçməyə imkan tapmayıb və yanğın qısa müddətdə söndürülüb.\n\nHadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-22T17:59:13.436066+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb",
+  "summary": "Xırdalanda 16 mərtəbəli yaşayış binasında baş verən yanğın FHN tərəfindən söndürülüb. Sakinlər təxliyə edilib, xəsarət alan yoxdur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb\n\nXırdalanda yerləşən 16 mərtəbəli yaşayış binasının elektrik şaxtasında yanğın qeydə alınıb. Hadisə yerinə cəlb olunan qüvvələr alovun qarşısını alaraq yanğını söndürüblər.\n\nFövqəladə Hallar Nazirliyinin məlumatına əsasən, binanın sakinləri təxliyə olunub. Hadisə nəticəsində xəsarət alan olmayıb.\n\nYanğın zamanı şaxta boyunca elektrik naqilləri və sayğaclar yanıb. Alovun mənzillərə keçməsinin qarşısı alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xırdalan #FHN #yanğın #xəbərlər",
+  "tg_caption": "🚨 Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb.\n\nFövqəladə Hallar Nazirliyindən verilən məlumata görə, hadisə yerinə dərhal qüvvələr cəlb olunub. Binanın sakinləri təhlükəsizlik məqsədilə təxliyə ediliblər.\n\nAraşdırmalar zamanı məlum olub ki, şaxta boyunca elektrik naqilləri və sayğaclar yanmış haldadır. Xoşbəxtlikdən alov mənzillərə keçməyə imkan tapmayıb və yanğın qısa müddətdə söndürülüb.\n\nHadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261222-215742-u-r",
+  "kind": "reel",
+  "video": "20261222-215742-u-r.mp4",
+  "voiceover": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. Fövqəladə Hallar Nazirliyinin məlumatına görə, sakinlər təxliyə olunub, xəsarət alan yoxdur. Şaxta boyunca elektrik naqilləri və sayğaclar yanıb, lakin alov mənzillərə keçməyib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIcH2sque4zPkkivOqgVeYYq7Ats-CQAAKasQAClRRYSSBM0K6b4WQGPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261222-215742-u-r.jpg"
+ },
+ {
+  "created": "2026-12-22T17:59:13.436066+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb",
+  "summary": "Xırdalanda 16 mərtəbəli yaşayış binasında baş verən yanğın FHN tərəfindən söndürülüb. Sakinlər təxliyə edilib, xəsarət alan yoxdur.",
   "source_note": "",
-  "source_title": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. FHN-in məlumatına görə, sakin",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Xırdalanda çoxmərtəbəli binanın elektrik şaxtasında baş verən yanğın söndürülüb\n\nXırdalanda yerləşən 16 mərtəbəli yaşayış binasının elektrik şaxtasında yanğın qeydə alınıb. Hadisə yerinə cəlb olunan qüvvələr alovun qarşısını alaraq yanğını söndürüblər.\n\nFövqəladə Hallar Nazirliyinin məlumatına əsasən, binanın sakinləri təxliyə olunub. Hadisə nəticəsində xəsarət alan olmayıb.\n\nYanğın zamanı şaxta boyunca elektrik naqilləri və sayğaclar yanıb. Alovun mənzillərə keçməsinin qarşısı alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xırdalan #FHN #yanğın #xəbərlər",
+  "tg_caption": "🚨 Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb.\n\nFövqəladə Hallar Nazirliyindən verilən məlumata görə, hadisə yerinə dərhal qüvvələr cəlb olunub. Binanın sakinləri təhlükəsizlik məqsədilə təxliyə ediliblər.\n\nAraşdırmalar zamanı məlum olub ki, şaxta boyunca elektrik naqilləri və sayğaclar yanmış haldadır. Xoşbəxtlikdən alov mənzillərə keçməyə imkan tapmayıb və yanğın qısa müddətdə söndürülüb.\n\nHadisə nəticəsində xəsarət alan yoxdur.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261222-215742-u-r-st",
+  "kind": "story",
+  "image": "posts/20261222-215742-u-r-st.jpg"
  }
 ]
