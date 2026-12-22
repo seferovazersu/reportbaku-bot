@@ -10643,8 +10643,10 @@
   "date": "2026-12-22",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 4,
+  "by": {
+   "reel": 4
+  },
   "limit": 30
  },
  {
@@ -12217,7 +12219,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 21,
+  "count": 22,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14306,14 +14308,9 @@
   "id": "20261222-174404-01",
   "kind": "news",
   "created": "2026-12-22T13:44:04.718034+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIb-2sqgEYcMt9kHdjAB8MpYIc9D6NOAAJyLWsblRRYSW-_wJWO5n2WAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "SAĞLAMLIQ",
   "headline": "İcbari tibbi sığorta üzrə ödəniş limiti 350 min manata qaldırıldı",
   "summary": "İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədovun imzaladığı qərarla bir büdcə ili ərzində sığorta ödənişlərinin məbləği artırılıb.",
@@ -14336,20 +14333,19 @@
   "link": "https://metbuat.az/news/1569166/icbari-tibbi-sigorta-uzre-odenis-limiti-350-min-manata-qaldi.html",
   "sensitive": false,
   "card_id": 7157,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261222-174404-02",
   "kind": "news",
   "created": "2026-12-22T13:44:04.718034+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIb_GsqgFqgwiiZjeIgphQzOWyUi-_yAAJ0LWsblRRYSU4-DGkV2ExPAQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Əbu-Dabidə planetin rekord qiymətə olan Yeni il ağacı nümayişə çıxarılıb",
   "summary": "2010-cu ildə Əbu-Dabidə quraşdırılan Yerdəki ən bahalı yolka qiymətli daş-qaşlarla bəzək verilib. Boyu 13,1 metrə bərabər olan bu ağacın ümumi qiyməti 11 milyon dolları ötüb.",
@@ -14371,20 +14367,19 @@
   "link": "https://news.day.az/azerinews/1883308.html",
   "sensitive": false,
   "card_id": 7158,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261222-174404-03",
   "kind": "news",
   "created": "2026-12-22T13:44:04.718034+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIb_WsqgJ_I4bAgz0YCMp77FgiBsfwsAAJ3LWsblRRYSb36srHUZG5GAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "Ruslara Türkiyə vətəndaşlarına nisbətən daha az Şengen vizası imtinası verilib",
   "summary": "SchengenVisaInfo portalının hesablamalarına görə, 2025-ci ildə ruslara 2,5 dəfə daha az Şengen vizası imtinası verilib. Statistikaya əsasən, rusların imtina göstəricisi 6,38 faiz, Türkiyə vətəndaşlarının isə 14,59 faiz təşkil edib.",
@@ -14406,13 +14401,17 @@
   "link": "https://haqqin.az/newsarchive/402046",
   "sensitive": false,
   "card_id": 7159,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261222-174404-04",
   "kind": "news",
   "created": "2026-12-22T13:44:04.718034+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": false,
   "media": [
    {
@@ -14440,7 +14439,10 @@
   "link": "https://sesqazeti.az/news/politics/1382187.html",
   "sensitive": false,
   "card_id": 7160,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  },
  {
   "id": "20261222-174404-05",
@@ -14482,14 +14484,14 @@
  },
  {
   "created": "2026-12-22T13:54:32.066188+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİN kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib",
   "summary": "Daxili İşlər Nazirliyi internet istifadəçilərinə kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib. Vətəndaşlar saxta saytlar, fişinq keçidləri və saxta zənglərə qarşı diqqətli olmağa çağrılıb.",
   "source_note": "Mənbə: Daxili İşlər Nazirliyi",
   "link": "https://t.me/polisazerbaycan/7274",
   "sensitive": true,
-  "caption": "DİN kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib\n\nDaxili İşlər Nazirliyi internet istifadəçilərinə kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib. İnternetdə saxta saytlar, uduş və hədiyyə vəd edən mesajlar, həmçinin bank əməkdaşları adından edilən zənglər və fişinq keçidləri kiberdələduzluğun əsas üsullarındandır. Dələduzların qurbanı olmamaq üçün şəxsi məlumatları, bank kartının məxfi rekvizitlərini və birdəfəlik təsdiq kodlarını heç kimlə paylaşmamaq tövsiyə olunur. Vətəndaşlardan kibertəhlükəsizlik qaydalarına ciddi riayət etmələri və şübhəli hallarla qarşılaşdıqda dərhal polisə müraciət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Kibercinayətkarlıq #DİN #Kibertəhlükəsizlik #Xəbərdarlıq",
+  "caption": "DİN kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib\n\nDaxili İşlər Nazirliyi internet istifadəçilərinə kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib. İnternetdə saxta saytlar, uduş və hədiyyə vəd edən mesajlar, həmçinin bank əməkdaşları adından edilən zənglər və fişinq keçidləri kiberdələduzluğun əsas üsullarındandır. Dələduzların qurbanı olmamaq üçün şəxsi məlumatları, bank kartının məxfi rekvizitlərini və birdəfəlik təsdiq kodlarını heç kimlə paylaşmamaq tövsiyə olunur. Vətəndaşlardan kibertəhlükəsizlik qaydalarına ciddi riayət etmələri və şübhəli hallarla qarşılaşdıqda dərhal polisə müraciət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/805\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Kibercinayətkarlıq #DİN #Kibertəhlükəsizlik #Xəbərdarlıq",
   "tg_caption": "🚨 Daxili İşlər Nazirliyi internet istifadəçilərinə kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib.\n\nİnternetdən istifadə zamanı saxta saytlar, uduş və hədiyyə vəd edən mesajlar, bank əməkdaşları adından edilən zənglər, fişinq keçidləri və digər kiberdələduzluq üsulları ilə qarşılaşmaq mümkündür. Kiberdələduzların qurbanına çevrilməmək üçün ünvanlanan mesajlara, edilən zənglərə və təqdim olunan keçidlərə qarşı diqqətli olmaq lazımdır.\n\nŞəxsi məlumatları, bank kartının məxfi rekvizitlərini və birdəfəlik təsdiq kodlarını heç kimlə paylaşmamaq tələb olunur. Kibertəhlükəsizlik qaydalarına riayət edin, şübhəli hallarla qarşılaşdıqda isə polisə müraciət edin.",
   "custom_source": "",
   "src_name": "Daxili İşlər Nazirliyi",
@@ -14512,11 +14514,16 @@
     "type": "image",
     "path": "posts/20261222-174404-05-c4.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/805",
+  "published_at": "2026-12-22T14:12:57.097425+00:00",
+  "instagram_id": "18277687768306592",
+  "permalink": "https://www.instagram.com/p/DhQPW7VBwvp/"
  },
  {
   "created": "2026-12-22T13:54:32.066188+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİN kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib",
   "summary": "Daxili İşlər Nazirliyi internet istifadəçilərinə kibercinayətkarlığın geniş yayılmış üsulları barədə xəbərdarlıq edib. Vətəndaşlar saxta saytlar, fişinq keçidləri və saxta zənglərə qarşı diqqətli olmağa çağrılıb.",
@@ -14529,6 +14536,139 @@
   "src_name": "Daxili İşlər Nazirliyi",
   "id": "20261222-174404-05-s",
   "kind": "story",
-  "image": "posts/20261222-174404-05-s.jpg"
+  "image": "posts/20261222-174404-05-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T14:13:08.494162+00:00",
+  "instagram_id": "17993343026890983",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-22T14:13:10.646666+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "İcbari tibbi sığorta üzrə ödəniş limiti 350 min manata qaldırıldı",
+  "summary": "İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədovun imzaladığı qərarla bir büdcə ili ərzində sığorta ödənişlərinin məbləği artırılıb.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569166/icbari-tibbi-sigorta-uzre-odenis-limiti-350-min-manata-qaldi.html",
+  "sensitive": false,
+  "caption": "İcbari tibbi sığorta üzrə ödəniş limiti 350 min manata qaldırıldı\n\nİcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədov bu barədə qərar imzalayıb. Qərara əsasən, bir büdcə ili ərzində icbari tibbi sığorta fondunun vəsaiti hesabına həyata keçirilən sığorta ödənişlərinin məbləği 200 min manatdan 350 min manata çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #İcbariTibbiSığorta #Səhiyyə #ƏliƏsədov #NazirlərKabineti",
+  "tg_caption": "🏥 İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədov bu barədə qərar imzalayıb. Qərara əsasən, bir büdcə ili ərzində icbari tibbi sığorta fondunun vəsaiti hesabına həyata keçirilən sığorta ödənişlərinin məbləği 200 min manatdan 350 min manata çatdırılıb.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261222-174404-01-r",
+  "kind": "reel",
+  "video": "20261222-174404-01-r.mp4",
+  "voiceover": "İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədovun imzaladığı qərara əsasən, bir büdcə ili ərzində sığorta ödənişlərinin məbləği 350 min manata çatdırılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIb-2sqgEYcMt9kHdjAB8MpYIc9D6NOAAJyLWsblRRYSW-_wJWO5n2WAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261222-174404-01-r.jpg"
+ },
+ {
+  "created": "2026-12-22T14:13:10.646666+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "İcbari tibbi sığorta üzrə ödəniş limiti 350 min manata qaldırıldı",
+  "summary": "İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədovun imzaladığı qərarla bir büdcə ili ərzində sığorta ödənişlərinin məbləği artırılıb.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569166/icbari-tibbi-sigorta-uzre-odenis-limiti-350-min-manata-qaldi.html",
+  "sensitive": false,
+  "caption": "İcbari tibbi sığorta üzrə ödəniş limiti 350 min manata qaldırıldı\n\nİcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədov bu barədə qərar imzalayıb. Qərara əsasən, bir büdcə ili ərzində icbari tibbi sığorta fondunun vəsaiti hesabına həyata keçirilən sığorta ödənişlərinin məbləği 200 min manatdan 350 min manata çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #İcbariTibbiSığorta #Səhiyyə #ƏliƏsədov #NazirlərKabineti",
+  "tg_caption": "🏥 İcbari tibbi sığorta üzrə xidmətlər zərfində dəyişiklik edilib. Baş nazir Əli Əsədov bu barədə qərar imzalayıb. Qərara əsasən, bir büdcə ili ərzində icbari tibbi sığorta fondunun vəsaiti hesabına həyata keçirilən sığorta ödənişlərinin məbləği 200 min manatdan 350 min manata çatdırılıb.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261222-174404-01-r-st",
+  "kind": "story",
+  "image": "posts/20261222-174404-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-22T14:13:35.309162+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Əbu-Dabidə planetin rekord qiymətə olan Yeni il ağacı nümayişə çıxarılıb",
+  "summary": "2010-cu ildə Əbu-Dabidə quraşdırılan Yerdəki ən bahalı yolka qiymətli daş-qaşlarla bəzək verilib. Boyu 13,1 metrə bərabər olan bu ağacın ümumi qiyməti 11 milyon dolları ötüb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883308.html",
+  "sensitive": false,
+  "caption": "Əbu-Dabidə planetin rekord qiymətə olan Yeni il ağacı nümayişə çıxarılıb\n\nPlanetin ən bahalı yolkası 2010-cu ildə Əbu-Dabinin \"Emirates Palace\" hotelində quraşdırılmışdır. Boyu 13,1 metr təşkil edən şam ağacı brilyant, mirvari, zümrüd və sapfirlərlə bəzədilmişdir. Bütövlükdə ağaca 181 ədəd dəyərli zinət əşyası taxılıb. Ağacın öz dəyəri 10 min dollar ətrafında olsa da, üzərindəki qiymətli bəzəklər səbəbindən onun yekun dəyəri 11 milyon dollardan çox olmuşdur. Bu misilsiz ağac \"Ginnesin Rekordlar Kitabı\"na dünyanın ən bahalı Milad ağacı adı ilə düşüb. Sərgi 2010-cu il dekabrın 16-dan 29-dək sözügedən hotelin foyesində ziyarətçilərə təqdim olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ƏbuDabi #GinnesinRekordları #Yolka #DünyanınƏnBahalı",
+  "tg_caption": "🎄 Yer kürəsinin ən bahalı yolkası 2010-cu ildə Əbu-Dabidəki \"Emirates Palace\" hotelində sərgilənib. Hündürlüyü 13,1 metr olan bu ağac brilyant, mirvari, zümrüd və sapfirlərlə bəzədilmişdir.\n\nÜmumilikdə ağaca 181 qiymətli zinət əşyası bərkidilib. Ağacın şəxsi dəyəri təqribən 10 min dollar olub, lakin bəzək əşyaları ilə birgə ümumi qiyməti 11 milyon dolları keçib.\n\nBu qeyri-adi yolka qiymətli daşlarına görə \"Ginnesin Rekordlar Kitabı\"na dünyanın ən bahalı Milad ağacı kimi adını yazdırıb. Həmin il dekabr ayının 16-dan 29-dək o, hotelin foyesində nümayiş olunub.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261222-174404-02-r",
+  "kind": "reel",
+  "video": "20261222-174404-02-r.mp4",
+  "voiceover": "Yer kürəsinin ən bahalı yolkası 2010-cu ildə Əbu-Dabidə quraşdırılıb. \"Emirates Palace\" hotelində sərgilənən 13,1 metr boyunda olan ağacın qiyməti 11 milyon dollardan artıq olub. Ağaca 181 qiymətli zinət əşyası taxılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIb_GsqgFqgwiiZjeIgphQzOWyUi-_yAAJ0LWsblRRYSU4-DGkV2ExPAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261222-174404-02-r.jpg"
+ },
+ {
+  "created": "2026-12-22T14:13:35.309162+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Əbu-Dabidə planetin rekord qiymətə olan Yeni il ağacı nümayişə çıxarılıb",
+  "summary": "2010-cu ildə Əbu-Dabidə quraşdırılan Yerdəki ən bahalı yolka qiymətli daş-qaşlarla bəzək verilib. Boyu 13,1 metrə bərabər olan bu ağacın ümumi qiyməti 11 milyon dolları ötüb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883308.html",
+  "sensitive": false,
+  "caption": "Əbu-Dabidə planetin rekord qiymətə olan Yeni il ağacı nümayişə çıxarılıb\n\nPlanetin ən bahalı yolkası 2010-cu ildə Əbu-Dabinin \"Emirates Palace\" hotelində quraşdırılmışdır. Boyu 13,1 metr təşkil edən şam ağacı brilyant, mirvari, zümrüd və sapfirlərlə bəzədilmişdir. Bütövlükdə ağaca 181 ədəd dəyərli zinət əşyası taxılıb. Ağacın öz dəyəri 10 min dollar ətrafında olsa da, üzərindəki qiymətli bəzəklər səbəbindən onun yekun dəyəri 11 milyon dollardan çox olmuşdur. Bu misilsiz ağac \"Ginnesin Rekordlar Kitabı\"na dünyanın ən bahalı Milad ağacı adı ilə düşüb. Sərgi 2010-cu il dekabrın 16-dan 29-dək sözügedən hotelin foyesində ziyarətçilərə təqdim olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ƏbuDabi #GinnesinRekordları #Yolka #DünyanınƏnBahalı",
+  "tg_caption": "🎄 Yer kürəsinin ən bahalı yolkası 2010-cu ildə Əbu-Dabidəki \"Emirates Palace\" hotelində sərgilənib. Hündürlüyü 13,1 metr olan bu ağac brilyant, mirvari, zümrüd və sapfirlərlə bəzədilmişdir.\n\nÜmumilikdə ağaca 181 qiymətli zinət əşyası bərkidilib. Ağacın şəxsi dəyəri təqribən 10 min dollar olub, lakin bəzək əşyaları ilə birgə ümumi qiyməti 11 milyon dolları keçib.\n\nBu qeyri-adi yolka qiymətli daşlarına görə \"Ginnesin Rekordlar Kitabı\"na dünyanın ən bahalı Milad ağacı kimi adını yazdırıb. Həmin il dekabr ayının 16-dan 29-dək o, hotelin foyesində nümayiş olunub.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261222-174404-02-r-st",
+  "kind": "story",
+  "image": "posts/20261222-174404-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-22T14:14:07.766704+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Ruslara Türkiyə vətəndaşlarına nisbətən daha az Şengen vizası imtinası verilib",
+  "summary": "SchengenVisaInfo portalının hesablamalarına görə, 2025-ci ildə ruslara 2,5 dəfə daha az Şengen vizası imtinası verilib. Statistikaya əsasən, rusların imtina göstəricisi 6,38 faiz, Türkiyə vətəndaşlarının isə 14,59 faiz təşkil edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402046",
+  "sensitive": false,
+  "caption": "Ruslara Türkiyə vətəndaşlarına nisbətən daha az Şengen vizası imtinası verilib\n\nHesablamalara əsasən, 2025-ci ildə rusların yalnız 6,38 faizinə viza verilməyib. Türkiyə vətəndaşları üçün isə bu göstərici 14,59 faizə bərabər olub. Ümumilikdə, qlobal miqyasda orta imtina payı 14,65 faiz təşkil edib. Avropa İttifaqına daxil olan 22 ölkədən 18-i türklərə ruslardan daha çox viza imtinası verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ŞengenVizası #Avropaİttifaqı #Səyahət #Viza",
+  "tg_caption": "🌍 SchengenVisaInfo portalının hesablamalarına görə, Rusiya vətəndaşlarına Şengen vizasının verilməsindən Türkiyə vətəndaşlarına nisbətən 2,5 dəfə daha az imtina edilib.\n\nStatistikaya əsasən, 2025-ci ildə rusların yalnız 6,38 faizinə vizadan imtina olunub. Türkiyə vətəndaşlarında isə bu göstərici 14,59 faiz təşkil edib. Ümumilikdə dünya üzrə orta imtina payı 14,65 faiz səviyyəsində qeydə alınıb.\n\nMəlumatda bildirilir ki, Avropa İttifaqına daxil olan 22 ölkədən 18-i Türkiyə vətəndaşlarına ruslarla müqayisədə daha çox viza imtinası verib.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261222-174404-03-r",
+  "kind": "reel",
+  "video": "20261222-174404-03-r.mp4",
+  "voiceover": "Rusiya vətəndaşlarına Türkiyə vətəndaşları ilə müqayisədə 2,5 dəfə daha az Şengen vizası imtinası verilib. 2025-ci ildə rusların 6,38 faizinə, türklərin isə 14,59 faizinə viza verilməyib. Avropa İttifaqının 22 ölkəsindən 18-i Türkiyə vətəndaşlarına daha çox imtina edib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIb_WsqgJ_I4bAgz0YCMp77FgiBsfwsAAJ3LWsblRRYSb36srHUZG5GAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261222-174404-03-r.jpg"
+ },
+ {
+  "created": "2026-12-22T14:14:07.766704+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Ruslara Türkiyə vətəndaşlarına nisbətən daha az Şengen vizası imtinası verilib",
+  "summary": "SchengenVisaInfo portalının hesablamalarına görə, 2025-ci ildə ruslara 2,5 dəfə daha az Şengen vizası imtinası verilib. Statistikaya əsasən, rusların imtina göstəricisi 6,38 faiz, Türkiyə vətəndaşlarının isə 14,59 faiz təşkil edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402046",
+  "sensitive": false,
+  "caption": "Ruslara Türkiyə vətəndaşlarına nisbətən daha az Şengen vizası imtinası verilib\n\nHesablamalara əsasən, 2025-ci ildə rusların yalnız 6,38 faizinə viza verilməyib. Türkiyə vətəndaşları üçün isə bu göstərici 14,59 faizə bərabər olub. Ümumilikdə, qlobal miqyasda orta imtina payı 14,65 faiz təşkil edib. Avropa İttifaqına daxil olan 22 ölkədən 18-i türklərə ruslardan daha çox viza imtinası verib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ŞengenVizası #Avropaİttifaqı #Səyahət #Viza",
+  "tg_caption": "🌍 SchengenVisaInfo portalının hesablamalarına görə, Rusiya vətəndaşlarına Şengen vizasının verilməsindən Türkiyə vətəndaşlarına nisbətən 2,5 dəfə daha az imtina edilib.\n\nStatistikaya əsasən, 2025-ci ildə rusların yalnız 6,38 faizinə vizadan imtina olunub. Türkiyə vətəndaşlarında isə bu göstərici 14,59 faiz təşkil edib. Ümumilikdə dünya üzrə orta imtina payı 14,65 faiz səviyyəsində qeydə alınıb.\n\nMəlumatda bildirilir ki, Avropa İttifaqına daxil olan 22 ölkədən 18-i Türkiyə vətəndaşlarına ruslarla müqayisədə daha çox viza imtinası verib.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261222-174404-03-r-st",
+  "kind": "story",
+  "image": "posts/20261222-174404-03-r-st.jpg"
  }
 ]
