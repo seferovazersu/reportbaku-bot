@@ -13154,7 +13154,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 13,
+  "count": 16,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14430,14 +14430,14 @@
  },
  {
   "created": "2026-12-22T02:51:33.631638+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Quba rayonunda gənclərə narkotiklərin təhlükələri izah olunub",
   "summary": "Azərbaycan Dövlət Pedaqoji Universitetinin Quba filialında gənclərin qatıldığı maarifləndirici toplantı gerçəkləşib. İclasda narkotik maddələrin mənfi təsirləri və asılılıqla mübarizə yolları ətrafında fikir mübadiləsi aparılıb.",
   "source_note": "Mənbə: AZƏRTAC",
   "link": "https://azertag.az/xeber/qubada_gencler_narkotikden_istifadenin_fesadlari_barede_melumatlandiriliblar-4562412",
   "sensitive": false,
-  "caption": "Quba rayonunda gənclərə narkotiklərin təhlükələri izah olunub\n\nAzərbaycan Dövlət Pedaqoji Universitetinin Quba filialında gənclərin cəlb olunması ilə maarifləndirici toplantı təşkil edilib. Görüş zamanı tələbələrə psixoaktiv maddələrin orqanizmə vurduğu ziyan, həmçinin rəqəmsal platformalarda narkotik təhlükələri haqqında ətraflı izahat verilib. Yekunda fəal iştirak edən gənclərə sertifikatlar verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Quba #Maarifləndirmə #Gənclər #SağlamGənclik",
+  "caption": "Quba rayonunda gənclərə narkotiklərin təhlükələri izah olunub\n\nAzərbaycan Dövlət Pedaqoji Universitetinin Quba filialında gənclərin cəlb olunması ilə maarifləndirici toplantı təşkil edilib. Görüş zamanı tələbələrə psixoaktiv maddələrin orqanizmə vurduğu ziyan, həmçinin rəqəmsal platformalarda narkotik təhlükələri haqqında ətraflı izahat verilib. Yekunda fəal iştirak edən gənclərə sertifikatlar verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/796\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Quba #Maarifləndirmə #Gənclər #SağlamGənclik",
   "tg_caption": "📚 Qubada gənclərin iştirakı ilə narkotiklərin zərərlərinə həsr olunan maarifləndirici toplantı baş tutub.\n\nAzərbaycan Dövlət Pedaqoji Universitetinin Quba filialındakı tədbirdə müvafiq qurumların təmsilçiləri də qatılıblar. Görüş müddətində gənclərə psixoaktiv maddələrin mahiyyəti, asılılığın yaranma mərhələləri və qanunvericiliyin qaydaları çatdırılıb. Eyni zamanda internet məkanında və sosial şəbəkələrdə həyata keçirilən gizli təsirlər barədə xəbərdarlıq edilib. Sonda tələbələrə təbliğat xarakterli yeni materiallar paylanılıb, fəallıq göstərən gənclər isə sertifikatlarla mükafatlandırılıblar.",
   "custom_source": "",
   "src_name": "AZƏRTAC",
@@ -14488,11 +14488,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261222-064459-01-r.jpg"
+  "cover": "20261222-064459-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/796",
+  "published_at": "2026-12-22T02:55:52.934131+00:00",
+  "instagram_id": "18163254328509423",
+  "permalink": "https://www.instagram.com/reel/DhPB1EHAuiq/"
  },
  {
   "created": "2026-12-22T02:51:33.631638+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Quba rayonunda gənclərə narkotiklərin təhlükələri izah olunub",
   "summary": "Azərbaycan Dövlət Pedaqoji Universitetinin Quba filialında gənclərin qatıldığı maarifləndirici toplantı gerçəkləşib. İclasda narkotik maddələrin mənfi təsirləri və asılılıqla mübarizə yolları ətrafında fikir mübadiləsi aparılıb.",
@@ -14505,18 +14510,22 @@
   "src_name": "AZƏRTAC",
   "id": "20261222-064459-01-r-st",
   "kind": "story",
-  "image": "posts/20261222-064459-01-r-st.jpg"
+  "image": "posts/20261222-064459-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T02:56:06.925171+00:00",
+  "instagram_id": "18203373157390783",
+  "permalink": ""
  },
  {
   "created": "2026-12-22T02:52:29.693462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukraynada 2027-ci ildən bəzi peşə sahibləri üçün ictimai nəqliyyat pulsuz olacaq",
   "summary": "Ukraynada 2027-ci ilin aprelindən bir sıra kateqoriyalara aid vətəndaşlar bütün nəqliyyat növlərindən ödənişsiz istifadə edə biləcəklər. Bunu ölkə Prezidenti Volodimir Zelenski bildirib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/europe/ukraynada-bir-sira-pese-sahibleri-ucun-ictimai-neqliyyat-pulsuz-olacaq-1024822",
   "sensitive": false,
-  "caption": "Ukraynada 2027-ci ildən bəzi peşə sahibləri üçün ictimai nəqliyyat pulsuz olacaq\n\nUkraynada 2027-ci ilin aprel ayından etibarən bir sıra kateqoriyalara aid vətəndaşlar bütün nəqliyyat növlərindən ödənişsiz istifadə edə biləcəklər. Bu barədə Ukrayna Prezidenti Volodimir Zelenski məlumat verib. Onun sözlərinə görə, güzəştlərin müəllimlərə, həkimlərə, energetika sahəsinin əməkdaşlarına, hərbçilərə və fövqəladə hallar xidmətlərinin işçilərinə şamil edilməsi nəzərdə tutulur. Zelenski aprel ayınadək mühüm peşə sahiblərinə ünvanlı dəstək göstərilməsi üçün şəffaf sistemin hazırlanmasının vacibliyini vurğulayıb. Ukrayna Prezidenti güzəştlərin yalnız müəyyən marşrutlarda deyil, ölkənin bütün ərazisində tətbiq edilməli olduğunu qeyd edib. O, bu sosial proqramın vətəndaşlar üçün böyük əhəmiyyət daşıdığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #VolodimirZelenski #İctimaiNəqliyyat #Güzəşt",
+  "caption": "Ukraynada 2027-ci ildən bəzi peşə sahibləri üçün ictimai nəqliyyat pulsuz olacaq\n\nUkraynada 2027-ci ilin aprel ayından etibarən bir sıra kateqoriyalara aid vətəndaşlar bütün nəqliyyat növlərindən ödənişsiz istifadə edə biləcəklər. Bu barədə Ukrayna Prezidenti Volodimir Zelenski məlumat verib. Onun sözlərinə görə, güzəştlərin müəllimlərə, həkimlərə, energetika sahəsinin əməkdaşlarına, hərbçilərə və fövqəladə hallar xidmətlərinin işçilərinə şamil edilməsi nəzərdə tutulur. Zelenski aprel ayınadək mühüm peşə sahiblərinə ünvanlı dəstək göstərilməsi üçün şəffaf sistemin hazırlanmasının vacibliyini vurğulayıb. Ukrayna Prezidenti güzəştlərin yalnız müəyyən marşrutlarda deyil, ölkənin bütün ərazisində tətbiq edilməli olduğunu qeyd edib. O, bu sosial proqramın vətəndaşlar üçün böyük əhəmiyyət daşıdığını bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/797\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Ukrayna #VolodimirZelenski #İctimaiNəqliyyat #Güzəşt",
   "tg_caption": "🇺🇦 Ukraynada 2027-ci ilin aprelindən bir sıra kateqoriyalara aid vətəndaşlar bütün nəqliyyat növlərindən ödənişsiz istifadə edə biləcəklər.\n\nBunu Ukrayna Prezidenti Volodimir Zelenski bildirib. Onun sözlərinə görə, güzəştlərin müəllimlərə, həkimlərə, energetika sahəsinin əməkdaşlarına, hərbçilərə və fövqəladə hallar xidmətlərinin işçilərinə şamil edilməsi nəzərdə tutulur.\n\nZelenski aprel ayınadək mühüm peşə sahiblərinə ünvanlı dəstək göstərilməsi üçün şəffaf sistemin hazırlanmasının vacibliyini vurğulayıb. Dövlət başçısı güzəştlərin yalnız müəyyən marşrutlarda deyil, ölkənin bütün ərazisində tətbiq edilməli olduğunu qeyd edib. O, bu sosial proqramın vətəndaşlar üçün böyük əhəmiyyət daşıdığını bildirib.",
   "custom_source": "",
   "src_name": "APA",
@@ -14531,11 +14540,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261222-064459-02-r.jpg"
+  "cover": "20261222-064459-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/797",
+  "published_at": "2026-12-22T02:56:49.951138+00:00",
+  "instagram_id": "17902657005512184",
+  "permalink": "https://www.instagram.com/reel/DhPB8aGpWks/"
  },
  {
   "created": "2026-12-22T02:52:29.693462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ukraynada 2027-ci ildən bəzi peşə sahibləri üçün ictimai nəqliyyat pulsuz olacaq",
   "summary": "Ukraynada 2027-ci ilin aprelindən bir sıra kateqoriyalara aid vətəndaşlar bütün nəqliyyat növlərindən ödənişsiz istifadə edə biləcəklər. Bunu ölkə Prezidenti Volodimir Zelenski bildirib.",
@@ -14548,18 +14562,22 @@
   "src_name": "APA",
   "id": "20261222-064459-02-r-st",
   "kind": "story",
-  "image": "posts/20261222-064459-02-r-st.jpg"
+  "image": "posts/20261222-064459-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T02:57:03.755998+00:00",
+  "instagram_id": "18175681651478941",
+  "permalink": ""
  },
  {
   "created": "2026-12-22T02:52:54.628227+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Ofis işçiləri sağlamlığı qorumaq üçün hansı qaydalara əməl etməlidir",
   "summary": "Ortoped Andrey Litvinenko ofis işçilərinə hərəkətsizliyin qarşısını almaq üçün qısa fasilələr verməyi məsləhət görüb. Həkim hər 30-40 dəqiqədən bir gəzməyi və sadə fiziki hərəkətlər etməyi tövsiyə edib.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1883129.html",
   "sensitive": false,
-  "caption": "Ofis işçiləri sağlamlığı qorumaq üçün hansı qaydalara əməl etməlidir\n\nUzun müddət masa arxasında oturmaq insan sağlamlığına mənfi təsir göstərə bilər. Ortoped Andrey Litvinenko ofisdə çalışan şəxslərə hərəkətsizliyin fəsadlarından qorunmaq üçün iş rejimində qısa fasilələrə yer ayırmağı tövsiyə edib. Həkimin sözlərinə görə, hər 30-40 dəqiqədən bir 5-10 dəqiqəlik fasilə vermək, ayağa qalxıb gəzmək faydalıdır. Çölə çıxmaq imkanı olmadıqda yüngül gimnastika etmək, su içmək və telefonla danışarkən ayaqüstə gəzmək məsləhət görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ofis #idman #həkimtövsiyəsi",
+  "caption": "Ofis işçiləri sağlamlığı qorumaq üçün hansı qaydalara əməl etməlidir\n\nUzun müddət masa arxasında oturmaq insan sağlamlığına mənfi təsir göstərə bilər. Ortoped Andrey Litvinenko ofisdə çalışan şəxslərə hərəkətsizliyin fəsadlarından qorunmaq üçün iş rejimində qısa fasilələrə yer ayırmağı tövsiyə edib. Həkimin sözlərinə görə, hər 30-40 dəqiqədən bir 5-10 dəqiqəlik fasilə vermək, ayağa qalxıb gəzmək faydalıdır. Çölə çıxmaq imkanı olmadıqda yüngül gimnastika etmək, su içmək və telefonla danışarkən ayaqüstə gəzmək məsləhət görülür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/798\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ofis #idman #həkimtövsiyəsi",
   "tg_caption": "🏥 Ofis şəraitində uzun müddət masa arxasında oturmaq sağlamlığa mənfi təsir göstərə bilər. Ortoped Andrey Litvinenko hərəkətsizliyin fəsadlarından qorunmaq üçün iş rejimində qısa idman fasilələrinə yer ayırmağı tövsiyə edib.\n\nMütəxəssis hər 30-40 dəqiqədən bir 5-10 dəqiqəlik fasilə verməyi, ayağa qalxıb gəzməyi və sadə fiziki hərəkətlər etməyi vacib sayıb. Çölə çıxmaq imkanı olmadıqda yüngül gimnastika ilə məşğul olmaq və mütəmadi su içmək məsləhət görülür. Həmçinin telefonla danışarkən ayaqüstə dayanmaq, gəzmək və dabanlardan barmaq uclarına qalxıb-enmə hərəkətlərini yerinə yetirmək qan dövranını dəstəkləyir.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -14574,11 +14592,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261222-064459-03-r.jpg"
+  "cover": "20261222-064459-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/798",
+  "published_at": "2026-12-22T02:58:13.723136+00:00",
+  "instagram_id": "17934430233440371",
+  "permalink": "https://www.instagram.com/reel/DhPCGN8guCr/"
  },
  {
   "created": "2026-12-22T02:52:54.628227+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Ofis işçiləri sağlamlığı qorumaq üçün hansı qaydalara əməl etməlidir",
   "summary": "Ortoped Andrey Litvinenko ofis işçilərinə hərəkətsizliyin qarşısını almaq üçün qısa fasilələr verməyi məsləhət görüb. Həkim hər 30-40 dəqiqədən bir gəzməyi və sadə fiziki hərəkətlər etməyi tövsiyə edib.",
@@ -14591,7 +14614,11 @@
   "src_name": "Day.az",
   "id": "20261222-064459-03-r-st",
   "kind": "story",
-  "image": "posts/20261222-064459-03-r-st.jpg"
+  "image": "posts/20261222-064459-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T02:58:28.412753+00:00",
+  "instagram_id": "17879754606593507",
+  "permalink": ""
  },
  {
   "created": "2026-12-22T02:53:40.588367+00:00",
