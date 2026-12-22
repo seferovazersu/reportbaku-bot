@@ -14388,5 +14388,38 @@
   "published_at": "2026-12-22T18:02:16.060985+00:00",
   "instagram_id": "17962831266335618",
   "permalink": ""
+ },
+ {
+  "id": "20261222-220500-u",
+  "kind": "news",
+  "created": "2026-12-22T18:05:00.242663+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Goranboyda qadın baldızının evindən ümumilikdə 29 500 dollar (50 150 manat) pul oğurlayıb.\n\n▪️ Qadın baldızının evini yığışdırarkən saxlanc yerində pul görüb və hər dəfə köməyə gedəndə oradan müəyyən məbləğdə pul götürüb.\n\n▪️ Oğurluq üzə çıxdıqdan sonra baldızı polisə müraciət edib və qadın saxlanılıb.\n\n⚖️ Məhkəmənin hökmü ilə qadın 5 il müddətinə azadlıqdan məhrum edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcJWsqu5fh3IHy3SXhhxwLPzbelqwxAAK3L2sblRRYSbCnWMRuKOwFAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIcJmsqu5dwwzA5JiOQYBzhzdJQTg_YAAK4L2sblRRYSe23xnodmWNHAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Goranboyda qadın baldızının evindən ümumilikdə 29 500 dollar (50 150 manat) pul oğurlayıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Goranboyda qadın baldızının evindən ümumilikdə 29 500 dollar (50 150 manat) pul oğurlayıb.\n\n▪️ Qadın baldızının evini yı",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14383701184178994"
+  ],
+  "card_sent": true
  }
 ]
