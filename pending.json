@@ -14303,5 +14303,31 @@
   "published_at": "2026-12-22T17:29:18.318344+00:00",
   "instagram_id": "18174224857472096",
   "permalink": ""
+ },
+ {
+  "id": "20261222-215742-u",
+  "kind": "news",
+  "created": "2026-12-22T17:57:42.241918+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. FHN-in məlumatına görə, sakinlər təxliyə olunub, xəsarət alan yoxdur.\n\nŞaxta boyunca elektrik naqilləri və sayğaclar yanıb. Alov mənzillərə keçməyib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcH2sque4zPkkivOqgVeYYq7Ats-CQAAKasQAClRRYSSBM0K6b4WQGPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Xırdalanda 16 mərtəbəli yaşayış binasının elektrik şaxtasında baş verən yanğın söndürülüb. FHN-in məlumatına görə, sakin",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
