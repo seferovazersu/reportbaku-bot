@@ -11739,7 +11739,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 25,
+  "count": 26,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14254,14 +14254,14 @@
  },
  {
   "created": "2026-12-22T17:26:49.386733+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "“Azərbaycan gözəli – 2026” müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs olunub",
   "summary": "Nəticəsi ləğv edilən “Azərbaycan gözəli – 2026” Milli Gözəllik Müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs edilib. Onun dələduzluqda günahlandırıldığı bildirilir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "“Azərbaycan gözəli – 2026” müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs olunub\n\nNəticəsi ləğv edilən “Azərbaycan gözəli – 2026” Milli Gözəllik Müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs edilib. Bildirilir ki, o, dələduzluqda günahlandırılır.\n\nXatırladaq ki, Ramiz Alıyev deputat Mehriban Vəliyevanın köməkçisi olub. Adı müsabiqə işində hallanan Ramiz Alıyev deputat köməkçisi vəzifəsindən azad edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AzərbaycanGözəli2026 #RamizAlıyev #Həbs #Xəbərlər",
+  "caption": "“Azərbaycan gözəli – 2026” müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs olunub\n\nNəticəsi ləğv edilən “Azərbaycan gözəli – 2026” Milli Gözəllik Müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs edilib. Bildirilir ki, o, dələduzluqda günahlandırılır.\n\nXatırladaq ki, Ramiz Alıyev deputat Mehriban Vəliyevanın köməkçisi olub. Adı müsabiqə işində hallanan Ramiz Alıyev deputat köməkçisi vəzifəsindən azad edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/812\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #AzərbaycanGözəli2026 #RamizAlıyev #Həbs #Xəbərlər",
   "tg_caption": "🚨 “Azərbaycan gözəli – 2026” Milli Gözəllik Müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs olunub. Bu günlərdə sözügedən müsabiqənin nəticələri ləğv edilmişdi.\n\nBildirilir ki, Ramiz Alıyev dələduzluqda günahlandırılır. Qeyd edək ki, o, əvvəllər deputat Mehriban Vəliyevanın köməkçisi olaraq fəaliyyət göstərib.\n\nAdı rüsvayçı gözəllik müsabiqəsi işində hallandıqdan sonra Ramiz Alıyev deputat köməkçisi vəzifəsindən azad edilib. Hüquq-mühafizə orqanları tərəfindən araşdırmalar davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -14276,11 +14276,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261222-212520-u-r.jpg"
+  "cover": "20261222-212520-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/812",
+  "published_at": "2026-12-22T17:29:06.332895+00:00",
+  "instagram_id": "18183116623447505",
+  "permalink": "https://www.instagram.com/reel/DhQlwtIBjoz/"
  },
  {
   "created": "2026-12-22T17:26:49.386733+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "“Azərbaycan gözəli – 2026” müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs olunub",
   "summary": "Nəticəsi ləğv edilən “Azərbaycan gözəli – 2026” Milli Gözəllik Müsabiqəsinin təşkilatçısı Ramiz Alıyev həbs edilib. Onun dələduzluqda günahlandırıldığı bildirilir.",
@@ -14293,6 +14298,10 @@
   "src_name": "",
   "id": "20261222-212520-u-r-st",
   "kind": "story",
-  "image": "posts/20261222-212520-u-r-st.jpg"
+  "image": "posts/20261222-212520-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-22T17:29:18.318344+00:00",
+  "instagram_id": "18174224857472096",
+  "permalink": ""
  }
 ]
