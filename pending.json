@@ -9816,7 +9816,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 45,
+  "count": 47,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14454,14 +14454,14 @@
  },
  {
   "created": "2026-12-23T19:12:36.421720+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Gəncədə ana və iki övladı dəm qazından zəhərləndi",
   "summary": "Gəncə şəhərindəki fərdi evlərin birində ana və azyaşlı iki uşağı dəm qazından zəhərlənmə əlamətləri ilə xəstəxanaya çatdırılıb. Onların müalicəsi davam etdirilir, səhhətləri isə qənaətbəxş qiymətləndirilir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Gəncədə ana və iki övladı dəm qazından zəhərləndi\n\nGəncədə dəm qazından zəhərlənmə hadisəsi baş verib. Zaur Eminbəyli küçəsində yerləşən yaşayış evlərinin birində ana və iki azyaşlı övladı zəhərlənmə ehtimalı ilə tibb müəssisəsinə nəql olunub. Xəstəxanaya müraciət edənlər 1988-ci il təvəllüdlü Günay Süleymanova, 17 yaşlı N. Məmmədzadə və 15 yaşlı N. Məmmədzadədir. Hazırda onların müalicəsi aparılır, xəstəxanadan verilən məlumata əsasən vəziyyətləri kafidir. Olaya dair araşdırmalara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #dəmqazı #zəhərlənmə #xəbərlər",
+  "caption": "Gəncədə ana və iki övladı dəm qazından zəhərləndi\n\nGəncədə dəm qazından zəhərlənmə hadisəsi baş verib. Zaur Eminbəyli küçəsində yerləşən yaşayış evlərinin birində ana və iki azyaşlı övladı zəhərlənmə ehtimalı ilə tibb müəssisəsinə nəql olunub. Xəstəxanaya müraciət edənlər 1988-ci il təvəllüdlü Günay Süleymanova, 17 yaşlı N. Məmmədzadə və 15 yaşlı N. Məmmədzadədir. Hazırda onların müalicəsi aparılır, xəstəxanadan verilən məlumata əsasən vəziyyətləri kafidir. Olaya dair araşdırmalara start verilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/836\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #dəmqazı #zəhərlənmə #xəbərlər",
   "tg_caption": "🚨 Gəncədə ana və iki övladı dəm qazından zəhərləndi\n\nZaur Eminbəyli küçəsindəki fərdi evlərin birində ana və iki uşağı dəm qazından zəhərlənmə şübhəsi ilə xəstəxanaya qəbul edilib. Zəhərlənən vətəndaşlar 1988-ci il təvəllüdlü Günay Süleymanova, həmçinin 17 yaşlı N. Məmmədzadə və 15 yaşlı N. Məmmədzadədir.\n\nOnların xəstəxanada müalicəsi davam etdirilir və durumlarının kafi olduğu açıqlanıb. Hadisə ilə əlaqədar müvafiq təhqiqatlara başlanılıb.",
   "custom_source": "",
   "src_name": "",
@@ -14476,11 +14476,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-231055-u-r.jpg"
+  "cover": "20261223-231055-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/836",
+  "published_at": "2026-12-23T19:15:17.866035+00:00",
+  "instagram_id": "18118461053259413",
+  "permalink": "https://www.instagram.com/reel/DhTWtTouttf/"
  },
  {
   "created": "2026-12-23T19:12:36.421720+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Gəncədə ana və iki övladı dəm qazından zəhərləndi",
   "summary": "Gəncə şəhərindəki fərdi evlərin birində ana və azyaşlı iki uşağı dəm qazından zəhərlənmə əlamətləri ilə xəstəxanaya çatdırılıb. Onların müalicəsi davam etdirilir, səhhətləri isə qənaətbəxş qiymətləndirilir.",
@@ -14493,18 +14498,22 @@
   "src_name": "",
   "id": "20261223-231055-u-r-st",
   "kind": "story",
-  "image": "posts/20261223-231055-u-r-st.jpg"
+  "image": "posts/20261223-231055-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T19:15:32.936871+00:00",
+  "instagram_id": "17922759993501364",
+  "permalink": ""
  },
  {
   "created": "2026-12-23T19:13:28.077022+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycan ərazidə aparıcı nəqliyyat xidməti satan dövlətə dönüb",
   "summary": "Qarşılıqlı yük daşımalarında yerli şirkətlərin payı 51,06 faiz təşkil edib. Logistika marşrutu Çindən İngiltərəyə qədər 52 dövləti əhatə edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycan ərazidə aparıcı nəqliyyat xidməti satan dövlətə dönüb\n\nAzərbaycan bölgədə əsas nəqliyyat xidməti ixrac edən ölkəyə çevrilib. İkitərəfli yük daşımaları sahəsində yerli daşıyıcıların payı 51,06 faizə yüksəlib. Nəqliyyat istiqamətləri Çindən Böyük Britaniyayadək uzanan 52 ölkəni əhatə edib. Eyni zamanda, \"bir pəncərə\" xidmətləri və rəqəmsallaşma bu işi daha çevik və əlverişli edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Nəqliyyat #İqtisadiyyat #Logistika #YükDaşımaları",
+  "caption": "Azərbaycan ərazidə aparıcı nəqliyyat xidməti satan dövlətə dönüb\n\nAzərbaycan bölgədə əsas nəqliyyat xidməti ixrac edən ölkəyə çevrilib. İkitərəfli yük daşımaları sahəsində yerli daşıyıcıların payı 51,06 faizə yüksəlib. Nəqliyyat istiqamətləri Çindən Böyük Britaniyayadək uzanan 52 ölkəni əhatə edib. Eyni zamanda, \"bir pəncərə\" xidmətləri və rəqəmsallaşma bu işi daha çevik və əlverişli edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/837\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Nəqliyyat #İqtisadiyyat #Logistika #YükDaşımaları",
   "tg_caption": "💰 Azərbaycan bölgədə əsas nəqliyyat xidməti ixrac edən ölkəyə çevrilib. İkitərəfli yük daşımaları sahəsində yerli daşıyıcıların payı 51,06 faizə yüksəlib. Nəqliyyat istiqamətləri Çindən Böyük Britaniyayadək uzanan 52 ölkəni əhatə edib. \"Bir pəncərə\" xidmətləri və rəqəmsallaşma isə bu işi daha çevik və əlverişli edir.",
   "custom_source": "",
   "src_name": "",
@@ -14519,7 +14528,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261223-231056-u-r.jpg"
+  "cover": "20261223-231056-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/837",
+  "published_at": "2026-12-23T19:16:34.417818+00:00",
+  "instagram_id": "18123715516791101",
+  "permalink": "https://www.instagram.com/reel/DhTW0yRh-Wk/"
  },
  {
   "created": "2026-12-23T19:13:28.077022+00:00",
@@ -14537,5 +14551,57 @@
   "id": "20261223-231056-u-r-st",
   "kind": "story",
   "image": "posts/20261223-231056-u-r-st.jpg"
+ },
+ {
+  "id": "20261223-231433-u",
+  "kind": "news",
+  "created": "2026-12-23T19:14:33.805934+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIctWssHSyQGwIVODTpY0apaytjE7NOAAImtwACITlhSXKP8k67zOqpPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261223-231533-u",
+  "kind": "news",
+  "created": "2026-12-23T19:15:33.466688+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti vurub\n\nRusiya 24 saat ərzində Ukraynada Qızıl Xaça məxsus iki obyekti vurub. Söhbət Kiyevdəki ofisdən və Zaporojyedəki icma mərkəzindən gedir.\n\nBu məlumatı Ukraynanın İnsan Hüquqları üzrə Müvəkkili Dmitri Lubinets verib. Onun sözlərinə görə, Kiyevdəki ofisin əməkdaşları vaxtında sığınacağa enə biliblər.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcumssHYgBqAc2URUei3nO4VBSA6IGAAIstwACITlhSdGyuGfhGPYNPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti vurub\n\nRusiya 24 saat ərzində Ukraynada Qız",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti vurub\n\nRusiya 24 saat ərzində Ukraynada Qızıl Xaça məxsus iki obyekti vur",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
