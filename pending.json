@@ -8326,8 +8326,10 @@
   "date": "2026-12-23",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -9900,7 +9902,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 41,
+  "count": 43,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14215,14 +14217,9 @@
   "id": "20261223-213525-04",
   "kind": "news",
   "created": "2026-12-23T17:35:25.995792+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIcm2ssFPzpwQp2JLYBXgQQtQGImRR9AAKWJ2sbITlhSbebDlOWGDN3AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək",
   "summary": "Milli Məclisin deputatı Samir Vəliyev sosial ödənişlərdə artım dinamikasının 2027-ci ildə də davam edəcəyini bildirib. Onun sözlərinə görə, gələn il növbəti sosial paket icra olunacaq.",
@@ -14244,7 +14241,11 @@
   "link": "https://publika.az/news/nida_xeber/654508.html",
   "sensitive": false,
   "card_id": 7317,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261223-223841-u",
@@ -14274,24 +14275,29 @@
  },
  {
   "created": "2026-12-23T18:38:53.711953+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsi yaradılır",
   "summary": "Nazirlər Kabineti Göyçay Rayon İcra Hakimiyyəti başçısının tabeliyində yeni MMC yaradılması haqqında qərar qəbul edib. Sənədə əsasən, müəssisənin işçilərinin say həddi 132 ştat vahidi müəyyənləşdirilib.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569247/goycayda-yeni-menzil-kommunal-teserrufati-muessisesi-yaradil.html",
   "sensitive": false,
-  "caption": "Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsi yaradılır\n\nNazirlər Kabineti Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsinin yaradılması barədə qərar imzalayıb. Qərara əsasən, Göyçay Rayon İcra Hakimiyyəti başçısının tabeliyində \"Göyçay Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC fəaliyyətə başlayacaq. Qurumun işçilərinin say həddi 132 ştat vahidi səviyyəsində müəyyən olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Göyçay #NazirlərKabineti #MKT #Xəbərlər",
+  "caption": "Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsi yaradılır\n\nNazirlər Kabineti Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsinin yaradılması barədə qərar imzalayıb. Qərara əsasən, Göyçay Rayon İcra Hakimiyyəti başçısının tabeliyində \"Göyçay Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC fəaliyyətə başlayacaq. Qurumun işçilərinin say həddi 132 ştat vahidi səviyyəsində müəyyən olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/832\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Göyçay #NazirlərKabineti #MKT #Xəbərlər",
   "tg_caption": "🏛 Nazirlər Kabineti Göyçay Rayon İcra Hakimiyyəti başçısının tabeliyində \"Göyçay Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC-nin yaradılması barədə qərar qəbul edib. Baş nazir Əli Əsədovun imzaladığı qərara əsasən, yeni qurumun işçilərinin say həddi 132 ştat vahidi müəyyənləşdirilib.\n\nSənədə əsasən, cəmiyyətdə ümumi yığıncağın səlahiyyətləri Nazirlər Kabineti, İqtisadiyyat Nazirliyi və Göyçay Rayon İcra Hakimiyyəti arasında bölüşdürülüb. İqtisadiyyat Nazirliyi müəssisənin nizamnaməsinin təsdiqi, nizamnamə kapitalının miqdarının müəyyən olunması və dövlət qeydiyyatına alınması üçün zəruri tədbirlər görməlidir. Göyçay Rayon İcra Hakimiyyəti isə iki ay müddətində nizamnamə və kapital ilə bağlı təkliflərini İqtisadiyyat Nazirliyinə təqdim etməlidir.",
   "custom_source": "",
   "src_name": "Metbuat.az",
   "id": "20261223-213525-01-p",
   "kind": "post",
-  "image": "posts/20261223-213525-01-p.jpg"
+  "image": "posts/20261223-213525-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/832",
+  "published_at": "2026-12-23T18:39:43.514858+00:00",
+  "instagram_id": "17936567895163117",
+  "permalink": "https://www.instagram.com/p/DhTSsB7tGFU/"
  },
  {
   "created": "2026-12-23T18:38:53.711953+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Göyçayda yeni mənzil-kommunal təsərrüfatı müəssisəsi yaradılır",
   "summary": "Nazirlər Kabineti Göyçay Rayon İcra Hakimiyyəti başçısının tabeliyində yeni MMC yaradılması haqqında qərar qəbul edib. Sənədə əsasən, müəssisənin işçilərinin say həddi 132 ştat vahidi müəyyənləşdirilib.",
@@ -14304,24 +14310,33 @@
   "src_name": "Metbuat.az",
   "id": "20261223-213525-01-s",
   "kind": "story",
-  "image": "posts/20261223-213525-01-s.jpg"
+  "image": "posts/20261223-213525-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T18:39:51.810185+00:00",
+  "instagram_id": "17981248347188411",
+  "permalink": ""
  },
  {
   "created": "2026-12-23T18:39:00.804108+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verildiyi daha iki hal müəyyənləşib",
   "summary": "Nazirlər Kabineti yerin təkinin birbaşa danışıqlar yolu ilə verilməsi hallarının siyahısında dəyişiklik edib. Qərara əsasən, daha iki halda yerin təki bu üsulla istifadəyə veriləcək.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/entrepreneurship/yerin-tekinin-birbasa-danisiqlar-yolu-ile-istifadeye-verildiyi-daha-iki-hal-mueyyenlesib-1025484",
   "sensitive": false,
-  "caption": "Yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verildiyi daha iki hal müəyyənləşib\n\nNazirlər Kabineti yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verilməsi hallarının siyahısında dəyişiklik edib. Qərara əsasən, su anbarlarında və ya sututarlarda toplanan çöküntülərdən, eləcə də tunellərin və keçidlərin tikintisi ilə əlaqədar yaranan süxurlardan istifadə edildikdə yerin təki birbaşa veriləcək. Həmçinin işğaldan azad edilmiş ərazilərdə fəaliyyət göstərən sənaye müəssisələrinin tikinti materialları üçün xammala tələbatı yarandığı və İqtisadiyyat Nazirliyinin əsaslandırılmış təklifi olduqda bu üsul tətbiq olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Yerintəki #NazirlərKabineti #İqtisadiyyat",
+  "caption": "Yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verildiyi daha iki hal müəyyənləşib\n\nNazirlər Kabineti yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verilməsi hallarının siyahısında dəyişiklik edib. Qərara əsasən, su anbarlarında və ya sututarlarda toplanan çöküntülərdən, eləcə də tunellərin və keçidlərin tikintisi ilə əlaqədar yaranan süxurlardan istifadə edildikdə yerin təki birbaşa veriləcək. Həmçinin işğaldan azad edilmiş ərazilərdə fəaliyyət göstərən sənaye müəssisələrinin tikinti materialları üçün xammala tələbatı yarandığı və İqtisadiyyat Nazirliyinin əsaslandırılmış təklifi olduqda bu üsul tətbiq olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/833\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Yerintəki #NazirlərKabineti #İqtisadiyyat",
   "tg_caption": "💰 Nazirlər Kabineti yerin təkinin birbaşa danışıqlar yolu ilə istifadəyə verilməsi hallarının siyahısında dəyişiklik edib. \n\nQərara əsasən, su anbarlarında və ya sututarlarda toplanan çöküntülərdən, habelə tunellərin və keçidlərin tikintisi ilə əlaqədar yerin təkindən çıxarılan süxurlardan istifadə olunduqda yerin təki birbaşa danışıqlar yolu ilə veriləcək. \n\nBundan əlavə, işğaldan azad edilmiş ərazilərdə fəaliyyət göstərən sənaye müəssisələrinin tikinti materiallarının istehsalı üçün yararlı mineral xammala tələbatı yarandığı və İqtisadiyyat Nazirliyinin əsaslandırılmış təklifi olduğu təqdirdə bu qayda tətbiq ediləcək. İşğaldan azad olunan bölgələrlə bağlı bu hal 2031-ci il yanvarın 1-dək mümkün olacaq.",
   "custom_source": "",
   "src_name": "APA",
   "id": "20261223-213525-03-p",
   "kind": "post",
-  "image": "posts/20261223-213525-03-p.jpg"
+  "image": "posts/20261223-213525-03-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/833",
+  "published_at": "2026-12-23T18:40:03.343569+00:00",
+  "instagram_id": "18002951349051739",
+  "permalink": "https://www.instagram.com/p/DhTSurwhMiD/"
  },
  {
   "created": "2026-12-23T18:39:00.804108+00:00",
@@ -14339,5 +14354,48 @@
   "id": "20261223-213525-03-s",
   "kind": "story",
   "image": "posts/20261223-213525-03-s.jpg"
+ },
+ {
+  "created": "2026-12-23T18:40:06.730783+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək",
+  "summary": "Milli Məclisin deputatı Samir Vəliyev sosial ödənişlərdə artım dinamikasının 2027-ci ildə də davam edəcəyini bildirib. Onun sözlərinə görə, gələn il növbəti sosial paket icra olunacaq.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/nida_xeber/654508.html",
+  "sensitive": false,
+  "caption": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək\n\nAzərbaycanda sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. Milli Məclisin deputatı Samir Vəliyevin sözlərinə görə, gələn il növbəti sosial paket icra olunacaq. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Sosialİslahat #İqtisadiyyat",
+  "tg_caption": "💰 Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək.\n\nMilli Məclisin deputatı Samir Vəliyev bildirib ki, ölkə Prezidentinin göstərişi ilə gələn il növbəti, 6-cı sosial paket icra olunacaq və sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq. Deputat qeyd edib ki, son illərdə minimum əməkhaqqı, pensiyalar və digər sosial ödənişlərdə əhəmiyyətli artımlar baş verib. Cari ildə dövlət büdcəsində sosialyönümlü xərclər ümumilikdə 17,1 milyard manat nəzərdə tutulub.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261223-213525-04-r",
+  "kind": "reel",
+  "video": "20261223-213525-04-r.mp4",
+  "voiceover": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. Deputat Samir Vəliyev bildirib ki, gələn il növbəti sosial paket icra olunacaq və pensiyalar indeksləşdirilərək artırılacaq.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcm2ssFPzpwQp2JLYBXgQQtQGImRR9AAKWJ2sbITlhSbebDlOWGDN3AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-213525-04-r.jpg"
+ },
+ {
+  "created": "2026-12-23T18:40:06.730783+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək",
+  "summary": "Milli Məclisin deputatı Samir Vəliyev sosial ödənişlərdə artım dinamikasının 2027-ci ildə də davam edəcəyini bildirib. Onun sözlərinə görə, gələn il növbəti sosial paket icra olunacaq.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/nida_xeber/654508.html",
+  "sensitive": false,
+  "caption": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək\n\nAzərbaycanda sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. Milli Məclisin deputatı Samir Vəliyevin sözlərinə görə, gələn il növbəti sosial paket icra olunacaq. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Sosialİslahat #İqtisadiyyat",
+  "tg_caption": "💰 Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək.\n\nMilli Məclisin deputatı Samir Vəliyev bildirib ki, ölkə Prezidentinin göstərişi ilə gələn il növbəti, 6-cı sosial paket icra olunacaq və sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq. Deputat qeyd edib ki, son illərdə minimum əməkhaqqı, pensiyalar və digər sosial ödənişlərdə əhəmiyyətli artımlar baş verib. Cari ildə dövlət büdcəsində sosialyönümlü xərclər ümumilikdə 17,1 milyard manat nəzərdə tutulub.",
+  "custom_source": "",
+  "src_name": "Publika",
+  "id": "20261223-213525-04-r-st",
+  "kind": "story",
+  "image": "posts/20261223-213525-04-r-st.jpg"
  }
 ]
