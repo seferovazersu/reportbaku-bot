@@ -9107,8 +9107,10 @@
   "date": "2026-12-23",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -14809,26 +14811,78 @@
   "id": "20261223-173015-u",
   "kind": "news",
   "created": "2026-12-23T13:30:15.545926+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "SON DƏQİQƏ❗️Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyev bununla bağlı Sərəncam imzalayıb.\n\n🔹 2027-ci il yanvarın 1-dən minimum aylıq əməkhaqqı 500 manat olacaq.\n\n🔹 Minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq.\n\n🔹 Sosial müavinətlərin və təqaüdlərin artırılması ilə bağlı təkliflər üç ay müddətində Prezidentə təqdim ediləcək.\n\n🔹 Dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin tarif maaşları yeni minimum əməkhaqqına uyğunlaşdırılacaq.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı",
+  "summary": "Prezident İlham Əliyevin Sərəncamı ilə Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manat olacaq. Həmçinin minimum pensiya, müavinət və təqaüdlərin artırılması istiqamətində təkliflər hazırlanacaq.",
+  "caption_text": "Prezident İlham Əliyevin imzaladığı Sərəncama əsasən, Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manata qaldırılacaq. Eyni zamanda minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Sosial müavinətlərin və təqaüdlərin artırılması istiqamətində təkliflər üç ay müddətində dövlət başçısına təqdim ediləcək. Bundan əlavə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin tarif maaşları yeni minimum əməkhaqqına uyğunlaşdırılacaq.",
+  "voiceover": "Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manata qaldırılacaq. Prezident İlham Əliyev bununla bağlı Sərəncam imzalayıb. Həmçinin minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Sosial müavinət və təqaüdlərin artırılması ilə bağlı təkliflər də üç ay müddətində təqdim olunacaq.",
+  "hashtags": [
+   "#minimuməməkhaqqı",
+   "#İlhamƏliyev",
+   "#Azərbaycan",
+   "#iqtisadiyyat",
+   "#sosialislahat"
+  ],
+  "highlight": [
+   "minimum əməkhaqqı",
+   "500 manat"
+  ],
+  "source_note": "",
+  "source_title": "SON DƏQİQƏ❗️Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyev bununla bağlı Sərəncam imzalayı",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "💰 Azərbaycanda minimum aylıq əməkhaqqının artırılması ilə bağlı Sərəncam imzalanıb. Prezident İlham Əliyevin qərarına əsasən, 2027-ci il yanvarın 1-dən etibarən ölkədə minimum əməkhaqqı 500 manat məbləğində müəyyən ediləcək. Sənədə əsasən, minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Həmçinin sosial müavinətlərin və təqaüdlərin artırılması məqsədilə müvafiq təkliflər üç ay müddətində Prezidentə təqdim olunacaq. Qərara görə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan şəxslərin tarif maaşları da yeni minimum əməkhaqqı məbləğinə uyğunlaşdırılacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-23T13:44:20.769332+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı",
+  "summary": "Prezident İlham Əliyevin Sərəncamı ilə Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manat olacaq. Həmçinin minimum pensiya, müavinət və təqaüdlərin artırılması istiqamətində təkliflər hazırlanacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyevin imzaladığı Sərəncama əsasən, Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manata qaldırılacaq. Eyni zamanda minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Sosial müavinətlərin və təqaüdlərin artırılması istiqamətində təkliflər üç ay müddətində dövlət başçısına təqdim ediləcək. Bundan əlavə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin tarif maaşları yeni minimum əməkhaqqına uyğunlaşdırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #minimuməməkhaqqı #İlhamƏliyev #sosialislahat",
+  "tg_caption": "💰 Azərbaycanda minimum aylıq əməkhaqqının artırılması ilə bağlı Sərəncam imzalanıb. Prezident İlham Əliyevin qərarına əsasən, 2027-ci il yanvarın 1-dən etibarən ölkədə minimum əməkhaqqı 500 manat məbləğində müəyyən ediləcək. Sənədə əsasən, minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Həmçinin sosial müavinətlərin və təqaüdlərin artırılması məqsədilə müvafiq təkliflər üç ay müddətində Prezidentə təqdim olunacaq. Qərara görə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan şəxslərin tarif maaşları da yeni minimum əməkhaqqı məbləğinə uyğunlaşdırılacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-173015-u-r",
+  "kind": "reel",
+  "video": "20261223-173015-u-r.mp4",
+  "voiceover": "Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manata qaldırılacaq. Prezident İlham Əliyev bununla bağlı Sərəncam imzalayıb. Həmçinin minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Sosial müavinət və təqaüdlərin artırılması ilə bağlı təkliflər də üç ay müddətində təqdim olunacaq.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIcjGsrzKXYYQ2FXLBPWVVmKm68-4-mAALpJWsbITlhSWap92VbsfrLAQADAgADdwADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "SON DƏQİQƏ❗️Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyev b",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261223-173015-u-r.jpg"
+ },
+ {
+  "created": "2026-12-23T13:44:20.769332+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı",
+  "summary": "Prezident İlham Əliyevin Sərəncamı ilə Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manat olacaq. Həmçinin minimum pensiya, müavinət və təqaüdlərin artırılması istiqamətində təkliflər hazırlanacaq.",
   "source_note": "",
-  "source_title": "SON DƏQİQƏ❗️Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyev bununla bağlı Sərəncam imzalayı",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Azərbaycanda minimum əməkhaqqı 500 manata qaldırıldı\n\nPrezident İlham Əliyevin imzaladığı Sərəncama əsasən, Azərbaycanda minimum aylıq əməkhaqqı 2027-ci il yanvarın 1-dən 500 manata qaldırılacaq. Eyni zamanda minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Sosial müavinətlərin və təqaüdlərin artırılması istiqamətində təkliflər üç ay müddətində dövlət başçısına təqdim ediləcək. Bundan əlavə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin tarif maaşları yeni minimum əməkhaqqına uyğunlaşdırılacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #minimuməməkhaqqı #İlhamƏliyev #sosialislahat",
+  "tg_caption": "💰 Azərbaycanda minimum aylıq əməkhaqqının artırılması ilə bağlı Sərəncam imzalanıb. Prezident İlham Əliyevin qərarına əsasən, 2027-ci il yanvarın 1-dən etibarən ölkədə minimum əməkhaqqı 500 manat məbləğində müəyyən ediləcək. Sənədə əsasən, minimum əmək pensiyasının fevralın 1-dən 400 manata çatdırılması ilə bağlı təkliflər hazırlanacaq. Həmçinin sosial müavinətlərin və təqaüdlərin artırılması məqsədilə müvafiq təkliflər üç ay müddətində Prezidentə təqdim olunacaq. Qərara görə, dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan şəxslərin tarif maaşları da yeni minimum əməkhaqqı məbləğinə uyğunlaşdırılacaq.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-173015-u-r-st",
+  "kind": "story",
+  "image": "posts/20261223-173015-u-r-st.jpg"
  }
 ]
