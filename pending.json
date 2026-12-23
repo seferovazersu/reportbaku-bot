@@ -14493,26 +14493,77 @@
   "id": "20261223-233413-u",
   "kind": "news",
   "created": "2026-12-23T19:34:13.880113+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "summary": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Təbrik rəsmi səhifələrdə paylaşılan məlumatda yer alıb.",
+  "caption_text": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Bu barədə məlumat yayımlanıb.",
+  "voiceover": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib.",
+  "hashtags": [
+   "#Prezident",
+   "#İlhamƏliyev",
+   "#ArzuƏliyeva"
+  ],
+  "highlight": [
+   "Arzu Əliyeva",
+   "Prezident İlham Əliyev"
+  ],
+  "source_note": "",
+  "source_title": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Dövlət başçısına ünvanlanan təbrik ictimaiyyətə təqdim olunub.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-23T19:35:06.266617+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "summary": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Təbrik rəsmi səhifələrdə paylaşılan məlumatda yer alıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi\n\nArzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Bu barədə məlumat yayımlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #ArzuƏliyeva",
+  "tg_caption": "🏛 Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Dövlət başçısına ünvanlanan təbrik ictimaiyyətə təqdim olunub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-233413-u-r",
+  "kind": "reel",
+  "video": "20261223-233413-u-r.mp4",
+  "voiceover": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIcxmssIW8n-kjMwtbnPByG9oQEmwLkAAJRtwACITlhSVNgWkFYUfzyPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
+  "cover": "20261223-233413-u-r.jpg"
+ },
+ {
+  "created": "2026-12-23T19:35:06.266617+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
   "headline": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "summary": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Təbrik rəsmi səhifələrdə paylaşılan məlumatda yer alıb.",
   "source_note": "",
-  "source_title": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi\n\nArzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Bu barədə məlumat yayımlanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #ArzuƏliyeva",
+  "tg_caption": "🏛 Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik edib. Dövlət başçısına ünvanlanan təbrik ictimaiyyətə təqdim olunub.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-233413-u-r-st",
+  "kind": "story",
+  "image": "posts/20261223-233413-u-r-st.jpg"
  }
 ]
