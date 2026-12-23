@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 47,
+  "count": 49,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14387,14 +14387,14 @@
  },
  {
   "created": "2026-12-23T19:27:23.410945+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
   "summary": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Şəhidlərdən danışarkən cənabın kövrəlməyi…\n\nŞəhidlərdən danışarkən cənabın kövrəlməyi…\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Şəhidlərdən danışarkən cənabın kövrəlməyi…\n\nŞəhidlərdən danışarkən cənabın kövrəlməyi…\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/838\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
   "custom_source": "",
   "src_name": "",
@@ -14409,11 +14409,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261223-231433-u-r.jpg"
+  "cover": "20261223-231433-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/838",
+  "published_at": "2026-12-23T19:30:28.205288+00:00",
+  "instagram_id": "18125126525084395",
+  "permalink": "https://www.instagram.com/reel/DhTYckuRsx6/"
  },
  {
   "created": "2026-12-23T19:27:23.410945+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
   "summary": "Şəhidlərdən danışarkən cənabın kövrəlməyi…",
@@ -14426,18 +14431,22 @@
   "src_name": "",
   "id": "20261223-231433-u-r-st",
   "kind": "story",
-  "image": "posts/20261223-231433-u-r-st.jpg"
+  "image": "posts/20261223-231433-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T19:30:43.916839+00:00",
+  "instagram_id": "18123524374794560",
+  "permalink": ""
  },
  {
   "created": "2026-12-23T19:28:00.629743+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti atəşə tutub",
   "summary": "Rusiya qüvvələri son 24 saat ərzində Ukraynada Qızıl Xaça aid iki obyekti hədəfə alıb. Hücum nəticəsində Kiyevdəki ofis və Zaporojyedəki icma mərkəzi vurulub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti atəşə tutub\n\nSon 24 saat ərzində Rusiya hərbçiləri Ukrayna ərazisində Beynəlxalq Qızıl Xaç Komitəsinə aid iki mühüm tikilini hədəfə alıblar. Bildirilir ki, raketlər Kiyevdəki nümayəndəliyə və Zaporojye bölgəsindəki icma mərkəzinə dəyib. Ukraynanın İnsan Hüquqları üzrə Müvəkkili Dmitri Lubinets açıqlamasında qeyd edib ki, paytaxt ofisinin işçiləri təhlükəsizlik tədbiri olaraq vaxtında gizli yerə enməyə imkan tapıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #QızılXaç #Kiyev",
+  "caption": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti atəşə tutub\n\nSon 24 saat ərzində Rusiya hərbçiləri Ukrayna ərazisində Beynəlxalq Qızıl Xaç Komitəsinə aid iki mühüm tikilini hədəfə alıblar. Bildirilir ki, raketlər Kiyevdəki nümayəndəliyə və Zaporojye bölgəsindəki icma mərkəzinə dəyib. Ukraynanın İnsan Hüquqları üzrə Müvəkkili Dmitri Lubinets açıqlamasında qeyd edib ki, paytaxt ofisinin işçiləri təhlükəsizlik tədbiri olaraq vaxtında gizli yerə enməyə imkan tapıblar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/839\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #QızılXaç #Kiyev",
   "tg_caption": "🚨 Rusiya son 24 saat ərzində Ukraynada Qızıl Xaça məxsus iki obyekti vurub.\n\nHədəfə alınan obyektlər arasında Kiyevdəki ofis və Zaporojyedəki icma mərkəzi var.\n\nBu barədə Ukraynanın İnsan Hüquqları üzrə Müvəkkili Dmitri Lubinets məlumat verib.\n\nOnun sözlərinə görə, Kiyevdəki ofisin əməkdaşları hücum zamanı vaxtında sığınacağa enməyə müvəffəq olublar.",
   "custom_source": "",
   "src_name": "",
@@ -14452,11 +14461,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261223-231533-u-r.jpg"
+  "cover": "20261223-231533-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/839",
+  "published_at": "2026-12-23T19:31:25.253035+00:00",
+  "instagram_id": "18106687148531392",
+  "permalink": "https://www.instagram.com/reel/DhTYjjBhpKN/"
  },
  {
   "created": "2026-12-23T19:28:00.629743+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Rusiya Ukraynada Qızıl Xaça məxsus iki obyekti atəşə tutub",
   "summary": "Rusiya qüvvələri son 24 saat ərzində Ukraynada Qızıl Xaça aid iki obyekti hədəfə alıb. Hücum nəticəsində Kiyevdəki ofis və Zaporojyedəki icma mərkəzi vurulub.",
@@ -14469,6 +14483,10 @@
   "src_name": "",
   "id": "20261223-231533-u-r-st",
   "kind": "story",
-  "image": "posts/20261223-231533-u-r-st.jpg"
+  "image": "posts/20261223-231533-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T19:31:37.026938+00:00",
+  "instagram_id": "18021889700987425",
+  "permalink": ""
  }
 ]
