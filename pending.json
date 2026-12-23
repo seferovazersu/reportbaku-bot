@@ -15069,26 +15069,70 @@
   "id": "20261224-011146-u",
   "kind": "news",
   "created": "2026-12-23T21:11:46.476674+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIc9mssOIUDyr4mk_Vs5N_DL72wNPY4AALetwACITlhSeqDKvf5aDU4PQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər",
+  "summary": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "caption_text": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "voiceover": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "custom_source": "Mənbə: Xəzərxəbər"
+ },
+ {
+  "created": "2026-12-23T21:12:27.955654+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər",
+  "summary": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər\n\nBinəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər\n\nReportBaku, Xəzərxəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "custom_source": "Mənbə: Xəzərxəbər",
+  "src_name": "Xəzərxəbər",
+  "id": "20261224-011146-u-r",
+  "kind": "reel",
+  "video": "20261224-011146-u-r.mp4",
+  "voiceover": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIc9mssOIUDyr4mk_Vs5N_DL72wNPY4AALetwACITlhSeqDKvf5aDU4PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261224-011146-u-r.jpg"
+ },
+ {
+  "created": "2026-12-23T21:12:27.955654+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər",
+  "summary": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər\n\nBinəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər\n\nReportBaku, Xəzərxəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "custom_source": "Mənbə: Xəzərxəbər",
+  "src_name": "Xəzərxəbər",
+  "id": "20261224-011146-u-r-st",
+  "kind": "story",
+  "image": "posts/20261224-011146-u-r-st.jpg"
  }
 ]
