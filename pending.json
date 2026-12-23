@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 54,
+  "count": 55,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15094,14 +15094,14 @@
  },
  {
   "created": "2026-12-23T21:12:27.955654+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər",
   "summary": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər\n\nBinəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər\n\nReportBaku, Xəzərxəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər\n\nBinəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər\n\nReportBaku, Xəzərxəbər xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/847\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
   "custom_source": "Mənbə: Xəzərxəbər",
   "src_name": "Xəzərxəbər",
@@ -15116,11 +15116,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261224-011146-u-r.jpg"
+  "cover": "20261224-011146-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/847",
+  "published_at": "2026-12-23T21:19:00.899028+00:00",
+  "instagram_id": "18195545701413562",
+  "permalink": "https://www.instagram.com/reel/DhTk1ZZxPKe/"
  },
  {
   "created": "2026-12-23T21:12:27.955654+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək Mənbə: Xəzərxəbər",
   "summary": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
@@ -15133,6 +15138,10 @@
   "src_name": "Xəzərxəbər",
   "id": "20261224-011146-u-r-st",
   "kind": "story",
-  "image": "posts/20261224-011146-u-r-st.jpg"
+  "image": "posts/20261224-011146-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T21:19:11.662268+00:00",
+  "instagram_id": "18020817764751209",
+  "permalink": ""
  }
 ]
