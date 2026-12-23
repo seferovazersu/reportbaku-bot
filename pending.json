@@ -10681,7 +10681,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 39,
+  "count": 40,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14764,24 +14764,29 @@
  },
  {
   "created": "2026-12-23T12:34:27.883470+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tanınmış jurnalist Əliheydər Qasımov vəfat edib",
   "summary": "Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov 69 yaşında dünyasını dəyişib. O, bu gün axşam saatlarında vəfat edib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Tanınmış jurnalist Əliheydər Qasımov vəfat edib\n\nJurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov 69 yaşında dünyasını dəyişib.\n\nƏ.Qasımov bu gün axşam saatlarında vəfat edib.\n\nO, Qafqaz Müsəlmanları İdarəsinin sədri Şeyxülislam Allahşükür Paşazadənin ictimaiyyətlə əlaqələr və ailə problemləri üzrə müavini, fəlsəfə elmləri doktoru Qəmər Cavadlının həyat yoldaşı olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ƏliheydərQasımov #jurnalist",
+  "caption": "Tanınmış jurnalist Əliheydər Qasımov vəfat edib\n\nJurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov 69 yaşında dünyasını dəyişib.\n\nƏ.Qasımov bu gün axşam saatlarında vəfat edib.\n\nO, Qafqaz Müsəlmanları İdarəsinin sədri Şeyxülislam Allahşükür Paşazadənin ictimaiyyətlə əlaqələr və ailə problemləri üzrə müavini, fəlsəfə elmləri doktoru Qəmər Cavadlının həyat yoldaşı olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/830\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ƏliheydərQasımov #jurnalist",
   "tg_caption": "🚨 Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov dünyasını dəyişib. 69 yaşlı Ə.Qasımov bu gün axşam saatlarında vəfat edib.\n\nQeyd edək ki, o, Qafqaz Müsəlmanları İdarəsinin sədri Şeyxülislam Allahşükür Paşazadənin ictimaiyyətlə əlaqələr və ailə problemləri üzrə müavini, fəlsəfə elmləri doktoru Qəmər Cavadlının həyat yoldaşı olub.",
   "custom_source": "",
   "src_name": "",
   "id": "20261223-162552-u-p",
   "kind": "post",
-  "image": "posts/20261223-162552-u-p.jpg"
+  "image": "posts/20261223-162552-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/830",
+  "published_at": "2026-12-23T13:04:50.025415+00:00",
+  "instagram_id": "17925433131244354",
+  "permalink": "https://www.instagram.com/p/DhSsXLKQ1QN/"
  },
  {
   "created": "2026-12-23T12:34:27.883470+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tanınmış jurnalist Əliheydər Qasımov vəfat edib",
   "summary": "Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov 69 yaşında dünyasını dəyişib. O, bu gün axşam saatlarında vəfat edib.",
@@ -14794,6 +14799,10 @@
   "src_name": "",
   "id": "20261223-162552-u-s",
   "kind": "story",
-  "image": "posts/20261223-162552-u-s.jpg"
+  "image": "posts/20261223-162552-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T13:04:57.960937+00:00",
+  "instagram_id": "17915760207309007",
+  "permalink": ""
  }
 ]
