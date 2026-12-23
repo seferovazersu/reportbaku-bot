@@ -9902,7 +9902,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 43,
+  "count": 44,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14366,14 +14366,14 @@
  },
  {
   "created": "2026-12-23T18:40:06.730783+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək",
   "summary": "Milli Məclisin deputatı Samir Vəliyev sosial ödənişlərdə artım dinamikasının 2027-ci ildə də davam edəcəyini bildirib. Onun sözlərinə görə, gələn il növbəti sosial paket icra olunacaq.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/nida_xeber/654508.html",
   "sensitive": false,
-  "caption": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək\n\nAzərbaycanda sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. Milli Məclisin deputatı Samir Vəliyevin sözlərinə görə, gələn il növbəti sosial paket icra olunacaq. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Sosialİslahat #İqtisadiyyat",
+  "caption": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək\n\nAzərbaycanda sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. Milli Məclisin deputatı Samir Vəliyevin sözlərinə görə, gələn il növbəti sosial paket icra olunacaq. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/834\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Sosialİslahat #İqtisadiyyat",
   "tg_caption": "💰 Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək.\n\nMilli Məclisin deputatı Samir Vəliyev bildirib ki, ölkə Prezidentinin göstərişi ilə gələn il növbəti, 6-cı sosial paket icra olunacaq və sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək. O cümlədən 1,1 milyon insanı əhatə edən pensiyaların növbəti ilin əvvəlindən indeksləşdirilərək artırılması təmin olunacaq. Deputat qeyd edib ki, son illərdə minimum əməkhaqqı, pensiyalar və digər sosial ödənişlərdə əhəmiyyətli artımlar baş verib. Cari ildə dövlət büdcəsində sosialyönümlü xərclər ümumilikdə 17,1 milyard manat nəzərdə tutulub.",
   "custom_source": "",
   "src_name": "Publika",
@@ -14388,11 +14388,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-213525-04-r.jpg"
+  "cover": "20261223-213525-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/834",
+  "published_at": "2026-12-23T18:42:36.209260+00:00",
+  "instagram_id": "18141665938749296",
+  "permalink": "https://www.instagram.com/reel/DhTS-MSh2uT/"
  },
  {
   "created": "2026-12-23T18:40:06.730783+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Sosial ödənişlərdə artım dinamikası 2027-ci ildə də davam edəcək",
   "summary": "Milli Məclisin deputatı Samir Vəliyev sosial ödənişlərdə artım dinamikasının 2027-ci ildə də davam edəcəyini bildirib. Onun sözlərinə görə, gələn il növbəti sosial paket icra olunacaq.",
@@ -14405,7 +14410,11 @@
   "src_name": "Publika",
   "id": "20261223-213525-04-r-st",
   "kind": "story",
-  "image": "posts/20261223-213525-04-r-st.jpg"
+  "image": "posts/20261223-213525-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T18:42:49.342186+00:00",
+  "instagram_id": "18393894007233835",
+  "permalink": ""
  },
  {
   "created": "2026-12-23T18:41:09.598975+00:00",
