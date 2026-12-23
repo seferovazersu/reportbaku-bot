@@ -9107,10 +9107,8 @@
   "date": "2026-12-23",
   "warn80": false,
   "warn100": false,
-  "count": 5,
-  "by": {
-   "reel": 5
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14649,26 +14647,104 @@
   "id": "20261223-161458-u",
   "kind": "news",
   "created": "2026-12-23T12:14:58.331847+00:00",
+  "status": "built",
+  "custom": true,
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib",
+  "summary": "Rüşvət iddiaları ilə gündəmə gələn 316 nömrəli məktəbin rəhbəri Yasin Quliyev tutduğu postdan azad olunub. Hələlik bu hadisə ətrafında əlavə detallar verilmir.",
+  "caption_text": "Rüşvət müəmması ilə adı çəkilən 316 nömrəli təhsil müəssisəsinin direktoru Yasin Quliyev vəzifəsindən uzaqlaşıb. Yayılan məlumatlarda onun öz ərizəsi ilə ayrıldığı qeyd olunur. Bu durum ictimaiyyətdə geniş müzakirələrə yol açıb.",
+  "voiceover": "Rüşvət qalmaqalında adı keçən 316 nömrəli məktəbin direktoru Yasin Quliyev istefa ərizəsi verib. O, artıq rəhbər vəzifəsini icra etmir.",
+  "hashtags": [
+   "#məktəb",
+   "#direktor",
+   "#istehfa",
+   "#təhsil"
+  ],
+  "highlight": [
+   "Yasin Quliyev",
+   "316 nömrəli məktəb"
+  ],
+  "source_note": "",
+  "source_title": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Rüşvət iddialarında adı hallanan 316 nömrəli məktəbin rəhbəri Yasin Quliyev vəzifəsini tərk edib. Məktəb direktoru postundan ayrılıb. Baş verənlərlə əlaqədar hələlik hər hansı açıqlama yayılmayıb. Təhsil ocağındakı bu olay diqqət mərkəzində qalmaqdadır.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261223-162552-u",
+  "kind": "news",
+  "created": "2026-12-23T12:25:52.475016+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "raw_text": "Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov dünyasını dəyişib.\n\n69 yaşlı Ə.Qasımov bu gün axşam saatlarında vəfat edib.\n\nO, Qafqaz Müsəlmanları İdarəsinin sədri Şeyxülislam Allahşükür Paşazadənin ictimaiyyətlə əlaqələr və ailə problemləri üzrə müavini, fəlsəfə elmləri doktoru Qəmər Cavadlının həyat yoldaşı olub.",
   "media": [
    {
-    "file_id": "BAACAgIAAxkBAAIcfGsrtK8Gyyf4L81QAy6tiILAL2-ZAAIwqQAClRRgSTTM5OdA98k2PQQ",
-    "type": "video"
+    "file_id": "AgACAgIAAxkBAAIchGsrvcOxpniP1mME-jOimCZ59aNxAALPKGsblRRgSdp6UhNhDUUEAQADAgADeQADPQQ",
+    "type": "photo"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa veri",
+  "headline": "Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov dünyasını dəyişib.\n\n69 yaşlı ",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
-  "source_title": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "source_title": "Jurnalist, ssenarist və reklam mütəxəssisi Əliheydər Qasımov dünyasını dəyişib.\n\n69 yaşlı Ə.Qasımov bu gün axşam saatlar",
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-23T12:27:02.581141+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib",
+  "summary": "Rüşvət iddiaları ilə gündəmə gələn 316 nömrəli məktəbin rəhbəri Yasin Quliyev tutduğu postdan azad olunub. Hələlik bu hadisə ətrafında əlavə detallar verilmir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib\n\nRüşvət müəmması ilə adı çəkilən 316 nömrəli təhsil müəssisəsinin direktoru Yasin Quliyev vəzifəsindən uzaqlaşıb. Yayılan məlumatlarda onun öz ərizəsi ilə ayrıldığı qeyd olunur. Bu durum ictimaiyyətdə geniş müzakirələrə yol açıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məktəb #direktor #istehfa #təhsil",
+  "tg_caption": "🚨 Rüşvət iddialarında adı hallanan 316 nömrəli məktəbin rəhbəri Yasin Quliyev vəzifəsini tərk edib. Məktəb direktoru postundan ayrılıb. Baş verənlərlə əlaqədar hələlik hər hansı açıqlama yayılmayıb. Təhsil ocağındakı bu olay diqqət mərkəzində qalmaqdadır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-161458-u-r",
+  "kind": "reel",
+  "video": "20261223-161458-u-r.mp4",
+  "voiceover": "Rüşvət qalmaqalında adı keçən 316 nömrəli məktəbin direktoru Yasin Quliyev istefa ərizəsi verib. O, artıq rəhbər vəzifəsini icra etmir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcfGsrtK8Gyyf4L81QAy6tiILAL2-ZAAIwqQAClRRgSTTM5OdA98k2PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261223-161458-u-r.jpg"
+ },
+ {
+  "created": "2026-12-23T12:27:02.581141+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib",
+  "summary": "Rüşvət iddiaları ilə gündəmə gələn 316 nömrəli məktəbin rəhbəri Yasin Quliyev tutduğu postdan azad olunub. Hələlik bu hadisə ətrafında əlavə detallar verilmir.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib\n\nRüşvət müəmması ilə adı çəkilən 316 nömrəli təhsil müəssisəsinin direktoru Yasin Quliyev vəzifəsindən uzaqlaşıb. Yayılan məlumatlarda onun öz ərizəsi ilə ayrıldığı qeyd olunur. Bu durum ictimaiyyətdə geniş müzakirələrə yol açıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məktəb #direktor #istehfa #təhsil",
+  "tg_caption": "🚨 Rüşvət iddialarında adı hallanan 316 nömrəli məktəbin rəhbəri Yasin Quliyev vəzifəsini tərk edib. Məktəb direktoru postundan ayrılıb. Baş verənlərlə əlaqədar hələlik hər hansı açıqlama yayılmayıb. Təhsil ocağındakı bu olay diqqət mərkəzində qalmaqdadır.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261223-161458-u-r-st",
+  "kind": "story",
+  "image": "posts/20261223-161458-u-r-st.jpg"
  }
 ]
