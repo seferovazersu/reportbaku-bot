@@ -14644,5 +14644,31 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "id": "20261223-161458-u",
+  "kind": "news",
+  "created": "2026-12-23T12:14:58.331847+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcfGsrtK8Gyyf4L81QAy6tiILAL2-ZAAIwqQAClRRgSTTM5OdA98k2PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa veri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
