@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 52,
+  "count": 53,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14917,14 +14917,14 @@
  },
  {
   "created": "2026-12-23T20:44:43.943051+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı",
   "summary": "Türkiyənin \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycanda izlənilməsinə qoyulan məhdudiyyətin səbəbi bəlli olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı\n\nTürkiyənin \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi məlum olub. İddialara görə, sözügedən qadağa Türkiyə tərəfindən deyil, ölkəmizdə fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\n\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək serialların \"YouTube\" platformasındakı yayımının dayandırılmasını tələb ediblər. Həmçinin iddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\n\nReportBaku, Baku.ws xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Yeralt #YouTube #KabelTV #Serial",
+  "caption": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı\n\nTürkiyənin \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi məlum olub. İddialara görə, sözügedən qadağa Türkiyə tərəfindən deyil, ölkəmizdə fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\n\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək serialların \"YouTube\" platformasındakı yayımının dayandırılmasını tələb ediblər. Həmçinin iddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\n\nReportBaku, Baku.ws xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/841\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Yeralt #YouTube #KabelTV #Serial",
   "tg_caption": "📺 Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin arxasında duran səbəblər bəlli olub.\n\nİddialara görə, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib. Bəzi yerli kabel TV operatorları telekanala müraciət edərək serialların \"YouTube\" platformasındakı yayımının dayandırılmasını tələb ediblər.\n\nMəlumatda qeyd olunur ki, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.",
   "custom_source": "Mənbə: Baku.ws",
   "src_name": "Baku.ws",
@@ -14951,11 +14951,16 @@
     "type": "image",
     "path": "posts/20261224-004417-u-c5.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/841",
+  "published_at": "2026-12-23T20:45:49.022046+00:00",
+  "instagram_id": "18099675245679687",
+  "permalink": "https://www.instagram.com/p/DhThHmyhOAG/"
  },
  {
   "created": "2026-12-23T20:44:43.943051+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı",
   "summary": "Türkiyənin \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycanda izlənilməsinə qoyulan məhdudiyyətin səbəbi bəlli olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.",
@@ -14968,6 +14973,10 @@
   "src_name": "Baku.ws",
   "id": "20261224-004417-u-s",
   "kind": "story",
-  "image": "posts/20261224-004417-u-s.jpg"
+  "image": "posts/20261224-004417-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T20:46:01.031679+00:00",
+  "instagram_id": "18138091156796932",
+  "permalink": ""
  }
 ]
