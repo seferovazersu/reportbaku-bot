@@ -14978,5 +14978,31 @@
   "published_at": "2026-12-23T20:46:01.031679+00:00",
   "instagram_id": "18138091156796932",
   "permalink": ""
+ },
+ {
+  "id": "20261224-005958-u",
+  "kind": "news",
+  "created": "2026-12-23T20:59:58.492243+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIc8WssNhqDeOstGrge2yFgkQpnmcmZAALPtwACITlhSTc84bUhOSiIPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
