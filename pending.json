@@ -14621,7 +14621,7 @@
  },
  {
   "created": "2026-12-23T20:07:59.958774+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyevin doğum günüdür",
   "summary": "Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.",
@@ -14634,6 +14634,10 @@
   "src_name": "",
   "id": "20261224-000649-u-s",
   "kind": "story",
-  "image": "posts/20261224-000649-u-s.jpg"
+  "image": "posts/20261224-000649-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T20:08:59.790983+00:00",
+  "instagram_id": "18395391235238879",
+  "permalink": ""
  }
 ]
