@@ -14488,5 +14488,31 @@
   "published_at": "2026-12-23T19:31:37.026938+00:00",
   "instagram_id": "18021889700987425",
   "permalink": ""
+ },
+ {
+  "id": "20261223-233413-u",
+  "kind": "news",
+  "created": "2026-12-23T19:34:13.880113+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcxmssIW8n-kjMwtbnPByG9oQEmwLkAAJRtwACITlhSVNgWkFYUfzyPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Arzu Əliyeva Prezident İlham Əliyevi doğum günü münasibətilə təbrik etdi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
