@@ -14467,5 +14467,57 @@
   "published_at": "2026-12-23T18:44:42.819384+00:00",
   "instagram_id": "17883581466633959",
   "permalink": ""
+ },
+ {
+  "id": "20261223-231055-u",
+  "kind": "news",
+  "created": "2026-12-23T19:10:55.517321+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Gəncədə ana və iki övladı dəm qazından zəhərlənib\n\nGəncədə Zaur Eminbəyli küçəsində yerləşən fərdi yaşayış evlərindən birində ana və iki övladı dəm qazından zəhərlənmə şübhəsi ilə xəstəxanaya yerləşdirilib. Zəhərlənənlər 1988-ci il təvəllüdlü Günay Süleymanova, 17 yaşlı N. Məmmədzadə və 15 yaşlı N. Məmmədzadədir.\n\nOnların müalicəsi davam edir, vəziyyətlərinin kafi olduğu bildirilir. Faktla bağlı araşdırma başlanılıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcr2ssGwQfXASSnYkF8o5NcRKTYh6MAALQJ2sbITlhSVwrZN2zOqItAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Gəncədə ana və iki övladı dəm qazından zəhərlənib\n\nGəncədə Zaur Eminbəyli küçəsində yerləş",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Gəncədə ana və iki övladı dəm qazından zəhərlənib\n\nGəncədə Zaur Eminbəyli küçəsində yerləşən fərdi yaşayış evlərindən bi",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261223-231056-u",
+  "kind": "news",
+  "created": "2026-12-23T19:10:56.158823+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan regionda mühüm nəqliyyat xidməti ixracatçısına çevrilib!\n\n– İkitərəfli yük daşımalarında milli daşıyıcıların bazar payı 51,06%-ə çatıb;\n– Daşıma coğrafiyası Çindən Böyük Britaniyayadək 52 ölkəni əhatə edib.\n\n“Bir pəncərə” xidmətləri və elektronlaşma isə bu prosesi daha sürətli və rahat edir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcsGssHC-sORyolmNHZi7LXOdK8P2lAAIctwACITlhSa83bOBQ-s6TPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan regionda mühüm nəqliyyat xidməti ixracatçısına çevrilib!\n\n– İkitərəfli yük daşı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan regionda mühüm nəqliyyat xidməti ixracatçısına çevrilib!\n\n– İkitərəfli yük daşımalarında milli daşıyıcıların ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
