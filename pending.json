@@ -14730,26 +14730,66 @@
   "id": "20261224-002231-u",
   "kind": "news",
   "created": "2026-12-23T20:22:31.611524+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIc1WssLPS_ZwFnW-vu4b9cb3QBWUSQAAJZKGsbITlhSYi1o7fW6spFAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib",
+  "summary": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini yazıb.",
+  "caption_text": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” sözlərini bildirib.",
+  "voiceover": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” sözlərini yazıb.",
+  "hashtags": [
+   "#LeylaƏliyeva",
+   "#Prezident",
+   "#Təbrik"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Leyla Əliyeva",
+   "Prezident"
+  ],
   "source_note": "",
   "source_title": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🏛 Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini səsləndirib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-23T20:24:20.045783+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib",
+  "summary": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini yazıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib\n\nLeyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” sözlərini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #LeylaƏliyeva #Prezident #Təbrik",
+  "tg_caption": "🏛 Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini səsləndirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-002231-u-p",
+  "kind": "post",
+  "image": "posts/20261224-002231-u-p.jpg"
+ },
+ {
+  "created": "2026-12-23T20:24:20.045783+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib",
+  "summary": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini yazıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib\n\nLeyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” sözlərini bildirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #LeylaƏliyeva #Prezident #Təbrik",
+  "tg_caption": "🏛 Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini səsləndirib.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-002231-u-s",
+  "kind": "story",
+  "image": "posts/20261224-002231-u-s.jpg"
  }
 ]
