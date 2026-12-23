@@ -9104,11 +9104,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-20T18:37:45.009498+00:00",
-  "date": "2026-12-22",
-  "warn80": true,
-  "warn100": true,
-  "count": 0,
-  "by": {},
+  "date": "2026-12-23",
+  "warn80": false,
+  "warn100": false,
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -10681,7 +10683,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 34,
+  "count": 35,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14076,14 +14078,9 @@
   "id": "20261223-090318-04",
   "kind": "news",
   "created": "2026-12-23T05:03:18.363873+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIcWGsrWqRStVGeJ39ZYa0bqN0y9--QAAJvJGsblRRgSRhmSDaNmnebAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "SİYASƏT",
   "headline": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir",
   "summary": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklərlə bağlı qanun layihəsi parlamentin iclasının gündəliyinə daxil edilib. Layihə yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyətin tənzimlənməsini nəzərdə tutur. Müzakirələrdən sonra sənəd birinci oxunuşda təsdiqlənib.",
@@ -14107,28 +14104,37 @@
   "link": "https://xezerxeber.az/az/cemiyyet/yerin-teki-baliqciliq-ve-odenisli-yollara-gore-mesuliyyet-deyisdirilir",
   "sensitive": false,
   "card_id": 7253,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-23T05:23:46.091562+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın bir sıra yollarında avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən sıxlıq olan istiqamətlərin siyahısı açıqlanıb.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/neqliyyat/654389.html",
   "sensitive": false,
-  "caption": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakı şəhərinin bir sıra mərkəzi yollarında, prospekt və şoselərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, intensivlik paytaxtın əsas nəqliyyat qovşaqlarında və istiqamətlərində qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur. Sıxlıq Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti, Tbilisi prospekti və digər əsas küçələrdə, eləcə də \"20 Yanvar\" metro stansiyası istiqamətində yaranıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NİİM #YolHərəkəti #Tıxac",
+  "caption": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb\n\nBakı şəhərinin bir sıra mərkəzi yollarında, prospekt və şoselərində nəqliyyatın hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına əsasən, intensivlik paytaxtın əsas nəqliyyat qovşaqlarında və istiqamətlərində qeydə alınıb. Sürücülərdən yollardakı mövcud vəziyyəti nəzərə almaları xahiş olunur. Sıxlıq Bakı-Sumqayıt şosesi, Ziya Bünyadov prospekti, Heydər Əliyev prospekti, Tbilisi prospekti və digər əsas küçələrdə, eləcə də \"20 Yanvar\" metro stansiyası istiqamətində yaranıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/823\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #NİİM #YolHərəkəti #Tıxac",
   "tg_caption": "🚗 Paytaxtın bir sıra yollarında nəqliyyatın hərəkətində sıxlıq müşahidə olunur.\n\nNəqliyyatı İntellektual İdarəetmə Mərkəzinin yaydığı məlumata görə, paytaxtın əsas küçə və prospektlərində avtomobillərin hərəkət intensivliyi artıb. \n\nSıxlıq qeydə alınan əsas istiqamətlər bunlardır:\n- Bakı-Sumqayıt şosesi, \"20 Yanvar\" metro stansiyası istiqamətində;\n- Alı Mustafa küçəsi, Ziya Bünyadov prospekti istiqamətində;\n- Ziya Bünyadov prospekti, Müzəffər Nərimanov küçəsi ilə kəsişmədən \"20 Yanvar\" metro stansiyası istiqamətində;\n- Heydər Əliyev prospekti, əsas və köməkçi yollar mərkəz istiqamətində;\n- Yusif Səfərov küçəsi, mərkəz istiqamətində;\n- Babək prospekti, mərkəz istiqamətində;\n- Tbilisi prospekti, \"20 Yanvar\" metro stansiyasından mərkəz istiqamətində;\n- 8 Noyabr prospekti, Süleyman Əhmədov küçəsi ilə kəsişmədən mərkəz istiqamətində.",
   "custom_source": "",
   "src_name": "Publika",
   "id": "20261223-090318-01-p",
   "kind": "post",
-  "image": "posts/20261223-090318-01-p.jpg"
+  "image": "posts/20261223-090318-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/823",
+  "published_at": "2026-12-23T05:24:26.317628+00:00",
+  "instagram_id": "17964908589270177",
+  "permalink": "https://www.instagram.com/p/DhR3rH9hCyN/"
  },
  {
   "created": "2026-12-23T05:23:46.091562+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakının əsas küçə və prospektlərində nəqliyyatın hərəkətində sıxlıq yaranıb",
   "summary": "Paytaxtın bir sıra yollarında avtomobillərin hərəkətində sıxlıq müşahidə olunur. Nəqliyyatı İntellektual İdarəetmə Mərkəzi tərəfindən sıxlıq olan istiqamətlərin siyahısı açıqlanıb.",
@@ -14141,6 +14147,53 @@
   "src_name": "Publika",
   "id": "20261223-090318-01-s",
   "kind": "story",
-  "image": "posts/20261223-090318-01-s.jpg"
+  "image": "posts/20261223-090318-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T05:24:37.695402+00:00",
+  "instagram_id": "18117765467596189",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-23T05:24:40.093170+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir",
+  "summary": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklərlə bağlı qanun layihəsi parlamentin iclasının gündəliyinə daxil edilib. Layihə yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyətin tənzimlənməsini nəzərdə tutur. Müzakirələrdən sonra sənəd birinci oxunuşda təsdiqlənib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/yerin-teki-baliqciliq-ve-odenisli-yollara-gore-mesuliyyet-deyisdirilir",
+  "sensitive": false,
+  "caption": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir\n\nCinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur. Parlamentin dekabrın 22-də keçirilən iclasında yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyət növlərinin müəyyənləşdirilməsi məsələsi müzakirə olunub. Sənəd müzakirələrdən sonra birinci oxunuşda qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Parlament #Qanun #Azerbaycan",
+  "tg_caption": "🏛 Cinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur.\n\nParlamentin dekabrın 22-də keçirilən iclasının gündəliyinə daxil edilən qanun layihəsi yerin təkinin istifadəsi və mühafizəsi, balıqçılıq, ödənişli avtomagistrallardan istifadə və qaz təchizatı sahələrində hüquqpozmalara görə məsuliyyət növlərinin müəyyən edilməsini və cəzaların diferensiallaşdırılmasını ehtiva edir.\n\nLayihəyə əsasən, yerin təkindən istifadə və balıqçılıq sahələrində cərimələr vurulmuş ziyanın məbləğindən asılı olaraq müəyyənləşdiriləcək. Ödənişli avtomagistrallardan qanunla müəyyən olunmuş qaydada ödəniş edilmədən istifadəyə görə inzibati məsuliyyətin tətbiq dairəsi genişləndirilir, cərimənin məbləği azaldılır və elektron icraatla bağlı dəyişikliklər nəzərdə tutulur. Qaz təchizatı sektorunda isə səlahiyyətli orqanın göstərişlərinin yerinə yetirilməməsinə görə məsuliyyət təkmilləşdirilir.\n\nMüzakirələrdən sonra qanun layihəsi parlamen",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261223-090318-04-r",
+  "kind": "reel",
+  "video": "20261223-090318-04-r.mp4",
+  "voiceover": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklər nəzərdə tutulur. Parlamentin iclasında yerin təki, balıqçılıq, ödənişli yollar və qaz təchizatı sahələrində məsuliyyət növlərinin tənzimlənməsi müzakirə olunub. Sənəd birinci oxunuşda təsdiqlənib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcWGsrWqRStVGeJ39ZYa0bqN0y9--QAAJvJGsblRRgSRhmSDaNmnebAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-090318-04-r.jpg"
+ },
+ {
+  "created": "2026-12-23T05:24:40.093170+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir",
+  "summary": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklərlə bağlı qanun layihəsi parlamentin iclasının gündəliyinə daxil edilib. Layihə yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyətin tənzimlənməsini nəzərdə tutur. Müzakirələrdən sonra sənəd birinci oxunuşda təsdiqlənib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/yerin-teki-baliqciliq-ve-odenisli-yollara-gore-mesuliyyet-deyisdirilir",
+  "sensitive": false,
+  "caption": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir\n\nCinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur. Parlamentin dekabrın 22-də keçirilən iclasında yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyət növlərinin müəyyənləşdirilməsi məsələsi müzakirə olunub. Sənəd müzakirələrdən sonra birinci oxunuşda qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Parlament #Qanun #Azerbaycan",
+  "tg_caption": "🏛 Cinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur.\n\nParlamentin dekabrın 22-də keçirilən iclasının gündəliyinə daxil edilən qanun layihəsi yerin təkinin istifadəsi və mühafizəsi, balıqçılıq, ödənişli avtomagistrallardan istifadə və qaz təchizatı sahələrində hüquqpozmalara görə məsuliyyət növlərinin müəyyən edilməsini və cəzaların diferensiallaşdırılmasını ehtiva edir.\n\nLayihəyə əsasən, yerin təkindən istifadə və balıqçılıq sahələrində cərimələr vurulmuş ziyanın məbləğindən asılı olaraq müəyyənləşdiriləcək. Ödənişli avtomagistrallardan qanunla müəyyən olunmuş qaydada ödəniş edilmədən istifadəyə görə inzibati məsuliyyətin tətbiq dairəsi genişləndirilir, cərimənin məbləği azaldılır və elektron icraatla bağlı dəyişikliklər nəzərdə tutulur. Qaz təchizatı sektorunda isə səlahiyyətli orqanın göstərişlərinin yerinə yetirilməməsinə görə məsuliyyət təkmilləşdirilir.\n\nMüzakirələrdən sonra qanun layihəsi parlamen",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261223-090318-04-r-st",
+  "kind": "story",
+  "image": "posts/20261223-090318-04-r-st.jpg"
  }
 ]
