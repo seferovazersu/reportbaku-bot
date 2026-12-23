@@ -9902,7 +9902,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 44,
+  "count": 45,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14418,14 +14418,14 @@
  },
  {
   "created": "2026-12-23T18:41:09.598975+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Gələn il yanvarın 1-dən minimum əməkhaqqı 500 manat olacaq",
   "summary": "Gələn il yanvarın 1-dən minimum aylıq əməkhaqqı 25 faiz artırılaraq 500 manata çatdırılacaq. Bu artım dövlət büdcəsindən maliyyələşdirilən müxtəlif sahələrdə çalışan işçilərin əməkhaqlarının yüksəldilməsinə zəmin yaradacaq.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Gələn il yanvarın 1-dən minimum əməkhaqqı 500 manat olacaq\n\nGələn il yanvarın 1-dən minimum aylıq əməkhaqqı 25 faiz artırılaraq 500 manata çatdırılacaq. Əmək və əhalinin sosial müdafiəsi nazirinin müavini Rəşad Mustafayev bildirib ki, bu artım dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin əməkhaqlarının da yüksəldilməsinə zəmin yaradacaq. Nazirlər Kabinetinə aylıq tarif maaşlarının məbləğini yeni minimum əməkhaqqına uyğunlaşdırmaq tapşirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #minimuməməkhaqqı #sosialislahat",
+  "caption": "Gələn il yanvarın 1-dən minimum əməkhaqqı 500 manat olacaq\n\nGələn il yanvarın 1-dən minimum aylıq əməkhaqqı 25 faiz artırılaraq 500 manata çatdırılacaq. Əmək və əhalinin sosial müdafiəsi nazirinin müavini Rəşad Mustafayev bildirib ki, bu artım dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin əməkhaqlarının da yüksəldilməsinə zəmin yaradacaq. Nazirlər Kabinetinə aylıq tarif maaşlarının məbləğini yeni minimum əməkhaqqına uyğunlaşdırmaq tapşirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/835\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #minimuməməkhaqqı #sosialislahat",
   "tg_caption": "💰 Gələn il yanvarın 1-dən minimum aylıq əməkhaqqının məbləği 25 faiz artırılaraq 500 manata çatdırılacaq. Minimum əməkhaqqının artırılması dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin əməkhaqlarının da yüksəldilməsinə zəmin yaradacaq.\n\nƏmək və əhalinin sosial müdafiəsi nazirinin müavini Rəşad Mustafayev bildirib ki, Prezidentin imzaladığı Sərəncama əsasən, Nazirlər Kabinetinə dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin aylıq tarif maaşlarının məbləğini minimum aylıq əməkhaqqının yeni məbləğinə uyğunlaşdırmaq tapşirilib. Eyni zamanda, bəzi dövlət orqanlarında dövlət qulluqçusu olmayan mülki işçilərin aylıq vəzifə maaşlarının təkmilləşdirilməsi tapşırılıb. Vahid tarif cədvəli əsasında əməkhaqqı alan işçilər bu dəyişikliklə bağlı istisnalıq təşkil edirlər.\n\nArtımlar sosial müdafiə, elm, təhsil, səhiyyə, mədəniyyət, gənclər və idman, kənd təsərrüfatı,",
   "custom_source": "",
   "src_name": "",
@@ -14440,11 +14440,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-223841-u-r.jpg"
+  "cover": "20261223-223841-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/835",
+  "published_at": "2026-12-23T18:44:21.740475+00:00",
+  "instagram_id": "18122689864954748",
+  "permalink": "https://www.instagram.com/reel/DhTTLApPqJk/"
  },
  {
   "created": "2026-12-23T18:41:09.598975+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Gələn il yanvarın 1-dən minimum əməkhaqqı 500 manat olacaq",
   "summary": "Gələn il yanvarın 1-dən minimum aylıq əməkhaqqı 25 faiz artırılaraq 500 manata çatdırılacaq. Bu artım dövlət büdcəsindən maliyyələşdirilən müxtəlif sahələrdə çalışan işçilərin əməkhaqlarının yüksəldilməsinə zəmin yaradacaq.",
@@ -14457,6 +14462,10 @@
   "src_name": "",
   "id": "20261223-223841-u-r-st",
   "kind": "story",
-  "image": "posts/20261223-223841-u-r-st.jpg"
+  "image": "posts/20261223-223841-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T18:44:42.819384+00:00",
+  "instagram_id": "17883581466633959",
+  "permalink": ""
  }
 ]
