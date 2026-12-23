@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 50,
+  "count": 51,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14677,7 +14677,7 @@
  },
  {
   "created": "2026-12-23T20:11:25.142439+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva Prezident İlham Əliyevin 65 illiyi ilə bağlı paylaşım edib",
   "summary": "Birinci vitse-prezident Mehriban Əliyeva sosial şəbəkə hesabında Prezident İlham Əliyevin 65 yaşının tamam olması münasibətilə paylaşım edib.",
@@ -14699,11 +14699,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261224-000935-u-r.jpg"
+  "cover": "20261224-000935-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T20:23:36.525261+00:00",
+  "instagram_id": "18112313138526917",
+  "permalink": "https://www.instagram.com/reel/DhTeftCCkOZ/"
  },
  {
   "created": "2026-12-23T20:11:25.142439+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva Prezident İlham Əliyevin 65 illiyi ilə bağlı paylaşım edib",
   "summary": "Birinci vitse-prezident Mehriban Əliyeva sosial şəbəkə hesabında Prezident İlham Əliyevin 65 yaşının tamam olması münasibətilə paylaşım edib.",
@@ -14716,6 +14720,36 @@
   "src_name": "",
   "id": "20261224-000935-u-r-st",
   "kind": "story",
-  "image": "posts/20261224-000935-u-r-st.jpg"
+  "image": "posts/20261224-000935-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T20:23:49.550909+00:00",
+  "instagram_id": "18037133846918594",
+  "permalink": ""
+ },
+ {
+  "id": "20261224-002231-u",
+  "kind": "news",
+  "created": "2026-12-23T20:22:31.611524+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIc1WssLPS_ZwFnW-vu4b9cb3QBWUSQAAJZKGsbITlhSYi1o7fW6spFAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Leyla Əliyeva Prezidenti belə təbrik etdi: “Cənab Prezident, ad gününüz mübarək!”",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
