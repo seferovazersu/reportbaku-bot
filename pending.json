@@ -14801,26 +14801,25 @@
   "id": "20261224-004133-u",
   "kind": "news",
   "created": "2026-12-23T20:41:33.278891+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə məhdudiyyət qoyulmuşdu.\nBAKU.WS bu faktla bağlı maraqlı məlumat əldə edib. iddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasinda ölkə ərazisindəki yayımının dayandırılmasını tələb ediblər.\niddialara görə, şirkətlər ks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\nMənbə: Baku.ws",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIc22ssL_zdn15D0EMbwKe_P5JNCrZ6AAJjKGsbITlhScB9x3o4DWghAQADAgADeAADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIc3GssL_wrSLAIT9OlPS6v-5XCQ70GAAJkKGsbITlhSeQR-Er7QyAFAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı",
+  "summary": "Türkiyənin \"Yeralt\" serialının Azərbaycanda \"YouTube\" üzərindən izlənilməsinə qoyulan məhdudiyyətin səbəbləri məlum olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.",
+  "caption_text": "Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi ilə bağlı məlumat yayılıb. İddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\n\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər. İddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.",
+  "voiceover": "\"Yeralt\" serialının \"YouTube\" platformasında Azərbaycanda izlənilməsinə qoyulan məhdudiyyətin səbəbi məlum olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib. Operatorlar yayımın dayandırılmasını tələb ediblər.",
+  "hashtags": [
+   "#Yeralt",
+   "#YouTube",
+   "#Azərbaycan",
+   "#KabelTV",
+   "#Serial"
+  ],
+  "highlight": [
+   "\"Yeralt\""
+  ],
   "source_note": "",
   "source_title": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə məhd",
   "link": "",
@@ -14828,6 +14827,54 @@
   "groups": [
    "14384467549180826"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "combine": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "📺 Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi bəlli olub.\n\nİddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib. Bildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər.\n\nİddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.",
+  "custom_source": "Mənbə: Baku.ws"
+ },
+ {
+  "created": "2026-12-23T20:42:08.333034+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı",
+  "summary": "Türkiyənin \"Yeralt\" serialının Azərbaycanda \"YouTube\" üzərindən izlənilməsinə qoyulan məhdudiyyətin səbəbləri məlum olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı\n\nTürkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi ilə bağlı məlumat yayılıb. İddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\n\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər. İddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\n\nReportBaku, Baku.ws xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Yeralt #YouTube #KabelTV #Serial",
+  "tg_caption": "📺 Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi bəlli olub.\n\nİddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib. Bildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər.\n\nİddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.",
+  "custom_source": "Mənbə: Baku.ws",
+  "src_name": "Baku.ws",
+  "id": "20261224-004133-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261224-004133-u-p.jpg"
+   },
+   {
+    "type": "image",
+    "path": "posts/20261224-004133-u-c2.jpg"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-23T20:42:08.333034+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı",
+  "summary": "Türkiyənin \"Yeralt\" serialının Azərbaycanda \"YouTube\" üzərindən izlənilməsinə qoyulan məhdudiyyətin səbəbləri məlum olub. İddialara görə, qadağa yerli kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "\"Yeralt\" serialına Azərbaycanda qoyulan məhdudiyyətin səbəbi açıqlandı\n\nTürkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi ilə bağlı məlumat yayılıb. İddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\n\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər. İddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\n\nReportBaku, Baku.ws xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Yeralt #YouTube #KabelTV #Serial",
+  "tg_caption": "📺 Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə qoyulan məhdudiyyətin səbəbi bəlli olub.\n\nİddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib. Bildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasındakı yayımının ölkə ərazisində dayandırılmasını tələb ediblər.\n\nİddialara görə, şirkətlər əks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.",
+  "custom_source": "Mənbə: Baku.ws",
+  "src_name": "Baku.ws",
+  "id": "20261224-004133-u-s",
+  "kind": "story",
+  "image": "posts/20261224-004133-u-s.jpg"
  }
 ]
