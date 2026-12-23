@@ -14565,5 +14565,31 @@
   "id": "20261223-233413-u-r-st",
   "kind": "story",
   "image": "posts/20261223-233413-u-r-st.jpg"
+ },
+ {
+  "id": "20261224-000649-u",
+  "kind": "news",
+  "created": "2026-12-23T20:06:49.110644+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcy2ssKaod4bOjWHabC7aQDjPBSjsCAAJNKGsbITlhSTwHuv3gb3a1AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Ə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
