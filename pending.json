@@ -14796,5 +14796,38 @@
   "kind": "story",
   "image": "posts/20261224-002231-u-s.jpg",
   "with_source": false
+ },
+ {
+  "id": "20261224-004133-u",
+  "kind": "news",
+  "created": "2026-12-23T20:41:33.278891+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə məhdudiyyət qoyulmuşdu.\nBAKU.WS bu faktla bağlı maraqlı məlumat əldə edib. iddia olunur ki, sözügedən qadağa Türkiyə tərəfindən deyil, Azərbaycanda fəaliyyət göstərən bəzi kabel televiziyası şirkətlərinin tələbi ilə tətbiq edilib.\nBildirilir ki, bəzi yerli kabel TV operatorları telekanala müraciət edərək, serialların \"YouTube\" platformasinda ölkə ərazisindəki yayımının dayandırılmasını tələb ediblər.\niddialara görə, şirkətlər ks halda həmin kanalları öz paketlərindən çıxaracaqları ilə bağlı xəbərdarlıq ediblər.\nMənbə: Baku.ws",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIc22ssL_zdn15D0EMbwKe_P5JNCrZ6AAJjKGsbITlhScB9x3o4DWghAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIc3GssL_wrSLAIT9OlPS6v-5XCQ70GAAJkKGsbITlhSeQR-Er7QyAFAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bir müddət əvvəl Türkiyənin məşhur \"Yeralt\" serialının \"YouTube\" platformasında Azərbaycan ərazisində izlənilməsinə məhd",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14384467549180826"
+  ],
+  "card_sent": true
  }
 ]
