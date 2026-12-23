@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 51,
+  "count": 52,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14760,7 +14760,7 @@
  },
  {
   "created": "2026-12-23T20:24:20.045783+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib",
   "summary": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini yazıb.",
@@ -14773,11 +14773,15 @@
   "src_name": "",
   "id": "20261224-002231-u-p",
   "kind": "post",
-  "image": "posts/20261224-002231-u-p.jpg"
+  "image": "posts/20261224-002231-u-p.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T20:34:10.297877+00:00",
+  "instagram_id": "18137801015499730",
+  "permalink": "https://www.instagram.com/p/DhTfyFNP1oY/"
  },
  {
   "created": "2026-12-23T20:24:20.045783+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Leyla Əliyeva Prezidenti ad günü münasibətilə təbrik edib",
   "summary": "Leyla Əliyeva Prezidenti təbrik edib. O, “Cənab Prezident, ad gününüz mübarək!” ifadəsini yazıb.",
@@ -14790,6 +14794,7 @@
   "src_name": "",
   "id": "20261224-002231-u-s",
   "kind": "story",
-  "image": "posts/20261224-002231-u-s.jpg"
+  "image": "posts/20261224-002231-u-s.jpg",
+  "with_source": false
  }
 ]
