@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 53,
+  "count": 54,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15015,14 +15015,14 @@
  },
  {
   "created": "2026-12-23T21:04:22.957853+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb",
   "summary": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Hadisənin təfərrüatları barədə əlavə məlumat verilməyib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb\n\nMüşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın başvermə səbəbləri və nəticələri barədə hələlik rəsmi məlumat açıqlanmayıb. Hadisə yerində araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Müşfiqabad #qəza #yolqəzası #xeber",
+  "caption": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb\n\nMüşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın başvermə səbəbləri və nəticələri barədə hələlik rəsmi məlumat açıqlanmayıb. Hadisə yerində araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/846\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Müşfiqabad #qəza #yolqəzası #xeber",
   "tg_caption": "🚨 Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi qeydə alınıb. Qəzanın təfərrüatları və xəsarət alanlar barədə hələ ki dəqiq məlumat yoxdur. Əraziyə müvafiq qurumların nümayəndələri cəlb olunub. Araşdırmalar davam etdirilir.",
   "custom_source": "",
   "src_name": "",
@@ -15037,11 +15037,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261224-005958-u-r.jpg"
+  "cover": "20261224-005958-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/846",
+  "published_at": "2026-12-23T21:11:29.807250+00:00",
+  "instagram_id": "18672582781041607",
+  "permalink": "https://www.instagram.com/reel/DhTj_24q-9I/"
  },
  {
   "created": "2026-12-23T21:04:22.957853+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb",
   "summary": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Hadisənin təfərrüatları barədə əlavə məlumat verilməyib.",
@@ -15054,6 +15059,36 @@
   "src_name": "",
   "id": "20261224-005958-u-r-st",
   "kind": "story",
-  "image": "posts/20261224-005958-u-r-st.jpg"
+  "image": "posts/20261224-005958-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T21:11:46.025110+00:00",
+  "instagram_id": "18157359715559464",
+  "permalink": ""
+ },
+ {
+  "id": "20261224-011146-u",
+  "kind": "news",
+  "created": "2026-12-23T21:11:46.476674+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIc9mssOIUDyr4mk_Vs5N_DL72wNPY4AALetwACITlhSeqDKvf5aDU4PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Binəqədidə evlər plana düşüb: Yeni tunellər tikiləcək \nMənbə: Xəzərxəbər",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
