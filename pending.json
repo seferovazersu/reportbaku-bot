@@ -9585,7 +9585,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 49,
+  "count": 50,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14599,20 +14599,25 @@
  },
  {
   "created": "2026-12-23T20:07:59.958774+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyevin doğum günüdür",
   "summary": "Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident İlham Əliyevin doğum günüdür\n\nAzərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev",
+  "caption": "Prezident İlham Əliyevin doğum günüdür\n\nAzərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/840\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev",
   "tg_caption": "🏛 Bu gün Azərbaycan Respublikasının Prezidenti, Silahlı Qüvvələrin Ali Baş Komandanı İlham Əliyevin doğum günüdür.",
   "custom_source": "",
   "src_name": "",
   "id": "20261224-000649-u-p",
   "kind": "post",
-  "image": "posts/20261224-000649-u-p.jpg"
+  "image": "posts/20261224-000649-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/840",
+  "published_at": "2026-12-23T20:08:38.164865+00:00",
+  "instagram_id": "18655265755029511",
+  "permalink": "https://www.instagram.com/p/DhTc3fnwvCH/"
  },
  {
   "created": "2026-12-23T20:07:59.958774+00:00",
