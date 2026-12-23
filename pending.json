@@ -10683,7 +10683,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 35,
+  "count": 36,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14155,14 +14155,14 @@
  },
  {
   "created": "2026-12-23T05:24:40.093170+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir",
   "summary": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklərlə bağlı qanun layihəsi parlamentin iclasının gündəliyinə daxil edilib. Layihə yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyətin tənzimlənməsini nəzərdə tutur. Müzakirələrdən sonra sənəd birinci oxunuşda təsdiqlənib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/cemiyyet/yerin-teki-baliqciliq-ve-odenisli-yollara-gore-mesuliyyet-deyisdirilir",
   "sensitive": false,
-  "caption": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir\n\nCinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur. Parlamentin dekabrın 22-də keçirilən iclasında yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyət növlərinin müəyyənləşdirilməsi məsələsi müzakirə olunub. Sənəd müzakirələrdən sonra birinci oxunuşda qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Parlament #Qanun #Azerbaycan",
+  "caption": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir\n\nCinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur. Parlamentin dekabrın 22-də keçirilən iclasında yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyət növlərinin müəyyənləşdirilməsi məsələsi müzakirə olunub. Sənəd müzakirələrdən sonra birinci oxunuşda qəbul edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/824\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Parlament #Qanun #Azerbaycan",
   "tg_caption": "🏛 Cinayət Məcəlləsində və İnzibati Xətalar Məcəlləsində dəyişikliklər nəzərdə tutulur.\n\nParlamentin dekabrın 22-də keçirilən iclasının gündəliyinə daxil edilən qanun layihəsi yerin təkinin istifadəsi və mühafizəsi, balıqçılıq, ödənişli avtomagistrallardan istifadə və qaz təchizatı sahələrində hüquqpozmalara görə məsuliyyət növlərinin müəyyən edilməsini və cəzaların diferensiallaşdırılmasını ehtiva edir.\n\nLayihəyə əsasən, yerin təkindən istifadə və balıqçılıq sahələrində cərimələr vurulmuş ziyanın məbləğindən asılı olaraq müəyyənləşdiriləcək. Ödənişli avtomagistrallardan qanunla müəyyən olunmuş qaydada ödəniş edilmədən istifadəyə görə inzibati məsuliyyətin tətbiq dairəsi genişləndirilir, cərimənin məbləği azaldılır və elektron icraatla bağlı dəyişikliklər nəzərdə tutulur. Qaz təchizatı sektorunda isə səlahiyyətli orqanın göstərişlərinin yerinə yetirilməməsinə görə məsuliyyət təkmilləşdirilir.\n\nMüzakirələrdən sonra qanun layihəsi parlamen",
   "custom_source": "",
   "src_name": "Xəzər Xəbər",
@@ -14177,11 +14177,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-090318-04-r.jpg"
+  "cover": "20261223-090318-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/824",
+  "published_at": "2026-12-23T05:27:41.051248+00:00",
+  "instagram_id": "18138913249690775",
+  "permalink": "https://www.instagram.com/reel/DhR3-2yKurZ/"
  },
  {
   "created": "2026-12-23T05:24:40.093170+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Yerin təki, balıqçılıq və ödənişli yollara görə məsuliyyət dəyişdirilir",
   "summary": "Cinayət və İnzibati Xətalar məcəllələrinə dəyişikliklərlə bağlı qanun layihəsi parlamentin iclasının gündəliyinə daxil edilib. Layihə yerin təki, balıqçılıq, ödənişli avtomagistrallar və qaz təchizatı sahələrində məsuliyyətin tənzimlənməsini nəzərdə tutur. Müzakirələrdən sonra sənəd birinci oxunuşda təsdiqlənib.",
@@ -14194,6 +14199,10 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261223-090318-04-r-st",
   "kind": "story",
-  "image": "posts/20261223-090318-04-r-st.jpg"
+  "image": "posts/20261223-090318-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T05:27:55.497415+00:00",
+  "instagram_id": "18021428735965691",
+  "permalink": ""
  }
 ]
