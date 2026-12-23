@@ -9107,9 +9107,9 @@
   "date": "2026-12-23",
   "warn80": false,
   "warn100": false,
-  "count": 1,
+  "count": 5,
   "by": {
-   "reel": 1
+   "reel": 5
   },
   "limit": 30
  },
@@ -14209,7 +14209,7 @@
   "id": "20261223-094529-01",
   "kind": "news",
   "created": "2026-12-23T05:45:29.297543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -14232,13 +14232,18 @@
   "source_title": "Qarabağa qayıdan sakinlərin istifadəsi üçün 44 min hektar əkin sahəsi hazırlanacaq",
   "link": "https://oxu.az/iqtisadiyyat/qarabaga-qayidan-sakinlerin-istifadesi-ucun-44-min-hektar-ekin-sahesi-hazirlanacaq",
   "sensitive": false,
-  "card_id": 7266
+  "card_id": 7266,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261223-094529-02",
   "kind": "news",
   "created": "2026-12-23T05:45:29.297543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "MƏDƏNİYYƏT",
@@ -14262,13 +14267,21 @@
   "source_title": "Умер символ американского кино Клинт Иствуд",
   "link": "https://haqqin.az/newsarchive/402079",
   "sensitive": true,
-  "card_id": 7267
+  "card_id": 7267,
+  "groups": [
+   "14384201720273554"
+  ],
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261223-094529-03",
   "kind": "news",
   "created": "2026-12-23T05:45:29.297543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "TEXNOLOGİYA",
@@ -14292,13 +14305,18 @@
   "source_title": "Neuralink готова к первому вживлению импланта для восстановления зрения слепым",
   "link": "https://minval.az/news/124568400",
   "sensitive": false,
-  "card_id": 7268
+  "card_id": 7268,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261223-094529-04",
   "kind": "news",
   "created": "2026-12-23T05:45:29.297543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -14323,13 +14341,18 @@
   "source_title": "Bakının mərkəzində avtomobil yanır",
   "link": "https://news.day.az/azerinews/1883411.html",
   "sensitive": true,
-  "card_id": 7269
+  "card_id": 7269,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261223-094529-05",
   "kind": "news",
   "created": "2026-12-23T05:45:29.297543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "MƏDƏNİYYƏT",
@@ -14354,6 +14377,230 @@
   "source_title": "Yeni il bayramı ab-havası yaradacaq",
   "link": "https://metbuat.az/news/1569146/yeni-il-bayrami-ab-havasi-yaradacaq.html",
   "sensitive": false,
-  "card_id": 7270
+  "card_id": 7270,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-23T11:28:58.950018+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq",
+  "summary": "2027-2030-cu illər ərzində doğma yurdlarına dönən əhalinin aqrar sahə ilə məşğul olması nəzərdə tutulur. Bu məqsədlə 44 min hektar torpaq əkin dövriyyəsinə qatılacaq.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/iqtisadiyyat/qarabaga-qayidan-sakinlerin-istifadesi-ucun-44-min-hektar-ekin-sahesi-hazirlanacaq",
+  "sensitive": false,
+  "caption": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq\n\nAzərbaycanın erməni işğalından azad olunan torpaqlarına qayıdan insanların kənd təsərrüfatı ilə məşğul olmaları istiqamətində zəruri işlər görülməkdədir. 2027-2030-cu illərdə həmin torpaqlarda 44 min hektar sahənin əkin dövriyyəsinə daxil edilməsi planlaşdırılır. Belə bir təşəbbüs qayıdış həyata keçirən icmaların iqtisadi imkanlarının genişlənməsinə və aqrar sektorun inkişafına təkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Qarabağ #KəndTəsərrüfatı #BöyükQayıdış #İqtisadiyyat",
+  "tg_caption": "🌾 Azərbaycanın işğaldan azad edilmiş torpaqlarına geri dönən sakinlərin kənd təsərrüfatı ilə məşğul olması istiqamətində vacib addımlar atılır.\n\n2027-2030-cu illər aralığında həmin ərazilərdə ümumilikdə 44 min hektar torpağın əkin dövriyyəsinə verilməsi hədəflənir. Görüləcək bu tədbirlər sayəsində yerli əhalinin əkinçiliklə məşğul olması və bölgənin aqrar potensialının tam şəkildə reallaşdırılması təmin ediləcək.",
+  "custom_source": "",
+  "src_name": "Oxu.az",
+  "id": "20261223-094529-01-r",
+  "kind": "reel",
+  "video": "20261223-094529-01-r.mp4",
+  "voiceover": "2027-2030-cu illərdə azad olunan bölgələrə qayıdan vətəndaşlar üçün 44 min hektar torpaq sahəsi əkin dövriyyəsinə daxil ediləcək. Bu tədbir sakinlərin kənd təsərrüfatı ilə məşğul olmalarını təmin etmək məqsədilə icra olunur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcaGsrr-uQPpxY_lMauJvSZ6CistYIAALLJ2sblRRgSRQoCXSQ7BfPAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-094529-01-r.jpg"
+ },
+ {
+  "created": "2026-12-23T11:28:58.950018+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq",
+  "summary": "2027-2030-cu illər ərzində doğma yurdlarına dönən əhalinin aqrar sahə ilə məşğul olması nəzərdə tutulur. Bu məqsədlə 44 min hektar torpaq əkin dövriyyəsinə qatılacaq.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/iqtisadiyyat/qarabaga-qayidan-sakinlerin-istifadesi-ucun-44-min-hektar-ekin-sahesi-hazirlanacaq",
+  "sensitive": false,
+  "caption": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq\n\nAzərbaycanın erməni işğalından azad olunan torpaqlarına qayıdan insanların kənd təsərrüfatı ilə məşğul olmaları istiqamətində zəruri işlər görülməkdədir. 2027-2030-cu illərdə həmin torpaqlarda 44 min hektar sahənin əkin dövriyyəsinə daxil edilməsi planlaşdırılır. Belə bir təşəbbüs qayıdış həyata keçirən icmaların iqtisadi imkanlarının genişlənməsinə və aqrar sektorun inkişafına təkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Qarabağ #KəndTəsərrüfatı #BöyükQayıdış #İqtisadiyyat",
+  "tg_caption": "🌾 Azərbaycanın işğaldan azad edilmiş torpaqlarına geri dönən sakinlərin kənd təsərrüfatı ilə məşğul olması istiqamətində vacib addımlar atılır.\n\n2027-2030-cu illər aralığında həmin ərazilərdə ümumilikdə 44 min hektar torpağın əkin dövriyyəsinə verilməsi hədəflənir. Görüləcək bu tədbirlər sayəsində yerli əhalinin əkinçiliklə məşğul olması və bölgənin aqrar potensialının tam şəkildə reallaşdırılması təmin ediləcək.",
+  "custom_source": "",
+  "src_name": "Oxu.az",
+  "id": "20261223-094529-01-r-st",
+  "kind": "story",
+  "image": "posts/20261223-094529-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-23T11:29:33.518619+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Amerikalı aktyor və rejissor Клинт Иствуд 96 yaşında vəfat edib",
+  "summary": "Tanınmış amerikalı aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında dünyasını dəyişib. Ailəsinin nümayəndəsi onun təbii səbəblərdən vəfat etdiyini təsdiqləyib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402079",
+  "sensitive": true,
+  "caption": "Amerikalı aktyor və rejissor Клинт Иствуд 96 yaşında vəfat edib\n\nTanınmış amerikalı aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında vəfat edib. Ailəsinin nümayəndəsi Sюзи Аронс onun Kaliforniyadakı rəncəsində təbii səbəblərdən dünyasını dəyişdiyini bildirib. Karyerası ərzində təxminən 40 film çəkən və yüzə yaxın ekran əsərində yer alan sənətçinin \"Непрощенный\" və \"Малышка на миллион\" filmləri \"Оскар\" mükafatına layiq görülüb. Onun \"Гран Торино\" və \"Американский снайпер\" kimi digər ekran işləri də böyük kassa müvəffəqiyyəti qazanıb. Ailəsi mərhumun dəfn mərasimi ilə bağlı təfərrüatları hələlik açıqlamayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #КлинтИствуд #kino #aktyor #dünya",
+  "tg_caption": "🎬 Amerikalı tanınmış aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında vəfat edib. \n\nSənətçinin ölüm xəbərini ilk olaraq \"New York Times\" yayıb. Daha sonra ailənin nümayəndəsi Sюзи Аронс aktyorun təbii səbəblərdən dünyasını dəyişdiyini təsdiqləyib. Açıqlamada bildirilib: \"O, Kaliforniyanın Karmel şəhərindəki rəncəsində sakitcə dünyasını dəyişib\".\n\nКлинт Иствуд karyerası ərzində 40-a yaxın film çəkib, ümumilikdə isə təxminən 100 filmdə adını tarixə yazdırıb. Onun \"Непрощенный\" (1992) və \"Малышка на миллион\" (2004) filmləri \"Оскар\" mükafatı ilə qeyd olunub, sonrakı illərdə isə \"Гран Торино\" və \"Американский снайпер\" filmləri böyük uğur qazanıb. Mərhumun səkkiz övladı, doqquz nəvəsi və bacısı qalıb. Ailə hələlik dəfn mərasimi barədə ətraflı məlumat verməyib.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261223-094529-02-r",
+  "kind": "reel",
+  "video": "20261223-094529-02-r.mp4",
+  "voiceover": "Amerikalı tanınmış aktyor və rejissor Клинт Иствуд 96 yaşında vəfat edib. Ailəsinin məlumatına görə, o, Kaliforniyadakı rəncəsində təbii səbəblərdən dünyasını dəyişib. Karyerası ərzində bir çox uğurlu filmlərə imza atan sənətkar \"Оскар\" mükafatları ilə də təltif olunmuşdu.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcaWsrr__jV7tn6suqRgJVIE-evSMJAALNJ2sblRRgSWh8zncEs1zHAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIcamsrr__F1aT4UA1DXNo-iBGHUbqAAALOJ2sblRRgSRQ5Y3ZbVUl2AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-094529-02-r.jpg"
+ },
+ {
+  "created": "2026-12-23T11:29:33.518619+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Amerikalı aktyor və rejissor Клинт Иствуд 96 yaşında vəfat edib",
+  "summary": "Tanınmış amerikalı aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında dünyasını dəyişib. Ailəsinin nümayəndəsi onun təbii səbəblərdən vəfat etdiyini təsdiqləyib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402079",
+  "sensitive": true,
+  "caption": "Amerikalı aktyor və rejissor Клинт Иствуд 96 yaşında vəfat edib\n\nTanınmış amerikalı aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında vəfat edib. Ailəsinin nümayəndəsi Sюзи Аронс onun Kaliforniyadakı rəncəsində təbii səbəblərdən dünyasını dəyişdiyini bildirib. Karyerası ərzində təxminən 40 film çəkən və yüzə yaxın ekran əsərində yer alan sənətçinin \"Непрощенный\" və \"Малышка на миллион\" filmləri \"Оскар\" mükafatına layiq görülüb. Onun \"Гран Торино\" və \"Американский снайпер\" kimi digər ekran işləri də böyük kassa müvəffəqiyyəti qazanıb. Ailəsi mərhumun dəfn mərasimi ilə bağlı təfərrüatları hələlik açıqlamayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #КлинтИствуд #kino #aktyor #dünya",
+  "tg_caption": "🎬 Amerikalı tanınmış aktyor, kinorejissor və prodüser Клинт Иствуд 96 yaşında vəfat edib. \n\nSənətçinin ölüm xəbərini ilk olaraq \"New York Times\" yayıb. Daha sonra ailənin nümayəndəsi Sюзи Аронс aktyorun təbii səbəblərdən dünyasını dəyişdiyini təsdiqləyib. Açıqlamada bildirilib: \"O, Kaliforniyanın Karmel şəhərindəki rəncəsində sakitcə dünyasını dəyişib\".\n\nКлинт Иствуд karyerası ərzində 40-a yaxın film çəkib, ümumilikdə isə təxminən 100 filmdə adını tarixə yazdırıb. Onun \"Непрощенный\" (1992) və \"Малышка на миллион\" (2004) filmləri \"Оскар\" mükafatı ilə qeyd olunub, sonrakı illərdə isə \"Гран Торино\" və \"Американский снайпер\" filmləri böyük uğur qazanıb. Mərhumun səkkiz övladı, doqquz nəvəsi və bacısı qalıb. Ailə hələlik dəfn mərasimi barədə ətraflı məlumat verməyib.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261223-094529-02-r-st",
+  "kind": "story",
+  "image": "posts/20261223-094529-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-23T11:30:08.200212+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Neuralink-in görmə qabiliyyətini bərpa edən Blindsight implantı sınağa hazırdır",
+  "summary": "Neuralink şirkətinin Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır. Bu barədə amerikalı sahibkar İlon Mask X sosial şəbəkəsində məlumat yayıb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124568400",
+  "sensitive": false,
+  "caption": "Neuralink-in görmə qabiliyyətini bərpa edən Blindsight implantı sınağa hazırdır\n\nNeuralink şirkətinin hazırladığı Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır. Bu barədə amerikalı sahibkar İlon Mask X sosial şəbəkəsində məlumat yayıb. Yeni texnologiya görmə funksiyasının bərpası məqsədi daşıyır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Neuralink #Blindsight #ElonMusk",
+  "tg_caption": "🔬 Neuralink şirkətinin Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır.\n\nAmerikalı sahibkar İlon Mask X sosial şəbəkəsində bildirib ki, layihə çərçivəsində işlər davam etdirilir. Blindsight texnologiyası görmə funksiyasının bərpası məqsədi daşıyır.",
+  "custom_source": "",
+  "src_name": "Minval.az",
+  "id": "20261223-094529-03-r",
+  "kind": "reel",
+  "video": "20261223-094529-03-r.mp4",
+  "voiceover": "Neuralink şirkətinin Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır. Bu barədə sahibkar İlon Mask məlumat yayıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIca2srsBHuOJjAKOip_qsrWPriVi-vAALQJ2sblRRgSXhL75oS-X7tAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-094529-03-r.jpg"
+ },
+ {
+  "created": "2026-12-23T11:30:08.200212+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Neuralink-in görmə qabiliyyətini bərpa edən Blindsight implantı sınağa hazırdır",
+  "summary": "Neuralink şirkətinin Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır. Bu barədə amerikalı sahibkar İlon Mask X sosial şəbəkəsində məlumat yayıb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124568400",
+  "sensitive": false,
+  "caption": "Neuralink-in görmə qabiliyyətini bərpa edən Blindsight implantı sınağa hazırdır\n\nNeuralink şirkətinin hazırladığı Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır. Bu barədə amerikalı sahibkar İlon Mask X sosial şəbəkəsində məlumat yayıb. Yeni texnologiya görmə funksiyasının bərpası məqsədi daşıyır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #Neuralink #Blindsight #ElonMusk",
+  "tg_caption": "🔬 Neuralink şirkətinin Blindsight texnologiyası görmə qabiliyyətini itirən şəxsə ilk implantın yerləşdirilməsinə hazırdır.\n\nAmerikalı sahibkar İlon Mask X sosial şəbəkəsində bildirib ki, layihə çərçivəsində işlər davam etdirilir. Blindsight texnologiyası görmə funksiyasının bərpası məqsədi daşıyır.",
+  "custom_source": "",
+  "src_name": "Minval.az",
+  "id": "20261223-094529-03-r-st",
+  "kind": "story",
+  "image": "posts/20261223-094529-03-r-st.jpg"
+ },
+ {
+  "created": "2026-12-23T11:30:33.811900+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda Ziya Bünyadov prospektində avtomobil yanır",
+  "summary": "Nərimanov rayonunda avtomobillərdən birində yanğın baş verib. Hadisə yerinə yanğınsöndürənlər cəlb olunub, nəqliyyat sıxlığı yaranıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883411.html",
+  "sensitive": true,
+  "caption": "Bakıda Ziya Bünyadov prospektində avtomobil yanır\n\nBakının Nərimanov rayonunda avtomobillərdən birində yanğın qeydə alınıb. Əraziyə yanğınsöndürənlər cəlb olunub və yanğının söndürülməsi istiqamətində tədbirlər görülür. Hadisə səbəbindən prospektin bütün istiqamətlərində nəqliyyat sıxlığı müşahidə olunur. Polis əməkdaşları tərəfindən sıxlığın aradan qaldırılması və hərəkətin tənzimlənməsi üçün işlər aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yanğın #YolHərəkəti #FHN",
+  "tg_caption": "🚨 Bakıda Ziya Bünyadov prospektində avtomobillərdən birində yanğın baş verib. Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hadisə Nərimanov rayonunda, yolun sağ kənar hissəsində qeydə alınıb.\n\nHadisə yerinə dərhal yanğınsöndürənlər cəlb olunub və alovun söndürülməsi istiqamətində tədbirlər görülür. Yanğın səbəbindən prospektin bütün istiqamətlərində nəqliyyatın hərəkətində sıxlıq yaranıb. Yolda təhlükəsizliyin təmin edilməsi və hərəkətin tənzimlənməsi məqsədilə polis tərəfindən müvafiq işlər görülür.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261223-094529-04-r",
+  "kind": "reel",
+  "video": "20261223-094529-04-r.mp4",
+  "voiceover": "Bakıda Ziya Bünyadov prospektində avtomobillərdən birində yanğın baş verib. Əraziyə yanğınsöndürənlər cəlb olunub. Hadisə səbəbindən yolda nəqliyyat sıxlığı yaranıb, polis hərəkətin tənzimlənməsi istiqamətində tədbirlər görür.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcbGsrsCBm-KeGS0z6141Km5Xa4XCCAALRJ2sblRRgSbS4RDub7CKdAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-094529-04-r.jpg"
+ },
+ {
+  "created": "2026-12-23T11:30:33.811900+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda Ziya Bünyadov prospektində avtomobil yanır",
+  "summary": "Nərimanov rayonunda avtomobillərdən birində yanğın baş verib. Hadisə yerinə yanğınsöndürənlər cəlb olunub, nəqliyyat sıxlığı yaranıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883411.html",
+  "sensitive": true,
+  "caption": "Bakıda Ziya Bünyadov prospektində avtomobil yanır\n\nBakının Nərimanov rayonunda avtomobillərdən birində yanğın qeydə alınıb. Əraziyə yanğınsöndürənlər cəlb olunub və yanğının söndürülməsi istiqamətində tədbirlər görülür. Hadisə səbəbindən prospektin bütün istiqamətlərində nəqliyyat sıxlığı müşahidə olunur. Polis əməkdaşları tərəfindən sıxlığın aradan qaldırılması və hərəkətin tənzimlənməsi üçün işlər aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yanğın #YolHərəkəti #FHN",
+  "tg_caption": "🚨 Bakıda Ziya Bünyadov prospektində avtomobillərdən birində yanğın baş verib. Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hadisə Nərimanov rayonunda, yolun sağ kənar hissəsində qeydə alınıb.\n\nHadisə yerinə dərhal yanğınsöndürənlər cəlb olunub və alovun söndürülməsi istiqamətində tədbirlər görülür. Yanğın səbəbindən prospektin bütün istiqamətlərində nəqliyyatın hərəkətində sıxlıq yaranıb. Yolda təhlükəsizliyin təmin edilməsi və hərəkətin tənzimlənməsi məqsədilə polis tərəfindən müvafiq işlər görülür.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261223-094529-04-r-st",
+  "kind": "story",
+  "image": "posts/20261223-094529-04-r-st.jpg"
+ },
+ {
+  "created": "2026-12-23T11:31:03.534025+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Yeni il ab-havası yaradan 10 film",
+  "summary": "Yeni il və Milad bayramı günlərini daha maraqlı keçirmək üçün evdə ailə və dostlarla izlənilə biləcək 10 film təqdim olunub. Siyahıya \"Evdə tək\", \"Qrinc\", \"Qütb ekspresi\" və digər məşhur ekran əsərləri daxildir.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569146/yeni-il-bayrami-ab-havasi-yaradacaq.html",
+  "sensitive": false,
+  "caption": "Yeni il ab-havası yaradan 10 film\n\nYeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini maraqlı keçirməyə kömək edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi məşhur ekran əsərləri yer alır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #YeniIl #Filmlər #Milad #Kino",
+  "tg_caption": "🎄 Yeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini daha maraqlı keçirməyə kömək edir.\n\nMetbuat.az evdə, ailə və dostlarla birlikdə izləyə biləcəyiniz Yeni il ab-havası yaradan 10 filmi təqdim edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi tanınmış ekran əsərləri yer alır. Bu filmlər bayram günlərində xüsusi ab-hava yaratmağa kömək edəcək.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261223-094529-05-r",
+  "kind": "reel",
+  "video": "20261223-094529-05-r.mp4",
+  "voiceover": "Yeni il bayramı ab-havası yaradan 10 film təqdim olunub. Siyahıya \"Evdə tək\", \"Qrinc\", \"Qütb ekspresi\" və digər məşhur ekran əsərləri daxildir.",
+  "mood": "sevincli",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIcbWsrsC6cCawgUbEEUlbC9JUtbgFQAALTJ2sblRRgSW00ehZY6cwkAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261223-094529-05-r.jpg"
+ },
+ {
+  "created": "2026-12-23T11:31:03.534025+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Yeni il ab-havası yaradan 10 film",
+  "summary": "Yeni il və Milad bayramı günlərini daha maraqlı keçirmək üçün evdə ailə və dostlarla izlənilə biləcək 10 film təqdim olunub. Siyahıya \"Evdə tək\", \"Qrinc\", \"Qütb ekspresi\" və digər məşhur ekran əsərləri daxildir.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569146/yeni-il-bayrami-ab-havasi-yaradacaq.html",
+  "sensitive": false,
+  "caption": "Yeni il ab-havası yaradan 10 film\n\nYeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini maraqlı keçirməyə kömək edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi məşhur ekran əsərləri yer alır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #YeniIl #Filmlər #Milad #Kino",
+  "tg_caption": "🎄 Yeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini daha maraqlı keçirməyə kömək edir.\n\nMetbuat.az evdə, ailə və dostlarla birlikdə izləyə biləcəyiniz Yeni il ab-havası yaradan 10 filmi təqdim edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi tanınmış ekran əsərləri yer alır. Bu filmlər bayram günlərində xüsusi ab-hava yaratmağa kömək edəcək.",
+  "custom_source": "",
+  "src_name": "Metbuat.az",
+  "id": "20261223-094529-05-r-st",
+  "kind": "story",
+  "image": "posts/20261223-094529-05-r-st.jpg"
  }
 ]
