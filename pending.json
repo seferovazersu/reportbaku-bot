@@ -14983,26 +14983,77 @@
   "id": "20261224-005958-u",
   "kind": "news",
   "created": "2026-12-23T20:59:58.492243+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb",
+  "summary": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Hadisənin təfərrüatları barədə əlavə məlumat verilməyib.",
+  "caption_text": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın başvermə səbəbləri və nəticələri barədə hələlik rəsmi məlumat açıqlanmayıb. Hadisə yerində araşdırmalar aparılır.",
+  "voiceover": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın təfərrüatları ilə bağlı araşdırma aparılır.",
+  "hashtags": [
+   "#Müşfiqabad",
+   "#qəza",
+   "#yolqəzası",
+   "#xeber"
+  ],
+  "highlight": [
+   "Müşfiqabad"
+  ],
+  "source_note": "",
+  "source_title": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi qeydə alınıb. Qəzanın təfərrüatları və xəsarət alanlar barədə hələ ki dəqiq məlumat yoxdur. Əraziyə müvafiq qurumların nümayəndələri cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-23T21:04:22.957853+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb",
+  "summary": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Hadisənin təfərrüatları barədə əlavə məlumat verilməyib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb\n\nMüşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın başvermə səbəbləri və nəticələri barədə hələlik rəsmi məlumat açıqlanmayıb. Hadisə yerində araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Müşfiqabad #qəza #yolqəzası #xeber",
+  "tg_caption": "🚨 Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi qeydə alınıb. Qəzanın təfərrüatları və xəsarət alanlar barədə hələ ki dəqiq məlumat yoxdur. Əraziyə müvafiq qurumların nümayəndələri cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-005958-u-r",
+  "kind": "reel",
+  "video": "20261224-005958-u-r.mp4",
+  "voiceover": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın təfərrüatları ilə bağlı araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIc8WssNhqDeOstGrge2yFgkQpnmcmZAALPtwACITlhSTc84bUhOSiIPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261224-005958-u-r.jpg"
+ },
+ {
+  "created": "2026-12-23T21:04:22.957853+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb",
+  "summary": "Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Hadisənin təfərrüatları barədə əlavə məlumat verilməyib.",
   "source_note": "",
-  "source_title": "Müşfiqabad qəsəbəsinin giroşində yol nəqliyyat hadisəsi baş verib.",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Müşfiqabad qəsəbəsi yaxınlığında yol-nəqliyyat hadisəsi qeydə alınıb\n\nMüşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi baş verib. Qəzanın başvermə səbəbləri və nəticələri barədə hələlik rəsmi məlumat açıqlanmayıb. Hadisə yerində araşdırmalar aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Müşfiqabad #qəza #yolqəzası #xeber",
+  "tg_caption": "🚨 Müşfiqabad qəsəbəsinin girəcəyində yol-nəqliyyat hadisəsi qeydə alınıb. Qəzanın təfərrüatları və xəsarət alanlar barədə hələ ki dəqiq məlumat yoxdur. Əraziyə müvafiq qurumların nümayəndələri cəlb olunub. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-005958-u-r-st",
+  "kind": "story",
+  "image": "posts/20261224-005958-u-r-st.jpg"
  }
 ]
