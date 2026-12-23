@@ -10683,7 +10683,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 36,
+  "count": 38,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14386,14 +14386,14 @@
  },
  {
   "created": "2026-12-23T11:28:58.950018+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq",
   "summary": "2027-2030-cu illər ərzində doğma yurdlarına dönən əhalinin aqrar sahə ilə məşğul olması nəzərdə tutulur. Bu məqsədlə 44 min hektar torpaq əkin dövriyyəsinə qatılacaq.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/iqtisadiyyat/qarabaga-qayidan-sakinlerin-istifadesi-ucun-44-min-hektar-ekin-sahesi-hazirlanacaq",
   "sensitive": false,
-  "caption": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq\n\nAzərbaycanın erməni işğalından azad olunan torpaqlarına qayıdan insanların kənd təsərrüfatı ilə məşğul olmaları istiqamətində zəruri işlər görülməkdədir. 2027-2030-cu illərdə həmin torpaqlarda 44 min hektar sahənin əkin dövriyyəsinə daxil edilməsi planlaşdırılır. Belə bir təşəbbüs qayıdış həyata keçirən icmaların iqtisadi imkanlarının genişlənməsinə və aqrar sektorun inkişafına təkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Qarabağ #KəndTəsərrüfatı #BöyükQayıdış #İqtisadiyyat",
+  "caption": "Qarabağda məskunlaşacaq vətəndaşlar üçün 44 min hektar əkin yeri hazırlanacaq\n\nAzərbaycanın erməni işğalından azad olunan torpaqlarına qayıdan insanların kənd təsərrüfatı ilə məşğul olmaları istiqamətində zəruri işlər görülməkdədir. 2027-2030-cu illərdə həmin torpaqlarda 44 min hektar sahənin əkin dövriyyəsinə daxil edilməsi planlaşdırılır. Belə bir təşəbbüs qayıdış həyata keçirən icmaların iqtisadi imkanlarının genişlənməsinə və aqrar sektorun inkişafına təkan verəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/826\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Qarabağ #KəndTəsərrüfatı #BöyükQayıdış #İqtisadiyyat",
   "tg_caption": "🌾 Azərbaycanın işğaldan azad edilmiş torpaqlarına geri dönən sakinlərin kənd təsərrüfatı ilə məşğul olması istiqamətində vacib addımlar atılır.\n\n2027-2030-cu illər aralığında həmin ərazilərdə ümumilikdə 44 min hektar torpağın əkin dövriyyəsinə verilməsi hədəflənir. Görüləcək bu tədbirlər sayəsində yerli əhalinin əkinçiliklə məşğul olması və bölgənin aqrar potensialının tam şəkildə reallaşdırılması təmin ediləcək.",
   "custom_source": "",
   "src_name": "Oxu.az",
@@ -14408,7 +14408,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-094529-01-r.jpg"
+  "cover": "20261223-094529-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/826",
+  "published_at": "2026-12-23T11:47:38.375396+00:00",
+  "instagram_id": "18001755774112088",
+  "permalink": "https://www.instagram.com/reel/DhSjewkhQh5/"
  },
  {
   "created": "2026-12-23T11:28:58.950018+00:00",
@@ -14519,14 +14524,14 @@
  },
  {
   "created": "2026-12-23T11:30:33.811900+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda Ziya Bünyadov prospektində avtomobil yanır",
   "summary": "Nərimanov rayonunda avtomobillərdən birində yanğın baş verib. Hadisə yerinə yanğınsöndürənlər cəlb olunub, nəqliyyat sıxlığı yaranıb.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1883411.html",
   "sensitive": true,
-  "caption": "Bakıda Ziya Bünyadov prospektində avtomobil yanır\n\nBakının Nərimanov rayonunda avtomobillərdən birində yanğın qeydə alınıb. Əraziyə yanğınsöndürənlər cəlb olunub və yanğının söndürülməsi istiqamətində tədbirlər görülür. Hadisə səbəbindən prospektin bütün istiqamətlərində nəqliyyat sıxlığı müşahidə olunur. Polis əməkdaşları tərəfindən sıxlığın aradan qaldırılması və hərəkətin tənzimlənməsi üçün işlər aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yanğın #YolHərəkəti #FHN",
+  "caption": "Bakıda Ziya Bünyadov prospektində avtomobil yanır\n\nBakının Nərimanov rayonunda avtomobillərdən birində yanğın qeydə alınıb. Əraziyə yanğınsöndürənlər cəlb olunub və yanğının söndürülməsi istiqamətində tədbirlər görülür. Hadisə səbəbindən prospektin bütün istiqamətlərində nəqliyyat sıxlığı müşahidə olunur. Polis əməkdaşları tərəfindən sıxlığın aradan qaldırılması və hərəkətin tənzimlənməsi üçün işlər aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/827\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yanğın #YolHərəkəti #FHN",
   "tg_caption": "🚨 Bakıda Ziya Bünyadov prospektində avtomobillərdən birində yanğın baş verib. Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatına görə, hadisə Nərimanov rayonunda, yolun sağ kənar hissəsində qeydə alınıb.\n\nHadisə yerinə dərhal yanğınsöndürənlər cəlb olunub və alovun söndürülməsi istiqamətində tədbirlər görülür. Yanğın səbəbindən prospektin bütün istiqamətlərində nəqliyyatın hərəkətində sıxlıq yaranıb. Yolda təhlükəsizliyin təmin edilməsi və hərəkətin tənzimlənməsi məqsədilə polis tərəfindən müvafiq işlər görülür.",
   "custom_source": "",
   "src_name": "Day.az",
@@ -14541,7 +14546,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-094529-04-r.jpg"
+  "cover": "20261223-094529-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/827",
+  "published_at": "2026-12-23T11:48:26.288820+00:00",
+  "instagram_id": "18246938995316211",
+  "permalink": "https://www.instagram.com/reel/DhSjkn5BgJa/"
  },
  {
   "created": "2026-12-23T11:30:33.811900+00:00",
