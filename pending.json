@@ -14555,7 +14555,7 @@
  },
  {
   "created": "2026-12-23T11:30:33.811900+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda Ziya Bünyadov prospektində avtomobil yanır",
   "summary": "Nərimanov rayonunda avtomobillərdən birində yanğın baş verib. Hadisə yerinə yanğınsöndürənlər cəlb olunub, nəqliyyat sıxlığı yaranıb.",
@@ -14568,7 +14568,11 @@
   "src_name": "Day.az",
   "id": "20261223-094529-04-r-st",
   "kind": "story",
-  "image": "posts/20261223-094529-04-r-st.jpg"
+  "image": "posts/20261223-094529-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-23T11:48:52.016097+00:00",
+  "instagram_id": "18123156299011373",
+  "permalink": ""
  },
  {
   "created": "2026-12-23T11:31:03.534025+00:00",
@@ -14579,7 +14583,7 @@
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569146/yeni-il-bayrami-ab-havasi-yaradacaq.html",
   "sensitive": false,
-  "caption": "Yeni il ab-havası yaradan 10 film\n\nYeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini maraqlı keçirməyə kömək edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi məşhur ekran əsərləri yer alır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #YeniIl #Filmlər #Milad #Kino",
+  "caption": "Yeni il ab-havası yaradan 10 film\n\nYeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini maraqlı keçirməyə kömək edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi məşhur ekran əsərləri yer alır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/828\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #YeniIl #Filmlər #Milad #Kino",
   "tg_caption": "🎄 Yeni il və Milad bayramı yaxınlaşdıqca bayram əhval-ruhiyyəsini tamamlayan filmlərə maraq artır. Sehrli hadisələr, əyləncəli macəralar və unudulmaz obrazlarla zəngin ekran əsərləri ilin son günlərini daha maraqlı keçirməyə kömək edir.\n\nMetbuat.az evdə, ailə və dostlarla birlikdə izləyə biləcəyiniz Yeni il ab-havası yaradan 10 filmi təqdim edir. Siyahıda \"Evdə tək\", \"Evdə tək 2: Nyu-Yorkda itmiş\", \"Santa Klaus\", \"Milad üçün hər şey\", \"Qrinc\", \"Qütb ekspresi\" və \"Milad salnamələri\" kimi tanınmış ekran əsərləri yer alır. Bu filmlər bayram günlərində xüsusi ab-hava yaratmağa kömək edəcək.",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -14594,7 +14598,9 @@
     "type": "photo"
    }
   ],
-  "cover": "20261223-094529-05-r.jpg"
+  "cover": "20261223-094529-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/828"
  },
  {
   "created": "2026-12-23T11:31:03.534025+00:00",
@@ -14612,5 +14618,31 @@
   "id": "20261223-094529-05-r-st",
   "kind": "story",
   "image": "posts/20261223-094529-05-r-st.jpg"
+ },
+ {
+  "id": "20261223-155525-u",
+  "kind": "news",
+  "created": "2026-12-23T11:55:25.822440+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIcfGsrtK8Gyyf4L81QAy6tiILAL2-ZAAIwqQAClRRgSTTM5OdA98k2PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa veri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Adı rüşvət qalmaqalı ilə hallanan 316 nömrəli məktəbin direktoru Yasin Quliyev istefa verib.",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
