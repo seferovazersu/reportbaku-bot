@@ -7339,7 +7339,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 65,
+  "count": 66,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13968,14 +13968,14 @@
  },
  {
   "created": "2026-12-24T15:39:45.400119+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı",
   "summary": "Leyla Əliyeva Prezident İlham Əliyevin doğum günü ilə əlaqədar ailəvi fotolar yayımlayıb. Paylaşılan şəkillərdə ailə üzvləri yer alıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı\n\nLeyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşıb. Yayımlanan kadrlarda dövlət başçısının ailə üzvləri yer alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #LeylaƏliyeva #İlhamƏliyev",
+  "caption": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı\n\nLeyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşıb. Yayımlanan kadrlarda dövlət başçısının ailə üzvləri yer alıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/860\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #LeylaƏliyeva #İlhamƏliyev",
   "tg_caption": "🏛 Leyla Əliyeva Prezident İlham Əliyevin doğum günü münasibətilə ailəvi fotolarını paylaşıb. Sosial şəbəkə hesabında yayımlanan kadrlarda dövlət başçısı və onun ailə üzvləri əks olunub.",
   "custom_source": "",
   "src_name": "",
@@ -14006,11 +14006,16 @@
     "type": "image",
     "path": "posts/20261224-192959-u-c6.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/860",
+  "published_at": "2026-12-24T15:52:41.140598+00:00",
+  "instagram_id": "17961449058284168",
+  "permalink": "https://www.instagram.com/p/DhVkXqEhZR_/"
  },
  {
   "created": "2026-12-24T15:39:45.400119+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı",
   "summary": "Leyla Əliyeva Prezident İlham Əliyevin doğum günü ilə əlaqədar ailəvi fotolar yayımlayıb. Paylaşılan şəkillərdə ailə üzvləri yer alıb.",
@@ -14023,6 +14028,10 @@
   "src_name": "",
   "id": "20261224-192959-u-s",
   "kind": "story",
-  "image": "posts/20261224-192959-u-s.jpg"
+  "image": "posts/20261224-192959-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T15:52:50.765880+00:00",
+  "instagram_id": "18122686252811826",
+  "permalink": ""
  }
 ]
