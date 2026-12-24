@@ -8644,7 +8644,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 56,
+  "count": 57,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14362,24 +14362,29 @@
  },
  {
   "created": "2026-12-24T03:50:17.564978+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Azərbaycanda qadın falçı külli miqdarda dələduzluqda ittiham olunur",
   "summary": "Falçılıqla məşğul olan Aysel Əsədullazadə vətəndaşın 100 min manatdan çox pulunu ələ keçirməkdə şübhəli bilinir. Şikayət əsasında saxlanılan şəxs barəsində cinayət işi başlanıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Azərbaycanda qadın falçı külli miqdarda dələduzluqda ittiham olunur\n\nAzərbaycanda dələduzluq ittihamı ilə bağlı növbəti hadisə qeydə alınıb. Falçılıqla məşğul olan Aysel Əsədullazadə zərərçəkən şəxsin 100 min manatdan çox vəsaitini dələduzluq yolu ilə ələ keçirməkdə ittiham olunur.\n\nZərərçəkənin müraciətindən sonra hüquq-mühafizə orqanları əməkdaşlarının keçirdiyi tədbirlər nəticəsində həmin şəxs saxlanılıb. Faktla əlaqədar Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi açılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Dələduzluq #Polis #Xəbərlər",
+  "caption": "Azərbaycanda qadın falçı külli miqdarda dələduzluqda ittiham olunur\n\nAzərbaycanda dələduzluq ittihamı ilə bağlı növbəti hadisə qeydə alınıb. Falçılıqla məşğul olan Aysel Əsədullazadə zərərçəkən şəxsin 100 min manatdan çox vəsaitini dələduzluq yolu ilə ələ keçirməkdə ittiham olunur.\n\nZərərçəkənin müraciətindən sonra hüquq-mühafizə orqanları əməkdaşlarının keçirdiyi tədbirlər nəticəsində həmin şəxs saxlanılıb. Faktla əlaqədar Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi açılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/850\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Dələduzluq #Polis #Xəbərlər",
   "tg_caption": "🚨 Azərbaycanda falçılıqla məşğul olan qadın dələduzluqda ittiham olunur.\n\nİddiaya görə, Aysel Əsədullazadə zərərçəkənin ümumilikdə 100 min manatdan artıq maddi vəsaitini dələduzluq yolu ilə mənimsəyib. Zərərçəkən şəxsin şikayəti əsasında hüquq-mühafizə orqanları tərəfindən saxlanılan şəxs barəsində Cinayət Məcəlləsinின் 178.3.2-ci maddəsi ilə cinayət işi başlanıb.",
   "custom_source": "",
   "src_name": "",
   "id": "20261224-074737-u-p",
   "kind": "post",
-  "image": "posts/20261224-074737-u-p.jpg"
+  "image": "posts/20261224-074737-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/850",
+  "published_at": "2026-12-24T03:52:43.720757+00:00",
+  "instagram_id": "18670377427021995",
+  "permalink": "https://www.instagram.com/p/DhUR-tNQ0MP/"
  },
  {
   "created": "2026-12-24T03:50:17.564978+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Azərbaycanda qadın falçı külli miqdarda dələduzluqda ittiham olunur",
   "summary": "Falçılıqla məşğul olan Aysel Əsədullazadə vətəndaşın 100 min manatdan çox pulunu ələ keçirməkdə şübhəli bilinir. Şikayət əsasında saxlanılan şəxs barəsində cinayət işi başlanıb.",
@@ -14392,6 +14397,10 @@
   "src_name": "",
   "id": "20261224-074737-u-s",
   "kind": "story",
-  "image": "posts/20261224-074737-u-s.jpg"
+  "image": "posts/20261224-074737-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T03:52:51.978006+00:00",
+  "instagram_id": "18044059934859998",
+  "permalink": ""
  }
 ]
