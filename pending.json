@@ -8160,7 +8160,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 57,
+  "count": 61,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14101,14 +14101,14 @@
  },
  {
   "created": "2026-12-24T10:07:21.848008+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Ermənistanda Hakob Arşakyanın futbol federasiyasına rəhbərlik etməsi planlaşdırılır",
   "summary": "Ermənistan hakimiyyəti keçmiş nazir Hakob Arşakyanı futbol federasiyasının prezidenti vəzifəsinə hazırlayır. İddiaya görə, o, əvvəlcə müşavir təyin olunacaq və təcrübə qazandıqdan sonra Denis Corkayefi əvəz edəcək.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/idman/654601.html",
   "sensitive": false,
-  "caption": "Ermənistanda Hakob Arşakyanın futbol federasiyasına rəhbərlik etməsi planlaşdırılır\n\nErmənistan hakimiyyəti keçmiş Yüksək Texnologiyalar Sənayesi naziri Hakob Arşakyanın Ermənistan Futbol Federasiyasının prezidenti vəzifəsinə irəli çəkilməsini nəzərdə tutan plan hazırlayıb. Məlumata görə, Arşakyan əvvəlcə FFA-nın yeni prezidenti Denis Corkayefin müşaviri təyin olunacaq. Nəşrin iddiasına görə, o, iki il ərzində lazımi təcrübə qazanaraq federasiya rəhbəri vəzifəsində Corkayefi əvəz etməyə ümid edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Ermənistan #Futbol #İdmanXəbərləri",
+  "caption": "Ermənistanda Hakob Arşakyanın futbol federasiyasına rəhbərlik etməsi planlaşdırılır\n\nErmənistan hakimiyyəti keçmiş Yüksək Texnologiyalar Sənayesi naziri Hakob Arşakyanın Ermənistan Futbol Federasiyasının prezidenti vəzifəsinə irəli çəkilməsini nəzərdə tutan plan hazırlayıb. Məlumata görə, Arşakyan əvvəlcə FFA-nın yeni prezidenti Denis Corkayefin müşaviri təyin olunacaq. Nəşrin iddiasına görə, o, iki il ərzində lazımi təcrübə qazanaraq federasiya rəhbəri vəzifəsində Corkayefi əvəz etməyə ümid edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/852\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Ermənistan #Futbol #İdmanXəbərləri",
   "tg_caption": "⚽️ Ermənistan hakimiyyəti keçmiş Yüksək Texnologiyalar Sənayesi naziri Hakob Arşakyanın Ermənistan Futbol Federasiyasının (FFA) prezidenti vəzifəsinə irəli çəkilməsini nəzərdə tutan plan hazırlayıb.\n\nQəzetin məlumatına görə, Arşakyan tezliklə FFA-nın yeni prezidenti Denis Corkayefin müşaviri təyin olunacaq. İddia olunur ki, keçmiş nazirin federasiyaya rəhbərlik etmək niyyəti var idi, lakin nizamnamədəki futbol sahəsində ən azı iki illik təcrübə tələbi maneə yaradırdı. Arşakyan indi lazımi təcrübəni qazanmağa və iki il ərzində FFA rəhbəri vəzifəsində Corkayefi əvəz etməyə çalışır.\n\nBundan başqa, nəşr seçkilərdən əvvəlki dövrdə \"Noa\" futbol klubunun daxilindəki maraq dairələrinin İcraiyyə Komitəsinə üzvlərin seçilməsini təmin etmək üçün seçki rüşvətləri payladığını iddia edib. Həmçinin baş nazirin adından bəzi şəxslərin maliyyə və ya təşkilati cəhətdən federasiyadan asılı olan futbol klublarına təzyiq göstərdiyi bildirilir.",
   "custom_source": "",
   "src_name": "Publika",
@@ -14123,11 +14123,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-124536-01-r.jpg"
+  "cover": "20261224-124536-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/852",
+  "published_at": "2026-12-24T10:23:36.647172+00:00",
+  "instagram_id": "17939824068143011",
+  "permalink": "https://www.instagram.com/reel/DhU-pMBIA-M/"
  },
  {
   "created": "2026-12-24T10:07:21.848008+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Ermənistanda Hakob Arşakyanın futbol federasiyasına rəhbərlik etməsi planlaşdırılır",
   "summary": "Ermənistan hakimiyyəti keçmiş nazir Hakob Arşakyanı futbol federasiyasının prezidenti vəzifəsinə hazırlayır. İddiaya görə, o, əvvəlcə müşavir təyin olunacaq və təcrübə qazandıqdan sonra Denis Corkayefi əvəz edəcək.",
@@ -14140,18 +14145,22 @@
   "src_name": "Publika",
   "id": "20261224-124536-01-r-st",
   "kind": "story",
-  "image": "posts/20261224-124536-01-r-st.jpg"
+  "image": "posts/20261224-124536-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T10:23:45.002618+00:00",
+  "instagram_id": "17920957146587098",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T10:08:12.779289+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Nikolas Maduronun oğlu atasının həbsində xəyanət olduğunu iddia edib",
   "summary": "Nikolas Maduro Герра atasının saxlanılması əməliyyatında daxildən məlumat sızdırıldığını və xəyanət baş verdiyini bildirib. O, həmçinin atasının saxlanılmadan əvvəl göndərmədiyi son səsli mesajının olduğunu açıqlayıb.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/402209",
   "sensitive": true,
-  "caption": "Nikolas Maduronun oğlu atasının həbsində xəyanət olduğunu iddia edib\n\nNikolas Maduronun oğlu Nikolas Maduro Герра atasının həbsi əməliyyatı ilə bağlı açıqlamalar verib. O, əməliyyat zamanı daxildən məlumat sızdırıldığını və xəyanət baş verdiyini iddia edib. Gerra hadisə gecəsi atası ilə əlaqə saxlaya bilmədiyini, lakin sonradan Maduronun göndərilməmiş son səsli mesajının tapıldığını bildirib. O, atasının ABŞ-də saxlandığını və gündəlik əlaqə saxladığını təsdiqləyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #NikolasMaduro #Venesuela #ABŞ #DünyaXəbərləri",
+  "caption": "Nikolas Maduronun oğlu atasının həbsində xəyanət olduğunu iddia edib\n\nNikolas Maduronun oğlu Nikolas Maduro Герра atasının həbsi əməliyyatı ilə bağlı açıqlamalar verib. O, əməliyyat zamanı daxildən məlumat sızdırıldığını və xəyanət baş verdiyini iddia edib. Gerra hadisə gecəsi atası ilə əlaqə saxlaya bilmədiyini, lakin sonradan Maduronun göndərilməmiş son səsli mesajının tapıldığını bildirib. O, atasının ABŞ-də saxlandığını və gündəlik əlaqə saxladığını təsdiqləyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/853\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #NikolasMaduro #Venesuela #ABŞ #DünyaXəbərləri",
   "tg_caption": "🌐 Nikolas Maduronun oğlu Nikolas Maduro Герра atasının həbsi əməliyyatı ilə bağlı sensasion iddialarla çıxış edib.\n\nArgentina Mərkəzində danışan Герра bildirib ki, sabiq prezidentin saxlanılması əməliyyatında daxildən məlumat sızdırılıb və xəyanət baş verib. O, həmin gecə partlayış səsləri eşidərək atası ilə əlaqə saxlamağa çalışdığını, lakin bunun mümkün olmadığını qeyd edib. Sonradan tapılan Maduronun telefondakı göndərilməmiş səsli mesajında xalqı mübarizəni davam etdirməyə çağırdığı qeyd olunub.\n\nQeyd edək ki, bu il yanvarın 3-də ABŞ-nin keçirdiyi əməliyyat nəticəsində Nikolas Maduro və həyat yoldaşı Nyu-Yorka aparılıb. ABŞ prezidenti onların narkoterrorizmdə ittiham olunaraq məhkəmə qarşısına çıxarılacağını açıqlayıb. Nikolas Maduro Герра isə yeni rəhbərliklə təmasda olduğunu, lakin bəzi qərarlarla razılaşmadığını bildirib.",
   "custom_source": "",
   "src_name": "Haqqin.az",
@@ -14166,11 +14175,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-124536-02-r.jpg"
+  "cover": "20261224-124536-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/853",
+  "published_at": "2026-12-24T10:25:01.356753+00:00",
+  "instagram_id": "18020302011004377",
+  "permalink": "https://www.instagram.com/reel/DhU-1TihBKl/"
  },
  {
   "created": "2026-12-24T10:08:12.779289+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Nikolas Maduronun oğlu atasının həbsində xəyanət olduğunu iddia edib",
   "summary": "Nikolas Maduro Герра atasının saxlanılması əməliyyatında daxildən məlumat sızdırıldığını və xəyanət baş verdiyini bildirib. O, həmçinin atasının saxlanılmadan əvvəl göndərmədiyi son səsli mesajının olduğunu açıqlayıb.",
@@ -14183,18 +14197,22 @@
   "src_name": "Haqqin.az",
   "id": "20261224-124536-02-r-st",
   "kind": "story",
-  "image": "posts/20261224-124536-02-r-st.jpg"
+  "image": "posts/20261224-124536-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T10:25:11.060529+00:00",
+  "instagram_id": "18124953769974242",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T10:08:44.723744+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Xalq Bank kartlarında Visa Click to Pay xidməti istifadəyə verildi",
   "summary": "Xalq Bank rəqəmsal ödəniş imkanlarını genişləndirmək üçün Visa-nın Click to Pay xidmətini istifadəyə verib. Yeni xidmət kart məlumatlarını daxil etmədən təhlükəsiz onlayn alış-veriş etməyə imkan yaradır.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/business/finance/4261168.html",
   "sensitive": false,
-  "caption": "Xalq Bank kartlarında Visa Click to Pay xidməti istifadəyə verildi\n\nXalq Bank müştərilərinin rəqəmsal ödəniş imkanlarını genişləndirmək və onlayn alış-veriş təcrübəsini rahatlaşdırmaq məqsədilə Visa beynəlxalq ödəniş sisteminin Click to Pay xidmətini istifadəyə verib. Yeni xidmət Visa ödəniş kartları ilə onlayn alış-veriş zamanı kart məlumatlarını daxil etmədən təhlükəsiz şəkildə ödəniş etməyə imkan yaradır. Xidmətdən yararlanmaq üçün müştərilər kartlarını XalqOnline mobil tətbiqi vasitəsilə əlavə edə bilərlər. Qoşulmaq və istifadə ödənişsizdir, tokenləşdirmə texnologiyası isə məlumatların qorunmasını təmin edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #XalqBank #Visaclicktopay #İqtisadiyyat #RəqəmsalBankçılıq",
+  "caption": "Xalq Bank kartlarında Visa Click to Pay xidməti istifadəyə verildi\n\nXalq Bank müştərilərinin rəqəmsal ödəniş imkanlarını genişləndirmək və onlayn alış-veriş təcrübəsini rahatlaşdırmaq məqsədilə Visa beynəlxalq ödəniş sisteminin Click to Pay xidmətini istifadəyə verib. Yeni xidmət Visa ödəniş kartları ilə onlayn alış-veriş zamanı kart məlumatlarını daxil etmədən təhlükəsiz şəkildə ödəniş etməyə imkan yaradır. Xidmətdən yararlanmaq üçün müştərilər kartlarını XalqOnline mobil tətbiqi vasitəsilə əlavə edə bilərlər. Qoşulmaq və istifadə ödənişsizdir, tokenləşdirmə texnologiyası isə məlumatların qorunmasını təmin edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/854\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #XalqBank #Visaclicktopay #İqtisadiyyat #RəqəmsalBankçılıq",
   "tg_caption": "💰 Xalq Bank müştərilərinin rəqəmsal ödəniş imkanlarını genişləndirmək məqsədilə Visa beynəlxalq ödəniş sisteminin “Click to Pay” xidmətini istifadəyə verib.\n\nYeni xidmət Visa ödəniş kartları ilə onlayn alış-veriş zamanı kart məlumatlarını təkrar daxil etmədən rahat və təhlükəsiz şəkildə ödəniş etməyə şərait yaradır. Vətəndaşlar bu xidmətdən istifadə etmək üçün kartlarını XalqOnline mobil tətbiqi vasitəsilə xidmətə əlavə edə bilərlər.\n\nDəstəklənən xarici internet mağazalarında ödəniş zamanı “Click to Pay” üsulunu və müvafiq kartı seçmək kifayətdir. Xidmətə qoşulmaq və istifadə tamamilə ödənişsizdir.\n\nTokenləşdirmə texnologiyasından istifadə olunan sistem kart məlumatlarının tam qorunmasını təmin edir, zəruri hallarda isə ödəniş əməliyyatı əlavə autentifikasiya vasitəsilə təsdiqlənir.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -14209,11 +14227,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-124536-04-r.jpg"
+  "cover": "20261224-124536-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/854",
+  "published_at": "2026-12-24T10:26:10.348766+00:00",
+  "instagram_id": "18138569215825436",
+  "permalink": "https://www.instagram.com/reel/DhU-811sY_a/"
  },
  {
   "created": "2026-12-24T10:08:44.723744+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Xalq Bank kartlarında Visa Click to Pay xidməti istifadəyə verildi",
   "summary": "Xalq Bank rəqəmsal ödəniş imkanlarını genişləndirmək üçün Visa-nın Click to Pay xidmətini istifadəyə verib. Yeni xidmət kart məlumatlarını daxil etmədən təhlükəsiz onlayn alış-veriş etməyə imkan yaradır.",
@@ -14226,18 +14249,22 @@
   "src_name": "Trend.az",
   "id": "20261224-124536-04-r-st",
   "kind": "story",
-  "image": "posts/20261224-124536-04-r-st.jpg"
+  "image": "posts/20261224-124536-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T10:26:21.454669+00:00",
+  "instagram_id": "17917324227577788",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T10:09:11.382321+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Yasamalda göldə batan azyaşlı qızların uşaq evi sakinləri olduğu açıqlandı",
   "summary": "Paytaxtın Yasamal rayonu ərazisindəki göldə batan azyaşlı qızların uşaq evi sakinləri olduğu müəyyənləşib. Hadisə zamanı həmyaşıd olan iki rəfiqənin gölün sahilində olduğu bəlli olub.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/golde-batan-qizlar-usaq-evinin-sakinleri-imis-yenilenib-533086",
   "sensitive": true,
-  "caption": "Yasamalda göldə batan azyaşlı qızların uşaq evi sakinləri olduğu açıqlandı\n\nPaytaxtın Yasamal rayonu ərazisindəki göldə dekabrın 23-nə keçən gecə baş verən hadisə ilə bağlı yeni təfərrüatlar məlum olub. Qələbə dairəsi yaxınlığındakı Həsən bəy Zərdabi küçəsində yerləşən göldə batan 2010-cu il təvəllüdlü qızların tək olmadığı, həmyaşıdları olan rəfiqələri ilə birgə gölün sahilində olduqları müəyyən edilib. Araşdırma nəticəsində hər iki azyaşlının uşaq evində böyüydüyü bəlli olub. Hadisə gecə saat 01 radələrində qeydə alınıb. Meyiti sudan çıxarılan 16 yaşlı A.Rzayevanın Masallı rayon sakini olduğu və Nizami rayonundakı 1 saylı uşaq evində qeydiyyatda olduğu müəyyənləşib. Digər qızın axtarışları isə davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yasamal #xəbərlər",
+  "caption": "Yasamalda göldə batan azyaşlı qızların uşaq evi sakinləri olduğu açıqlandı\n\nPaytaxtın Yasamal rayonu ərazisindəki göldə dekabrın 23-nə keçən gecə baş verən hadisə ilə bağlı yeni təfərrüatlar məlum olub. Qələbə dairəsi yaxınlığındakı Həsən bəy Zərdabi küçəsində yerləşən göldə batan 2010-cu il təvəllüdlü qızların tək olmadığı, həmyaşıdları olan rəfiqələri ilə birgə gölün sahilində olduqları müəyyən edilib. Araşdırma nəticəsində hər iki azyaşlının uşaq evində böyüydüyü bəlli olub. Hadisə gecə saat 01 radələrində qeydə alınıb. Meyiti sudan çıxarılan 16 yaşlı A.Rzayevanın Masallı rayon sakini olduğu və Nizami rayonundakı 1 saylı uşaq evində qeydiyyatda olduğu müəyyənləşib. Digər qızın axtarışları isə davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/855\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yasamal #xəbərlər",
   "tg_caption": "🚨 Yasamal rayonundakı göldə batan yeniyetmələrlə bağlı yeni təfərrüatlar açıqlanıb.\n\nDekabrın 23-nə keçən gecə Qələbə dairəsi yaxınlığında - Həsən bəy Zərdabi küçəsində yerləşən göldə baş verən hadisə zamanı 2010-cu il təvəllüdlü S.Y.-nin tək olmadığı, həmyaşıdlı rəfiqəsi ilə birgə gölün sahilində olduğu müəyyən edilib. Araşdırmalar nəticəsində hər iki qızın uşaq evində böyüydüyü bəlli olub.\n\nHadisə gecə saat 01 radələrində qeydə alınıb. Meyiti sudan çıxarılan 16 yaşlı A.Rzayevanın Masallı rayon sakini olduğu və paytaxtın Nizami rayonundakı 1 saylı uşaq evində qeydiyyatda olduğu müəyyənləşdirilib. Hüquq-mühafizə və xilasetmə qurumları tərəfindən digər qızın axtarışları davam etdirilir.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -14252,11 +14279,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-124536-05-r.jpg"
+  "cover": "20261224-124536-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/855",
+  "published_at": "2026-12-24T10:27:00.606714+00:00",
+  "instagram_id": "18125912839979717",
+  "permalink": "https://www.instagram.com/reel/DhU_DXYBSfW/"
  },
  {
   "created": "2026-12-24T10:09:11.382321+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Yasamalda göldə batan azyaşlı qızların uşaq evi sakinləri olduğu açıqlandı",
   "summary": "Paytaxtın Yasamal rayonu ərazisindəki göldə batan azyaşlı qızların uşaq evi sakinləri olduğu müəyyənləşib. Hadisə zamanı həmyaşıd olan iki rəfiqənin gölün sahilində olduğu bəlli olub.",
@@ -14269,6 +14301,10 @@
   "src_name": "Qafqazinfo",
   "id": "20261224-124536-05-r-st",
   "kind": "story",
-  "image": "posts/20261224-124536-05-r-st.jpg"
+  "image": "posts/20261224-124536-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T10:27:09.387617+00:00",
+  "instagram_id": "17933902062432278",
+  "permalink": ""
  }
 ]
