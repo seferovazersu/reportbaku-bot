@@ -14374,7 +14374,12 @@
   "created": "2026-12-24T13:44:02.147313+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdQGstI62Lt19XSy79eWwWSXfNO-YXAAI1JmsbITlpSUqKkCqdpj98AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Ceyhun Bayramov Azərbaycan və Rusiya münasibətlərindən danışıb",
   "summary": "Azərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Bu barədə xarici işlər naziri Ceyhun Bayramov bildirib.",
@@ -14397,7 +14402,8 @@
   "source_title": "«Удалось перевернуть трагическую страницу». Байрамов об отношениях с Россией",
   "link": "https://minval.az/news/124568717",
   "sensitive": false,
-  "card_id": 7482
+  "card_id": 7482,
+  "card_sent": true
  },
  {
   "id": "20261224-174402-02",
@@ -14405,7 +14411,12 @@
   "created": "2026-12-24T13:44:02.147313+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIdQWstJAaP0Ss4aNMpqoYuXdoyMi8gAALeqgACITlpSa2pBdcuYyyzPQQ",
+    "type": "video"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Hindistanda qəza zamanı məktəblilər və sürücü ölüb",
   "summary": "Hindistanda mikroavtobusun iki yük maşınının arasında sıxılması nəticəsində iki şagird və sürücü ölüb. Qəza nəticəsində 17 şagird yaralanıb.",
@@ -14427,13 +14438,14 @@
   "source_title": "Hindistanda dəhşətli qəza - məktəblilər öldü - VİDEO",
   "link": "https://az.trend.az/other/world/4261321.html",
   "sensitive": true,
-  "card_id": 7483
+  "card_id": 7483,
+  "card_sent": true
  },
  {
   "id": "20261224-174402-03",
   "kind": "news",
   "created": "2026-12-24T13:44:02.147313+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -14457,7 +14469,9 @@
   "source_title": "Nazir: Azərbaycanın nəqliyyat marşrutları ilə bağlı yanaşması heç bir ölkəyə təhdid yaratmır",
   "link": "https://apa.az/foreign-policy/nazir-azerbaycanin-neqliyyat-marsrutlari-ile-bagli-yanasmasi-hec-bir-olkeye-tehdid-yaratmir-1025808",
   "sensitive": false,
-  "card_id": 7484
+  "card_id": 7484,
+  "raw_text": "",
+  "card_sent": true
  },
  {
   "id": "20261224-174402-04",
@@ -14465,7 +14479,12 @@
   "created": "2026-12-24T13:44:02.147313+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdQ2stJC9X9lHAUw9fxOERcUJ_FPxUAAI7JmsbITlpScyBTercaWm_AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SAĞLAMLIQ",
   "headline": "Komadan ayılan xərçəng xəstəsi atası ilə qarşılaşdığını iddia edib",
   "summary": "Xərçəng xəstəliyindən komaya düşən qadın ayıldıqdan sonra 30 saatını başqa dünyada keçirdiyini iddia edib. Onun sözlərinə görə, vəziyyəti sürətlə yaxşılaşıb və xəstəliyin əlamətləri yox olub.",
@@ -14486,7 +14505,8 @@
   "source_title": "Komadan ayılan qadının danışdıqları şok etdi: \"30 saat o biri dünyada qaldım\"",
   "link": "https://publika.az/news/dunya/654623.html",
   "sensitive": true,
-  "card_id": 7485
+  "card_id": 7485,
+  "card_sent": true
  },
  {
   "id": "20261224-174402-05",
@@ -14494,7 +14514,12 @@
   "created": "2026-12-24T13:44:02.147313+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdRGstJD-VGBy4K9QQPOKXPtzp30piAAI9JmsbITlpST5brjcdhilxAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda təhsil xərcləri və islahat göstəriciləri açıqlanıb",
   "summary": "Son illər təhsil sistemində aparılan islahatlar nəticəsində büdcədən ayrılan vəsaitlər və məktəbəqədər təhsilin əhatəliliyi artıb. Eyni zamanda Azərbaycan PISA 2025 tədqiqatında ilk dəfə bütün ölkə üzrə təmsil olunub.",
@@ -14517,6 +14542,7 @@
   "source_title": "Müasirləşən təhsilimizin banisi",
   "link": "https://www.qafqazinfo.az/news/detail/muasirlesen-tehsilimizin-banisi-533134",
   "sensitive": false,
-  "card_id": 7486
+  "card_id": 7486,
+  "card_sent": true
  }
 ]
