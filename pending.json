@@ -14409,7 +14409,12 @@
   "created": "2026-12-24T08:45:36.757451+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdF2ss3AU7TzfPnkmZYZuZjIpIeoUzAAKFJGsbITlpSc_vwIqGshTRAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "headline": "Ermənistanda Hakob Arşakyanın futbol federasiyasına rəhbərlik etməsi planlaşdırılır",
   "summary": "Ermənistan hakimiyyəti keçmiş nazir Hakob Arşakyanı futbol federasiyasının prezidenti vəzifəsinə hazırlayır. İddiaya görə, o, əvvəlcə müşavir təyin olunacaq və təcrübə qazandıqdan sonra Denis Corkayefi əvəz edəcək.",
@@ -14430,7 +14435,8 @@
   "source_title": "Corkayef iki ildən sonra qovulacaq",
   "link": "https://publika.az/news/idman/654601.html",
   "sensitive": false,
-  "card_id": 7441
+  "card_id": 7441,
+  "card_sent": true
  },
  {
   "id": "20261224-124536-02",
@@ -14438,7 +14444,12 @@
   "created": "2026-12-24T08:45:36.757451+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdGGss3Bh9agYZrFu5Oz5w50VD7zPCAAKGJGsbITlpSccWBAX4ROMZAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "headline": "Nikolas Maduronun oğlu atasının həbsində xəyanət olduğunu iddia edib",
   "summary": "Nikolas Maduro Герра atasının saxlanılması əməliyyatında daxildən məlumat sızdırıldığını və xəyanət baş verdiyini bildirib. O, həmçinin atasının saxlanılmadan əvvəl göndərmədiyi son səsli mesajının olduğunu açıqlayıb.",
@@ -14459,7 +14470,8 @@
   "source_title": "Сенсационное заявление сына Мадуро",
   "link": "https://haqqin.az/newsarchive/402209",
   "sensitive": true,
-  "card_id": 7442
+  "card_id": 7442,
+  "card_sent": true
  },
  {
   "id": "20261224-124536-03",
@@ -14467,7 +14479,12 @@
   "created": "2026-12-24T08:45:36.757451+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdGWss3CdHHTcImh5f7MHH3j_73m6RAAKHJGsbITlpSVg5BzCWN2rKAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "headline": "Parlament “İpək Yolu – Abreşumis Qza” buraxılış məntəqəsinə dair Protokolu təsdiqləyəcək",
   "summary": "Azərbaycan və Gürcüstan arasında “İpək Yolu – Abreşumis Qza” buraxılış məntəqəsinə dair Protokol təsdiqlənəcək. Qanun layihəsi Milli Məclisin İqtisadi siyasət, sənaye və sahibkarlıq komitəsinin iclasının gündəliyinə daxil edilib.",
@@ -14490,7 +14507,8 @@
   "source_title": "Parlament “İpək Yolu – Abreşumis Qza” buraxılış məntəqəsinə dair Protokolu təsdiqləyəcək",
   "link": "https://apa.az/foreign-policy/parlament-ipek-yolu-abresumis-qza-buraxilis-menteqesine-dair-protokolu-tesdiqleyecek-1025669",
   "sensitive": false,
-  "card_id": 7443
+  "card_id": 7443,
+  "card_sent": true
  },
  {
   "id": "20261224-124536-04",
@@ -14498,7 +14516,12 @@
   "created": "2026-12-24T08:45:36.757451+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdGmss3DSVFak7t5w9BqrpPtL14hOzAAKJJGsbITlpSZZb8iZ20agAAQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "headline": "Xalq Bank kartlarında Visa Click to Pay xidməti istifadəyə verildi",
   "summary": "Xalq Bank rəqəmsal ödəniş imkanlarını genişləndirmək üçün Visa-nın Click to Pay xidmətini istifadəyə verib. Yeni xidmət kart məlumatlarını daxil etmədən təhlükəsiz onlayn alış-veriş etməyə imkan yaradır.",
@@ -14521,7 +14544,8 @@
   "source_title": "Xalq Bank kartlarında Visa “Click to Pay” xidməti istifadəyə verildi",
   "link": "https://az.trend.az/business/finance/4261168.html",
   "sensitive": false,
-  "card_id": 7444
+  "card_id": 7444,
+  "card_sent": true
  },
  {
   "id": "20261224-124536-05",
@@ -14529,7 +14553,12 @@
   "created": "2026-12-24T08:45:36.757451+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdG2ss3ESPRsWja5swodnqJCBbRxVcAAKKJGsbITlpSYhiEzMDzdhdAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Yasamalda göldə batan azyaşlı qızların uşaq evi sakinləri olduğu açıqlandı",
   "summary": "Paytaxtın Yasamal rayonu ərazisindəki göldə batan azyaşlı qızların uşaq evi sakinləri olduğu müəyyənləşib. Hadisə zamanı həmyaşıd olan iki rəfiqənin gölün sahilində olduğu bəlli olub.",
@@ -14552,6 +14581,7 @@
   "source_title": "Göldə batan qızlar uşaq evinin sakinləri imiş",
   "link": "https://www.qafqazinfo.az/news/detail/golde-batan-qizlar-usaq-evinin-sakinleri-imis-yenilenib-533086",
   "sensitive": true,
-  "card_id": 7445
+  "card_id": 7445,
+  "card_sent": true
  }
 ]
