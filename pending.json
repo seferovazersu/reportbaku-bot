@@ -7804,7 +7804,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 61,
+  "count": 65,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14190,14 +14190,14 @@
  },
  {
   "created": "2026-12-24T13:57:10.531653+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ceyhun Bayramov Azərbaycan və Rusiya münasibətlərindən danışıb",
   "summary": "Azərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Bu barədə xarici işlər naziri Ceyhun Bayramov bildirib.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124568717",
   "sensitive": false,
-  "caption": "Ceyhun Bayramov Azərbaycan və Rusiya münasibətlərindən danışıb\n\nAzərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Xarici işlər naziri Ceyhun Bayramov iki ölkə arasındakı münasibətlərin dinamikasını müsbət qiymətləndirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #CeyhunBayramov #Rusiya #XİN",
+  "caption": "Ceyhun Bayramov Azərbaycan və Rusiya münasibətlərindən danışıb\n\nAzərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Xarici işlər naziri Ceyhun Bayramov iki ölkə arasındakı münasibətlərin dinamikasını müsbət qiymətləndirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/856\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #CeyhunBayramov #Rusiya #XİN",
   "tg_caption": "🏛 Azərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Xarici işlər naziri Ceyhun Bayramov iki ölkə arasındakı münasibətlərin dinamikasını müsbət qiymətləndirib. Nazir ikitərəfli əlaqələrin inkişafına dair fikirlərini bölüşüb.",
   "custom_source": "",
   "src_name": "Minval.az",
@@ -14212,11 +14212,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-174402-01-r.jpg"
+  "cover": "20261224-174402-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/856",
+  "published_at": "2026-12-24T13:59:55.592411+00:00",
+  "instagram_id": "18111629507203441",
+  "permalink": "https://www.instagram.com/reel/DhVXbZRK_UY/"
  },
  {
   "created": "2026-12-24T13:57:10.531653+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ceyhun Bayramov Azərbaycan və Rusiya münasibətlərindən danışıb",
   "summary": "Azərbaycan və Rusiya ikitərəfli əlaqələrdəki ağır səhifəni çevirməyə nail olub. Bu barədə xarici işlər naziri Ceyhun Bayramov bildirib.",
@@ -14229,18 +14234,22 @@
   "src_name": "Minval.az",
   "id": "20261224-174402-01-r-st",
   "kind": "story",
-  "image": "posts/20261224-174402-01-r-st.jpg"
+  "image": "posts/20261224-174402-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T14:00:08.483470+00:00",
+  "instagram_id": "17897753448447726",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T13:57:31.768907+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hindistanda qəza zamanı məktəblilər və sürücü ölüb",
   "summary": "Hindistanda mikroavtobusun iki yük maşınının arasında sıxılması nəticəsində iki şagird və sürücü ölüb. Qəza nəticəsində 17 şagird yaralanıb.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4261321.html",
   "sensitive": true,
-  "caption": "Hindistanda qəza zamanı məktəblilər və sürücü ölüb\n\nHindistanın Qərbi Benqal ştatında məktəbliləri daşıyan mikroavtobus iki yük maşınının arasında sıxılıb. Hadisə nəticəsində iki şagird və sürücü həlak olub, 17 şagird xəsarət alıb. Araşdırmalara görə, mikroavtobusu arxadan gələn yük maşını vurub və nəticədə nəqliyyat vasitəsi qarşıdakı yük maşınına çırpılıb. Həlak olan uşaqların 7 və 9 yaşlarında olduğu bildirilib. Yaralılardan yeddisinin vəziyyəti ağırdır və onlar xəstəxanaya yerləşdiriliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #qəza",
+  "caption": "Hindistanda qəza zamanı məktəblilər və sürücü ölüb\n\nHindistanın Qərbi Benqal ştatında məktəbliləri daşıyan mikroavtobus iki yük maşınının arasında sıxılıb. Hadisə nəticəsində iki şagird və sürücü həlak olub, 17 şagird xəsarət alıb. Araşdırmalara görə, mikroavtobusu arxadan gələn yük maşını vurub və nəticədə nəqliyyat vasitəsi qarşıdakı yük maşınına çırpılıb. Həlak olan uşaqların 7 və 9 yaşlarında olduğu bildirilib. Yaralılardan yeddisinin vəziyyəti ağırdır və onlar xəstəxanaya yerləşdiriliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/857\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #qəza",
   "tg_caption": "🚨 Hindistanda məktəb avtobusunun iştirakı ilə ağır yol qəzası baş verib.\n\nQərbi Benqal ştatının Nadiya rayonunda məktəbliləri daşıyan mikroavtobus iki yük maşınının arasında sıxılıb. Hadisə Kalicanq şəhəri yaxınlığında qeydə alınıb. Məlumata görə, arxadan gələn yük maşını mikroavtobusu vurub və zərbənin təsirindən nəqliyyat vasitəsi qarşıdakı digər yük maşınına çırpılıb.\n\nQəza nəticəsində iki şagird və sürücü həlak olub, 17 şagird isə yaralanıb. Həlak olan şagirdlərin 7 və 9 yaşlarında olduğu açıqlanıb. Yaralılardan yeddisinin vəziyyəti ağırdır və onlar Kalyani şəhərindəki Ümumhindistan Tibb Elmləri İnstitutuna (AIIMS) yerləşdiriliblər. Qəzanı törədən yük maşınının sürücüsü hadisə yerindən qaçdıqdan sonra polis tərəfindən saxlanılıb. Hüquq-mühafizə orqanları hadisənin səbəblərini araşdırır.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -14255,11 +14264,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261224-174402-02-r.jpg"
+  "cover": "20261224-174402-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/857",
+  "published_at": "2026-12-24T14:00:47.053999+00:00",
+  "instagram_id": "18137236279829251",
+  "permalink": "https://www.instagram.com/reel/DhVXg5ysam3/"
  },
  {
   "created": "2026-12-24T13:57:31.768907+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hindistanda qəza zamanı məktəblilər və sürücü ölüb",
   "summary": "Hindistanda mikroavtobusun iki yük maşınının arasında sıxılması nəticəsində iki şagird və sürücü ölüb. Qəza nəticəsində 17 şagird yaralanıb.",
@@ -14272,18 +14286,22 @@
   "src_name": "Trend.az",
   "id": "20261224-174402-02-r-st",
   "kind": "story",
-  "image": "posts/20261224-174402-02-r-st.jpg"
+  "image": "posts/20261224-174402-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T14:00:57.468825+00:00",
+  "instagram_id": "18132831185303328",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T13:57:52.849779+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Komadan ayılan xərçəng xəstəsi atası ilə qarşılaşdığını iddia edib",
   "summary": "Xərçəng xəstəliyindən komaya düşən qadın ayıldıqdan sonra 30 saatını başqa dünyada keçirdiyini iddia edib. Onun sözlərinə görə, vəziyyəti sürətlə yaxşılaşıb və xəstəliyin əlamətləri yox olub.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/654623.html",
   "sensitive": true,
-  "caption": "Komadan ayılan xərçəng xəstəsi atası ilə qarşılaşdığını iddia edib\n\nXərçəng xəstəliyinin son mərhələsində komaya düşən Anita Moorjani ayıldıqdan sonra qeyri-adi təcrübə yaşadığını iddia edib. 2002-ci ildə \"Hodgkin\" limfoması diaqnozu qoyulan qadın komada olduğu müddətdə mərhum atası və yaxın dostu ilə qarşılaşdığını söyləyib. O, təxminən 30 saat sonra komadan ayıldıqdan sonra vəziyyətinin sürətlə yaxşılaşdığını bildirib. Moorjaninin sözlərinə görə, şişləri dörd gün ərzində 70 faiz kiçilib, beşinci həftədə isə xəstəliyin əlamətləri aşkarlanmayıb. Bildirilib ki, bu iddialar şəxsi təcrübəyə əsaslanır və elmi sübut hesab edilmir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #xəbərlər #tibb",
+  "caption": "Komadan ayılan xərçəng xəstəsi atası ilə qarşılaşdığını iddia edib\n\nXərçəng xəstəliyinin son mərhələsində komaya düşən Anita Moorjani ayıldıqdan sonra qeyri-adi təcrübə yaşadığını iddia edib. 2002-ci ildə \"Hodgkin\" limfoması diaqnozu qoyulan qadın komada olduğu müddətdə mərhum atası və yaxın dostu ilə qarşılaşdığını söyləyib. O, təxminən 30 saat sonra komadan ayıldıqdan sonra vəziyyətinin sürətlə yaxşılaşdığını bildirib. Moorjaninin sözlərinə görə, şişləri dörd gün ərzində 70 faiz kiçilib, beşinci həftədə isə xəstəliyin əlamətləri aşkarlanmayıb. Bildirilib ki, bu iddialar şəxsi təcrübəyə əsaslanır və elmi sübut hesab edilmir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/858\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #xəbərlər #tibb",
   "tg_caption": "🏥 Xərçəng xəstəliyinin son mərhələsində komaya düşən qadın ayıldıqdan sonra qeyri-adi təcrübə yaşadığını iddia edib.\n\nAnita Moorjaniyə 2002-ci ildə \"Hodgkin\" limfoması diaqnozu qoyulub. Xəstəliyi irəliləyən qadının vəziyyəti ağırlaşıb və o, komaya düşüb. Moorjani komada olduğu müddətdə həkimlərin müdaxilələrini gördüyünü, mərhum atası və yaxın dostu ilə qarşılaşdığını bildirib.\n\nTəxminən 30 saat sonra komadan ayılan qadın ailəsinə sağalacağını deyib. Onun sözlərinə görə, komadan sonra vəziyyəti sürətlə yaxşılaşıb, şişləri dörd gün ərzində 70 faiz kiçilib və beşinci həftədə aparılan müayinələrdə xəstəliyin əlamətləri aşkarlanmayıb.\n\nMütəxəssislər qeyd edirlər ki, bu danışılanlar şəxsi təcrübəyə əsaslanır və ölümdən sonrakı həyatın mövcudluğuna dair elmi sübut deyil.",
   "custom_source": "",
   "src_name": "Publika",
@@ -14298,11 +14316,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-174402-04-r.jpg"
+  "cover": "20261224-174402-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/858",
+  "published_at": "2026-12-24T14:01:53.184180+00:00",
+  "instagram_id": "17931157347449869",
+  "permalink": "https://www.instagram.com/reel/DhVXo50B7Tr/"
  },
  {
   "created": "2026-12-24T13:57:52.849779+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Komadan ayılan xərçəng xəstəsi atası ilə qarşılaşdığını iddia edib",
   "summary": "Xərçəng xəstəliyindən komaya düşən qadın ayıldıqdan sonra 30 saatını başqa dünyada keçirdiyini iddia edib. Onun sözlərinə görə, vəziyyəti sürətlə yaxşılaşıb və xəstəliyin əlamətləri yox olub.",
@@ -14315,18 +14338,22 @@
   "src_name": "Publika",
   "id": "20261224-174402-04-r-st",
   "kind": "story",
-  "image": "posts/20261224-174402-04-r-st.jpg"
+  "image": "posts/20261224-174402-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T14:02:02.407255+00:00",
+  "instagram_id": "18678515203046669",
+  "permalink": ""
  },
  {
   "created": "2026-12-24T13:58:25.432701+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda təhsil xərcləri və islahat göstəriciləri açıqlanıb",
   "summary": "Son illər təhsil sistemində aparılan islahatlar nəticəsində büdcədən ayrılan vəsaitlər və məktəbəqədər təhsilin əhatəliliyi artıb. Eyni zamanda Azərbaycan PISA 2025 tədqiqatında ilk dəfə bütün ölkə üzrə təmsil olunub.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/muasirlesen-tehsilimizin-banisi-533134",
   "sensitive": false,
-  "caption": "Azərbaycanda təhsil xərcləri və islahat göstəriciləri açıqlanıb\n\nAzərbaycanda təhsil sisteminin inkişafı istiqamətində həyata keçirilən tədbirlər və əsas göstəricilər açıqlanıb. Qeyd olunub ki, dövlət büdcəsindən təhsilə ayrılan xərclər artıb, həmçinin 2003–2026-cı illərdə minlərlə təhsil müəssisəsində tikinti və təmir işləri aparılıb. Məktəbəqədər təhsilin əhatəliliyi isə əvvəlki illərlə müqayisədə yüksəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #təhsil #məktəb #büdcə #PISA2025",
+  "caption": "Azərbaycanda təhsil xərcləri və islahat göstəriciləri açıqlanıb\n\nAzərbaycanda təhsil sisteminin inkişafı istiqamətində həyata keçirilən tədbirlər və əsas göstəricilər açıqlanıb. Qeyd olunub ki, dövlət büdcəsindən təhsilə ayrılan xərclər artıb, həmçinin 2003–2026-cı illərdə minlərlə təhsil müəssisəsində tikinti və təmir işləri aparılıb. Məktəbəqədər təhsilin əhatəliliyi isə əvvəlki illərlə müqayisədə yüksəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/859\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #təhsil #məktəb #büdcə #PISA2025",
   "tg_caption": "📚 Azərbaycanda təhsil sahəsində həyata keçirilən islahatlar, büdcə xərcləri və beynəlxalq qiymətləndirmə nəticələri açıqlanıb.\n\nBildirilib ki, son illərdə təhsilverənlərin əməkhaqlarının artırılması və dövlət proqramlarının icrası fonunda təhsilə ayrılan vəsaitlər artıb. 2026-cı ildə təhsil sektoruna dövlət büdcəsindən 5 milyard 16,4 milyon manat vəsait nəzərdə tutulub. Göstərilən dövrdə 3600-dən çox təhsil müəssisəsində tikinti, yenidənqurma və əsaslı təmir işləri aparılıb.\n\nBundan əlavə, məktəbəqədər təhsilin əhatəliliyi genişlənərək 42 faizə çatıb. PISA 2025 tədqiqatında Azərbaycan ilk dəfə bütün ölkə və iqtisadi rayonlar üzrə təmsil olunub və əvvəlki illərlə müqayisədə bütün istiqamətlər üzrə nəticələrdə artım qeydə alınıb. Həmçinin COP29 çərçivəsində irəli sürülən təşəbbüslə şagirdlərin iqlim savadlılığının PISA proqramı çərçivəsində ölçülməsi qərara alınıb.",
   "custom_source": "",
   "src_name": "Qafqazinfo",
@@ -14341,11 +14368,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261224-174402-05-r.jpg"
+  "cover": "20261224-174402-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/859",
+  "published_at": "2026-12-24T14:03:16.982486+00:00",
+  "instagram_id": "18065243690645900",
+  "permalink": "https://www.instagram.com/reel/DhVXzNRghOL/"
  },
  {
   "created": "2026-12-24T13:58:25.432701+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda təhsil xərcləri və islahat göstəriciləri açıqlanıb",
   "summary": "Son illər təhsil sistemində aparılan islahatlar nəticəsində büdcədən ayrılan vəsaitlər və məktəbəqədər təhsilin əhatəliliyi artıb. Eyni zamanda Azərbaycan PISA 2025 tədqiqatında ilk dəfə bütün ölkə üzrə təmsil olunub.",
@@ -14358,6 +14390,10 @@
   "src_name": "Qafqazinfo",
   "id": "20261224-174402-05-r-st",
   "kind": "story",
-  "image": "posts/20261224-174402-05-r-st.jpg"
+  "image": "posts/20261224-174402-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T14:03:27.651673+00:00",
+  "instagram_id": "18131725366906908",
+  "permalink": ""
  }
 ]
