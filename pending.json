@@ -14395,5 +14395,54 @@
   "published_at": "2026-12-24T14:03:27.651673+00:00",
   "instagram_id": "18131725366906908",
   "permalink": ""
+ },
+ {
+  "id": "20261224-192959-u",
+  "kind": "news",
+  "created": "2026-12-24T15:29:59.898237+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdWmstOjm2fLNcAypvpCAcmlRk9SvDAALUJmsbITlpSf_h7mJfV6L8AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdW2stOjkk2WAGsAv6EfTy6gmpdydfAALVJmsbITlpSS0fD8ouTD1-AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdXGstOjkIDvl-mAl_5ml6v2lQ8vQaAALWJmsbITlpSRESGAuTLeUaAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdXWstOjlGsYjdW9lhcZUHbG2tHKawAALXJmsbITlpSXw_gHEvSt2OAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdXmstOjkuM2OkNPRsgPSWf2yUeK9fAALYJmsbITlpSbnEKNreSU05AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdX2stOjkJanX2o5Xjdyfk_EhOhzAoAALZJmsbITlpSUyg9t8dYGY2AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Leyla Əliyeva Prezident İlham Əliyevin doğum günündən ailəvi fotolarını paylaşdı",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14385009098596418"
+  ],
+  "card_sent": true
  }
 ]
