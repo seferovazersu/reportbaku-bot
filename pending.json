@@ -6852,7 +6852,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 66,
+  "count": 67,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13576,14 +13576,14 @@
  },
  {
   "created": "2026-12-24T20:21:48.975129+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik",
   "summary": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik.  Allah bütün həlak olanlara rəhmət eləsin. 🥀",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik\n\nFaciə qurbanlarını dərin ehtiram və hörmətlə yad edirik.  Allah bütün həlak olanlara rəhmət eləsin. 🥀\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik\n\nFaciə qurbanlarını dərin ehtiram və hörmətlə yad edirik.  Allah bütün həlak olanlara rəhmət eləsin. 🥀\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/866\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik.  Allah bütün həlak olanlara rəhmət eləsin. 🥀",
   "custom_source": "",
   "src_name": "",
@@ -13598,11 +13598,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261225-002104-u-r.jpg"
+  "cover": "20261225-002104-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/866",
+  "published_at": "2026-12-24T20:24:52.112227+00:00",
+  "instagram_id": "17905619982655211",
+  "permalink": "https://www.instagram.com/reel/DhWDbvTvI96/"
  },
  {
   "created": "2026-12-24T20:21:48.975129+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik",
   "summary": "Faciə qurbanlarını dərin ehtiram və hörmətlə yad edirik.  Allah bütün həlak olanlara rəhmət eləsin. 🥀",
@@ -13615,6 +13620,10 @@
   "src_name": "",
   "id": "20261225-002104-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-002104-u-r-st.jpg"
+  "image": "posts/20261225-002104-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-24T20:25:05.724633+00:00",
+  "instagram_id": "18182801638455760",
+  "permalink": ""
  }
 ]
