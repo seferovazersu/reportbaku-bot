@@ -217,7 +217,7 @@ def build_for(e, pending):
     photo = photos[0] if photos else None
     if e.get("combine") and len(photos) >= 2:
         try:
-            photo = make_collage(photos[:3], str(POSTS_DIR / (e["id"] + "-combo.jpg")))
+            photo = make_collage(photos[:5], str(POSTS_DIR / (e["id"] + "-combo.jpg")))
         except Exception as ex:
             print("  Birləşdirmə alınmadı:", str(ex)[:100])
     video = videos[0] if videos else None
@@ -257,7 +257,7 @@ def build_for(e, pending):
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
-        extra_photos = photos[1:] if photos else []
+        extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
         for n, ph in enumerate(extra_photos, 2):
             pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
@@ -265,7 +265,7 @@ def build_for(e, pending):
                 items.append({"type": "image", "path": str(pth).replace("\\", "/")})
         import math
         from build_video import probe_duration
-        for n, vd in enumerate(videos, 1):
+        for n, vd in enumerate([] if e.get("combine") else videos, 1):
             dur = probe_duration(vd) or 58.0
             for k in range(max(1, math.ceil(dur / 58.0))):
                 name = "%s-k%d_%d.mp4" % (base, n, k + 1)
@@ -325,7 +325,7 @@ def build_for(e, pending):
                     vo_use = " ".join(sents[:2])
             import build_video as _BV
             _BV.TTS_PURPOSE = "reel"
-            res = make_video(e["category"], e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
+            res = make_video(e["category"], e.get("hook") or e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                              audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")))
             if not res:
@@ -347,7 +347,7 @@ def build_for(e, pending):
                 cover = VIDEOS_DIR / (rid + ".jpg")
                 if photo:
                     try:
-                        make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []))
+                        make_cover_image(photo, e["category"], e.get("hook") or e["headline"], str(cover), highlight=e.get("highlight", []))
                         reel["cover"] = cover.name
                     except Exception as ex:
                         print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])

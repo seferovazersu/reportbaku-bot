@@ -69,7 +69,8 @@ PROMPT = (
     "17. visual_keywords: video fonu üçün 2-3 qısa ingiliscə ifadə, yalnız ümumi səhnələr. "
     "Konkret hadisə və ya şəxs olarsa boş siyahı [] qaytar.\n"
     "17b. SİYASƏT/RƏSMİ: mətndə dövlət rəsmisi, nazir, prezident, deputat, lider, hökumət, nazirlik, parlament, partiya və ya siyasi şəxs/qurum varsa (kateqoriyadan asılı olmayaraq), caption və tg_caption cəmi 2-3 qısa cümlə olsun (ən çox 300 simvol). Rəsmi şəxsi şişirtmə, tərifləmə, sifət əlavə etmə. Əlavə kontekst, şərh, təhlil və genişləndirmə yazma, yalnız mənbədəki faktlar. Sitatlar dəyişməsin. cəmi 2-3 qısa cümlə olsun (ən çox 300 simvol). Yalnız mənbədə olan faktları yaz, əlavə kontekst, şərh və genişləndirmə yazma. Sitatlar dəyişməsin.\n"
-    "18. hashtags: xəbərə birbaşa aid 3-5 heştaq (Azərbaycanca, lazım olsa 1 ingiliscə), # ilə başlasın, "
+    "17c. HOOK: videonun örtüyü və ilk başlığı üçün (hook) ən çox 9 söz, cəlbedici, amma mənbədəki faktlara uyğun. Fakt uydurma, klikbeyt yalnız həqiqi faktla. Siyasət, dövlət rəsmisi, lider, nazir, hüquqi və ya siyasi xəbərlərdə hook = qısa başlıq, əlavə cəlbedici söz yoxdur.\n"
+        "18. hashtags: xəbərə birbaşa aid 3-5 heştaq (Azərbaycanca, lazım olsa 1 ingiliscə), # ilə başlasın, "
     "boşluqsuz olsun. Ümumi spam heştaqlar (#like4like və s.) yazma.\n"
     "19. SİTAT: dövlət başçısının, hökumət rəsmisinin, liderin və ya toxunulmaz şəxsin sözləri mənbədə "
     "birbaşa sitat kimi verilibsə, o sitatı SÖZBƏSÖZ, dəyişdirmədən, dırnaq içində yaz. Sitatı heç vaxt "
@@ -87,7 +88,7 @@ PROMPT = (
     "değil, hükümet, belediye, vatandaş, açıklama və s.). Azərbaycan qarşılığını yaz (ancaq, çünki, amma, indi, deyil, "
     "hökumət, bələdiyyə, vətəndaş, açıqlama).\n"
     'Cavabı yalnız JSON formatında ver: {"skip": false, "category": "...", '
-    '"headline": "...", "summary": "...", "caption": "...", "tg_caption": "...", "voiceover": "...", "mood": "neytral", '
+    '"headline": "...", "summary": "...", "caption": "...", "tg_caption": "...", "voiceover": "...", "mood": "neytral", "hook": "...", '
     '"visual_keywords": ["..."], "hashtags": ["#..."], "highlight": ["..."], "sensitive": false}'
 )
 # -----------------------------------------
@@ -322,6 +323,7 @@ def main():
             "voiceover": str(res.get("voiceover", "")).strip()[:1100],
             "tg_caption": str(res.get("tg_caption", "")).strip()[:950],
             "mood": str(res.get("mood", "neytral")).strip().lower(),
+            "hook": str(res.get("hook", "")).strip()[:120],
             "hashtags": [h.strip() for h in (res.get("hashtags") or []) if isinstance(h, str) and h.strip().startswith("#")][:5],
             "image_url": item.get("image_url"),
             "source_title": item.get("title", ""),

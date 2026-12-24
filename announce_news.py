@@ -82,6 +82,7 @@ def main():
             "caption_text": d.get("caption_text", ""),
             "tg_caption": d.get("tg_caption", ""),
             "mood": d.get("mood", "neytral"),
+            "hook": d.get("hook", ""),
             "voiceover": d.get("voiceover", ""),
             "hashtags": d.get("hashtags", []),
             "highlight": d.get("highlight", []),

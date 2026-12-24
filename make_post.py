@@ -180,28 +180,33 @@ def branded_background(size, base_y):
 
 
 def make_collage(paths, out, size=(1080, 1080)):
-    """2-3 şəkildən bir kompozisiya: 2 şəkil diaqonal bölgü ilə, 3 şəkil 1 böyük + 2 kiçik."""
+    """1-5 şəkildən yumşaq (feathered) kompozisiya: kənarları bir-birinə şəffaflaşaraq keçir."""
+    from PIL import ImageFilter
     W, H = size
-    imgs = [Image.open(p).convert("RGB") for p in paths[:3]]
+    imgs = [Image.open(p).convert("RGB") for p in paths[:5]]
     if len(imgs) == 1:
-        return paths[0]
-    if len(imgs) == 2:
-        base = cover(imgs[1], (W, H)).copy()
-        left = cover(imgs[0], (W, H))
-        mask = Image.new("L", (W, H), 0)
-        ImageDraw.Draw(mask).polygon([(0, 0), (int(W * 0.56), 0), (int(W * 0.44), H), (0, H)], fill=255)
-        base.paste(left, (0, 0), mask)
-        ln = ImageDraw.Draw(base)
-        ln.line([(int(W * 0.56), 0), (int(W * 0.44), H)], fill=(255, 255, 255), width=6)
-    else:
-        split = int(W * 0.6)
-        base = Image.new("RGB", (W, H), NAVY_DEEP)
-        base.paste(cover(imgs[0], (split, H)), (0, 0))
-        base.paste(cover(imgs[1], (W - split, H // 2)), (split, 0))
-        base.paste(cover(imgs[2], (W - split, H - H // 2)), (split, H // 2))
-        ln = ImageDraw.Draw(base)
-        ln.line([(split, 0), (split, H)], fill=(255, 255, 255), width=6)
-        ln.line([(split, H // 2), (W, H // 2)], fill=(255, 255, 255), width=6)
+        imgs[0].save(out, quality=93)
+        return out
+    rows = {2: [2], 3: [3], 4: [2, 2], 5: [3, 2]}[len(imgs)]
+    base = Image.new("RGB", (W, H), NAVY_DEEP)
+    feather = max(30, W // 14)
+    idx = 0
+    rh = H // len(rows)
+    for r, cols in enumerate(rows):
+        cw = W // cols
+        for c in range(cols):
+            im = imgs[idx]; idx += 1
+            tw, th = cw + feather * 2, rh + feather * 2
+            tile = cover(im, (tw, th)).convert("RGBA")
+            alpha = Image.new("L", (tw, th), 255)
+            px = alpha.load()
+            for x in range(tw):
+                hx = min(1.0, x / feather, (tw - 1 - x) / feather)
+                for y in range(th):
+                    vy = min(1.0, y / feather, (th - 1 - y) / feather)
+                    px[x, y] = int(255 * min(hx, vy))
+            tile.putalpha(alpha)
+            base.paste(tile, (c * cw - feather, r * rh - feather), tile)
     base.save(out, quality=93)
     return out
 
