@@ -6584,10 +6584,8 @@
   "date": "2026-12-24",
   "warn80": false,
   "warn100": false,
-  "count": 4,
-  "by": {
-   "reel": 4
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14311,28 +14309,15 @@
   "id": "20261224-143035-u",
   "kind": "news",
   "created": "2026-12-24T10:30:35.125749+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIdA2sslTaq2fDkjUG8UyIqZ1dxnhJQAAIXKWsbITlhSTois-2yo_3UAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIdNGss9CGtzrHEWaIid_EXBcoN8WS2AAJaJWsbITlpSRf0nJDhdfjFAQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIdBWsslTZNZbJnCLLNFYMbz3LX3Fw_AAIZKWsbITlhSbFIf-QrJAJmAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "summary": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "caption_text": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "voiceover": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
@@ -14342,6 +14327,45 @@
   "groups": [
    "14384865545375746"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "combine": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-24T10:31:24.924522+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "summary": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno\n\nYvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-143035-u-p",
+  "kind": "post",
+  "image": "posts/20261224-143035-u-p.jpg"
+ },
+ {
+  "created": "2026-12-24T10:31:24.924522+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "summary": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno\n\nYvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261224-143035-u-s",
+  "kind": "story",
+  "image": "posts/20261224-143035-u-s.jpg"
  }
 ]
