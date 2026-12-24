@@ -14306,5 +14306,42 @@
   "published_at": "2026-12-24T10:27:09.387617+00:00",
   "instagram_id": "17933902062432278",
   "permalink": ""
+ },
+ {
+  "id": "20261224-143035-u",
+  "kind": "news",
+  "created": "2026-12-24T10:30:35.125749+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdA2sslTaq2fDkjUG8UyIqZ1dxnhJQAAIXKWsbITlhSTois-2yo_3UAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdNGss9CGtzrHEWaIid_EXBcoN8WS2AAJaJWsbITlpSRf0nJDhdfjFAQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIdBWsslTZNZbJnCLLNFYMbz3LX3Fw_AAIZKWsbITlhSbFIf-QrJAJmAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yvuggub lnnij7ih ibyugcoyp inujijojp bvyjon ojno",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14384865545375746"
+  ],
+  "card_sent": true
  }
 ]
