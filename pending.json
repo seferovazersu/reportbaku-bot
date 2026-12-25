@@ -13756,5 +13756,38 @@
   "id": "20261225-145824-u-s",
   "kind": "story",
   "image": "posts/20261225-145824-u-s.jpg"
+ },
+ {
+  "id": "20261225-150059-u",
+  "kind": "news",
+  "created": "2026-12-25T11:00:59.590247+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli bir ab-havaya malikdir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, ",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14385571672492618"
+  ],
+  "card_sent": true
  }
 ]
