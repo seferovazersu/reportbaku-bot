@@ -14848,5 +14848,32 @@
   "id": "20261225-164420-04-r-st",
   "kind": "story",
   "image": "posts/20261225-164420-04-r-st.jpg"
+ },
+ {
+  "id": "20261225-171938-u",
+  "kind": "news",
+  "created": "2026-12-25T13:19:38.875526+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yenidən milyonların seçimi!\n\n✅ ADY-nin qatarları ilə 2026-ci ildə 12 milyon sərnişin səfər edib.\n\nℹ️ Bu, ötən ilin göstəricisindən 2 milyon nəfər çoxdur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIeFmsua-fczX6USvTd6-W9esoD4gABUAAC-rUAAo68cEmNkB2TBb8fbD0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Yenidən milyonların seçimi!\n\n✅ ADY-nin qatarları ilə 2026-ci ildə 12 milyon sərnişin səfər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Yenidən milyonların seçimi!\n\n✅ ADY-nin qatarları ilə 2026-ci ildə 12 milyon sərnişin səfər edib.\n\nℹ️ Bu, ötən ilin göstə",
+  "link": "",
+  "sensitive": false,
+  "force_category": "ƏYLƏNCƏ",
+  "card_sent": true
  }
 ]
