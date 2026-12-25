@@ -13440,7 +13440,12 @@
   "created": "2026-12-25T03:31:39.228908+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIdjWst5Mgr6A8Gv3dmouFxsFmFj5xfAAKzrQACjrxwSUGCnejdxiFkPQQ",
+    "type": "video"
+   }
+  ],
   "category": "HADİSƏ",
   "headline": "Bakı-Qazax yolunda yük maşını yanıb",
   "summary": "Bakı-Qazax yolunun Ağstafa rayonundan keçən hissəsində yük avtomobili yandı. FHN qüvvələrinin müdaxiləsi ilə yanğın genişlənmədən söndürüldü.",
@@ -13463,13 +13468,14 @@
   "source_title": "Bakı-Qazax yolunda yük maşını yandı -",
   "link": "https://metbuat.az/news/1569332/baki-qazax-yolunda-yuk-masini-yandi.html",
   "sensitive": true,
-  "card_id": 7559
+  "card_id": 7559,
+  "card_sent": true
  },
  {
   "id": "20261225-073139-02",
   "kind": "news",
   "created": "2026-12-25T03:31:39.228908+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -13494,7 +13500,11 @@
   "source_title": "Трамп: «В ближайшие недели...»",
   "link": "https://haqqin.az/newsarchive/402197",
   "sensitive": true,
-  "card_id": 7560
+  "card_id": 7560,
+  "want_post": true,
+  "want_reel": false,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261225-073139-03",
@@ -13502,7 +13512,12 @@
   "created": "2026-12-25T03:31:39.228908+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdj2st5QYyWQ-2TF_uHShtM5l4mK-PAAJBImsbjrxwSYD9DH-HyMrTAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SAĞLAMLIQ",
   "headline": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır",
   "summary": "Ümumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılmasında dəvələrin rolunu araşdırır. Sincan Uyğur Muxtar Vilayətində üç yoluxma və bir ölüm qeydə alınıb.",
@@ -13527,13 +13542,14 @@
   "source_title": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır",
   "link": "https://az.trend.az/other/world/4261423.html",
   "sensitive": true,
-  "card_id": 7561
+  "card_id": 7561,
+  "card_sent": true
  },
  {
   "id": "20261225-073139-04",
   "kind": "news",
   "created": "2026-12-25T03:31:39.228908+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -13559,7 +13575,8 @@
   "source_title": "Ağır yol qəzaları: iki nəfər həlak olub, yaralılar var - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/agir-yol-qezalari-iki-nefer-helak-olub-yaralilar-var-vi-deo",
   "sensitive": true,
-  "card_id": 7562
+  "card_id": 7562,
+  "raw_text": ""
  },
  {
   "id": "20261225-073139-05",
@@ -13567,7 +13584,12 @@
   "created": "2026-12-25T03:31:39.228908+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdkGst5ZJ91CrdYbVRuXvRqn8dBppgAAJCImsbjrxwSW_99cHD5HsvAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "MƏDƏNİYYƏT",
   "headline": "Şahzadə Diananın “Qisas Donu” hərracda rekord qiymətə satıldı",
   "summary": "Mərhum Uels şahzadəsi Diananın məşhur qara donu Nyu-Yorkda keçirilən hərracda təxminən 7,2 milyon dollara alıcı tapıb. Bu məbləğ hərracda satılan ən bahalı don üçün yeni rekord olub.",
@@ -13590,6 +13612,41 @@
   "source_title": "Şahzadə Diananın \"Qisas Donu\" hərracda rekord qiymətə satıldı",
   "link": "https://publika.az/news/deb/654713.html",
   "sensitive": false,
-  "card_id": 7563
+  "card_id": 7563,
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-25T03:43:50.008322+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "ABŞ Kübada hərbi əməliyyat keçirilməsi məsələsini yaxın həftələrdə dəqiqləşdirəcək",
+  "summary": "ABŞ Prezidenti Donald Tramp yaxın həftələrdə Kübada hərbi əməliyyata ehtiyac olub-olmadığını müəyyənləşdirəcəklərini bildirib. Pentaqon rəhbəri Pit Hegset də Vaşinqtonun adada müxtəlif variantları nəzərdən keçirdiyini qeyd edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402197",
+  "sensitive": true,
+  "caption": "ABŞ Kübada hərbi əməliyyat keçirilməsi məsələsini yaxın həftələrdə dəqiqləşdirəcək\n\nABŞ Prezidenti Donald Tramp yaxın bir neçə həftə ərzində Kübada hərbi əməliyyatın keçirilməsinə ehtiyac olub-olmadığını dəqiqləşdirəcəklərini bildirib. O qeyd edib ki, administrasiya adanın silah istehsal edib-etmədiyini araşdıracaq. Pentaqonun rəhbəri Pit Hegset isə Vaşinqtonun Küba ilə bağlı bir çox variantı nəzərdən keçirdiyini açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Küba #DonaldTramp #Pentaqon",
+  "tg_caption": "🇺🇸 ABŞ Prezidenti Donald Tramp yaxın bir neçə həftə ərzində Kübada hərbi əməliyyatın keçirilməsinə ehtiyac olub-olmadığını dəqiqləşdirəcəklərini bildirib. O, ölkəsinin adanın silah istehsal edib-etmədiyini araşdıracağını qeyd edib.\n\nPentaqon rəhbəri Pit Hegset isə Vaşinqtonun Küba ilə bağlı bir çox fəaliyyət variantını nəzərdən keçirdiyini və adanın düzgün yola qədəm qoyacağına ümid etdiklərini açıqlayıb. Donald Tramp daha əvvəl Kübada neftin olmadığını, lakin ABŞ-nin təzyiqi fonunda hakimiyyətin tezliklə düşə biləcəyini və ya prosesin uzun çəkə biləcəyini söyləyib.\n\nMətbuatda yer alan məlumatlara görə, Ağ Evin bəzi rəsmiləri və müşavirləri güc tətbiq edilməsinin nəticələri ilə bağlı ehtiyatlı mövqe sərgiləyirlər.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-073139-02-p",
+  "kind": "post",
+  "image": "posts/20261225-073139-02-p.jpg"
+ },
+ {
+  "created": "2026-12-25T03:43:50.008322+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "ABŞ Kübada hərbi əməliyyat keçirilməsi məsələsini yaxın həftələrdə dəqiqləşdirəcək",
+  "summary": "ABŞ Prezidenti Donald Tramp yaxın həftələrdə Kübada hərbi əməliyyata ehtiyac olub-olmadığını müəyyənləşdirəcəklərini bildirib. Pentaqon rəhbəri Pit Hegset də Vaşinqtonun adada müxtəlif variantları nəzərdən keçirdiyini qeyd edib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402197",
+  "sensitive": true,
+  "caption": "ABŞ Kübada hərbi əməliyyat keçirilməsi məsələsini yaxın həftələrdə dəqiqləşdirəcək\n\nABŞ Prezidenti Donald Tramp yaxın bir neçə həftə ərzində Kübada hərbi əməliyyatın keçirilməsinə ehtiyac olub-olmadığını dəqiqləşdirəcəklərini bildirib. O qeyd edib ki, administrasiya adanın silah istehsal edib-etmədiyini araşdıracaq. Pentaqonun rəhbəri Pit Hegset isə Vaşinqtonun Küba ilə bağlı bir çox variantı nəzərdən keçirdiyini açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Küba #DonaldTramp #Pentaqon",
+  "tg_caption": "🇺🇸 ABŞ Prezidenti Donald Tramp yaxın bir neçə həftə ərzində Kübada hərbi əməliyyatın keçirilməsinə ehtiyac olub-olmadığını dəqiqləşdirəcəklərini bildirib. O, ölkəsinin adanın silah istehsal edib-etmədiyini araşdıracağını qeyd edib.\n\nPentaqon rəhbəri Pit Hegset isə Vaşinqtonun Küba ilə bağlı bir çox fəaliyyət variantını nəzərdən keçirdiyini və adanın düzgün yola qədəm qoyacağına ümid etdiklərini açıqlayıb. Donald Tramp daha əvvəl Kübada neftin olmadığını, lakin ABŞ-nin təzyiqi fonunda hakimiyyətin tezliklə düşə biləcəyini və ya prosesin uzun çəkə biləcəyini söyləyib.\n\nMətbuatda yer alan məlumatlara görə, Ağ Evin bəzi rəsmiləri və müşavirləri güc tətbiq edilməsinin nəticələri ilə bağlı ehtiyatlı mövqe sərgiləyirlər.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-073139-02-s",
+  "kind": "story",
+  "image": "posts/20261225-073139-02-s.jpg"
  }
 ]
