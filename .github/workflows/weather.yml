@@ -32,6 +32,7 @@ jobs:
         run: |
           python weather_daily.py build
           python weather_daily.py tg
+          BAKUZOOM_LOGO=1 python weather_daily.py build
       - name: Şəkli GitHub-a yüklə
         run: |
           git config user.name "reportbaku-bot"
