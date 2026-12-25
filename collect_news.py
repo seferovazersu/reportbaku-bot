@@ -39,6 +39,10 @@ FEEDS = [
     ("Haqqin.az", "https://haqqin.az/rss.xml"),
     ("Metbuat.az", "https://metbuat.az/rss.xml"),
     ("Minval.az", "https://minval.az/feed/"),
+    # --- Şou-biznes səhifələri (RSS yoxdur, HTML oxunur; ilk işləmədə yoxlanılmalıdır) ---
+    ("Sonxəbər", "https://sonxeber.az/sou-biznes-xeberleri/", "html", r"sonxeber\.az/[a-z0-9\-]{20,}"),
+    ("BiG.az", "https://big.az/sou-biznes-xeberleri/", "html", r"big\.az/[a-z0-9\-]{20,}"),
+    ("Baku.ws", "https://baku.ws/show-business", "html", r"baku\.ws/[a-z0-9\-]{20,}"),
     # Baku TV: 17.11-də işləyirdi, 19.11-də HTTP 403 verdi (GitHub serverlərini bəzən bloklayır)
     ("Baku TV", "https://baku.tv/rss"),
     # --- Rəsmi qurumların açıq Telegram kanalları ("tg"; kanalın adı t.me/ünvanından götürülür) ---
