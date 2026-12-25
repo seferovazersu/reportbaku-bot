@@ -42,7 +42,7 @@ jobs:
           git push
       - name: Instagram Story
         env:
-          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
-          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN_2 }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID_2 }}
         run: python weather_daily.py story
 
