@@ -4291,10 +4291,8 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14423,26 +14421,79 @@
   "id": "20261225-155948-u",
   "kind": "news",
   "created": "2026-12-25T11:59:48.736032+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu üzrə hərəkət edəcək.\nYeni hərəkət cədvəlinə əsasən, iş günlərində Bakı–Xırdalan–Sumqayıt–Bakı marşrutu üzrə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə, ümumilikdə Abşeron dairəvi dəmir yolu marşrutu üzrə 102-dən 116-ya çatdırılır.\nYeni qrafikə əsasən, səhər saatlarında Sumqayıt–Xırdalan–Bakı istiqamətində saat 06:55, 07:30, 08:35 və 10:02 reysləri ilə yanaşı, Xırdalandan çıxmaqla Bakıya saat 06:35, 08:15, 08:25 və 09:20 reysləri də təyin edilib.\nAxşam saatlarında Bakı–Xırdalan–Sumqayıt xətti üzrə 7 (saat 16:00, 17:00, 18:25, 18:35, 19:30, 20:20 və 20:55), son dayanacağı Xırdalan olmaqla isə 4 reys (saat 16:30, 17:20, 18:10 və 18:50) həyata keçiriləcək.\nBundan başqa, Bakı–Pirşağı–Sumqayıt–Bakı xətti üzrə qatarların hərəkət cədvəli optimallaşdırılıb.\nSərnişinlər yenilənmiş hərəkət cədvəli ilə ADY-nin rəsmi saytı və “ADY Mobile” tətbiqində tanış ola, əlavə məlumat üçün 1822 Əlaqə Mərkəzinə müraciət edə bilərlər.\nXatırladaq ki, 2025-ci il sentyabrın 15-dən etibarən “Bakı şəhərində və ətraf ərazilərdə nəqliyyat infrastrukturunun təkmilləşdirilməsinə dair 2025–2030-cu illər üçün Dövlət Proqramı”nın icrası çərçivəsində Xırdalan–Güzdək sahəsində dəmiryol xətlərinin altından yeni avtomobil yolu keçidinin inşası ilə əlaqədar Xırdalan–Sumqayıt istiqamətində sərnişindaşıma müvəqqəti dayandırılmışdı. Sözügedən avtomobil yolu keçidinin inşası yekunlaşdıqdan sonra Xırdalan–Biləcəri dəmir yolu sahəsində infrastrukturun yenilənməsi işlərinə başlanılıb.\n\nQeyd edək ki, Xırdalan–Biləcəri sahəsində 1936-cı ildə istifadəyə verilmiş körpü istismar müddətini başa vurmuşdu və bu sahədə qatarların hərəkət sürəti məhdudlaşdırılmışdı. 90 il əvvəl istifadəyə verilmiş körpünün əvəzinə müasir yükgötürmə tələblərinə cavab verən yeni körpü inşa olunub. Yeni körpünün üzərində və ətrafında yolun üst quruluşu, kontakt şəbəkəsi və işarəvermə qurğuları yenilənib. Bundan əlavə, dəmir yolu infrastrukturunun dayanıqlılığının təmin edilməsi məqsədilə yağış və qrunt sularının kənarlaşdırılmasına xidmət edən drenaj sistemi də əsaslı təmir olunub.\n\nGörülən işlər sözügedən sahədə qatarların daha təhlükəsiz, sürətli və etibarlı hərəkətinə, sərnişindaşıma imkanlarının genişləndirilməsinə və şəhərətrafı mobilliyin artırılmasına xidmət edir.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir",
+  "summary": "Azərbaycan Dəmir Yolları 28 dekabrdan etibarən Xırdalan–Sumqayıt istiqamətində sərnişin daşımalarını bərpa edir. Yeni qrafikə əsasən, marşrut üzrə reyslərin sayı artırılıb.",
+  "caption_text": "Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarının bərpa olunduğunu açıqlayıb. 28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu ilə hərəkət edəcək.\n\nYeni hərəkət cədvəlinə əsasən, iş günlərində bu istiqamətdə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə çatdırılıb. Ümumilikdə Abşeron dairəvi dəmir yolu marşrutu üzrə reyslərin sayı 102-dən 116-ya yüksəldilib.\n\nSərnişinlər yenilənmiş cədvəllə ADY-nin rəsmi saytında və mobil tətbiqində tanış ola bilərlər.",
+  "voiceover": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir. 28 dekabrdan etibarən qatarlar Bakı–Xırdalan–Sumqayıt–Bakı marşrutu ilə hərəkət edəcək. İş günlərində reyslərin sayı 32-dən 47-yə çatdırılıb.",
+  "hashtags": [
+   "#ADY",
+   "#Xırdalan",
+   "#Sumqayıt",
+   "#DəmirYolu",
+   "#Bakı"
+  ],
+  "highlight": [
+   "Azərbaycan Dəmir Yolları",
+   "Xırdalan–Sumqayıt"
+  ],
+  "source_note": "",
+  "source_title": "Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n28 dekabrdan etibarən qatar",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚆 Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n\n28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu üzrə hərəkət edəcək. Yeni hərəkət cədvəlinə əsasən, iş günlərində bu marşrut üzrə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə, Abşeron dairəvi dəmir yolu marşrutu üzrə isə 102-dən 116-ya çatdırılıb.\n\nYenilənmiş qrafikə əsasən, səhər və axşam saatlarında müxtəlif reyslər təyin olunub, həmçinin Bakı–Pirşağı–Sumqayıt–Bakı xətti üzrə cədvəl optimallaşdırılıb. Xatırladaq ki, əvvəllər avtomobil yolu keçidinin inşası və Xırdalan–Biləcəri sahəsində köhnəlmiş körpünün əvəzinə yeni körpünün tikilməsi, həmçinin infrastrukturun yenilənməsi ilə əlaqədar daşımalar müvəqqəti dayandırılmışdı.\n\nSərnişinlər yenilənmiş hərəkət cədvəli ilə ADY-nin rəsmi saytı və “ADY Mobile” tətbiqində tanış ola, əlavə məlumat ü",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-25T12:01:05.201642+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir",
+  "summary": "Azərbaycan Dəmir Yolları 28 dekabrdan etibarən Xırdalan–Sumqayıt istiqamətində sərnişin daşımalarını bərpa edir. Yeni qrafikə əsasən, marşrut üzrə reyslərin sayı artırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir\n\nAzərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarının bərpa olunduğunu açıqlayıb. 28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu ilə hərəkət edəcək.\n\nYeni hərəkət cədvəlinə əsasən, iş günlərində bu istiqamətdə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə çatdırılıb. Ümumilikdə Abşeron dairəvi dəmir yolu marşrutu üzrə reyslərin sayı 102-dən 116-ya yüksəldilib.\n\nSərnişinlər yenilənmiş cədvəllə ADY-nin rəsmi saytında və mobil tətbiqində tanış ola bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ADY #Xırdalan #Sumqayıt #DəmirYolu",
+  "tg_caption": "🚆 Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n\n28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu üzrə hərəkət edəcək. Yeni hərəkət cədvəlinə əsasən, iş günlərində bu marşrut üzrə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə, Abşeron dairəvi dəmir yolu marşrutu üzrə isə 102-dən 116-ya çatdırılıb.\n\nYenilənmiş qrafikə əsasən, səhər və axşam saatlarında müxtəlif reyslər təyin olunub, həmçinin Bakı–Pirşağı–Sumqayıt–Bakı xətti üzrə cədvəl optimallaşdırılıb. Xatırladaq ki, əvvəllər avtomobil yolu keçidinin inşası və Xırdalan–Biləcəri sahəsində köhnəlmiş körpünün əvəzinə yeni körpünün tikilməsi, həmçinin infrastrukturun yenilənməsi ilə əlaqədar daşımalar müvəqqəti dayandırılmışdı.\n\nSərnişinlər yenilənmiş hərəkət cədvəli ilə ADY-nin rəsmi saytı və “ADY Mobile” tətbiqində tanış ola, əlavə məlumat ü",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-155948-u-r",
+  "kind": "reel",
+  "video": "20261225-155948-u-r.mp4",
+  "voiceover": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir. 28 dekabrdan etibarən qatarlar Bakı–Xırdalan–Sumqayıt–Bakı marşrutu ilə hərəkət edəcək. İş günlərində reyslərin sayı 32-dən 47-yə çatdırılıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAId8msuWZuLGr3qk-AFdV6m-IQKha_KAAK6tAACjrxwSV7VtB2TS2jRPQQ",
     "type": "video"
    }
   ],
+  "cover": "20261225-155948-u-r.jpg"
+ },
+ {
+  "created": "2026-12-25T12:01:05.201642+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir",
+  "summary": "Azərbaycan Dəmir Yolları 28 dekabrdan etibarən Xırdalan–Sumqayıt istiqamətində sərnişin daşımalarını bərpa edir. Yeni qrafikə əsasən, marşrut üzrə reyslərin sayı artırılıb.",
   "source_note": "",
-  "source_title": "Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n28 dekabrdan etibarən qatar",
   "link": "",
   "sensitive": false,
-  "card_sent": true
+  "caption": "Azərbaycan Dəmir Yolları Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir\n\nAzərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarının bərpa olunduğunu açıqlayıb. 28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu ilə hərəkət edəcək.\n\nYeni hərəkət cədvəlinə əsasən, iş günlərində bu istiqamətdə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə çatdırılıb. Ümumilikdə Abşeron dairəvi dəmir yolu marşrutu üzrə reyslərin sayı 102-dən 116-ya yüksəldilib.\n\nSərnişinlər yenilənmiş cədvəllə ADY-nin rəsmi saytında və mobil tətbiqində tanış ola bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ADY #Xırdalan #Sumqayıt #DəmirYolu",
+  "tg_caption": "🚆 Azərbaycan Dəmir Yolları (ADY) Xırdalan–Sumqayıt sahəsində sərnişin daşımalarını bərpa edir.\n\n28 dekabrdan etibarən qatarlar ənənəvi olaraq Bakı–Xırdalan–Sumqayıt–Bakı marşrutu üzrə hərəkət edəcək. Yeni hərəkət cədvəlinə əsasən, iş günlərində bu marşrut üzrə gündəlik reyslərin sayı 47 faizə yaxın artırılaraq 32-dən 47-yə, Abşeron dairəvi dəmir yolu marşrutu üzrə isə 102-dən 116-ya çatdırılıb.\n\nYenilənmiş qrafikə əsasən, səhər və axşam saatlarında müxtəlif reyslər təyin olunub, həmçinin Bakı–Pirşağı–Sumqayıt–Bakı xətti üzrə cədvəl optimallaşdırılıb. Xatırladaq ki, əvvəllər avtomobil yolu keçidinin inşası və Xırdalan–Biləcəri sahəsində köhnəlmiş körpünün əvəzinə yeni körpünün tikilməsi, həmçinin infrastrukturun yenilənməsi ilə əlaqədar daşımalar müvəqqəti dayandırılmışdı.\n\nSərnişinlər yenilənmiş hərəkət cədvəli ilə ADY-nin rəsmi saytı və “ADY Mobile” tətbiqində tanış ola, əlavə məlumat ü",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-155948-u-r-st",
+  "kind": "story",
+  "image": "posts/20261225-155948-u-r-st.jpg"
  }
 ]
