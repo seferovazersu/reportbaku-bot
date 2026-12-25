@@ -4291,8 +4291,10 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -5865,7 +5867,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 80,
+  "count": 84,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14161,14 +14163,9 @@
   "id": "20261225-154559-05",
   "kind": "news",
   "created": "2026-12-25T11:45:59.875209+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAId3GsuWCJXJT9tBZFFK-YLuQiepITGAALhKGsbjrxwSU6TXJG9195YAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "DÜNYA",
   "headline": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi",
   "summary": "Finlandiya prezidenti Aleksandr Stubb ölkə hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və hərbi təhdid yaratmadığını bildirib.",
@@ -14192,28 +14189,37 @@
   "link": "https://haqqin.az/newsarchive/402327",
   "sensitive": true,
   "card_id": 7638,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-25T11:50:35.595807+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Gürcüstanın üç şəhərində suyun tarifləri artırılır",
   "summary": "Tbilisi, Rustavi və Msxeta şəhərlərində əhali üçün su tarifləri artırılır. Yeni qərara əsasən, qiymətlər su istehlakının həcminə uyğun olaraq diferensiallaşdırılacaq.",
   "source_note": "Mənbə: Day.az",
   "link": "https://news.day.az/azerinews/1883973.html",
   "sensitive": false,
-  "caption": "Gürcüstanın üç şəhərində suyun tarifləri artırılır\n\nGürcüstanın Tbilisi, Rustavi və Msxeta şəhərlərində əhali üçün su tarifləri artırılır. Gürcüstanın Enerji və Su Təchizatının Tənzimlənməsi üzrə Milli Komissiyası bununla bağlı qərar qəbul edib. Yeni qaydalara görə, qiymətlər su istehlakının həcminə uyğun müəyyənləşdiriləcək. Komissiyanın sədri David Narmaniyanın sözlərinə görə, diferensial tarif sistemi ödəniş yükünün istehlak həcminə uyğun bölüşdürülməsinə imkan verəcək. Hazırda bu üç şəhərdə suyun bir kubmetrinin vahid tarifi 50 tetri təşkil edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Gürcüstan #Tbilisi #SuTarifləri #İqtisadiyyat",
+  "caption": "Gürcüstanın üç şəhərində suyun tarifləri artırılır\n\nGürcüstanın Tbilisi, Rustavi və Msxeta şəhərlərində əhali üçün su tarifləri artırılır. Gürcüstanın Enerji və Su Təchizatının Tənzimlənməsi üzrə Milli Komissiyası bununla bağlı qərar qəbul edib. Yeni qaydalara görə, qiymətlər su istehlakının həcminə uyğun müəyyənləşdiriləcək. Komissiyanın sədri David Narmaniyanın sözlərinə görə, diferensial tarif sistemi ödəniş yükünün istehlak həcminə uyğun bölüşdürülməsinə imkan verəcək. Hazırda bu üç şəhərdə suyun bir kubmetrinin vahid tarifi 50 tetri təşkil edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/881\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Gürcüstan #Tbilisi #SuTarifləri #İqtisadiyyat",
   "tg_caption": "💰 Gürcüstanın Tbilisi, Rustavi və Msxeta şəhərlərində əhali üçün su tarifləri artırılır. Gürcüstanın Enerji və Su Təchizatının Tənzimlənməsi üzrə Milli Komissiyası bu barədə qərar qəbul edib.\n\nYeni tariflərə əsasən, ay ərzində 10 kubmetrə qədər su istehlak edənlər hər kubmetr üçün 60,1 tetri, 10-20 kubmetr arası istehlak edənlər 80 tetri, 20 kubmetrdən artıq su istifadə edənlər isə 97,7 tetri ödəyəcəklər. Sayğacı olmayan abonentlər üçün adambaşına aylıq ödəniş 4,51 laridən 6,86 lariyə qaldırılacaq.\n\nKomissiyanın sədri David Narmaniyanın sözlərinə görə, diferensial tarif sistemi ödəniş yükünün istehlak həcminə uyğun bölüşdürülməsinə imkan verəcək. O bildirib ki, qiymət artımı az və orta həcmdə su istifadə edənlərə daha az təsir edəcək, əsas yük isə daha çox su istehlak edənlərin üzərinə düşəcək. Qeyd edək ki, hazırda bu üç şəhərdə əhali üçün suyun bir kubmetrinin vahid tarifi 50 tetri təşkil edir.",
   "custom_source": "",
   "src_name": "Day.az",
   "id": "20261225-154559-01-p",
   "kind": "post",
-  "image": "posts/20261225-154559-01-p.jpg"
+  "image": "posts/20261225-154559-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/881",
+  "published_at": "2026-12-25T11:51:40.960276+00:00",
+  "instagram_id": "17964174003304144",
+  "permalink": "https://www.instagram.com/p/DhXtlH7h7wL/"
  },
  {
   "created": "2026-12-25T11:50:35.595807+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Gürcüstanın üç şəhərində suyun tarifləri artırılır",
   "summary": "Tbilisi, Rustavi və Msxeta şəhərlərində əhali üçün su tarifləri artırılır. Yeni qərara əsasən, qiymətlər su istehlakının həcminə uyğun olaraq diferensiallaşdırılacaq.",
@@ -14226,28 +14232,37 @@
   "src_name": "Day.az",
   "id": "20261225-154559-01-s",
   "kind": "story",
-  "image": "posts/20261225-154559-01-s.jpg"
+  "image": "posts/20261225-154559-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:51:51.449898+00:00",
+  "instagram_id": "18001774386109459",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T11:50:43.441834+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yazıçı-publisist Təhmasib Novruzov doğma yurdu Ağdama qayıdır",
   "summary": "Tanınmış ictimai xadim, yazıçı-publisist Təhmasib Novruzov ata yurdu Ağdama səfər edir. O, bu hissləri sözlə ifadə etməyin çətin olduğunu bildirib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/social/1383009.html",
   "sensitive": false,
-  "caption": "Yazıçı-publisist Təhmasib Novruzov doğma yurdu Ağdama qayıdır\n\nAzərbaycanın tanınmış ictimai xadimi, yazıçı-publisist Təhmasib Novruzov ata yurdu Ağdama qayıdır. Yola düşmə mərasimində danışan Təhmasib Novruzov bu hissləri sözlə ifadə etməyin çətin olduğunu bildirib. O, Azərbaycan xalqına yurda dönmək xoşbəxtliyini bəxş edənlərə minnətdarlığını ifadə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ağdam #YurdaDönüş #TəhmasibNovruzov #Qarabağ",
+  "caption": "Yazıçı-publisist Təhmasib Novruzov doğma yurdu Ağdama qayıdır\n\nAzərbaycanın tanınmış ictimai xadimi, yazıçı-publisist Təhmasib Novruzov ata yurdu Ağdama qayıdır. Yola düşmə mərasimində danışan Təhmasib Novruzov bu hissləri sözlə ifadə etməyin çətin olduğunu bildirib. O, Azərbaycan xalqına yurda dönmək xoşbəxtliyini bəxş edənlərə minnətdarlığını ifadə edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/882\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Ağdam #YurdaDönüş #TəhmasibNovruzov #Qarabağ",
   "tg_caption": "🏛 Yazıçı-publisist Təhmasib Novruzov doğma yurdu Ağdama qayıdır.\n\nAzərbaycanın tanınmış ictimai xadimi, Azadlıq Hərəkatçıları İctimai Birliyinin sədri, yazıçı-publisist Təhmasib Novruzov ata yurduna yola düşüb. Yola düşmə mərasimində danışan Təhmasib Novruzov yurda dönüşlə bağlı içindəki duyğuları sözlə ifadə etməyin çətin olduğunu bildirib.\n\nO qeyd edib ki, xalqımız son 200 ildə yalnız qaçmaqla, köçməklə, xırdalanmaqla həyat sürürdü. Təhmasib Novruzov bu xoşbəxtliyin əldə olunmasında əməyi olan hər kəsə, eləcə də şəhidlərə və qazilərə minnətdarlığını bildirib, bu sevincli günün bütün məcburi köçkünlərə qismət olmasını arzulayıb.",
   "custom_source": "",
   "src_name": "Sia.az",
   "id": "20261225-154559-02-p",
   "kind": "post",
-  "image": "posts/20261225-154559-02-p.jpg"
+  "image": "posts/20261225-154559-02-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/882",
+  "published_at": "2026-12-25T11:52:06.151063+00:00",
+  "instagram_id": "17953495371365229",
+  "permalink": "https://www.instagram.com/p/DhXtoGThGTF/"
  },
  {
   "created": "2026-12-25T11:50:43.441834+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Yazıçı-publisist Təhmasib Novruzov doğma yurdu Ağdama qayıdır",
   "summary": "Tanınmış ictimai xadim, yazıçı-publisist Təhmasib Novruzov ata yurdu Ağdama səfər edir. O, bu hissləri sözlə ifadə etməyin çətin olduğunu bildirib.",
@@ -14260,28 +14275,37 @@
   "src_name": "Sia.az",
   "id": "20261225-154559-02-s",
   "kind": "story",
-  "image": "posts/20261225-154559-02-s.jpg"
+  "image": "posts/20261225-154559-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:52:18.502887+00:00",
+  "instagram_id": "18122706578117029",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T11:50:50.058734+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Azərbaycan sərhədində qaçaqmalçılıq yolu ilə dərman və qızıl gətirilməsinin qarşısı kəsilib",
   "summary": "Tovuz Gömrük İdarəsinin işçiləri tərəfindən ölkə ərazisinə qanunsuz malların daşınmasına imkan verilməyib. Böyük Kəsik gömrük məntəqəsində aparılan nəzarət tədbirləri zamanı baqajda gizlədilən dərmanlar və qızıl məmulatları tapılıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/energy-and-industry/azerbaycana-qanunsuz-yolla-derman-preparatlari-ve-qizil-zinet-esyalarinin-kecirilmesinin-qarsisi-alinib-1026061",
   "sensitive": false,
-  "caption": "Azərbaycan sərhədində qaçaqmalçılıq yolu ilə dərman və qızıl gətirilməsinin qarşısı kəsilib\n\nTovuz Gömrük İdarəsinin əməkdaşları tərəfindən qanunsuz məhsulların ölkəyə gətirilməsinin qarşısı alınıb. Böyük Kəsik gömrük postunda Gürcüstandan gələn vətəndaşların əl yüklərinə baxış keçirilib. Nəticədə bəyan olunmayan 15 adda dərman preparatı və 57.23 qram qızıl-zinət əşyası aşkarlanaraq götirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gömrük #Tovuz #Xəbərlər",
+  "caption": "Azərbaycan sərhədində qaçaqmalçılıq yolu ilə dərman və qızıl gətirilməsinin qarşısı kəsilib\n\nTovuz Gömrük İdarəsinin əməkdaşları tərəfindən qanunsuz məhsulların ölkəyə gətirilməsinin qarşısı alınıb. Böyük Kəsik gömrük postunda Gürcüstandan gələn vətəndaşların əl yüklərinə baxış keçirilib. Nəticədə bəyan olunmayan 15 adda dərman preparatı və 57.23 qram qızıl-zinət əşyası aşkarlanaraq götirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/883\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gömrük #Tovuz #Xəbərlər",
   "tg_caption": "🚨 Tovuz Gömrük İdarəsinin əməkdaşları tərəfindən qanunsuz məhsulların ölkəyə gətirilməsinin qarşısı alınıb.\n\nBöyük Kəsik gömrük postunda Gürcüstandan gələn Azərbaycan və Özbəkistan vətəndaşlarına məxsus əl yüklərinə gömrük baxışı keçirilib. Yoxlama zamanı əl yüklərində gizlədilən və gömrük orqanına bəyan edilməyən 15 adda dərman preparatı və 57.23 qram qızıl-zinət əşyası aşkar olunub. Faktla bağlı araşdırmalar davam etdirilir.",
   "custom_source": "",
   "src_name": "APA",
   "id": "20261225-154559-03-p",
   "kind": "post",
-  "image": "posts/20261225-154559-03-p.jpg"
+  "image": "posts/20261225-154559-03-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/883",
+  "published_at": "2026-12-25T11:52:31.985785+00:00",
+  "instagram_id": "18114502040359832",
+  "permalink": "https://www.instagram.com/p/DhXtrafhBX7/"
  },
  {
   "created": "2026-12-25T11:50:50.058734+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Azərbaycan sərhədində qaçaqmalçılıq yolu ilə dərman və qızıl gətirilməsinin qarşısı kəsilib",
   "summary": "Tovuz Gömrük İdarəsinin işçiləri tərəfindən ölkə ərazisinə qanunsuz malların daşınmasına imkan verilməyib. Böyük Kəsik gömrük məntəqəsində aparılan nəzarət tədbirləri zamanı baqajda gizlədilən dərmanlar və qızıl məmulatları tapılıb.",
@@ -14294,28 +14318,37 @@
   "src_name": "APA",
   "id": "20261225-154559-03-s",
   "kind": "story",
-  "image": "posts/20261225-154559-03-s.jpg"
+  "image": "posts/20261225-154559-03-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:52:43.286726+00:00",
+  "instagram_id": "18109855022022658",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T11:50:56.598108+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Biləcəri qəbiristanlığının girişinin məhdudlaşdırılması halları mövcud deyil",
   "summary": "Binəqədi rayonunun Biləcəri qəsəbəsində yerləşən qəbiristanlığın girişində heç bir məhdudiyyət yoxdur. Bu barədə məlumat açıqlanıb.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/bileceri-qebiristanliginin-girisi-niye-baglandi",
   "sensitive": false,
-  "caption": "Biləcəri qəbiristanlığının girişinin məhdudlaşdırılması halları mövcud deyil\n\nBinəqədi rayonunun Biləcəri qəsəbəsində yerləşən qəbiristanlığın girişinin məhdudlaşdırılması halları mövcud deyil. Qəbiristanlığa girişdə hər hansı məhdudiyyətin tətbiq edilməsi ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. Əraziyə giriş sərbəst şəkildə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Biləcəri #Qəbiristanlıq #Binəqədi",
+  "caption": "Biləcəri qəbiristanlığının girişinin məhdudlaşdırılması halları mövcud deyil\n\nBinəqədi rayonunun Biləcəri qəsəbəsində yerləşən qəbiristanlığın girişinin məhdudlaşdırılması halları mövcud deyil. Qəbiristanlığa girişdə hər hansı məhdudiyyətin tətbiq edilməsi ilə bağlı yayılan məlumatlar həqiqəti əks etdirmir. Əraziyə giriş sərbəst şəkildə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/884\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Biləcəri #Qəbiristanlıq #Binəqədi",
   "tg_caption": "🏛 Binəqədi rayonunun Biləcəri qəsəbəsində yerləşən qəbiristanlığın girişinin məhdudlaşdırılması halları mövcud deyil. Qəbiristanlığa girişdə heç bir məhdudiyyət tətbiq olunmayıb. Vətəndaşlar qəbiristanlıq ərazisinə sərbəst şəkildə daxil ola bilərlər. Yayılan məlumatlar araşdırılaraq vəziyyətə aydınlıq gətirilib.",
   "custom_source": "",
   "src_name": "Oxu.az",
   "id": "20261225-154559-04-p",
   "kind": "post",
-  "image": "posts/20261225-154559-04-p.jpg"
+  "image": "posts/20261225-154559-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/884",
+  "published_at": "2026-12-25T11:52:55.008872+00:00",
+  "instagram_id": "18184553986432098",
+  "permalink": "https://www.instagram.com/p/DhXtuZphDev/"
  },
  {
   "created": "2026-12-25T11:50:56.598108+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Biləcəri qəbiristanlığının girişinin məhdudlaşdırılması halları mövcud deyil",
   "summary": "Binəqədi rayonunun Biləcəri qəsəbəsində yerləşən qəbiristanlığın girişində heç bir məhdudiyyət yoxdur. Bu barədə məlumat açıqlanıb.",
@@ -14328,6 +14361,53 @@
   "src_name": "Oxu.az",
   "id": "20261225-154559-04-s",
   "kind": "story",
-  "image": "posts/20261225-154559-04-s.jpg"
+  "image": "posts/20261225-154559-04-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:53:05.267897+00:00",
+  "instagram_id": "18101156156693672",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-25T11:53:07.726941+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi",
+  "summary": "Finlandiya prezidenti Aleksandr Stubb ölkə hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və hərbi təhdid yaratmadığını bildirib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402327",
+  "sensitive": true,
+  "caption": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi\n\nFinlandiya hakimiyyəti ölkənin hava məkanını pozan obyektlə bağlı araşdırmanın nəticələrini açıqlayıb. Prezident Aleksandr Stubb bildirib ki, dekabrın 23-də vurulan obyekt böyük ehtimalla partlayıcı maddə daşıyan Rusiya istehsalı X-101 qanadlı raketidir. Stubb insidentin qəsdli hücum olmadığını və ölkə üçün birbaşa hərbi təhdid yaratmadığını qeyd edib. Buna baxmayaraq, hadisə son dərəcə ciddi və müstəsna hal kimi qiymətləndirilib. Helsinki Rusiya tərəfindən əlavə məlumat istəsə də, hələlik cavab almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Finlandiya #Rusiya #X101 #HavaMəkanı",
+  "tg_caption": "🚨 Finlandiyada dekabrın 23-də hava məkanını pozaraq vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyənləşib.\n\nPrezident Aleksandr Stubb mətbuat konfransında bildirib ki, \"obyekt, ki bizim hava məkanımızı çərşənbə axşamı 23 dekabrda pozdu, böyük ehtimalla Rusiya qanadlı raketi X-101 idi, hansı ki, onda partlayıcı maddə var idi\".\n\nFİN rəsmiləri hadisənin qəsdli hücum olmadığını və ölkə üçün hərbi təhdid yaratmadığını vurğulayıblar. Mərkəzi hissədə azməskunlaşmış ərazidə məhv edilən obyektlə bağlı xəsarət alan yoxdur. Helsinki məsələni müttəfiqləri ilə müzakirə edib və Rusiyadan izahat gözləyir.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-154559-05-r",
+  "kind": "reel",
+  "video": "20261225-154559-05-r.mp4",
+  "voiceover": "Finlandiya prezidenti Aleksandr Stubb ölkənin hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və birbaşa hərbi təhdid yaratmadığını bildirib. Hadisə nəticəsində xəsarət alan yoxdur.",
+  "mood": "ciddi",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAId3GsuWCJXJT9tBZFFK-YLuQiepITGAALhKGsbjrxwSU6TXJG9195YAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-154559-05-r.jpg"
+ },
+ {
+  "created": "2026-12-25T11:53:07.726941+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi",
+  "summary": "Finlandiya prezidenti Aleksandr Stubb ölkə hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və hərbi təhdid yaratmadığını bildirib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402327",
+  "sensitive": true,
+  "caption": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi\n\nFinlandiya hakimiyyəti ölkənin hava məkanını pozan obyektlə bağlı araşdırmanın nəticələrini açıqlayıb. Prezident Aleksandr Stubb bildirib ki, dekabrın 23-də vurulan obyekt böyük ehtimalla partlayıcı maddə daşıyan Rusiya istehsalı X-101 qanadlı raketidir. Stubb insidentin qəsdli hücum olmadığını və ölkə üçün birbaşa hərbi təhdid yaratmadığını qeyd edib. Buna baxmayaraq, hadisə son dərəcə ciddi və müstəsna hal kimi qiymətləndirilib. Helsinki Rusiya tərəfindən əlavə məlumat istəsə də, hələlik cavab almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Finlandiya #Rusiya #X101 #HavaMəkanı",
+  "tg_caption": "🚨 Finlandiyada dekabrın 23-də hava məkanını pozaraq vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyənləşib.\n\nPrezident Aleksandr Stubb mətbuat konfransında bildirib ki, \"obyekt, ki bizim hava məkanımızı çərşənbə axşamı 23 dekabrda pozdu, böyük ehtimalla Rusiya qanadlı raketi X-101 idi, hansı ki, onda partlayıcı maddə var idi\".\n\nFİN rəsmiləri hadisənin qəsdli hücum olmadığını və ölkə üçün hərbi təhdid yaratmadığını vurğulayıblar. Mərkəzi hissədə azməskunlaşmış ərazidə məhv edilən obyektlə bağlı xəsarət alan yoxdur. Helsinki məsələni müttəfiqləri ilə müzakirə edib və Rusiyadan izahat gözləyir.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-154559-05-r-st",
+  "kind": "story",
+  "image": "posts/20261225-154559-05-r-st.jpg"
  }
 ]
