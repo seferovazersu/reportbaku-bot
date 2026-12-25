@@ -3293,9 +3293,9 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 2,
+  "count": 1,
   "by": {
-   "reel": 2
+   "reel": 1
   },
   "limit": 30
  },
@@ -14369,31 +14369,85 @@
   "id": "20261225-225252-u",
   "kind": "news",
   "created": "2026-12-25T18:52:52.248348+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sabunçu rayonu, Aeroport şosesində baş verən yol-nəqliyyat hadisəsi səbəbindən Hava limanı istiqamətində sıxlıq yaranıb.\n\nHazırda polis qəzada iştirak edən avtomobillərin yoldan kənarlaşdırılması və sıxlığın aradan qaldırılması istiqamətində tədbirlər görür.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIeQGsuu4BE4da6McanvxtvjYpTJ8UcAALSK2sbjrxwScmyUFbfh8BXAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "YOL",
+  "headline": "Aeroport şosesində baş verən qəza tıxac yaradıb",
+  "summary": "Sabunçu rayonunda baş verən avtoqəza səbəbindən Hava limanı istiqamətində gediş-gəliş çətinləşib. Hüquq-mühafizə orqanı əməkdaşları yolda hərəkətin normallaşdırılması istiqamətində işlər aparırlar.",
+  "caption_text": "Paytaxtın Sabunçu rayonu ərazisində yol qəzası qeydə alınıb.\n\nAeroport şosesində baş verən bu hadisə üzündən Hava limanı istiqamətində avtomobillərin hərəkətində sıxlıq nəzərə çarpır.\n\nAyrıca, polis işçiləri qəzaya uğrayan maşınların yoldan yığışdırılması və nəqliyyatın normal axınının təmin olunması üçün çalışırlar.",
+  "voiceover": "Sabunçu rayonunda qeydə alınan yol qəzası nəticəsində Aeroport şosesində Hava limanı istiqamətində sıxlıq əmələ gəlib. Polis qəzaya qarışan maşınların yoldan kənarlaşdırılması və hərəkətin bərpası üçün işlər görür.",
+  "hashtags": [
+   "#YolNəqliyyatHadisəsi",
+   "#AeroportŞosesi",
+   "#Sabunçu",
+   "#BakıNəqliyyat",
+   "#DİN"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sa",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Aeroport şosesində",
+   "qəza"
+  ],
   "source_note": "",
   "source_title": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sabunçu rayonu, Aeroport şosesin",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "groups": [
    "14385798148783642"
   ],
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🚗 Paytaxtın Sabunçu rayonunun Aeroport şosesində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nQəza üzündən Hava limanı tərəfə nəqliyyatın axınında ləngimələr müşahidə olunur. Hadisə yerində olan polis əməkdaşları qəzalı avtomobillərin yoldan uzaqlaşdırılması istiqamətində addımlar atırlar. Əsas məqsəd yaranmış tıxacın tezliklə aradan qaldırılması və gediş-gəlişin təhlükəsizliyini təmin etməkdir. Sürücülərə başqa marşrutlardan yararlanmaları məsləhət görülür.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-25T18:53:46.495360+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Aeroport şosesində baş verən qəza tıxac yaradıb",
+  "summary": "Sabunçu rayonunda baş verən avtoqəza səbəbindən Hava limanı istiqamətində gediş-gəliş çətinləşib. Hüquq-mühafizə orqanı əməkdaşları yolda hərəkətin normallaşdırılması istiqamətində işlər aparırlar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Aeroport şosesində baş verən qəza tıxac yaradıb\n\nPaytaxtın Sabunçu rayonu ərazisində yol qəzası qeydə alınıb.\n\nAeroport şosesində baş verən bu hadisə üzündən Hava limanı istiqamətində avtomobillərin hərəkətində sıxlıq nəzərə çarpır.\n\nAyrıca, polis işçiləri qəzaya uğrayan maşınların yoldan yığışdırılması və nəqliyyatın normal axınının təmin olunması üçün çalışırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolNəqliyyatHadisəsi #AeroportŞosesi #Sabunçu #BakıNəqliyyat #DİN",
+  "tg_caption": "🚗 Paytaxtın Sabunçu rayonunun Aeroport şosesində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nQəza üzündən Hava limanı tərəfə nəqliyyatın axınında ləngimələr müşahidə olunur. Hadisə yerində olan polis əməkdaşları qəzalı avtomobillərin yoldan uzaqlaşdırılması istiqamətində addımlar atırlar. Əsas məqsəd yaranmış tıxacın tezliklə aradan qaldırılması və gediş-gəlişin təhlükəsizliyini təmin etməkdir. Sürücülərə başqa marşrutlardan yararlanmaları məsləhət görülür.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261225-225252-u-r",
+  "kind": "reel",
+  "video": "20261225-225252-u-r.mp4",
+  "voiceover": "Sabunçu rayonunda qeydə alınan yol qəzası nəticəsində Aeroport şosesində Hava limanı istiqamətində sıxlıq əmələ gəlib. Polis qəzaya qarışan maşınların yoldan kənarlaşdırılması və hərəkətin bərpası üçün işlər görür.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeQGsuu4BE4da6McanvxtvjYpTJ8UcAALSK2sbjrxwScmyUFbfh8BXAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-225252-u-r.jpg"
+ },
+ {
+  "created": "2026-12-25T18:53:46.495360+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Aeroport şosesində baş verən qəza tıxac yaradıb",
+  "summary": "Sabunçu rayonunda baş verən avtoqəza səbəbindən Hava limanı istiqamətində gediş-gəliş çətinləşib. Hüquq-mühafizə orqanı əməkdaşları yolda hərəkətin normallaşdırılması istiqamətində işlər aparırlar.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Aeroport şosesində baş verən qəza tıxac yaradıb\n\nPaytaxtın Sabunçu rayonu ərazisində yol qəzası qeydə alınıb.\n\nAeroport şosesində baş verən bu hadisə üzündən Hava limanı istiqamətində avtomobillərin hərəkətində sıxlıq nəzərə çarpır.\n\nAyrıca, polis işçiləri qəzaya uğrayan maşınların yoldan yığışdırılması və nəqliyyatın normal axınının təmin olunması üçün çalışırlar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolNəqliyyatHadisəsi #AeroportŞosesi #Sabunçu #BakıNəqliyyat #DİN",
+  "tg_caption": "🚗 Paytaxtın Sabunçu rayonunun Aeroport şosesində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nQəza üzündən Hava limanı tərəfə nəqliyyatın axınında ləngimələr müşahidə olunur. Hadisə yerində olan polis əməkdaşları qəzalı avtomobillərin yoldan uzaqlaşdırılması istiqamətində addımlar atırlar. Əsas məqsəd yaranmış tıxacın tezliklə aradan qaldırılması və gediş-gəlişin təhlükəsizliyini təmin etməkdir. Sürücülərə başqa marşrutlardan yararlanmaları məsləhət görülür.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261225-225252-u-r-st",
+  "kind": "story",
+  "image": "posts/20261225-225252-u-r-st.jpg"
  }
 ]
