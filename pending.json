@@ -13537,13 +13537,14 @@
   "id": "20261225-064147-u",
   "kind": "news",
   "created": "2026-12-25T02:41:47.250760+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektrik enerjisinin verilişində fasilələr davam edir. Şəhərin böyük hissəsi işıqsız qalıb.",
   "media": [
    {
     "file_id": "AgACAgIAAxkBAAIdcGst1-jYglUm-2Kn4csseDKlsnj4AAJ6LWsbjrxoSeg0y2bIUDwCAQADAgADeQADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20261225-064147-u/1.jpg"
    },
    {
     "file_id": "AgACAgIAAxkBAAIdcWst1-iLKVx7MxWmv5Eqv07cwRleAAJ7LWsbjrxoSbregbNpdQmbAQADAgADeQADPQQ",
@@ -13568,7 +13569,11 @@
   "groups": [
    "14385332034307506"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2026-12-25T02:42:10.057909+00:00",
