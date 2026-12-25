@@ -12,6 +12,20 @@ import requests
 
 from make_post import font, draw_logo, vertical_gradient, ELECTRIC, RED, MUTED, MARGIN
 
+
+def bz_logo(size):
+    """BakuZoom loqosu: ağ rounded kvadrat, tünd göy BZ, qırmızı xətt."""
+    from PIL import Image, ImageDraw
+    img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * 0.2), fill=(255, 255, 255, 255))
+    f = font(int(size * 0.5), "extrabold")
+    bb = f.getbbox("BZ")
+    tw = d.textlength("BZ", font=f)
+    d.text(((size - tw) / 2, size * 0.5 - (bb[3] - bb[1]) / 2 - bb[1] - size * 0.08), "BZ", font=f, fill=(9, 24, 56, 255))
+    d.rounded_rectangle([size * 0.32, size * 0.72, size * 0.68, size * 0.77], radius=int(size * 0.02), fill=RED)
+    return img
+
 SW, SH = 1080, 1920      # Instagram Story ölçüsü
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
@@ -53,7 +67,7 @@ def build():
     img = vertical_gradient((SW, SH), (12, 34, 82), (4, 12, 30)).convert("RGB")
     from PIL import ImageDraw
     d = ImageDraw.Draw(img)
-    logo = draw_logo(160, "light")
+    logo = bz_logo(160) if os.environ.get("BAKUZOOM_LOGO") == "1" else draw_logo(160, "light")
     img.paste(logo, (MARGIN, 160), logo)
     d.text((MARGIN, 420), "BU GÜN HAVA", font=font(96, "extrabold"), fill=(255, 255, 255))
     d.text((MARGIN, 540), baku.strftime("%d.%m.%Y"), font=font(40, "semibold"), fill=MUTED)
@@ -67,7 +81,8 @@ def build():
     d.text((MARGIN, 1430), "%s · yağıntı %d%%" % (tomorrow["desc"], tomorrow["rain"]), font=font(46, "semibold"), fill=MUTED)
     d.text((MARGIN, 1700), "HADİSƏLƏRİN DOĞRU ÜZÜ.", font=font(30, "bold"), fill=MUTED)
     os.makedirs("posts", exist_ok=True)
-    name = "posts/weather_%s.jpg" % baku.strftime("%Y%m%d")
+    tag = "bz" if os.environ.get("BAKUZOOM_LOGO") == "1" else ""
+    name = "posts/weather_%s%s.jpg" % (baku.strftime("%Y%m%d"), tag)
     img.save(name, quality=93)
     json.dump({"caption": caption, "image": name}, open(LATEST, "w", encoding="utf-8"), ensure_ascii=False)
     print("Hazırdır:", name)
