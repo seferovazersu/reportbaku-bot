@@ -5204,7 +5204,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 90,
+  "count": 91,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14458,25 +14458,30 @@
  },
  {
   "created": "2026-12-25T16:56:02.960095+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "II Dövlət Proqramı Qarabağ və Şərqi Zəngəzurda yeni mərhələ açır",
   "summary": "Prezident İlham Əliyevin Sərəncamı ilə təsdiqlənən II Dövlət Proqramı Böyük Qayıdış prosesini daha geniş miqyasda həyata keçirməyə xidmət edir. Sənəd əvvəlki mərhələdə əldə olunan nəticələrin davamlılığını təmin etməyi nəzərdə tutur.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/siyaset/ii-dovlet-proqrami-qarabag-ve-serqi-zengezurda-hansi-deyisikliklere-yol-acacaq",
   "sensitive": false,
-  "caption": "II Dövlət Proqramı Qarabağ və Şərqi Zəngəzurda yeni mərhələ açır\n\nPrezident İlham Əliyevin 21 dekabr 2026-cı il tarixli Sərəncamı ilə \"Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair II Dövlət Proqramı\" təsdiqlənib. Sənəd azad edilən ərazilərdə yeni mərhələnin başlanması deməkdir. Proqram əvvəlki mərhələdə əldə olunmuş nəticələrin davamlılığını təmin etməyə xidmət edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #BöyükQayıdış #Qarabağ #ŞərqiZəngəzur #DövlətProqramı",
+  "caption": "II Dövlət Proqramı Qarabağ və Şərqi Zəngəzurda yeni mərhələ açır\n\nPrezident İlham Əliyevin 21 dekabr 2026-cı il tarixli Sərəncamı ilə \"Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair II Dövlət Proqramı\" təsdiqlənib. Sənəd azad edilən ərazilərdə yeni mərhələnin başlanması deməkdir. Proqram əvvəlki mərhələdə əldə olunmuş nəticələrin davamlılığını təmin etməyə xidmət edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/893\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #BöyükQayıdış #Qarabağ #ŞərqiZəngəzur #DövlətProqramı",
   "tg_caption": "🏛 Prezident İlham Əliyevin 21 dekabr 2026-cı il tarixli Sərəncamı ilə \"Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinə Böyük Qayıdışa dair II Dövlət Proqramı\" təsdiqlənib.\n\nSənəd Qarabağ və Şərqi Zəngəzurda yeni mərhələnin başlanması deməkdir. Yeni proqram əvvəlki mərhələdə əldə olunmuş nəticələrin davamlılığını təmin etməyə, yaradılmış infrastrukturdan səmərəli istifadəyə və Böyük Qayıdış prosesini daha geniş miqyasda həyata keçirməyə xidmət edir.",
   "custom_source": "",
   "account": "",
   "src_name": "Oxu.az",
   "id": "20261225-173522-02-p",
   "kind": "post",
-  "image": "posts/20261225-173522-02-p.jpg"
+  "image": "posts/20261225-173522-02-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/893",
+  "published_at": "2026-12-25T17:00:30.089996+00:00",
+  "instagram_id": "18461606059193004",
+  "permalink": "https://www.instagram.com/p/DhYQ7FnBIhR/"
  },
  {
   "created": "2026-12-25T16:56:02.960095+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "II Dövlət Proqramı Qarabağ və Şərqi Zəngəzurda yeni mərhələ açır",
   "summary": "Prezident İlham Əliyevin Sərəncamı ilə təsdiqlənən II Dövlət Proqramı Böyük Qayıdış prosesini daha geniş miqyasda həyata keçirməyə xidmət edir. Sənəd əvvəlki mərhələdə əldə olunan nəticələrin davamlılığını təmin etməyi nəzərdə tutur.",
@@ -14490,7 +14495,11 @@
   "src_name": "Oxu.az",
   "id": "20261225-173522-02-s",
   "kind": "story",
-  "image": "posts/20261225-173522-02-s.jpg"
+  "image": "posts/20261225-173522-02-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T17:00:41.597745+00:00",
+  "instagram_id": "17903459055477755",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T16:58:41.797199+00:00",
