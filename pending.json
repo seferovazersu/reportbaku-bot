@@ -4291,8 +4291,10 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 6,
+  "by": {
+   "reel": 6
+  },
   "limit": 30
  },
  {
@@ -14509,14 +14511,9 @@
   "id": "20261225-164420-01",
   "kind": "news",
   "created": "2026-12-25T12:44:20.467240+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAId_2suZUuypL8BhF8ji6z5DPhNWY7xAAJBKWsbjrxwScOV6XgVA4K3AQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Bakıda məktəbəqədər təhsil qruplarına 3 minə yaxın uşaq cəlb edilib",
   "summary": "Paytaxtda icmaəsaslı məktəbəqədər təhsil qruplarına 2963 uşaq cəlb olunub. Layihə ümumilikdə 129 təhsil müəssisəsində tətbiq edilir.",
@@ -14540,20 +14537,19 @@
   "link": "https://xezerxeber.az/az/cemiyyet/paytaxt-uzre-icmaesasli-mektebeqeder-tehsil-qruplarina-3-mine-yaxin-usaq-celb-olunub",
   "sensitive": false,
   "card_id": 7674,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261225-164420-02",
   "kind": "news",
   "created": "2026-12-25T12:44:20.467240+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIeAAFrLmWMpbkI8xytKQTynGQcHIdvhgACQilrG468cEkPQ8-ZIHC9UgEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "SİYASƏT",
   "headline": "Bir sıra qanunvericilik aktlarında dövlət rüsumu ilə bağlı dəyişiklik edilib",
   "summary": "Milli Məclis bir sıra qanunvericilik aktlarına və məcəllələrə dəyişiklik edilməsi haqqında qanun layihəsini qəbul edib. Dəyişikliklər dövlət rüsumu ilə bağlı məsələləri əhatə edir.",
@@ -14576,20 +14572,19 @@
   "link": "https://azertag.az/xeber/azerbaycan_respublikasinin_mulki_prosessual_mecellesinde_azerbaycan_respublikasinin_miqrasiya_mecellesinde_sehid_adinin_ebedilesdirilmesi_ve_sehid_ailelerine_edilen_guzestler_haqqinda_azerbaycan_respublikasinin_konsul_nizamnamesinin_tesdiq_edilmesi_haqqinda_pasportlar_haqqinda_azerbaycan_respublikasi_vetendasinin_sexsiyyet_vesiqesi_haqqinda_istehlakchilarin_huquqlarinin_mudafiesi_haqqinda_muflislesme_ve_iflas_haqqinda_yol_hereketi_haqqinda_qachqinlarin_ve_mecburi_kochkunlerin_olke_daxilinde_kochurulmus_sexslerin_statusu_haqqinda_mecburi_kochkunlerin_ve_onlara_beraber_tutulan_sexslerin_sosial_mudafiesi_haqqinda_valideyn_himayesinden_mehrum_olmus_usaqlarin_sosial_mudafiesi_haqqinda_notariat_haqqinda_dovlet_rusumu_haqqinda_icra_haqqinda_huquqi_sexslerin_dovlet_qeydiyyati_ve_dovlet_reyestri_haqqinda_dasinmaz_emlakin_dovlet_reyestri_haqqinda_baytarliq_haqqinda_fitosanitar_nezareti_haqqinda_ve_torpaqlarin_dovlet_ehtiyaclari_uchun_alinmasi_haqqinda_azerbaycan_respublikasinin_qanunlarinda_deyisiklik_edilmesi_barede_azerbaycan_respublikasinin_qanunu-4569552",
   "sensitive": false,
   "card_id": 7675,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261225-164420-03",
   "kind": "news",
   "created": "2026-12-25T12:44:20.467240+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIeAWsuZaO-Vs8dmiGiRz6QDdHqf6NCAAJDKWsbjrxwSZFBc2Y5NpKBAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "Putin Rusiyada işsizliyin demək olar ki, olmadığını bildirib",
   "summary": "Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin praktiki olaraq mövcud olmadığını qeyd edib. O, Rusiyanın iqtisadiyyatın həcminə görə dünyada dördüncü yeri tutduğunu vurğulayıb.",
@@ -14613,20 +14608,19 @@
   "link": "https://minval.az/news/124568862",
   "sensitive": false,
   "card_id": 7676,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261225-164420-04",
   "kind": "news",
   "created": "2026-12-25T12:44:20.467240+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIeAmsuZbMPxB7EFC9XMkNpHS4kDzTgAAJEKWsbjrxwST888v1emYNLAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "İQTİSADİYYAT",
   "headline": "İlham Əliyev fondların 2027-ci il büdcələrini təsdiqlədi",
   "summary": "Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun, İşsizlikdən Sığorta Fondunun və İcbari Tibbi Sığorta Fondunun 2027-ci il büdcələrini təsdiqləyib. Eyni zamanda Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq olunub.",
@@ -14650,6 +14644,182 @@
   "link": "https://haqqin.az/newsarchive/402338",
   "sensitive": false,
   "card_id": 7677,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-25T12:48:05.703458+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda məktəbəqədər təhsil qruplarına 3 minə yaxın uşaq cəlb edilib",
+  "summary": "Paytaxtda icmaəsaslı məktəbəqədər təhsil qruplarına 2963 uşaq cəlb olunub. Layihə ümumilikdə 129 təhsil müəssisəsində tətbiq edilir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/paytaxt-uzre-icmaesasli-mektebeqeder-tehsil-qruplarina-3-mine-yaxin-usaq-celb-olunub",
+  "sensitive": false,
+  "caption": "Bakıda məktəbəqədər təhsil qruplarına 3 minə yaxın uşaq cəlb edilib\n\nBakı Şəhəri üzrə Təhsil İdarəsinin tabeliyində olan müəssisələrdə icmaəsaslı məktəbəqədər təhsil layihəsi icra olunur. Elm və Təhsil Nazirliyinin dəstəyi və Təhsil İnstitutunun təşkilatçılığı ilə reallaşan proqram çərçivəsində paytaxtdakı 124 ümumi təhsil məktəbi, 1 uşaq-gənclər inkişaf mərkəzi və 4 məktəbəqədər təhsil müəssisəsi əhatə olunub. Həmin müəssisələrdə yaradılan 233 qrupa ümumilikdə 2963 uşaq cəlb edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #MəktəbəqədərTəhsil #BŞTİ",
+  "tg_caption": "🏛 Bakı Şəhəri üzrə Təhsil İdarəsinin tabeliyindəki müəssisələrdə icmaəsaslı məktəbəqədər təhsil layihəsi həyata keçirilir.\n\nElm və Təhsil Nazirliyinin dəstəyi ilə Təhsil İnstitutu tərəfindən reallaşdırılan proqram 124 ümumi təhsil məktəbini, 1 uşaq-gənclər inkişaf mərkəzini və 4 məktəbəqədər təhsil müəssisəsini əhatə edir.\n\nQeyd olunan qurumlarda təşkil edilən 233 icmaəsaslı məktəbəqədər təhsil qrupuna 2963 uşaq cəlb olunub.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261225-164420-01-r",
+  "kind": "reel",
+  "video": "20261225-164420-01-r.mp4",
+  "voiceover": "Bakı Şəhəri üzrə Təhsil İdarəsinin tabeliyindəki müəssisələrdə icmaəsaslı məktəbəqədər təhsil layihəsi həyata keçirilir. Proqramın tətbiq olunduğu təhsil müəssisələrində 233 qrup fəaliyyət göstərir. Həmin qruplara 2963 uşaq cəlb olunub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAId_2suZUuypL8BhF8ji6z5DPhNWY7xAAJBKWsbjrxwScOV6XgVA4K3AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-164420-01-r.jpg"
+ },
+ {
+  "created": "2026-12-25T12:48:05.703458+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda məktəbəqədər təhsil qruplarına 3 minə yaxın uşaq cəlb edilib",
+  "summary": "Paytaxtda icmaəsaslı məktəbəqədər təhsil qruplarına 2963 uşaq cəlb olunub. Layihə ümumilikdə 129 təhsil müəssisəsində tətbiq edilir.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/paytaxt-uzre-icmaesasli-mektebeqeder-tehsil-qruplarina-3-mine-yaxin-usaq-celb-olunub",
+  "sensitive": false,
+  "caption": "Bakıda məktəbəqədər təhsil qruplarına 3 minə yaxın uşaq cəlb edilib\n\nBakı Şəhəri üzrə Təhsil İdarəsinin tabeliyində olan müəssisələrdə icmaəsaslı məktəbəqədər təhsil layihəsi icra olunur. Elm və Təhsil Nazirliyinin dəstəyi və Təhsil İnstitutunun təşkilatçılığı ilə reallaşan proqram çərçivəsində paytaxtdakı 124 ümumi təhsil məktəbi, 1 uşaq-gənclər inkişaf mərkəzi və 4 məktəbəqədər təhsil müəssisəsi əhatə olunub. Həmin müəssisələrdə yaradılan 233 qrupa ümumilikdə 2963 uşaq cəlb edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhsil #MəktəbəqədərTəhsil #BŞTİ",
+  "tg_caption": "🏛 Bakı Şəhəri üzrə Təhsil İdarəsinin tabeliyindəki müəssisələrdə icmaəsaslı məktəbəqədər təhsil layihəsi həyata keçirilir.\n\nElm və Təhsil Nazirliyinin dəstəyi ilə Təhsil İnstitutu tərəfindən reallaşdırılan proqram 124 ümumi təhsil məktəbini, 1 uşaq-gənclər inkişaf mərkəzini və 4 məktəbəqədər təhsil müəssisəsini əhatə edir.\n\nQeyd olunan qurumlarda təşkil edilən 233 icmaəsaslı məktəbəqədər təhsil qrupuna 2963 uşaq cəlb olunub.",
+  "custom_source": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261225-164420-01-r-st",
+  "kind": "story",
+  "image": "posts/20261225-164420-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-25T12:48:33.713753+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Bir sıra qanunvericilik aktlarında dövlət rüsumu ilə bağlı dəyişiklik edilib",
+  "summary": "Milli Məclis bir sıra qanunvericilik aktlarına və məcəllələrə dəyişiklik edilməsi haqqında qanun layihəsini qəbul edib. Dəyişikliklər dövlət rüsumu ilə bağlı məsələləri əhatə edir.",
+  "source_note": "Mənbə: AZƏRTAC",
+  "link": "https://azertag.az/xeber/azerbaycan_respublikasinin_mulki_prosessual_mecellesinde_azerbaycan_respublikasinin_miqrasiya_mecellesinde_sehid_adinin_ebedilesdirilmesi_ve_sehid_ailelerine_edilen_guzestler_haqqinda_azerbaycan_respublikasinin_konsul_nizamnamesinin_tesdiq_edilmesi_haqqinda_pasportlar_haqqinda_azerbaycan_respublikasi_vetendasinin_sexsiyyet_vesiqesi_haqqinda_istehlakchilarin_huquqlarinin_mudafiesi_haqqinda_muflislesme_ve_iflas_haqqinda_yol_hereketi_haqqinda_qachqinlarin_ve_mecburi_kochkunlerin_olke_daxilinde_kochurulmus_sexslerin_statusu_haqqinda_mecburi_kochkunlerin_ve_onlara_beraber_tutulan_sexslerin_sosial_mudafiesi_haqqinda_valideyn_himayesinden_mehrum_olmus_usaqlarin_sosial_mudafiesi_haqqinda_notariat_haqqinda_dovlet_rusumu_haqqinda_icra_haqqinda_huquqi_sexslerin_dovlet_qeydiyyati_ve_dovlet_reyestri_haqqinda_dasinmaz_emlakin_dovlet_reyestri_haqqinda_baytarliq_haqqinda_fitosanitar_nezareti_haqqinda_ve_torpaqlarin_dovlet_ehtiyaclari_uchun_alinmasi_haqqinda_azerbaycan_respublikasinin_qanunlarinda_deyisiklik_edilmesi_barede_azerbaycan_respublikasinin_qanunu-4569552",
+  "sensitive": false,
+  "caption": "Bir sıra qanunvericilik aktlarında dövlət rüsumu ilə bağlı dəyişiklik edilib\n\nMilli Məclis bir sıra qanunvericilik aktlarında və məcəllələrdə dəyişiklik edilməsi barədə qanun qəbul edib. Dəyişikliklər Mülki Prosessual və Miqrasiya məcəllələrini, həmçinin bir sıra qanunları əhatə edir. Sənədə əsasən, müvafiq sahələr üzrə dövlət rüsumunun tətbiqi və azadolunma halları “Dövlət rüsumu haqqında” Qanun ilə tənzimlənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MilliMəclis #Qanun #DövlətRüsumu #Xəbərlər",
+  "tg_caption": "🏛 Milli Məclis bir sıra qanunvericilik aktlarında dəyişiklik edilməsi barədə Qanun qəbul edib.\n\nSənədə əsasən, Mülki Prosessual Məcəllədə, Miqrasiya Məcəlləsində, həmçinin “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlər haqqında”, “Konsul Nizamnaməsi”, “Pasportlar haqqında”, “Şəxsiyyət vəsiqəsi haqqında”, “İstehlakçıların hüquqlarının müdafiəsi haqqında” və digər qanunlarda dəyişikliklər nəzərdə tutulub.\n\nDəyişikliklərə əsasən, müxtəlif sahələr üzrə dövlət rüsumunun alınması və rüsumdan azad olunma halları “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən ediləcək.",
+  "custom_source": "",
+  "src_name": "AZƏRTAC",
+  "id": "20261225-164420-02-r",
+  "kind": "reel",
+  "video": "20261225-164420-02-r.mp4",
+  "voiceover": "Milli Məclis bir sıra qanunvericilik aktlarına dəyişiklik edib. Dəyişikliklər dövlət rüsumunun tətbiqi və azadolunma hallarını əhatə edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeAAFrLmWMpbkI8xytKQTynGQcHIdvhgACQilrG468cEkPQ8-ZIHC9UgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-164420-02-r.jpg"
+ },
+ {
+  "created": "2026-12-25T12:48:33.713753+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Bir sıra qanunvericilik aktlarında dövlət rüsumu ilə bağlı dəyişiklik edilib",
+  "summary": "Milli Məclis bir sıra qanunvericilik aktlarına və məcəllələrə dəyişiklik edilməsi haqqında qanun layihəsini qəbul edib. Dəyişikliklər dövlət rüsumu ilə bağlı məsələləri əhatə edir.",
+  "source_note": "Mənbə: AZƏRTAC",
+  "link": "https://azertag.az/xeber/azerbaycan_respublikasinin_mulki_prosessual_mecellesinde_azerbaycan_respublikasinin_miqrasiya_mecellesinde_sehid_adinin_ebedilesdirilmesi_ve_sehid_ailelerine_edilen_guzestler_haqqinda_azerbaycan_respublikasinin_konsul_nizamnamesinin_tesdiq_edilmesi_haqqinda_pasportlar_haqqinda_azerbaycan_respublikasi_vetendasinin_sexsiyyet_vesiqesi_haqqinda_istehlakchilarin_huquqlarinin_mudafiesi_haqqinda_muflislesme_ve_iflas_haqqinda_yol_hereketi_haqqinda_qachqinlarin_ve_mecburi_kochkunlerin_olke_daxilinde_kochurulmus_sexslerin_statusu_haqqinda_mecburi_kochkunlerin_ve_onlara_beraber_tutulan_sexslerin_sosial_mudafiesi_haqqinda_valideyn_himayesinden_mehrum_olmus_usaqlarin_sosial_mudafiesi_haqqinda_notariat_haqqinda_dovlet_rusumu_haqqinda_icra_haqqinda_huquqi_sexslerin_dovlet_qeydiyyati_ve_dovlet_reyestri_haqqinda_dasinmaz_emlakin_dovlet_reyestri_haqqinda_baytarliq_haqqinda_fitosanitar_nezareti_haqqinda_ve_torpaqlarin_dovlet_ehtiyaclari_uchun_alinmasi_haqqinda_azerbaycan_respublikasinin_qanunlarinda_deyisiklik_edilmesi_barede_azerbaycan_respublikasinin_qanunu-4569552",
+  "sensitive": false,
+  "caption": "Bir sıra qanunvericilik aktlarında dövlət rüsumu ilə bağlı dəyişiklik edilib\n\nMilli Məclis bir sıra qanunvericilik aktlarında və məcəllələrdə dəyişiklik edilməsi barədə qanun qəbul edib. Dəyişikliklər Mülki Prosessual və Miqrasiya məcəllələrini, həmçinin bir sıra qanunları əhatə edir. Sənədə əsasən, müvafiq sahələr üzrə dövlət rüsumunun tətbiqi və azadolunma halları “Dövlət rüsumu haqqında” Qanun ilə tənzimlənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MilliMəclis #Qanun #DövlətRüsumu #Xəbərlər",
+  "tg_caption": "🏛 Milli Məclis bir sıra qanunvericilik aktlarında dəyişiklik edilməsi barədə Qanun qəbul edib.\n\nSənədə əsasən, Mülki Prosessual Məcəllədə, Miqrasiya Məcəlləsində, həmçinin “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlər haqqında”, “Konsul Nizamnaməsi”, “Pasportlar haqqında”, “Şəxsiyyət vəsiqəsi haqqında”, “İstehlakçıların hüquqlarının müdafiəsi haqqında” və digər qanunlarda dəyişikliklər nəzərdə tutulub.\n\nDəyişikliklərə əsasən, müxtəlif sahələr üzrə dövlət rüsumunun alınması və rüsumdan azad olunma halları “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən ediləcək.",
+  "custom_source": "",
+  "src_name": "AZƏRTAC",
+  "id": "20261225-164420-02-r-st",
+  "kind": "story",
+  "image": "posts/20261225-164420-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-25T12:48:51.810607+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Putin Rusiyada işsizliyin demək olar ki, olmadığını bildirib",
+  "summary": "Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin praktiki olaraq mövcud olmadığını qeyd edib. O, Rusiyanın iqtisadiyyatın həcminə görə dünyada dördüncü yeri tutduğunu vurğulayıb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124568862",
+  "sensitive": false,
+  "caption": "Putin Rusiyada işsizliyin demək olar ki, olmadığını bildirib\n\nRusiya Prezidenti Vladimir Putin ölkədə işsizliyin demək olar ki, olmadığını bildirib. Onun sözlərinə görə, Rusiya iqtisadiyyatının həcminə görə dünyada dördüncü yerdə qərarlaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Rusiya #İqtisadiyyat #VladimirPutin #İşsizlik",
+  "tg_caption": "💰 Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin praktiki olaraq mövcud olmadığını bildirib. O qeyd edib ki, Rusiya iqtisadiyyatının həcminə görə dünyada dördüncü mövqeyini qoruyub saxlayır.",
+  "custom_source": "",
+  "src_name": "Minval.az",
+  "id": "20261225-164420-03-r",
+  "kind": "reel",
+  "video": "20261225-164420-03-r.mp4",
+  "voiceover": "Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin demək olar ki, olmadığını bildirib. O qeyd edib ki, ölkə iqtisadiyyatın həcminə görə dünyada dördüncü yeri tutur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeAWsuZaO-Vs8dmiGiRz6QDdHqf6NCAAJDKWsbjrxwSZFBc2Y5NpKBAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-164420-03-r.jpg"
+ },
+ {
+  "created": "2026-12-25T12:48:51.810607+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Putin Rusiyada işsizliyin demək olar ki, olmadığını bildirib",
+  "summary": "Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin praktiki olaraq mövcud olmadığını qeyd edib. O, Rusiyanın iqtisadiyyatın həcminə görə dünyada dördüncü yeri tutduğunu vurğulayıb.",
+  "source_note": "Mənbə: Minval.az",
+  "link": "https://minval.az/news/124568862",
+  "sensitive": false,
+  "caption": "Putin Rusiyada işsizliyin demək olar ki, olmadığını bildirib\n\nRusiya Prezidenti Vladimir Putin ölkədə işsizliyin demək olar ki, olmadığını bildirib. Onun sözlərinə görə, Rusiya iqtisadiyyatının həcminə görə dünyada dördüncü yerdə qərarlaşıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Rusiya #İqtisadiyyat #VladimirPutin #İşsizlik",
+  "tg_caption": "💰 Rusiya Prezidenti Vladimir Putin ölkədə işsizliyin praktiki olaraq mövcud olmadığını bildirib. O qeyd edib ki, Rusiya iqtisadiyyatının həcminə görə dünyada dördüncü mövqeyini qoruyub saxlayır.",
+  "custom_source": "",
+  "src_name": "Minval.az",
+  "id": "20261225-164420-03-r-st",
+  "kind": "story",
+  "image": "posts/20261225-164420-03-r-st.jpg"
+ },
+ {
+  "created": "2026-12-25T12:49:09.027015+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "İlham Əliyev fondların 2027-ci il büdcələrini təsdiqlədi",
+  "summary": "Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun, İşsizlikdən Sığorta Fondunun və İcbari Tibbi Sığorta Fondunun 2027-ci il büdcələrini təsdiqləyib. Eyni zamanda Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq olunub.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402338",
+  "sensitive": false,
+  "caption": "İlham Əliyev fondların 2027-ci il büdcələrini təsdiqlədi\n\nPrezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun 2027-ci il üzrə xərclərini 9 milyard 272 milyon 540 min manat məbləğində təsdiqləyib. Vəsaitin 9 milyard 220,5 milyon manatı gəlirlər, qalan hissəsi isə yığılmış ehtiyatlar hesabına ödəniləcək. Həmçinin İşsizlikdən Sığorta Fondunun xərcləri 319,2 milyon manat, İcbari Tibbi Sığorta Fondunun xərcləri isə 2 milyard 980 milyon 160 min manat müəyyənləşib. Bundan başqa, Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İlhamƏliyev #büdcə #DSMF",
+  "tg_caption": "💰 Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun 2027-ci il büdcəsi haqqında qanunu təsdiqləyib. Sənədə əsasən, fondun gələn il üçün xərcləri 9 milyard 272 milyon 540 min manat məbləğində təsdiq olunub.\n\nBüdcə vəsaitinin 9 milyard 220,5 milyon manatı fondun gəlirləri hesabına, 52,040 milyon manatı yığılmış ehtiyatlar hesabına qarşılanacaq. Dövlət başçısı, həmçinin İşsizlikdən Sığorta Fondunun və İcbari Tibbi Sığorta Fondunun gələn il üçün büdcələrini təsdiqləyib.\n\nİşsizlikdən Sığorta Fondunun xərcləri 319,2 milyon manat, İcbari Tibbi Sığorta Fondunun xərcləri isə 2 milyard 980 milyon 160 min manat təşkil edəcək. Eyni zamanda, Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq haqqında saziş təsdiqlənib. Xatırladaq ki, sənəd noyabrın 10-da Antalyada imzalanıb.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-164420-04-r",
+  "kind": "reel",
+  "video": "20261225-164420-04-r.mp4",
+  "voiceover": "Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun 2027-ci il büdcəsini təsdiqlədi. Fondun xərcləri 9 milyard 272 milyon 540 min manat məbləğində müəyyənləşdirildi. Sənədə əsasən, İşsizlikdən Sığorta Fondunun xərcləri 319,2 milyon manat, İcbari Tibbi Sığorta Fondunun xərcləri isə 2 milyard 980 milyon 160 min manat olacaq. Həmçinin dörd ölkə arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq edildi.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeAmsuZbMPxB7EFC9XMkNpHS4kDzTgAAJEKWsbjrxwST888v1emYNLAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261225-164420-04-r.jpg"
+ },
+ {
+  "created": "2026-12-25T12:49:09.027015+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "İlham Əliyev fondların 2027-ci il büdcələrini təsdiqlədi",
+  "summary": "Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun, İşsizlikdən Sığorta Fondunun və İcbari Tibbi Sığorta Fondunun 2027-ci il büdcələrini təsdiqləyib. Eyni zamanda Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq olunub.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402338",
+  "sensitive": false,
+  "caption": "İlham Əliyev fondların 2027-ci il büdcələrini təsdiqlədi\n\nPrezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun 2027-ci il üzrə xərclərini 9 milyard 272 milyon 540 min manat məbləğində təsdiqləyib. Vəsaitin 9 milyard 220,5 milyon manatı gəlirlər, qalan hissəsi isə yığılmış ehtiyatlar hesabına ödəniləcək. Həmçinin İşsizlikdən Sığorta Fondunun xərcləri 319,2 milyon manat, İcbari Tibbi Sığorta Fondunun xərcləri isə 2 milyard 980 milyon 160 min manat müəyyənləşib. Bundan başqa, Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq sazişi təsdiq edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İlhamƏliyev #büdcə #DSMF",
+  "tg_caption": "💰 Prezident İlham Əliyev Dövlət Sosial Müdafiə Fondunun 2027-ci il büdcəsi haqqında qanunu təsdiqləyib. Sənədə əsasən, fondun gələn il üçün xərcləri 9 milyard 272 milyon 540 min manat məbləğində təsdiq olunub.\n\nBüdcə vəsaitinin 9 milyard 220,5 milyon manatı fondun gəlirləri hesabına, 52,040 milyon manatı yığılmış ehtiyatlar hesabına qarşılanacaq. Dövlət başçısı, həmçinin İşsizlikdən Sığorta Fondunun və İcbari Tibbi Sığorta Fondunun gələn il üçün büdcələrini təsdiqləyib.\n\nİşsizlikdən Sığorta Fondunun xərcləri 319,2 milyon manat, İcbari Tibbi Sığorta Fondunun xərcləri isə 2 milyard 980 milyon 160 min manat təşkil edəcək. Eyni zamanda, Azərbaycan, Bolqarıstan, Gürcüstan və Türkiyə hökumətləri arasında təmiz enerji sahəsində strateji tərəfdaşlıq haqqında saziş təsdiqlənib. Xatırladaq ki, sənəd noyabrın 10-da Antalyada imzalanıb.",
+  "custom_source": "",
+  "src_name": "Haqqin.az",
+  "id": "20261225-164420-04-r-st",
+  "kind": "story",
+  "image": "posts/20261225-164420-04-r-st.jpg"
  }
 ]
