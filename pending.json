@@ -14364,5 +14364,34 @@
   "published_at": "2026-12-25T18:32:52.289693+00:00",
   "instagram_id": "17896691445458585",
   "permalink": ""
+ },
+ {
+  "id": "20261225-225252-u",
+  "kind": "news",
+  "created": "2026-12-25T18:52:52.248348+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sabunçu rayonu, Aeroport şosesində baş verən yol-nəqliyyat hadisəsi səbəbindən Hava limanı istiqamətində sıxlıq yaranıb.\n\nHazırda polis qəzada iştirak edən avtomobillərin yoldan kənarlaşdırılması və sıxlığın aradan qaldırılması istiqamətində tədbirlər görür.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeQGsuu4BE4da6McanvxtvjYpTJ8UcAALSK2sbjrxwScmyUFbfh8BXAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sa",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Daxili İşlər Nazirliyi Nəqliyyatı İntellektual İdarəetmə Mərkəzinin məlumatı\n\nPaytaxtın Sabunçu rayonu, Aeroport şosesin",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14385798148783642"
+  ],
+  "acc_asked": true
  }
 ]
