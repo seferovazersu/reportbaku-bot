@@ -6284,7 +6284,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13393,24 +13393,29 @@
  },
  {
   "created": "2026-12-25T03:26:29.401625+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulun Sultanbəyli ilçəsində dördmərtəbəli tikilidə yanğın hadisəsi olub",
   "summary": "İstanbuldakı dördmərtəbəli binada çıxan yanğın binanın iki qatını bürüyub. Yanğınsöndürmə xidmətinin müdaxiləsi ilə alov söndürülüb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İstanbulun Sultanbəyli ilçəsində dördmərtəbəli tikilidə yanğın hadisəsi olub\n\nİstanbulun Sultanbəyli bölgəsindəki dördmərtəbəli tikilinin ikinci qatında yanğın qeydə alınıb. Fatih prospektindəki binada başlayan alov küləyin təsirindən üçüncü qata da yayılıb. Dərhal hadisə yerinə xilasedicilər, hüquq-mühafizə və təcili yardım əməkdaşları göndərilib. Yanğın təxminən iki saat davam edən səylərdən sonra nəzarətə alınaraq tam söndürülüb.\n\nQəza nəticəsində binanın zəmin qatındakı ərzaq mağazasına və yuxarı qatlardakı iaşə obyektlərinə zərər dəyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Yanğın #Türkiyə",
+  "caption": "İstanbulun Sultanbəyli ilçəsində dördmərtəbəli tikilidə yanğın hadisəsi olub\n\nİstanbulun Sultanbəyli bölgəsindəki dördmərtəbəli tikilinin ikinci qatında yanğın qeydə alınıb. Fatih prospektindəki binada başlayan alov küləyin təsirindən üçüncü qata da yayılıb. Dərhal hadisə yerinə xilasedicilər, hüquq-mühafizə və təcili yardım əməkdaşları göndərilib. Yanğın təxminən iki saat davam edən səylərdən sonra nəzarətə alınaraq tam söndürülüb.\n\nQəza nəticəsində binanın zəmin qatındakı ərzaq mağazasına və yuxarı qatlardakı iaşə obyektlərinə zərər dəyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/871\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Yanğın #Türkiyə",
   "tg_caption": "🚨 İstanbulun Sultanbəyli rayonunda yerləşən dördmərtəbəli binada yanğın baş verib.\n\nFatih bulvarında yerləşən, birinci mərtəbəsində market, yuxarı mərtəbələrində isə kafelər fəaliyyət göstərən binanın ikinci mərtəbəsində naməlum səbəbdən yanğın başlayıb. Qısa müddətdə genişlənən alov küləyin təsiri ilə üçüncü mərtəbəyə də keçib. Məlumat daxil olduqdan sonra əraziyə yanğınsöndürənlər, polis və təcili tibbi yardım briqadaları cəlb edilib.\n\nYanğınsöndürənlər üç istiqamətdən müdaxilə edərkən bulvar piyadaların və avtomobillərin hərəkəti üçün bağlanıb. Alovun qarşısını almaq üçün ətraf rayonlardan əlavə qüvvələr də göndərilib. Təxminən iki saat davam edən işlərdən sonra yanğın lokallaşdırılaraq tam söndürülüb. Hadisə nəticəsində marketə və kafelərə maddi ziyan dəyib.",
   "custom_source": "",
   "src_name": "",
   "id": "20261225-072415-u-p",
   "kind": "post",
-  "image": "posts/20261225-072415-u-p.jpg"
+  "image": "posts/20261225-072415-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/871",
+  "published_at": "2026-12-25T03:27:31.074310+00:00",
+  "instagram_id": "18119696417183327",
+  "permalink": "https://www.instagram.com/p/DhWz4eyBc4m/"
  },
  {
   "created": "2026-12-25T03:26:29.401625+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulun Sultanbəyli ilçəsində dördmərtəbəli tikilidə yanğın hadisəsi olub",
   "summary": "İstanbuldakı dördmərtəbəli binada çıxan yanğın binanın iki qatını bürüyub. Yanğınsöndürmə xidmətinin müdaxiləsi ilə alov söndürülüb.",
@@ -13423,6 +13428,10 @@
   "src_name": "",
   "id": "20261225-072415-u-s",
   "kind": "story",
-  "image": "posts/20261225-072415-u-s.jpg"
+  "image": "posts/20261225-072415-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T03:27:16.732531+00:00",
+  "instagram_id": "18118047734135145",
+  "permalink": ""
  }
 ]
