@@ -14407,7 +14407,7 @@
  },
  {
   "created": "2026-12-25T18:53:46.495360+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "YOL",
   "headline": "Aeroport şosesində baş verən qəza tıxac yaradıb",
   "summary": "Sabunçu rayonunda baş verən avtoqəza səbəbindən Hava limanı istiqamətində gediş-gəliş çətinləşib. Hüquq-mühafizə orqanı əməkdaşları yolda hərəkətin normallaşdırılması istiqamətində işlər aparırlar.",
@@ -14434,7 +14434,7 @@
  },
  {
   "created": "2026-12-25T18:53:46.495360+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "YOL",
   "headline": "Aeroport şosesində baş verən qəza tıxac yaradıb",
   "summary": "Sabunçu rayonunda baş verən avtoqəza səbəbindən Hava limanı istiqamətində gediş-gəliş çətinləşib. Hüquq-mühafizə orqanı əməkdaşları yolda hərəkətin normallaşdırılması istiqamətində işlər aparırlar.",
@@ -14449,5 +14449,31 @@
   "id": "20261225-225252-u-r-st",
   "kind": "story",
   "image": "posts/20261225-225252-u-r-st.jpg"
+ },
+ {
+  "id": "20261225-225719-u",
+  "kind": "news",
+  "created": "2026-12-25T18:57:19.741373+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib.\n\nApasport.az xəbər verir ki, dekabrın 25-də keçirilən Ümumi Yığıncaqda federasiyanın 2022–2026-cı illər üzrə hesabatı təsdiqlənib və rəhbər orqanlarına seçkilər keçirilib.\n\nHikmət Səmədov, Niyaməddin Paşayev, Səməd Heydərov, Elşən Ələkbərov və Aygül Abdullayeva vitse-prezident seçiliblər.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeR2suvIhiieVlZzV0hH69DAwChF8KAALkK2sbjrxwSbj6abuzIB15AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezide",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib.\n\nApasport.az xəbə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
