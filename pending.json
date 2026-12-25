@@ -14617,5 +14617,31 @@
   "published_at": "2026-12-25T19:07:29.176033+00:00",
   "instagram_id": "17922439944493296",
   "permalink": ""
+ },
+ {
+  "id": "20261225-231038-u",
+  "kind": "news",
+  "created": "2026-12-25T19:10:38.861353+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIeVGsuv6PUWzqPSVfJB2eZRlTnB5KLAAJXuwACjrxwSTSpOqIPYFXbPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
