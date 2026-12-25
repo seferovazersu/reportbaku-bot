@@ -244,7 +244,25 @@ def cleanup_media(entry):
                 pass
 
 
+def split_target(text):
+    """'bakuzoom:' prefiksi BakuZoom, 'reportbaku:' (və ya prefiks yoxdursa) Reportbaku üçündür."""
+    m = re.match(r"^\s*(bakuzoom|bz|reportbaku|rb)\s*[:\-]\s*", text or "", re.IGNORECASE)
+    if not m:
+        return text, None
+    tag = m.group(1).lower()
+    return text[m.end():], ("ƏYLƏNCƏ" if tag in ("bakuzoom", "bz") else "CƏMİYYƏT")
+
+
 def new_custom_entry(text):
+    text, forced = split_target(text)
+    now = datetime.now(timezone.utc)
+    entry = _new_custom_entry_base(text)
+    if forced:
+        entry["force_category"] = forced
+    return entry
+
+
+def _new_custom_entry_base(text):
     now = datetime.now(timezone.utc)
     return {
         "id": (now + timedelta(hours=4)).strftime("%Y%m%d-%H%M%S") + "-u",

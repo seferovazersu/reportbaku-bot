@@ -209,6 +209,8 @@ def build_for(e, pending):
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):
             raise RuntimeError("Mətndən xəbər hazırlanmadı (AI xülasə yaza bilmədi)")
+        if e.get("force_category"):
+            e["category"] = e["force_category"]
 
     photos = [m["file"] for m in e.get("media", []) if m["type"] == "photo" and Path(m["file"]).exists()]
     videos = [m["file"] for m in e.get("media", []) if m["type"] == "video" and Path(m["file"]).exists()]
