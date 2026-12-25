@@ -28,7 +28,11 @@ BAKUZOOM_CATS = {"ŞOU-BİZNES", "ƏYLƏNCƏ", "MƏDƏNİYYƏT", "HAVA", "YOL"}
 
 
 def account_for(post):
-    """Kateqoriyaya görə hesab: BakuZoom (əyləncə, hava, yol) və ya Reportbaku (qalanı)."""
+    """Seçilmiş hesab (account) varsa o; yoxdursa kateqoriyaya görə: BakuZoom (əyləncə, hava, yol) və ya Reportbaku."""
+    if post.get("account") == "bz" and IG_USER_2 and IG_TOKEN_2:
+        return IG_TOKEN_2, IG_USER_2
+    if post.get("account") == "rb":
+        return IG_TOKEN, IG_USER_ID
     cat = str(post.get("category", "")).upper()
     if cat in BAKUZOOM_CATS and IG_USER_2 and IG_TOKEN_2:
         return IG_TOKEN_2, IG_USER_2
@@ -368,9 +372,23 @@ def kb_rows(id_, vids, photos=0):
     return rows
 
 
+def ask_account(e):
+    """Öz xəbəri yaranan kimi: hansı səhifədə paylaşılsın?"""
+    kb = {"inline_keyboard": [[{"text": "🎪 BakuZoom", "callback_data": "accbz:" + e["id"]},
+                               {"text": "📰 Reportbaku", "callback_data": "accrb:" + e["id"]}]]}
+    tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb),
+                       "text": "🏷 Bu xəbər hansı səhifədə paylaşılsın?\n(seçməsəniz Reportbaku-ya gedəcək)"})
+
+
 def send_touch_messages(touched):
     """Media əlavə olunan hər xəbər üçün düymələrlə mesaj: ✅ Hazırla, 🔊 Orijinal səslə (videoda), ❌ Ləğv et."""
     for e in (touched.get("entries") or {}).values():
+        if e.get("custom") and not e.get("acc_asked"):
+            e["acc_asked"] = True
+            try:
+                ask_account(e)
+            except ApiError as ex:
+                print("  Hesab sualı göndərilmədi:", str(ex)[:100])
         n = len(e["media"])
         vids = sum(1 for m in e["media"] if m["type"] == "video")
         nph = sum(1 for m in e["media"] if m["type"] == "photo")
@@ -421,6 +439,17 @@ def handle_news_action(cq, action, e, pending):
     if action in ("build", "photo", "reelq") and not e.get("media") and not e.get("custom") \
             and not e.get("nomedia_ok") and action != "reelq":
         answer(cq, "Əvvəl şəkil/video göndərin (karta REPLY edərək), sonra düyməyə basın. Media istəmirsinizsə ⏭ Mediasız basın.")
+        return
+    if action in ("accbz", "accrb"):
+        e["account"] = "bz" if action == "accbz" else "rb"
+        label = "🎪 BakuZoom" if e["account"] == "bz" else "📰 Reportbaku"
+        answer(cq, "Seçildi: " + label)
+        try:
+            tg("editMessageText", {"chat_id": cq["message"]["chat"]["id"], "message_id": cq["message"]["message_id"],
+                                   "text": "🏷 Hesab: " + label})
+        except ApiError:
+            pass
+        save(pending)
         return
     if action == "combo":
         e["combine"] = True
