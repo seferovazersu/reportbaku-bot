@@ -4869,7 +4869,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 93,
+  "count": 94,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14313,14 +14313,14 @@
  },
  {
   "created": "2026-12-25T18:30:49.230928+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Paytaxtın Aeroport şosesində qəza qeydə alınıb",
   "summary": "Bakının Sabunçu rayonundakı Aeroport şosesində avtomobil qəzası baş verib. Hadisə üzündən yolda nəqliyyatın axınında tıxac müşahidə olunur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Paytaxtın Aeroport şosesində qəza qeydə alınıb\n\nBakının Sabunçu rayonunda yerləşən Aeroport şosesində yol qəzası baş vermişdir. Qəza ilə əlaqədar olaraq həmin istiqamətdə avtomobillərin hərəkətində sıxlıq müşahidə edilir. Hadisə yerinə gələn polis əməkdaşları qəzaya düşən maşınların yoldan yığışdırılması və gediş-gəlişin tənzimlənməsi istiqamətində işlər görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AeroportŞosesi #Sabunçu #YolQəzası #Nəqliyyat",
+  "caption": "Paytaxtın Aeroport şosesində qəza qeydə alınıb\n\nBakının Sabunçu rayonunda yerləşən Aeroport şosesində yol qəzası baş vermişdir. Qəza ilə əlaqədar olaraq həmin istiqamətdə avtomobillərin hərəkətində sıxlıq müşahidə edilir. Hadisə yerinə gələn polis əməkdaşları qəzaya düşən maşınların yoldan yığışdırılması və gediş-gəlişin tənzimlənməsi istiqamətində işlər görürlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/896\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AeroportŞosesi #Sabunçu #YolQəzası #Nəqliyyat",
   "tg_caption": "🚗 Bakının Sabunçu rayonundakı Aeroport şosesində yol-nəqliyyat hadisəsi baş verib. Qəza ucbatından həmin istiqamətdə nəqliyyatın hərəkətində sıxlıq yaranmışdır. Yaranmış problemin həlli məqsədilə polis əməkdaşları hadisə yerində fəaliyyət göstərirlər. Hal-hazırda qəzaya uğrayan nəqliyyat vasitələrinin yoldan uzaqlaşdırılması və gedişatın əvvəlki qaydaya salınması üçün lazımi addımlar atılır.",
   "custom_source": "",
   "account": "bz",
@@ -14336,11 +14336,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-222930-u-r.jpg"
+  "cover": "20261225-222930-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/896",
+  "published_at": "2026-12-25T18:32:35.696870+00:00",
+  "instagram_id": "17993235767884404",
+  "permalink": "https://www.instagram.com/reel/DhYbaqzhQZ1/"
  },
  {
   "created": "2026-12-25T18:30:49.230928+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Paytaxtın Aeroport şosesində qəza qeydə alınıb",
   "summary": "Bakının Sabunçu rayonundakı Aeroport şosesində avtomobil qəzası baş verib. Hadisə üzündən yolda nəqliyyatın axınında tıxac müşahidə olunur.",
@@ -14354,6 +14359,10 @@
   "src_name": "",
   "id": "20261225-222930-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-222930-u-r-st.jpg"
+  "image": "posts/20261225-222930-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T18:32:52.289693+00:00",
+  "instagram_id": "17896691445458585",
+  "permalink": ""
  }
 ]
