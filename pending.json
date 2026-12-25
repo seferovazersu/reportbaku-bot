@@ -5867,7 +5867,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 84,
+  "count": 85,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14369,14 +14369,14 @@
  },
  {
   "created": "2026-12-25T11:53:07.726941+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi",
   "summary": "Finlandiya prezidenti Aleksandr Stubb ölkə hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və hərbi təhdid yaratmadığını bildirib.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/402327",
   "sensitive": true,
-  "caption": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi\n\nFinlandiya hakimiyyəti ölkənin hava məkanını pozan obyektlə bağlı araşdırmanın nəticələrini açıqlayıb. Prezident Aleksandr Stubb bildirib ki, dekabrın 23-də vurulan obyekt böyük ehtimalla partlayıcı maddə daşıyan Rusiya istehsalı X-101 qanadlı raketidir. Stubb insidentin qəsdli hücum olmadığını və ölkə üçün birbaşa hərbi təhdid yaratmadığını qeyd edib. Buna baxmayaraq, hadisə son dərəcə ciddi və müstəsna hal kimi qiymətləndirilib. Helsinki Rusiya tərəfindən əlavə məlumat istəsə də, hələlik cavab almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Finlandiya #Rusiya #X101 #HavaMəkanı",
+  "caption": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi\n\nFinlandiya hakimiyyəti ölkənin hava məkanını pozan obyektlə bağlı araşdırmanın nəticələrini açıqlayıb. Prezident Aleksandr Stubb bildirib ki, dekabrın 23-də vurulan obyekt böyük ehtimalla partlayıcı maddə daşıyan Rusiya istehsalı X-101 qanadlı raketidir. Stubb insidentin qəsdli hücum olmadığını və ölkə üçün birbaşa hərbi təhdid yaratmadığını qeyd edib. Buna baxmayaraq, hadisə son dərəcə ciddi və müstəsna hal kimi qiymətləndirilib. Helsinki Rusiya tərəfindən əlavə məlumat istəsə də, hələlik cavab almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/885\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Finlandiya #Rusiya #X101 #HavaMəkanı",
   "tg_caption": "🚨 Finlandiyada dekabrın 23-də hava məkanını pozaraq vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyənləşib.\n\nPrezident Aleksandr Stubb mətbuat konfransında bildirib ki, \"obyekt, ki bizim hava məkanımızı çərşənbə axşamı 23 dekabrda pozdu, böyük ehtimalla Rusiya qanadlı raketi X-101 idi, hansı ki, onda partlayıcı maddə var idi\".\n\nFİN rəsmiləri hadisənin qəsdli hücum olmadığını və ölkə üçün hərbi təhdid yaratmadığını vurğulayıblar. Mərkəzi hissədə azməskunlaşmış ərazidə məhv edilən obyektlə bağlı xəsarət alan yoxdur. Helsinki məsələni müttəfiqləri ilə müzakirə edib və Rusiyadan izahat gözləyir.",
   "custom_source": "",
   "src_name": "Haqqin.az",
@@ -14391,11 +14391,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-154559-05-r.jpg"
+  "cover": "20261225-154559-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/885",
+  "published_at": "2026-12-25T11:55:30.188057+00:00",
+  "instagram_id": "18140490554306438",
+  "permalink": "https://www.instagram.com/reel/DhXt9yOtvd5/"
  },
  {
   "created": "2026-12-25T11:53:07.726941+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Finlandiyada vurulan obyektin Rusiya raketi olduğu bildirildi",
   "summary": "Finlandiya prezidenti Aleksandr Stubb ölkə hava məkanını pozan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğunu açıqlayıb. O, insidentin qəsdli hücum olmadığını və hərbi təhdid yaratmadığını bildirib.",
@@ -14408,6 +14413,10 @@
   "src_name": "Haqqin.az",
   "id": "20261225-154559-05-r-st",
   "kind": "story",
-  "image": "posts/20261225-154559-05-r-st.jpg"
+  "image": "posts/20261225-154559-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:55:43.110138+00:00",
+  "instagram_id": "18079791509771232",
+  "permalink": ""
  }
 ]
