@@ -1,25 +1,5 @@
 [
  {
-  "id": "20261218-065628-u",
-  "kind": "news",
-  "created": "2026-12-18T02:56:28.737776+00:00",
-  "status": "awaiting_media",
-  "custom": true,
-  "raw_text": "Regionlarda qar bir başqa gözəllik yaradıb. İsmayıllıda çəkilmiş qarlı gecənin videosu.",
-  "media": [],
-  "category": "CƏMİYYƏT",
-  "headline": "Regionlarda qar bir başqa gözəllik yaradıb. İsmayıllıda çəkilmiş qarlı gecənin videosu.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Regionlarda qar bir başqa gözəllik yaradıb. İsmayıllıda çəkilmiş qarlı gecənin videosu.",
-  "link": "",
-  "sensitive": false
- },
- {
   "id": "20261218-070651-01",
   "kind": "news",
   "created": "2026-12-18T03:06:51.693539+00:00",
@@ -13683,26 +13663,78 @@
   "id": "20261225-065758-u",
   "kind": "news",
   "created": "2026-12-25T02:57:58.127083+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektrik enerjisinin verilişində fasilələr davam edir. Şəhərin böyük hissəsi işıqsız qalıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır",
+  "summary": "Şəhərdə böhranlı durum səbəbindən işıq təchizatında fasilələr səngimir. Metropolların əksər hissəsi qaranlığa qərq olub.",
+  "caption_text": "Kiyevdə Milad gecəsi enerji kəsintiləri ucbatından qaranlıq içində ötürülür. Baş şəhərdə hökm sürən fövqəladə hal ilə əlaqədar olaraq işıq verilişindəki fasilələr hələ də davam edir.\n\nYaranmış şəraitə görə metropolun xeyli hissəsi işıqsız vəziyyətdədir.",
+  "voiceover": "Kiyev şəhəri Milad gecəsini işıq fasilələrinə görə qaranlıqda yaşayır. Fövqəladə durumla əlaqədar paytaxta enerjinin verilməsində problemlər səngimir. Ərazinin böyük qismi işıqsız qalıb.",
+  "hashtags": [
+   "#Kiyev",
+   "#Ukrayna",
+   "#Milad",
+   "#elektrik"
+  ],
+  "highlight": [
+   "Kiyev",
+   "Milad"
+  ],
+  "source_note": "",
+  "source_title": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektr",
+  "link": "",
+  "sensitive": true,
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda yaranmış fövqəladə vəziyyətlə əlaqədar olaraq elektrik enerjisinin verilişində fasilələr davam edir. Baş verən kəsintilər səbəbindən şəhərin böyük hissəsi işıqsız qalıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-25T02:58:54.169800+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır",
+  "summary": "Şəhərdə böhranlı durum səbəbindən işıq təchizatında fasilələr səngimir. Metropolların əksər hissəsi qaranlığa qərq olub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır\n\nKiyevdə Milad gecəsi enerji kəsintiləri ucbatından qaranlıq içində ötürülür. Baş şəhərdə hökm sürən fövqəladə hal ilə əlaqədar olaraq işıq verilişindəki fasilələr hələ də davam edir.\n\nYaranmış şəraitə görə metropolun xeyli hissəsi işıqsız vəziyyətdədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kiyev #Ukrayna #Milad #elektrik",
+  "tg_caption": "🚨 Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda yaranmış fövqəladə vəziyyətlə əlaqədar olaraq elektrik enerjisinin verilişində fasilələr davam edir. Baş verən kəsintilər səbəbindən şəhərin böyük hissəsi işıqsız qalıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-065758-u-r",
+  "kind": "reel",
+  "video": "20261225-065758-u-r.mp4",
+  "voiceover": "Kiyev şəhəri Milad gecəsini işıq fasilələrinə görə qaranlıqda yaşayır. Fövqəladə durumla əlaqədar paytaxta enerjinin verilməsində problemlər səngimir. Ərazinin böyük qismi işıqsız qalıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIdcmst1-hSjeHKzB8RqoF0BpASg6AkAAI0tQACjrxoSf0nT5Tp6v8WPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəl",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261225-065758-u-r.jpg"
+ },
+ {
+  "created": "2026-12-25T02:58:54.169800+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır",
+  "summary": "Şəhərdə böhranlı durum səbəbindən işıq təchizatında fasilələr səngimir. Metropolların əksər hissəsi qaranlığa qərq olub.",
   "source_note": "",
-  "source_title": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektr",
   "link": "",
-  "sensitive": false,
-  "card_sent": true
+  "sensitive": true,
+  "caption": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır\n\nKiyevdə Milad gecəsi enerji kəsintiləri ucbatından qaranlıq içində ötürülür. Baş şəhərdə hökm sürən fövqəladə hal ilə əlaqədar olaraq işıq verilişindəki fasilələr hələ də davam edir.\n\nYaranmış şəraitə görə metropolun xeyli hissəsi işıqsız vəziyyətdədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kiyev #Ukrayna #Milad #elektrik",
+  "tg_caption": "🚨 Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda yaranmış fövqəladə vəziyyətlə əlaqədar olaraq elektrik enerjisinin verilişində fasilələr davam edir. Baş verən kəsintilər səbəbindən şəhərin böyük hissəsi işıqsız qalıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-065758-u-r-st",
+  "kind": "story",
+  "image": "posts/20261225-065758-u-r-st.jpg"
  }
 ]
