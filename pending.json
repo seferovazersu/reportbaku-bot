@@ -13745,5 +13745,31 @@
   "published_at": "2026-12-25T03:16:18.509895+00:00",
   "instagram_id": "17876764335658413",
   "permalink": ""
+ },
+ {
+  "id": "20261225-072415-u",
+  "kind": "news",
+  "created": "2026-12-25T03:24:15.400569+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İstanbulun Sultanbəyli rayonunda dördmərtəbəli binada yanğın qeydə alınıb.\n\n\"Reportbaku\" \"TRT Haber\"ə istinadən xəbər verir ki, yanğın Fatih bulvarında yerləşən, birinci mərtəbəsində market, yuxarı mərtəbələrində isə kafelər fəaliyyət göstərən binanın ikinci mərtəbəsində naməlum səbəbdən başlayıb.\n\nQısa müddətdə genişlənən yanğın küləyin təsiri ilə iki mərtəbəni əhatə edərək üçüncü mərtəbəyə də keçib.\n\nHadisə barədə məlumat daxil olduqdan sonra əraziyə yanğınsöndürənlər, polis və təcili tibbi yardım briqadaları cəlb olunub.\n\nYanğınsöndürənlər üç istiqamətdən müdaxilə edərkən bulvar piyadaların və avtomobillərin hərəkəti üçün bağlanıb.\n\nAlovun qarşısını almaq üçün ətraf rayonlardan əlavə yanğınsöndürmə qüvvələri də hadisə yerinə göndərilib. Təxminən iki saat davam edən işlərdən sonra yanğın lokallaşdırılaraq tam söndürülüb.\n\nYanğın nəticəsində marketə və kafelərə maddi ziyan dəyib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIdgmst4ZoHAAFMlonkKTj2DKl69s9H8QACOSJrG468cEnntOy8XGK1SwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İstanbulun Sultanbəyli rayonunda dördmərtəbəli binada yanğın qeydə alınıb.\n\n\"Reportbaku\" \"",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İstanbulun Sultanbəyli rayonunda dördmərtəbəli binada yanğın qeydə alınıb.\n\n\"Reportbaku\" \"TRT Haber\"ə istinadən xəbər ve",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
