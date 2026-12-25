@@ -4867,7 +4867,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 95,
+  "count": 96,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14566,14 +14566,14 @@
  },
  {
   "created": "2026-12-25T19:04:06.656272+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Misirdə yaşayış binası uçub",
   "summary": "Misirdə baş verən bina uçqunu zamanı 2 nəfərin həyatını itirdiyi, 6 nəfərin isə xəsarət aldığı güman olunur. Olaya dair hələlik rəsmi və dəqiq açıqlama yoxdur.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Misirdə yaşayış binası uçub\n\nMisirdə bina uçdu: 2 ölü, 6 yaralı ehtimal edilir. Dəqiq məlumat verilmir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Misir #Xəbərlər",
+  "caption": "Misirdə yaşayış binası uçub\n\nMisirdə bina uçdu: 2 ölü, 6 yaralı ehtimal edilir. Dəqiq məlumat verilmir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/898\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Misir #Xəbərlər",
   "tg_caption": "🚨 Misirdə bina uçdu: 2 ölü, 6 yaralı ehtimal edilir. Dəqiq məlumat verilmir.",
   "custom_source": "",
   "account": "rb",
@@ -14589,11 +14589,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261225-230318-u-r.jpg"
+  "cover": "20261225-230318-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/898",
+  "published_at": "2026-12-25T19:07:16.985324+00:00",
+  "instagram_id": "18164312074580711",
+  "permalink": "https://www.instagram.com/reel/DhYfYu0Bidd/"
  },
  {
   "created": "2026-12-25T19:04:06.656272+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Misirdə yaşayış binası uçub",
   "summary": "Misirdə baş verən bina uçqunu zamanı 2 nəfərin həyatını itirdiyi, 6 nəfərin isə xəsarət aldığı güman olunur. Olaya dair hələlik rəsmi və dəqiq açıqlama yoxdur.",
@@ -14607,6 +14612,10 @@
   "src_name": "",
   "id": "20261225-230318-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-230318-u-r-st.jpg"
+  "image": "posts/20261225-230318-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T19:07:29.176033+00:00",
+  "instagram_id": "17922439944493296",
+  "permalink": ""
  }
 ]
