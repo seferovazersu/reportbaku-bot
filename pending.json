@@ -13678,5 +13678,31 @@
   "published_at": "2026-12-25T02:45:38.117865+00:00",
   "instagram_id": "17924978868516397",
   "permalink": ""
+ },
+ {
+  "id": "20261225-065758-u",
+  "kind": "news",
+  "created": "2026-12-25T02:57:58.127083+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektrik enerjisinin verilişində fasilələr davam edir. Şəhərin böyük hissəsi işıqsız qalıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIdcmst1-hSjeHKzB8RqoF0BpASg6AkAAI0tQACjrxoSf0nT5Tp6v8WPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəl",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda fövqəladə vəziyyətlə əlaqədar elektr",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
