@@ -13625,5 +13625,57 @@
   "published_at": "2026-12-24T20:25:05.724633+00:00",
   "instagram_id": "18182801638455760",
   "permalink": ""
+ },
+ {
+  "id": "20261225-064043-u",
+  "kind": "news",
+  "created": "2026-12-25T02:40:43.622871+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Omanın sahillərində tankerlərdən birinə hücum edilib. Böyük Britaniyanın Dəniz Ticarət Əməliyyatları İdarəsinin (UKMTO) məlumatına görə, ilkin məlumata əsasən, xəsarət alanlar var.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIdamst15hREhQdZDW2MdyhvBcxqOs_AAIytQACjrxoSSTo7nbLRlOHPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Omanın sahillərində tankerlərdən birinə hücum edilib. Böyük Britaniyanın Dəniz Ticarət Əmə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Omanın sahillərində tankerlərdən birinə hücum edilib. Böyük Britaniyanın Dəniz Ticarət Əməliyyatları İdarəsinin (UKMTO) ",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
+ },
+ {
+  "id": "20261225-064044-u",
+  "kind": "news",
+  "created": "2026-12-25T02:40:44.545080+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "FHN Bakıda qəza nəticəsində avtomobildə sıxılı vəziyyətdə qalan vətəndaşı xilas edib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIda2st16WFlp6dUiORjQ4cLW_Y60HHAAIztQACjrxoSSKraHS7zaJqPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "FHN Bakıda qəza nəticəsində avtomobildə sıxılı vəziyyətdə qalan vətəndaşı xilas edib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "FHN Bakıda qəza nəticəsində avtomobildə sıxılı vəziyyətdə qalan vətəndaşı xilas edib",
+  "link": "",
+  "sensitive": false,
+  "card_sent": true
  }
 ]
