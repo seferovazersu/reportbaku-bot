@@ -14608,5 +14608,32 @@
   "published_at": "2026-12-25T17:12:27.738403+00:00",
   "instagram_id": "18503610298128759",
   "permalink": ""
+ },
+ {
+  "id": "20261225-222930-u",
+  "kind": "news",
+  "created": "2026-12-25T18:29:30.416111+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakının Sabunçu rayonunda, Aeroport şosesində qəza baş verib.\n\nistiqamətində nəqliyyatın hərəkətində sıxlıq yaranıb.\n\nPolis əməkdaşları qəzaya uğrayan avtomobillərin yoldan kənarlaşdırılması və sıxlığın aradan qaldırılması istiqamətində tədbirlər görürlər.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeOGsuteTOI5KgrKBXdPojV90WDIHaAAKsK2sbjrxwSY7_9mmrHCSfAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakının Sabunçu rayonunda, Aeroport şosesində qəza baş verib.\n\nistiqamətində nəqliyyatın h",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakının Sabunçu rayonunda, Aeroport şosesində qəza baş verib.\n\nistiqamətində nəqliyyatın hərəkətində sıxlıq yaranıb.\n\nPo",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true,
+  "card_sent": true
  }
 ]
