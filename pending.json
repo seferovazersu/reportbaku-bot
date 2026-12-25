@@ -4291,10 +4291,8 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -5867,7 +5865,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 78,
+  "count": 79,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13883,26 +13881,24 @@
   "id": "20261225-150726-u",
   "kind": "news",
   "created": "2026-12-25T11:07:26.501779+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli bir ab-havaya malikdir.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Küçədəki pəncərələr bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "caption_text": "Milad bayramının yaxınlaşması fonunda Tehranın Mirzə Şirazi küçəsində fərqli bayram ab-havası diqqət çəkir. Qeyd olunan ərazidə bəzədilmiş pəncərələr, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "voiceover": "Tehranın Mirzə Şirazi küçəsində Milad bayramı ilə əlaqədar bayram ab-havası yaranıb. Ərazidəki pəncərələr bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "hashtags": [
+   "#Tehran",
+   "#Milad",
+   "#Xristmas"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Tehranın Mirzə Şirazi küçəsində",
+   "Milad ab-havası"
+  ],
   "source_note": "",
   "source_title": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, ",
   "link": "",
@@ -13910,18 +13906,24 @@
   "groups": [
    "14385574415582570"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramının yaxınlaşması ilə əlaqədar bayram ab-havası müşahidə olunur. Ərazidəki pəncərələr bəzədilib, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb. Bu tərtibat küçəyə fərqli görünüş qazandırıb.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-25T11:07:40.279565+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kartdan-karta köçürmələrə limit tətbiq edilmir",
   "summary": "Azərbaycan Banklar Assosiasiyasının məlumatına görə, kartdan-karta və elektron cüzdan köçürmələrində pul göndərilməsinə məhdudiyyət yoxdur. Məhdudiyyət yalnız vəsaitin qəbuluna şamil edilir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kartdan-karta köçürmələrə limit tətbiq edilmir\n\nKartdan-karta və elektron cüzdan köçürmələrində, həmçinin POS-terminal, QR-kod və onlayn ödənişlərdə pul göndərilməsinə hər hansı limit tətbiq olunmur.\n\nAzərbaycan Banklar Assosiasiyasından bildirilib ki, məhdudiyyət yalnız pul qəbulu əməliyyatlarına aiddir. Hər ödəniş aləti üzrə gündə 5 dəfəyədək və ay ərzində 20 min manatadək vəsait qəbul etmək mümkündür.\n\nQeyd olunan limitlər müştərinin müraciəti əsasında bank tərəfindən dəyişdirilə bilər. Həmçinin bank risk qiymətləndirməsi apararaq fərdi yanaşma da müəyyən edə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #bank #kart #ödəniş",
+  "caption": "Kartdan-karta köçürmələrə limit tətbiq edilmir\n\nKartdan-karta və elektron cüzdan köçürmələrində, həmçinin POS-terminal, QR-kod və onlayn ödənişlərdə pul göndərilməsinə hər hansı limit tətbiq olunmur.\n\nAzərbaycan Banklar Assosiasiyasından bildirilib ki, məhdudiyyət yalnız pul qəbulu əməliyyatlarına aiddir. Hər ödəniş aləti üzrə gündə 5 dəfəyədək və ay ərzində 20 min manatadək vəsait qəbul etmək mümkündür.\n\nQeyd olunan limitlər müştərinin müraciəti əsasında bank tərəfindən dəyişdirilə bilər. Həmçinin bank risk qiymətləndirməsi apararaq fərdi yanaşma da müəyyən edə bilər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/879\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #bank #kart #ödəniş",
   "tg_caption": "💰 Kartdan-karta və elektron cüzdan köçürmələrində, POS-terminal, QR-kod və onlayn ödənişlərdə pul göndərilməsinə limit tətbiq edilmir.\n\nAzərbaycan Banklar Assosiasiyasından bildirilib ki, məhdudiyyət yalnız pul qəbuluna aiddir.\n\nQaydalara əsasən, hər ödəniş aləti üzrə gündə 5 dəfəyədək və ay ərzində 20 000 manatadək vəsait qəbul etmək mümkündür.\n\nBu limitlər müştərinin müraciəti əsasında bank tərəfindən dəyişdirilə bilər. Eyni zamanda, bank risk qiymətləndirməsi apararaq fərdi yanaşma da müəyyən edə bilər.",
   "custom_source": "",
   "src_name": "",
@@ -13936,11 +13938,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-150140-u-r.jpg"
+  "cover": "20261225-150140-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/879",
+  "published_at": "2026-12-25T11:12:47.719126+00:00",
+  "instagram_id": "18124338526974872",
+  "permalink": "https://www.instagram.com/reel/DhXpFRJBm1D/"
  },
  {
   "created": "2026-12-25T11:07:40.279565+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Kartdan-karta köçürmələrə limit tətbiq edilmir",
   "summary": "Azərbaycan Banklar Assosiasiyasının məlumatına görə, kartdan-karta və elektron cüzdan köçürmələrində pul göndərilməsinə məhdudiyyət yoxdur. Məhdudiyyət yalnız vəsaitin qəbuluna şamil edilir.",
@@ -13953,6 +13960,57 @@
   "src_name": "",
   "id": "20261225-150140-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-150140-u-r-st.jpg"
+  "image": "posts/20261225-150140-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T11:13:05.591269+00:00",
+  "instagram_id": "18478031650185203",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-25T11:13:23.375671+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Küçədəki pəncərələr bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb\n\nMilad bayramının yaxınlaşması fonunda Tehranın Mirzə Şirazi küçəsində fərqli bayram ab-havası diqqət çəkir. Qeyd olunan ərazidə bəzədilmiş pəncərələr, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tehran #Milad #Xristmas",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramının yaxınlaşması ilə əlaqədar bayram ab-havası müşahidə olunur. Ərazidəki pəncərələr bəzədilib, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb. Bu tərtibat küçəyə fərqli görünüş qazandırıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-150726-u-r",
+  "kind": "reel",
+  "video": "20261225-150726-u-r.mp4",
+  "voiceover": "Tehranın Mirzə Şirazi küçəsində Milad bayramı ilə əlaqədar bayram ab-havası yaranıb. Ərazidəki pəncərələr bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261225-150726-u-r.jpg"
+ },
+ {
+  "created": "2026-12-25T11:13:23.375671+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Küçədəki pəncərələr bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb\n\nMilad bayramının yaxınlaşması fonunda Tehranın Mirzə Şirazi küçəsində fərqli bayram ab-havası diqqət çəkir. Qeyd olunan ərazidə bəzədilmiş pəncərələr, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tehran #Milad #Xristmas",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramının yaxınlaşması ilə əlaqədar bayram ab-havası müşahidə olunur. Ərazidəki pəncərələr bəzədilib, müxtəlif Milad ağacları və parlaq işıqlar quraşdırılıb. Bu tərtibat küçəyə fərqli görünüş qazandırıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-150726-u-r-st",
+  "kind": "story",
+  "image": "posts/20261225-150726-u-r-st.jpg"
  }
 ]
