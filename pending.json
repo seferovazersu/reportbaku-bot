@@ -4867,7 +4867,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 94,
+  "count": 95,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14485,25 +14485,30 @@
  },
  {
   "created": "2026-12-25T18:59:44.488047+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Kəmaləddin Heydərov Azərbaycan Taekvondo Federasiyasının prezidenti seçilib",
   "summary": "Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib. Dekabrın 25-də keçirilən Ümumi Yığıncaqda federasiyanın 2022–2026-cı illər üzrə hesabatı təsdiqlənib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kəmaləddin Heydərov Azərbaycan Taekvondo Federasiyasının prezidenti seçilib\n\nKəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib.\n\nDekabrın 25-də baş tutan Ümumi Yığıncaqda qurumun 2022–2026-cı illər üzrə hesabatı təsdiq olunub və rəhbər orqanlara seçkilər həyata keçirilib.\n\nSeçkilərin nəticəsinə əsasən, Hikmət Səmədov, Niyaməddin Paşayev, Səməd Heydərov, Elşən Ələkbərov və Aygül Abdullayeva federasiyanın vitse-prezidentləri təyin ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Taekvondo #AzərbaycanTaekvondoFederasiyası #KəmaləddinHeydərov #İdman",
+  "caption": "Kəmaləddin Heydərov Azərbaycan Taekvondo Federasiyasının prezidenti seçilib\n\nKəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib.\n\nDekabrın 25-də baş tutan Ümumi Yığıncaqda qurumun 2022–2026-cı illər üzrə hesabatı təsdiq olunub və rəhbər orqanlara seçkilər həyata keçirilib.\n\nSeçkilərin nəticəsinə əsasən, Hikmət Səmədov, Niyaməddin Paşayev, Səməd Heydərov, Elşən Ələkbərov və Aygül Abdullayeva federasiyanın vitse-prezidentləri təyin ediliblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/897\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Taekvondo #AzərbaycanTaekvondoFederasiyası #KəmaləddinHeydərov #İdman",
   "tg_caption": "🥋 Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib.\n\nDekabrın 25-də keçirilən Ümumi Yığıncaqda federasiyanın 2022–2026-cı illər üzrə hesabatı təsdiqlənib və rəhbər orqanlarına seçkilər təşkil olunub. Səsvermənin nəticələrinə görə, yeni rəhbər heyət müəyyənləşib.\n\nİclasda Hikmət Səmədov, Niyaməddin Paşayev, Səməd Heydərov, Elşən Ələkbərov və Aygül Abdullayeva federasiyanın vitse-prezidentləri seçiliblər. Toplantıda həmçinin qurumun ötən dövr ərzindəki fəaliyyəti müzakirə olunub.",
   "custom_source": "",
   "account": "rb",
   "src_name": "",
   "id": "20261225-225719-u-p",
   "kind": "post",
-  "image": "posts/20261225-225719-u-p.jpg"
+  "image": "posts/20261225-225719-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/897",
+  "published_at": "2026-12-25T19:00:36.850421+00:00",
+  "instagram_id": "18158204572535798",
+  "permalink": "https://www.instagram.com/p/DhYeq0WBr5z/"
  },
  {
   "created": "2026-12-25T18:59:44.488047+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Kəmaləddin Heydərov Azərbaycan Taekvondo Federasiyasının prezidenti seçilib",
   "summary": "Kəmaləddin Heydərov növbəti dörd il müddətinə Azərbaycan Taekvondo Federasiyasının prezidenti seçilib. Dekabrın 25-də keçirilən Ümumi Yığıncaqda federasiyanın 2022–2026-cı illər üzrə hesabatı təsdiqlənib.",
@@ -14517,6 +14522,10 @@
   "src_name": "",
   "id": "20261225-225719-u-s",
   "kind": "story",
-  "image": "posts/20261225-225719-u-s.jpg"
+  "image": "posts/20261225-225719-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T19:00:48.787209+00:00",
+  "instagram_id": "18121355893827395",
+  "permalink": ""
  }
 ]
