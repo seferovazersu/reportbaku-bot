@@ -6286,7 +6286,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 72,
+  "count": 75,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13658,14 +13658,14 @@
  },
  {
   "created": "2026-12-25T03:44:37.942730+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakı-Qazax yolunda yük maşını yanıb",
   "summary": "Bakı-Qazax yolunun Ağstafa rayonundan keçən hissəsində yük avtomobili yandı. FHN qüvvələrinin müdaxiləsi ilə yanğın genişlənmədən söndürüldü.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569332/baki-qazax-yolunda-yuk-masini-yandi.html",
   "sensitive": true,
-  "caption": "Bakı-Qazax yolunda yük maşını yanıb\n\nBakı-Qazax avtomobil yolunun Ağstafa rayonu ərazisindən keçən hissəsində yük avtomobilində yanğın baş verib. Fövqəladə Hallar Nazirliyinin məlumatına əsasən, hadisə yerinə Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb olunub. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində \"Mercedes-Benz\" markalı yük maşınının kabin hissəsindəki alov genişlənməsinə imkan verilmədən qısa müddətdə söndürülüb. Hadisə nəticəsində avtomobilin mühərriki və idarəetmə lövhəsi yanıb, nəqliyyat vasitəsinin qalan hissəsi və qoşqu yanğından mühafizə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın #Ağstafa #YolQəzası",
+  "caption": "Bakı-Qazax yolunda yük maşını yanıb\n\nBakı-Qazax avtomobil yolunun Ağstafa rayonu ərazisindən keçən hissəsində yük avtomobilində yanğın baş verib. Fövqəladə Hallar Nazirliyinin məlumatına əsasən, hadisə yerinə Dövlət Yanğından Mühafizə Xidmətinin qüvvələri cəlb olunub. Yanğınsöndürənlərin çevik müdaxiləsi sayəsində \"Mercedes-Benz\" markalı yük maşınının kabin hissəsindəki alov genişlənməsinə imkan verilmədən qısa müddətdə söndürülüb. Hadisə nəticəsində avtomobilin mühərriki və idarəetmə lövhəsi yanıb, nəqliyyat vasitəsinin qalan hissəsi və qoşqu yanğından mühafizə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/872\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #FHN #Yanğın #Ağstafa #YolQəzası",
   "tg_caption": "🚨 Bakı-Qazax avtomobil yolunun Ağstafa rayonu ərazisindən keçən hissəsində yük avtomobilində yanğın qeydə alınıb.\n\nFövqəladə Hallar Nazirliyinin \"112\" qaynar telefon xəttinə daxil olan məlumatla əlaqədar qurumun Dövlət Yanğından Mühafizə Xidmətinin qüvvələri dərhal hadisə yerinə cəlb olunub.\n\nYanğınsöndürənlərin çevik müdaxiləsi sayəsində \"Mercedes-Benz\" markalı yük maşınının kabin hissəsində baş vermiş yanğın genişlənməsinə imkan verilmədən qısa müddətdə söndürülüb. Hadisə nəticəsində yük avtomobilinin mühərriki və idarəetmə lövhəsi yanıb. Avtomobilin qalan hissəsi və qoşqu yanğından mühafizə olunub.",
   "custom_source": "",
   "src_name": "Metbuat.az",
@@ -13681,11 +13681,16 @@
    }
   ],
   "cover": "20261225-073139-01-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIdjWst5Mgr6A8Gv3dmouFxsFmFj5xfAAKzrQACjrxwSUGCnejdxiFkPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIdjWst5Mgr6A8Gv3dmouFxsFmFj5xfAAKzrQACjrxwSUGCnejdxiFkPQQ",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/872",
+  "published_at": "2026-12-25T03:47:17.533874+00:00",
+  "instagram_id": "18087452342726924",
+  "permalink": "https://www.instagram.com/reel/DhW2GmzhFkp/"
  },
  {
   "created": "2026-12-25T03:44:37.942730+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakı-Qazax yolunda yük maşını yanıb",
   "summary": "Bakı-Qazax yolunun Ağstafa rayonundan keçən hissəsində yük avtomobili yandı. FHN qüvvələrinin müdaxiləsi ilə yanğın genişlənmədən söndürüldü.",
@@ -13698,18 +13703,22 @@
   "src_name": "Metbuat.az",
   "id": "20261225-073139-01-r-st",
   "kind": "story",
-  "image": "posts/20261225-073139-01-r-st.jpg"
+  "image": "posts/20261225-073139-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T03:47:26.279419+00:00",
+  "instagram_id": "18089505071342851",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T03:45:10.091916+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır",
   "summary": "Ümumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılmasında dəvələrin rolunu araşdırır. Sincan Uyğur Muxtar Vilayətində üç yoluxma və bir ölüm qeydə alınıb.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4261423.html",
   "sensitive": true,
-  "caption": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır\n\nÜmumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılma yollarını araşdırır. Təşkilatın açıqlamasına görə, Sincan Uyğur Muxtar Vilayətində MERS-CoV infeksiyasına üç yoluxma qeydə alınıb və bunlardan biri ölümlə nəticələnib. Yoluxma mənbəyi hələ müəyyən edilməyib. Qurum dromedar dəvələrin virusun əsas təbii rezervuarı olduğunu bildirib. İkihörgüclü dəvələrin də virusa həssas olduğu müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #MERS #Çin #virus",
+  "caption": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır\n\nÜmumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılma yollarını araşdırır. Təşkilatın açıqlamasına görə, Sincan Uyğur Muxtar Vilayətində MERS-CoV infeksiyasına üç yoluxma qeydə alınıb və bunlardan biri ölümlə nəticələnib. Yoluxma mənbəyi hələ müəyyən edilməyib. Qurum dromedar dəvələrin virusun əsas təbii rezervuarı olduğunu bildirib. İkihörgüclü dəvələrin də virusa həssas olduğu müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/873\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #MERS #Çin #virus",
   "tg_caption": "🏥 Ümumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılma yollarını araşdırır.\n\nTəşkilatın virusun təkamülü üzrə texniki məsləhət qrupunun bəyanatına əsasən, Çinin Sincan Uyğur Muxtar Vilayətində MERS-CoV infeksiyasına üç yoluxma halı aşkarlanıb, onlardan biri ölümlə nəticələnib. Yoluxma mənbəyi hələ müəyyən edilməyib.\n\nBildirilib ki, dromedar dəvələr virusun əsas təbii rezervuarıdır. İkihörgüclü dəvələrin də virusa həssas olduğu müəyyən edilsə də, onların regionda yoluxma mənbəyi kimi rolu araşdırılır.\n\nMERS virusu ilk dəfə 2012-ci ildə Səudiyyə Ərəbistanı və İordaniyada aşkarlanıb. İndiyədək 27 ölkədə 2635 yoluxma halı qeydə alınıb, 964 nəfər həyatını itirib. Virus əsasən yoluxmuş dəvələrlə təmas və bəzi hallarda insandan insana ötürülmə yolu ilə yayılır.",
   "custom_source": "",
   "src_name": "Trend.az",
@@ -13724,11 +13733,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-073139-03-r.jpg"
+  "cover": "20261225-073139-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/873",
+  "published_at": "2026-12-25T03:48:03.362981+00:00",
+  "instagram_id": "18134650468632071",
+  "permalink": "https://www.instagram.com/reel/DhW2MSqvNWR/"
  },
  {
   "created": "2026-12-25T03:45:10.091916+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST Çində MERS koronavirusunun yayılma yollarını araşdırır",
   "summary": "Ümumdünya Səhiyyə Təşkilatı Çində MERS koronavirusunun yayılmasında dəvələrin rolunu araşdırır. Sincan Uyğur Muxtar Vilayətində üç yoluxma və bir ölüm qeydə alınıb.",
@@ -13741,18 +13755,22 @@
   "src_name": "Trend.az",
   "id": "20261225-073139-03-r-st",
   "kind": "story",
-  "image": "posts/20261225-073139-03-r-st.jpg"
+  "image": "posts/20261225-073139-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T03:48:12.031877+00:00",
+  "instagram_id": "18017054345770509",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T03:45:33.162687+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Şahzadə Diananın “Qisas Donu” hərracda rekord qiymətə satıldı",
   "summary": "Mərhum Uels şahzadəsi Diananın məşhur qara donu Nyu-Yorkda keçirilən hərracda təxminən 7,2 milyon dollara alıcı tapıb. Bu məbləğ hərracda satılan ən bahalı don üçün yeni rekord olub.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/deb/654713.html",
   "sensitive": false,
-  "caption": "Şahzadə Diananın “Qisas Donu” hərracda rekord qiymətə satıldı\n\nMərhum Uels şahzadəsi Diananın 1994-cü ildə geyindiyi və “qisas donu” kimi tanınan qara ipək geyimi Nyu-Yorkda hərraca çıxarılıb. Təxminən 7,2 milyon dollara satılan bu don hərrac tarixinin ən bahalı geyimi olaraq qeydə alınıb. Satış qiyməti əvvəlcədən müəyyən edilən dəyəri xeyli üstələyib. Don 1997-ci ildən bəri ilk dəfə hərraca çıxarılıb. Həmin geyim şahzadənin müstəqilliyinin və itaətsizliyinin simvolu hesab edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #ŞahzadəDiana #Hərrac #Moda #Xəbərlər",
+  "caption": "Şahzadə Diananın “Qisas Donu” hərracda rekord qiymətə satıldı\n\nMərhum Uels şahzadəsi Diananın 1994-cü ildə geyindiyi və “qisas donu” kimi tanınan qara ipək geyimi Nyu-Yorkda hərraca çıxarılıb. Təxminən 7,2 milyon dollara satılan bu don hərrac tarixinin ən bahalı geyimi olaraq qeydə alınıb. Satış qiyməti əvvəlcədən müəyyən edilən dəyəri xeyli üstələyib. Don 1997-ci ildən bəri ilk dəfə hərraca çıxarılıb. Həmin geyim şahzadənin müstəqilliyinin və itaətsizliyinin simvolu hesab edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/874\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #ŞahzadəDiana #Hərrac #Moda #Xəbərlər",
   "tg_caption": "👗 Şahzadə Diananın məşhur “qisas donu” Nyu-Yorkda keçirilən hərracda təxminən 7,2 milyon dollara satılıb. Bu məbləğ indiyədək hərracda satılmış ən bahalı don üçün yeni rekord olub. \n\nSatış qiyməti geyimin əvvəlcədən müəyyən edilmiş 150 000–300 000 dollar arasındakı dəyərini xeyli üstələyib. Qara ipək don 1997-ci ildən bəri ilk dəfə hərraca çıxarılıb.\n\nŞahzadə Diana həmin geyimi 1994-cü ildə Londondakı Serpentine qalereyasında keçirilən təntənəli qəbulda geyinmişdi. Həmin axşam onun həyat yoldaşı şahzadə Çarlz xəyanət etdiyini etiraf etmişdi. Zaman keçdikcə bu geyim nikahın dağılması fonunda müstəqilliyin və azadlığın simvoluna çevrilib.\n\nÖlümündən təxminən 30 il keçməsinə baxmayaraq, Diana kral ailəsinin moda tarixində ən nüfuzlu simalardan biri olaraq qalır. 2023-cü ildə də onun digər geyimi rekord qiymətə satılmışdı.",
   "custom_source": "",
   "src_name": "Publika",
@@ -13767,11 +13785,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-073139-05-r.jpg"
+  "cover": "20261225-073139-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/874",
+  "published_at": "2026-12-25T03:48:49.082406+00:00",
+  "instagram_id": "17898289602618181",
+  "permalink": "https://www.instagram.com/reel/DhW2R4MR7nb/"
  },
  {
   "created": "2026-12-25T03:45:33.162687+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Şahzadə Diananın “Qisas Donu” hərracda rekord qiymətə satıldı",
   "summary": "Mərhum Uels şahzadəsi Diananın məşhur qara donu Nyu-Yorkda keçirilən hərracda təxminən 7,2 milyon dollara alıcı tapıb. Bu məbləğ hərracda satılan ən bahalı don üçün yeni rekord olub.",
@@ -13784,6 +13807,10 @@
   "src_name": "Publika",
   "id": "20261225-073139-05-r-st",
   "kind": "story",
-  "image": "posts/20261225-073139-05-r-st.jpg"
+  "image": "posts/20261225-073139-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T03:49:00.495802+00:00",
+  "instagram_id": "18198875473392557",
+  "permalink": ""
  }
 ]
