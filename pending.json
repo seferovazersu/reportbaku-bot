@@ -6669,7 +6669,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 69,
+  "count": 70,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13696,14 +13696,14 @@
  },
  {
   "created": "2026-12-25T02:58:54.169800+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır",
   "summary": "Şəhərdə böhranlı durum səbəbindən işıq təchizatında fasilələr səngimir. Metropolların əksər hissəsi qaranlığa qərq olub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır\n\nKiyevdə Milad gecəsi enerji kəsintiləri ucbatından qaranlıq içində ötürülür. Baş şəhərdə hökm sürən fövqəladə hal ilə əlaqədar olaraq işıq verilişindəki fasilələr hələ də davam edir.\n\nYaranmış şəraitə görə metropolun xeyli hissəsi işıqsız vəziyyətdədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kiyev #Ukrayna #Milad #elektrik",
+  "caption": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır\n\nKiyevdə Milad gecəsi enerji kəsintiləri ucbatından qaranlıq içində ötürülür. Baş şəhərdə hökm sürən fövqəladə hal ilə əlaqədar olaraq işıq verilişindəki fasilələr hələ də davam edir.\n\nYaranmış şəraitə görə metropolun xeyli hissəsi işıqsız vəziyyətdədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/870\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kiyev #Ukrayna #Milad #elektrik",
   "tg_caption": "🚨 Kiyev Milad gecəsini elektrik kəsintiləri səbəbindən qaranlıqda keçirir.\n\nPaytaxtda yaranmış fövqəladə vəziyyətlə əlaqədar olaraq elektrik enerjisinin verilişində fasilələr davam edir. Baş verən kəsintilər səbəbindən şəhərin böyük hissəsi işıqsız qalıb.",
   "custom_source": "",
   "src_name": "",
@@ -13718,11 +13718,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261225-065758-u-r.jpg"
+  "cover": "20261225-065758-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/870",
+  "published_at": "2026-12-25T03:16:07.634058+00:00",
+  "instagram_id": "18118214243156057",
+  "permalink": "https://www.instagram.com/reel/DhWyiVkvXQn/"
  },
  {
   "created": "2026-12-25T02:58:54.169800+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Kiyev Milad bayramı gecəsini enerjisizlik üzündən qaranlıqda qarşılayır",
   "summary": "Şəhərdə böhranlı durum səbəbindən işıq təchizatında fasilələr səngimir. Metropolların əksər hissəsi qaranlığa qərq olub.",
@@ -13735,6 +13740,10 @@
   "src_name": "",
   "id": "20261225-065758-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-065758-u-r-st.jpg"
+  "image": "posts/20261225-065758-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T03:16:18.509895+00:00",
+  "instagram_id": "17876764335658413",
+  "permalink": ""
  }
 ]
