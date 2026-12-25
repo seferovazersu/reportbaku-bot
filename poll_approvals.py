@@ -389,6 +389,8 @@ def send_touch_messages(touched):
                 ask_account(e)
             except ApiError as ex:
                 print("  Hesab sualı göndərilmədi:", str(ex)[:100])
+            if not e.get("account"):
+                continue                      # əvvəl hesab seçilsin, sonra format düymələri
         n = len(e["media"])
         vids = sum(1 for m in e["media"] if m["type"] == "video")
         nph = sum(1 for m in e["media"] if m["type"] == "photo")
@@ -450,6 +452,10 @@ def handle_news_action(cq, action, e, pending):
         except ApiError:
             pass
         save(pending)
+        try:
+            send_touch_messages({"entries": {e["id"]: e}})
+        except ApiError:
+            pass
         return
     if action == "combo":
         e["combine"] = True
