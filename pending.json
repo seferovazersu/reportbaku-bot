@@ -13673,26 +13673,26 @@
   "id": "20261225-145824-u",
   "kind": "news",
   "created": "2026-12-25T10:58:24.099468+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli bir ab-havaya malikdir.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və işıqlar fərqli ab-hava yaradıb.",
+  "caption_text": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli görünüş qazanıb. Küçədə bayram hazırlıqları diqqət çəkir.",
+  "voiceover": "Tehranın Mirzə Şirazi küçəsi Milad bayramı ərəfəsində bəzədilib. Ərazidəki pəncərələr, Milad ağacları və parlaq işıqlar fərqli ab-hava yaradıb.",
+  "hashtags": [
+   "#Tehran",
+   "#Milad",
+   "#Xristmas",
+   "#Dünya"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Tehran",
+   "Mirzə Şirazi küçəsində",
+   "Milad"
+  ],
   "source_note": "",
   "source_title": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, ",
   "link": "",
@@ -13700,6 +13700,61 @@
   "groups": [
    "14385570165540162"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı yaxınlaşdıqca xüsusi ab-hava yaranıb. Ərazidəki pəncərələr bayram qaydasında bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb. Görülən bu işlər küçəyə fərqli görünüş qazandırıb. Sakinlər və ziyarətçilər bayramqabağı mənzərəni izləyirlər.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-25T10:59:29.509020+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və işıqlar fərqli ab-hava yaradıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\n\nMilad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli görünüş qazanıb. Küçədə bayram hazırlıqları diqqət çəkir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tehran #Milad #Xristmas",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı yaxınlaşdıqca xüsusi ab-hava yaranıb. Ərazidəki pəncərələr bayram qaydasında bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb. Görülən bu işlər küçəyə fərqli görünüş qazandırıb. Sakinlər və ziyarətçilər bayramqabağı mənzərəni izləyirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-145824-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261225-145824-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261225-145824-u-k1_1.mp4"
+   },
+   {
+    "type": "video",
+    "file": "20261225-145824-u-k2_1.mp4"
+   },
+   {
+    "type": "video",
+    "file": "20261225-145824-u-k2_2.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-25T10:59:29.509020+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və işıqlar fərqli ab-hava yaradıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\n\nMilad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində bayram ab-havası müşahidə olunur. Ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli görünüş qazanıb. Küçədə bayram hazırlıqları diqqət çəkir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tehran #Milad #Xristmas",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı yaxınlaşdıqca xüsusi ab-hava yaranıb. Ərazidəki pəncərələr bayram qaydasında bəzədilib, Milad ağacları və parlaq işıqlar quraşdırılıb. Görülən bu işlər küçəyə fərqli görünüş qazandırıb. Sakinlər və ziyarətçilər bayramqabağı mənzərəni izləyirlər.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-145824-u-s",
+  "kind": "story",
+  "image": "posts/20261225-145824-u-s.jpg"
  }
 ]
