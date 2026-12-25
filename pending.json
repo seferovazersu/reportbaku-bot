@@ -5204,7 +5204,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 91,
+  "count": 93,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14503,14 +14503,14 @@
  },
  {
   "created": "2026-12-25T16:58:41.797199+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Türkiyədən Rusiyaya meyvə ixracı dəmir yoluna yönəldilib",
   "summary": "Türkiyə Qara dənizdəki təhlükələri nəzərə alaraq Rusiyaya meyvə ixracını dəmir yoluna keçirib. Hataydan yola düşən yük qatarları Gürcüstan və Azərbaycan üzrə hərəkət edir.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/turkiyeden-rusiyaya-meyve-ixraci-demir-yoluna-yoneldilib",
   "sensitive": false,
-  "caption": "Türkiyədən Rusiyaya meyvə ixracı dəmir yoluna yönəldilib\n\nTürkiyə hökuməti Qara dəniz hövzəsindəki hərbi əməliyyatlar və mülki gəmiçilik təhlükələrini nəzərə alaraq, Rusiyaya təzə meyvə ixracını dəmir yoluna yönəldib. Bu çərçivədə ölkənin cənubundan hərəkət edən iki yük qatarı vasitəsilə Rusiyaya 1047 ton təzə meyvə daşınıb. Nəqliyyat və infrastruktur naziri Abdülkadir Uraloğlu bildirib ki, kənd təsərrüfatı məhsullarının ixracının davamlılığı üçün dəmir yolundan istifadə olunacaq. Nazir qeyd edib ki, Hatayın Payas stansiyasından yola düşən qatarlar Gürcüstan və Azərbaycan ərazisindən keçməklə Rusiya sərhədinə çatır və gömrük prosedurlarından sonra ölkə daxilinə hərəkət edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Türkiyə #Rusiya #İxrac #DəmirYolu",
+  "caption": "Türkiyədən Rusiyaya meyvə ixracı dəmir yoluna yönəldilib\n\nTürkiyə hökuməti Qara dəniz hövzəsindəki hərbi əməliyyatlar və mülki gəmiçilik təhlükələrini nəzərə alaraq, Rusiyaya təzə meyvə ixracını dəmir yoluna yönəldib. Bu çərçivədə ölkənin cənubundan hərəkət edən iki yük qatarı vasitəsilə Rusiyaya 1047 ton təzə meyvə daşınıb. Nəqliyyat və infrastruktur naziri Abdülkadir Uraloğlu bildirib ki, kənd təsərrüfatı məhsullarının ixracının davamlılığı üçün dəmir yolundan istifadə olunacaq. Nazir qeyd edib ki, Hatayın Payas stansiyasından yola düşən qatarlar Gürcüstan və Azərbaycan ərazisindən keçməklə Rusiya sərhədinə çatır və gömrük prosedurlarından sonra ölkə daxilinə hərəkət edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/894\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Türkiyə #Rusiya #İxrac #DəmirYolu",
   "tg_caption": "🚂 Türkiyə Qara dəniz hövzəsində davam edən hərbi əməliyyatlar və mülki gəmiçiliyə qarşı mövcud təhlükələri nəzərə alaraq, Rusiyaya təzə meyvə ixracını dəmir yolu nəqliyyatına yönəldib.\n\n📊 Bu tədbir çərçivəsində Türkiyənin cənubundan hərəkət edən iki yük qatarı vasitəsilə Rusiyaya ümumilikdə 1047 ton təzə meyvə göndərilib.\n\n🗣️ Nəqliyyat və infrastruktur naziri Abdülkadir Uraloğlu bildirib: \"Kənd təsərrüfatı məhsullarının Rusiyaya ixracın davamlılığını təmin etmək üçün dəmir yolu nəqliyyatından istifadə ediləcək.\"\n\n🌍 Nazirin sözlərinə görə, məhsullar Hatayın Payas stansiyasından yola düşüb. Marşrut üzrə qatarlar Gürcüstan və Azərbaycan ərazisindən keçərək Rusiya sərhədinə çatır və gömrük prosedurlarından sonra Rusiyanın daxilinə doğru hərəkətini davam etdirir.",
   "custom_source": "",
   "account": "",
@@ -14526,11 +14526,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-173522-03-r.jpg"
+  "cover": "20261225-173522-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/894",
+  "published_at": "2026-12-25T17:11:20.410938+00:00",
+  "instagram_id": "18048330155849353",
+  "permalink": "https://www.instagram.com/reel/DhYSHHgB6Ct/"
  },
  {
   "created": "2026-12-25T16:58:41.797199+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Türkiyədən Rusiyaya meyvə ixracı dəmir yoluna yönəldilib",
   "summary": "Türkiyə Qara dənizdəki təhlükələri nəzərə alaraq Rusiyaya meyvə ixracını dəmir yoluna keçirib. Hataydan yola düşən yük qatarları Gürcüstan və Azərbaycan üzrə hərəkət edir.",
@@ -14544,18 +14549,22 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261225-173522-03-r-st",
   "kind": "story",
-  "image": "posts/20261225-173522-03-r-st.jpg"
+  "image": "posts/20261225-173522-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T17:11:33.680406+00:00",
+  "instagram_id": "18063191222569037",
+  "permalink": ""
  },
  {
   "created": "2026-12-25T16:59:16.659179+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binaların birinci mərtəbəsindəki obyektlər sakinlərin hüquqlarını məhdudlaşdıra bilər",
   "summary": "Çoxmənzilli binaların birinci mərtəbəsindəki kommersiya obyektləri sakinlərin rahatlığına və təhlükəsizliyinə mənfi təsir göstərə bilər. Vəkil Səma Əhmədova bildirib ki, sahibkarlar fəaliyyət zamanı qanunvericiliyin tələblərinə və sakinlərin hüquqlarına riayət etməlidirlər.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/social/1383026.html",
   "sensitive": false,
-  "caption": "Binaların birinci mərtəbəsindəki obyektlər sakinlərin hüquqlarını məhdudlaşdıra bilər\n\nÇoxmənzilli binaların birinci mərtəbəsində yerləşən mağaza, restoran və digər kommersiya obyektlərinin fəaliyyəti sakinlərin rahatlığına təsir edə bilər. Vəkil Səma Əhmədova bildirib ki, sahibkarlıq fəaliyyəti digər şəxslərin hüquqlarını pozmaq səlahiyyəti vermir. Obyektlərdən gələn səs-küy, vibrasiya, havalandırma sistemlərinin yaratdığı qoxular və yanğın təhlükəsizliyi qaydalarının pozulması narahatlıq doğura bilər. Sakinlər hüquqlarının pozulduğu hallarda yazılı müraciət edə, aidiyyəti qurumlara və ya məhkəməyə müraciət edə bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sakinlər #Obyekt #Qanun",
+  "caption": "Binaların birinci mərtəbəsindəki obyektlər sakinlərin hüquqlarını məhdudlaşdıra bilər\n\nÇoxmənzilli binaların birinci mərtəbəsində yerləşən mağaza, restoran və digər kommersiya obyektlərinin fəaliyyəti sakinlərin rahatlığına təsir edə bilər. Vəkil Səma Əhmədova bildirib ki, sahibkarlıq fəaliyyəti digər şəxslərin hüquqlarını pozmaq səlahiyyəti vermir. Obyektlərdən gələn səs-küy, vibrasiya, havalandırma sistemlərinin yaratdığı qoxular və yanğın təhlükəsizliyi qaydalarının pozulması narahatlıq doğura bilər. Sakinlər hüquqlarının pozulduğu hallarda yazılı müraciət edə, aidiyyəti qurumlara və ya məhkəməyə müraciət edə bilərlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/895\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Sakinlər #Obyekt #Qanun",
   "tg_caption": "🏢 Çoxmənzilli binaların birinci mərtəbələrində yerləşən kommersiya obyektlərinin fəaliyyəti sakinlərin hüquqlarını məhdudlaşdıra bilər.\n\nVəkil Səma Əhmədova bildirib ki, sahibkarlar fəaliyyət göstərərkən qanunvericiliyin tələblərinə və ətrafda yaşayanların mənafelərinə riayət etməlidirlər:\n\n• Obyektlərdən gələn yüksək səs-küy və vibrasiya sakinlərin istirahətinə mane ola bilər.\n• Restoran və iaşə obyektlərinin havalandırma sistemləri sanitariya normalarına uyğun qurulmalıdır.\n• Təxliyə yollarının bağlanması və yanğın təhlükəsizliyi qaydalarının pozulması yolverilməzdir.\n\nSakinlər hüquqları pozulduqda obyekt sahibinə müraciət edə, aidiyyəti nəzarət orqanlarına, Fövqəladə Hallar Nazirliyinə və ya məhkəməyə şikayət verə bilərlər.",
   "custom_source": "",
   "account": "",
@@ -14571,11 +14580,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261225-173522-04-r.jpg"
+  "cover": "20261225-173522-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/895",
+  "published_at": "2026-12-25T17:12:16.002316+00:00",
+  "instagram_id": "18122423333604449",
+  "permalink": "https://www.instagram.com/reel/DhYSOKsBowx/"
  },
  {
   "created": "2026-12-25T16:59:16.659179+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Binaların birinci mərtəbəsindəki obyektlər sakinlərin hüquqlarını məhdudlaşdıra bilər",
   "summary": "Çoxmənzilli binaların birinci mərtəbəsindəki kommersiya obyektləri sakinlərin rahatlığına və təhlükəsizliyinə mənfi təsir göstərə bilər. Vəkil Səma Əhmədova bildirib ki, sahibkarlar fəaliyyət zamanı qanunvericiliyin tələblərinə və sakinlərin hüquqlarına riayət etməlidirlər.",
@@ -14589,6 +14603,10 @@
   "src_name": "Sia.az",
   "id": "20261225-173522-04-r-st",
   "kind": "story",
-  "image": "posts/20261225-173522-04-r-st.jpg"
+  "image": "posts/20261225-173522-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-25T17:12:27.738403+00:00",
+  "instagram_id": "18503610298128759",
+  "permalink": ""
  }
 ]
