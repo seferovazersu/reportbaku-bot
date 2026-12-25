@@ -5865,7 +5865,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 75,
+  "count": 76,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -13498,14 +13498,9 @@
   "id": "20261225-124840-04",
   "kind": "news",
   "created": "2026-12-25T08:48:40.663609+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIdq2suOb3nr1h-DCbH5NSS4QteWChCAALIsgACjrxwSQjI9MIAAbcihD0E",
-    "type": "video"
-   }
-  ],
+  "media": [],
   "category": "HADİSƏ",
   "headline": "Qubada dumanlı havada qeydə alınan qəza bir nəfərin ölümü ilə nəticələnib",
   "summary": "Quba rayonunda iki maşının toqquşması nəticəsində bir nəfər ölüb, dörd nəfər yaralanıb. İlkin ehtimallara görə, hadisəyə dumanlı hava şəraitində qayda pozuntuları yol açıb.",
@@ -13529,24 +13524,34 @@
   "link": "https://news.day.az/azerinews/1883909.html",
   "sensitive": true,
   "card_id": 7591,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "raw_text": ""
  },
  {
   "created": "2026-12-25T09:40:58.025396+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Sabah Bakıda havanın temperaturu 12 dərəcə isti olacaq",
   "summary": "Dekabrın 26-da paytaxtda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, ümumilikdə isə yağmursuz keçəcəyi proqnozlaşdırılır. Respublika ərazisinin digər bölgələrində isə gecə və axşam saatlarında bəzi dağlıq zonalara qar yağa bilər.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/ekologiya2/654780.html",
   "sensitive": false,
-  "caption": "Sabah Bakıda havanın temperaturu 12 dərəcə isti olacaq\n\nDekabrın 26-da Bakı şəhərində və Abşeron yarımadasında buludluluğun dəyişəcəyi, vaxtaşırı tutulacağı, lakin əsasən yağmursuz olacağı gözlənilir. Mülayim cənub-şərq küləyi üstünlük təşkil edəcək, temperatur gecə saatlarında 5-7, gündüz isə 9-12 dərəcə isti təşkil edəcək. Respublika rayonlarında hava şəraitinin əsasən quraq keçəcəyi gözlənilir, lakin gecə və axşam bəzi dağlıq sahələrdə yağıntı və qar yağmaq ehtimalı mövcuddur. Ayrı-ayrı məntəqələrdə duman düşəcək, şərq küləyi dağlıq və dağətəyi zonalarda arabir güclənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #havaproqnozu #Baki #Azerbaycan",
+  "caption": "Sabah Bakıda havanın temperaturu 12 dərəcə isti olacaq\n\nDekabrın 26-da Bakı şəhərində və Abşeron yarımadasında buludluluğun dəyişəcəyi, vaxtaşırı tutulacağı, lakin əsasən yağmursuz olacağı gözlənilir. Mülayim cənub-şərq küləyi üstünlük təşkil edəcək, temperatur gecə saatlarında 5-7, gündüz isə 9-12 dərəcə isti təşkil edəcək. Respublika rayonlarında hava şəraitinin əsasən quraq keçəcəyi gözlənilir, lakin gecə və axşam bəzi dağlıq sahələrdə yağıntı və qar yağmaq ehtimalı mövcuddur. Ayrı-ayrı məntəqələrdə duman düşəcək, şərq küləyi dağlıq və dağətəyi zonalarda arabir güclənəcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/875\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hava #havaproqnozu #Baki #Azerbaycan",
   "tg_caption": "🌦 Dekabrın 26-da Bakı və Abşeron yarımadası üzrə havanın dəyişkən buludlu olacağı, zaman-zaman tutulacağı, əsasən də yağmursuz keçəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin verdiyi məlumata görə, mülayim cənub-şərq küləyi əsəcək.\n\nHavanın hərarəti gecə 5-7° isti, gündüz isə 9-12° isti olacaq. Atmosfer təzyiqi 773 mm civə sütunundan 768 mm civə sütununa düşəcək, nisbi rütubət 65-75 % hdlərində olacaq.\n\nÖlkənin bölgələrində havanın ümumən yağmursuz keçəcəyi gözlənilir. Amma gecə və axşam saatlarında bəzi dağlıq yerlərdə yağıntıların düşəcəyi, qar yağacağı ehtimal olunur. Bəzi yerlərdə duman müşahidə ediləcək, şərq küləyi dağlıq və dağətəyi zonalarda arabir güclənəcək. Bölgələrdə temperatur gecə 2° şaxtadan 3°-dək isti, gündüz 7-11° isti, dağlıq sahələrdə isə gecə 5-9° şaxta, gündüz 3° şaxtadan 2°-dək isti olacağı gözlənilir.",
   "custom_source": "",
   "src_name": "Publika",
   "id": "20261225-124840-01-p",
   "kind": "post",
-  "image": "posts/20261225-124840-01-p.jpg"
+  "image": "posts/20261225-124840-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/875",
+  "published_at": "2026-12-25T09:42:35.914993+00:00",
+  "instagram_id": "18349309084272051",
+  "permalink": "https://www.instagram.com/p/DhXezosBaO8/"
  },
  {
   "created": "2026-12-25T09:40:58.025396+00:00",
@@ -13598,5 +13603,48 @@
   "id": "20261225-124840-03-s",
   "kind": "story",
   "image": "posts/20261225-124840-03-s.jpg"
+ },
+ {
+  "created": "2026-12-25T09:42:40.018944+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qubada dumanlı havada qeydə alınan qəza bir nəfərin ölümü ilə nəticələnib",
+  "summary": "Quba rayonunda iki maşının toqquşması nəticəsində bir nəfər ölüb, dörd nəfər yaralanıb. İlkin ehtimallara görə, hadisəyə dumanlı hava şəraitində qayda pozuntuları yol açıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883909.html",
+  "sensitive": true,
+  "caption": "Qubada dumanlı havada qeydə alınan qəza bir nəfərin ölümü ilə nəticələnib\n\nQuba rayonunda ölümmlə nəticələnən ağır qəza baş verib. İlham Məstanovun idarə etdiyi \"Daewoo\" markalı avtomobil Çinarlı kəndi yaxınlığında Turqut Məclumovun sürücüsü olduğu \"Qazel\" ilə çırpılıb. Baş Dövlət Yol Polisi İdarəsinin verdiyi məlumata görə, toqquşma nəticəsində həm maşınların sürücüləri, həm də \"Daewoo\" və \"Qazel\"dəki sərnişinlər müxtəlif dərəcəli xəsarətlər alıblar. Xəstəxanaya çatdırılan yaralılardan biri – 68 yaşlı Hafiz Məstanovun həyatını xilas etmək qeyri-mümkün olub. İlkin versiyaya əsasən, qəzanın başvermə səbəbi sürücünün dumanlı havanı nəzərə almadan əks zolağa keçərək ötməyə cəhd etməsi olub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #YolQəzası #DYP #Xəbərlər",
+  "tg_caption": "🚨 Qubada dumanlı havada baş verən ağır yol qəzasında bir nəfər həyatını itirib, dörd nəfər yaralanıb.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına əsasən, hadisə Çinarlı kəndi ərazisində qeydə alınıb. İlham Məstanovun idarəsindəki \"Daewoo\" markalı maşın ötmə manevri edərkən Turqut Məclumovun idarə etdiyi \"Qazel\"lə toqquşub.\n\nİnsident nəticəsində hər iki sürücü, eləcə də İ.Məstanovun sərnişinləri olan atası və həyat yoldaşı, həmçinin T.Məclumovun sərnişini Şövqi Əkbərov xəsarət alıblar. Xəstəxanaya yerləşdirilən 68 yaşlı Hafiz Məstanov vəfat edib.\n\nİlkin ehtimala görə, qəzaya dumanlı hava şəraitinin gözardı edilməsi və əks zolağa çıxılaraq ötmə əməliyyatının yerinə yetirilməsi səbəb olub. Faktla bağlı araşdırmalara başlanılıb.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261225-124840-04-r",
+  "kind": "reel",
+  "video": "20261225-124840-04-r.mp4",
+  "voiceover": "Qubada baş vermiş ağır yol-nəqliyyat hadisəsində 1 nəfər ölüb, 4 nəfər yaralanıb. Qəza dumanlı havada ötmə qaydalarının pozulması üzündən baş verib. Hadisə ilə əlaqədar araşdırma aparılır.",
+  "mood": "üzgün",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIdq2suOb3nr1h-DCbH5NSS4QteWChCAALIsgACjrxwSQjI9MIAAbcihD0E",
+    "type": "video"
+   }
+  ],
+  "cover": "20261225-124840-04-r.jpg"
+ },
+ {
+  "created": "2026-12-25T09:42:40.018944+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qubada dumanlı havada qeydə alınan qəza bir nəfərin ölümü ilə nəticələnib",
+  "summary": "Quba rayonunda iki maşının toqquşması nəticəsində bir nəfər ölüb, dörd nəfər yaralanıb. İlkin ehtimallara görə, hadisəyə dumanlı hava şəraitində qayda pozuntuları yol açıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1883909.html",
+  "sensitive": true,
+  "caption": "Qubada dumanlı havada qeydə alınan qəza bir nəfərin ölümü ilə nəticələnib\n\nQuba rayonunda ölümmlə nəticələnən ağır qəza baş verib. İlham Məstanovun idarə etdiyi \"Daewoo\" markalı avtomobil Çinarlı kəndi yaxınlığında Turqut Məclumovun sürücüsü olduğu \"Qazel\" ilə çırpılıb. Baş Dövlət Yol Polisi İdarəsinin verdiyi məlumata görə, toqquşma nəticəsində həm maşınların sürücüləri, həm də \"Daewoo\" və \"Qazel\"dəki sərnişinlər müxtəlif dərəcəli xəsarətlər alıblar. Xəstəxanaya çatdırılan yaralılardan biri – 68 yaşlı Hafiz Məstanovun həyatını xilas etmək qeyri-mümkün olub. İlkin versiyaya əsasən, qəzanın başvermə səbəbi sürücünün dumanlı havanı nəzərə almadan əks zolağa keçərək ötməyə cəhd etməsi olub. Araşdırmalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Quba #YolQəzası #DYP #Xəbərlər",
+  "tg_caption": "🚨 Qubada dumanlı havada baş verən ağır yol qəzasında bir nəfər həyatını itirib, dörd nəfər yaralanıb.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına əsasən, hadisə Çinarlı kəndi ərazisində qeydə alınıb. İlham Məstanovun idarəsindəki \"Daewoo\" markalı maşın ötmə manevri edərkən Turqut Məclumovun idarə etdiyi \"Qazel\"lə toqquşub.\n\nİnsident nəticəsində hər iki sürücü, eləcə də İ.Məstanovun sərnişinləri olan atası və həyat yoldaşı, həmçinin T.Məclumovun sərnişini Şövqi Əkbərov xəsarət alıblar. Xəstəxanaya yerləşdirilən 68 yaşlı Hafiz Məstanov vəfat edib.\n\nİlkin ehtimala görə, qəzaya dumanlı hava şəraitinin gözardı edilməsi və əks zolağa çıxılaraq ötmə əməliyyatının yerinə yetirilməsi səbəb olub. Faktla bağlı araşdırmalara başlanılıb.",
+  "custom_source": "",
+  "src_name": "Day.az",
+  "id": "20261225-124840-04-r-st",
+  "kind": "story",
+  "image": "posts/20261225-124840-04-r-st.jpg"
  }
 ]
