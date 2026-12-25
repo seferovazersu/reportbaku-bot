@@ -4291,8 +4291,10 @@
   "date": "2026-12-25",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -13761,26 +13763,26 @@
   "id": "20261225-150059-u",
   "kind": "news",
   "created": "2026-12-25T11:00:59.590247+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla fərqli bir ab-havaya malikdir.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və parlaq işıqlar fərqli ab-hava yaradıb.",
+  "caption_text": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi fərqli görkəm alıb. Bayramqabağı ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla bəzədilib. Küçədə xüsusi Milad ab-havası müşahidə olunur.",
+  "voiceover": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində xüsusi ab-hava yaradılıb. Ərazi bəzədilmiş pəncərələr, Milad ağacları və müxtəlif parlaq işıqlarla bəzədilib.",
+  "hashtags": [
+   "#Tehran",
+   "#Milad",
+   "#MirzəŞiraziküçəsi",
+   "#Bayram"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Tehran",
+   "Mirzə Şirazi",
+   "Milad"
+  ],
   "source_note": "",
   "source_title": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası\nMilad yaxınlaşdıqca Tehranın Mirzə Şirazi küçəsi bəzədilmiş pəncərələr, ",
   "link": "",
@@ -13788,7 +13790,12 @@
   "groups": [
    "14385571672492618"
   ],
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı ilə əlaqədar hazırlıqlar diqqət çəkir. Bayramın yaxınlaşması səbəbindən ərazidəki pəncərələr xüsusi olaraq bəzədilib. Küçədə Milad ağacları və müxtəlif parlaq işıqlar quraşdırılıb. Görülən işlər nəticəsində küçədə fərqli və bayram ab-havası yaranıb.",
+  "custom_source": ""
  },
  {
   "id": "20261225-150140-u",
@@ -13815,5 +13822,53 @@
   "link": "",
   "sensitive": false,
   "card_sent": true
+ },
+ {
+  "created": "2026-12-25T11:02:29.917881+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və parlaq işıqlar fərqli ab-hava yaradıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb\n\nMilad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi fərqli görkəm alıb. Bayramqabağı ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla bəzədilib. Küçədə xüsusi Milad ab-havası müşahidə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Tehran #Milad #MirzəŞiraziküçəsi #Bayram",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı ilə əlaqədar hazırlıqlar diqqət çəkir. Bayramın yaxınlaşması səbəbindən ərazidəki pəncərələr xüsusi olaraq bəzədilib. Küçədə Milad ağacları və müxtəlif parlaq işıqlar quraşdırılıb. Görülən işlər nəticəsində küçədə fərqli və bayram ab-havası yaranıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-150059-u-r",
+  "kind": "reel",
+  "video": "20261225-150059-u-r.mp4",
+  "voiceover": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsində xüsusi ab-hava yaradılıb. Ərazi bəzədilmiş pəncərələr, Milad ağacları və müxtəlif parlaq işıqlarla bəzədilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIdumsuTC6scHKd1JRDLB_pnUhv7UzhAAK6swACjrxwSehHHEL8SsfoPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261225-150059-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIduWsuTC51G_agnK8okkRliJJzr9dwAAK5swACjrxwSbDU8g3lGYnwPQQ"
+ },
+ {
+  "created": "2026-12-25T11:02:29.917881+00:00",
+  "status": "pending",
+  "category": "MƏDƏNİYYƏT",
+  "headline": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb",
+  "summary": "Milad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi bəzədilib. Küçədəki pəncərələr, Milad ağacları və parlaq işıqlar fərqli ab-hava yaradıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Tehranın Mirzə Şirazi küçəsində Milad ab-havası yaradılıb\n\nMilad bayramının yaxınlaşması ilə əlaqədar Tehranın Mirzə Şirazi küçəsi fərqli görkəm alıb. Bayramqabağı ərazi bəzədilmiş pəncərələr, Milad ağacları və parlaq işıqlarla bəzədilib. Küçədə xüsusi Milad ab-havası müşahidə olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Tehran #Milad #MirzəŞiraziküçəsi #Bayram",
+  "tg_caption": "🎄 Tehranın Mirzə Şirazi küçəsində Milad bayramı ilə əlaqədar hazırlıqlar diqqət çəkir. Bayramın yaxınlaşması səbəbindən ərazidəki pəncərələr xüsusi olaraq bəzədilib. Küçədə Milad ağacları və müxtəlif parlaq işıqlar quraşdırılıb. Görülən işlər nəticəsində küçədə fərqli və bayram ab-havası yaranıb.",
+  "custom_source": "",
+  "src_name": "",
+  "id": "20261225-150059-u-r-st",
+  "kind": "story",
+  "image": "posts/20261225-150059-u-r-st.jpg"
  }
 ]
