@@ -22,6 +22,17 @@ TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 IG_TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 IG_USER_ID = os.environ.get("INSTAGRAM_USER_ID", "")
+IG_TOKEN_2 = os.environ.get("INSTAGRAM_TOKEN_2", "")          # BakuZoom hesabı
+IG_USER_2 = os.environ.get("INSTAGRAM_USER_ID_2", "")
+BAKUZOOM_CATS = {"ŞOU-BİZNES", "ƏYLƏNCƏ", "MƏDƏNİYYƏT", "HAVA", "YOL"}
+
+
+def account_for(post):
+    """Kateqoriyaya görə hesab: BakuZoom (əyləncə, hava, yol) və ya Reportbaku (qalanı)."""
+    cat = str(post.get("category", "")).upper()
+    if cat in BAKUZOOM_CATS and IG_USER_2 and IG_TOKEN_2:
+        return IG_TOKEN_2, IG_USER_2
+    return IG_TOKEN, IG_USER_ID
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 BRANCH = os.environ.get("BRANCH", "main")
 MEDIA_BRANCH = os.environ.get("MEDIA_BRANCH", "media")
@@ -807,6 +818,18 @@ def publish_with_recovery(cid, caption):
 
 
 def publish(post):
+    """Hesabı kateqoriyaya görə seçib paylaşır."""
+    global IG_TOKEN, IG_USER_ID
+    tok, uid = account_for(post)
+    saved = (IG_TOKEN, IG_USER_ID)
+    IG_TOKEN, IG_USER_ID = tok, uid
+    try:
+        return _publish_impl(post)
+    finally:
+        IG_TOKEN, IG_USER_ID = saved
+
+
+def _publish_impl(post):
     """Şəkli və ya Reels videosunu Instagram-a paylaşır.
     {'ok':..., 'stage':..., 'error':..., 'permalink':...} qaytarır."""
     if post.get("kind") == "carousel":

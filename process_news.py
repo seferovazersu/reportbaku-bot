@@ -33,6 +33,7 @@ MIN_TEXT = 100             # bundan qısa mətndən xülasə yazmırıq
 CATEGORIES = [
     "SİYASƏT", "İQTİSADİYYAT", "CƏMİYYƏT", "HADİSƏ",
     "DÜNYA", "İDMAN", "MƏDƏNİYYƏT", "TEXNOLOGİYA", "SAĞLAMLIQ",
+    "ŞOU-BİZNES", "ƏYLƏNCƏ", "YOL", "HAVA",
 ]
 
 PROMPT = (
