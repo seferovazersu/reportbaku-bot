@@ -14527,5 +14527,31 @@
   "published_at": "2026-12-25T19:00:48.787209+00:00",
   "instagram_id": "18121355893827395",
   "permalink": ""
+ },
+ {
+  "id": "20261225-230318-u",
+  "kind": "news",
+  "created": "2026-12-25T19:03:18.448243+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Misirdə bina çökdü: 2 ölü, 6 yaralı olduğu düşünülür. Dəqiq məlumat verilmir",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIeTWsuvevzHLUyizJdyR8lP9Hm-AS4AAJJuwACjrxwSdHZEzSukG2EPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Misirdə bina çökdü: 2 ölü, 6 yaralı olduğu düşünülür. Dəqiq məlumat verilmir",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Misirdə bina çökdü: 2 ölü, 6 yaralı olduğu düşünülür. Dəqiq məlumat verilmir",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
