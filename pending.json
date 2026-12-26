@@ -14633,29 +14633,38 @@
   "id": "20261226-120548-u",
   "kind": "news",
   "created": "2026-12-26T08:05:48.474916+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Baş Dövlət Yol Polisi İdarəsi\n\n⚠️ Hazırda Bakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə aparılan bərkidilmə işləri ilə əlaqədar, yolun 6-cı kilometrində, üzü Qaradağ rayonu istiqamətində nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIelGsvdSw6VHoh5YoL9eTXYjw--jXzAAIFrAACjrx4SYg214vfHOCcPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "YOL",
+  "headline": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb",
+  "summary": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
+  "caption_text": "Bakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə bərkidilmə işləri icra olunur. İşlərlə əlaqədar olaraq yolun 6-cı kilometrində nəqliyyat vasitələrinin hərəkəti Qaradağ rayonu istiqamətində zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən təhlükəsizlik qaydalarına riayət etmələri xahiş olunur.",
+  "voiceover": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Yolun 6-cı kilometrində Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb.",
+  "hashtags": [
+   "#YolPolisi",
+   "#BakıDairəviYolu",
+   "#Nəqliyyat",
+   "#Sürücülər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Baş Dövlət Yol Polisi İdarəsi\n\n⚠️ Hazırda Bakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhin",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bakı Dairəvi-1",
+   "hərəkət məhdudlaşdırılıb"
+  ],
   "source_note": "",
   "source_title": "Baş Dövlət Yol Polisi İdarəsi\n\n⚠️ Hazırda Bakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə aparılan bərkidilmə işləri i",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda nəqliyyatın hərəkətində məhdudiyyət tətbiq olunub.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına görə, hazırda yolda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən avtomobil yolunun 6-cı kilometrində, üzü Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən həmin istiqamətdə hərəkətdə olarkən diqqətli və ehtiyatlı olmaları tövsiyə edilir.",
+  "custom_source": ""
  },
  {
   "id": "20261226-120715-u",
@@ -14738,5 +14747,50 @@
   "published_at": "2026-12-26T08:09:48.393174+00:00",
   "instagram_id": "18002419235834615",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-26T08:13:45.574825+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb",
+  "summary": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb\n\nBakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə bərkidilmə işləri icra olunur. İşlərlə əlaqədar olaraq yolun 6-cı kilometrində nəqliyyat vasitələrinin hərəkəti Qaradağ rayonu istiqamətində zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən təhlükəsizlik qaydalarına riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolPolisi #BakıDairəviYolu #Nəqliyyat #Sürücülər",
+  "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda nəqliyyatın hərəkətində məhdudiyyət tətbiq olunub.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına görə, hazırda yolda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən avtomobil yolunun 6-cı kilometrində, üzü Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən həmin istiqamətdə hərəkətdə olarkən diqqətli və ehtiyatlı olmaları tövsiyə edilir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120548-u-r",
+  "kind": "reel",
+  "video": "20261226-120548-u-r.mp4",
+  "voiceover": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Yolun 6-cı kilometrində Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIelGsvdSw6VHoh5YoL9eTXYjw--jXzAAIFrAACjrx4SYg214vfHOCcPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-120548-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T08:13:45.574825+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb",
+  "summary": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb\n\nBakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə bərkidilmə işləri icra olunur. İşlərlə əlaqədar olaraq yolun 6-cı kilometrində nəqliyyat vasitələrinin hərəkəti Qaradağ rayonu istiqamətində zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən təhlükəsizlik qaydalarına riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolPolisi #BakıDairəviYolu #Nəqliyyat #Sürücülər",
+  "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda nəqliyyatın hərəkətində məhdudiyyət tətbiq olunub.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına görə, hazırda yolda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən avtomobil yolunun 6-cı kilometrində, üzü Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən həmin istiqamətdə hərəkətdə olarkən diqqətli və ehtiyatlı olmaları tövsiyə edilir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120548-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-120548-u-r-st.jpg"
  }
 ]
