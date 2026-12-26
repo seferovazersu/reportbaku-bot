@@ -15475,5 +15475,31 @@
   "published_at": "2026-12-26T13:17:55.948930+00:00",
   "instagram_id": "18138126388768048",
   "permalink": ""
+ },
+ {
+  "id": "20261226-180731-u",
+  "kind": "news",
+  "created": "2026-12-26T14:07:31.989846+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIe32svydwWxsvGodWD0CfDjNS5uOmoAAIztgACHOeBSf8SSrG5oKlAPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
