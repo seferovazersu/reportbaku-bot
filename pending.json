@@ -1969,11 +1969,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-20T18:37:45.009498+00:00",
-  "date": "2026-12-26",
-  "warn80": true,
-  "warn100": true,
-  "count": 0,
-  "by": {},
+  "date": "2026-12-27",
+  "warn80": false,
+  "warn100": false,
+  "count": 6,
+  "by": {
+   "reel": 6
+  },
   "limit": 30
  },
  {
@@ -16347,14 +16349,9 @@
   "id": "20261226-235441-02",
   "kind": "news",
   "created": "2026-12-26T19:54:41.390937+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIfRWswHZ3zfhm91sHo8jASNC1sVE_-AALUMGsbHOeBSX34ez9FCEQeAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
   "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
@@ -16377,7 +16374,11 @@
   "link": "https://xezerxeber.az/az/cemiyyet/sabah-bezi-magistral-avtomobil-yollarinda-gorunus-mesafesi-500-1000-metredek-mehdudlasacaq",
   "sensitive": false,
   "card_id": 7999,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261226-235441-03",
@@ -16414,14 +16415,9 @@
   "id": "20261226-235441-04",
   "kind": "news",
   "created": "2026-12-26T19:54:41.390937+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIfR2swHbzeWs5I7H4K8vhWbaC16T03AALVMGsbHOeBSZfEC68iXS_KAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
   "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
@@ -16442,20 +16438,19 @@
   "link": "https://metbuat.az/news/1569421/dekabrin-27-nin-hava-proqnozu-aciqlandi.html",
   "sensitive": false,
   "card_id": 8001,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261226-235441-05",
   "kind": "news",
   "created": "2026-12-26T19:54:41.390937+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIfSGswHeBHnC8bC7PVyztTpIpfb8ASAALWMGsbHOeBSboAAZgOTvX2MQEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
   "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
@@ -16480,29 +16475,35 @@
   "link": "https://apa.az/incident/samuxda-mekteblinin-zorakiliga-meruz-qalmasi-ile-bagli-arasdirma-aparilir-1026389",
   "sensitive": true,
   "card_id": 8002,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "created": "2026-12-26T20:05:54.482837+00:00",
-  "status": "pending",
+  "status": "check",
   "category": "DÜNYA",
   "headline": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini açıqlayıb",
   "summary": "Polşa qırıcıları Rusiya kəşfiyyat təyyarəsini zərərsizləşdirib. Ölkə hava məkanının pilotsuz uçuş aparatı tərəfindən pozulduğunu bildirib.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124569027",
   "sensitive": true,
-  "caption": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini açıqlayıb\n\nPolşa tərəfi Rusiya kəşfiyyat təyyarəsinin havada ələ keçirildiyini və hava məkanının pilotsuz aparat tərəfindən pozulduğunu açıqlayıb. Hadisə zamanı Polşa qırıcıları əməliyyat həyata keçirib. Rusiya təyyarəsi İld-20 modeli olaraq qeyd edilib. Əldə olunan məlumata görə, insident şəhərdən 140 kilometr şimalda baş tutub. Rəsmi qurumlar baş verənlərlə bağlı araşdırmaları davam etdirirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Polşa #Rusiya #DünyaXəbərləri",
+  "caption": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini açıqlayıb\n\nPolşa tərəfi Rusiya kəşfiyyat təyyarəsinin havada ələ keçirildiyini və hava məkanının pilotsuz aparat tərəfindən pozulduğunu açıqlayıb. Hadisə zamanı Polşa qırıcıları əməliyyat həyata keçirib. Rusiya təyyarəsi İld-20 modeli olaraq qeyd edilib. Əldə olunan məlumata görə, insident şəhərdən 140 kilometr şimalda baş tutub. Rəsmi qurumlar baş verənlərlə bağlı araşdırmaları davam etdirirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/933\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Polşa #Rusiya #DünyaXəbərləri",
   "tg_caption": "🚨 Polşa hava məkanının pozulduğunu və Rusiya təyyarəsinin ələ keçirildiyini bəyan edib.\n\nBildirilib ki, Polşa qırıcıları Rusiya kəşfiyyat təyyarəsini ələ keçirib. Eyni zamanda hava məkanının pilotsuz uçuş aparatı tərəfindən pozulduğu qeyd olunub. Hadisə şəhərdən 140 kilometr şimalda qeydə alınıb. Müvafiq qurumlar tərəfindən araşdırmalar aparılır.",
   "custom_source": "",
   "account": "",
   "src_name": "Minval.az",
   "id": "20261226-235441-01-p",
   "kind": "post",
-  "image": "posts/20261226-235441-01-p.jpg"
+  "image": "posts/20261226-235441-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/933"
  },
  {
   "created": "2026-12-26T20:05:54.482837+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini açıqlayıb",
   "summary": "Polşa qırıcıları Rusiya kəşfiyyat təyyarəsini zərərsizləşdirib. Ölkə hava məkanının pilotsuz uçuş aparatı tərəfindən pozulduğunu bildirib.",
@@ -16516,6 +16517,145 @@
   "src_name": "Minval.az",
   "id": "20261226-235441-01-s",
   "kind": "story",
-  "image": "posts/20261226-235441-01-s.jpg"
+  "image": "posts/20261226-235441-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T20:06:48.017625+00:00",
+  "instagram_id": "18113874659611970",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-26T20:06:49.642280+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+  "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/sabah-bezi-magistral-avtomobil-yollarinda-gorunus-mesafesi-500-1000-metredek-mehdudlasacaq",
+  "sensitive": false,
+  "caption": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq\n\nSabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata əsasən, duman səbəbindən yollarda görünüş məsafəsinin 500-1000 metrədək azalacağı gözlənilir. Sürücülərdən yollarda diqqətli olmaları və sürət həddinə riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #magistralyol #dumanlıhava #xəbərlər",
+  "tg_caption": "🚗 Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti ilə əlaqədar olaraq hərəkət şəraiti çətinləşə bilər.\n\nMilli Hidrometeorologiya Xidmətindən verilən məlumata görə, dekabrın 27-də ölkə ərazisinin bəzi yerlərində müşahidə olunacaq duman səbəbindən magistral yollarda görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.\n\nSürücülərə yollarda təhlükəsizlik qaydalarına riayət etmək, eləcə də sürət həddini hava şəraitinə uyğunlaşdırmaq tövsiyə olunur.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261226-235441-02-r",
+  "kind": "reel",
+  "video": "20261226-235441-02-r.mp4",
+  "voiceover": "Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, duman səbəbindən yollarda görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfRWswHZ3zfhm91sHo8jASNC1sVE_-AALUMGsbHOeBSX34ez9FCEQeAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-235441-02-r.jpg"
+ },
+ {
+  "created": "2026-12-26T20:06:49.642280+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+  "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/cemiyyet/sabah-bezi-magistral-avtomobil-yollarinda-gorunus-mesafesi-500-1000-metredek-mehdudlasacaq",
+  "sensitive": false,
+  "caption": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq\n\nSabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata əsasən, duman səbəbindən yollarda görünüş məsafəsinin 500-1000 metrədək azalacağı gözlənilir. Sürücülərdən yollarda diqqətli olmaları və sürət həddinə riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #magistralyol #dumanlıhava #xəbərlər",
+  "tg_caption": "🚗 Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti ilə əlaqədar olaraq hərəkət şəraiti çətinləşə bilər.\n\nMilli Hidrometeorologiya Xidmətindən verilən məlumata görə, dekabrın 27-də ölkə ərazisinin bəzi yerlərində müşahidə olunacaq duman səbəbindən magistral yollarda görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.\n\nSürücülərə yollarda təhlükəsizlik qaydalarına riayət etmək, eləcə də sürət həddini hava şəraitinə uyğunlaşdırmaq tövsiyə olunur.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Xəzər Xəbər",
+  "id": "20261226-235441-02-r-st",
+  "kind": "story",
+  "image": "posts/20261226-235441-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T20:07:15.375736+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
+  "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569421/dekabrin-27-nin-hava-proqnozu-aciqlandi.html",
+  "sensitive": false,
+  "caption": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu\n\nSabah Bakı şəhəri və Abşeron yarımadasında meteoroloji şəraitin dəyişkən buludlu olacağı, zaman-zaman tutulacağı, lakin əsasən yağıntısız keçəcəyi proqnozlaşdırılır. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, səhər və gecə saatlarında paytaxtın ətraf qəsəbələrində qısamüddətli yağış ehtimalı mövcuddur. Havanın temperaturu paytaxtda gecə saatlarında 5-8, gündüz isə 9-12 dərəcə isti təşkil edəcək. Ölkənin bölgələrində havanın ümumən yağıntısız olacağı, lakin gecə və səhər bəzi məntəqələrdə qısa müddətli yağıntıların qeydə alınacağı, dağlıq sahələrə isə qar yağacağı gözlənilir. Ayrı-ayrı yerlərdə duman olacağı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #havaproqnozu #bakihava #meteo #xeberler",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı və əsasən yağmursuz keçəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı var. Cənub-şərq küləyi əsəcək, havanın temperaturu gecə 5-8, gündüz 9-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 766 millimetr civə sütunu, nisbi rütubət isə 65-75 faiz olacaq.\n\nRespublikanın rayonlarında havanın əsasən yağmursuz keçəcəyi, lakin gecə və səhər bəzi yerlərdə qısamüddətli yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir. Bəzi yerlərdə arabir duman olacaq, mülayim şərq küləyi əsəcək. Rayonlarda havanın temperaturu gecə 0-3, gündüz 7-11 dərəcə isti, dağlarda isə gecə 2-6 dərəcə şaxta, gündüz 2 dərəcə şaxtadan 3 dərəcəyədək isti olacağı proqnozlaşdırılır.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Metbuat.az",
+  "id": "20261226-235441-04-r",
+  "kind": "reel",
+  "video": "20261226-235441-04-r.mp4",
+  "voiceover": "Sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir. Gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı var. Paytaxtda temperatur gecə 5-8, gündüz 9-12 dərəcə isti olacaq. Rayonlarda isə dağlıq ərazilərə qar yağacağı, bəzi yerlərdə duman olacağı gözlənilir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfR2swHbzeWs5I7H4K8vhWbaC16T03AALVMGsbHOeBSZfEC68iXS_KAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-235441-04-r.jpg"
+ },
+ {
+  "created": "2026-12-26T20:07:15.375736+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
+  "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569421/dekabrin-27-nin-hava-proqnozu-aciqlandi.html",
+  "sensitive": false,
+  "caption": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu\n\nSabah Bakı şəhəri və Abşeron yarımadasında meteoroloji şəraitin dəyişkən buludlu olacağı, zaman-zaman tutulacağı, lakin əsasən yağıntısız keçəcəyi proqnozlaşdırılır. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, səhər və gecə saatlarında paytaxtın ətraf qəsəbələrində qısamüddətli yağış ehtimalı mövcuddur. Havanın temperaturu paytaxtda gecə saatlarında 5-8, gündüz isə 9-12 dərəcə isti təşkil edəcək. Ölkənin bölgələrində havanın ümumən yağıntısız olacağı, lakin gecə və səhər bəzi məntəqələrdə qısa müddətli yağıntıların qeydə alınacağı, dağlıq sahələrə isə qar yağacağı gözlənilir. Ayrı-ayrı yerlərdə duman olacağı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #havaproqnozu #bakihava #meteo #xeberler",
+  "tg_caption": "🌦 Sabah Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı və əsasən yağmursuz keçəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı var. Cənub-şərq küləyi əsəcək, havanın temperaturu gecə 5-8, gündüz 9-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 766 millimetr civə sütunu, nisbi rütubət isə 65-75 faiz olacaq.\n\nRespublikanın rayonlarında havanın əsasən yağmursuz keçəcəyi, lakin gecə və səhər bəzi yerlərdə qısamüddətli yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir. Bəzi yerlərdə arabir duman olacaq, mülayim şərq küləyi əsəcək. Rayonlarda havanın temperaturu gecə 0-3, gündüz 7-11 dərəcə isti, dağlarda isə gecə 2-6 dərəcə şaxta, gündüz 2 dərəcə şaxtadan 3 dərəcəyədək isti olacağı proqnozlaşdırılır.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Metbuat.az",
+  "id": "20261226-235441-04-r-st",
+  "kind": "story",
+  "image": "posts/20261226-235441-04-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T20:07:50.924944+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
+  "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/incident/samuxda-mekteblinin-zorakiliga-meruz-qalmasi-ile-bagli-arasdirma-aparilir-1026389",
+  "sensitive": true,
+  "caption": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır\n\nSamux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı qeydə alınıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə əlaqədar dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Samux #məktəb #araşdırma #polis",
+  "tg_caption": "🏫 Samuxda şagirdə qarşı zorakılıq tətbiq edilməsi ilə bağlı araşdırmaya başlanılıb.\n\nGəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, Samux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "APA",
+  "id": "20261226-235441-05-r",
+  "kind": "reel",
+  "video": "20261226-235441-05-r.mp4",
+  "voiceover": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məktəblinin zorakılığa məruz qalması faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib və hüquq-mühafizə orqanları tərəfindən araşdırmaya başlanılıb.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfSGswHeBHnC8bC7PVyztTpIpfb8ASAALWMGsbHOeBSboAAZgOTvX2MQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-235441-05-r.jpg"
+ },
+ {
+  "created": "2026-12-26T20:07:50.924944+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
+  "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/incident/samuxda-mekteblinin-zorakiliga-meruz-qalmasi-ile-bagli-arasdirma-aparilir-1026389",
+  "sensitive": true,
+  "caption": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır\n\nSamux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı qeydə alınıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə əlaqədar dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Samux #məktəb #araşdırma #polis",
+  "tg_caption": "🏫 Samuxda şagirdə qarşı zorakılıq tətbiq edilməsi ilə bağlı araşdırmaya başlanılıb.\n\nGəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, Samux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "APA",
+  "id": "20261226-235441-05-r-st",
+  "kind": "story",
+  "image": "posts/20261226-235441-05-r-st.jpg"
  }
 ]
