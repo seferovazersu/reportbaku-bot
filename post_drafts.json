@@ -1,125 +1,147 @@
 [
   {
-    "category": "SİYASƏT",
-    "headline": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib",
-    "summary": "Gürcüstan ABŞ və İsveçrənin təklif etdiyi ATƏT-ə sədrlik planını dəstəkləyib. Təşəbbüs quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli sədrliyini nəzərdə tutur.",
-    "caption_text": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib. Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi bildirib ki, ölkə dörd il müddətinə sədrliklə bağlı qərarlar paketini dəstəkləyib. Təklif quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur.",
-    "voiceover": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib. Quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsi nəzərdə tutulur.",
-    "tg_caption": "🏛 Gürcüstan ABŞ və İsveçrə tərəfindən hazırlanmış kompromis variantını dəstəkləməyə razılıq verib. Təklif ATƏT-ə Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur. Bu barədə Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi məlumat yayıb. Bildirilib ki, təşəbbüs iştirakçı dövlətlər arasında bərabərliyin və institusional proqnozlaşdırıla bilmənin təmin edilməsinə yönəlib.",
-    "mood": "neytral",
-    "hook": "Gürcüstan ATƏT-ə sədrlik təşəbbüsünü dəstəklədi",
+    "category": "DÜNYA",
+    "headline": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini açıqlayıb",
+    "summary": "Polşa qırıcıları Rusiya kəşfiyyat təyyarəsini zərərsizləşdirib. Ölkə hava məkanının pilotsuz uçuş aparatı tərəfindən pozulduğunu bildirib.",
+    "caption_text": "Polşa tərəfi Rusiya kəşfiyyat təyyarəsinin havada ələ keçirildiyini və hava məkanının pilotsuz aparat tərəfindən pozulduğunu açıqlayıb. Hadisə zamanı Polşa qırıcıları əməliyyat həyata keçirib. Rusiya təyyarəsi İld-20 modeli olaraq qeyd edilib.\n\nƏldə olunan məlumata görə, insident şəhərdən 140 kilometr şimalda baş tutub. Rəsmi qurumlar baş verənlərlə bağlı araşdırmaları davam etdirirlər.",
+    "voiceover": "Polşa Rusiya kəşfiyyat təyyarəsinin ələ keçirildiyini və pilotsuz aparat tərəfindən hava məkanının pozulduğunu açıqlayıb. Hadisə 140 kilometr məsafədə baş tutub.",
+    "tg_caption": "🚨 Polşa hava məkanının pozulduğunu və Rusiya təyyarəsinin ələ keçirildiyini bəyan edib.\n\nBildirilib ki, Polşa qırıcıları Rusiya kəşfiyyat təyyarəsini ələ keçirib. Eyni zamanda hava məkanının pilotsuz uçuş aparatı tərəfindən pozulduğu qeyd olunub. Hadisə şəhərdən 140 kilometr şimalda qeydə alınıb. Müvafiq qurumlar tərəfindən araşdırmalar aparılır.",
+    "mood": "narahat",
+    "hook": "Polşa Rusiya təyyarəsinin ələ keçirildiyini açıqlayıb",
     "hashtags": [
-      "#Gürcüstan",
-      "#ATƏT",
-      "#Azərbaycan",
-      "#Siyasət",
-      "#Xəbərlər"
+      "#Polşa",
+      "#Rusiya",
+      "#DünyaXəbərləri"
     ],
     "image_url": null,
-    "source_title": "Gürcüstan Azərbaycanın da yer aldığı ATƏT-ə sədrlik təşəbbüsünü dəstəklədi",
+    "source_title": "Польша сообщила о перехвате российского самолета-разведчика и падении беспилотника",
     "visual_keywords": [
-      "OSCE meeting",
-      "Georgia flag",
-      "diplomacy"
+      "military jets flight",
+      "radar screen",
+      "sky control"
     ],
     "highlight": [
-      "Gürcüstan",
-      "ATƏT"
+      "Polşa",
+      "Rusiya"
     ],
-    "source_note": "Mənbə: Trend.az",
-    "link": "https://az.trend.az/azerbaijan/politics/4261951.html",
+    "source_note": "Mənbə: Minval.az",
+    "link": "https://minval.az/news/124569027",
+    "sensitive": true
+  },
+  {
+    "category": "YOL",
+    "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+    "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+    "caption_text": "Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətindən verilən məlumata əsasən, duman səbəbindən yollarda görünüş məsafəsinin 500-1000 metrədək azalacağı gözlənilir. Sürücülərdən yollarda diqqətli olmaları və sürət həddinə riayət etmələri xahiş olunur.",
+    "voiceover": "Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, duman səbəbindən yollarda görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+    "tg_caption": "🚗 Sabah Azərbaycanın bəzi magistral avtomobil yollarında dumanlı hava şəraiti ilə əlaqədar olaraq hərəkət şəraiti çətinləşə bilər.\n\nMilli Hidrometeorologiya Xidmətindən verilən məlumata görə, dekabrın 27-də ölkə ərazisinin bəzi yerlərində müşahidə olunacaq duman səbəbindən magistral yollarda görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.\n\nSürücülərə yollarda təhlükəsizlik qaydalarına riayət etmək, eləcə də sürət həddini hava şəraitinə uyğunlaşdırmaq tövsiyə olunur.",
+    "mood": "neytral",
+    "hook": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+    "hashtags": [
+      "#magistralyol",
+      "#dumanlıhava",
+      "#xəbərlər",
+      "#reportbaku"
+    ],
+    "image_url": null,
+    "source_title": "Sabah bəzi magistral avtomobil yollarında görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq",
+    "visual_keywords": [
+      "foggy highway",
+      "driving in fog",
+      "road safety"
+    ],
+    "highlight": [
+      "magistral yollarda"
+    ],
+    "source_note": "Mənbə: Xəzər Xəbər",
+    "link": "https://xezerxeber.az/az/cemiyyet/sabah-bezi-magistral-avtomobil-yollarinda-gorunus-mesafesi-500-1000-metredek-mehdudlasacaq",
     "sensitive": false
   },
   {
-    "category": "HADİSƏ",
-    "headline": "Yaponiyada şiddətli qar 117 reysin təxirə salınmasına gətirib çıxarıb",
-    "summary": "Yaponiyanın qərb bölgəsinin sahillərində qeydə alınan bol qar aviasiya sahəsinin fəaliyyətində böyük maneələr törədib. Kosmik və ya hava şəraitinin pisləşməsi üzündən ümumilikdə 117 uçuş baş tutmayıb.",
-    "caption_text": "Yaponiyanın qərb sahillərində yağan leysan qar aviasiya sektorunun işini əsaslı şəkildə iflic edib. Meteoroloji durumun ağırlaşması hava gəmilərinin hərəkətində əngəllər törədib. Yaranmış çətinliklər ucbatından ümumilikdə 117 aviareys ləğv olunub.",
-    "voiceover": "Yaponiyada güclü qar yağması aviasiya sahəsində ciddi maneələr yaradıb. Qərb sahillərində hava gəmilərinin hərəkəti çətinləşib. Nəticə etibarilə 117 aviareys ləğv edilib.",
-    "tg_caption": "❄️ Yaponiyanın qərb sahil zolağında güclü qarın yağması uçuş-enmə prosesində ciddi əngəllər törədib. Əlverişsiz hava şəraiti hava gəmilərinin normal şəkildə hərəkət etməsini çətinləşdirib.\n\nBunun nəticəsi olaraq, ölkə miqyasında 117 aviareys təxirə salınıb. Hazırda bölgədə qarın fəsadlarının aradan qaldırılması istiqamətində zəruri tədbirlər həyata keçirilir.",
-    "mood": "narahat",
-    "hook": "Yaponiyada güclü qar 117 reysin ləğvinə səbəb oldu",
+    "category": "İQTİSADİYYAT",
+    "headline": "Ermənistana Rusiya qazının gündəlik tədarükündə rekord qeydə alınıb",
+    "summary": "Soyuq hava şəraiti fonunda \"Gazprom\" Ermənistana gündəlik qaz nəqlinin tarixi rekordunu yeniləyib. Eyni zamanda \"Gazprom Armenia\" sistemindən istehlakçılara verilən qazın həcmi də maksimum həddə çatıb.",
+    "caption_text": "Soyuq hava şəraiti fonunda \"Gazprom\" Ermənistana gündəlik qaz nəqlinin tarixi rekordunu yeniləyib. Eyni zamanda \"Gazprom Armenia\" sistemindən istehlakçılara verilən qazın həcmi də maksimum həddə çatıb. Qeyd olunub ki, ölkə öz ehtiyaclarını demək olar ki, tamamilə Rusiya qazı hesabına ödəyir. 2025-ci ildə \"Gazprom\" ölkəyə təxminən 2,7 milyard kubmetr qaz nəql edib.\n\nBundan əlavə, \"Qaz müqabilində elektrik enerjisi\" proqramı çərçivəsində İrandan hər il təxminən 476 milyon kubmetr qaz daxil olur. Ermənistan İrana əsasən Hrazdan İES-də istehsal olunan elektrik enerjisini verir, İran isə qarşılığında təbii qaz təmin edir.",
+    "voiceover": "Soyuq hava şəraiti fonunda \"Gazprom\" şirkəti Ermənistana Rusiya qazının gündəlik tədarükündə tarixi rekord yeniləyib. Eyni zamanda \"Gazprom Armenia\" sistemindən istehlakçılara verilən qazın həcmi də maksimum həddə çatıb. Ermənistan öz tələbatını əsasən Rusiya qazı ilə təmin edir.",
+    "tg_caption": "💰 Soyuq hava şəraiti fonunda \"Gazprom\" şirkəti Ermənistana Rusiya qazının gündəlik tədarükündə mütləq tarixi rekord yenilədiyini açıqlayıb.\n\nBildirilib ki, həmin gün \"Gazprom Armenia\" qaz nəqli sistemindən istehlakçılara verilən gündəlik qazın maksimum həcmi də qeydə alınıb. Respublika ərazisində yaranan soyuq hava şəraiti ilə əlaqədar bu rekordların əldə olunduğu vurğulanıb. Ermənistan öz tələbatını əsasən Rusiya qazı vasitəsilə ödəyir və ötən ildə ölkəyə təxminən 2,7 milyard kubmetr yanacaq göndərilib.\n\nHəmçinin \"Qaz müqabilində elektrik enerjisi\" proqramı çərçivəsində İrandan ildə təxminən 476 milyon kubmetr qaz tədarük olunur. Ermənistan İrana əsasən Hrazdan İstilik Elektrik Stansiyasında istehsal edilən elektrik enerjisini ixrac edir.",
+    "mood": "neytral",
+    "hook": "Ermənistana Rusiya qazının tədarükündə rekord qeydə alınıb",
     "hashtags": [
-      "#Yaponiya",
-      "#qar",
-      "#aviareys",
-      "#hava",
-      "#xəbər"
+      "#Gazprom",
+      "#Ermənistan",
+      "#İqtisadiyyat",
+      "#Qaz"
     ],
     "image_url": null,
-    "source_title": "Yaponiyada güclü qar hava nəqliyyatında ciddi problemlər yaratdı: 117 reys ləğv edildi - Video",
+    "source_title": "Рекорд на фоне холодов: Армения увеличила закупки газа из РФ",
     "visual_keywords": [
-      "heavy snow in Japan",
-      "snowstorm airport flights canceled",
-      "winter weather Japan coast"
+      "gas pipeline",
+      "winter weather",
+      "energy infrastructure"
     ],
     "highlight": [
-      "Yaponiyada",
-      "117 reys"
+      "Ermənistana",
+      "rekord"
     ],
-    "source_note": "Mənbə: Oxu.az",
-    "link": "https://oxu.az/dunya/yaponiyada-guclu-qar-hava-neqliyyatinda-ciddi-problemler-yaratdi-117-reys-legv-edildi-video",
+    "source_note": "Mənbə: Day.az",
+    "link": "https://news.day.az/world/1884217.html",
     "sensitive": false
   },
   {
     "category": "CƏMİYYƏT",
-    "headline": "Mütəxəssis təhsil ocaqlarında KSQ ilə əlaqədar pul yığılması iddialarına münasibət sərgiləyib",
-    "summary": "Təhsil müəssisələrində summativ qiymətləndirmə adı ilə analardan və atalardan pul tələb olunduğu irəli sürülür. Təhsil mütəxəssisi Ramin Nurəliyev qanunsuzluq aşkar edilən məktəblərdə araşdırmaların aparılmasının və məsuliyyət tədbirlərinin görülməsinin vacibliyini vurğulayıb.",
-    "caption_text": "Məktəblərdə sınaqların bolluğundan narazılıqların çoxalması fonunda kiçik və böyük summativ qiymətləndirmələrin aradan qaldırılması məsələsi gündəmə gəlib.\n\nTəhsil mütəxəssisi Ramin Nurəliyevin ifadəsinə görə, ayrı-ayrı məktəblərdə KSQ ilə əlaqədar valideynlərdən vəsait yığılması halları müşahidə olunur. Lazımi materiallar dövlət tərəfindən təmin edilsə də, idarəetmə qüsurları və ya səlahiyyətlərdən sui-istifadə halları yaşanır.\n\nMütəxəssis bu cür qiymətləndirmə üsullarının ləğvinin tərəfdarı olmadığını, onların şagirdlərin imtahan vərdişləri baxımından əhəmiyyət daşıdığını diqqətə çatdırıb.",
-    "voiceover": "Təhsil müəssisələrində kiçik summativ qiymətləndirmələrə görə pul yığılması iddialarına aydınlıq gətirilib. Mütəxəssis Ramin Nurəliyev qeyd edib ki, tələb olunan ləvazimatlar dövlət tərəfindən qarşılanır və qanunsuz hallar araşdırılmalıdır. O, imtahan vərdişləri nöqteyi-nəzərindən KSQ və BSQ-lərin ləğv olunmasını doğru saymadığını ifadə edib.",
-    "tg_caption": "📚 Məktəblərdə KSQ və BSQ sınaqları ətrafında müzakirələr səngimək bilmir. Son zamanlar imtahanların çoxluğundan narazılıqlarla bərabər, bəzi təhsil müəssisələrində summativ qiymətləndirmələr üçün valideynlərdən pul yığıldığı iddia olunur.\n\nTəhsil mütəxəssisi Ramin Nurəliyev bildirib ki, bəzi müəllimlər A4 kağızı və kserokopiya bəhanəsilə valideynlərdən pul istəyirlər. Amma lazım olan ləvazimatlar dövlət tərəfindən məktəblərə verilir və mövcud çatışmazlıqlar idarəetmə qüsurları və ya mənimsəmə halları ilə əlaqədardır.\n\nMütəxəssis qanunsuz əməllərin qarşısının alınması məqsədilə Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyi tərəfindən sərt nəzarət mexanizminin tətbiqinin vacibliyini qeyd edib. O, imtahan təcrübəsinin zəruriliyini əsas göstərərək KSQ və BSQ-lərin ləğv edilməsinə qarşı çıxdığını bildirib.",
-    "mood": "narahat",
-    "hook": "Məktəblərdə KSQ üçün pul yığılır",
+    "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
+    "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
+    "caption_text": "Sabah Bakı şəhəri və Abşeron yarımadasında meteoroloji şəraitin dəyişkən buludlu olacağı, zaman-zaman tutulacağı, lakin əsasən yağıntısız keçəcəyi proqnozlaşdırılır. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, səhər və gecə saatlarında paytaxtın ətraf qəsəbələrində qısamüddətli yağış ehtimalı mövcuddur. Havanın temperaturu paytaxtda gecə saatlarında 5-8, gündüz isə 9-12 dərəcə isti təşkil edəcək.\n\nÖlkənin bölgələrində havanın ümumən yağıntısız olacağı, lakin gecə və səhər bəzi məntəqələrdə qısa müddətli yağıntıların qeydə alınacağı, dağlıq sahələrə isə qar yağacağı gözlənilir. Ayrı-ayrı yerlərdə duman olacağı ehtimal edilir.",
+    "voiceover": "Sabah Bakıda və Abşeron yarımadasında havanın dəyişkən buludlu olacağı, əsasən yağmursuz keçəcəyi gözlənilir. Gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı var. Paytaxtda temperatur gecə 5-8, gündüz 9-12 dərəcə isti olacaq. Rayonlarda isə dağlıq ərazilərə qar yağacağı, bəzi yerlərdə duman olacağı gözlənilir.",
+    "tg_caption": "🌦 Sabah Bakıda və Abşeron yarımadasında hava şəraitinin dəyişkən buludlu olacağı, arabir tutulacağı və əsasən yağmursuz keçəcəyi gözlənilir. Milli Hidrometeorologiya Xidmətinin məlumatına əsasən, gecə və səhər bəzi şəhərətrafı ərazilərdə yağış yağacağı ehtimalı var. Cənub-şərq küləyi əsəcək, havanın temperaturu gecə 5-8, gündüz 9-12 dərəcə isti təşkil edəcək. Atmosfer təzyiqi 766 millimetr civə sütunu, nisbi rütubət isə 65-75 faiz olacaq.\n\nRespublikanın rayonlarında havanın əsasən yağmursuz keçəcəyi, lakin gecə və səhər bəzi yerlərdə qısamüddətli yağıntılı olacağı, dağlıq ərazilərdə qar yağacağı gözlənilir. Bəzi yerlərdə arabir duman olacaq, mülayim şərq küləyi əsəcək. Rayonlarda havanın temperaturu gecə 0-3, gündüz 7-11 dərəcə isti, dağlarda isə gecə 2-6 dərəcə şaxta, gündüz 2 dərəcə şaxtadan 3 dərəcəyədək isti olacağı proqnozlaşdırılır.",
+    "mood": "neytral",
+    "hook": "Dekabrın 27-nin hava proqnozu açıqlandı",
     "hashtags": [
-      "#məktəb",
-      "#təhsil",
-      "#KSQ",
-      "#imtahan",
-      "#valideyn"
+      "#havaproqnozu",
+      "#bakihava",
+      "#meteo",
+      "#xeberler"
     ],
     "image_url": null,
-    "source_title": "Məktəblərdə KSQ üçün pul yığılır",
+    "source_title": "Dekabrın 27-nin hava proqnozu açıqlandı",
     "visual_keywords": [
-      "school building",
-      "students in classroom",
-      "exam test papers"
+      "weather forecast Baku",
+      "rain and clouds Baku",
+      "winter weather Azerbaijan"
     ],
-    "highlight": [
-      "KSQ"
-    ],
-    "source_note": "Mənbə: Day.az",
-    "link": "https://news.day.az/azerinews/1884195.html",
+    "highlight": [],
+    "source_note": "Mənbə: Metbuat.az",
+    "link": "https://metbuat.az/news/1569421/dekabrin-27-nin-hava-proqnozu-aciqlandi.html",
     "sensitive": false
   },
   {
-    "category": "DÜNYA",
-    "headline": "Rusiya xaricdə yaşayan akademiklərin ödənişlərini 1 faizə endirib",
-    "summary": "Rusiya hökumətinin qərarına əsasən, xaricdə yaşayaraq vəzifələrini yerinə yetirməyən akademiklərin ödənişləri kəskin azaldılıb. Qayda ezamiyyətdə, məzuniyyətdə və ya müalicədə olan şəxslərə şamil edilmir.",
-    "caption_text": "Rusiya hökumətinin qərarı ilə xaricdə yaşayan akademik və müxbir üzvlərin ödənişləri 1 faizə endirilib. Dəyişiklik ölkə xaricində altı aydan çox yaşayan və üç ay ardıcıl vəzifələrini yerinə yetirməyən şəxslərə aiddir.\n\nSənədə əsasən, qərar ezamiyyətdə, məzuniyyətdə və ya müalicədə olanları əhatə etmir. Ödənişlərin tam bərpası üçün alimlər Rusiyaya qayıdaraq fəaliyyətlərini davam etdirməlidirlər.",
-    "voiceover": "Rusiyada xaricdə yaşayan akademiklərin ödənişləri 1 faizə endirilib. Qərar altı aydan çox ölkə xaricində olan və vəzifələrini yerinə yetirməyən şəxslərə şamil edilir. Ödənişlərin tam bərpası üçün alimlər ölkəyə qayıtmalıdırlar.",
-    "tg_caption": "🏛 Rusiya hökumətinin qərarına əsasən, xaricdə yaşayan akademiklərin və müxbir üzvlərin aylıq ödənişləri 1 faizə endirilib. Qərar ölkə xaricində altı aydan çox qalan və üç ay ardıcıl vəzifələrini yerinə yetirməyən elm adamlarına şamil olunur.\n\nÖdənişlərin azaldılması barədə qərarı müvafiq akademiyanın prezidenti qəbul edəcək. Sənəddə qeyd olunur ki, tədbirlər xaricə ezamiyyətə, məzuniyyətə və ya müalicəyə gedənlərə şamil edilmir. Alimlər Rusiyaya qayıdıb işi davam etdirdikləri təqdirdə ödənişləri tam həcmdə bərpa oluna bilər.",
-    "mood": "neytral",
-    "hook": "Xaricdə yaşayan akademiklərin ödənişləri azaldılıb",
+    "category": "CƏMİYYƏT",
+    "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
+    "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
+    "caption_text": "Samux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı qeydə alınıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə əlaqədar dərhal aidiyyəti qurumlara məlumat verilib.\n\nHazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.",
+    "voiceover": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məktəblinin zorakılığa məruz qalması faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib və hüquq-mühafizə orqanları tərəfindən araşdırmaya başlanılıb.",
+    "tg_caption": "🏫 Samuxda şagirdə qarşı zorakılıq tətbiq edilməsi ilə bağlı araşdırmaya başlanılıb.\n\nGəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, Samux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.",
+    "mood": "narahat",
+    "hook": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
     "hashtags": [
-      "#Rusiya",
-      "#elm",
-      "#akademik",
-      "#xəbər"
+      "#Samux",
+      "#məktəb",
+      "#araşdırma",
+      "#polis"
     ],
     "image_url": null,
-    "source_title": "Уехавшим из России академикам оставили только 1% выплат",
+    "source_title": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
     "visual_keywords": [
-      "Russian Academy of Sciences",
-      "scientific research",
-      "government building"
+      "school building",
+      "police investigation"
     ],
     "highlight": [
-      "Rusiya",
-      "1 faiz",
-      "akademiklərin"
+      "Samuxda",
+      "məktəblinin",
+      "araşdırma"
     ],
-    "source_note": "Mənbə: Haqqin.az",
-    "link": "https://haqqin.az/newsarchive/402427",
-    "sensitive": false
+    "source_note": "Mənbə: APA",
+    "link": "https://apa.az/incident/samuxda-mekteblinin-zorakiliga-meruz-qalmasi-ile-bagli-arasdirma-aparilir-1026389",
+    "sensitive": true
   }
 ]
