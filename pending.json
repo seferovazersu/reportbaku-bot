@@ -15124,5 +15124,31 @@
   "published_at": "2026-12-26T08:43:41.104755+00:00",
   "instagram_id": "17999212467077314",
   "permalink": ""
+ },
+ {
+  "id": "20261226-152049-u",
+  "kind": "news",
+  "created": "2026-12-26T11:20:49.816240+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Hörmüz boğazının qərb hissəsində iki neft tankeri minaya düşərək partlayış və yanğına məruz qalıb.\n\nSEPAH-ın iddiasına görə, tankerlər ABŞ qırıcılarının himayəsi altında qanunsuz neft daşımağa cəhd göstərib.\n\nBundan əvvəl boğazın şərq hissəsində daha üç tankerin minaya düşdüyü bildirilmişdi.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIevWsvoa3PMQHW41t702hNoJyJniH8AAIZrgACjrx4SRTyM_qzCChyPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Hörmüz boğazının qərb hissəsində iki neft tankeri minaya düşərək partlayış və yanğına məru",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Hörmüz boğazının qərb hissəsində iki neft tankeri minaya düşərək partlayış və yanğına məruz qalıb.\n\nSEPAH-ın iddiasına g",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
