@@ -3127,7 +3127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 133,
+  "count": 135,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -16938,7 +16938,7 @@
  },
  {
   "created": "2026-12-26T23:23:34.407473+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Nigeriyada bayram tədbirində izdiham 20 nəfərin ölümünə səbəb olub",
   "summary": "Nigeriyanın Bauçi şəhərində bayram tədbirinə giriş zamanı yaranan izdihamda 20 nəfər ölüb. Kross-River ştatında isə humanitar yardım paylanması zamanı baş verən basabasda 22 nəfər həlak olub.",
@@ -16952,29 +16952,38 @@
   "src_name": "Trend.az",
   "id": "20261227-031817-03-s",
   "kind": "story",
-  "image": "posts/20261227-031817-03-s.jpg"
+  "image": "posts/20261227-031817-03-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T23:42:38.787170+00:00",
+  "instagram_id": "18095179205273737",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T23:23:40.765202+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Tramp qatillərdən başqa hamının Milad bayramını təbrik etdi",
   "summary": "ABŞ Prezidenti Donald Tramp hər kəsi Milad bayramı münasibətilə təbrik edib. O, ölkədəki cinayətkarlıq, miqrasiya və iqtisadi vəziyyət barədə fikirlərini bölüşüb.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569440/tramp-qatillerden-basqa-haminin-milad-bayramini-tebrik-etdi.html",
   "sensitive": false,
-  "caption": "Tramp qatillərdən başqa hamının Milad bayramını təbrik etdi\n\nABŞ Prezidenti Donald Tramp sosial şəbəkə hesabında insanları soyan və öldürənlərdən başqa hər kəsin Milad bayramını təbrik edib. Tramp ölkədə qətl hallarının 1900-cü ildən bəri ən aşağı səviyyəyə düşdüyünü qeyd edib. O, həmçinin miqrasiya məsələlərinə və iqtisadi göstəricilərə toxunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #DonaldTramp #Milad",
+  "caption": "Tramp qatillərdən başqa hamının Milad bayramını təbrik etdi\n\nABŞ Prezidenti Donald Tramp sosial şəbəkə hesabında insanları soyan və öldürənlərdən başqa hər kəsin Milad bayramını təbrik edib. Tramp ölkədə qətl hallarının 1900-cü ildən bəri ən aşağı səviyyəyə düşdüyünü qeyd edib. O, həmçinin miqrasiya məsələlərinə və iqtisadi göstəricilərə toxunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/941\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #DonaldTramp #Milad",
   "tg_caption": "🏛 ABŞ Prezidenti Donald Tramp insanları soyan və öldürənlərdən başqa hər kəsi Milad bayramı münasibətilə təbrik edib. \n\nTramp “Truth Social” platformasındakı paylaşımında ölkədə qətl hallarının 1900-cü ildən bəri ən aşağı səviyyəyə düşdüyünü yazıb. Demokratların idarə etdiyi ştatlarda vəziyyətin pisləşdiyini qeyd edən siyasətçi Nyu-York metrosunu, Çikaqo küçələrini və Los-Ancelesdəki qanunsuz miqrantları nümunə göstərib. O, bu problemi qısa müddətdə həll edə biləcəyini bildirib.\n\nPrezident əvvəlki administrasiya dövründə gələn qanunsuz miqrantların indi rekord sayda ölkəni tərk etdiyini və ya deportasiya olunduğunu qeyd edib. Paylaşımda noyabrdakı aralıq seçkilərinə də toxunulub. Tramp iqtisadiyyatla bağlı isə ölkə tarixində heç vaxt olmadığı qədər çox insanın işlədiyini, adambaşına düşən sərvətin ən yüksək, yoxsulluğun isə ən aşağı səviyyədə olduğunu bildirib. O, təbrikini “Amerika yenidən böyükdür və tezliklə həmişəkindən daha böyük o",
   "custom_source": "",
   "account": "rb",
   "src_name": "Metbuat.az",
   "id": "20261227-031817-04-p",
   "kind": "post",
-  "image": "posts/20261227-031817-04-p.jpg"
+  "image": "posts/20261227-031817-04-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/941",
+  "published_at": "2026-12-26T23:43:02.143566+00:00",
+  "instagram_id": "18088389962403075",
+  "permalink": "https://www.instagram.com/p/Dhbjx_Rv2jH/"
  },
  {
   "created": "2026-12-26T23:23:40.765202+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Tramp qatillərdən başqa hamının Milad bayramını təbrik etdi",
   "summary": "ABŞ Prezidenti Donald Tramp hər kəsi Milad bayramı münasibətilə təbrik edib. O, ölkədəki cinayətkarlıq, miqrasiya və iqtisadi vəziyyət barədə fikirlərini bölüşüb.",
@@ -16988,29 +16997,38 @@
   "src_name": "Metbuat.az",
   "id": "20261227-031817-04-s",
   "kind": "story",
-  "image": "posts/20261227-031817-04-s.jpg"
+  "image": "posts/20261227-031817-04-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T23:43:13.425227+00:00",
+  "instagram_id": "18122775677127735",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T23:23:46.989639+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Xavyer Milei Folklend adalarının qaytarılması üçün Honq-Konq modelini təklif edib",
   "summary": "Arsantinanın prezidenti Xavyer Milei Folklend adalarının ölkəyə qaytarılması üçün Honq-Konq modelinin tətbiqini təklif edib. O, Britaniya ilə diplomatik nizamlanma və adaların mərhələli şəkildə verilməsi ideyasını irəli sürüb.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/402412",
   "sensitive": false,
-  "caption": "Xavyer Milei Folklend adalarının qaytarılması üçün Honq-Konq modelini təklif edib\n\nArsantinanın prezidenti Xavyer Milei Folklend adalarının ölkəyə qaytarılması məqsədilə Honq-Konq modelinin tətbiq olunmasını təklif edib. O, qüvvə tətbiq etmək ssenarisindən imtina edərək məsələnin diplomatik yolla həll edilə biləcəyini bildirib. Siyasətçi Britaniyanın müəyyən keçid dövründən sonra arxipelaqı təhvil verə biləcəyini qeyd edib. Britaniya tərəfi isə Argentinanın addımlarına cav olaraq bu ölkənin Transsakip Tərəfdaşlığına qoşulmasının qarşısını almaq imkanlarını nəzərdən keçirir. İki ölkə arasında gərginlik fonunda Argentinada qanunvericilik səviyyəsində də müzakirələr davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Argentina #BöyükBritaniya #Folklend #DünyaXəbərləri",
+  "caption": "Xavyer Milei Folklend adalarının qaytarılması üçün Honq-Konq modelini təklif edib\n\nArsantinanın prezidenti Xavyer Milei Folklend adalarının ölkəyə qaytarılması məqsədilə Honq-Konq modelinin tətbiq olunmasını təklif edib. O, qüvvə tətbiq etmək ssenarisindən imtina edərək məsələnin diplomatik yolla həll edilə biləcəyini bildirib. Siyasətçi Britaniyanın müəyyən keçid dövründən sonra arxipelaqı təhvil verə biləcəyini qeyd edib. Britaniya tərəfi isə Argentinanın addımlarına cav olaraq bu ölkənin Transsakip Tərəfdaşlığına qoşulmasının qarşısını almaq imkanlarını nəzərdən keçirir. İki ölkə arasında gərginlik fonunda Argentinada qanunvericilik səviyyəsində də müzakirələr davam edir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/942\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Argentina #BöyükBritaniya #Folklend #DünyaXəbərləri",
   "tg_caption": "🌐 Argentina prezidenti Xavyer Milei Folklend adalarının ölkəyə qaytarılması üçün Honq-Konq təcrübəsinin tətbiqini təklif edib. \n\nArgentinanın dövlət başçısı güc tətbiq etməkdən imtina edərək adaların diplomatik yolla geri qaytarılmasının mümkün olduğunu bildirib. O, Britaniyanın idarəçiliyi müəyyən keçid müddətindən sonra Argentinaya ötürməsini nəzərdə tutan plan təklif edib. Xatırladaq ki, Britaniya tərəfi Argentinanın Cənubi Atlantikadakı səylərinə qarşı mü müxtəlif təzyiq alətlərini, o cümlədən Transsakip Tərəfdaşlığına üzvlüyün bloklanmasını nəzərdən keçirir.",
   "custom_source": "",
   "account": "rb",
   "src_name": "Haqqin.az",
   "id": "20261227-031817-05-p",
   "kind": "post",
-  "image": "posts/20261227-031817-05-p.jpg"
+  "image": "posts/20261227-031817-05-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/942",
+  "published_at": "2026-12-26T23:43:27.026959+00:00",
+  "instagram_id": "18125045479766439",
+  "permalink": "https://www.instagram.com/p/Dhbj1Mgv-JO/"
  },
  {
   "created": "2026-12-26T23:23:46.989639+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Xavyer Milei Folklend adalarının qaytarılması üçün Honq-Konq modelini təklif edib",
   "summary": "Arsantinanın prezidenti Xavyer Milei Folklend adalarının ölkəyə qaytarılması üçün Honq-Konq modelinin tətbiqini təklif edib. O, Britaniya ilə diplomatik nizamlanma və adaların mərhələli şəkildə verilməsi ideyasını irəli sürüb.",
@@ -17024,7 +17042,11 @@
   "src_name": "Haqqin.az",
   "id": "20261227-031817-05-s",
   "kind": "story",
-  "image": "posts/20261227-031817-05-s.jpg"
+  "image": "posts/20261227-031817-05-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T23:43:39.378266+00:00",
+  "instagram_id": "18086231546456110",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T23:27:57.101045+00:00",
