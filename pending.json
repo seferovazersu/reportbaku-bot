@@ -14624,5 +14624,31 @@
   "acc_asked": true,
   "account": "rb",
   "card_sent": true
+ },
+ {
+  "id": "20261226-120427-u",
+  "kind": "news",
+  "created": "2026-12-26T08:04:27.652642+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIekGsvdQK9dAEK8IFagtSYS-SLBurKAAIDrAACjrx4Saok2ZrYIAgfPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
