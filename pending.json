@@ -16691,6 +16691,34 @@
   "source_title": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılara",
   "link": "",
   "sensitive": false,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "id": "20261227-002113-u",
+  "kind": "news",
+  "created": "2026-12-26T20:21:13.547856+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfXGswIZuTfvcwH4u76Yl9boOiaJcLAAIDugACHOeBSfHePCdBYJ3fPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "link": "",
+  "sensitive": false,
   "acc_asked": true
  }
 ]
