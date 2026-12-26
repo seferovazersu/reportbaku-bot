@@ -15673,5 +15673,31 @@
   "id": "20261226-212144-u-r-st",
   "kind": "story",
   "image": "posts/20261226-212144-u-r-st.jpg"
+ },
+ {
+  "id": "20261226-214348-u",
+  "kind": "news",
+  "created": "2026-12-26T17:43:48.136242+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cəlilabad rayonunun “Stansiya” adlanan ərazisində taxıl anbarında baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfB2sv94ISoku1Y6DkDrFCJQABKoipLQACKbgAAhzngUnu8_qM3GVhqj0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cəlilabad rayonunun “Stansiya” a",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
