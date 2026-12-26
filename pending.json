@@ -4007,7 +4007,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 113,
+  "count": 114,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15385,14 +15385,14 @@
  },
  {
   "created": "2026-12-26T12:24:06.208348+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ukrayna Silahlı Qüvvələri Rusiyanın Perm şəhərini dronlarla hədəfə alıb",
   "summary": "Ukrayna birləşmələri Rusiyanın Perm şəhərinə pilotsuz uçuş aparatları vasitəsilə zərbələr endirib. Başlanğıcda əldə edilən bilgilərə görə, hücumun əsas istiqaməti Perm barıt zavodu olub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Ukrayna Silahlı Qüvvələri Rusiyanın Perm şəhərini dronlarla hədəfə alıb\n\nUkrayna hərbçiləri Rusiyanın Perm şəhərinə pilotsuz uçuş aparatları ilə basqın edib. İlkin xəbərlərə əsasən, həmin zərbənin başlıca hədəfi Perm barıt zavodu seçilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #Perm #Pua",
+  "caption": "Ukrayna Silahlı Qüvvələri Rusiyanın Perm şəhərini dronlarla hədəfə alıb\n\nUkrayna hərbçiləri Rusiyanın Perm şəhərinə pilotsuz uçuş aparatları ilə basqın edib. İlkin xəbərlərə əsasən, həmin zərbənin başlıca hədəfi Perm barıt zavodu seçilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/918\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #Perm #Pua",
   "tg_caption": "🚨 Ukrayna hərbi qüvvələri Rusiyanın Perm şəhərinə pilotsuz uçuş aparatlarının köməyi ilə hücum gerçəkləşdirib. Yayılan ilkin xəbərlərə əsasən, baş verən bu hücumun əsas hədəfi Perm barıt zavodu olub. Olayla əlaqədar digər təfərrüatlar hələlik gizli saxlanılır. Ərazidəki durum nəzarət altındadir.",
   "custom_source": "",
   "account": "rb",
@@ -15408,11 +15408,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-162122-u-r.jpg"
+  "cover": "20261226-162122-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/918",
+  "published_at": "2026-12-26T12:26:22.476596+00:00",
+  "instagram_id": "18111574583645177",
+  "permalink": "https://www.instagram.com/reel/DhaWTCPszqt/"
  },
  {
   "created": "2026-12-26T12:24:06.208348+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ukrayna Silahlı Qüvvələri Rusiyanın Perm şəhərini dronlarla hədəfə alıb",
   "summary": "Ukrayna birləşmələri Rusiyanın Perm şəhərinə pilotsuz uçuş aparatları vasitəsilə zərbələr endirib. Başlanğıcda əldə edilən bilgilərə görə, hücumun əsas istiqaməti Perm barıt zavodu olub.",
@@ -15426,6 +15431,10 @@
   "src_name": "",
   "id": "20261226-162122-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-162122-u-r-st.jpg"
+  "image": "posts/20261226-162122-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T12:26:31.113484+00:00",
+  "instagram_id": "17918676147592749",
+  "permalink": ""
  }
 ]
