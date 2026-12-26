@@ -15277,20 +15277,15 @@
   "id": "20261226-160106-u",
   "kind": "news",
   "created": "2026-12-26T12:01:06.109624+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIey2svrEnkjNtQz-zBhqlLLFNncn0mAAJ1rgACjrx4SaaAmLT1yWJePQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "summary": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "caption_text": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "voiceover": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
@@ -15299,6 +15294,57 @@
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-26T12:02:40.798372+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "summary": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nTemperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261226-160106-u-r",
+  "kind": "reel",
+  "video": "20261226-160106-u-r.mp4",
+  "voiceover": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIey2svrEnkjNtQz-zBhqlLLFNncn0mAAJ1rgACjrx4SaaAmLT1yWJePQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-160106-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T12:02:40.798372+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "summary": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nTemperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261226-160106-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-160106-u-r-st.jpg"
  }
 ]
