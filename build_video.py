@@ -37,8 +37,8 @@ TOP_H = 750                     # yuxarıdakı foto/fon hissəsi
 FOOTER_Y = TOP_H + 722          # mənbə sətri (Instagram-ın alt yazılarından yuxarıda qalır)
 LEAD, TAIL = 0.15, 1.2   # 1: video birbaşa xəbərlə başlayır (ilk saniyələrdə gecikmə yoxdur)           # səsdən əvvəl və sonra sakit anlar (san.)
 MAX_CHUNK_WORDS = 6
-FULL_TOP = 1060                 # media olduqda yuxarı pəncərənin hündürlüyü (tam eni)
-FULL_FOOTER = 1450              # media olduqda alt zolağın yeri
+FULL_TOP = VH                  # media tam ekran (yazı media üstündə)                 # media olduqda yuxarı pəncərənin hündürlüyü (tam eni)
+FULL_FOOTER = VH - 120              # media olduqda alt zolağın yeri
 IW, IH, IY = 920, 430, 290      # kiçik pəncərənin (stok görüntü) ölçüsü və yuxarıdan məsafəsi
 IX = (VW - IW) // 2
 TTS_MODELS = [m.strip() for m in os.getenv(
@@ -537,6 +537,10 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     footer = Image.new("RGBA", (VW, 96), (0, 0, 0, 0))
     draw_footer(footer, 0, source_note)
     base.paste(footer, (0, footer_y), footer)
+    bot_y = footer_y - 430 - 60
+    bot_h = VH - bot_y
+    bot_shade = Image.new("RGB", (VW, bot_h), NAVY_DEEP)
+    bot_mask = gradient_mask((VW, bot_h), 0, bot_h, 0.0, 0.95)
     shade = Image.new("RGB", (VW, 340), NAVY_DEEP)
     shade_mask = gradient_mask((VW, 340), 0, 340, 0.7, 0.0)
 
@@ -544,7 +548,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     max_w = VW - 2 * MARGIN
     probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     h_words = headline.split()
-    tag_y = top_h - 26 if use_media else top_h + 52
+    tag_y = (footer_y - 430) if use_media else top_h + 52
     head_y = tag_y + 48 + 26
     hf, hsize, h_lines, _ = fit_block(probe, h_words, "extrabold", max_w, 76, 46, 5, 1.12,
                                       max_h=max(150, footer_y - 50 - head_y))
@@ -588,7 +592,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             top = src.crop((int(x0), int(y0), int(x0 + cw_), int(y0 + ch_))).resize((VW, top_h), Image.BILINEAR)
         frame.paste(top, (0, 0))
         if use_media:
-            frame.paste(shade, (0, 0), shade_mask)         # üst loqonun oxunması üçün kölgə
+            frame.paste(shade, (0, 0), shade_mask)
+            frame.paste(bot_shade, (0, bot_y), bot_mask)         # üst loqonun oxunması üçün kölgə
         frame.paste(topbar, (0, 120), topbar)
         for lay, x, y, ta in layers:
             paste_fade(frame, lay, x, y, clamp((t - ta) / 0.35))

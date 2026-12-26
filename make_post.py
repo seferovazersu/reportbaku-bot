@@ -512,8 +512,8 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
     headline, summary = clean_text(headline), clean_text(summary)
     date = date or baku_today()
     category = az_upper(category) if category else ""
-    if photo and os.path.exists(photo):
-        variant = "panel"                                # real foto varsa: tam görünən panel şablonu
+    if variant == "panel" and False:
+        pass
     builder = _panel if variant == "panel" else _overlay
     img = builder(photo, category, headline.strip(), summary.strip(),
                   highlight or [], source_note, date)
