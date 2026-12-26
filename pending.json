@@ -1551,8 +1551,10 @@
   "date": "2026-12-27",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -3125,7 +3127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 131,
+  "count": 132,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -16729,14 +16731,9 @@
   "id": "20261227-031817-02",
   "kind": "news",
   "created": "2026-12-26T23:18:17.472790+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIfhWswS46sAAEGqZBYs_3DmqmPxbAKfQAC-jFrGxzngUkgoAfBCmYfcgEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "HAVA",
   "account": "bz",
   "headline": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb",
@@ -16761,7 +16758,11 @@
   "link": "https://oxu.az/dunya/polsada-tehlukesizlik-tedbirleri-ukrayna-serhedi-yaxinligindaki-hava-limani-baglandi",
   "sensitive": true,
   "card_id": 8063,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261227-031817-03",
@@ -16874,25 +16875,30 @@
  },
  {
   "created": "2026-12-26T23:23:27.757826+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİN bayram günlərində kiberdələduzluq hallarına qarşı vətəndaşları xəbərdar edib",
   "summary": "Daxili İşlər Nazirliyi bayram günlərində hədiyyə və uduş vədləri ilə aldatmağa çalışan kiberdələduzların fəallaşdığını bildirib. Qurum vətəndaşları şübhəli keçidlərə daxil olmamağa və kart məlumatlarını qorumağa çağırıb.",
   "source_note": "Mənbə: Daxili İşlər Nazirliyi",
   "link": "https://t.me/polisazerbaycan/7327",
   "sensitive": false,
-  "caption": "DİN bayram günlərində kiberdələduzluq hallarına qarşı vətəndaşları xəbərdar edib\n\nDaxili İşlər Nazirliyi bayram günlərində kiberdələduzların fəallaşması ilə bağlı xəbərdarlıq yayıb. Bildirilib ki, dələduzlar saxta saytlar vasitəsilə hədiyyə və uduş vədləri verərək vətəndaşların bank kartı məlumatlarını və birdəfəlik təsdiq kodlarını əldə etməyə çalışırlar. Vətəndaşlardan şübhəli keçidlərə daxil olmamaq və konfidensial məlumatları heç kimlə paylaşmamaq tələb olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #KiberPolis #Kiberdələduzluq #Xəbərdarlıq",
+  "caption": "DİN bayram günlərində kiberdələduzluq hallarına qarşı vətəndaşları xəbərdar edib\n\nDaxili İşlər Nazirliyi bayram günlərində kiberdələduzların fəallaşması ilə bağlı xəbərdarlıq yayıb. Bildirilib ki, dələduzlar saxta saytlar vasitəsilə hədiyyə və uduş vədləri verərək vətəndaşların bank kartı məlumatlarını və birdəfəlik təsdiq kodlarını əldə etməyə çalışırlar. Vətəndaşlardan şübhəli keçidlərə daxil olmamaq və konfidensial məlumatları heç kimlə paylaşmamaq tələb olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/939\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #DİN #KiberPolis #Kiberdələduzluq #Xəbərdarlıq",
   "tg_caption": "🚨 Daxili İşlər Nazirliyi bayram günlərində kiberdələduzluq hallarına qarşı əhaliyə xəbərdarlıq edib.\n\nQurumdan bildirilib ki, bayram ərəfəsində müxtəlif hədiyyə və uduş vədləri ilə insanları aldatmağa çalışan kiberdələduzlar daha da fəallaşırlar. Onlar saxta internet saytları vasitəsilə uduşu əldə etmək adı altında vətəndaşların bank kartı məlumatlarını və birdəfəlik təsdiq kodlarını tələb edirlər.\n\nRespublika sakinlərindən diqqətli olmaq, şübhəli keçidlərə daxil olmamaq və bank kartı məlumatlarını heç bir halda başqaları ilə paylaşmamaq tövsiyə olunur.",
   "custom_source": "",
   "account": "rb",
   "src_name": "Daxili İşlər Nazirliyi",
   "id": "20261227-031817-01-p",
   "kind": "post",
-  "image": "posts/20261227-031817-01-p.jpg"
+  "image": "posts/20261227-031817-01-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/939",
+  "published_at": "2026-12-26T23:27:43.441639+00:00",
+  "instagram_id": "17893017273485229",
+  "permalink": "https://www.instagram.com/p/DhbiCOpJx52/"
  },
  {
   "created": "2026-12-26T23:23:27.757826+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "DİN bayram günlərində kiberdələduzluq hallarına qarşı vətəndaşları xəbərdar edib",
   "summary": "Daxili İşlər Nazirliyi bayram günlərində hədiyyə və uduş vədləri ilə aldatmağa çalışan kiberdələduzların fəallaşdığını bildirib. Qurum vətəndaşları şübhəli keçidlərə daxil olmamağa və kart məlumatlarını qorumağa çağırıb.",
@@ -16906,7 +16912,11 @@
   "src_name": "Daxili İşlər Nazirliyi",
   "id": "20261227-031817-01-s",
   "kind": "story",
-  "image": "posts/20261227-031817-01-s.jpg"
+  "image": "posts/20261227-031817-01-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T23:27:54.766161+00:00",
+  "instagram_id": "18100364699495255",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T23:23:34.407473+00:00",
@@ -17015,5 +17025,50 @@
   "id": "20261227-031817-05-s",
   "kind": "story",
   "image": "posts/20261227-031817-05-s.jpg"
+ },
+ {
+  "created": "2026-12-26T23:27:57.101045+00:00",
+  "status": "pending",
+  "category": "HAVA",
+  "headline": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb",
+  "summary": "Ukrayna sərhədi yaxınlığındakı hava limanında təhlükəsizlik tədbirləri görülüb. Təyyarələrin enişi və qalxması məhdudlaşdırılıb.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/polsada-tehlukesizlik-tedbirleri-ukrayna-serhedi-yaxinligindaki-hava-limani-baglandi",
+  "sensitive": true,
+  "caption": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb\n\nPolşanın Ukrayna sərhədi yaxınlığında yerləşən Jeşuv şəhərinin hava limanında uçuşlara məhdudiyyət qoyulub. Məlumata əsasən, aeroportda təyyarələrin enişi və qalxması müvəqqəti olaraq dayandırılıb. Tədbirlər təhlükəsizliyin təmin olunması məqsədilə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Jeşuv #havaLimani #Ukrayna",
+  "tg_caption": "✈️ Polşanın Jeşuv şəhərinin hava limanında təhlükəsizlik tədbirləri çərçivəsində dəyişiklik edilib.\n\nUkrayna sərhədi yaxınlığında yerləşən aeroportda təyyarələrin enişi və qalxması müvəqqəti məhdudlaşdırılıb. Hazırda hava limanının fəaliyyəti tətbiq olunan məhdudiyyətlərə uyğun olaraq tənzimlənir.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "Oxu.az",
+  "id": "20261227-031817-02-r",
+  "kind": "reel",
+  "video": "20261227-031817-02-r.mp4",
+  "voiceover": "Polşanın Jeşuv şəhərinin hava limanında uçuşlar müvəqqəti məhdudlaşdırılıb. Ukrayna sərhədi yaxınlığında yerləşən aeroportda təyyarələrin enişi və qalxması dayandırılıb.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfhWswS46sAAEGqZBYs_3DmqmPxbAKfQAC-jFrGxzngUkgoAfBCmYfcgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261227-031817-02-r.jpg"
+ },
+ {
+  "created": "2026-12-26T23:27:57.101045+00:00",
+  "status": "pending",
+  "category": "HAVA",
+  "headline": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb",
+  "summary": "Ukrayna sərhədi yaxınlığındakı hava limanında təhlükəsizlik tədbirləri görülüb. Təyyarələrin enişi və qalxması məhdudlaşdırılıb.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/polsada-tehlukesizlik-tedbirleri-ukrayna-serhedi-yaxinligindaki-hava-limani-baglandi",
+  "sensitive": true,
+  "caption": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb\n\nPolşanın Ukrayna sərhədi yaxınlığında yerləşən Jeşuv şəhərinin hava limanında uçuşlara məhdudiyyət qoyulub. Məlumata əsasən, aeroportda təyyarələrin enişi və qalxması müvəqqəti olaraq dayandırılıb. Tədbirlər təhlükəsizliyin təmin olunması məqsədilə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Jeşuv #havaLimani #Ukrayna",
+  "tg_caption": "✈️ Polşanın Jeşuv şəhərinin hava limanında təhlükəsizlik tədbirləri çərçivəsində dəyişiklik edilib.\n\nUkrayna sərhədi yaxınlığında yerləşən aeroportda təyyarələrin enişi və qalxması müvəqqəti məhdudlaşdırılıb. Hazırda hava limanının fəaliyyəti tətbiq olunan məhdudiyyətlərə uyğun olaraq tənzimlənir.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "Oxu.az",
+  "id": "20261227-031817-02-r-st",
+  "kind": "story",
+  "image": "posts/20261227-031817-02-r-st.jpg"
  }
 ]
