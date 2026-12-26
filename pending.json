@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 110,
+  "count": 111,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15073,14 +15073,14 @@
  },
  {
   "created": "2026-12-26T08:40:38.935185+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub",
   "summary": "Prezident “Şahdağ” Turizm Mərkəzində olub. Dövlət başçısı mərkəzi ziyarət edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident “Şahdağ” Turizm Mərkəzində olub\n\nPrezident “Şahdağ” Turizm Mərkəzində olub.\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Şahdağ #Turizm",
+  "caption": "Prezident “Şahdağ” Turizm Mərkəzində olub\n\nPrezident “Şahdağ” Turizm Mərkəzində olub.\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/914\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Şahdağ #Turizm",
   "tg_caption": "🏛 Prezident “Şahdağ” Turizm Mərkəzində olub.",
   "custom_source": "Mənbə: Aztv1",
   "account": "rb",
@@ -15096,11 +15096,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-123928-u-r.jpg"
+  "cover": "20261226-123928-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/914",
+  "published_at": "2026-12-26T08:43:28.072622+00:00",
+  "instagram_id": "18140155438670436",
+  "permalink": "https://www.instagram.com/reel/DhZ8yOyCEsZ/"
  },
  {
   "created": "2026-12-26T08:40:38.935185+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub",
   "summary": "Prezident “Şahdağ” Turizm Mərkəzində olub. Dövlət başçısı mərkəzi ziyarət edib.",
@@ -15114,6 +15119,10 @@
   "src_name": "Aztv1",
   "id": "20261226-123928-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-123928-u-r-st.jpg"
+  "image": "posts/20261226-123928-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:43:41.104755+00:00",
+  "instagram_id": "17999212467077314",
+  "permalink": ""
  }
 ]
