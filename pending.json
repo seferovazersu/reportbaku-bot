@@ -3029,11 +3029,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-20T18:37:45.009498+00:00",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -14482,29 +14484,37 @@
   "id": "20261226-090139-u",
   "kind": "news",
   "created": "2026-12-26T05:01:39.669316+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatında ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIeXGsvSeKCNGAHmS8lWNqWq8nopPI5AAKdIGsbjrx4Sag4MMiYSnkwAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SAĞLAMLIQ",
+  "headline": "KDR-də naməlum xəstəlikdən 30 nəfər ölüb",
+  "summary": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik səbəbindən son bir ayda azı 30 nəfər həyatını itirib. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını açıqlayıb.",
+  "caption_text": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatına görə, ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.",
+  "voiceover": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlikdən son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi hadisənin Kisanga adasında qeydə alındığını bildirib. Ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.",
+  "hashtags": [
+   "#KDR",
+   "#Xəstəlik",
+   "#Səhiyyə",
+   "#Dünya"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublik",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "KDR",
+   "30 nəfər"
+  ],
   "source_note": "",
   "source_title": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlu",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏥 Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatında ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib. Buna səbəb mərhumların yaxınlarının tibb işçilərinə lazımi nümunələri götürməyə icazə verməməsidir.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-26T05:04:04.761444+00:00",
@@ -14559,5 +14569,50 @@
   "published_at": "2026-12-26T05:07:31.767251+00:00",
   "instagram_id": "18084137084775537",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-26T05:09:06.893470+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "KDR-də naməlum xəstəlikdən 30 nəfər ölüb",
+  "summary": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik səbəbindən son bir ayda azı 30 nəfər həyatını itirib. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını açıqlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "KDR-də naməlum xəstəlikdən 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatına görə, ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #KDR #Xəstəlik #Səhiyyə #Dünya",
+  "tg_caption": "🏥 Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatında ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib. Buna səbəb mərhumların yaxınlarının tibb işçilərinə lazımi nümunələri götürməyə icazə verməməsidir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-090139-u-r",
+  "kind": "reel",
+  "video": "20261226-090139-u-r.mp4",
+  "voiceover": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlikdən son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi hadisənin Kisanga adasında qeydə alındığını bildirib. Ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeXGsvSeKCNGAHmS8lWNqWq8nopPI5AAKdIGsbjrx4Sag4MMiYSnkwAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-090139-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T05:09:06.893470+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "KDR-də naməlum xəstəlikdən 30 nəfər ölüb",
+  "summary": "Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik səbəbindən son bir ayda azı 30 nəfər həyatını itirib. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını açıqlayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "KDR-də naməlum xəstəlikdən 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatına görə, ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #KDR #Xəstəlik #Səhiyyə #Dünya",
+  "tg_caption": "🏥 Konqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatında ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib. Buna səbəb mərhumların yaxınlarının tibb işçilərinə lazımi nümunələri götürməyə icazə verməməsidir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-090139-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-090139-u-r-st.jpg"
  }
 ]
