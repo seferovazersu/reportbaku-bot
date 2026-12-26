@@ -4007,7 +4007,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 112,
+  "count": 113,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15221,14 +15221,14 @@
  },
  {
   "created": "2026-12-26T11:48:53.721315+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Sumqayıtda qayda pozuntusuna yol verən piyada və sürücülər cərimə olunub",
   "summary": "Sumqayıt şəhərində səmtinə icazə verilməyən zonadan keçən piyadalarla yanaşı, onlara yol verilməsini təmin etməyən sürücülər də qanun qarşısında cavabdehlik daşıyblar. Qaydaları pozan şəxslər barəsində cərimə sanksiyaları tətbiq edilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Sumqayıtda qayda pozuntusuna yol verən piyada və sürücülər cərimə olunub\n\nSumqayıtda hərəkət təhlükəsizliyinin qorunması məqsədilə yoxlama və nəzarət tədbirləri icra olunub.\n\nAparılan araşdırmalar nəticəsində piyadalar üçün nəzərdə tutulmayan, həmçinin keçidin qadağan edildiyi hissələrdən yolun əks tərəfinə keçənlər aşkarlanıb. Eyni zamanda, piyadalara güzəştə getməyən avtomobil sürücüləri də qeydə alınıb.\n\nQaydaları pozduqlarına görə həm piyadaların, həm də sürücülərin hər birinə müvafiq cərimələr yazılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Sumqayıt #YolHərəkəti #Piyada #Sürücü #DYP",
+  "caption": "Sumqayıtda qayda pozuntusuna yol verən piyada və sürücülər cərimə olunub\n\nSumqayıtda hərəkət təhlükəsizliyinin qorunması məqsədilə yoxlama və nəzarət tədbirləri icra olunub.\n\nAparılan araşdırmalar nəticəsində piyadalar üçün nəzərdə tutulmayan, həmçinin keçidin qadağan edildiyi hissələrdən yolun əks tərəfinə keçənlər aşkarlanıb. Eyni zamanda, piyadalara güzəştə getməyən avtomobil sürücüləri də qeydə alınıb.\n\nQaydaları pozduqlarına görə həm piyadaların, həm də sürücülərin hər birinə müvafiq cərimələr yazılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/917\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Sumqayıt #YolHərəkəti #Piyada #Sürücü #DYP",
   "tg_caption": "🚨 Sumqayıtda nəqliyyat və piyada hərəkəti qaydalarını pozanlar cərimələniblər.\n\nŞəhər daxilində icra olunan nəzarət tədbirləri zamanı piyadaların davranışları və sürücülərin intizamı diqqətdə saxlanılıb. Verilən məlumata görə, yolu qanunla qadağan olunan və uyğun gəlməyən zonalarından adlayan piyadalar qanun pozuntusuna yol açıblar.\n\nBununla bərabər, piyadalara qanuni tələblərə uyğun şəkildə yol verməyən sürücülər də aşkarlanıb. Hər iki tərəfdən hərəkət təhlükəsizliyi qaydalarının pozulduğu təsdiqlənib.\n\nPozuntuya imza atan həm piyada, həm də sürücü qruplarına qarşı cərimə tədbirləri görülüb.",
   "custom_source": "",
   "account": "rb",
@@ -15244,11 +15244,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-154745-u-r.jpg"
+  "cover": "20261226-154745-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/917",
+  "published_at": "2026-12-26T11:51:03.723128+00:00",
+  "instagram_id": "18120149969032003",
+  "permalink": "https://www.instagram.com/reel/DhaSQPshpYB/"
  },
  {
   "created": "2026-12-26T11:48:53.721315+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Sumqayıtda qayda pozuntusuna yol verən piyada və sürücülər cərimə olunub",
   "summary": "Sumqayıt şəhərində səmtinə icazə verilməyən zonadan keçən piyadalarla yanaşı, onlara yol verilməsini təmin etməyən sürücülər də qanun qarşısında cavabdehlik daşıyblar. Qaydaları pozan şəxslər barəsində cərimə sanksiyaları tətbiq edilib.",
@@ -15262,6 +15267,10 @@
   "src_name": "",
   "id": "20261226-154745-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-154745-u-r-st.jpg"
+  "image": "posts/20261226-154745-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T11:51:15.836584+00:00",
+  "instagram_id": "18356042482281483",
+  "permalink": ""
  }
 ]
