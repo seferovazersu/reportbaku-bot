@@ -19,7 +19,7 @@ from pathlib import Path
 
 import requests
 
-from make_post import make_post, make_collage
+from make_post import make_post, make_collage, set_brand
 from build_video import make_video, make_cover_image, VW, VH
 from build_posts import build_caption, cleanup
 
@@ -205,6 +205,7 @@ def _pick_voice(seed):
 
 
 def build_for(e, pending):
+    set_brand(e.get("account", ""))
     download_media(e)
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):

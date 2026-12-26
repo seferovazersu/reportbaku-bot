@@ -87,8 +87,31 @@ def norm_word(w):
 
 
 # ---------------- Loqo ----------------
+BRAND = {"mode": "rb"}          # "rb" = Reportbaku, "bz" = BakuZoom
+
+
+def set_brand(account):
+    """Hesaba görə brend: 'bz' (BakuZoom) və ya 'rb' (Reportbaku, standart)."""
+    BRAND["mode"] = "bz" if account == "bz" else "rb"
+
+
+def _bz_logo(size):
+    S = size * 4
+    img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, S - 1, S - 1], radius=int(S * 0.22), fill=(255, 255, 255, 255))
+    f = font(int(S * 0.42), "extrabold")
+    tw = d.textlength("BZ", font=f)
+    bb = f.getbbox("BZ")
+    d.text(((S - tw) / 2, S * 0.36 - (bb[3] - bb[1]) / 2 - bb[1]), "BZ", font=f, fill=NAVY + (255,))
+    d.rounded_rectangle([S * 0.32, S * 0.70, S * 0.68, S * 0.75], radius=int(S * 0.02), fill=RED + (255,))
+    return img.resize((size, size), Image.LANCZOS)
+
+
 def draw_logo(size, style="light"):
     """RB loqosu. style='light': ağ kvadrat, tünd hərflər. style='dark': tünd kvadrat, ağ hərflər."""
+    if BRAND["mode"] == "bz":
+        return _bz_logo(size)
     S = size * 4
     img = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -354,8 +377,9 @@ def draw_topbar(img, date):
     bb = d.textbbox((0, 0), "REPORT", font=f)
     ty = 56 + (84 - (bb[3] - bb[1])) / 2 - bb[1]
     x = MARGIN + 84 + 22
-    d.text((x, ty), "REPORT", font=f, fill=WHITE)
-    d.text((x + d.textlength("REPORT", font=f), ty), "BAKU", font=f, fill=ELECTRIC)
+    p1, p2 = ("BAKU", "ZOOM") if BRAND["mode"] == "bz" else ("REPORT", "BAKU")
+    d.text((x, ty), p1, font=f, fill=WHITE)
+    d.text((x + d.textlength(p1, font=f), ty), p2, font=f, fill=ELECTRIC)
     f2 = font(23, "semibold")
     txt = az_date(date)
     tw = tracked_width(d, txt, f2, 2)
@@ -369,13 +393,14 @@ def draw_footer(img, y_line, source_note):
     d = ImageDraw.Draw(img)
     d.line([(MARGIN, y_line), (W - MARGIN, y_line)], fill=(58, 76, 112), width=2)
     f2 = font(20, "bold")
-    tw = tracked_width(d, SLOGAN, f2, 3)
+    slogan = "ŞOU · ƏYLƏNCƏ · YOL · HAVA" if BRAND["mode"] == "bz" else SLOGAN
+    tw = tracked_width(d, slogan, f2, 3)
     if source_note:
         d.text((MARGIN, y_line + 26), source_note, font=font(28, "semibold"), fill=MUTED)
         sx = W - MARGIN - tw
     else:
         sx = MARGIN + 22
-    draw_tracked(d, sx, y_line + 32, SLOGAN, f2, SOFT, 3)
+    draw_tracked(d, sx, y_line + 32, slogan, f2, SOFT, 3)
     d.rectangle([sx - 22, y_line + 32, sx - 14, y_line + 52], fill=RED)
 
 

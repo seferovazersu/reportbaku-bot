@@ -873,6 +873,9 @@ def publish_with_recovery(cid, caption):
 def publish(post):
     """Hesabı kateqoriyaya görə seçib paylaşır."""
     global IG_TOKEN, IG_USER_ID
+    if post.get("account") == "bz" and not (IG_USER_2 and IG_TOKEN_2):
+        return {"ok": False, "stage": "container",
+                "error": "BakuZoom sirrləri (INSTAGRAM_TOKEN_2 / INSTAGRAM_USER_ID_2) Duymeleri yoxla işində yoxdur. Reportbaku-ya getmədi."}
     tok, uid = account_for(post)
     saved = (IG_TOKEN, IG_USER_ID)
     IG_TOKEN, IG_USER_ID = tok, uid
