@@ -3127,7 +3127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 132,
+  "count": 133,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17028,14 +17028,14 @@
  },
  {
   "created": "2026-12-26T23:27:57.101045+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HAVA",
   "headline": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb",
   "summary": "Ukrayna sərhədi yaxınlığındakı hava limanında təhlükəsizlik tədbirləri görülüb. Təyyarələrin enişi və qalxması məhdudlaşdırılıb.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/dunya/polsada-tehlukesizlik-tedbirleri-ukrayna-serhedi-yaxinligindaki-hava-limani-baglandi",
   "sensitive": true,
-  "caption": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb\n\nPolşanın Ukrayna sərhədi yaxınlığında yerləşən Jeşuv şəhərinin hava limanında uçuşlara məhdudiyyət qoyulub. Məlumata əsasən, aeroportda təyyarələrin enişi və qalxması müvəqqəti olaraq dayandırılıb. Tədbirlər təhlükəsizliyin təmin olunması məqsədilə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Jeşuv #havaLimani #Ukrayna",
+  "caption": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb\n\nPolşanın Ukrayna sərhədi yaxınlığında yerləşən Jeşuv şəhərinin hava limanında uçuşlara məhdudiyyət qoyulub. Məlumata əsasən, aeroportda təyyarələrin enişi və qalxması müvəqqəti olaraq dayandırılıb. Tədbirlər təhlükəsizliyin təmin olunması məqsədilə həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/940\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Jeşuv #havaLimani #Ukrayna",
   "tg_caption": "✈️ Polşanın Jeşuv şəhərinin hava limanında təhlükəsizlik tədbirləri çərçivəsində dəyişiklik edilib.\n\nUkrayna sərhədi yaxınlığında yerləşən aeroportda təyyarələrin enişi və qalxması müvəqqəti məhdudlaşdırılıb. Hazırda hava limanının fəaliyyəti tətbiq olunan məhdudiyyətlərə uyğun olaraq tənzimlənir.",
   "custom_source": "",
   "account": "bz",
@@ -17051,11 +17051,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-031817-02-r.jpg"
+  "cover": "20261227-031817-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/940",
+  "published_at": "2026-12-26T23:33:03.925232+00:00",
+  "instagram_id": "18121512275045991",
+  "permalink": "https://www.instagram.com/reel/DhbilqdKgRQ/"
  },
  {
   "created": "2026-12-26T23:27:57.101045+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HAVA",
   "headline": "Polşanın Jeşuv hava limanında uçuşlar müvəqqəti dayandırılıb",
   "summary": "Ukrayna sərhədi yaxınlığındakı hava limanında təhlükəsizlik tədbirləri görülüb. Təyyarələrin enişi və qalxması məhdudlaşdırılıb.",
@@ -17069,6 +17074,10 @@
   "src_name": "Oxu.az",
   "id": "20261227-031817-02-r-st",
   "kind": "story",
-  "image": "posts/20261227-031817-02-r-st.jpg"
+  "image": "posts/20261227-031817-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T23:33:20.727874+00:00",
+  "instagram_id": "18098671157197402",
+  "permalink": ""
  }
 ]
