@@ -3548,7 +3548,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 127,
+  "count": 128,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -16615,14 +16615,14 @@
  },
  {
   "created": "2026-12-26T20:07:50.924944+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
   "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/samuxda-mekteblinin-zorakiliga-meruz-qalmasi-ile-bagli-arasdirma-aparilir-1026389",
   "sensitive": true,
-  "caption": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır\n\nSamux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı qeydə alınıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə əlaqədar dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Samux #məktəb #araşdırma #polis",
+  "caption": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır\n\nSamux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı qeydə alınıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə əlaqədar dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/934\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Samux #məktəb #araşdırma #polis",
   "tg_caption": "🏫 Samuxda şagirdə qarşı zorakılıq tətbiq edilməsi ilə bağlı araşdırmaya başlanılıb.\n\nGəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, Samux şəhər 3 nömrəli tam orta məktəbin şagirdinə qarşı zorakılıq faktı ilə bağlı dərhal aidiyyəti qurumlara məlumat verilib. Hazırda fakt üzrə hüquq-mühafizə orqanları və polis tərəfindən müvafiq araşdırma aparılır.",
   "custom_source": "",
   "account": "",
@@ -16638,11 +16638,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261226-235441-05-r.jpg"
+  "cover": "20261226-235441-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/934",
+  "published_at": "2026-12-26T20:11:22.424565+00:00",
+  "instagram_id": "18123288179007336",
+  "permalink": "https://www.instagram.com/reel/DhbLhQ5Mae8/"
  },
  {
   "created": "2026-12-26T20:07:50.924944+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Samuxda məktəblinin zorakılığa məruz qalması ilə bağlı araşdırma aparılır",
   "summary": "Samuxda məktəblinin zorakılığa məruz qalması faktı üzrə araşdırmaya başlanılıb. Gəncə-Daşkəsən Regional Təhsil İdarəsindən bildirilib ki, məsələ ilə bağlı aidiyyəti qurumlara məlumat verilib.",
@@ -16656,6 +16661,10 @@
   "src_name": "APA",
   "id": "20261226-235441-05-r-st",
   "kind": "story",
-  "image": "posts/20261226-235441-05-r-st.jpg"
+  "image": "posts/20261226-235441-05-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T20:11:36.810031+00:00",
+  "instagram_id": "17983899459149861",
+  "permalink": ""
  }
 ]
