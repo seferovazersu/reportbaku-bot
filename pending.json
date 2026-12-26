@@ -16525,7 +16525,7 @@
  },
  {
   "created": "2026-12-26T20:06:49.642280+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "YOL",
   "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
   "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
@@ -16552,7 +16552,7 @@
  },
  {
   "created": "2026-12-26T20:06:49.642280+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "YOL",
   "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
   "summary": "Dekabrın 27-də bəzi magistral avtomobil yollarında dumanlı hava şəraiti müşahidə olunacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
@@ -16570,7 +16570,7 @@
  },
  {
   "created": "2026-12-26T20:07:15.375736+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
   "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
@@ -16597,7 +16597,7 @@
  },
  {
   "created": "2026-12-26T20:07:15.375736+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Dekabrın 27 tarixinə olan hava proqnozu ictimaiyyətə təqdim olundu",
   "summary": "Sabah Abşeron yarımadasında və paytaxtda buludluluğun dəyişkən olacağı, ümumilikdə yağıntısız hava şəraitinin hökm sürəcəyi gözlənilir. Bölgələrdə isə dağlıq zonaların qarla örtüləcəyi, ayrı-ayrı məntəqələrdə dumanlı hava müşahidə ediləcəyi proqnozlaşdırılır.",
@@ -16666,5 +16666,31 @@
   "published_at": "2026-12-26T20:11:36.810031+00:00",
   "instagram_id": "17983899459149861",
   "permalink": ""
+ },
+ {
+  "id": "20261227-002044-u",
+  "kind": "news",
+  "created": "2026-12-26T20:20:44.478698+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılarak hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfW2swIW6QXy3lkdVI35y7PGIqx6bhAAO6AAIc54FJlqV6hubspBA9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurt",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılara",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
