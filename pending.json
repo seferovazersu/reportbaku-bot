@@ -1972,10 +1972,8 @@
   "date": "2026-12-26",
   "warn80": true,
   "warn100": true,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -15860,28 +15858,83 @@
   "id": "20261226-233348-u",
   "kind": "news",
   "created": "2026-12-26T19:33:48.265597+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Ukraynanın paytaxtı Kiyev şəhərində ehtiram yürüşü və vida mərasimi keçirilib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub",
+  "summary": "Ukrayna paytaxtında Rusiya–Ukrayna savaşında canından keçən Azərbaycanın Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə ilə vidalaşıblar. Həmin şəhərdə onun şərəfinə ehtiram yürüşü gerçəkləşdirilib.",
+  "caption_text": "Rusiya–Ukrayna döyüşlərində şəhid olan Vətən müharibəsi iştirakçısı, qazi Orxan Sulduz oğlu Həsənzadə ilə əlaqədar Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi quraşdırılıb.\n\nAnım tədbirində mərhumun əziz xatirəsi yad olunub və müvafiq qaydada mərasim icra edilib.",
+  "voiceover": "Rusiya–Ukrayna müharibəsində qurban gedən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.",
+  "hashtags": [
+   "#OrxanHəsənzadə",
+   "#Qazi",
+   "#Kiyev",
+   "#Xəbər",
+   "#ReportBaku"
+  ],
+  "highlight": [
+   "Orxan Həsənzadə",
+   "Kiyev"
+  ],
+  "source_note": "",
+  "source_title": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Ukraynanın paytaxtı Kiy",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Rusiya–Ukrayna müharibəsində həyatını itirən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadənin anılması üçün Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.\n\nGerçəkləşdirilən tədbirdə mərhum qazinin əziz xatirəsinə ehtiram bildirilib. Yürüş və vida mərasimi məhz Kiyevdə reallaşdırılıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-26T19:34:55.865423+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub",
+  "summary": "Ukrayna paytaxtında Rusiya–Ukrayna savaşında canından keçən Azərbaycanın Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə ilə vidalaşıblar. Həmin şəhərdə onun şərəfinə ehtiram yürüşü gerçəkləşdirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub\n\nRusiya–Ukrayna döyüşlərində şəhid olan Vətən müharibəsi iştirakçısı, qazi Orxan Sulduz oğlu Həsənzadə ilə əlaqədar Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi quraşdırılıb.\n\nAnım tədbirində mərhumun əziz xatirəsi yad olunub və müvafiq qaydada mərasim icra edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #OrxanHəsənzadə #Qazi #Kiyev",
+  "tg_caption": "🚨 Rusiya–Ukrayna müharibəsində həyatını itirən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadənin anılması üçün Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.\n\nGerçəkləşdirilən tədbirdə mərhum qazinin əziz xatirəsinə ehtiram bildirilib. Yürüş və vida mərasimi məhz Kiyevdə reallaşdırılıb.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-233348-u-r",
+  "kind": "reel",
+  "video": "20261226-233348-u-r.mp4",
+  "voiceover": "Rusiya–Ukrayna müharibəsində qurban gedən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIfHWswFnKbUPK5grDFcL4PZQAB5O6M8wACkLkAAhzngUm3ZG3P09Aguj0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzad",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261226-233348-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:34:55.865423+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub",
+  "summary": "Ukrayna paytaxtında Rusiya–Ukrayna savaşında canından keçən Azərbaycanın Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə ilə vidalaşıblar. Həmin şəhərdə onun şərəfinə ehtiram yürüşü gerçəkləşdirilib.",
   "source_note": "",
-  "source_title": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Ukraynanın paytaxtı Kiy",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub\n\nRusiya–Ukrayna döyüşlərində şəhid olan Vətən müharibəsi iştirakçısı, qazi Orxan Sulduz oğlu Həsənzadə ilə əlaqədar Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi quraşdırılıb.\n\nAnım tədbirində mərhumun əziz xatirəsi yad olunub və müvafiq qaydada mərasim icra edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #OrxanHəsənzadə #Qazi #Kiyev",
+  "tg_caption": "🚨 Rusiya–Ukrayna müharibəsində həyatını itirən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadənin anılması üçün Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.\n\nGerçəkləşdirilən tədbirdə mərhum qazinin əziz xatirəsinə ehtiram bildirilib. Yürüş və vida mərasimi məhz Kiyevdə reallaşdırılıb.",
+  "custom_source": "",
   "account": "rb",
-  "card_sent": true
+  "src_name": "",
+  "id": "20261226-233348-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-233348-u-r-st.jpg"
  }
 ]
