@@ -3546,7 +3546,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 122,
+  "count": 123,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15894,14 +15894,14 @@
  },
  {
   "created": "2026-12-26T19:34:55.865423+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub",
   "summary": "Ukrayna paytaxtında Rusiya–Ukrayna savaşında canından keçən Azərbaycanın Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə ilə vidalaşıblar. Həmin şəhərdə onun şərəfinə ehtiram yürüşü gerçəkləşdirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub\n\nRusiya–Ukrayna döyüşlərində şəhid olan Vətən müharibəsi iştirakçısı, qazi Orxan Sulduz oğlu Həsənzadə ilə əlaqədar Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi quraşdırılıb.\n\nAnım tədbirində mərhumun əziz xatirəsi yad olunub və müvafiq qaydada mərasim icra edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #OrxanHəsənzadə #Qazi #Kiyev",
+  "caption": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub\n\nRusiya–Ukrayna döyüşlərində şəhid olan Vətən müharibəsi iştirakçısı, qazi Orxan Sulduz oğlu Həsənzadə ilə əlaqədar Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi quraşdırılıb.\n\nAnım tədbirində mərhumun əziz xatirəsi yad olunub və müvafiq qaydada mərasim icra edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/928\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #OrxanHəsənzadə #Qazi #Kiyev",
   "tg_caption": "🚨 Rusiya–Ukrayna müharibəsində həyatını itirən Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadənin anılması üçün Ukraynanın paytaxtı Kiyevdə ehtiram yürüşü və vida mərasimi təşkil olunub.\n\nGerçəkləşdirilən tədbirdə mərhum qazinin əziz xatirəsinə ehtiram bildirilib. Yürüş və vida mərasimi məhz Kiyevdə reallaşdırılıb.",
   "custom_source": "",
   "account": "rb",
@@ -15917,11 +15917,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-233348-u-r.jpg"
+  "cover": "20261226-233348-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/928",
+  "published_at": "2026-12-26T19:39:02.404993+00:00",
+  "instagram_id": "18444094012195161",
+  "permalink": "https://www.instagram.com/reel/DhbHxkpxw3C/"
  },
  {
   "created": "2026-12-26T19:34:55.865423+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kiyev şəhərində qazi Orxan Həsənzadənin xatirəsinə yürüş və vidalaşma mərasimi baş tutub",
   "summary": "Ukrayna paytaxtında Rusiya–Ukrayna savaşında canından keçən Azərbaycanın Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə ilə vidalaşıblar. Həmin şəhərdə onun şərəfinə ehtiram yürüşü gerçəkləşdirilib.",
@@ -15935,6 +15940,10 @@
   "src_name": "",
   "id": "20261226-233348-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-233348-u-r-st.jpg"
+  "image": "posts/20261226-233348-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T19:39:14.924557+00:00",
+  "instagram_id": "18340917574263200",
+  "permalink": ""
  }
 ]
