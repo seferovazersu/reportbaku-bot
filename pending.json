@@ -4606,7 +4606,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 96,
+  "count": 97,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14410,18 +14410,20 @@
   "source_title": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir sıra fəsadlara səbəb olub.\n\nÇa",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "created": "2026-12-26T05:00:05.129244+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qrip tüğyan edir: özümüzü necə qoruyaq?",
   "summary": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nQrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nQrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/900\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
   "custom_source": "Mənbə: Aztv1",
   "account": "rb",
@@ -14437,11 +14439,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261225-231038-u-r.jpg"
+  "cover": "20261225-231038-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/900",
+  "published_at": "2026-12-26T05:02:39.989015+00:00",
+  "instagram_id": "18145679086620549",
+  "permalink": "https://www.instagram.com/reel/DhZjfO4h4Xu/"
  },
  {
   "created": "2026-12-26T05:00:05.129244+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Qrip tüğyan edir: özümüzü necə qoruyaq?",
   "summary": "Qrip tüğyan edir: özümüzü necə qoruyaq?\n\nMənbə: Aztv1",
@@ -14455,6 +14462,36 @@
   "src_name": "Aztv1",
   "id": "20261225-231038-u-r-st",
   "kind": "story",
-  "image": "posts/20261225-231038-u-r-st.jpg"
+  "image": "posts/20261225-231038-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T05:02:53.342795+00:00",
+  "instagram_id": "18111632339137620",
+  "permalink": ""
+ },
+ {
+  "id": "20261226-090139-u",
+  "kind": "news",
+  "created": "2026-12-26T05:01:39.669316+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlum xəstəlik nəticəsində son bir ayda azı 30 nəfər ölüb. Səhiyyə Nazirliyi ölüm hallarının Kisanga adasında qeydə alındığını bildirib.\n\nNazirliyin məlumatında ölənlərin sayının 30-35 nəfər arasında dəyişdiyi qeyd olunub. Xəstəliyin mənşəyi hələ müəyyənləşdirilməyib, çünki mərhumların yaxınları tibb işçilərinə lazımi nümunələri götürməyə icazə verməyib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIeXGsvSeKCNGAHmS8lWNqWq8nopPI5AAKdIGsbjrx4Sag4MMiYSnkwAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublik",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "KDR-nin Tşopo əyalətində naməlum xəstəlikdən azı 30 nəfər ölüb\n\nKonqo Demokratik Respublikasının Tşopo əyalətində naməlu",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
