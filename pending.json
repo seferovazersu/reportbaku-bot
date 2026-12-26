@@ -15719,7 +15719,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Cəlilabadda taxıl anbarında yanğın baş verdi\n\nCəlilabad rayonunun Stansiya adlanan ərazisində yerləşən taxıl anbarında yanğın hadisəsi baş verib. Güclü alovun söndürülməsi istiqamətində işlər aparılır. Hadisənin səbəbləri və dəyən ziyan barədə əlavə məlumat veriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Cəlilabad #Yanğın #Fövqəladə",
+  "caption": "Cəlilabadda taxıl anbarında yanğın baş verdi\n\nCəlilabad rayonunun Stansiya adlanan ərazisində yerləşən taxıl anbarında yanğın hadisəsi baş verib. Güclü alovun söndürülməsi istiqamətində işlər aparılır. Hadisənin səbəbləri və dəyən ziyan barədə əlavə məlumat veriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/926\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Cəlilabad #Yanğın #Fövqəladə",
   "tg_caption": "🚨 Cəlilabad rayonunun Stansiya adlanan ərazisindəki taxıl anbarında güclü yanğın başlayıb. Hadisə yerinə aidiyyəti qurumların qüvvələri cəlb olunub. Alovun əraziyə yayılmasının qarşısının alınması üçün tədbirlər görülür. Yanğının başvermə səbəbləri araşdırılır. Hazırda hadisə ilə bağlı əlavə təfərrüatlar dəqiqləşdirilir.",
   "custom_source": "",
   "account": "bz",
@@ -15735,7 +15735,9 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-214348-u-r.jpg"
+  "cover": "20261226-214348-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/926"
  },
  {
   "created": "2026-12-26T18:20:59.820323+00:00",
@@ -15753,6 +15755,7 @@
   "src_name": "",
   "id": "20261226-214348-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-214348-u-r-st.jpg"
+  "image": "posts/20261226-214348-u-r-st.jpg",
+  "with_source": false
  }
 ]
