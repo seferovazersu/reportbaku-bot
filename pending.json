@@ -14543,29 +14543,37 @@
   "id": "20261226-120427-u",
   "kind": "news",
   "created": "2026-12-26T08:04:27.652642+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIekGsvdQK9dAEK8IFagtSYS-SLBurKAAIDrAACjrx4Saok2ZrYIAgfPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb",
+  "summary": "Beyləqanda Kamaz yük maşını və traktorun qəzaya uğraması nəticəsində 4 nəfər xəsarət alaraq tibb müəssisəsinə çatdırılıb.",
+  "caption_text": "Beyləqan ərazisində ciddi yol qəzası baş verib. Kamaz markalı yük avtomobili ilə traktorun toqquşması nəticəsində 4 vətəndaş müxtəlif dərəcəli xəsarətlər alıb. Dərhal hadisə yerinə təcili yardım həkimləri gəlib.",
+  "voiceover": "Beyləqanda Kamaz markalı yük maşını ilə traktor bir-birinə çırpılıb. Qəza 4 nəfərin xəsarət alması ilə nəticələnib. Hadisə ilə əlaqədar araşdırma aparılır.",
+  "hashtags": [
+   "#Beyləqan",
+   "#YolQəzası",
+   "#Xəbərlər",
+   "#ReportBaku"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "4 nəfər"
+  ],
   "source_note": "",
   "source_title": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Beyləqanda yük maşını ilə traktorun iştirakı ilə yol qəzası qeydə alınıb. Hadisə nəticəsində 4 nəfər yaralanıb. Zərərçəkənlərə vaxtında tibbi yardım göstərilib. Araşdırmalar davam etdirilir.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-26T08:05:00.361271+00:00",
@@ -14645,6 +14653,79 @@
   "source_title": "Baş Dövlət Yol Polisi İdarəsi\n\n⚠️ Hazırda Bakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə aparılan bərkidilmə işləri i",
   "link": "",
   "sensitive": false,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "id": "20261226-120715-u",
+  "kind": "news",
+  "created": "2026-12-26T08:07:15.171721+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIemmsvdakaEOJT3p0UV7rb85fZhhiFAAILrAACjrx4SZHKSTFH0vBBPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
+  "link": "",
+  "sensitive": false,
   "acc_asked": true
+ },
+ {
+  "created": "2026-12-26T08:07:20.827737+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb",
+  "summary": "Beyləqanda Kamaz yük maşını və traktorun qəzaya uğraması nəticəsində 4 nəfər xəsarət alaraq tibb müəssisəsinə çatdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb\n\nBeyləqan ərazisində ciddi yol qəzası baş verib. Kamaz markalı yük avtomobili ilə traktorun toqquşması nəticəsində 4 vətəndaş müxtəlif dərəcəli xəsarətlər alıb. Dərhal hadisə yerinə təcili yardım həkimləri gəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beyləqan #YolQəzası #Xəbərlər",
+  "tg_caption": "🚨 Beyləqanda yük maşını ilə traktorun iştirakı ilə yol qəzası qeydə alınıb. Hadisə nəticəsində 4 nəfər yaralanıb. Zərərçəkənlərə vaxtında tibbi yardım göstərilib. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120427-u-r",
+  "kind": "reel",
+  "video": "20261226-120427-u-r.mp4",
+  "voiceover": "Beyləqanda Kamaz markalı yük maşını ilə traktor bir-birinə çırpılıb. Qəza 4 nəfərin xəsarət alması ilə nəticələnib. Hadisə ilə əlaqədar araşdırma aparılır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIekGsvdQK9dAEK8IFagtSYS-SLBurKAAIDrAACjrx4Saok2ZrYIAgfPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-120427-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T08:07:20.827737+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb",
+  "summary": "Beyləqanda Kamaz yük maşını və traktorun qəzaya uğraması nəticəsində 4 nəfər xəsarət alaraq tibb müəssisəsinə çatdırılıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb\n\nBeyləqan ərazisində ciddi yol qəzası baş verib. Kamaz markalı yük avtomobili ilə traktorun toqquşması nəticəsində 4 vətəndaş müxtəlif dərəcəli xəsarətlər alıb. Dərhal hadisə yerinə təcili yardım həkimləri gəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beyləqan #YolQəzası #Xəbərlər",
+  "tg_caption": "🚨 Beyləqanda yük maşını ilə traktorun iştirakı ilə yol qəzası qeydə alınıb. Hadisə nəticəsində 4 nəfər yaralanıb. Zərərçəkənlərə vaxtında tibbi yardım göstərilib. Araşdırmalar davam etdirilir.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120427-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-120427-u-r-st.jpg"
  }
 ]
