@@ -1972,10 +1972,8 @@
   "date": "2026-12-26",
   "warn80": true,
   "warn100": true,
-  "count": 5,
-  "by": {
-   "reel": 5
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -15597,28 +15595,83 @@
   "id": "20261226-212144-u",
   "kind": "news",
   "created": "2026-12-26T17:21:44.034080+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cəlilabad rayonunun “Stansiya” adlanan ərazisində taxıl anbarında baş verib.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Cəlilabadın Stansiya ərazisində taxıl anbarında yanğın baş verib",
+  "summary": "Cəlilabad rayonunun Stansiya adlanan hissəsində yerləşən taxıl anbarında güclü yanğın qeydə alınıb. Hadisənin səbəbləri və nəticələri barədə araşdırma aparılır.",
+  "caption_text": "Cəlilabad rayonunun Stansiya adlanan ərazisində yerləşən taxıl anbarında güclü yanğın baş verib. Hadisə yerinə müvafiq qüvvələr cəlb olunub.\n\nYanğınla mübarizə tədbirləri davam etdirilir. Əlavə məlumat veriləcək.",
+  "voiceover": "Cəlilabad rayonunun Stansiya ərazisində yerləşən taxıl anbarında güclü yanğın başlayıb. Hadisə yerinə müvafiq qüvvələr cəlb olunub, yanğının söndürülməsi istiqamətində tədbirlər görülür.",
+  "hashtags": [
+   "#Cəlilabad",
+   "#Yanğın",
+   "#FHN",
+   "#Xəbər"
+  ],
+  "highlight": [
+   "Cəlilabad",
+   "taxıl anbarı",
+   "yanğın"
+  ],
+  "source_note": "",
+  "source_title": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cəlilabad rayonunun “Stansiya” a",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "bz",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Cəlilabad rayonunun Stansiya adlanan ərazisindəki taxıl anbarında güclü yanğın başlayıb. \n\nYanğının başvermə səbəbləri hələlik məlum deyil. Hadisə yerinə əməliyyat qüvvələri cəlb olunub. Alovun söndürülməsi istiqamətində tədbirlər görülür. Hadisənin təfərrüatları barədə əlavə açıqlama veriləcək.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-26T17:23:08.523747+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Cəlilabadın Stansiya ərazisində taxıl anbarında yanğın baş verib",
+  "summary": "Cəlilabad rayonunun Stansiya adlanan hissəsində yerləşən taxıl anbarında güclü yanğın qeydə alınıb. Hadisənin səbəbləri və nəticələri barədə araşdırma aparılır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Cəlilabadın Stansiya ərazisində taxıl anbarında yanğın baş verib\n\nCəlilabad rayonunun Stansiya adlanan ərazisində yerləşən taxıl anbarında güclü yanğın baş verib. Hadisə yerinə müvafiq qüvvələr cəlb olunub.\n\nYanğınla mübarizə tədbirləri davam etdirilir. Əlavə məlumat veriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Cəlilabad #Yanğın #FHN",
+  "tg_caption": "🚨 Cəlilabad rayonunun Stansiya adlanan ərazisindəki taxıl anbarında güclü yanğın başlayıb. \n\nYanğının başvermə səbəbləri hələlik məlum deyil. Hadisə yerinə əməliyyat qüvvələri cəlb olunub. Alovun söndürülməsi istiqamətində tədbirlər görülür. Hadisənin təfərrüatları barədə əlavə açıqlama veriləcək.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261226-212144-u-r",
+  "kind": "reel",
+  "video": "20261226-212144-u-r.mp4",
+  "voiceover": "Cəlilabad rayonunun Stansiya ərazisində yerləşən taxıl anbarında güclü yanğın başlayıb. Hadisə yerinə müvafiq qüvvələr cəlb olunub, yanğının söndürülməsi istiqamətində tədbirlər görülür.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIfB2sv94ISoku1Y6DkDrFCJQABKoipLQACKbgAAhzngUnu8_qM3GVhqj0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261226-212144-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T17:23:08.523747+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Cəlilabadın Stansiya ərazisində taxıl anbarında yanğın baş verib",
+  "summary": "Cəlilabad rayonunun Stansiya adlanan hissəsində yerləşən taxıl anbarında güclü yanğın qeydə alınıb. Hadisənin səbəbləri və nəticələri barədə araşdırma aparılır.",
   "source_note": "",
-  "source_title": "Cəlilabadın “Stansiya” adlanan ərazisində taxıl anbarında güclü yanğın başlayıb\n\nYanğın Cəlilabad rayonunun “Stansiya” a",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Cəlilabadın Stansiya ərazisində taxıl anbarında yanğın baş verib\n\nCəlilabad rayonunun Stansiya adlanan ərazisində yerləşən taxıl anbarında güclü yanğın baş verib. Hadisə yerinə müvafiq qüvvələr cəlb olunub.\n\nYanğınla mübarizə tədbirləri davam etdirilir. Əlavə məlumat veriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Cəlilabad #Yanğın #FHN",
+  "tg_caption": "🚨 Cəlilabad rayonunun Stansiya adlanan ərazisindəki taxıl anbarında güclü yanğın başlayıb. \n\nYanğının başvermə səbəbləri hələlik məlum deyil. Hadisə yerinə əməliyyat qüvvələri cəlb olunub. Alovun söndürülməsi istiqamətində tədbirlər görülür. Hadisənin təfərrüatları barədə əlavə açıqlama veriləcək.",
+  "custom_source": "",
   "account": "bz",
-  "card_sent": true
+  "src_name": "",
+  "id": "20261226-212144-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-212144-u-r-st.jpg"
  }
 ]
