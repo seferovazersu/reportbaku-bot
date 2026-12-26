@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 107,
+  "count": 108,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14813,14 +14813,14 @@
  },
  {
   "created": "2026-12-26T08:16:20.938590+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
   "summary": "ABŞ hərbi gəmisi Kuba sahillərində görünüb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib\n\nABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə görünmə səbəbi hələlik açıqlanmayıb. Hadisə ilə bağlı rəsmi qurumlardan əlavə məlumat verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Kuba #hərbigəmi",
+  "caption": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib\n\nABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə görünmə səbəbi hələlik açıqlanmayıb. Hadisə ilə bağlı rəsmi qurumlardan əlavə məlumat verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/911\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Kuba #hərbigəmi",
   "tg_caption": "🚨 ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Hazırda gəminin həmin ərazidə olma səbəbi barədə heç bir rəsmi açıqlama verilməyib. Məsələ ilə bağlı digər təfərrüatlar hələlik məlum deyil.",
   "custom_source": "",
   "account": "rb",
@@ -14836,11 +14836,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-120715-u-r.jpg"
+  "cover": "20261226-120715-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/911",
+  "published_at": "2026-12-26T08:18:41.630015+00:00",
+  "instagram_id": "18492628144112394",
+  "permalink": "https://www.instagram.com/reel/DhZ56h7Rv7N/"
  },
  {
   "created": "2026-12-26T08:16:20.938590+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
   "summary": "ABŞ hərbi gəmisi Kuba sahillərində görünüb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
@@ -14854,6 +14859,10 @@
   "src_name": "",
   "id": "20261226-120715-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-120715-u-r-st.jpg"
+  "image": "posts/20261226-120715-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:19:16.392509+00:00",
+  "instagram_id": "18148104589612686",
+  "permalink": ""
  }
 ]
