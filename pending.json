@@ -1972,10 +1972,8 @@
   "date": "2026-12-27",
   "warn80": false,
   "warn100": false,
-  "count": 6,
-  "by": {
-   "reel": 6
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -16671,29 +16669,37 @@
   "id": "20261227-002044-u",
   "kind": "news",
   "created": "2026-12-26T20:20:44.478698+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılarak hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIfW2swIW6QXy3lkdVI35y7PGIqx6bhAAO6AAIc54FJlqV6hubspBA9BA",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "İstanbulda uşaq arabası ilə suya yuvarlanan körpə xilas olunub",
+  "summary": "İstanbulun Fatih rayonunda uşaq arabası ilə dənizə düşən azyaşlı suya tullanlan gənc tərəfindən xilas edilib. Xəstəxanaya yerləşdirilən 1 yaşlı uşağın həyati təhlükəsi qalır.",
+  "caption_text": "Hadisə İstanbulun Fatih səmtində qeydə alınıb. Körpə arabası ilə birlikdə dənizə yuvarlanan 1 yaşlı uşaq suya tullanan igid gənc tərəfindən sudan çıxarılıb.\n\nOna ilkin yardım göstərildikdən sonra xəstəgözə çatdırılan azyaşlının müalicə prosesi davam etdirilir. Tibb işçilərinin sözlərinə görə, uşağın həyatı üçün təhlükə hələ də qüvvədədir.",
+  "voiceover": "İstanbulun Fatih rayonunda uşaq arabası ilə dənizə düşən 1 yaşlı körpə suya tullanan gənc tərəfindən xilas edilib. İlkin tibbi yardım göstərilərək xəstəxanaya çatdırılan uşağın həyati təhlükəsi hələ də qalır.",
+  "hashtags": [
+   "#İstanbul",
+   "#Hadisə",
+   "#Xəbər",
+   "#Türkiyə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurt",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "İstanbul"
+  ],
   "source_note": "",
   "source_title": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılara",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 İstanbulun Fatih rayonunda şokeedici hadisə yaşanıb. Uşaq arabası ilə birgə dənizə düşən 1 yaşlı körpə dərhal suya dalan vətəndaşın səyi nəticəsində xilas edilib.\n\nSudan çıxarılan azyaşlıya dərhal zəruri ilkin tibbi yardım edilib. Daha sonra tibb müəssisəsinə yerləşdirilən uşağın durumu həkim nəzarətindədir. Mütəxəssislərin verdiyi məlumata əsasən, onun həyati təhlükəsi hələ də qalmaqdadır.",
+  "custom_source": ""
  },
  {
   "id": "20261227-002113-u",
@@ -16722,5 +16728,50 @@
   "acc_asked": true,
   "account": "bz",
   "card_sent": true
+ },
+ {
+  "created": "2026-12-26T20:21:54.176640+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "İstanbulda uşaq arabası ilə suya yuvarlanan körpə xilas olunub",
+  "summary": "İstanbulun Fatih rayonunda uşaq arabası ilə dənizə düşən azyaşlı suya tullanlan gənc tərəfindən xilas edilib. Xəstəxanaya yerləşdirilən 1 yaşlı uşağın həyati təhlükəsi qalır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "İstanbulda uşaq arabası ilə suya yuvarlanan körpə xilas olunub\n\nHadisə İstanbulun Fatih səmtində qeydə alınıb. Körpə arabası ilə birlikdə dənizə yuvarlanan 1 yaşlı uşaq suya tullanan igid gənc tərəfindən sudan çıxarılıb.\n\nOna ilkin yardım göstərildikdən sonra xəstəgözə çatdırılan azyaşlının müalicə prosesi davam etdirilir. Tibb işçilərinin sözlərinə görə, uşağın həyatı üçün təhlükə hələ də qüvvədədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Türkiyə",
+  "tg_caption": "🚨 İstanbulun Fatih rayonunda şokeedici hadisə yaşanıb. Uşaq arabası ilə birgə dənizə düşən 1 yaşlı körpə dərhal suya dalan vətəndaşın səyi nəticəsində xilas edilib.\n\nSudan çıxarılan azyaşlıya dərhal zəruri ilkin tibbi yardım edilib. Daha sonra tibb müəssisəsinə yerləşdirilən uşağın durumu həkim nəzarətindədir. Mütəxəssislərin verdiyi məlumata əsasən, onun həyati təhlükəsi hələ də qalmaqdadır.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261227-002044-u-r",
+  "kind": "reel",
+  "video": "20261227-002044-u-r.mp4",
+  "voiceover": "İstanbulun Fatih rayonunda uşaq arabası ilə dənizə düşən 1 yaşlı körpə suya tullanan gənc tərəfindən xilas edilib. İlkin tibbi yardım göstərilərək xəstəxanaya çatdırılan uşağın həyati təhlükəsi hələ də qalır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfW2swIW6QXy3lkdVI35y7PGIqx6bhAAO6AAIc54FJlqV6hubspBA9BA",
+    "type": "video"
+   }
+  ],
+  "cover": "20261227-002044-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T20:21:54.176640+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "İstanbulda uşaq arabası ilə suya yuvarlanan körpə xilas olunub",
+  "summary": "İstanbulun Fatih rayonunda uşaq arabası ilə dənizə düşən azyaşlı suya tullanlan gənc tərəfindən xilas edilib. Xəstəxanaya yerləşdirilən 1 yaşlı uşağın həyati təhlükəsi qalır.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "İstanbulda uşaq arabası ilə suya yuvarlanan körpə xilas olunub\n\nHadisə İstanbulun Fatih səmtində qeydə alınıb. Körpə arabası ilə birlikdə dənizə yuvarlanan 1 yaşlı uşaq suya tullanan igid gənc tərəfindən sudan çıxarılıb.\n\nOna ilkin yardım göstərildikdən sonra xəstəgözə çatdırılan azyaşlının müalicə prosesi davam etdirilir. Tibb işçilərinin sözlərinə görə, uşağın həyatı üçün təhlükə hələ də qüvvədədir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Türkiyə",
+  "tg_caption": "🚨 İstanbulun Fatih rayonunda şokeedici hadisə yaşanıb. Uşaq arabası ilə birgə dənizə düşən 1 yaşlı körpə dərhal suya dalan vətəndaşın səyi nəticəsində xilas edilib.\n\nSudan çıxarılan azyaşlıya dərhal zəruri ilkin tibbi yardım edilib. Daha sonra tibb müəssisəsinə yerləşdirilən uşağın durumu həkim nəzarətindədir. Mütəxəssislərin verdiyi məlumata əsasən, onun həyati təhlükəsi hələ də qalmaqdadır.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261227-002044-u-r-st",
+  "kind": "story",
+  "image": "posts/20261227-002044-u-r-st.jpg"
  }
 ]
