@@ -9,6 +9,7 @@ post_drafts.json-dakı İLK xəbər götürülür (hər işləmədə yalnız 1 x
 """
 
 import json
+import re
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -22,8 +23,31 @@ TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 ANNOUNCE_COUNT = int(os.environ.get("ANNOUNCE_COUNT", "3"))   # hər işləmədə neçə xəbər kartı
 
 
+BZ_CATS = {"ŞOU-BİZNES", "ƏYLƏNCƏ", "MƏDƏNİYYƏT", "HAVA", "YOL"}
+BZ_RX = re.compile(r"yol|tıxac|parklan|avtobus|metro|nəqliyyat|hava|yağış|qar\b|temperatur|şou|müğənni|aktyor|"
+                   r"klip|konsert|film|serial|əyləncə|festival|mahnı|toy\b|ulduz|bloger", re.IGNORECASE)
+
+
+def route(d):
+    """Hesab və kateqoriya: yol/hava/əyləncə xəbərləri BakuZoom, qalanı Reportbaku."""
+    cat = str(d.get("category", "")).upper()
+    text = " ".join([d.get("headline", ""), d.get("summary", "")])
+    if cat in BZ_CATS or BZ_RX.search(text):
+        if cat not in BZ_CATS:
+            if re.search(r"yol|tıxac|parklan|avtobus|metro|nəqliyyat", text, re.IGNORECASE):
+                cat = "YOL"
+            elif re.search(r"hava|yağış|qar\b|temperatur", text, re.IGNORECASE):
+                cat = "HAVA"
+            else:
+                cat = "ƏYLƏNCƏ"
+        return "bz", cat
+    return "rb", cat
+
+
 def card_text(e, n=1, total=1):
     warn = "⚠️ HƏSSAS MÖVZU: şəkil/video seçəndə və paylaşmazdan əvvəl diqqətli olun\n\n" if e["sensitive"] else ""
+    acc = "🎪 BakuZoom" if e.get("account") == "bz" else "📰 Reportbaku"
+    warn = warn + "🏷 Hesab: " + acc + "\n\n"
     return (
         "📰 XƏBƏR %d/%d (media gözləyir)\n\n%s%s\n\n%s\n\n%s\n%s\n\n"
         "1) Linki açın, xəbərə uyğun şəkil/video tapın (müəllif hüququna diqqət edin).\n"
@@ -76,7 +100,8 @@ def main():
             "status": "awaiting_media",
             "custom": False,
             "media": [],
-            "category": d["category"],
+            "category": route(d)[1],
+            "account": route(d)[0],
             "headline": d["headline"],
             "summary": d["summary"],
             "caption_text": d.get("caption_text", ""),
