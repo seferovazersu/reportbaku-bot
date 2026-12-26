@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 108,
+  "count": 109,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14901,25 +14901,30 @@
  },
  {
   "created": "2026-12-26T08:22:26.314975+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Yasmin Rüstəmova Kardiologiya İnstitutunun direktoru təyin edildi",
   "summary": "Səhiyyə nazirinin əmri ilə Yasmin Rüstəmova Elmi-Tədqiqat Kardiologiya İnstitutunun direktoru təyin olunub. O, tanınmış alim Kamran Rüstəmovun qızıdır.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Yasmin Rüstəmova Kardiologiya İnstitutunun direktoru təyin edildi\n\nSəhiyyə nazirinin müvafiq əmri ilə tibb elmləri doktoru, professor Yasmin Rüstəmova Elmi-Tədqiqat Kardiologiya İnstitutunun direktoru təyin edilib. Yeni direktor tanınmış alim, publisist və ictimai xadim, texnika elmləri doktoru, professor Kamran Ənvər oğlu Rüstəmovun qızıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SəhiyyəNazirliyi #Kardiologiyaİnstitutu #Təyinat",
+  "caption": "Yasmin Rüstəmova Kardiologiya İnstitutunun direktoru təyin edildi\n\nSəhiyyə nazirinin müvafiq əmri ilə tibb elmləri doktoru, professor Yasmin Rüstəmova Elmi-Tədqiqat Kardiologiya İnstitutunun direktoru təyin edilib. Yeni direktor tanınmış alim, publisist və ictimai xadim, texnika elmləri doktoru, professor Kamran Ənvər oğlu Rüstəmovun qızıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/912\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SəhiyyəNazirliyi #Kardiologiyaİnstitutu #Təyinat",
   "tg_caption": "🏥 Səhiyyə nazirinin müvafiq əmri ilə tibb elmləri doktoru, professor Yasmin Rüstəmova Elmi-Tədqiqat Kardiologiya İnstitutunun direktoru təyin edilib. Yeni direktorun atası məşhur alim, publisist və ictimai xadim, texnika elmləri doktoru, professor Kamran Ənvər oğlu Rüstəmovdur.",
   "custom_source": "",
   "account": "rb",
   "src_name": "",
   "id": "20261226-122146-u-p",
   "kind": "post",
-  "image": "posts/20261226-122146-u-p.jpg"
+  "image": "posts/20261226-122146-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/912",
+  "published_at": "2026-12-26T08:23:05.045051+00:00",
+  "instagram_id": "17920141536596044",
+  "permalink": "https://www.instagram.com/p/DhZ6gPfhGCj/"
  },
  {
   "created": "2026-12-26T08:22:26.314975+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Yasmin Rüstəmova Kardiologiya İnstitutunun direktoru təyin edildi",
   "summary": "Səhiyyə nazirinin əmri ilə Yasmin Rüstəmova Elmi-Tədqiqat Kardiologiya İnstitutunun direktoru təyin olunub. O, tanınmış alim Kamran Rüstəmovun qızıdır.",
@@ -14933,6 +14938,10 @@
   "src_name": "",
   "id": "20261226-122146-u-s",
   "kind": "story",
-  "image": "posts/20261226-122146-u-s.jpg"
+  "image": "posts/20261226-122146-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:22:52.370995+00:00",
+  "instagram_id": "18120942464606341",
+  "permalink": ""
  }
 ]
