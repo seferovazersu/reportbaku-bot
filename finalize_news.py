@@ -44,6 +44,9 @@ def _load_voices():
 
 
 # ---------------- Telegram ----------------
+TG_LAST_ERR = ""
+
+
 def tg_post(method, data, files=None):
     if not (TG_TOKEN and TG_CHAT):
         print("  Telegram ayarları yoxdur.")
@@ -52,6 +55,8 @@ def tg_post(method, data, files=None):
         r = requests.post("https://api.telegram.org/bot%s/%s" % (TG_TOKEN, method),
                           data=dict(data, chat_id=TG_CHAT), files=files, timeout=180)
         if not r.ok:
+            global TG_LAST_ERR
+            TG_LAST_ERR = "%s: %s" % (r.status_code, r.text[:200])
             print("  Telegram xətası:", r.status_code, r.text[:200])
         return r.ok
     except Exception as e:
@@ -367,10 +372,16 @@ def build_for(e, pending):
                             [{"text": "🔊 Orijinal səs · hər ikisində", "callback_data": "reelo:%s:both" % rid}],
                             [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
                              {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
+                _cap = (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900]
+                _kb = json.dumps({"inline_keyboard": share_src_rows(rid)})
                 with open(out, "rb") as f:
-                    tg_post("sendVideo", {"caption": (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900],
-                                          "supports_streaming": "true", "width": VW, "height": VH,
-                                          "reply_markup": json.dumps({"inline_keyboard": share_src_rows(rid)})}, files={"video": f})
+                    _ok = tg_post("sendVideo", {"caption": _cap, "supports_streaming": "true", "width": VW, "height": VH,
+                                                "reply_markup": _kb}, files={"video": f})
+                if not _ok:
+                    with open(out, "rb") as f:
+                        _ok = tg_post("sendDocument", {"caption": _cap, "reply_markup": _kb}, files={"document": f})
+                if not _ok:
+                    notify("⚠️ Reels önizləməsi göndərilmədi (video Telegram-a yüklənmədi). Səbəb: %s" % TG_LAST_ERR[:200])
                 sid_r = rid + "-st"
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
