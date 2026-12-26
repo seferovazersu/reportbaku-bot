@@ -3546,7 +3546,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 120,
+  "count": 121,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15712,7 +15712,7 @@
  },
  {
   "created": "2026-12-26T18:20:59.820323+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Cəlilabadda taxıl anbarında yanğın baş verdi",
   "summary": "Cəlilabad rayonunun Stansiya adlanan ərazisində taxıl anbarında yanğın qeydə alınıb. Hadisə yerində müvafiq tədbirlər görülür.",
@@ -15737,11 +15737,14 @@
   ],
   "cover": "20261226-214348-u-r.jpg",
   "with_source": true,
-  "tg_link": "https://t.me/reportbaku_news/926"
+  "tg_link": "https://t.me/reportbaku_news/926",
+  "published_at": "2026-12-26T18:45:34.037692+00:00",
+  "instagram_id": "18122024882333561",
+  "permalink": "https://www.instagram.com/reel/DhbBschhmp4/"
  },
  {
   "created": "2026-12-26T18:20:59.820323+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Cəlilabadda taxıl anbarında yanğın baş verdi",
   "summary": "Cəlilabad rayonunun Stansiya adlanan ərazisində taxıl anbarında yanğın qeydə alınıb. Hadisə yerində müvafiq tədbirlər görülür.",
@@ -15756,6 +15759,9 @@
   "id": "20261226-214348-u-r-st",
   "kind": "story",
   "image": "posts/20261226-214348-u-r-st.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2026-12-26T18:45:47.513812+00:00",
+  "instagram_id": "18435760747156794",
+  "permalink": ""
  }
 ]
