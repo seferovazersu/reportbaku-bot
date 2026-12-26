@@ -14596,5 +14596,31 @@
   "published_at": "2026-12-26T06:49:57.364971+00:00",
   "instagram_id": "18346126603263635",
   "permalink": ""
+ },
+ {
+  "id": "20261226-120329-u",
+  "kind": "news",
+  "created": "2026-12-26T08:03:29.050156+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 nəfər həlak olub.\n\nOxu.Az xəbər verir ki, bu barədə \"G1\" portalı regionun yanğınsöndürmə xidmətinə istinadən məlumat yayıb.\n\nBildirilib ki, daha səkkiz nəfər tibbi yardım göstərilməsi üçün xəstəxanalara çatdırılıb.\n\nYanğının səbəbləri və həlak olanların şəxsiyyəti hələlik müəyyən edilməyib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIejWsvdKqnGIzHVPm5p9mEZ9vCz5pWAAOsAAKOvHhJHz7msGsFMtk9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 nəfər həlak olub.\n\nOxu.Az xəbə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
