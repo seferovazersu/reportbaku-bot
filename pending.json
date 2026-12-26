@@ -15033,5 +15033,31 @@
   "published_at": "2026-12-26T08:29:53.900085+00:00",
   "instagram_id": "17921872698512800",
   "permalink": ""
+ },
+ {
+  "id": "20261226-123928-u",
+  "kind": "news",
+  "created": "2026-12-26T08:39:28.899718+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIetmsvfNfz9f0rsLsD8GGiRr7nrkVYAAJsrAACjrx4SV7jYo4YMchMPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
