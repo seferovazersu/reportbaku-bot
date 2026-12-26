@@ -1972,8 +1972,10 @@
   "date": "2026-12-26",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -15768,28 +15770,81 @@
   "id": "20261226-232619-u",
   "kind": "news",
   "created": "2026-12-26T19:26:19.252832+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Liv Bona Dea Hospital ilə Nigar Köçərli arasında məhkəmə mübahisəsi barışıqla yekunlaşıb\n\nHospitaldan Lent.az-a verilən məlumata görə, tərəflər arasında qarşılıqlı razılıq əldə olunub.\n\n🔹 Bildirilib ki, Nigar Köçərlinin müraciətləri əsasında aparılan araşdırmalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar qəbul edilib.\n\n🤝 Sonuncu məhkəmə iclasında Nigar Köçərlinin barışıq təşəbbüsü qəbul olunub. Razılaşmaya əsasən, o, sosial media hesabında tərəflərin razılaşdırdığı mətni dəyişiklik etmədən paylaşacaq.\n\nHospital qeyd edib ki, barışıq hər hansı iddianın və ya səhvin qəbul edilməsi deyil.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Liv Bona Dea Hospital və Nigar Köçərli məhkəməni sulhla başa vurublar",
+  "summary": "Liv Bona Dea Hospital və Nigar Köçərli arasındakı məhkəmə çəkişməsi barışıqla nəticələnib. İki tərəf qarşılıqlı razılığa gəlib.",
+  "caption_text": "Liv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub. Tibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.",
+  "voiceover": "Liv Bona Dea Hospital ilə Nigar Köçərli arasındakı məhkəmə çəkişməsi barışıqla başa çatıb. Tərəflər qarşılıqlı razılıq əldə ediblər. Sonuncu məhkəmə iclasında isə barışıq təklifi qəbul olunub.",
+  "hashtags": [
+   "#LivBonaDeaHospital",
+   "#NigarKöçərli",
+   "#məhkəmə",
+   "#barışıq"
+  ],
+  "highlight": [
+   "Liv Bona Dea Hospital",
+   "Nigar Köçərli"
+  ],
+  "source_note": "",
+  "source_title": "Liv Bona Dea Hospital ilə Nigar Köçərli arasında məhkəmə mübahisəsi barışıqla yekunlaşıb\n\nHospitaldan Lent.az-a verilən ",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "⚖️ Liv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub.\n\nTibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-26T19:29:42.724244+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Liv Bona Dea Hospital və Nigar Köçərli məhkəməni sulhla başa vurublar",
+  "summary": "Liv Bona Dea Hospital və Nigar Köçərli arasındakı məhkəmə çəkişməsi barışıqla nəticələnib. İki tərəf qarşılıqlı razılığa gəlib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Liv Bona Dea Hospital və Nigar Köçərli məhkəməni sulhla başa vurublar\n\nLiv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub. Tibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #LivBonaDeaHospital #NigarKöçərli #məhkəmə #barışıq",
+  "tg_caption": "⚖️ Liv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub.\n\nTibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-232619-u-r",
+  "kind": "reel",
+  "video": "20261226-232619-u-r.mp4",
+  "voiceover": "Liv Bona Dea Hospital ilə Nigar Köçərli arasındakı məhkəmə çəkişməsi barışıqla başa çatıb. Tərəflər qarşılıqlı razılıq əldə ediblər. Sonuncu məhkəmə iclasında isə barışıq təklifi qəbul olunub.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIfFmswE4bGXNPAS8_1m3FLITwG6yWKAAI_MGsbHOeBSda--BL0HA39AQADAgADeAADPQQ",
     "type": "photo"
    }
   ],
+  "cover": "20261226-232619-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:29:42.724244+00:00",
+  "status": "pending",
   "category": "CƏMİYYƏT",
-  "headline": "Liv Bona Dea Hospital ilə Nigar Köçərli arasında məhkəmə mübahisəsi barışıqla yekunlaşıb\n\n",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Liv Bona Dea Hospital və Nigar Köçərli məhkəməni sulhla başa vurublar",
+  "summary": "Liv Bona Dea Hospital və Nigar Köçərli arasındakı məhkəmə çəkişməsi barışıqla nəticələnib. İki tərəf qarşılıqlı razılığa gəlib.",
   "source_note": "",
-  "source_title": "Liv Bona Dea Hospital ilə Nigar Köçərli arasında məhkəmə mübahisəsi barışıqla yekunlaşıb\n\nHospitaldan Lent.az-a verilən ",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Liv Bona Dea Hospital və Nigar Köçərli məhkəməni sulhla başa vurublar\n\nLiv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub. Tibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #LivBonaDeaHospital #NigarKöçərli #məhkəmə #barışıq",
+  "tg_caption": "⚖️ Liv Bona Dea Hospital və Nigar Köçərli arasında olan məhkəmə mübahisəsinə sulhla son qoyulub.\n\nTibb müəssisəsindən verilən açıqlamaya görə, tərəflər ortaq məxrəcə gəliblər. Qeyd olunub ki, Nigar Köçərlinin müraciətləri əsasında həyata keçirilən yoxlamalar nəticəsində xəstəxananın xeyrinə müvafiq qərarlar çıxarılıb.\n\nSonuncu məhkəmə prosesində Nigar Köçərlinin barışmaq təklifi müsbət qarşılanıb. Əldə olunan razılaşmaya əsasən, o, özünün sosial şəbəkə səhifəsində tərəflərin razılaşdırdığı mətni heç bir dəyişiklik etmədən yayımlayacaq. Xəstəxana vurğulayıb ki, bu barışıq heç bir iddianın və ya səhvin etirafı demək deyil.",
+  "custom_source": "",
   "account": "rb",
-  "card_sent": true
+  "src_name": "",
+  "id": "20261226-232619-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-232619-u-r-st.jpg"
  }
 ]
