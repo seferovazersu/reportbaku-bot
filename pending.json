@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 109,
+  "count": 110,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14982,14 +14982,14 @@
  },
  {
   "created": "2026-12-26T08:26:38.164513+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Müğənnilər AZAL təyyarə qəzasını xatırlayarkən gülümsədikləri üçün tənqid olunublar",
   "summary": "Müğənnilər Vəfa Şərifova və Zenfira İbrahimova AZAL təyyarə qəzasının ildönümünü xatırlayarkən gülümsədiklərinə görə izləyicilərin tənqidi ilə üzləşiblər. İzləyici narazılığından sonra Zenfira İbrahimova cavab olaraq video paylaşıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Müğənnilər AZAL təyyarə qəzasını xatırlayarkən gülümsədikləri üçün tənqid olunublar\n\nMüğənnilər Vəfa Şərifova və Zenfira İbrahimova AZAL təyyarə qəzasının ildönümünü xatırlayarkən gülümsədikləri üçün izləyicilər tərəfindən tənqid ediliblər. Sənətçilərin bu davranışı sosial şəbəkə istifadəçilərinin narazılığına səbəb olub. \n\nTənqidlərə cavab olaraq müğənni Zenfira İbrahimova izləyicilərə video vasitəsilə cavab verib. Hadisə izləyicilər tərəfindən birmənalı qarşılanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #VəfaŞərifova #Zenfiraİbrahimova #AZAL #şoubiznes",
+  "caption": "Müğənnilər AZAL təyyarə qəzasını xatırlayarkən gülümsədikləri üçün tənqid olunublar\n\nMüğənnilər Vəfa Şərifova və Zenfira İbrahimova AZAL təyyarə qəzasının ildönümünü xatırlayarkən gülümsədikləri üçün izləyicilər tərəfindən tənqid ediliblər. Sənətçilərin bu davranışı sosial şəbəkə istifadəçilərinin narazılığına səbəb olub. \n\nTənqidlərə cavab olaraq müğənni Zenfira İbrahimova izləyicilərə video vasitəsilə cavab verib. Hadisə izləyicilər tərəfindən birmənalı qarşılanmayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/913\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #VəfaŞərifova #Zenfiraİbrahimova #AZAL #şoubiznes",
   "tg_caption": "🎵 Müğənnilər Vəfa Şərifova və Zenfira İbrahimova AZAL təyyarə qəzasının ildönümünü xatırlayarkən gülümsədikləri üçün izləyicilər tərəfindən tənqid olunublar.\n\nİzləyicilərin sərt reaksiyasından sonra Zenfira İbrahimova məsələyə münasibət bildirib. O, tənqidlərə cavab olaraq sosial şəbəkə hesabında video yayımlayıb.",
   "custom_source": "",
   "account": "rb",
@@ -15005,11 +15005,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-122552-u-r.jpg"
+  "cover": "20261226-122552-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/913",
+  "published_at": "2026-12-26T08:31:00.475666+00:00",
+  "instagram_id": "18053250809832651",
+  "permalink": "https://www.instagram.com/reel/DhZ7UgDOX4G/"
  },
  {
   "created": "2026-12-26T08:26:38.164513+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Müğənnilər AZAL təyyarə qəzasını xatırlayarkən gülümsədikləri üçün tənqid olunublar",
   "summary": "Müğənnilər Vəfa Şərifova və Zenfira İbrahimova AZAL təyyarə qəzasının ildönümünü xatırlayarkən gülümsədiklərinə görə izləyicilərin tənqidi ilə üzləşiblər. İzləyici narazılığından sonra Zenfira İbrahimova cavab olaraq video paylaşıb.",
@@ -15023,6 +15028,10 @@
   "src_name": "",
   "id": "20261226-122552-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-122552-u-r-st.jpg"
+  "image": "posts/20261226-122552-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:29:53.900085+00:00",
+  "instagram_id": "17921872698512800",
+  "permalink": ""
  }
 ]
