@@ -16827,5 +16827,31 @@
   "id": "20261227-002113-u-r-st",
   "kind": "story",
   "image": "posts/20261227-002113-u-r-st.jpg"
+ },
+ {
+  "id": "20261227-002657-u",
+  "kind": "news",
+  "created": "2026-12-26T20:26:57.535168+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılarak hastaneye kaldırılan bebeğin hayati tehlikesi sürüyor.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfW2swIW6QXy3lkdVI35y7PGIqx6bhAAO6AAIc54FJlqV6hubspBA9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurt",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebeği, suya atlayan genç kurtardı.\n\nİlk müdahalesi yapılara",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
