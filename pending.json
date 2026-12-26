@@ -1,97 +1,5 @@
 [
  {
-  "id": "20261219-104434-u",
-  "kind": "news",
-  "created": "2026-12-19T06:44:34.162850+00:00",
-  "status": "built",
-  "custom": true,
-  "raw_text": "",
-  "media": [],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb",
-  "summary": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "caption_text": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "voiceover": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "hashtags": [],
-  "highlight": [],
-  "source_note": "",
-  "source_title": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "link": "",
-  "sensitive": false,
-  "groups": [
-   "14381301323051162"
-  ],
-  "card_sent": true,
-  "want_post": true,
-  "want_reel": false,
-  "tg_caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "custom_source": ""
- },
- {
-  "created": "2026-12-19T06:44:58.248962+00:00",
-  "status": "published",
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb",
-  "summary": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb\n\nAzərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/728\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
-  "tg_caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "custom_source": "",
-  "src_name": "",
-  "id": "20261219-104434-u-k",
-  "kind": "carousel",
-  "items": [
-   {
-    "type": "image",
-    "path": "posts/20261219-104434-u-p.jpg"
-   },
-   {
-    "type": "image",
-    "path": "posts/20261219-104434-u-c2.jpg"
-   },
-   {
-    "type": "image",
-    "path": "posts/20261219-104434-u-c3.jpg"
-   },
-   {
-    "type": "image",
-    "path": "posts/20261219-104434-u-c4.jpg"
-   },
-   {
-    "type": "image",
-    "path": "posts/20261219-104434-u-c5.jpg"
-   }
-  ],
-  "with_source": false,
-  "tg_link": "https://t.me/reportbaku_news/728",
-  "published_at": "2026-12-19T06:46:24.002480+00:00",
-  "instagram_id": "18139316737688258",
-  "permalink": "https://www.instagram.com/p/DhHt31bhNvy/"
- },
- {
-  "created": "2026-12-19T06:44:58.248962+00:00",
-  "status": "published",
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb",
-  "summary": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "source_note": "",
-  "link": "",
-  "sensitive": false,
-  "caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun yenidən hazırlanıb\n\nAzərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
-  "tg_caption": "Azərbaycanda \"Yol hərəkəti haqqında\" qanun\nyenidən hazırlanıb",
-  "custom_source": "",
-  "src_name": "",
-  "id": "20261219-104434-u-s",
-  "kind": "story",
-  "image": "posts/20261219-104434-u-s.jpg",
-  "with_source": false,
-  "published_at": "2026-12-19T06:46:36.658585+00:00",
-  "instagram_id": "18124243999778143",
-  "permalink": ""
- },
- {
   "id": "20261219-153652-u",
   "kind": "news",
   "created": "2026-12-19T11:36:52.788057+00:00",
@@ -2559,10 +2467,8 @@
   "date": "2026-12-26",
   "warn80": true,
   "warn100": true,
-  "count": 12,
-  "by": {
-   "reel": 12
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14601,29 +14507,37 @@
   "id": "20261226-120329-u",
   "kind": "news",
   "created": "2026-12-26T08:03:29.050156+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 nəfər həlak olub.\n\nOxu.Az xəbər verir ki, bu barədə \"G1\" portalı regionun yanğınsöndürmə xidmətinə istinadən məlumat yayıb.\n\nBildirilib ki, daha səkkiz nəfər tibbi yardım göstərilməsi üçün xəstəxanalara çatdırılıb.\n\nYanğının səbəbləri və həlak olanların şəxsiyyəti hələlik müəyyən edilməyib.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIejWsvdKqnGIzHVPm5p9mEZ9vCz5pWAAOsAAKOvHhJHz7msGsFMtk9BA",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Braziliyada yerləşən qocalar evində yanğın qeydə alınıb",
+  "summary": "Portu-Belu şəhərindəki ahıllar evinə düşən alov ən azı 13 nəfərin ölməsi ilə nəticələnib. Qəza zamanı yaralanan səkkiz nəfər isə tibb müəssisələrinə evakuasiya olunub.",
+  "caption_text": "Braziliyanın Portu-Belu şəhərində yerləşən qocalar evində güclü yanğın baş verib. Alovun qurbanı olanların sayı azı 13 nəfər təşkil edir.\n\nƏldə olunan son məlumatlara əsasən, bədbəxt hadisə nəticəsində xəsarət alan 8 nəfər müalicə almaq üçün xəstəxanalara yola salınıb.\n\nHələlik yanğının hansı səbəbdən yarandığı və dünyasını dəyişənlərin kimliyi açıqlanmayıb. Faktla bağlı araşdırmalar aparılır.",
+  "voiceover": "Portu-Belu şəhərində yerləşən qocalar evində çıxan yanğın azı 13 nəfərin ölümünə səbəb olub. Digər 8 nəfər isə xəstəxanaya yerləşdirilib. Fəlakətin səbəbləri hələlik bəlli deyil.",
+  "hashtags": [
+   "#Braziliya",
+   "#Yanğın",
+   "#Hadisə",
+   "#DünyaXəbərləri"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "qocalar evində"
+  ],
   "source_note": "",
   "source_title": "Braziliyanın Portu-Belu şəhərindəki qocalar evində baş verən yanğın nəticəsində ən azı 13 nəfər həlak olub.\n\nOxu.Az xəbə",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Braziliyanın Portu-Belu şəhərindəki qocalar evində alov qəza törədib. Hadisənin nəticəsində ən azı 13 nəfər həyatını itirib.\n\nYanğından mühafizə xidmətinin verdiyi xəbərə görə, insident zamanı yaralanan səkkiz nəfər həkimlərin köməkliyi üçün xəstəxanalara göndərilib.\n\nHazırda yanğının başvermə səbəbləri və ölən şəxslərin kimliyi hələ də dəqiqləşdirilməyib. İstintaq tədbirləri davam etdirilir.",
+  "custom_source": "Mənbə: Oxu.Az"
  },
  {
   "id": "20261226-120427-u",
@@ -14649,6 +14563,53 @@
   "source_title": "Beyləqanda \"Kamaz\" markalı maşının traktorla toqquşması nəticəsində 4 nəfər xəsarət alıb.",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-26T08:05:00.361271+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Braziliyada yerləşən qocalar evində yanğın qeydə alınıb",
+  "summary": "Portu-Belu şəhərindəki ahıllar evinə düşən alov ən azı 13 nəfərin ölməsi ilə nəticələnib. Qəza zamanı yaralanan səkkiz nəfər isə tibb müəssisələrinə evakuasiya olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Braziliyada yerləşən qocalar evində yanğın qeydə alınıb\n\nBraziliyanın Portu-Belu şəhərində yerləşən qocalar evində güclü yanğın baş verib. Alovun qurbanı olanların sayı azı 13 nəfər təşkil edir.\n\nƏldə olunan son məlumatlara əsasən, bədbəxt hadisə nəticəsində xəsarət alan 8 nəfər müalicə almaq üçün xəstəxanalara yola salınıb.\n\nHələlik yanğının hansı səbəbdən yarandığı və dünyasını dəyişənlərin kimliyi açıqlanmayıb. Faktla bağlı araşdırmalar aparılır.\n\nReportBaku, Oxu.Az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Braziliya #Yanğın #DünyaXəbərləri",
+  "tg_caption": "🚨 Braziliyanın Portu-Belu şəhərindəki qocalar evində alov qəza törədib. Hadisənin nəticəsində ən azı 13 nəfər həyatını itirib.\n\nYanğından mühafizə xidmətinin verdiyi xəbərə görə, insident zamanı yaralanan səkkiz nəfər həkimlərin köməkliyi üçün xəstəxanalara göndərilib.\n\nHazırda yanğının başvermə səbəbləri və ölən şəxslərin kimliyi hələ də dəqiqləşdirilməyib. İstintaq tədbirləri davam etdirilir.",
+  "custom_source": "Mənbə: Oxu.Az",
+  "account": "rb",
+  "src_name": "Oxu.Az",
+  "id": "20261226-120329-u-r",
+  "kind": "reel",
+  "video": "20261226-120329-u-r.mp4",
+  "voiceover": "Portu-Belu şəhərində yerləşən qocalar evində çıxan yanğın azı 13 nəfərin ölümünə səbəb olub. Digər 8 nəfər isə xəstəxanaya yerləşdirilib. Fəlakətin səbəbləri hələlik bəlli deyil.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIejWsvdKqnGIzHVPm5p9mEZ9vCz5pWAAOsAAKOvHhJHz7msGsFMtk9BA",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-120329-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T08:05:00.361271+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Braziliyada yerləşən qocalar evində yanğın qeydə alınıb",
+  "summary": "Portu-Belu şəhərindəki ahıllar evinə düşən alov ən azı 13 nəfərin ölməsi ilə nəticələnib. Qəza zamanı yaralanan səkkiz nəfər isə tibb müəssisələrinə evakuasiya olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Braziliyada yerləşən qocalar evində yanğın qeydə alınıb\n\nBraziliyanın Portu-Belu şəhərində yerləşən qocalar evində güclü yanğın baş verib. Alovun qurbanı olanların sayı azı 13 nəfər təşkil edir.\n\nƏldə olunan son məlumatlara əsasən, bədbəxt hadisə nəticəsində xəsarət alan 8 nəfər müalicə almaq üçün xəstəxanalara yola salınıb.\n\nHələlik yanğının hansı səbəbdən yarandığı və dünyasını dəyişənlərin kimliyi açıqlanmayıb. Faktla bağlı araşdırmalar aparılır.\n\nReportBaku, Oxu.Az xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Braziliya #Yanğın #DünyaXəbərləri",
+  "tg_caption": "🚨 Braziliyanın Portu-Belu şəhərindəki qocalar evində alov qəza törədib. Hadisənin nəticəsində ən azı 13 nəfər həyatını itirib.\n\nYanğından mühafizə xidmətinin verdiyi xəbərə görə, insident zamanı yaralanan səkkiz nəfər həkimlərin köməkliyi üçün xəstəxanalara göndərilib.\n\nHazırda yanğının başvermə səbəbləri və ölən şəxslərin kimliyi hələ də dəqiqləşdirilməyib. İstintaq tədbirləri davam etdirilir.",
+  "custom_source": "Mənbə: Oxu.Az",
+  "account": "rb",
+  "src_name": "Oxu.Az",
+  "id": "20261226-120329-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-120329-u-r-st.jpg"
  }
 ]
