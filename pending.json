@@ -4606,7 +4606,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 97,
+  "count": 98,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14508,14 +14508,14 @@
  },
  {
   "created": "2026-12-26T05:04:04.761444+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb",
   "summary": "Bol yağıntıların ardından Kürdə suyun çoxalması İmişli rayonunda mənfi nəticələr doğurub. Çaykənarı yaşayış məntəqələrində bostan və həyətyanı torpaqları yeraltı sular basıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb\n\nLeysan yağışlar səbəbindən Kür çayında suyun çoxalması İmişli rayonunda çətinliklər törədib. Çayın sahil zonasındakı Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KürÇayı #İmişli #Yağış #Fəsad",
+  "caption": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb\n\nLeysan yağışlar səbəbindən Kür çayında suyun çoxalması İmişli rayonunda çətinliklər törədib. Çayın sahil zonasındakı Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/901\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KürÇayı #İmişli #Yağış #Fəsad\n\nMənbə: Apa",
   "tg_caption": "🚨 Güclü yağıntılardan sonra Kür çayında suyun səviyyəsinin artması İmişli rayonunda müəyyən fəsadların yaranmasına yol açıb.\n\nÇayda suyun çoxalması səbəbindən rayonun Kürboyu ərazilərində yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
   "custom_source": "Mənbə: Apa",
   "account": "rb",
@@ -14531,11 +14531,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-085934-u-r.jpg"
+  "cover": "20261226-085934-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/901",
+  "published_at": "2026-12-26T05:07:20.460794+00:00",
+  "instagram_id": "18108228128175771",
+  "permalink": "https://www.instagram.com/reel/DhZkDXJJZKr/"
  },
  {
   "created": "2026-12-26T05:04:04.761444+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb",
   "summary": "Bol yağıntıların ardından Kürdə suyun çoxalması İmişli rayonunda mənfi nəticələr doğurub. Çaykənarı yaşayış məntəqələrində bostan və həyətyanı torpaqları yeraltı sular basıb.",
@@ -14549,6 +14554,10 @@
   "src_name": "Apa",
   "id": "20261226-085934-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-085934-u-r-st.jpg"
+  "image": "posts/20261226-085934-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T05:07:31.767251+00:00",
+  "instagram_id": "18084137084775537",
+  "permalink": ""
  }
 ]
