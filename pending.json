@@ -3548,7 +3548,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 118,
+  "count": 120,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -15325,14 +15325,14 @@
  },
  {
   "created": "2026-12-26T16:23:47.619149+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Paytaxtda və rayonlarda qanunsuz saxlanılan silahlar aşkarlanıb",
   "summary": "Dekabrın 25-də polis əməkdaşları tərəfindən paytaxtda və respublikanın ayrı-ayrı rayonlarında qanunsuz saxlanılan silah-sursat aşkar olunub. Keçirilən tədbirlər nəticəsində 1 tapança, 5 tüfəng və 8 patron götürülüb.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/event/1383166.html",
   "sensitive": true,
-  "caption": "Paytaxtda və rayonlarda qanunsuz saxlanılan silahlar aşkarlanıb\n\nPolis tərəfindən paytaxtda və respublikanın ayrı-ayrı rayonlarında qanunsuz saxlanılan odlu silah-sursatın aşkar olunması istiqamətində tədbirlər davam etdirilir. Dekabrın 25-də həyata keçirilən əməliyyat nəticəsində 1 tapança, 5 tüfəng və 8 patron götürülüb. Daxili İşlər Nazirliyindən bildirilib ki, qanunsuz saxlanılan silah-sursatın aşkar olunaraq götürülməsi istiqamətində əməliyyat və profilaktik tədbirlər davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DİN #Polis #Silah #Xəbərlər",
+  "caption": "Paytaxtda və rayonlarda qanunsuz saxlanılan silahlar aşkarlanıb\n\nPolis tərəfindən paytaxtda və respublikanın ayrı-ayrı rayonlarında qanunsuz saxlanılan odlu silah-sursatın aşkar olunması istiqamətində tədbirlər davam etdirilir. Dekabrın 25-də həyata keçirilən əməliyyat nəticəsində 1 tapança, 5 tüfəng və 8 patron götürülüb. Daxili İşlər Nazirliyindən bildirilib ki, qanunsuz saxlanılan silah-sursatın aşkar olunaraq götürülməsi istiqamətində əməliyyat və profilaktik tədbirlər davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/925\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #DİN #Polis #Silah #Xəbərlər",
   "tg_caption": "🚨 Polis əməkdaşları tərəfindən ölkə ərazisində qanunsuz saxlanılan silah-sursatın aşkar olunması istiqamətində tədbirlər davam etdirilir.\n\nDekabrın 25-də paytaxtda və respublikanın ayrı-ayrı rayonlarında keçirilən tədbirlər nəticəsində 1 tapança, 5 tüfəng və 8 patron aşkar edilərək götürülüb.\n\nDaxili İşlər Nazirliyindən bildirilib ki, qanunsuz saxlanılan odlu silah-sursatın aşkar olunaraq götürülməsi istiqamətində əməliyyat və profilaktik tədbirlər davam etdirilir.",
   "custom_source": "",
   "account": "",
@@ -15348,11 +15348,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261226-201828-01-r.jpg"
+  "cover": "20261226-201828-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/925",
+  "published_at": "2026-12-26T17:04:51.898033+00:00",
+  "instagram_id": "18076028120610049",
+  "permalink": "https://www.instagram.com/reel/Dha2KhhSKJS/"
  },
  {
   "created": "2026-12-26T16:23:47.619149+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Paytaxtda və rayonlarda qanunsuz saxlanılan silahlar aşkarlanıb",
   "summary": "Dekabrın 25-də polis əməkdaşları tərəfindən paytaxtda və respublikanın ayrı-ayrı rayonlarında qanunsuz saxlanılan silah-sursat aşkar olunub. Keçirilən tədbirlər nəticəsində 1 tapança, 5 tüfəng və 8 patron götürülüb.",
@@ -15366,18 +15371,22 @@
   "src_name": "Sia.az",
   "id": "20261226-201828-01-r-st",
   "kind": "story",
-  "image": "posts/20261226-201828-01-r-st.jpg"
+  "image": "posts/20261226-201828-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T17:04:06.403040+00:00",
+  "instagram_id": "18173601796489244",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T16:24:25.373454+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabunçuda pirotexniki vasitələrin qanunsuz satışı aşkarlanıb",
   "summary": "Sabunçu rayonunda pirotexniki məmulatların qeyri-qanuni ticarəti ilə məşğul olan fərd tutulub. Ticarət obyektindən 1000 ədəd işıq və səs effekti verən vasitə tapılıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/sabuncuda-pirotexniki-vasitelerin-qanunsuz-satisi-ile-mesgul-olan-sexs-saxlanilib-1026461",
   "sensitive": true,
-  "caption": "Sabunçuda pirotexniki vasitələrin qanunsuz satışı aşkarlanıb\n\nSabunçu rayonunda hüquq-mühafizə orqanları tərəfindən pirotexniki vasitələrin qanunsuz satışının qarşısının alınması istiqamətində əməliyyat reallaşdırılıb. Gerçəkləşdirilən tədbir nəticəsində Ramana qəsəbəsi Südçülük sovxozu zonasındakı mağazalardan birində qanunsuz ticarətlə məşğul olan B.Namazov tapılaraq tutulub. Həmin obyektdən 1000 ədəd müxtəlif çeşidli səs və işıq effekti yaradan pirotexniki vasitə götürülüb. Saxlanılan şəxs barəsində inzibati tənbeh tədbirləri görülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabunçu #Polis #Pirotexnika",
+  "caption": "Sabunçuda pirotexniki vasitələrin qanunsuz satışı aşkarlanıb\n\nSabunçu rayonunda hüquq-mühafizə orqanları tərəfindən pirotexniki vasitələrin qanunsuz satışının qarşısının alınması istiqamətində əməliyyat reallaşdırılıb. Gerçəkləşdirilən tədbir nəticəsində Ramana qəsəbəsi Südçülük sovxozu zonasındakı mağazalardan birində qanunsuz ticarətlə məşğul olan B.Namazov tapılaraq tutulub. Həmin obyektdən 1000 ədəd müxtəlif çeşidli səs və işıq effekti yaradan pirotexniki vasitə götürülüb. Saxlanılan şəxs barəsində inzibati tənbeh tədbirləri görülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/924\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Sabunçu #Polis #Pirotexnika",
   "tg_caption": "🚨 Sabunçu rayonunda pirotexniki vasitələrin qanunsuz satışı ilə məşğul olan şəxs saxlanılıb.\n\nPolis qüvvələrinin apardığı əməliyyat zamanı Ramana qəsəbəsi Südçülük sovxozu adlanan ərazidə yerləşən mağazalardan birində qanunsuz ticarətə yol verən B.Namazov ifşa olunub.\n\nYoxlama zamanı sözügedən ticarət mərkəzindən 1000 ədəd müxtəlif növ səs və işıq effekti yaradan pirotexniki vasitə tapılaraq müsadirə edilib. Faktla əlaqədar olaraq B.Namazov barəsində inzibati məsuliyyət tədbirləri tətbiq olunub.\n\nPirotexniki məmulatların qanunsuz dövriyyəsinin qarşısının alınması istiqamətində tədbirlər davam etdirilir.",
   "custom_source": "",
   "account": "",
@@ -15393,11 +15402,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261226-201828-02-r.jpg"
+  "cover": "20261226-201828-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/924",
+  "published_at": "2026-12-26T17:03:41.494520+00:00",
+  "instagram_id": "18125741731964940",
+  "permalink": "https://www.instagram.com/reel/Dha2Ca6IszX/"
  },
  {
   "created": "2026-12-26T16:24:25.373454+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Sabunçuda pirotexniki vasitələrin qanunsuz satışı aşkarlanıb",
   "summary": "Sabunçu rayonunda pirotexniki məmulatların qeyri-qanuni ticarəti ilə məşğul olan fərd tutulub. Ticarət obyektindən 1000 ədəd işıq və səs effekti verən vasitə tapılıb.",
@@ -15411,7 +15425,11 @@
   "src_name": "APA",
   "id": "20261226-201828-02-r-st",
   "kind": "story",
-  "image": "posts/20261226-201828-02-r-st.jpg"
+  "image": "posts/20261226-201828-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T17:03:55.534112+00:00",
+  "instagram_id": "18120877607155146",
+  "permalink": ""
  },
  {
   "created": "2026-12-26T16:25:01.713346+00:00",
