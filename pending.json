@@ -15855,5 +15855,31 @@
   "published_at": "2026-12-26T19:31:37.697043+00:00",
   "instagram_id": "18078023672788033",
   "permalink": ""
+ },
+ {
+  "id": "20261226-233348-u",
+  "kind": "news",
+  "created": "2026-12-26T19:33:48.265597+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Ukraynanın paytaxtı Kiyev şəhərində ehtiram yürüşü və vida mərasimi keçirilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfHWswFnKbUPK5grDFcL4PZQAB5O6M8wACkLkAAhzngUm3ZG3P09Aguj0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzad",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Rusiya–Ukrayna müharibəsində həlak olan Vətən müharibəsi qazisi Orxan Sulduz oğlu Həsənzadə üçün Ukraynanın paytaxtı Kiy",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
