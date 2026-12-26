@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 106,
+  "count": 107,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14670,29 +14670,38 @@
   "id": "20261226-120715-u",
   "kind": "news",
   "created": "2026-12-26T08:07:15.171721+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIemmsvdakaEOJT3p0UV7rb85fZhhiFAAILrAACjrx4SZHKSTFH0vBBPQQ",
-    "type": "video"
-   }
-  ],
-  "category": "CƏMİYYƏT",
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
   "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "summary": "ABŞ hərbi gəmisi Kuba sahillərində görünüb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
+  "caption_text": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə görünmə səbəbi hələlik açıqlanmayıb. Hadisə ilə bağlı rəsmi qurumlardan əlavə məlumat verilməyib.",
+  "voiceover": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə olma səbəbi hələ ki açıqlanmayıb.",
+  "hashtags": [
+   "#ABŞ",
+   "#Kuba",
+   "#hərbigəmi",
+   "#dünya"
+  ],
+  "highlight": [
+   "ABŞ hərbi gəmisi",
+   "Kuba sahillərində"
+  ],
   "source_note": "",
   "source_title": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Hazırda gəminin həmin ərazidə olma səbəbi barədə heç bir rəsmi açıqlama verilməyib. Məsələ ilə bağlı digər təfərrüatlar hələlik məlum deyil.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-26T08:07:20.827737+00:00",
@@ -14750,14 +14759,14 @@
  },
  {
   "created": "2026-12-26T08:13:45.574825+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb",
   "summary": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb\n\nBakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə bərkidilmə işləri icra olunur. İşlərlə əlaqədar olaraq yolun 6-cı kilometrində nəqliyyat vasitələrinin hərəkəti Qaradağ rayonu istiqamətində zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən təhlükəsizlik qaydalarına riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolPolisi #BakıDairəviYolu #Nəqliyyat #Sürücülər",
+  "caption": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb\n\nBakı Dairəvi-1 avtomobil yolunda sürüşmə əleyhinə bərkidilmə işləri icra olunur. İşlərlə əlaqədar olaraq yolun 6-cı kilometrində nəqliyyat vasitələrinin hərəkəti Qaradağ rayonu istiqamətində zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən təhlükəsizlik qaydalarına riayət etmələri xahiş olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/910\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #YolPolisi #BakıDairəviYolu #Nəqliyyat #Sürücülər",
   "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda nəqliyyatın hərəkətində məhdudiyyət tətbiq olunub.\n\nBaş Dövlət Yol Polisi İdarəsinin məlumatına görə, hazırda yolda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən avtomobil yolunun 6-cı kilometrində, üzü Qaradağ rayonu istiqamətində hərəkət zolaqlar üzrə qismən məhdudlaşdırılıb. Sürücülərdən həmin istiqamətdə hərəkətdə olarkən diqqətli və ehtiyatlı olmaları tövsiyə edilir.",
   "custom_source": "",
   "account": "rb",
@@ -14773,11 +14782,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-120548-u-r.jpg"
+  "cover": "20261226-120548-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/910",
+  "published_at": "2026-12-26T08:16:00.355775+00:00",
+  "instagram_id": "17918764434486381",
+  "permalink": "https://www.instagram.com/reel/DhZ5o_VMdNF/"
  },
  {
   "created": "2026-12-26T08:13:45.574825+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı Dairəvi-1 yolunda hərəkət məhdudlaşdırılıb",
   "summary": "Bakı Dairəvi-1 yolunda sürüşmə əleyhinə bərkidilmə işləri aparılır. Bu səbəbdən nəqliyyat vasitələrinin hərəkəti zolaqlar üzrə qismən məhdudlaşdırılıb.",
@@ -14791,6 +14805,55 @@
   "src_name": "",
   "id": "20261226-120548-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-120548-u-r-st.jpg"
+  "image": "posts/20261226-120548-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:16:14.766032+00:00",
+  "instagram_id": "17963577738335664",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-26T08:16:20.938590+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
+  "summary": "ABŞ hərbi gəmisi Kuba sahillərində görünüb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib\n\nABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə görünmə səbəbi hələlik açıqlanmayıb. Hadisə ilə bağlı rəsmi qurumlardan əlavə məlumat verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Kuba #hərbigəmi",
+  "tg_caption": "🚨 ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Hazırda gəminin həmin ərazidə olma səbəbi barədə heç bir rəsmi açıqlama verilməyib. Məsələ ilə bağlı digər təfərrüatlar hələlik məlum deyil.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120715-u-r",
+  "kind": "reel",
+  "video": "20261226-120715-u-r.mp4",
+  "voiceover": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə olma səbəbi hələ ki açıqlanmayıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIemmsvdakaEOJT3p0UV7rb85fZhhiFAAILrAACjrx4SZHKSTFH0vBBPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-120715-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T08:16:20.938590+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
+  "summary": "ABŞ hərbi gəmisi Kuba sahillərində görünüb. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib\n\nABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Gəminin bu bölgədə görünmə səbəbi hələlik açıqlanmayıb. Hadisə ilə bağlı rəsmi qurumlardan əlavə məlumat verilməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #Kuba #hərbigəmi",
+  "tg_caption": "🚨 ABŞ hərbi gəmisi Kuba sahillərində görüntülənib. Hazırda gəminin həmin ərazidə olma səbəbi barədə heç bir rəsmi açıqlama verilməyib. Məsələ ilə bağlı digər təfərrüatlar hələlik məlum deyil.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "",
+  "id": "20261226-120715-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-120715-u-r-st.jpg"
  }
 ]
