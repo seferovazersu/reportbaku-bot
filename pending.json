@@ -15427,7 +15427,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI Aztv1\n\nTemperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI Aztv1\n\nTemperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/920\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI\n\nAztv1",
   "custom_source": "",
   "account": "bz",
@@ -15443,7 +15443,9 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-180731-u-r.jpg"
+  "cover": "20261226-180731-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/920"
  },
  {
   "created": "2026-12-26T14:08:28.819076+00:00",
@@ -15461,6 +15463,7 @@
   "src_name": "",
   "id": "20261226-180731-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-180731-u-r-st.jpg"
+  "image": "posts/20261226-180731-u-r-st.jpg",
+  "with_source": false
  }
 ]
