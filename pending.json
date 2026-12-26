@@ -16705,29 +16705,38 @@
   "id": "20261227-002113-u",
   "kind": "news",
   "created": "2026-12-26T20:21:13.547856+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIfXGswIZuTfvcwH4u76Yl9boOiaJcLAAIDugACHOeBSfHePCdBYJ3fPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Paraqvayda güclü daşqın səbəbindən bütöv şəhər təxliyə edilir",
+  "summary": "Paraqvayda çaydakı suyun səviyyəsi rekord həddə çatıb. Təbii fəlakət səbəbindən bütöv şəhər köçürülür.",
+  "caption_text": "Paraqvayda qeydə alınan güclü daşqın səbəbindən bölgədə təxliyə işləri həyata keçirilir. Çayda suyun səviyyəsinin rekord həddə çatması nəticəsində bütöv bir şəhərin sakinlərinin köçürülməsinə başlanılıb. Ərazidə vəziyyət gərgin olaraq qalır.",
+  "voiceover": "Paraqvayda çayda suyun səviyyəsi rekord həddə çatıb. Güclü daşqın səbəbindən bütöv şəhər təxliyə olunur.",
+  "hashtags": [
+   "#Paraqvay",
+   "#daşqın",
+   "#təxliyə",
+   "#hadisə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Paraqvay",
+   "daşqın"
+  ],
   "source_note": "",
   "source_title": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Paraqvayda baş verən güclü daşqınla əlaqədar bütöv şəhərin təxliyə edilməsinə başlanılıb.\n\nÇayda suyun səviyyəsinin rekord həddə çatması təhlükəli vəziyyət yaradıb. Təbii fəlakətin fəsadlarının aradan qaldırılması və əhalinin təhlükəsizliyinin təmin olunması üçün zəruri tədbirlər görülür. Sakinlər təhlükəsiz zonalara köçürülür.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-26T20:21:54.176640+00:00",
@@ -16773,5 +16782,50 @@
   "id": "20261227-002044-u-r-st",
   "kind": "story",
   "image": "posts/20261227-002044-u-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T20:23:46.197332+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Paraqvayda güclü daşqın səbəbindən bütöv şəhər təxliyə edilir",
+  "summary": "Paraqvayda çaydakı suyun səviyyəsi rekord həddə çatıb. Təbii fəlakət səbəbindən bütöv şəhər köçürülür.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Paraqvayda güclü daşqın səbəbindən bütöv şəhər təxliyə edilir\n\nParaqvayda qeydə alınan güclü daşqın səbəbindən bölgədə təxliyə işləri həyata keçirilir. Çayda suyun səviyyəsinin rekord həddə çatması nəticəsində bütöv bir şəhərin sakinlərinin köçürülməsinə başlanılıb. Ərazidə vəziyyət gərgin olaraq qalır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Paraqvay #daşqın #təxliyə",
+  "tg_caption": "🚨 Paraqvayda baş verən güclü daşqınla əlaqədar bütöv şəhərin təxliyə edilməsinə başlanılıb.\n\nÇayda suyun səviyyəsinin rekord həddə çatması təhlükəli vəziyyət yaradıb. Təbii fəlakətin fəsadlarının aradan qaldırılması və əhalinin təhlükəsizliyinin təmin olunması üçün zəruri tədbirlər görülür. Sakinlər təhlükəsiz zonalara köçürülür.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-002113-u-r",
+  "kind": "reel",
+  "video": "20261227-002113-u-r.mp4",
+  "voiceover": "Paraqvayda çayda suyun səviyyəsi rekord həddə çatıb. Güclü daşqın səbəbindən bütöv şəhər təxliyə olunur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfXGswIZuTfvcwH4u76Yl9boOiaJcLAAIDugACHOeBSfHePCdBYJ3fPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261227-002113-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T20:23:46.197332+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Paraqvayda güclü daşqın səbəbindən bütöv şəhər təxliyə edilir",
+  "summary": "Paraqvayda çaydakı suyun səviyyəsi rekord həddə çatıb. Təbii fəlakət səbəbindən bütöv şəhər köçürülür.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Paraqvayda güclü daşqın səbəbindən bütöv şəhər təxliyə edilir\n\nParaqvayda qeydə alınan güclü daşqın səbəbindən bölgədə təxliyə işləri həyata keçirilir. Çayda suyun səviyyəsinin rekord həddə çatması nəticəsində bütöv bir şəhərin sakinlərinin köçürülməsinə başlanılıb. Ərazidə vəziyyət gərgin olaraq qalır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Paraqvay #daşqın #təxliyə",
+  "tg_caption": "🚨 Paraqvayda baş verən güclü daşqınla əlaqədar bütöv şəhərin təxliyə edilməsinə başlanılıb.\n\nÇayda suyun səviyyəsinin rekord həddə çatması təhlükəli vəziyyət yaradıb. Təbii fəlakətin fəsadlarının aradan qaldırılması və əhalinin təhlükəsizliyinin təmin olunması üçün zəruri tədbirlər görülür. Sakinlər təhlükəsiz zonalara köçürülür.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-002113-u-r-st",
+  "kind": "story",
+  "image": "posts/20261227-002113-u-r-st.jpg"
  }
 ]
