@@ -15214,5 +15214,31 @@
   "published_at": "2026-12-26T11:29:04.500735+00:00",
   "instagram_id": "17880723720638640",
   "permalink": ""
+ },
+ {
+  "id": "20261226-154745-u",
+  "kind": "news",
+  "created": "2026-12-26T11:47:45.438718+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sumqayıtda yolu qadağan olunmuş yerlərdən keçən piyadalar və onlara yol verməyən sürücülər cərimələnib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIexGsvqSrct56wDdkH2cfSeP_IPPRXAAJjrgACjrx4Se285uQW9El7PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıtda yolu qadağan olunmuş yerlərdən keçən piyadalar və onlara yol verməyən sürücülər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sumqayıtda yolu qadağan olunmuş yerlərdən keçən piyadalar və onlara yol verməyən sürücülər cərimələnib.",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
