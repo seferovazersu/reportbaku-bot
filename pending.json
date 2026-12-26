@@ -15304,7 +15304,7 @@
  },
  {
   "created": "2026-12-26T12:02:40.798372+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
   "summary": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
@@ -15331,7 +15331,7 @@
  },
  {
   "created": "2026-12-26T12:02:40.798372+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
   "summary": "Temperatur MƏNFİYƏ DÜŞƏCƏK: PROQNOZ AÇIQLANDI",
@@ -15346,5 +15346,31 @@
   "id": "20261226-160106-u-r-st",
   "kind": "story",
   "image": "posts/20261226-160106-u-r-st.jpg"
+ },
+ {
+  "id": "20261226-162122-u",
+  "kind": "news",
+  "created": "2026-12-26T12:21:22.443974+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "KİV: Ukrayna ordusu PUA-larla Rusiyanın Perm şəhərinə hücum edib\n\nİlkin məlumata görə, hücumun hədəfi Perm barıt zavodu olub",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIe0WsvsTubzVd4m0bl6J6Z_xVILrFjAAKcrgACjrx4SVmMmA9VeC0ZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "KİV: Ukrayna ordusu PUA-larla Rusiyanın Perm şəhərinə hücum edib\n\nİlkin məlumata görə, hüc",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "KİV: Ukrayna ordusu PUA-larla Rusiyanın Perm şəhərinə hücum edib\n\nİlkin məlumata görə, hücumun hədəfi Perm barıt zavodu ",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
