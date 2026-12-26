@@ -17008,5 +17008,42 @@
   "published_at": "2026-12-26T20:41:17.908929+00:00",
   "instagram_id": "18067493489546243",
   "permalink": ""
+ },
+ {
+  "id": "20261227-012231-u",
+  "kind": "news",
+  "created": "2026-12-26T21:22:31.200292+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Filippinin pirotexnika mağazalarında yanğından sonra silsilə partlayışlar olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfdWswMAOA6AKPDZfRHEzAicZhp16RAAJiugACHOeBSRdPvKIFVGhWPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIfdmswMANbjjC2YlyZf_OoOqOcbonlAAJkugACHOeBSR4snJ9lgOaIPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIfd2swMAMVEQQVktEntvQsINcN81geAAJjugACHOeBSQKOCNnXesw-PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Filippinin pirotexnika mağazalarında yanğından sonra silsilə partlayışlar olub.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Filippinin pirotexnika mağazalarında yanğından sonra silsilə partlayışlar olub.",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14386561049209282"
+  ],
+  "acc_asked": true
  }
 ]
