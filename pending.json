@@ -14390,29 +14390,39 @@
   "id": "20261226-085934-u",
   "kind": "news",
   "created": "2026-12-26T04:59:34.370268+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir sıra fəsadlara səbəb olub.\n\nÇayda suyun səviyyəsinin artması nəticəsində rayonun Kür sahili boyunca yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nMənbə:Apa",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIeWGsvSXqYL3SZQcRTY1fyM-_p21bKAAJ3qgACjrx4Sf8siEyeqy4EPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb",
+  "summary": "Bol yağıntıların ardından Kürdə suyun çoxalması İmişli rayonunda mənfi nəticələr doğurub. Çaykənarı yaşayış məntəqələrində bostan və həyətyanı torpaqları yeraltı sular basıb.",
+  "caption_text": "Leysan yağışlar səbəbindən Kür çayında suyun çoxalması İmişli rayonunda çətinliklər törədib. Çayın sahil zonasındakı Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "voiceover": "Güclü yağıntıların ardınca Kür çayında suyun səviyyəsinin artması İmişli rayonunda fəsadlar meydana gətirib. Suyun çoxalması səbəbindən Kürün sahil xətti boyunca yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "hashtags": [
+   "#KürÇayı",
+   "#İmişli",
+   "#Yağış",
+   "#Fəsad",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Kür çayında",
+   "İmişlidə"
+  ],
   "source_note": "",
   "source_title": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir sıra fəsadlara səbəb olub.\n\nÇa",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Güclü yağıntılardan sonra Kür çayında suyun səviyyəsinin artması İmişli rayonunda müəyyən fəsadların yaranmasına yol açıb.\n\nÇayda suyun çoxalması səbəbindən rayonun Kürboyu ərazilərində yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "custom_source": "Mənbə: Apa"
  },
  {
   "created": "2026-12-26T05:00:05.129244+00:00",
@@ -14495,5 +14505,50 @@
   "acc_asked": true,
   "account": "rb",
   "card_sent": true
+ },
+ {
+  "created": "2026-12-26T05:04:04.761444+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb",
+  "summary": "Bol yağıntıların ardından Kürdə suyun çoxalması İmişli rayonunda mənfi nəticələr doğurub. Çaykənarı yaşayış məntəqələrində bostan və həyətyanı torpaqları yeraltı sular basıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb\n\nLeysan yağışlar səbəbindən Kür çayında suyun çoxalması İmişli rayonunda çətinliklər törədib. Çayın sahil zonasındakı Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KürÇayı #İmişli #Yağış #Fəsad",
+  "tg_caption": "🚨 Güclü yağıntılardan sonra Kür çayında suyun səviyyəsinin artması İmişli rayonunda müəyyən fəsadların yaranmasına yol açıb.\n\nÇayda suyun çoxalması səbəbindən rayonun Kürboyu ərazilərində yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "custom_source": "Mənbə: Apa",
+  "account": "rb",
+  "src_name": "Apa",
+  "id": "20261226-085934-u-r",
+  "kind": "reel",
+  "video": "20261226-085934-u-r.mp4",
+  "voiceover": "Güclü yağıntıların ardınca Kür çayında suyun səviyyəsinin artması İmişli rayonunda fəsadlar meydana gətirib. Suyun çoxalması səbəbindən Kürün sahil xətti boyunca yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIeWGsvSXqYL3SZQcRTY1fyM-_p21bKAAJ3qgACjrx4Sf8siEyeqy4EPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-085934-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T05:04:04.761444+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb",
+  "summary": "Bol yağıntıların ardından Kürdə suyun çoxalması İmişli rayonunda mənfi nəticələr doğurub. Çaykənarı yaşayış məntəqələrində bostan və həyətyanı torpaqları yeraltı sular basıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kür çayında suyun səviyyəsi artıb, İmişlidə problemlər qeydə alınıb\n\nLeysan yağışlar səbəbindən Kür çayında suyun çoxalması İmişli rayonunda çətinliklər törədib. Çayın sahil zonasındakı Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nReportBaku, Apa xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #KürÇayı #İmişli #Yağış #Fəsad",
+  "tg_caption": "🚨 Güclü yağıntılardan sonra Kür çayında suyun səviyyəsinin artması İmişli rayonunda müəyyən fəsadların yaranmasına yol açıb.\n\nÇayda suyun çoxalması səbəbindən rayonun Kürboyu ərazilərində yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.",
+  "custom_source": "Mənbə: Apa",
+  "account": "rb",
+  "src_name": "Apa",
+  "id": "20261226-085934-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-085934-u-r-st.jpg"
  }
 ]
