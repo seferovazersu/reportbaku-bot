@@ -849,13 +849,17 @@ def publish_with_recovery(cid, caption):
     """media_publish: 500 xətasında yenidən cəhd edir; hələ də alınmasa profildə postu axtarır."""
     import time as _t
     last = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             return http("POST", GRAPH + IG_USER_ID + "/media_publish",
                         {"creation_id": cid, "access_token": IG_TOKEN})["id"]
         except ApiError as e:
             last = e
-            if "HTTP 500" not in str(e) and "HTTP 5" not in str(e):
+            txt = str(e)
+            if "2207006" in txt or "does not exist" in txt or "bulunamıyor" in txt:
+                _t.sleep(10 + 5 * attempt)     # konteyner hələ tam qeydə alınmayıb: gözləyib yenidən cəhd
+                continue
+            if "HTTP 500" not in txt and "HTTP 5" not in txt:
                 raise
             _t.sleep(15)
     try:

@@ -211,6 +211,11 @@ def _pick_voice(seed):
 
 def build_for(e, pending):
     set_brand(e.get("account", ""))
+    _txt = (e.get("headline", "") + " " + e.get("summary", "")).lower()
+    if re.search(r"hava|yağış|temperatur|dumanl|qar\b|küləy|istilik|soyuq", _txt):
+        e["category"] = "HAVA"
+    elif re.search(r"yol|magistral|tıxac|avtomobil|parklan|metro|avtobus", _txt):
+        e["category"] = "YOL"
     download_media(e)
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):
