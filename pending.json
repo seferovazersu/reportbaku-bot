@@ -4041,7 +4041,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 105,
+  "count": 106,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -14681,18 +14681,20 @@
   "source_title": "ABŞ hərbi gəmisi Kuba sahillərində görüntülənib",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "created": "2026-12-26T08:07:20.827737+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb",
   "summary": "Beyləqanda Kamaz yük maşını və traktorun qəzaya uğraması nəticəsində 4 nəfər xəsarət alaraq tibb müəssisəsinə çatdırılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb\n\nBeyləqan ərazisində ciddi yol qəzası baş verib. Kamaz markalı yük avtomobili ilə traktorun toqquşması nəticəsində 4 vətəndaş müxtəlif dərəcəli xəsarətlər alıb. Dərhal hadisə yerinə təcili yardım həkimləri gəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beyləqan #YolQəzası #Xəbərlər",
+  "caption": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb\n\nBeyləqan ərazisində ciddi yol qəzası baş verib. Kamaz markalı yük avtomobili ilə traktorun toqquşması nəticəsində 4 vətəndaş müxtəlif dərəcəli xəsarətlər alıb. Dərhal hadisə yerinə təcili yardım həkimləri gəlib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/909\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Beyləqan #YolQəzası #Xəbərlər",
   "tg_caption": "🚨 Beyləqanda yük maşını ilə traktorun iştirakı ilə yol qəzası qeydə alınıb. Hadisə nəticəsində 4 nəfər yaralanıb. Zərərçəkənlərə vaxtında tibbi yardım göstərilib. Araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -14708,11 +14710,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261226-120427-u-r.jpg"
+  "cover": "20261226-120427-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/909",
+  "published_at": "2026-12-26T08:09:37.472775+00:00",
+  "instagram_id": "17925778518516106",
+  "permalink": "https://www.instagram.com/reel/DhZ47xWB3_w/"
  },
  {
   "created": "2026-12-26T08:07:20.827737+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Beyləqan rayonunda yük maşını ilə traktor çırpılıb, 4 nəfər yaralanıb",
   "summary": "Beyləqanda Kamaz yük maşını və traktorun qəzaya uğraması nəticəsində 4 nəfər xəsarət alaraq tibb müəssisəsinə çatdırılıb.",
@@ -14726,6 +14733,10 @@
   "src_name": "",
   "id": "20261226-120427-u-r-st",
   "kind": "story",
-  "image": "posts/20261226-120427-u-r-st.jpg"
+  "image": "posts/20261226-120427-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T08:09:48.393174+00:00",
+  "instagram_id": "18002419235834615",
+  "permalink": ""
  }
 ]
