@@ -85,7 +85,7 @@ PROMPT = (
     "21. mood: xəbərin mövzusuna uyğun səsləndirmə hissi, yalnız bunlardan biri: neytral, təəccüblü, sevincli, "
     "narahat, üzgün, ehtiyatlı, həyəcanlı, peşiman, qorxulu. Bədbəxt hadisədə üzgün və ya narahat, uğurda sevincli, "
     "gözlənilməz faktda təəccüblü seçin. Adi məlumatda neytral.\n"
-    "22. DİL: yalnız Azərbaycan ədəbi dilində yaz. Türkiyə türkcəsinə xas sözləri işlətmə (ancak, çünkü, ama, şimdi, "
+    "22. DİL: mənbə mətni hansı dildə olursa olsun (rus, ingilis, türk və s.), çıxış YALNIZ Azərbaycan ədəbi dilində olmalıdır: xarici dildəki mətni tərcümə et, adları və rəqəmləri olduğu kimi saxla, sitatları dəqiq tərcümə et. Türkiyə türkcəsinə xas sözləri işlətmə (ancak, çünkü, ama, şimdi, "
     "değil, hükümet, belediye, vatandaş, açıklama və s.). Azərbaycan qarşılığını yaz (ancaq, çünki, amma, indi, deyil, "
     "hökumət, bələdiyyə, vətəndaş, açıqlama).\n"
     'Cavabı yalnız JSON formatında ver: {"skip": false, "category": "...", '

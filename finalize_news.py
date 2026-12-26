@@ -160,6 +160,8 @@ def fill_from_text(e):
     except Exception:
         res = None
     if not res or res.get("skip"):
+        if re.search(r"[\u0400-\u04FF]|\b(the|and|is|are|was|were|that|with|from|have|has)\b", raw, re.IGNORECASE):
+            raise RuntimeError("Mətn xarici dildədir və tərcümə alınmadı. Azərbaycanca yazın və ya yenidən göndərin.")
         first = re.split(r"(?<=[.!?])\s+", raw.strip())[0]
         words = first.split()
         e["headline"] = " ".join(words[:14])[:100].rstrip(".,;:")
