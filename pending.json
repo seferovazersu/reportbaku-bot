@@ -15038,28 +15038,82 @@
   "id": "20261226-123928-u",
   "kind": "news",
   "created": "2026-12-26T08:39:28.899718+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIetmsvfNfz9f0rsLsD8GGiRr7nrkVYAAJsrAACjrx4SV7jYo4YMchMPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub",
+  "summary": "Prezident “Şahdağ” Turizm Mərkəzində olub. Dövlət başçısı mərkəzi ziyarət edib.",
+  "caption_text": "Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "voiceover": "Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "hashtags": [
+   "#Prezident",
+   "#Şahdağ",
+   "#Turizm",
+   "#Azərbaycan"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Prezident",
+   "Şahdağ"
+  ],
   "source_note": "",
   "source_title": "Prezident “Şahdağ” Turizm Mərkəzində olub.\n\n\nMənbə: Aztv1",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "custom_source": "Mənbə: Aztv1"
+ },
+ {
+  "created": "2026-12-26T08:40:38.935185+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub",
+  "summary": "Prezident “Şahdağ” Turizm Mərkəzində olub. Dövlət başçısı mərkəzi ziyarət edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident “Şahdağ” Turizm Mərkəzində olub\n\nPrezident “Şahdağ” Turizm Mərkəzində olub.\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Şahdağ #Turizm",
+  "tg_caption": "🏛 Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "custom_source": "Mənbə: Aztv1",
+  "account": "rb",
+  "src_name": "Aztv1",
+  "id": "20261226-123928-u-r",
+  "kind": "reel",
+  "video": "20261226-123928-u-r.mp4",
+  "voiceover": "Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIetmsvfNfz9f0rsLsD8GGiRr7nrkVYAAJsrAACjrx4SV7jYo4YMchMPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261226-123928-u-r.jpg"
+ },
+ {
+  "created": "2026-12-26T08:40:38.935185+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Prezident “Şahdağ” Turizm Mərkəzində olub",
+  "summary": "Prezident “Şahdağ” Turizm Mərkəzində olub. Dövlət başçısı mərkəzi ziyarət edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident “Şahdağ” Turizm Mərkəzində olub\n\nPrezident “Şahdağ” Turizm Mərkəzində olub.\n\nReportBaku, Aztv1 xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #Şahdağ #Turizm",
+  "tg_caption": "🏛 Prezident “Şahdağ” Turizm Mərkəzində olub.",
+  "custom_source": "Mənbə: Aztv1",
+  "account": "rb",
+  "src_name": "Aztv1",
+  "id": "20261226-123928-u-r-st",
+  "kind": "story",
+  "image": "posts/20261226-123928-u-r-st.jpg"
  }
 ]
