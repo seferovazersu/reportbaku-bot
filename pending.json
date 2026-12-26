@@ -14645,5 +14645,31 @@
   "acc_asked": true,
   "account": "rb",
   "card_sent": true
+ },
+ {
+  "id": "20261226-085934-u",
+  "kind": "news",
+  "created": "2026-12-26T04:59:34.370268+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir sıra fəsadlara səbəb olub.\n\nÇayda suyun səviyyəsinin artması nəticəsində rayonun Kür sahili boyunca yerləşən Əliyetməzli, Ağamalılar, Məmmədli, Telişli və Allahmədətli kəndlərində əkin və həyətyanı sahələri qrunt suları basıb.\n\nMənbə:Apa",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIeWGsvSXqYL3SZQcRTY1fyM-_p21bKAAJ3qgACjrx4Sf8siEyeqy4EPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İntensiv yağışlardan sonra Kür çayında suyun səviyyəsinin yüksəlməsi İmişli rayonunda bir sıra fəsadlara səbəb olub.\n\nÇa",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
