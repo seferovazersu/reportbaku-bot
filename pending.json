@@ -1972,8 +1972,10 @@
   "date": "2026-12-26",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 8,
+  "by": {
+   "reel": 8
+  },
   "limit": 30
  },
  {
@@ -15950,7 +15952,7 @@
   "id": "20261226-234218-01",
   "kind": "news",
   "created": "2026-12-26T19:42:18.907445+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -15976,13 +15978,18 @@
   "source_title": "Gürcüstan Azərbaycanın da yer aldığı ATƏT-ə sədrlik təşəbbüsünü dəstəklədi",
   "link": "https://az.trend.az/azerbaijan/politics/4261951.html",
   "sensitive": false,
-  "card_id": 7972
+  "card_id": 7972,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261226-234218-02",
   "kind": "news",
   "created": "2026-12-26T19:42:18.907445+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -16008,13 +16015,18 @@
   "source_title": "Yaponiyada güclü qar hava nəqliyyatında ciddi problemlər yaratdı: 117 reys ləğv edildi - Video",
   "link": "https://oxu.az/dunya/yaponiyada-guclu-qar-hava-neqliyyatinda-ciddi-problemler-yaratdi-117-reys-legv-edildi-video",
   "sensitive": false,
-  "card_id": 7973
+  "card_id": 7973,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261226-234218-03",
   "kind": "news",
   "created": "2026-12-26T19:42:18.907445+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -16039,13 +16051,18 @@
   "source_title": "Məktəblərdə KSQ üçün pul yığılır",
   "link": "https://news.day.az/azerinews/1884195.html",
   "sensitive": false,
-  "card_id": 7974
+  "card_id": 7974,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261226-234218-04",
   "kind": "news",
   "created": "2026-12-26T19:42:18.907445+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -16071,6 +16088,191 @@
   "source_title": "Уехавшим из России академикам оставили только 1% выплат",
   "link": "https://haqqin.az/newsarchive/402427",
   "sensitive": false,
-  "card_id": 7975
+  "card_id": 7975,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-26T19:45:01.681913+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib",
+  "summary": "Gürcüstan ABŞ və İsveçrənin təklif etdiyi ATƏT-ə sədrlik planını dəstəkləyib. Təşəbbüs quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli sədrliyini nəzərdə tutur.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/azerbaijan/politics/4261951.html",
+  "sensitive": false,
+  "caption": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib\n\nGürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib. Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi bildirib ki, ölkə dörd il müddətinə sədrliklə bağlı qərarlar paketini dəstəkləyib. Təklif quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Gürcüstan #ATƏT #Xəbərlər",
+  "tg_caption": "🏛 Gürcüstan ABŞ və İsveçrə tərəfindən hazırlanmış kompromis variantını dəstəkləməyə razılıq verib. Təklif ATƏT-ə Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur. Bu barədə Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi məlumat yayıb. Bildirilib ki, təşəbbüs iştirakçı dövlətlər arasında bərabərliyin və institusional proqnozlaşdırıla bilmənin təmin edilməsinə yönəlib.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Trend.az",
+  "id": "20261226-234218-01-r",
+  "kind": "reel",
+  "video": "20261226-234218-01-r.mp4",
+  "voiceover": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib. Quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsi nəzərdə tutulur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfKWswGLIErc-o-CF_OGXZebvpyONLAAKpMGsbHOeBSRH-_xDlCDxTAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-234218-01-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:45:01.681913+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib",
+  "summary": "Gürcüstan ABŞ və İsveçrənin təklif etdiyi ATƏT-ə sədrlik planını dəstəkləyib. Təşəbbüs quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli sədrliyini nəzərdə tutur.",
+  "source_note": "Mənbə: Trend.az",
+  "link": "https://az.trend.az/azerbaijan/politics/4261951.html",
+  "sensitive": false,
+  "caption": "Gürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib\n\nGürcüstan ATƏT-ə sədrliklə bağlı təşəbbüsü dəstəkləyib. Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi bildirib ki, ölkə dörd il müddətinə sədrliklə bağlı qərarlar paketini dəstəkləyib. Təklif quruma Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Gürcüstan #ATƏT #Xəbərlər",
+  "tg_caption": "🏛 Gürcüstan ABŞ və İsveçrə tərəfindən hazırlanmış kompromis variantını dəstəkləməyə razılıq verib. Təklif ATƏT-ə Norveç, Azərbaycan, Avstriya və Ermənistanın növbəli şəkildə sədrlik etməsini nəzərdə tutur. Bu barədə Gürcüstanın ATƏT yanında Daimi Nümayəndəliyi məlumat yayıb. Bildirilib ki, təşəbbüs iştirakçı dövlətlər arasında bərabərliyin və institusional proqnozlaşdırıla bilmənin təmin edilməsinə yönəlib.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Trend.az",
+  "id": "20261226-234218-01-r-st",
+  "kind": "story",
+  "image": "posts/20261226-234218-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T19:45:25.102816+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yaponiyada şiddətli qar 117 reysin təxirə salınmasına gətirib çıxarıb",
+  "summary": "Yaponiyanın qərb bölgəsinin sahillərində qeydə alınan bol qar aviasiya sahəsinin fəaliyyətində böyük maneələr törədib. Kosmik və ya hava şəraitinin pisləşməsi üzündən ümumilikdə 117 uçuş baş tutmayıb.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/yaponiyada-guclu-qar-hava-neqliyyatinda-ciddi-problemler-yaratdi-117-reys-legv-edildi-video",
+  "sensitive": false,
+  "caption": "Yaponiyada şiddətli qar 117 reysin təxirə salınmasına gətirib çıxarıb\n\nYaponiyanın qərb sahillərində yağan leysan qar aviasiya sektorunun işini əsaslı şəkildə iflic edib. Meteoroloji durumun ağırlaşması hava gəmilərinin hərəkətində əngəllər törədib. Yaranmış çətinliklər ucbatından ümumilikdə 117 aviareys ləğv olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yaponiya #qar #aviareys #hava",
+  "tg_caption": "❄️ Yaponiyanın qərb sahil zolağında güclü qarın yağması uçuş-enmə prosesində ciddi əngəllər törədib. Əlverişsiz hava şəraiti hava gəmilərinin normal şəkildə hərəkət etməsini çətinləşdirib.\n\nBunun nəticəsi olaraq, ölkə miqyasında 117 aviareys təxirə salınıb. Hazırda bölgədə qarın fəsadlarının aradan qaldırılması istiqamətində zəruri tədbirlər həyata keçirilir.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Oxu.az",
+  "id": "20261226-234218-02-r",
+  "kind": "reel",
+  "video": "20261226-234218-02-r.mp4",
+  "voiceover": "Yaponiyada güclü qar yağması aviasiya sahəsində ciddi maneələr yaradıb. Qərb sahillərində hava gəmilərinin hərəkəti çətinləşib. Nəticə etibarilə 117 aviareys ləğv edilib.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfKmswGMtDvIVmYbHC0G3_hiQonztOAAKqMGsbHOeBSSkDMXu5r0jrAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-234218-02-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:45:25.102816+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Yaponiyada şiddətli qar 117 reysin təxirə salınmasına gətirib çıxarıb",
+  "summary": "Yaponiyanın qərb bölgəsinin sahillərində qeydə alınan bol qar aviasiya sahəsinin fəaliyyətində böyük maneələr törədib. Kosmik və ya hava şəraitinin pisləşməsi üzündən ümumilikdə 117 uçuş baş tutmayıb.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/dunya/yaponiyada-guclu-qar-hava-neqliyyatinda-ciddi-problemler-yaratdi-117-reys-legv-edildi-video",
+  "sensitive": false,
+  "caption": "Yaponiyada şiddətli qar 117 reysin təxirə salınmasına gətirib çıxarıb\n\nYaponiyanın qərb sahillərində yağan leysan qar aviasiya sektorunun işini əsaslı şəkildə iflic edib. Meteoroloji durumun ağırlaşması hava gəmilərinin hərəkətində əngəllər törədib. Yaranmış çətinliklər ucbatından ümumilikdə 117 aviareys ləğv olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Yaponiya #qar #aviareys #hava",
+  "tg_caption": "❄️ Yaponiyanın qərb sahil zolağında güclü qarın yağması uçuş-enmə prosesində ciddi əngəllər törədib. Əlverişsiz hava şəraiti hava gəmilərinin normal şəkildə hərəkət etməsini çətinləşdirib.\n\nBunun nəticəsi olaraq, ölkə miqyasında 117 aviareys təxirə salınıb. Hazırda bölgədə qarın fəsadlarının aradan qaldırılması istiqamətində zəruri tədbirlər həyata keçirilir.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Oxu.az",
+  "id": "20261226-234218-02-r-st",
+  "kind": "story",
+  "image": "posts/20261226-234218-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T19:45:49.303853+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Mütəxəssis təhsil ocaqlarında KSQ ilə əlaqədar pul yığılması iddialarına münasibət sərgiləyib",
+  "summary": "Təhsil müəssisələrində summativ qiymətləndirmə adı ilə analardan və atalardan pul tələb olunduğu irəli sürülür. Təhsil mütəxəssisi Ramin Nurəliyev qanunsuzluq aşkar edilən məktəblərdə araşdırmaların aparılmasının və məsuliyyət tədbirlərinin görülməsinin vacibliyini vurğulayıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1884195.html",
+  "sensitive": false,
+  "caption": "Mütəxəssis təhsil ocaqlarında KSQ ilə əlaqədar pul yığılması iddialarına münasibət sərgiləyib\n\nMəktəblərdə sınaqların bolluğundan narazılıqların çoxalması fonunda kiçik və böyük summativ qiymətləndirmələrin aradan qaldırılması məsələsi gündəmə gəlib. Təhsil mütəxəssisi Ramin Nurəliyevin ifadəsinə görə, ayrı-ayrı məktəblərdə KSQ ilə əlaqədar valideynlərdən vəsait yığılması halları müşahidə olunur. Lazımi materiallar dövlət tərəfindən təmin edilsə də, idarəetmə qüsurları və ya səlahiyyətlərdən sui-istifadə halları yaşanır. Mütəxəssis bu cür qiymətləndirmə üsullarının ləğvinin tərəfdarı olmadığını, onların şagirdlərin imtahan vərdişləri baxımından əhəmiyyət daşıdığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məktəb #təhsil #KSQ #imtahan",
+  "tg_caption": "📚 Məktəblərdə KSQ və BSQ sınaqları ətrafında müzakirələr səngimək bilmir. Son zamanlar imtahanların çoxluğundan narazılıqlarla bərabər, bəzi təhsil müəssisələrində summativ qiymətləndirmələr üçün valideynlərdən pul yığıldığı iddia olunur.\n\nTəhsil mütəxəssisi Ramin Nurəliyev bildirib ki, bəzi müəllimlər A4 kağızı və kserokopiya bəhanəsilə valideynlərdən pul istəyirlər. Amma lazım olan ləvazimatlar dövlət tərəfindən məktəblərə verilir və mövcud çatışmazlıqlar idarəetmə qüsurları və ya mənimsəmə halları ilə əlaqədardır.\n\nMütəxəssis qanunsuz əməllərin qarşısının alınması məqsədilə Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyi tərəfindən sərt nəzarət mexanizminin tətbiqinin vacibliyini qeyd edib. O, imtahan təcrübəsinin zəruriliyini əsas göstərərək KSQ və BSQ-lərin ləğv edilməsinə qarşı çıxdığını bildirib.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Day.az",
+  "id": "20261226-234218-03-r",
+  "kind": "reel",
+  "video": "20261226-234218-03-r.mp4",
+  "voiceover": "Təhsil müəssisələrində kiçik summativ qiymətləndirmələrə görə pul yığılması iddialarına aydınlıq gətirilib. Mütəxəssis Ramin Nurəliyev qeyd edib ki, tələb olunan ləvazimatlar dövlət tərəfindən qarşılanır və qanunsuz hallar araşdırılmalıdır. O, imtahan vərdişləri nöqteyi-nəzərindən KSQ və BSQ-lərin ləğv olunmasını doğru saymadığını ifadə edib.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfK2swGN0qGPWDF_-IdxT0-XmRYkvxAAKsMGsbHOeBSUGqwoXcpkpqAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-234218-03-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:45:49.303853+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Mütəxəssis təhsil ocaqlarında KSQ ilə əlaqədar pul yığılması iddialarına münasibət sərgiləyib",
+  "summary": "Təhsil müəssisələrində summativ qiymətləndirmə adı ilə analardan və atalardan pul tələb olunduğu irəli sürülür. Təhsil mütəxəssisi Ramin Nurəliyev qanunsuzluq aşkar edilən məktəblərdə araşdırmaların aparılmasının və məsuliyyət tədbirlərinin görülməsinin vacibliyini vurğulayıb.",
+  "source_note": "Mənbə: Day.az",
+  "link": "https://news.day.az/azerinews/1884195.html",
+  "sensitive": false,
+  "caption": "Mütəxəssis təhsil ocaqlarında KSQ ilə əlaqədar pul yığılması iddialarına münasibət sərgiləyib\n\nMəktəblərdə sınaqların bolluğundan narazılıqların çoxalması fonunda kiçik və böyük summativ qiymətləndirmələrin aradan qaldırılması məsələsi gündəmə gəlib. Təhsil mütəxəssisi Ramin Nurəliyevin ifadəsinə görə, ayrı-ayrı məktəblərdə KSQ ilə əlaqədar valideynlərdən vəsait yığılması halları müşahidə olunur. Lazımi materiallar dövlət tərəfindən təmin edilsə də, idarəetmə qüsurları və ya səlahiyyətlərdən sui-istifadə halları yaşanır. Mütəxəssis bu cür qiymətləndirmə üsullarının ləğvinin tərəfdarı olmadığını, onların şagirdlərin imtahan vərdişləri baxımından əhəmiyyət daşıdığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məktəb #təhsil #KSQ #imtahan",
+  "tg_caption": "📚 Məktəblərdə KSQ və BSQ sınaqları ətrafında müzakirələr səngimək bilmir. Son zamanlar imtahanların çoxluğundan narazılıqlarla bərabər, bəzi təhsil müəssisələrində summativ qiymətləndirmələr üçün valideynlərdən pul yığıldığı iddia olunur.\n\nTəhsil mütəxəssisi Ramin Nurəliyev bildirib ki, bəzi müəllimlər A4 kağızı və kserokopiya bəhanəsilə valideynlərdən pul istəyirlər. Amma lazım olan ləvazimatlar dövlət tərəfindən məktəblərə verilir və mövcud çatışmazlıqlar idarəetmə qüsurları və ya mənimsəmə halları ilə əlaqədardır.\n\nMütəxəssis qanunsuz əməllərin qarşısının alınması məqsədilə Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyi tərəfindən sərt nəzarət mexanizminin tətbiqinin vacibliyini qeyd edib. O, imtahan təcrübəsinin zəruriliyini əsas göstərərək KSQ və BSQ-lərin ləğv edilməsinə qarşı çıxdığını bildirib.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Day.az",
+  "id": "20261226-234218-03-r-st",
+  "kind": "story",
+  "image": "posts/20261226-234218-03-r-st.jpg"
+ },
+ {
+  "created": "2026-12-26T19:46:27.045294+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Rusiya xaricdə yaşayan akademiklərin ödənişlərini 1 faizə endirib",
+  "summary": "Rusiya hökumətinin qərarına əsasən, xaricdə yaşayaraq vəzifələrini yerinə yetirməyən akademiklərin ödənişləri kəskin azaldılıb. Qayda ezamiyyətdə, məzuniyyətdə və ya müalicədə olan şəxslərə şamil edilmir.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402427",
+  "sensitive": false,
+  "caption": "Rusiya xaricdə yaşayan akademiklərin ödənişlərini 1 faizə endirib\n\nRusiya hökumətinin qərarı ilə xaricdə yaşayan akademik və müxbir üzvlərin ödənişləri 1 faizə endirilib. Dəyişiklik ölkə xaricində altı aydan çox yaşayan və üç ay ardıcıl vəzifələrini yerinə yetirməyən şəxslərə aiddir. Sənədə əsasən, qərar ezamiyyətdə, məzuniyyətdə və ya müalicədə olanları əhatə etmir. Ödənişlərin tam bərpası üçün alimlər Rusiyaya qayıdaraq fəaliyyətlərini davam etdirməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rusiya #elm #akademik",
+  "tg_caption": "🏛 Rusiya hökumətinin qərarına əsasən, xaricdə yaşayan akademiklərin və müxbir üzvlərin aylıq ödənişləri 1 faizə endirilib. Qərar ölkə xaricində altı aydan çox qalan və üç ay ardıcıl vəzifələrini yerinə yetirməyən elm adamlarına şamil olunur.\n\nÖdənişlərin azaldılması barədə qərarı müvafiq akademiyanın prezidenti qəbul edəcək. Sənəddə qeyd olunur ki, tədbirlər xaricə ezamiyyətə, məzuniyyətə və ya müalicəyə gedənlərə şamil edilmir. Alimlər Rusiyaya qayıdıb işi davam etdirdikləri təqdirdə ödənişləri tam həcmdə bərpa oluna bilər.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Haqqin.az",
+  "id": "20261226-234218-04-r",
+  "kind": "reel",
+  "video": "20261226-234218-04-r.mp4",
+  "voiceover": "Rusiyada xaricdə yaşayan akademiklərin ödənişləri 1 faizə endirilib. Qərar altı aydan çox ölkə xaricində olan və vəzifələrini yerinə yetirməyən şəxslərə şamil edilir. Ödənişlərin tam bərpası üçün alimlər ölkəyə qayıtmalıdırlar.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfLGswGPHh5Sphmty_04xUERf-oqlLAAKtMGsbHOeBSRitVLFQLtHIAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261226-234218-04-r.jpg"
+ },
+ {
+  "created": "2026-12-26T19:46:27.045294+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Rusiya xaricdə yaşayan akademiklərin ödənişlərini 1 faizə endirib",
+  "summary": "Rusiya hökumətinin qərarına əsasən, xaricdə yaşayaraq vəzifələrini yerinə yetirməyən akademiklərin ödənişləri kəskin azaldılıb. Qayda ezamiyyətdə, məzuniyyətdə və ya müalicədə olan şəxslərə şamil edilmir.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402427",
+  "sensitive": false,
+  "caption": "Rusiya xaricdə yaşayan akademiklərin ödənişlərini 1 faizə endirib\n\nRusiya hökumətinin qərarı ilə xaricdə yaşayan akademik və müxbir üzvlərin ödənişləri 1 faizə endirilib. Dəyişiklik ölkə xaricində altı aydan çox yaşayan və üç ay ardıcıl vəzifələrini yerinə yetirməyən şəxslərə aiddir. Sənədə əsasən, qərar ezamiyyətdə, məzuniyyətdə və ya müalicədə olanları əhatə etmir. Ödənişlərin tam bərpası üçün alimlər Rusiyaya qayıdaraq fəaliyyətlərini davam etdirməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Rusiya #elm #akademik",
+  "tg_caption": "🏛 Rusiya hökumətinin qərarına əsasən, xaricdə yaşayan akademiklərin və müxbir üzvlərin aylıq ödənişləri 1 faizə endirilib. Qərar ölkə xaricində altı aydan çox qalan və üç ay ardıcıl vəzifələrini yerinə yetirməyən elm adamlarına şamil olunur.\n\nÖdənişlərin azaldılması barədə qərarı müvafiq akademiyanın prezidenti qəbul edəcək. Sənəddə qeyd olunur ki, tədbirlər xaricə ezamiyyətə, məzuniyyətə və ya müalicəyə gedənlərə şamil edilmir. Alimlər Rusiyaya qayıdıb işi davam etdirdikləri təqdirdə ödənişləri tam həcmdə bərpa oluna bilər.",
+  "custom_source": "",
+  "account": "",
+  "src_name": "Haqqin.az",
+  "id": "20261226-234218-04-r-st",
+  "kind": "story",
+  "image": "posts/20261226-234218-04-r-st.jpg"
  }
 ]
