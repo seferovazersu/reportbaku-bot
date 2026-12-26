@@ -3546,7 +3546,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 128,
+  "count": 129,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -16866,14 +16866,14 @@
  },
  {
   "created": "2026-12-26T20:29:09.318479+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulda uşaq arabasıyla dənizə düşən 1 yaşlı körpə xilas olunub",
   "summary": "İstanbulun Fatih bölgəsində qeydə alınan insidentdə uşaq arabası ilə suya yuvarlanan 1 yaşlı körpə bir gənc tərəfindən sudan çıxarılıb. Xəstəxanaya çatdırılan azyaşlının həyatı təhlükə altındadır.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İstanbulda uşaq arabasıyla dənizə düşən 1 yaşlı körpə xilas olunub\n\nİstanbulun Fatih rayonunda baş verən bu hadisədə uşaq arabası ilə dənizə düşən 1 yaşlı körpəni dərhal suya atılan gənc xilas edib.\n\nİlkin tibbi yardım göstərildikdən sonra xəstəxanaya göndərilən körpənin həyati təhlükəsinin hələ də aradan qalxmadığı qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Fatih",
+  "caption": "İstanbulda uşaq arabasıyla dənizə düşən 1 yaşlı körpə xilas olunub\n\nİstanbulun Fatih rayonunda baş verən bu hadisədə uşaq arabası ilə dənizə düşən 1 yaşlı körpəni dərhal suya atılan gənc xilas edib.\n\nİlkin tibbi yardım göstərildikdən sonra xəstəxanaya göndərilən körpənin həyati təhlükəsinin hələ də aradan qalxmadığı qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/935\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Fatih",
   "tg_caption": "🚨 İstanbulun Fatih rayonunda şoke edici hadisə yaşanıb.\n\nUşaq arabasıyla dənizə yuvarlanan 1 yaşlı körpəni suya tullanan igid gənc xilas etməyi bacarıb.\n\nSudan çıxarılan azyaşlıya dərhal ilkin tibbi yardım göstərilib və o, tibb müəssisəsinə yola salınıb.\n\nHəkimlərin səylərinə baxmayaraq, xəstəxanaya yerləşdirilən körpənin həyati təhlükəsi hələ də davam edir.",
   "custom_source": "",
   "account": "rb",
@@ -16889,11 +16889,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-002657-u-r.jpg"
+  "cover": "20261227-002657-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/935",
+  "published_at": "2026-12-26T20:32:33.107437+00:00",
+  "instagram_id": "17968408767266914",
+  "permalink": "https://www.instagram.com/reel/DhbN7FZhZ5K/"
  },
  {
   "created": "2026-12-26T20:29:09.318479+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulda uşaq arabasıyla dənizə düşən 1 yaşlı körpə xilas olunub",
   "summary": "İstanbulun Fatih bölgəsində qeydə alınan insidentdə uşaq arabası ilə suya yuvarlanan 1 yaşlı körpə bir gənc tərəfindən sudan çıxarılıb. Xəstəxanaya çatdırılan azyaşlının həyatı təhlükə altındadır.",
@@ -16907,6 +16912,36 @@
   "src_name": "",
   "id": "20261227-002657-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-002657-u-r-st.jpg"
+  "image": "posts/20261227-002657-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-26T20:32:59.218967+00:00",
+  "instagram_id": "18081992216775325",
+  "permalink": ""
+ },
+ {
+  "id": "20261227-003259-u",
+  "kind": "news",
+  "created": "2026-12-26T20:32:59.685121+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIfXGswIZuTfvcwH4u76Yl9boOiaJcLAAIDugACHOeBSfHePCdBYJ3fPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Paraqvayda daşqın: çay rekord səviyyəyə çatıb, bütöv şəhər təxliyə olunur",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
