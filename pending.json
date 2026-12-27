@@ -1769,7 +1769,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 150,
+  "count": 151,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17358,14 +17358,14 @@
  },
  {
   "created": "2026-12-27T16:11:36.852983+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xaçmazda minik maşını daş divara çırpılıb",
   "summary": "Xaçmaz rayonunda “Mitsubishi” markalı avtomobil daş hasara çırpılıb. Hadisə nəticəsində sürücü yüngül yaralanıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xaçmazda minik maşını daş divara çırpılıb\n\nXaçmaz rayonunda sürücünün iştirakı ilə qəza baş verib. “Mitsubishi” markalı nəqliyyat vasitəsi idarəetmədən çıxaraq daş hasara çırpılıb. Nəticədə sürücü yüngül xəsarət alıb.\n\nSürücünün bildirdiyinə görə, qəzaya səbəb yola qəfil itin qaçması olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xaçmaz #YolQəzası",
+  "caption": "Xaçmazda minik maşını daş divara çırpılıb\n\nXaçmaz rayonunda sürücünün iştirakı ilə qəza baş verib. “Mitsubishi” markalı nəqliyyat vasitəsi idarəetmədən çıxaraq daş hasara çırpılıb. Nəticədə sürücü yüngül xəsarət alıb.\n\nSürücünün bildirdiyinə görə, qəzaya səbəb yola qəfil itin qaçması olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/958\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xaçmaz #YolQəzası",
   "tg_caption": "🚨 Xaçmaz rayonunda avtoqəza qeydə alınıb. “Mitsubishi” markalı maşın daş hasara çırpılıb.\n\nHadisənin nəticəsində sürücü yüngül xəsarətlərlə qurtulub. Sürücünün verdiyi məlumata görə, qəza yola gözlənilmədən itin çıxması üzündən baş qaldırıb. Olaya dair araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -17381,11 +17381,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-201011-u-r.jpg"
+  "cover": "20261227-201011-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/958",
+  "published_at": "2026-12-27T16:14:17.098075+00:00",
+  "instagram_id": "17890949433504576",
+  "permalink": "https://www.instagram.com/reel/DhdVKhBhdy6/"
  },
  {
   "created": "2026-12-27T16:11:36.852983+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xaçmazda minik maşını daş divara çırpılıb",
   "summary": "Xaçmaz rayonunda “Mitsubishi” markalı avtomobil daş hasara çırpılıb. Hadisə nəticəsində sürücü yüngül yaralanıb.",
@@ -17399,6 +17404,10 @@
   "src_name": "",
   "id": "20261227-201011-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-201011-u-r-st.jpg"
+  "image": "posts/20261227-201011-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T16:14:27.945681+00:00",
+  "instagram_id": "18121711217039314",
+  "permalink": ""
  }
 ]
