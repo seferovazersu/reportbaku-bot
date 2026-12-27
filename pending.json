@@ -3127,7 +3127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 137,
+  "count": 138,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17488,14 +17488,14 @@
  },
  {
   "created": "2026-12-27T06:08:46.693562+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "İran İraqdakı qarşıdurmanın dialoq yolu ilə həllinə çağırıb",
   "summary": "İran Xarici İşlər Nazirliyi İraq hökuməti ilə “Kətaib Hizbullah” arasında yaranan qarşıdurmanın dialoqla həll olunmasını istəyib. Nazirlik tərəfləri təmkinə və gərginliyi artıracaq addımlardan çəkinməyə çağırıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/i-ran-i-raqdaki-qarsidurmanin-dialoq-yolu-ile-helline-cagirib",
   "sensitive": true,
-  "caption": "İran İraqdakı qarşıdurmanın dialoq yolu ilə həllinə çağırıb\n\nİran Xarici İşlər Nazirliyi İraq hökuməti ilə “Kətaib Hizbullah” silahlı qruplaşması arasındakı qarşıdurma ilə bağlı bəyanat yayıb. Qurum mövcud ziddiyyətlərin dialoq, qarşılıqlı anlaşma və dinc mexanizmlər vasitəsilə həll olunmalı olduğunu bildirib. Bəyanatda tərəflərin təmkin nümayiş etdirməli və milli birliyə xələl gətirə biləcək addımlardan çəkinməli olduğu vurğulanıb. Qeyd edək ki, İraq hakimiyyətinin “Kətaib Hizbullah” üzvlərini həbs etməsindən sonra ölkədə gərginlik artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #İran #İraq #KətaibHizbullah #DünyaXəbərləri",
+  "caption": "İran İraqdakı qarşıdurmanın dialoq yolu ilə həllinə çağırıb\n\nİran Xarici İşlər Nazirliyi İraq hökuməti ilə “Kətaib Hizbullah” silahlı qruplaşması arasındakı qarşıdurma ilə bağlı bəyanat yayıb. Qurum mövcud ziddiyyətlərin dialoq, qarşılıqlı anlaşma və dinc mexanizmlər vasitəsilə həll olunmalı olduğunu bildirib. Bəyanatda tərəflərin təmkin nümayiş etdirməli və milli birliyə xələl gətirə biləcək addımlardan çəkinməli olduğu vurğulanıb. Qeyd edək ki, İraq hakimiyyətinin “Kətaib Hizbullah” üzvlərini həbs etməsindən sonra ölkədə gərginlik artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/945\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #İran #İraq #KətaibHizbullah #DünyaXəbərləri",
   "tg_caption": "🏛 İran Xarici İşlər Nazirliyi İraq hökuməti ilə “Kətaib Hizbullah” silahlı qruplaşması arasındakı qarşıdurmanın dialoq yolu ilə həll edilməli olduğunu açıqlayıb.\n\nNazirliyin bəyanatında bildirilib: “Ümid edirik ki, bütün tərəflər təmkin nümayiş etdirərək və vəziyyətin həssaslığını nəzərə alaraq, fikir ayrılıqlarını dərinləşdirə, parçalanma yarada və ya milli birliyə xələl gətirə biləcək hər hansı addım və ya bəyanatlardan çəkinəcəklər”. Qurum ziddiyyətlərin qarşılıqlı anlaşma, eləcə də hüquqi və dinc mexanizmlər vasitəsilə həll olunmasının vacibliyini qeyd edib.\n\nXatırladaq ki, İraq hakimiyyət orqanları tərəfindən İranın dəstəklədiyi qruplaşmanın üzvlərinin həbs edilməsindən sonra gərginlik artıb. “Kətaib Hizbullah” bu addımı qırmızı xəttin keçilməsi kimi qiymətləndirib.",
   "custom_source": "",
   "account": "bz",
@@ -17511,7 +17511,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-100037-05-r.jpg"
+  "cover": "20261227-100037-05-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/945",
+  "published_at": "2026-12-27T06:21:27.229099+00:00",
+  "instagram_id": "18136987397307053",
+  "permalink": "https://www.instagram.com/reel/DhcRU4FqLza/"
  },
  {
   "created": "2026-12-27T06:08:46.693562+00:00",
@@ -17529,6 +17534,7 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261227-100037-05-r-st",
   "kind": "story",
-  "image": "posts/20261227-100037-05-r-st.jpg"
+  "image": "posts/20261227-100037-05-r-st.jpg",
+  "with_source": false
  }
 ]
