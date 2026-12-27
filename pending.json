@@ -17766,5 +17766,35 @@
   "id": "20261227-203702-04-r-st",
   "kind": "story",
   "image": "posts/20261227-203702-04-r-st.jpg"
+ },
+ {
+  "id": "nd-a9dea7da61c67e97f0f8dce4",
+  "kind": "news",
+  "created": "2026-12-27T19:08:42.692155+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sınaq xəbəri: bu material yalnız texniki yoxlama üçündür, yayımlanmasın.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkDAAIgQGsxYkEwV-gVtxK6SfGJch_Tqp7WAAIJN2sbHOeJSWGYwxdFf2qoAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sınaq xəbəri: bu material yalnız texniki yoxlama üçündür, yayımlanmasın.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: izləyicidən gələn məlumat",
+  "source_title": "Sınaq xəbəri: bu material yalnız texniki yoxlama üçündür, yayımlanmasın.",
+  "link": "",
+  "sensitive": false,
+  "viewer_source": true,
+  "custom_source": "Mənbə: izləyicidən gələn məlumat",
+  "show_source": true,
+  "acc_asked": true,
+  "card_id": 8257
  }
 ]
