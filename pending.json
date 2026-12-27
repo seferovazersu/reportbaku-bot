@@ -1940,7 +1940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 147,
+  "count": 148,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17260,7 +17260,7 @@
  },
  {
   "created": "2026-12-27T14:24:55.083467+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
   "summary": "Dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
@@ -17274,11 +17274,15 @@
   "src_name": "",
   "id": "20261227-181708-u-p",
   "kind": "post",
-  "image": "posts/20261227-181708-u-p.jpg"
+  "image": "posts/20261227-181708-u-p.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T14:27:52.590043+00:00",
+  "instagram_id": "18117150455233797",
+  "permalink": "https://www.instagram.com/p/DhdJDCVDygs/"
  },
  {
   "created": "2026-12-27T14:24:55.083467+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
   "summary": "Dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
@@ -17292,6 +17296,10 @@
   "src_name": "",
   "id": "20261227-181708-u-s",
   "kind": "story",
-  "image": "posts/20261227-181708-u-s.jpg"
+  "image": "posts/20261227-181708-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T14:28:08.410124+00:00",
+  "instagram_id": "18120585368151313",
+  "permalink": ""
  }
 ]
