@@ -17565,5 +17565,31 @@
   "want_post": false,
   "want_reel": true,
   "build_mode": null
+ },
+ {
+  "id": "20261227-104001-u",
+  "kind": "news",
+  "created": "2026-12-27T06:40:01.652329+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İstanbulun Kavakpınar məhəlləsində beşmərtəbəli binada partlayış baş verib.\n\nPartlayış nəticəsində binanın pilləkənləri dağılıb, fasadının bir hissəsi uçub.\n\nDağıntılar altından 4 nəfər xilas edilərək xəstəxanaya yerləşdirilib. Yaralılardan birinin vəziyyəti ağırdır. Partlayış ətrafdakı evlərə və avtomobillərə də ziyan vurub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIfwmswrtuCnD6tBXwzh-HVyWWXstr3AAJOMGsbHOeJSXVBpcOwchT4AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İstanbulun Kavakpınar məhəlləsində beşmərtəbəli binada partlayış baş verib.\n\nPartlayış nət",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İstanbulun Kavakpınar məhəlləsində beşmərtəbəli binada partlayış baş verib.\n\nPartlayış nəticəsində binanın pilləkənləri ",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
