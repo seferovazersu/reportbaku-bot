@@ -63,7 +63,7 @@ PROMPT = (
     "varsa, onu fakt kimi yazma, kimin dediyini göstər və başlıqda da saxla.\n"
     "14. sensitive: cinayət, qəza, ölüm, məhkəmə, silahlı toqquşma, ordu, sağlamlıq iddiaları və ya "
     "səhv məlumatın kiməsə zərər verə biləcəyi mövzularda true, qalan hallarda false yaz.\n"
-    "15. caption: Instagram yazısı üçün ətraflı mətn: 2-3 qısa abzas, 4-6 cümlə, təxminən 500-900 simvol. "
+    "15. caption: Instagram yazısı üçün TAM mətn: mənbədəki bütün əsas məlumatı saxla, QISALTMA. Cümlələri öz sözlərinlə yenidən yaz (kopya etmə). "
     "Mənbədə məlumat azdırsa, daha qısa yaz (ən azı 250 simvol), uydurma. Mənbə adı, link və heştaq yazma.\n"
     "16. voiceover: Reels videosunun diktor mətni, danışıq üçün aydın və çox qısa cümlələrlə, 30-55 söz (təxminən 15-25 saniyə, xəbərin əsas fikri ilk cümlədə). "
     "(xəbərin əhəmiyyətinə görə). Rəqəmləri sözlə yox, rəqəmlə yaz. Yalnız mənbədəki faktlar.\n"
@@ -158,6 +158,36 @@ def is_official_news(res, text=""):
 
 PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
+
+
+def rewrite_full(text, political=False):
+    """Mətni QISALTMADAN, məzmunu eyni saxlayaraq cümlə-cümlə öz sözlərimizlə yenidən yazır.
+    Siyasi/rəsmi mətnlərdə dəyişdirmir (olduğu kimi qaytarır). Rəqəm və sitat qorunmazsa, orijinal qaytarılır."""
+    text = (text or "").strip()
+    if not text or political:
+        return text
+    prompt = ("Aşağıdakı mətni Azərbaycan dilində yenidən yaz: BÜTÜN məzmunu, bütün faktları, rəqəmləri və adları saxla, "
+              "heç nəyi qısaltma və əlavə etmə. Cümlələri öz sözlərinlə, fərqli quruluşla yaz ki, kopya kimi görünməsin. "
+              "Dırnaq içi sitatlara toxunma. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
+    try:
+        body = {"contents": [{"parts": [{"text": prompt + text}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5}}
+        url = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent"
+        req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                     headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.loads(r.read())
+        new = str(parse_json(data["candidates"][0]["content"]["parts"][0]["text"]).get("text", "")).strip()
+    except Exception as e:
+        print("  Tam yenidən yazma alınmadı:", str(e)[:100])
+        return text
+    if not new or len(new) < len(text) * 0.8:
+        return text                      # çox qısalıbsa, orijinal qalır
+    quotes = [m.group(0) for m in re.finditer(r"[«\"“„].+?[»\"”“]", text, re.DOTALL)]
+    nums = re.findall(r"\d[\d.,%]*", text)
+    if not all(q in new for q in quotes) or not all(n in new for n in nums):
+        return text
+    return new
 
 
 def proofread_fields(res):

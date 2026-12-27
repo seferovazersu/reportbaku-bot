@@ -311,6 +311,12 @@ def build_for(e, pending):
         for field in ("headline", "summary", "hook", "voiceover", "caption_text", "tg_caption"):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
+    if e.get("custom") and len(e.get("raw_text", "")) > 300:
+        from process_news import rewrite_full, is_official_news
+        _pol = is_official_news({"category": e.get("category", ""), "headline": e.get("headline", ""), "summary": e.get("summary", "")}, e["raw_text"])
+        _full = rewrite_full(e["raw_text"], political=_pol)
+        e["caption_text"] = _full
+        e["tg_caption"] = _full
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
