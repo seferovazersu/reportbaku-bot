@@ -2549,7 +2549,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 144,
+  "count": 145,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17600,14 +17600,14 @@
  },
  {
   "created": "2026-12-27T11:58:11.495501+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb",
   "summary": "Ölkəmizdə yenicə doğulan uşağın ciddi baxışlarını əks etdirən kadrlar sosial şəbəkələrdə sürətlə yayılaraq maraqla qarşılanıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb\n\nAzərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkələrdə geniş marağa səbəb olub. Uşağın obyektivə zillənən baxışlarının yer aldığı görüntülər qısa müddət içində istifadəçilər arasında viral olaraq müzakirələrə səbəb ačıb. Paylaşım edilən kadrlardakı bu maraqlı məqamlar izləyicilərin diqqət mərkəzində olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #korpe #sosialsebeke #baxis #azerbaycan",
+  "caption": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb\n\nAzərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkələrdə geniş marağa səbəb olub. Uşağın obyektivə zillənən baxışlarının yer aldığı görüntülər qısa müddət içində istifadəçilər arasında viral olaraq müzakirələrə səbəb ačıb. Paylaşım edilən kadrlardakı bu maraqlı məqamlar izləyicilərin diqqət mərkəzində olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/953\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #korpe #sosialsebeke #baxis #azerbaycan",
   "tg_caption": "👶 Azərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkə istifadəçilərinin marağına səbəb olub. Körpənin videodakı mimikaları izləyənlərin diqqətindən yayınmayıb. Həmin kadrlar qısa müddətdə internet səhifələrində viral hala gəlib.",
   "custom_source": "",
   "account": "bz",
@@ -17623,7 +17623,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-155636-u-r.jpg"
+  "cover": "20261227-155636-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/953",
+  "published_at": "2026-12-27T12:53:29.706303+00:00",
+  "instagram_id": "18123182429274753",
+  "permalink": "https://www.instagram.com/reel/Dhc-MWGBMKf/"
  },
  {
   "created": "2026-12-27T11:58:11.495501+00:00",
