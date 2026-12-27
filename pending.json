@@ -1940,7 +1940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 148,
+  "count": 149,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17359,14 +17359,14 @@
  },
  {
   "created": "2026-12-27T14:45:33.990386+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Məşhur fiqurlۇ konkisürmə mütəxəssisi Tatyana Tarasova dünyasını dəyişdi",
   "summary": "Tanınmış fiqurlu konkisürmə çalışdırıcısı Tatyana Tarasova dünyasını dəyişib. Bu barədə xəbər paylaşıldı.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Məşhur fiqurlۇ konkisürmə mütəxəssisi Tatyana Tarasova dünyasını dəyişdi\n\nTanınmış fiqurlu konkisürmə çalışdırıcısı Tatyana Tarasova dünyasını dəyişib.\n\nİdman aləmində tanınan mütəxəssisinin vəfat etməsi haqqında məlumat yayılıb. Onun ölümü fiqurlu konkisürmə camiəsində kədərlə qarşılanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #FiqurluKonkisürmə #TatyanaTarasova #İdman",
+  "caption": "Məşhur fiqurlۇ konkisürmə mütəxəssisi Tatyana Tarasova dünyasını dəyişdi\n\nTanınmış fiqurlu konkisürmə çalışdırıcısı Tatyana Tarasova dünyasını dəyişib.\n\nİdman aləmində tanınan mütəxəssisinin vəfat etməsi haqqında məlumat yayılıb. Onun ölümü fiqurlu konkisürmə camiəsində kədərlə qarşılanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/956\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #FiqurluKonkisürmə #TatyanaTarasova #İdman",
   "tg_caption": "🚨 Tanınmış fiqurlu konkisürmə çalışdırıcısı Tatyana Tarasova dünyasını dəyişib.\n\nİdman ictimaiyyəti ağır itki ilə üzləşib. Tanınlı mütəxəssis həyatını tərk edib. Onun vəfatı barədə xəbər yayımlanıb. Tarasova fiqurlu konkisürmə sahəsində əhəmiyyətli uğurları ilə tanınardı.",
   "custom_source": "",
   "account": "rb",
@@ -17382,11 +17382,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-184434-u-r.jpg"
+  "cover": "20261227-184434-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/956",
+  "published_at": "2026-12-27T14:48:18.647238+00:00",
+  "instagram_id": "18462547471124049",
+  "permalink": "https://www.instagram.com/reel/DhdLVpSBxht/"
  },
  {
   "created": "2026-12-27T14:45:33.990386+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Məşhur fiqurlۇ konkisürmə mütəxəssisi Tatyana Tarasova dünyasını dəyişdi",
   "summary": "Tanınmış fiqurlu konkisürmə çalışdırıcısı Tatyana Tarasova dünyasını dəyişib. Bu barədə xəbər paylaşıldı.",
@@ -17400,6 +17405,10 @@
   "src_name": "",
   "id": "20261227-184434-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-184434-u-r-st.jpg"
+  "image": "posts/20261227-184434-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T14:48:28.721186+00:00",
+  "instagram_id": "18139986490772435",
+  "permalink": ""
  }
 ]
