@@ -3127,7 +3127,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 135,
+  "count": 137,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17383,14 +17383,14 @@
  },
  {
   "created": "2026-12-27T06:07:47.657117+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ərdoğan: 2027-ci il Türkiyə üçün daha yaxşı olacaq",
   "summary": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan 2027-ci ilin ölkə üçün daha yaxşı olacağına inandığını bildirib. O, bu nikbinliyi iqtisadi artım gözləntiləri və enerji qiymətlərinin düşəcəyi ehtimalı ilə əsaslandırıb.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569441/erdogan-2027-ci-il-turkiye-ucun-daha-yaxsi-olacaq.html",
   "sensitive": false,
-  "caption": "Ərdoğan: 2027-ci il Türkiyə üçün daha yaxşı olacaq\n\nTürkiyə Prezidenti Rəcəb Tayyib Ərdoğan 2027-ci ilin ölkə üçün daha yaxşı olacağına inandığını bildirib. O, İzmir şəhərində iş adamları ilə görüşdə çıxışı zamanı 2026-cı ilin çətinliklərinə də toxunub. Prezident qlobal miqyasda yaşanan enerji təchizatı şokları və yüksək faiz dərəcələrinə baxmayaraq, ölkənin ixracatının yanvar-noyabr aylarında 5,9 faiz artaraq 261,4 milyard dollara çatdığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Türkiyə #RəcəbTayyibƏrdoğan #İqtisadiyyat #İzmir",
+  "caption": "Ərdoğan: 2027-ci il Türkiyə üçün daha yaxşı olacaq\n\nTürkiyə Prezidenti Rəcəb Tayyib Ərdoğan 2027-ci ilin ölkə üçün daha yaxşı olacağına inandığını bildirib. O, İzmir şəhərində iş adamları ilə görüşdə çıxışı zamanı 2026-cı ilin çətinliklərinə də toxunub. Prezident qlobal miqyasda yaşanan enerji təchizatı şokları və yüksək faiz dərəcələrinə baxmayaraq, ölkənin ixracatının yanvar-noyabr aylarında 5,9 faiz artaraq 261,4 milyard dollara çatdığını qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/943\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Türkiyə #RəcəbTayyibƏrdoğan #İqtisadiyyat #İzmir",
   "tg_caption": "🏛 Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan ölkənin gələcək iqtisadi perspektivləri ilə bağlı açıqlamalar verib.\n\nPrezident İzmirdə iş adamları ilə görüşdə bildirib: “2026-cı il zərbələrə qarşı dayanıqlığımızı sübut etdiyimiz il oldu. 2027-ci ilin isə ölkəmiz üçün daha yaxşı il olacağına inanırıq”. O, nikbinliyini ticarət tərəfdaşlarında iqtisadi artımın yüksələcəyi və enerji qiymətlərinin düşəcəyi gözləntisi ilə əsaslandırıb.\n\nƏrdoğan qeyd edib ki, cari ildə Rusiya-Ukrayna müharibəsi və Hörmüz boğazındakı problemlər enerji təchizatı şokuna səbəb olub, qlobal faiz dərəcələri isə son 20-25 ilin ən yüksək səviyyəsinə çatıb. Buna baxmayaraq, Türkiyənin ixracatı yanvar-noyabr aylarında 5,9 faiz artaraq 261,4 milyard dollar təşkil edib. Çıxışının sonunda dövlət başçısı süni gündəmlərlə vaxt itirmədiklərini vurğulayıb.",
   "custom_source": "",
   "account": "rb",
@@ -17406,11 +17406,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-100037-03-r.jpg"
+  "cover": "20261227-100037-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/943",
+  "published_at": "2026-12-27T06:11:23.399663+00:00",
+  "instagram_id": "17894763408652928",
+  "permalink": "https://www.instagram.com/reel/DhcQLyoMG9U/"
  },
  {
   "created": "2026-12-27T06:07:47.657117+00:00",
-  "status": "pending",
+  "status": "check",
   "category": "SİYASƏT",
   "headline": "Ərdoğan: 2027-ci il Türkiyə üçün daha yaxşı olacaq",
   "summary": "Türkiyə Prezidenti Rəcəb Tayyib Ərdoğan 2027-ci ilin ölkə üçün daha yaxşı olacağına inandığını bildirib. O, bu nikbinliyi iqtisadi artım gözləntiləri və enerji qiymətlərinin düşəcəyi ehtimalı ilə əsaslandırıb.",
@@ -17424,18 +17429,19 @@
   "src_name": "Metbuat.az",
   "id": "20261227-100037-03-r-st",
   "kind": "story",
-  "image": "posts/20261227-100037-03-r-st.jpg"
+  "image": "posts/20261227-100037-03-r-st.jpg",
+  "with_source": false
  },
  {
   "created": "2026-12-27T06:08:22.266854+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Hakim Cefris: ABŞ Kubaya qarşı hərbi əməliyyata başlamamalıdır",
   "summary": "Demokratların Nümayəndələr Palatasındakı lideri Hakim Cefris ABŞ-ın Kubaya qarşı hərbi əməliyyata başlamasının yolverilməz olduğunu bildirib. O, hərbi təcavüzün çıxış yolu olmadığını və humanitar böhranın aradan qaldırılması üçün tədbirlər görülməli olduğunu vurğulayıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/america/demokratlarin-numayendeler-palatasindaki-lideri-abs-in-kubaya-hucumunun-yolverilmez-oldugunu-bildirib-1026537",
   "sensitive": false,
-  "caption": "Hakim Cefris: ABŞ Kubaya qarşı hərbi əməliyyata başlamamalıdır\n\nDemokratların Nümayəndələr Palatasındakı lideri Hakim Cefris ABŞ-ın Kubaya qarşı hərbi əməliyyata başlamamalı olduğunu bildirib. O qeyd edib ki, hərbi təcavüz çıxış yolu deyil və Kubada humanitar böhranın aradan qaldırılması üçün tədbirlər görülməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #ABŞ #Kuba #HakimCefris #Siyasət",
+  "caption": "Hakim Cefris: ABŞ Kubaya qarşı hərbi əməliyyata başlamamalıdır\n\nDemokratların Nümayəndələr Palatasındakı lideri Hakim Cefris ABŞ-ın Kubaya qarşı hərbi əməliyyata başlamamalı olduğunu bildirib. O qeyd edib ki, hərbi təcavüz çıxış yolu deyil və Kubada humanitar böhranın aradan qaldırılması üçün tədbirlər görülməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/944\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #ABŞ #Kuba #HakimCefris #Siyasət",
   "tg_caption": "🏛 Demokratların ABŞ Konqresinin Nümayəndələr Palatasındakı lideri Hakim Cefris ölkə administrasiyasının Kubaya qarşı hərbi əməliyyata başlamamalı olduğunu bildirib. \n\nO, sosial şəbəkədəki paylaşımında qeyd edib ki, Kubada humanitar böhranın aradan qaldırılması üçün tədbirlər görülməlidir və hərbi təcavüz çıxış yolu deyil. \n\nXatırladaq ki, daha əvvəl media ABŞ administrasiyasının Kubaya qarşı potensial hərbi əməliyyata hazırlığı intensivləşdirdiyini yazıb. Bəzi qanunvericilər isə belə addımların Konqresin təsdiqini tələb etdiyini vurğulayıblar.",
   "custom_source": "",
   "account": "bz",
@@ -17451,11 +17457,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-100037-04-r.jpg"
+  "cover": "20261227-100037-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/944",
+  "published_at": "2026-12-27T06:12:15.200315+00:00",
+  "instagram_id": "17889305547525333",
+  "permalink": "https://www.instagram.com/reel/DhcQRbpvO49/"
  },
  {
   "created": "2026-12-27T06:08:22.266854+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Hakim Cefris: ABŞ Kubaya qarşı hərbi əməliyyata başlamamalıdır",
   "summary": "Demokratların Nümayəndələr Palatasındakı lideri Hakim Cefris ABŞ-ın Kubaya qarşı hərbi əməliyyata başlamasının yolverilməz olduğunu bildirib. O, hərbi təcavüzün çıxış yolu olmadığını və humanitar böhranın aradan qaldırılması üçün tədbirlər görülməli olduğunu vurğulayıb.",
@@ -17469,7 +17480,11 @@
   "src_name": "APA",
   "id": "20261227-100037-04-r-st",
   "kind": "story",
-  "image": "posts/20261227-100037-04-r-st.jpg"
+  "image": "posts/20261227-100037-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T06:12:34.404881+00:00",
+  "instagram_id": "18158768404468360",
+  "permalink": ""
  },
  {
   "created": "2026-12-27T06:08:46.693562+00:00",
