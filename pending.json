@@ -17227,28 +17227,71 @@
   "id": "20261227-181708-u",
   "kind": "news",
   "created": "2026-12-27T14:17:08.849887+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb.\n\nBildirilib ki, dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIgCWsxHUJJBqiG18p9d-0FHLGDUEVRAAKsNGsbHOeJSZOatNIrjdRVAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "YOL",
+  "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+  "summary": "Dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "caption_text": "Sabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərə yollarda diqqətli olmaları tövsiyə edilir.",
+  "voiceover": "Sabah dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq. Milli Hidrometeorologiya Xidmətinin məlumatına görə, dekabrın 28-də yollarda görünüş 500-1000 metrədək azalacaq.",
+  "hashtags": [
+   "#magistralyol",
+   "#dumanlıhava",
+   "#avtomobil",
+   "#xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xid",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "magistral yollarda",
+   "görünüş məsafəsi"
+  ],
   "source_note": "",
   "source_title": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb.\n\nBildirili",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🚗 Sabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək.\n\nMilli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərdən ehtiyatlı olmaq və sürət həddinə əməl etmək xahiş olunur.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-27T14:24:55.083467+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+  "summary": "Dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq\n\nSabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərə yollarda diqqətli olmaları tövsiyə edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #magistralyol #dumanlıhava #avtomobil",
+  "tg_caption": "🚗 Sabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək.\n\nMilli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərdən ehtiyatlı olmaq və sürət həddinə əməl etmək xahiş olunur.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-181708-u-p",
+  "kind": "post",
+  "image": "posts/20261227-181708-u-p.jpg"
+ },
+ {
+  "created": "2026-12-27T14:24:55.083467+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq",
+  "summary": "Dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar bəzi magistral yollarda görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin məlumatına görə, görünüş məsafəsi 500-1000 metrədək məhdudlaşacaq.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Sabah bəzi magistral yollarda görünüş məsafəsi məhdudlaşacaq\n\nSabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək. Milli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərə yollarda diqqətli olmaları tövsiyə edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #magistralyol #dumanlıhava #avtomobil",
+  "tg_caption": "🚗 Sabah dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş çətinləşəcək.\n\nMilli Hidrometeorologiya Xidmətinin yaydığı məlumata əsasən, dekabrın 28-də yollarda görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir. Sürücülərdən ehtiyatlı olmaq və sürət həddinə əməl etmək xahiş olunur.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-181708-u-s",
+  "kind": "story",
+  "image": "posts/20261227-181708-u-s.jpg"
  }
 ]
