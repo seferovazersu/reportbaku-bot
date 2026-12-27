@@ -1413,7 +1413,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 154,
+  "count": 155,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17606,14 +17606,14 @@
  },
  {
   "created": "2026-12-27T19:43:54.443497+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib",
   "summary": "Şimali Koreya lideri Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib. Dövlət televiziyasının yaydığı fotoda minlərlə hərbi qulluqçunun yer aldığı ehtimal olunur.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib\n\nŞimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #KimÇenIn #ŞimaliKoreya #Samjiyon",
+  "caption": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib\n\nŞimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/962\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #KimÇenIn #ŞimaliKoreya #Samjiyon",
   "tg_caption": "🏛 Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
   "custom_source": "",
   "account": "rb",
@@ -17630,11 +17630,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-234230-u-r.jpg"
+  "cover": "20261227-234230-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/962",
+  "published_at": "2026-12-27T19:47:42.796558+00:00",
+  "instagram_id": "17971335416984338",
+  "permalink": "https://www.instagram.com/reel/DhdtmF6PjX6/"
  },
  {
   "created": "2026-12-27T19:43:54.443497+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib",
   "summary": "Şimali Koreya lideri Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib. Dövlət televiziyasının yaydığı fotoda minlərlə hərbi qulluqçunun yer aldığı ehtimal olunur.",
@@ -17649,6 +17654,36 @@
   "src_name": "",
   "id": "20261227-234230-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-234230-u-r-st.jpg"
+  "image": "posts/20261227-234230-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T19:47:56.541412+00:00",
+  "instagram_id": "17874427941661058",
+  "permalink": ""
+ },
+ {
+  "id": "20261227-234756-u",
+  "kind": "news",
+  "created": "2026-12-27T19:47:56.956774+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🎶  Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qara Qarayevin heykəli önündə çəkilmiş görüntüləri sosial şəbəkə hesabında izləyiciləri ilə bölüşüb.\n\nQeyd edək ki, \"Akcent\" bu gün paytaxtda konsert proqramı ilə çıxış edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIgU2sxavfJx1eVjS3nBvzGyerqHP0AAwa2AAIc54lJM2IItfkKGbc9BA",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🎶  Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qa",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🎶  Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qara Qarayevin heykəli önündə çə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
