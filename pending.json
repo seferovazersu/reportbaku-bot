@@ -1940,7 +1940,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 146,
+  "count": 147,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17171,14 +17171,14 @@
  },
  {
   "created": "2026-12-27T14:12:19.233623+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İmişlidə minik maşını divara çırpılıb, sürücü yaralanıb",
   "summary": "İmişli şəhərində «VAZ-2106» markalı avtomobil sürücünün idarəetməsindən çıxaraq hasara deşib. Hadisə zamanı sürücü xəsarət alıb. Araşdırma işləri davam edir.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İmişlidə minik maşını divara çırpılıb, sürücü yaralanıb\n\nİmişli şəhərində qeydə alınan yol-nəqliyyat hadisəsində maşın tullantı qutusuna və daş divara dəyib. Qəza səbəbindən 1984-cü il təvəllüdlü sürücü xəsarət alaraq tibb müəssisəsinə göndərilib. \n\nDoktorlar zərərçəkənin durumunu normal qiymətləndiriblər. Hazırda hadisə ilə əlaqədar təhqiqat aparılır.\n\nReportBaku, APA xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İmişli #qəza #xeberler #avto",
+  "caption": "İmişlidə minik maşını divara çırpılıb, sürücü yaralanıb\n\nİmişli şəhərində qeydə alınan yol-nəqliyyat hadisəsində maşın tullantı qutusuna və daş divara dəyib. Qəza səbəbindən 1984-cü il təvəllüdlü sürücü xəsarət alaraq tibb müəssisəsinə göndərilib. \n\nDoktorlar zərərçəkənin durumunu normal qiymətləndiriblər. Hazırda hadisə ilə əlaqədar təhqiqat aparılır.\n\nReportBaku, APA xəbərinə istinadən.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/955\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İmişli #qəza #xeberler #avto\n\nMənbə: APA",
   "tg_caption": "🚨 İmişli şəhərində “VAZ-2106” markalı avtomobilin iştirakı ilə yol qəzası qeydə alınıb. Nəqliyyat vasitəsi idarəetmədən çıxaraq əvvəlcə zibil qutusuna, daha sonra isə daş hasara çırpılıb.\n\nHadisə nəticəsində 1984-cü il təvəllüdlü sürücü xəsarət alıb. O, dərhal xəstəxanaya çatdırılıb və müvafiq tibbi yardımlar göstərilib.\n\nMəlumata görə, sürücünün səhhəti qənaətbəxşdir. Faktla bağlı araşdırma davam etdirilir.",
   "custom_source": "Mənbə: APA",
   "account": "bz",
@@ -17194,11 +17194,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-181104-u-r.jpg"
+  "cover": "20261227-181104-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/955",
+  "published_at": "2026-12-27T14:16:57.534071+00:00",
+  "instagram_id": "18353105710287296",
+  "permalink": "https://www.instagram.com/reel/DhdHuGQALoT/"
  },
  {
   "created": "2026-12-27T14:12:19.233623+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İmişlidə minik maşını divara çırpılıb, sürücü yaralanıb",
   "summary": "İmişli şəhərində «VAZ-2106» markalı avtomobil sürücünün idarəetməsindən çıxaraq hasara deşib. Hadisə zamanı sürücü xəsarət alıb. Araşdırma işləri davam edir.",
@@ -17212,6 +17217,36 @@
   "src_name": "APA",
   "id": "20261227-181104-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-181104-u-r-st.jpg"
+  "image": "posts/20261227-181104-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T14:17:08.542691+00:00",
+  "instagram_id": "18064848872804726",
+  "permalink": ""
+ },
+ {
+  "id": "20261227-181708-u",
+  "kind": "news",
+  "created": "2026-12-27T14:17:08.849887+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb.\n\nBildirilib ki, dekabrın 28-də dumanlı hava şəraiti ilə əlaqədar ölkənin bəzi magistral avtomobil yollarında görünüş məsafəsinin 500–1000 metrədək məhdudlaşacağı gözlənilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgCWsxHUJJBqiG18p9d-0FHLGDUEVRAAKsNGsbHOeJSZOatNIrjdRVAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xid",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sabah bəzi magistral yollarda görünüş çətinləşəcək\n\nBu barədə Milli Hidrometeorologiya Xidməti məlumat yayıb.\n\nBildirili",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
