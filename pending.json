@@ -1217,7 +1217,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 158,
+  "count": 159,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17797,14 +17797,14 @@
  },
  {
   "created": "2026-12-27T20:16:15.215679+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər",
   "summary": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər\n\nHusilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər.\n\nHücumların nəticələri və təfərrüatları hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Husilər #ƏrRiyad #Ciddə #Cizan",
+  "caption": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər\n\nHusilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər.\n\nHücumların nəticələri və təfərrüatları hələ ki məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/966\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Husilər #ƏrRiyad #Ciddə #Cizan",
   "tg_caption": "🚨 Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər.\n\nHücumların hədəfləri və vurduğu ziyan barədə hələ ki rəsmi məlumat verilməyib. Tərəflərdən əlavə açıqlama gözlənilir.",
   "custom_source": "",
   "account": "rb",
@@ -17825,11 +17825,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-000551-u-r.jpg"
+  "cover": "20261228-000551-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/966",
+  "published_at": "2026-12-27T20:29:35.595433+00:00",
+  "instagram_id": "18135941404850167",
+  "permalink": "https://www.instagram.com/reel/DhdyZzkhhLQ/"
  },
  {
   "created": "2026-12-27T20:16:15.215679+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər",
   "summary": "Husilər Ər-Riyad, Ciddə və Cizan şəhərlərinə zərbələr endiriblər. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
@@ -17844,6 +17849,10 @@
   "src_name": "",
   "id": "20261228-000551-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-000551-u-r-st.jpg"
+  "image": "posts/20261228-000551-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T20:29:49.817761+00:00",
+  "instagram_id": "18259623145310311",
+  "permalink": ""
  }
 ]
