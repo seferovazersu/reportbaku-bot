@@ -2551,7 +2551,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 141,
+  "count": 142,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17375,14 +17375,14 @@
  },
  {
   "created": "2026-12-27T08:41:02.374624+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Müdafiə naziri artilleriya hərbi hissəsində olub",
   "summary": "Müdafiə naziri Zakir Həsənov Quru Qoşunlarının artilleriya hərbi hissəsində olub. O, park-təsərrüfat günündə görülən işlərlə tanış olub və şəxsi heyəti bayramlar münasibətilə təbrik edib.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/azerbaijan/politics/4261996.html",
   "sensitive": false,
-  "caption": "Müdafiə naziri artilleriya hərbi hissəsində olub\n\nMüdafiə naziri general-polkovnik Zakir Həsənov Quru Qoşunlarının artilleriya hərbi hissəsində olub. Nazir park-təsərrüfat günündə görülən işlərlə tanış olaraq müvafiq tapşırıqlar verib. Daha sonra şəxsi heyətlə görüşən nazir hərbi qulluqçuları 31 Dekabr – Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramı münasibətilə təbrik edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüdafiəNazirliyi #ZakirHəsənov #Ordumuz",
+  "caption": "Müdafiə naziri artilleriya hərbi hissəsində olub\n\nMüdafiə naziri general-polkovnik Zakir Həsənov Quru Qoşunlarının artilleriya hərbi hissəsində olub. Nazir park-təsərrüfat günündə görülən işlərlə tanış olaraq müvafiq tapşırıqlar verib. Daha sonra şəxsi heyətlə görüşən nazir hərbi qulluqçuları 31 Dekabr – Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramı münasibətilə təbrik edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/949\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MüdafiəNazirliyi #ZakirHəsənov #Ordumuz",
   "tg_caption": "🏛 Müdafiə naziri general-polkovnik Zakir Həsənov Quru Qoşunlarının artilleriya hərbi hissəsində olub. Məruzə edilib ki, təsdiq olunmuş park-təsərrüfat günü planına uyğun olaraq hərbi texnika və avtomobillərə texniki qulluq göstərilir, onların saz vəziyyətdə saxlanılması istiqamətində tədbirlər görülür. Park ərazisində və texniki xidmət sahələrində abadlıq işləri aparılır. Nazir görülən işlərlə tanış olaraq müvafiq tapşırıqlar verib. Sonda şəxsi heyətlə görüşən Zakir Həsənov hərbi qulluqçuları 31 Dekabr – Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il bayramı münasibətilə təbrik edib, onlara hədiyyələr təqdim olunub.",
   "custom_source": "",
   "account": "rb",
@@ -17398,7 +17398,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-121729-01-r.jpg"
+  "cover": "20261227-121729-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/949",
+  "published_at": "2026-12-27T08:53:04.705368+00:00",
+  "instagram_id": "18119435068853841",
+  "permalink": "https://www.instagram.com/reel/DhcirjDBaVd/"
  },
  {
   "created": "2026-12-27T08:41:02.374624+00:00",
