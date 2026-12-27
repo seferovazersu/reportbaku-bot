@@ -17374,5 +17374,31 @@
   "acc_asked": true,
   "account": "bz",
   "card_sent": true
+ },
+ {
+  "id": "20261227-181146-u",
+  "kind": "news",
+  "created": "2026-12-27T14:11:46.745271+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Çin dənizdən raket buraxıb 12 peyki orbitə çıxarıb\n\nÇin dənizdən raket buraxaraq 12 peyki orbitə çıxarıb. “Smart Dragon-3” raketi Şandun əyaləti sahillərindən buraxılıb.\n\nPeyklərin rabitə, dəniz nəqliyyatı və ətraf mühitin monitorinqi üçün istifadə olunacağı bildirilir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIgBGsxHJfqIGBszp3fjGG11Eb5EVwZAALdsgACHOeJScIEN4ag6jgZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Çin dənizdən raket buraxıb 12 peyki orbitə çıxarıb\n\nÇin dənizdən raket buraxaraq 12 peyki ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Çin dənizdən raket buraxıb 12 peyki orbitə çıxarıb\n\nÇin dənizdən raket buraxaraq 12 peyki orbitə çıxarıb. “Smart Dragon-",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
