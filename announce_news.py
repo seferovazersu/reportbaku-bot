@@ -28,19 +28,41 @@ BZ_RX = re.compile(r"yol|tıxac|parklan|avtobus|metro|nəqliyyat|hava|yağış|q
                    r"klip|konsert|film|serial|əyləncə|festival|mahnı|toy\b|ulduz|bloger", re.IGNORECASE)
 
 
+
+# --- Kateqoriya yoxlanışı (tam sözlə, siyasət qoruması ilə) ---
+POLITIC_RX = re.compile(r"\b(nazir\w*|prezident\w*|hökumət\w*|parlament\w*|deputat\w*|siyasi\w*|partiya\w*|səfir\w*|"
+                        r"məhkəm\w*|prokuror\w*|dövlət\w*|rəsmi\w*|lider\w*|yolverilməz\w*|ittiham\w*|hüquq\w*|"
+                        r"seçki\w*|nazirlik\w*|xarici işlər)\b", re.IGNORECASE)
+YOL_RX = re.compile(r"\b(yol(?!verilməz)\w*|magistral\w*|tıxac\w*|parklan\w*|avtobus\w*|metro\w*|nəqliyyat\w*|avtomobil\w*)\b", re.IGNORECASE)
+HAVA_RX = re.compile(r"\b(hava|yağış\w*|qar|temperatur\w*|dumanlı\w*|küləy\w*|şaxta\w*|istilik\w*)\b", re.IGNORECASE)
+EYL_RX = re.compile(r"\b(müğənni\w*|klip\w*|konsert\w*|film\w*|serial\w*|əyləncə\w*|festival\w*|mahnı\w*|aktyor\w*|"
+                    r"şou\w*|ulduz\w*|bloger\w*)\b", re.IGNORECASE)
+
+
+def bz_category(cat, text):
+    """Mətn BakuZoom mövzusudursa ('ŞOU-BİZNES' və s. kateqoriya), əks halda None. Siyasət heç vaxt BZ deyil."""
+    if POLITIC_RX.search(text):
+        return None
+    if cat in BZ_CATS:
+        if cat == "YOL" and not YOL_RX.search(text):
+            pass
+        return cat
+    if YOL_RX.search(text):
+        return "YOL"
+    if HAVA_RX.search(text):
+        return "HAVA"
+    if EYL_RX.search(text):
+        return "ƏYLƏNCƏ"
+    return None
+
+
 def route(d):
-    """Hesab və kateqoriya: yol/hava/əyləncə xəbərləri BakuZoom, qalanı Reportbaku."""
+    """Hesab və kateqoriya: yalnız real BakuZoom mövzusu (yol, hava, əyləncə) BakuZoom-a; qalan və siyasət Reportbaku-ya."""
     cat = str(d.get("category", "")).upper()
     text = " ".join([d.get("headline", ""), d.get("summary", "")])
-    if cat in BZ_CATS or BZ_RX.search(text):
-        if cat not in BZ_CATS:
-            if re.search(r"yol|tıxac|parklan|avtobus|metro|nəqliyyat", text, re.IGNORECASE):
-                cat = "YOL"
-            elif re.search(r"hava|yağış|qar\b|temperatur", text, re.IGNORECASE):
-                cat = "HAVA"
-            else:
-                cat = "ƏYLƏNCƏ"
-        return "bz", cat
+    bz = bz_category(cat, text)
+    if bz:
+        return "bz", bz
     return "rb", cat
 
 

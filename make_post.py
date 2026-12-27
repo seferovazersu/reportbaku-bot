@@ -393,7 +393,7 @@ def draw_footer(img, y_line, source_note):
     d = ImageDraw.Draw(img)
     d.line([(MARGIN, y_line), (W - MARGIN, y_line)], fill=(58, 76, 112), width=2)
     f2 = font(20, "bold")
-    slogan = "ŞOU · ƏYLƏNCƏ · YOL · HAVA" if BRAND["mode"] == "bz" else SLOGAN
+    slogan = "BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"] == "bz" else SLOGAN
     tw = tracked_width(d, slogan, f2, 3)
     if source_note:
         d.text((MARGIN, y_line + 26), source_note, font=font(28, "semibold"), fill=MUTED)

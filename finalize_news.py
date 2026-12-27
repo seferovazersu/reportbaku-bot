@@ -149,6 +149,33 @@ def montage(items, out, photo_secs=4, video_secs=None):
     return run_ffmpeg(["-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
 
 
+# --- Kateqoriya yoxlanışı (tam sözlə, siyasət qoruması ilə) ---
+POLITIC_RX = re.compile(r"\b(nazir\w*|prezident\w*|hökumət\w*|parlament\w*|deputat\w*|siyasi\w*|partiya\w*|səfir\w*|"
+                        r"məhkəm\w*|prokuror\w*|dövlət\w*|rəsmi\w*|lider\w*|yolverilməz\w*|ittiham\w*|hüquq\w*|"
+                        r"seçki\w*|nazirlik\w*|xarici işlər)\b", re.IGNORECASE)
+YOL_RX = re.compile(r"\b(yol(?!verilməz)\w*|magistral\w*|tıxac\w*|parklan\w*|avtobus\w*|metro\w*|nəqliyyat\w*|avtomobil\w*)\b", re.IGNORECASE)
+HAVA_RX = re.compile(r"\b(hava|yağış\w*|qar|temperatur\w*|dumanlı\w*|küləy\w*|şaxta\w*|istilik\w*)\b", re.IGNORECASE)
+EYL_RX = re.compile(r"\b(müğənni\w*|klip\w*|konsert\w*|film\w*|serial\w*|əyləncə\w*|festival\w*|mahnı\w*|aktyor\w*|"
+                    r"şou\w*|ulduz\w*|bloger\w*)\b", re.IGNORECASE)
+
+
+def bz_category(cat, text):
+    """Mətn BakuZoom mövzusudursa ('ŞOU-BİZNES' və s. kateqoriya), əks halda None. Siyasət heç vaxt BZ deyil."""
+    if POLITIC_RX.search(text):
+        return None
+    if cat in BZ_CATS:
+        if cat == "YOL" and not YOL_RX.search(text):
+            pass
+        return cat
+    if YOL_RX.search(text):
+        return "YOL"
+    if HAVA_RX.search(text):
+        return "HAVA"
+    if EYL_RX.search(text):
+        return "ƏYLƏNCƏ"
+    return None
+
+
 def fill_from_text(e):
     """Özünüzün göndərdiyi mətndən başlıq, xülasə, caption, səsləndirmə mətni hazırlayır.
     AI cavab verməsə və ya xəbər kimi qəbul etməsə, mətnin özündən istifadə olunur."""
@@ -213,11 +240,9 @@ def _pick_voice(seed):
 
 def build_for(e, pending):
     set_brand(e.get("account", ""))
-    _txt = (e.get("headline", "") + " " + e.get("summary", "")).lower()
-    if re.search(r"hava|yağış|temperatur|dumanl|qar\b|küləy|istilik|soyuq", _txt):
-        e["category"] = "HAVA"
-    elif re.search(r"yol|magistral|tıxac|avtomobil|parklan|metro|avtobus", _txt):
-        e["category"] = "YOL"
+    _bzc = bz_category(str(e.get("category", "")).upper(), e.get("headline", "") + " " + e.get("summary", ""))
+    if _bzc:
+        e["category"] = _bzc
     download_media(e)
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):
