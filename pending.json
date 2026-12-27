@@ -2180,7 +2180,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 145,
+  "count": 146,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17295,14 +17295,14 @@
  },
  {
   "created": "2026-12-27T12:54:45.161518+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "İstanbulda şahmat üzrə rapid dünya çempionatı başlayıb",
   "summary": "Türkiyənin İstanbul şəhərində şahmatın rapid növü üzrə dünya çempionatına start verilib. Azərbaycan şahmatçıları müxtəlif xallarla mübarizəni davam etdirirlər.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "İstanbulda şahmat üzrə rapid dünya çempionatı başlayıb\n\nTürkiyənin İstanbul şəhərində şahmatın rapid növü üzrə dünya çempionatına start verilib. Azərbaycan şahmatçılarından Aydın Süleymanlı 5 turda 4 xal toplayıb və norveçli Maqnus Karlsenlə heç-heçə oynayıb.\n\nDigər təmsilçilərimizdən Xaqan Əhməd və Məhəmməd Muradlı hərəyə 3,5, Əhməd Əhmədzadə 3, Rauf Məmmədov və Vüqar Rəsulov 2,5, Vüqar Mənafov 2, Xəzər Babazadə isə 1 xal qazanıb. Qadınların mübarizəsində Gülnar Məmmədova 4 turdan sonra 2,5 xala malikdir, Gövhər Beydullayeva, Günay Məmmədzadə və Türkan Məmmədyarovanın 2, Səbinə İbrahimova, Ləman Hacıyeva və Ayan Allahverdiyevanın isə 1 xalı var.\n\nYarışa dekabrın 28-də yekun vurulacaq, blits üzrə yarışlar isə dekabrın 29–30-da keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #şahmat #dünyaçempionatı #İdman",
+  "caption": "İstanbulda şahmat üzrə rapid dünya çempionatı başlayıb\n\nTürkiyənin İstanbul şəhərində şahmatın rapid növü üzrə dünya çempionatına start verilib. Azərbaycan şahmatçılarından Aydın Süleymanlı 5 turda 4 xal toplayıb və norveçli Maqnus Karlsenlə heç-heçə oynayıb.\n\nDigər təmsilçilərimizdən Xaqan Əhməd və Məhəmməd Muradlı hərəyə 3,5, Əhməd Əhmədzadə 3, Rauf Məmmədov və Vüqar Rəsulov 2,5, Vüqar Mənafov 2, Xəzər Babazadə isə 1 xal qazanıb. Qadınların mübarizəsində Gülnar Məmmədova 4 turdan sonra 2,5 xala malikdir, Gövhər Beydullayeva, Günay Məmmədzadə və Türkan Məmmədyarovanın 2, Səbinə İbrahimova, Ləman Hacıyeva və Ayan Allahverdiyevanın isə 1 xalı var.\n\nYarışa dekabrın 28-də yekun vurulacaq, blits üzrə yarışlar isə dekabrın 29–30-da keçiriləcək.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/954\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #şahmat #dünyaçempionatı #İdman",
   "tg_caption": "🏆 İstanbulda şahmat üzrə rapid növündə dünya çempionatı başlanıb\n\nTürkiyənin İstanbul şəhərində şahmatın rapid növü üzrə dünya çempionatına start verilib. Azərbaycan şahmatçılarından Aydın Süleymanlı 5 turda 4 xal toplayıb və norveçli Maqnus Karlsenlə heç-heçə oynayıb.\n\nDigər idmançılarımızın nəticələrinə əsasən, Xaqan Əhməd və Məhəmməd Muradlı hərəyə 3,5, Əhməd Əhmədzadə 3, Rauf Məmmədov və Vüqar Rəsulov 2,5, Vüqar Mənafov 2, Xəzər Babazadə isə 1 xal toplayıb. Qadınların mübarizəsində Gülnar Məmmədova 4 turdan sonra 2,5 xala malikdir. Gövhər Beydullayeva, Günay Məmmədzadə və Türkan Məmmədyarovanın 2 xalı var. Səbinə İbrahimova, Ləman Hacıyeva və Ayan Allahverdiyeva isə 1 xal qazanıb.\n\nQeyd edək ki, rapid üzrə dünya çempionatına dekabrın 28-də yekun vurulacaq. Blits üzrə yarış isə dekabrın 29–30-da təşkil olunacaq.",
   "custom_source": "",
   "account": "rb",
@@ -17318,11 +17318,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-155804-u-r.jpg"
+  "cover": "20261227-155804-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/954",
+  "published_at": "2026-12-27T14:09:36.766105+00:00",
+  "instagram_id": "18109697243535388",
+  "permalink": "https://www.instagram.com/reel/DhdG6CkBSYY/"
  },
  {
   "created": "2026-12-27T12:54:45.161518+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "İstanbulda şahmat üzrə rapid dünya çempionatı başlayıb",
   "summary": "Türkiyənin İstanbul şəhərində şahmatın rapid növü üzrə dünya çempionatına start verilib. Azərbaycan şahmatçıları müxtəlif xallarla mübarizəni davam etdirirlər.",
@@ -17336,6 +17341,10 @@
   "src_name": "",
   "id": "20261227-155804-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-155804-u-r-st.jpg"
+  "image": "posts/20261227-155804-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T14:09:50.129416+00:00",
+  "instagram_id": "18102870131114311",
+  "permalink": ""
  }
 ]
