@@ -1769,7 +1769,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 149,
+  "count": 150,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17277,25 +17277,30 @@
  },
  {
   "created": "2026-12-27T16:09:54.966895+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Fənərbağça Mert Hakan Yandaşla müqaviləyə xitam verdi",
   "summary": "İstanbul təmsilçisi Mert Hakan Yandaşla müqaviləyə qarşılıqlı razılıq əsasında son qoyub. Futbolçu 2020/2021 mövsümündən komandada çıxış edirdi.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Fənərbağça Mert Hakan Yandaşla müqaviləyə xitam verdi\n\n“Fənərbağça” klubu futbolçu Mert Hakan Yandaşla müqaviləyə qarşılıqlı razılıq əsasında xitam verib. Bu barədə İstanbul təmsilçisinin rəsmi “Facebook” səhifəsində məlumat verilib.\n\n2020/2021 mövsümündə komandaya qoşulan və klubda kapitanlıq edən futbolçu ilə əməkdaşlığa son qoyulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Fənərbağça #MertHakanYandaş #futbol",
+  "caption": "Fənərbağça Mert Hakan Yandaşla müqaviləyə xitam verdi\n\n“Fənərbağça” klubu futbolçu Mert Hakan Yandaşla müqaviləyə qarşılıqlı razılıq əsasında xitam verib. Bu barədə İstanbul təmsilçisinin rəsmi “Facebook” səhifəsində məlumat verilib.\n\n2020/2021 mövsümündə komandaya qoşulan və klubda kapitanlıq edən futbolçu ilə əməkdaşlığa son qoyulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/957\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Fənərbağça #MertHakanYandaş #futbol",
   "tg_caption": "⚽️ “Fənərbağça” klubu futbolçu Mert Hakan Yandaşla müqaviləyə qarşılıqlı razılıq əsasında xitam verib. Bu barədə İstanbul təmsilçisinin rəsmi “Facebook” səhifəsində məlumat verilib.\n\n2020/2021 mövsümündə komandaya qoşulan və klubda kapitanlıq edən futbolçu ilə əməkdaşlığa son qoyulub.",
   "custom_source": "",
   "account": "bz",
   "src_name": "",
   "id": "20261227-185040-u-p",
   "kind": "post",
-  "image": "posts/20261227-185040-u-p.jpg"
+  "image": "posts/20261227-185040-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/957",
+  "published_at": "2026-12-27T16:10:25.580593+00:00",
+  "instagram_id": "18173547268485782",
+  "permalink": "https://www.instagram.com/p/DhdUyCrltI3/"
  },
  {
   "created": "2026-12-27T16:09:54.966895+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Fənərbağça Mert Hakan Yandaşla müqaviləyə xitam verdi",
   "summary": "İstanbul təmsilçisi Mert Hakan Yandaşla müqaviləyə qarşılıqlı razılıq əsasında son qoyub. Futbolçu 2020/2021 mövsümündən komandada çıxış edirdi.",
@@ -17309,6 +17314,36 @@
   "src_name": "",
   "id": "20261227-185040-u-s",
   "kind": "story",
-  "image": "posts/20261227-185040-u-s.jpg"
+  "image": "posts/20261227-185040-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T16:10:36.199799+00:00",
+  "instagram_id": "18203439769384161",
+  "permalink": ""
+ },
+ {
+  "id": "20261227-201011-u",
+  "kind": "news",
+  "created": "2026-12-27T16:10:11.328016+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Xaçmazda “Mitsubishi” markalı avtomobil daş hasara çırpılıb, sürücü yüngül xəsarət alıb. Sürücünün sözlərinə görə, qəza qarşısına qəfil itin çıxması səbəbindən baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIgHGsxOE9O4fGafw0Ucf42WIN0jY9oAALtswACHOeJScOEIlZoc4TXPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Xaçmazda “Mitsubishi” markalı avtomobil daş hasara çırpılıb, sürücü yüngül xəsarət alıb. S",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Xaçmazda “Mitsubishi” markalı avtomobil daş hasara çırpılıb, sürücü yüngül xəsarət alıb. Sürücünün sözlərinə görə, qəza ",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
