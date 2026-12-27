@@ -149,6 +149,8 @@ def montage(items, out, photo_secs=4, video_secs=None):
     return run_ffmpeg(["-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
 
 
+BZ_CATS = {"ŞOU-BİZNES", "ƏYLƏNCƏ", "MƏDƏNİYYƏT", "HAVA", "YOL"}
+
 # --- Kateqoriya yoxlanışı (tam sözlə, siyasət qoruması ilə) ---
 POLITIC_RX = re.compile(r"\b(nazir\w*|prezident\w*|hökumət\w*|parlament\w*|deputat\w*|siyasi\w*|partiya\w*|səfir\w*|"
                         r"məhkəm\w*|prokuror\w*|dövlət\w*|rəsmi\w*|lider\w*|yolverilməz\w*|ittiham\w*|hüquq\w*|"
