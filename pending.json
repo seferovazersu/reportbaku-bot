@@ -17753,5 +17753,31 @@
   "published_at": "2026-12-27T19:52:46.246226+00:00",
   "instagram_id": "18129143792294128",
   "permalink": ""
+ },
+ {
+  "id": "20261228-000115-u",
+  "kind": "news",
+  "created": "2026-12-27T20:01:15.180977+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Türkiyənin Hatay vilayətində Mustafa Kamal Universitetinin (MKÜ) Araşdırma və Tətbiq Xəstəxanasında oğurluq hadisəsi baş verib. Məlum olub ki, təmizlikçi əməliyyata girən həkimin 100 min TL dəyərində bilərziyini və 3 qram qızılını oğurlayıb.\n\nPolisin araşdırması zamanı oğurluğun xəstəxananın aşağı mərtəbəsində yerləşən doğum şöbəsində çalışan təmizlikçi tərəfindən törədildiyi müəyyən edilib.\n\nZ.B. adlı şübhəli oğurlanmış qızıl bilərziklə birlikdə saxlanılaraq polis bölməsinə aparılıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIgW2sxbj_yKwlGYtGGp6qYktyYNa6wAAIftgACHOeJSdF1qs_wYqelPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Türkiyənin Hatay vilayətində Mustafa Kamal Universitetinin (MKÜ) Araşdırma və Tətbiq Xəstə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Türkiyənin Hatay vilayətində Mustafa Kamal Universitetinin (MKÜ) Araşdırma və Tətbiq Xəstəxanasında oğurluq hadisəsi baş",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
