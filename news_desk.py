@@ -9,6 +9,8 @@ import os
 import re
 import sys
 import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
 import urllib.error
 import urllib.request
 
@@ -19,6 +21,9 @@ MAX_MESSAGES = 40
 UPDATE_TYPES = ["message", "callback_query"]
 SEEN_APPROVALS = set()
 SEEN_CONTENT = set()
+SEEN_REVIEWS = set()
+REVIEW_TITLE = "📥 İZLƏYİCİ XƏBƏRİ"
+APPROVAL_BOT = "https://t.me/Report_baku_approve_bot"
 CONSENT_TITLE = "📩 Materialı redaksiyaya göndərək?"
 
 
@@ -80,15 +85,14 @@ def reply_user(chat, text):
 
 PUBLIC_HELP = """📩 ReportBaku / BakuZoom – Xəbər göndər
 
-Mətn, foto və videonu adi mesaj kimi göndər. Başqa kanaldan yönləndirilmiş xəbər də qəbul olunur. /xeber yazmaq lazım deyil.
-Foto və videoya istəsən hadisənin vaxtını, ümumi yerini və qısa təsvirini əlavə et.
-Hər material üçün “Redaksiyaya göndər” düyməsi çıxacaq; yalnız təsdiq etdikdə material redaksiyaya ötürüləcək.
+Mətn, foto və videonu birbaşa bu şəxsi çata göndər. /xeber və əlavə təsdiq tələb olunmur.
+Hadisənin vaxtını, ümumi yerini və qısa təsvirini mümkün olduqda foto/video açıqlamasına yaz.
+Başqa kanaldan yönləndirilmiş material da qəbul olunur; yönləndirmə yayım icazəsi demək deyil.
 
-Yalnız öz materialını və ya redaksiyaya təqdim etməyə icazən olan materialı göndər. Yönləndirmə yayım icazəsi demək deyil.
-Şəxsi ünvan, telefon, sənəd, uşaqların tanıdıcı görüntüləri və başqa həssas məlumatları göndərmə.
+Göndərməklə materialın, Telegram adının və istifadəçi ID-nin redaksiya tərəfindən nəzərdən keçirilməsinə razılıq verirsən. Bunlar digər izləyicilərə göstərilmir və sistem tərəfindən avtomatik dərc edilmir.
+Yalnız redaksiyaya göndərməyə icazən olan materialı paylaş. Şəxsi ünvan, telefon, sənədlər, azyaşlıların tanıdıcı görüntüləri və digər həssas məlumatları göndərmə.
 Təcili təhlükə zamanı aidiyyəti təcili xidmətə müraciət et.
-Material avtomatik yayımlanmır; redaksiya mənbəni və yayım icazəsini ayrıca yoxlayır.
-Bot periodik işləyir; mesaj və düymə cavabı gecikə bilər.
+Material avtomatik yayımlanmır. Bot periodik işləyir; qəbul mesajı gecikə bilər.
 /help – kömək."""
 
 ADMIN_HELP = """🛠 Xəbər masası – redaktor (yalnız admin)
@@ -205,27 +209,98 @@ def is_supported(message):
     return bool(message.get("text") or message.get("photo") or message.get("video"))
 
 
-def request_consent(message):
+def inbox_id(chat_id, message_id):
+    raw = f"tip:{chat_id}:{message_id}".encode()
+    return "ND-" + hmac.new(TOKEN.encode(), raw, hashlib.sha256).hexdigest()[:12].upper()
+
+
+def clean_overlay_text(text):
+    # Remove emoji clusters and font-incompatible/control characters while
+    # preserving Azerbaijani letters, ordinary punctuation and line breaks.
+    text = unicodedata.normalize("NFC", str(text or ""))
+    text = re.sub(r"[0-9#*]\ufe0f?\u20e3", "", text)
+    text = text.replace("₼", " manat ").replace("•", "-").replace("→", " - ")
+    kept = []
+    for ch in text:
+        cp = ord(ch)
+        cat = unicodedata.category(ch)
+        if (cat in {"So", "Sk", "Cs", "Co", "Cn", "Cf"} or
+                0xFE00 <= cp <= 0xFE0F or 0xE0100 <= cp <= 0xE01EF or
+                cp == 0x20E3 or 0x1F000 <= cp <= 0x1FAFF):
+            kept.append(" ")
+        elif cat == "Cc" and ch not in "\n\t":
+            kept.append(" ")
+        else:
+            kept.append(ch)
+    lines = [" ".join(line.split()) for line in "".join(kept).splitlines()]
+    return "\n".join(line for line in lines if line).strip()
+
+
+def review_data(action, copied_id):
+    payload = f"nd3:{action}:{ADMIN}:{copied_id}"
+    sig = hmac.new(TOKEN.encode(), payload.encode(), hashlib.sha256).hexdigest()[:20]
+    return f"nd3:{action}:{copied_id}:{sig}"
+
+
+def sender_label(message):
+    person = message.get("from") or {}
+    name = " ".join(str(person.get(x) or "") for x in ("first_name", "last_name")).strip()
+    name = " ".join(name.split())[:100] or "Ad göstərilməyib"
+    username = str(person.get("username") or "")
+    label = f"İzləyici: {name}"
+    if re.fullmatch(r"[A-Za-z0-9_]{1,32}", username):
+        label += f" (@{username})"
+    return label + f"\nTelegram ID: {person.get('id', '?')}"
+
+
+def public_source_label(source):
+    origin = source.get("forward_origin") or {}
+    if not origin and not source.get("forward_date"):
+        return "İzləyicinin göndərdiyi material"
+    origin_chat = origin.get("chat") or source.get("forward_from_chat") or {}
+    username = str(origin_chat.get("username") or "")
+    if origin_chat.get("type") == "channel" and re.fullmatch(r"[A-Za-z0-9_]{5,32}", username):
+        return f"Yönləndirilmiş kanal: @{username} (yayım icazəsini yoxla)"
+    return "Yönləndirilmiş material (mənbəni və yayım icazəsini yoxla)"
+
+
+def acceptance_message(chat_id, tip_id, duplicate=False):
+    text = (
+        "🔁 Bu material cari yoxlamada artıq qəbul edilib."
+        if duplicate else
+        f"✅ Materialınız qəbul olundu. Qeyd: {tip_id}\n"
+        "Redaksiya tərəfindən yoxlanılacaq. Təşəkkür edirik!"
+    )
+    try:
+        reply_user(chat_id, text)
+    except TelegramError:
+        print("Receipt could not be sent after admin delivery.")
+
+
+def intake(message):
     chat_id = message["chat"]["id"]
     if message.get("has_protected_content"):
         reply_user(chat_id, "Qorunan material qəbul edilmir. Yalnız icazəli material göndər.")
         return
     if not is_supported(message):
-        reply_user(chat_id, "Mətn, foto və ya video göndərə bilərsən. Sənəd və digər fayllar qəbul edilmir.")
+        reply_user(chat_id, "Mətn, foto və ya video göndərə bilərsən.")
         return
-    note = CONSENT_TITLE + (
-        "\nBu materialı redaksiyaya təqdim etməyə icazən olduğunu və redaksiya yoxlamasına razı olduğunu təsdiqlə."
-        "\nYönləndirilmiş xəbər yayım icazəsi demək deyil. Şəxsi və həssas məlumat göndərmə."
-        "\nMaterial avtomatik yayımlanmayacaq. Cavab periodik gəldiyi üçün gecikə bilər."
-    )
-    if message.get("media_group_id"):
-        note += "\nAlbomun hər foto/video hissəsi ayrıca təsdiqlənir."
-    api("sendMessage", chat_id=chat_id, text=note,
-        reply_parameters={"message_id": message["message_id"], "allow_sending_without_reply": False},
-        reply_markup={"inline_keyboard": [[
-            {"text": "✅ Redaksiyaya göndər", "callback_data": consent_data("yes", chat_id, message["message_id"])},
-            {"text": "❌ İmtina", "callback_data": consent_data("no", chat_id, message["message_id"])}
-        ]]})
+    tip_id = inbox_id(chat_id, message["message_id"])
+    digest = fingerprint(message)
+    key = (chat_id, digest)
+    if digest and key in SEEN_CONTENT:
+        acceptance_message(chat_id, tip_id, duplicate=True)
+        return
+    try:
+        deliver_source(chat_id, message)
+    except TelegramError as exc:
+        if exc.code == 400:
+            reply_user(chat_id, "⚠️ Material qəbul edilmədi. Əlçatan və icazəli foto, video və ya mətn kimi yenidən göndər.")
+            return
+        raise
+    if digest:
+        SEEN_CONTENT.add(key)
+    acceptance_message(chat_id, tip_id)
 
 
 def finish_prompt(chat_id, prompt_id, text):
@@ -269,48 +344,118 @@ def fingerprint(source):
     return hashlib.sha256((identity + "\0" + normalized).encode()).hexdigest()
 
 
-def source_header(source):
-    origin = source.get("forward_origin") or {}
-    if origin or source.get("forward_date"):
-        # Include only a public channel username, never hidden/private identities.
-        origin_chat = origin.get("chat") or source.get("forward_from_chat") or {}
-        username = str(origin_chat.get("username") or "")
-        if origin_chat.get("type") == "channel" and re.fullmatch(r"[A-Za-z0-9_]{5,32}", username):
-            return f"📩 YENİ TƏQDİMAT (təsdiqlənməyib) | Yönləndirilib: @{username}\n\n"
-        return "📩 YENİ TƏQDİMAT (təsdiqlənməyib) | Yönləndirilib, mənbə yoxlanmalıdır\n\n"
-    return "📩 YENİ TƏQDİMAT (təsdiqlənməyib)\n\n"
-
-
 def deliver_source(chat_id, source):
-    # Telegram chat only: never write submitted material to disk or GitHub.
-    header = source_header(source)
-    content = str(source.get("text") or source.get("caption") or "")
-    cmd, body = command(content.strip())
-    if cmd == "xeber":
-        content = body
-    if source.get("text") and len(header + content) <= 3500:
-        send(int(ADMIN), header + content)
+    # Always copy the source to the PRIVATE admin chat, then attach a reply
+    # card identifying the sender and linking to this exact copy.
+    copied = api("copyMessage", chat_id=int(ADMIN), from_chat_id=chat_id,
+                 message_id=source["message_id"])
+    if not isinstance(copied, dict) or not copied.get("message_id"):
+        raise TelegramError("copyMessage", "invalid-response")
+    copied_id = int(copied["message_id"])
+    tip_id = inbox_id(chat_id, source["message_id"])
+    kind = "Foto" if source.get("photo") else ("Video" if source.get("video") else "Mətn")
+    when = datetime.fromtimestamp(
+        source.get("date") or time.time(), timezone(timedelta(hours=4))
+    ).strftime("%d.%m.%Y %H:%M")
+    card = (
+        f"{REVIEW_TITLE} | {tip_id}\n\n"
+        f"{sender_label(source)}\n"
+        f"Vaxt: {when} Bakı\nNöv: {kind}\n"
+        f"Mənbə: {public_source_label(source)}\n"
+    )
+    if source.get("media_group_id"):
+        # Same album can be recognized without mixing users.
+        group = str(source.get("media_group_id"))
+        card += f"Albom: {inbox_id(chat_id, group)}\n"
+    ref = source.get("reply_to_message") or {}
+    if ref.get("message_id") and ref.get("from", {}).get("id") == chat_id:
+        card += f"Əlaqəli mesaj: {inbox_id(chat_id, ref['message_id'])}\n"
+    card += "\nBu kart yalnız redaksiya üçündür. Məlumatı və yayım hüququnu yoxla."
+    api("sendMessage", chat_id=int(ADMIN), text=card,
+        reply_parameters={"message_id": copied_id, "allow_sending_without_reply": False},
+        reply_markup={"inline_keyboard": [[
+            {"text": "✅ Yoxladım, qəbul etdim", "callback_data": review_data("yes", copied_id)},
+            {"text": "❌ Rədd et", "callback_data": review_data("no", copied_id)}
+        ]]})
+    return copied_id
+
+
+def finish_review(prompt, status):
+    # Keep the original sender and case ID visible after the review.
+    original = str(prompt.get("text") or "")
+    finish_prompt(prompt["chat"]["id"], prompt["message_id"], original + "\n\nStatus: " + status)
+
+
+def handle_review(query):
+    prompt = query.get("message") or {}
+    chat = prompt.get("chat") or {}
+    chat_id = chat.get("id")
+    prompt_id = prompt.get("message_id")
+    data = str(query.get("data") or "")
+    if (chat.get("type") != "private" or str(chat_id) != ADMIN
+            or str(query.get("from", {}).get("id")) != ADMIN or not prompt_id):
         return
-    kwargs = {"chat_id": int(ADMIN), "from_chat_id": chat_id, "message_id": source["message_id"]}
-    # Preserve the original caption if a prefixed caption would exceed the limit.
-    media = bool(source.get("photo") or source.get("video"))
-    # Conservative UTF-16 limit, including emoji.
-    short_caption = len((header + content).encode("utf-16-le")) // 2 <= 1000
-    if media and short_caption:
-        kwargs["caption"] = header + content
-    copied = api("copyMessage", **kwargs)
-    if not media or not short_caption:
-        # The original message is delivered already. A note failure must
-        # not cause us to copy the original a second time.
-        try:
-            api("sendMessage", chat_id=int(ADMIN), text=header.strip(),
-                reply_parameters={"message_id": copied["message_id"]})
-        except (TelegramError, KeyError, TypeError):
-            print("Submission delivered; accompanying notice could not be sent.")
+    match = re.fullmatch(r"nd3:(yes|no):([1-9]\d*):([0-9a-f]{20})", data)
+    if not match:
+        return
+    action, copied_id = match.group(1), int(match.group(2))
+    if not hmac.compare_digest(data, review_data(action, copied_id)):
+        return
+    if not str(prompt.get("text") or "").startswith(REVIEW_TITLE) or "\n\nStatus: " in str(prompt.get("text") or ""):
+        return
+    if prompt_id in SEEN_REVIEWS:
+        return
+    if action == "no":
+        SEEN_REVIEWS.add(prompt_id)
+        finish_review(prompt, "❌ Redaksiya materialı rədd etdi. Paylaşılmadı.")
+        return
+    copied = prompt.get("reply_to_message") or {}
+    if (copied.get("message_id") != copied_id or copied.get("chat", {}).get("id") != chat_id
+            or not is_supported(copied)):
+        finish_review(prompt, "⚠️ Material əlçatan deyil. İlkin xəbəri yenidən yoxla.")
+        return
+    text = str(copied.get("text") or copied.get("caption") or "").strip()
+    cmd, body = command(text)
+    if cmd == "xeber":
+        text = body
+    clean = clean_overlay_text(text)
+    if not clean and not (copied.get("photo") or copied.get("video")):
+        reply_user(chat_id, "⚠️ Təmizləmədən sonra mətn qalmadı. Xəbəri əl ilə redaktə et.")
+        return
+    # A separate approved copy, WITHOUT sender identity or source label in
+    # the content. The legacy bot is intentionally not called by this version.
+    if copied.get("photo") or copied.get("video"):
+        if len(clean.encode("utf-16-le")) // 2 <= 1024:
+            api("copyMessage", chat_id=chat_id, from_chat_id=chat_id,
+                message_id=copied_id, caption=clean)
+        else:
+            api("copyMessage", chat_id=chat_id, from_chat_id=chat_id,
+                message_id=copied_id, caption="")
+            send(chat_id, clean)
+    else:
+        send(chat_id, clean)
+    SEEN_REVIEWS.add(prompt_id)
+    finish_review(prompt, "✅ Redaksiya qəbul etdi. Təmiz nüsxə ayrıca hazırlanıb; Instagram-da yayımlanmayıb.")
+    tip = (
+        "📤 Hazır nüsxəni paylaşım botuna öz Telegram hesabından yönləndir. "
+        "Mənbə statusu: izləyicidən gələn (yalnız redaksiya qeydi). "
+        "Avtomatik ötürmə hələ aktiv deyil."
+    )
+    if len(clean) < 40:
+        tip += "\nƏsas bot üçün foto/video açıqlamasını və ya mətni ən azı 40 simvola tamamla."
+    try:
+        api("sendMessage", chat_id=chat_id, text=tip,
+            reply_markup={"inline_keyboard": [[{"text": "Paylaşım botunu aç", "url": APPROVAL_BOT}]]})
+    except TelegramError:
+        print("Prepared copy delivered; instructions could not be sent.")
 
 
 def handle_callback(query):
+    # A private admin-only bridge card is distinct from old user-consent cards.
     ack_callback(query)
+    if str(query.get("data") or "").startswith("nd3:"):
+        handle_review(query)
+        return
     prompt = query.get("message") or {}
     chat = prompt.get("chat") or {}
     chat_id = chat.get("id")
@@ -367,7 +512,7 @@ def handle_callback(query):
 
 def handle(message):
     chat = message.get("chat", {})
-    if chat.get("type") != "private":
+    if chat.get("type") != "private" or message.get("from", {}).get("is_bot"):
         return
     chat_id = chat.get("id")
     is_admin = str(chat_id) == ADMIN and str(message.get("from", {}).get("id")) == ADMIN
@@ -415,7 +560,7 @@ def handle(message):
     if cmd and cmd != "xeber":
         reply_user(chat_id, PUBLIC_HELP)
         return
-    request_consent(message)
+    intake(message)
 
 
 def main():
@@ -436,6 +581,7 @@ def main():
     batch = api("getUpdates", limit=MAX_MESSAGES, timeout=0, allowed_updates=UPDATE_TYPES)
     SEEN_APPROVALS.clear()
     SEEN_CONTENT.clear()
+    SEEN_REVIEWS.clear()
     count = 0
     last = None
     try:
