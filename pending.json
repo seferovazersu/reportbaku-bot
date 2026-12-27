@@ -1217,7 +1217,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 157,
+  "count": 158,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17709,7 +17709,9 @@
   "source_title": "🗓 Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nBu gün Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb ",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "id": "20261228-001403-u",
@@ -17748,14 +17750,14 @@
  },
  {
   "created": "2026-12-27T20:14:40.437372+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir",
   "summary": "Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nAzərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib. 1961-ci ildə Asəf Zeynallı adına Bakı Musiqi Texnikumunu bitirən Zeynəb Xanlarova həmin ildən Azərbaycan Dövlət Opera və Balet Teatrının solisti kimi fəaliyyətə başlayıb. Zeynəb Xanlarova 1975-ci ildə Azərbaycanın Xalq artisti, 1980-ci ildə isə SSRİ Xalq artisti fəxri adlarına layiq görülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #ZeynəbXanlarova #musiqi #yubiley",
+  "caption": "Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nAzərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib. 1961-ci ildə Asəf Zeynallı adına Bakı Musiqi Texnikumunu bitirən Zeynəb Xanlarova həmin ildən Azərbaycan Dövlət Opera və Balet Teatrının solisti kimi fəaliyyətə başlayıb. Zeynəb Xanlarova 1975-ci ildə Azərbaycanın Xalq artisti, 1980-ci ildə isə SSRİ Xalq artisti fəxri adlarına layiq görülüb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/965\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #ZeynəbXanlarova #musiqi #yubiley",
   "tg_caption": "🎵 Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib.\n\n1961-ci ildə Asəf Zeynallı adına Bakı Musiqi Texnikumunu bitirən Zeynəb Xanlarova həmin ildən Azərbaycan Dövlət Opera və Balet Teatrının solisti kimi fəaliyyətə başlayıb. Üzeyir Hacıbəylinin “Leyli və Məcnun” və “Əsli və Kərəm” operalarında Leyli və Əsli obrazlarını yaradıb.\n\nSənətkarın repertuarında muğamlar, təsniflər, xalq və bəstəkar mahnıları, eləcə də müxtəlif xalqların musiqi nümunələri geniş yer tutur. Dünyanın bir çox ölkələrində konsertlər verərək Azərbaycan musiqisini beynəlxalq səhnələrdə təbliğ edib.\n\nZeynəb Xanlarova 1975-ci ildə Azərbaycanın Xalq artisti, 1980-ci ildə isə SSRİ Xalq artisti fəxri adlarına layiq görülüb. Azərbaycan mədəniyyətinin inkişafında xüsusi xidmətlərinə görə 2016-cı ildə “Heydər Əliyev",
   "custom_source": "",
   "account": "rb",
@@ -17763,11 +17765,16 @@
   "src_name": "",
   "id": "20261228-001403-u-p",
   "kind": "post",
-  "image": "posts/20261228-001403-u-p.jpg"
+  "image": "posts/20261228-001403-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/965",
+  "published_at": "2026-12-27T20:15:14.743084+00:00",
+  "instagram_id": "18163935394515079",
+  "permalink": "https://www.instagram.com/p/DhdwzEOpf2Y/"
  },
  {
   "created": "2026-12-27T20:14:40.437372+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir",
   "summary": "Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib.",
@@ -17782,6 +17789,10 @@
   "src_name": "",
   "id": "20261228-001403-u-s",
   "kind": "story",
-  "image": "posts/20261228-001403-u-s.jpg"
+  "image": "posts/20261228-001403-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T20:15:24.164813+00:00",
+  "instagram_id": "18352994845287943",
+  "permalink": ""
  }
 ]
