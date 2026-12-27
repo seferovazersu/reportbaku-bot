@@ -17652,5 +17652,31 @@
   "id": "20261228-010408-u-s",
   "kind": "story",
   "image": "posts/20261228-010408-u-s.jpg"
+ },
+ {
+  "id": "20261228-011702-u",
+  "kind": "news",
+  "created": "2026-12-27T21:17:02.682905+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIghmsxgEgoYxugJC-4SBqWp22sIxcHAALQN2sbHOeJSX6GqvJjMUFrAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
