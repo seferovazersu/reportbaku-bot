@@ -975,10 +975,8 @@
   "date": "2026-12-27",
   "warn80": true,
   "warn100": true,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -17539,28 +17537,108 @@
   "id": "20261227-155636-u",
   "kind": "news",
   "created": "2026-12-27T11:56:36.897939+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. Görüntülər qısa zamanda viral olub.\n\nQaynana baxışı 😄",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIf8msw_MsLKgj_FF4rIIQXTUHn1lHjAAIlsQACHOeJSenmIMaztYlzPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb",
+  "summary": "Ölkəmizdə yenicə doğulan uşağın ciddi baxışlarını əks etdirən kadrlar sosial şəbəkələrdə sürətlə yayılaraq maraqla qarşılanıb.",
+  "caption_text": "Azərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkələrdə geniş marağa səbəb olub. Uşağın obyektivə zillənən baxışlarının yer aldığı görüntülər qısa müddət içində istifadəçilər arasında viral olaraq müzakirələrə səbəb ačıb. Paylaşım edilən kadrlardakı bu maraqlı məqamlar izləyicilərin diqqət mərkəzində olub.",
+  "voiceover": "Azərbaycanda yenidoğulmuş uşağın ciddi baxışları sosial şəbəkələrdə maraq doğurub. Həmin kadrlar qısa zamanda sürətlə yayılıb.",
+  "hashtags": [
+   "#korpe",
+   "#sosialsebeke",
+   "#baxis",
+   "#azerbaycan",
+   "#viral"
+  ],
+  "highlight": [
+   "sosial şəbəkələrdə"
+  ],
   "source_note": "",
   "source_title": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. Görüntülər qısa zamanda viral ",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "👶 Azərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkə istifadəçilərinin marağına səbəb olub. Körpənin videodakı mimikaları izləyənlərin diqqətindən yayınmayıb. Həmin kadrlar qısa müddətdə internet səhifələrində viral hala gəlib.",
+  "custom_source": ""
+ },
+ {
+  "id": "20261227-155804-u",
+  "kind": "news",
+  "created": "2026-12-27T11:58:04.413491+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Türkiyənin İstanbul şəhərində şahmatın rapid növündə dünya çempionatına start verilib.\n\nAzərbaycan şahmatçılarından Aydın Süleymanlı 5 turda 4 xal toplayıb.\n\nTəmsilçimiz norveçli Maqnus Karlsenlə heç-heçə oynayıb. Xaqan Əhməd və Məhəmməd Muradlı hərəyə 3,5, Əhməd Əhmədzadə 3, Rauf Məmmədov və Vüqar Rəsulov 2,5, Vüqar Mənafov 2, Xəzər Babazadə isə 1 xal toplayıb.\n\nQadınların mübarizəsində Gülnar Məmmədova 4 turdan sonra 2,5 xala malikdir. Gövhər Beydullayeva, Günay Məmmədzadə, Türkan Məmmədyarovanın 2 xalı var. Səbinə İbrahimova, Ləman Hacıyeva və Ayan Allahverdiyeva 1 xal toplayıb.\n\nQeyd edək ki, rapid üzrə dünya çempionatına dekabrın 28-də yekun vurulacaq. Blits üzrə yarış isə dekabrın 29-30-da təşkil olunacaq.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIf9msw_Ulv6z4_JE6S7HK0Vrtz0mfGAAIusQACHOeJSZQUGDpRsw4hPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Türkiyənin İstanbul şəhərində şahmatın rapid növündə dünya çempionatına start verilib.\n\nAz",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Türkiyənin İstanbul şəhərində şahmatın rapid növündə dünya çempionatına start verilib.\n\nAzərbaycan şahmatçılarından Aydı",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
+ },
+ {
+  "created": "2026-12-27T11:58:11.495501+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb",
+  "summary": "Ölkəmizdə yenicə doğulan uşağın ciddi baxışlarını əks etdirən kadrlar sosial şəbəkələrdə sürətlə yayılaraq maraqla qarşılanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb\n\nAzərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkələrdə geniş marağa səbəb olub. Uşağın obyektivə zillənən baxışlarının yer aldığı görüntülər qısa müddət içində istifadəçilər arasında viral olaraq müzakirələrə səbəb ačıb. Paylaşım edilən kadrlardakı bu maraqlı məqamlar izləyicilərin diqqət mərkəzində olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #korpe #sosialsebeke #baxis #azerbaycan",
+  "tg_caption": "👶 Azərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkə istifadəçilərinin marağına səbəb olub. Körpənin videodakı mimikaları izləyənlərin diqqətindən yayınmayıb. Həmin kadrlar qısa müddətdə internet səhifələrində viral hala gəlib.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-155636-u-r",
+  "kind": "reel",
+  "video": "20261227-155636-u-r.mp4",
+  "voiceover": "Azərbaycanda yenidoğulmuş uşağın ciddi baxışları sosial şəbəkələrdə maraq doğurub. Həmin kadrlar qısa zamanda sürətlə yayılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIf8msw_MsLKgj_FF4rIIQXTUHn1lHjAAIlsQACHOeJSenmIMaztYlzPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261227-155636-u-r.jpg"
+ },
+ {
+  "created": "2026-12-27T11:58:11.495501+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb",
+  "summary": "Ölkəmizdə yenicə doğulan uşağın ciddi baxışlarını əks etdirən kadrlar sosial şəbəkələrdə sürətlə yayılaraq maraqla qarşılanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda dünyaya gələn körpənin sərt baxışları sosial şəbəkələrdə böyük maraq yaradıb\n\nAzərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkələrdə geniş marağa səbəb olub. Uşağın obyektivə zillənən baxışlarının yer aldığı görüntülər qısa müddət içində istifadəçilər arasında viral olaraq müzakirələrə səbəb ačıb. Paylaşım edilən kadrlardakı bu maraqlı məqamlar izləyicilərin diqqət mərkəzində olub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #korpe #sosialsebeke #baxis #azerbaycan",
+  "tg_caption": "👶 Azərbaycanda yenidoğulmuş körpənin ciddi baxışları sosial şəbəkə istifadəçilərinin marağına səbəb olub. Körpənin videodakı mimikaları izləyənlərin diqqətindən yayınmayıb. Həmin kadrlar qısa müddətdə internet səhifələrində viral hala gəlib.",
+  "custom_source": "",
+  "account": "bz",
+  "src_name": "",
+  "id": "20261227-155636-u-r-st",
+  "kind": "story",
+  "image": "posts/20261227-155636-u-r-st.jpg"
  }
 ]
