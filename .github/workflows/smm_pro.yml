@@ -1,0 +1,51 @@
+name: SMM PRO - ReportBaku ve BakuZoom
+
+# First release: manual test only. Enable daily schedule after successful test.
+on:
+  workflow_dispatch:
+    inputs:
+      basic_only:
+        description: "Insights olmadan yalnız əsas statistika"
+        type: boolean
+        default: false
+  # schedule:
+  #   - cron: "17 17 * * *" # 21:17 Baku
+
+permissions:
+  contents: read
+
+concurrency:
+  group: smm-pro-readonly
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline test
+        run: python smm_pro.py --self-test
+      - name: Send SMM report to Telegram admin
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_TOKEN_2: ${{ secrets.INSTAGRAM_TOKEN_2 }}
+          INSTAGRAM_USER_ID_2: ${{ secrets.INSTAGRAM_USER_ID_2 }}
+          SMM_GRAPH_HOST: ${{ vars.SMM_GRAPH_HOST }}
+          SMM_GRAPH_HOST_2: ${{ vars.SMM_GRAPH_HOST_2 }}
+          SMM_GRAPH_VERSION: ${{ vars.SMM_GRAPH_VERSION }}
+          SMM_BASIC_ONLY: ${{ inputs.basic_only }}
+        run: |
+          if [ "$SMM_BASIC_ONLY" = "true" ]; then
+            python smm_pro.py --basic-only
+          else
+            python smm_pro.py
+          fi
