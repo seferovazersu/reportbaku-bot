@@ -17482,10 +17482,8 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-27T19:10:28.719496+00:00",
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30,
   "date": "2026-12-27",
   "warn80": false,
@@ -17574,28 +17572,83 @@
   "id": "20261227-234230-u",
   "kind": "news",
   "created": "2026-12-27T19:42:30.126390+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⏭ Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIgTWsxaiFbhyVVcfmgThviSG02ZP1ZAAL6tQACHOeJSRom12BrgwayPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib",
+  "summary": "Şimali Koreya lideri Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib. Dövlət televiziyasının yaydığı fotoda minlərlə hərbi qulluqçunun yer aldığı ehtimal olunur.",
+  "caption_text": "Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
+  "voiceover": "Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib. Dövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal olunur.",
+  "hashtags": [
+   "#KimÇenIn",
+   "#ŞimaliKoreya",
+   "#Samjiyon"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⏭ Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iş",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Kim Çen In",
+   "Samjiyon"
+  ],
   "source_note": "",
   "source_title": "⏭ Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-27T19:43:54.443497+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib",
+  "summary": "Şimali Koreya lideri Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib. Dövlət televiziyasının yaydığı fotoda minlərlə hərbi qulluqçunun yer aldığı ehtimal olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib\n\nŞimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #KimÇenIn #ŞimaliKoreya #Samjiyon",
+  "tg_caption": "🏛 Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261227-234230-u-r",
+  "kind": "reel",
+  "video": "20261227-234230-u-r.mp4",
+  "voiceover": "Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib. Dövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal olunur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIgTWsxaiFbhyVVcfmgThviSG02ZP1ZAAL6tQACHOeJSRom12BrgwayPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261227-234230-u-r.jpg"
+ },
+ {
+  "created": "2026-12-27T19:43:54.443497+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib",
+  "summary": "Şimali Koreya lideri Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib. Dövlət televiziyasının yaydığı fotoda minlərlə hərbi qulluqçunun yer aldığı ehtimal olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kim Çen In Samjiyonda hərbçilərlə xatirə fotosu çəkdirib\n\nŞimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən hərbçilərlə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #KimÇenIn #ŞimaliKoreya #Samjiyon",
+  "tg_caption": "🏛 Şimali Koreya lideri Kim Çen In Samjiyon şəhərində yeni xizək kurortunun tikintisində iştirak edən minlərlə hərbçi ilə xatirə fotosu çəkdirib.\n\nDövlət televiziyasında yayımlanan fotoda təxminən 5-6 min hərbçinin yer aldığı ehtimal edilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261227-234230-u-r-st",
+  "kind": "story",
+  "image": "posts/20261227-234230-u-r-st.jpg"
  }
 ]
