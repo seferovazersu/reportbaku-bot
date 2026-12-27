@@ -1,10 +1,12 @@
 """Independent Telegram tip inbox and Azerbaijani rule-based editor.
 No Instagram access, repository writes, external AI, or local message storage.
 """
+import http.client
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -20,7 +22,7 @@ class TelegramError(Exception):
         self.code = code
 
 
-def api(method, **data):
+def _api_once(method, **data):
     # Never include the request URL, response body, or message content in logs.
     req = urllib.request.Request(
         f"https://api.telegram.org/bot{TOKEN}/{method}",
@@ -33,11 +35,27 @@ def api(method, **data):
             result = json.load(response)
     except urllib.error.HTTPError as exc:
         raise TelegramError(method, exc.code) from None
-    except (urllib.error.URLError, TimeoutError, ValueError, OSError):
+    except (urllib.error.URLError, TimeoutError, ValueError, OSError, http.client.HTTPException):
         raise TelegramError(method, "network") from None
     if not result.get("ok"):
         raise TelegramError(method, result.get("error_code", "unknown"))
     return result.get("result")
+
+
+def api(method, **data):
+    # Read-only calls (including the same acknowledgement offset) can be
+    # retried safely. Never automatically retry sendMessage/copyMessage:
+    # a timeout may occur after delivery, causing duplicate submissions.
+    retryable = method in {"getMe", "getWebhookInfo", "getChat", "getUpdates"}
+    delays = (2, 4, 8) if retryable else ()
+    for attempt in range(len(delays) + 1):
+        try:
+            return _api_once(method, **data)
+        except TelegramError as exc:
+            if attempt == len(delays) or exc.code not in ("network", 500, 502, 503, 504):
+                raise
+            print(f"Telegram {method}: temporary connection issue; retry {attempt + 1}/{len(delays)}.", flush=True)
+            time.sleep(delays[attempt])
 
 
 def send(chat, text):
@@ -187,9 +205,9 @@ def handle(message):
             reply_user(chat_id, "Yalnız redaksiya üçün nəzərdə tutulmuş funksiyadır.")
             return
         args = body.split(maxsplit=1)
-        brand = args[0].lower() if args else ""
+        brand = args[0].strip("@\u200b\u200c\u200d\ufeff").casefold() if args else ""
         if brand not in ("reportbaku", "bakuzoom"):
-            reply_user(chat_id, ADMIN_HELP)
+            reply_user(chat_id, "Səhifə adını reportbaku və ya bakuzoom kimi yaz.\n\n" + ADMIN_HELP)
             return
         source = args[1] if len(args) > 1 else ""
         if not source:
