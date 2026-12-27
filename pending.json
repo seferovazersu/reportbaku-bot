@@ -1413,7 +1413,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 155,
+  "count": 156,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17700,14 +17700,14 @@
  },
  {
   "created": "2026-12-27T19:49:07.683902+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rumıniyanın \"Akcent\" qrupu Bakıdan paylaşım edib",
   "summary": "Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib. Qrupun solisti Adrian Sina Qara Qarayevin heykəli önündən görüntülər paylaşıb. Qrup bu gün paytaxtda konsert proqramı ilə çıxış edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Rumıniyanın \"Akcent\" qrupu Bakıdan paylaşım edib\n\nRumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qara Qarayevin heykəli önündə çəkilmiş görüntüləri sosial şəbəkə hesabında izləyiciləri ilə bölüşüb. Xatırladaq ki, \"Akcent\" bu gün paytaxtda konsert proqramı ilə çıxış edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Akcent #Konsert #AdrianSina #Musiqi",
+  "caption": "Rumıniyanın \"Akcent\" qrupu Bakıdan paylaşım edib\n\nRumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qara Qarayevin heykəli önündə çəkilmiş görüntüləri sosial şəbəkə hesabında izləyiciləri ilə bölüşüb. Xatırladaq ki, \"Akcent\" bu gün paytaxtda konsert proqramı ilə çıxış edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/963\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Akcent #Konsert #AdrianSina #Musiqi",
   "tg_caption": "🎵 Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib.\n\nQrupun solisti Adrian Sina Qara Qarayevin heykəli önündə çəkilmiş görüntüləri sosial şəbəkə hesabında izləyiciləri ilə bölüşüb.\n\nQeyd edək ki, \"Akcent\" bu gün paytaxtda konsert proqramı ilə çıxış edib.",
   "custom_source": "",
   "account": "bz",
@@ -17724,11 +17724,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261227-234756-u-r.jpg"
+  "cover": "20261227-234756-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/963",
+  "published_at": "2026-12-27T19:52:28.549687+00:00",
+  "instagram_id": "18101321933488050",
+  "permalink": "https://www.instagram.com/reel/DhduJUDxAb_/"
  },
  {
   "created": "2026-12-27T19:49:07.683902+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Rumıniyanın \"Akcent\" qrupu Bakıdan paylaşım edib",
   "summary": "Rumıniyanın \"Akcent\" musiqi qrupu Bakıdan paylaşım edib. Qrupun solisti Adrian Sina Qara Qarayevin heykəli önündən görüntülər paylaşıb. Qrup bu gün paytaxtda konsert proqramı ilə çıxış edib.",
@@ -17743,6 +17748,10 @@
   "src_name": "",
   "id": "20261227-234756-u-r-st",
   "kind": "story",
-  "image": "posts/20261227-234756-u-r-st.jpg"
+  "image": "posts/20261227-234756-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T19:52:46.246226+00:00",
+  "instagram_id": "18129143792294128",
+  "permalink": ""
  }
 ]
