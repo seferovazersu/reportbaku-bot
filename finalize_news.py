@@ -217,8 +217,8 @@ def fill_from_text(e):
         words = first.split()
         e["headline"] = " ".join(words[:14])[:100].rstrip(".,;:")
         e["summary"] = raw.strip()[:280]
-        e["caption_text"] = raw.strip()[:1500]
-        e["tg_caption"] = raw.strip()[:900]
+        e["caption_text"] = raw.strip()[:6000]
+        e["tg_caption"] = raw.strip()[:6000]
         e["voiceover"] = raw.strip()[:500]
         e["category"] = "CƏMİYYƏT"
         e["hashtags"] = []
@@ -227,8 +227,8 @@ def fill_from_text(e):
         return True
     e["headline"] = str(res.get("headline", "")).strip().rstrip(".") or e["headline"]
     e["summary"] = str(res.get("summary", "")).strip()
-    e["caption_text"] = str(res.get("caption", "")).strip()[:1500] or e["summary"]
-    e["tg_caption"] = str(res.get("tg_caption", "")).strip()[:900]
+    e["caption_text"] = str(res.get("caption", "")).strip()[:6000] or e["summary"]
+    e["tg_caption"] = str(res.get("tg_caption", "")).strip()[:6000]
     e["voiceover"] = str(res.get("voiceover", "")).strip()[:1100]
     e["category"] = str(res.get("category", "CƏMİYYƏT")).strip().upper() or "CƏMİYYƏT"
     e["hashtags"] = [h for h in (res.get("hashtags") or []) if isinstance(h, str) and h.startswith("#")][:5]

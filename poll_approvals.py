@@ -642,6 +642,17 @@ def _tg_send_file(method, field, path, data):
     return j.get("result") or {}
 
 
+def split_long(text, limit):
+    """Mətni limitə görə iki hissəyə bölür (cümlə sərhədində). (ilk, qalan) qaytarır."""
+    text = text or ""
+    if len(text) <= limit:
+        return text, ""
+    cut = max(text.rfind(". ", 0, limit), text.rfind("\n", 0, limit), text.rfind(" ", 0, limit))
+    if cut < limit * 0.5:
+        cut = limit
+    return text[:cut + 1].rstrip(), text[cut + 1:].strip()
+
+
 def publish_telegram_channel(post):
     """Eyni paylaşımı Telegram kanalına göndərir, mesajın linkini post["tg_link"]-ə yazır."""
     chan = os.environ.get("TELEGRAM_CHANNEL_ID", "")
@@ -656,7 +667,9 @@ def publish_telegram_channel(post):
         cap = cap + "\n\nReportBaku, %s xəbərinə istinadən." % src_name
     elif post.get("with_source") and post.get("src_name"):
         cap = cap + "\n\nMənbə: " + post["src_name"]
-    cap = cap[:1000]
+    cap, rest = split_long(cap, 1000)
+    if rest:
+        cap = cap + "\n\n(davamı aşağıda 👇)"
     msg_id = None
     try:
         if post.get("kind") == "carousel":
@@ -692,6 +705,14 @@ def publish_telegram_channel(post):
     except Exception as e:
         print("  Kanal xətası:", str(e)[:200])
         return "\n⚠️ Telegram kanalına göndərilmədi: %s" % str(e)[:150]
+    if msg_id and rest:
+        while rest:
+            part, rest = split_long(rest, 4000)
+            try:
+                tg("sendMessage", {"chat_id": chan, "text": part, "reply_to_message_id": msg_id})
+            except ApiError as ex:
+                print("  Davam göndərilmədi:", str(ex)[:100])
+                break
     if msg_id:
         post["tg_link"] = "https://t.me/%s/%s" % (chan.lstrip("@"), msg_id)
         return "\n📣 Telegram kanalına da göndərildi"
@@ -805,7 +826,17 @@ def run_publish(post, kind, pending, msg, channel=True):
         ln = "Mənbə: " + post["src_name"]
         if ln not in post["caption"]:
             post["caption"] += "\n\n" + ln
+    comment_rest = ""
+    if len(post.get("caption") or "") > 2150:
+        head_txt, comment_rest = split_long(post["caption"], 2000)
+        post["caption"] = head_txt + "\n\n(davamı şərhdə 👇)"
     result = publish(post)
+    if result.get("ok") and comment_rest:
+        try:
+            tok, _uid = account_for(post)
+            http("POST", GRAPH + result["media_id"] + "/comments", {"message": comment_rest, "access_token": tok})
+        except ApiError as ex:
+            print("  Şərh göndərilmədi:", str(ex)[:120])
     err_text = str(result.get("error", ""))
     if not result["ok"] and ("2207042" in err_text or "too many actions" in err_text):
         post["status"] = "pending"          # limit: post saxlanılır, manual paylaşım təklif olunur
