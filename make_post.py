@@ -396,8 +396,13 @@ def draw_footer(img, y_line, source_note):
     slogan = "BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"] == "bz" else SLOGAN
     tw = tracked_width(d, slogan, f2, 3)
     if source_note:
-        d.text((MARGIN, y_line + 26), source_note, font=font(28, "semibold"), fill=MUTED)
         sx = W - MARGIN - tw
+        safe_note = clean_text(source_note)
+        avail = max(60, sx - MARGIN - 35)
+        size = 28
+        while size > 18 and d.textlength(safe_note, font=font(size, "semibold")) > avail:
+            size -= 1
+        d.text((MARGIN, y_line + 26), safe_note, font=font(size, "semibold"), fill=MUTED)
     else:
         sx = MARGIN + 22
     draw_tracked(d, sx, y_line + 32, slogan, f2, SOFT, 3)
@@ -439,18 +444,12 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     return img
 
 
-import unicodedata as _ud
+from news_bridge import visual_text
 
 
 def clean_text(text):
-    """Şriftdə olmayan emoji və simvolları çıxarır (qutu / NOGLYPH yazısı çıxmasın)."""
-    out = []
-    for ch in text or "":
-        cat = _ud.category(ch)
-        if cat in ("So", "Sk", "Cs", "Co", "Cn") or ord(ch) in (0xFE0F, 0x200D):
-            continue
-        out.append(ch)
-    return " ".join("".join(out).split())
+    """Shared font-safe sanitizer for rendered news text."""
+    return visual_text(text)
 
 
 def fit_photo(path, size):
@@ -511,7 +510,9 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
               highlight=None, source_note="", date=None):
     headline, summary = clean_text(headline), clean_text(summary)
     date = date or baku_today()
-    category = az_upper(category) if category else ""
+    category = az_upper(clean_text(category)) if category else ""
+    source_note = clean_text(source_note)
+    highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     if variant == "panel" and False:
         pass
     builder = _panel if variant == "panel" else _overlay

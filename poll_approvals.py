@@ -18,8 +18,13 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from news_bridge import (VIEWER_SOURCE, BridgeError, decode as decode_bridge,
+                         from_expected_bot, transfer_media)
+
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
+ND_TOKEN = os.environ.get("NEWS_DESK_TOKEN", "")
+ND_ENABLED = os.environ.get("NEWS_DESK_BRIDGE_ENABLED", "").lower() == "true"
 IG_TOKEN = os.environ.get("INSTAGRAM_TOKEN", "")
 IG_USER_ID = os.environ.get("INSTAGRAM_USER_ID", "")
 IG_TOKEN_2 = os.environ.get("INSTAGRAM_TOKEN_2", "")          # BakuZoom hesabı
@@ -277,8 +282,49 @@ def _new_custom_entry_base(text):
     }
 
 
+def handle_bridge_message(m, pending, by_id, touched):
+    """Only authenticated private bot-to-bot envelopes; never a publish action."""
+    if not ND_ENABLED or not TG_CHAT.isdigit() or not from_expected_bot(m, ND_TOKEN, TG_TOKEN):
+        return False
+    try:
+        payload = decode_bridge(ND_TOKEN, m.get("text", ""))
+    except BridgeError:
+        return True  # ignore forged, expired or unrelated bot messages
+    entry_id = "nd-" + payload["id"]
+    # The existing pending.json lifecycle provides durable deduplication.
+    existing = by_id.get(entry_id)
+    if existing or any(x.get("id", "").startswith(entry_id + "-") for x in pending):
+        if existing and existing.get("status") == "awaiting_media" and not existing.get("acc_asked"):
+            touched.setdefault("entries", {})[entry_id] = existing
+        return True
+    entry = new_custom_entry(payload["text"])
+    entry.update({"id": entry_id, "viewer_source": True, "source_note": VIEWER_SOURCE,
+                  "custom_source": VIEWER_SOURCE, "show_source": True})
+    if payload["media"]:
+        try:
+            entry["media"].append(transfer_media(ND_TOKEN, TG_TOKEN, TG_CHAT, payload["media"], entry_id))
+        except BridgeError:
+            # Don't create a broken draft or affect any other queued update.
+            try:
+                notify("⚠️ İzləyici xəbəri ötürülmədi (" + entry_id +
+                       "). Media yüklənmədi və ya 20 MB limitini aşır. Yeni botda materiala /metn ilə cavab verib yenidən cəhd et.")
+            except ApiError:
+                pass
+            return True
+    pending.append(entry)
+    by_id[entry_id] = entry
+    save(pending)
+    touched.setdefault("entries", {})[entry_id] = entry
+    # Never set touched['current']: unrelated legacy messages must not
+    # implicitly attach to an incoming viewer draft.
+    print("Approved viewer draft queued:", entry_id)
+    return True
+
+
 def handle_message(m, pending, by_id, touched):
     """Sizin göndərdiyiniz şəkil/video: ya yeni (özünüzün) xəbər, ya da gözləyən xəbərə əlavə olunur."""
+    if handle_bridge_message(m, pending, by_id, touched):
+        return
     if str((m.get("from") or {}).get("id")) != str(TG_CHAT):
         return
     au = m.get("audio") or m.get("voice")
@@ -336,7 +382,7 @@ def handle_message(m, pending, by_id, touched):
         by_id[entry["id"]] = entry
         touched["current"] = entry
     else:
-        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media"]
+        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source")]
         entry = touched.get("current")
         if entry is not None and not (entry.get("custom") or len(waiting) == 1):
             entry = None                      # bir neçə xəbər gözləyirsə, yalnız Reply ilə əlaqələndirilir
@@ -376,8 +422,14 @@ def ask_account(e):
     """Öz xəbəri yaranan kimi: hansı səhifədə paylaşılsın?"""
     kb = {"inline_keyboard": [[{"text": "🎪 BakuZoom", "callback_data": "accbz:" + e["id"]},
                                {"text": "📰 Reportbaku", "callback_data": "accrb:" + e["id"]}]]}
-    tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb),
-                       "text": "🏷 Bu xəbər hansı səhifədə paylaşılsın?\n(seçməsəniz Reportbaku-ya gedəcək)"})
+    label = "🏷 Bu xəbər hansı səhifədə paylaşılsın?\n(seçməsəniz Reportbaku-ya gedəcək)"
+    if e.get("viewer_source"):
+        label = ("📩 İZLƏYİCİDƏN GƏLƏN XƏBƏR | " + e["id"] + "\n\n" +
+                 e["raw_text"][:1600] + "\n\n" + VIEWER_SOURCE +
+                 "\n🏷 Hansı səhifə üçün hazırlayaq? Instagram-da hələ yayımlanmayıb.")
+    sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb), "text": label})
+    if e.get("viewer_source") and isinstance(sent, dict) and sent.get("message_id"):
+        e["card_id"] = sent["message_id"]
 
 
 def send_touch_messages(touched):
@@ -387,7 +439,11 @@ def send_touch_messages(touched):
             e["acc_asked"] = True
             try:
                 ask_account(e)
+                if e.get("viewer_source") and not e.get("card_id"):
+                    e["acc_asked"] = False
             except ApiError as ex:
+                if e.get("viewer_source"):
+                    e["acc_asked"] = False
                 print("  Hesab sualı göndərilmədi:", str(ex)[:100])
             if not e.get("account"):
                 continue                      # əvvəl hesab seçilsin, sonra format düymələri
@@ -396,11 +452,19 @@ def send_touch_messages(touched):
         nph = sum(1 for m in e["media"] if m["type"] == "photo")
         rows = kb_rows(e["id"], vids, nph)
         head = "📝 Sizin xəbəriniz qəbul edildi:\n\n%s\n\n" % e["raw_text"][:400] if (e.get("custom") and not e.get("card_sent")) else ""
+        if e.get("viewer_source"):
+            head = "📩 İzləyici xəbəri | " + e["id"] + "\n" + e.get("raw_text", "")[:400] + "\n" + VIEWER_SOURCE + "\n\n"
         e["card_sent"] = True
         try:
-            tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps({"inline_keyboard": rows}),
+            sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps({"inline_keyboard": rows}),
                                "text": head + "📎 %d fayl (%d video) əlavə olundu. Seçin:" % (n, vids)})
+            if e.get("viewer_source") and isinstance(sent, dict) and sent.get("message_id"):
+                e["card_id"] = sent["message_id"]
+            elif e.get("viewer_source"):
+                e["card_sent"] = False
         except ApiError as ex:
+            if e.get("viewer_source"):
+                e["card_sent"] = False
             print("  Düymə mesajı göndərilmədi:", str(ex)[:100])
 
 
@@ -585,7 +649,9 @@ def publish_telegram_channel(post):
         return ""
     base = post.get("tg_caption") or post.get("headline") or ""
     cap = scrub_sources(base)
-    if post.get("custom_source"):
+    if post.get("viewer_source"):
+        cap = cap[:950] + "\n\n" + VIEWER_SOURCE
+    elif post.get("custom_source"):
         src_name = post["custom_source"].replace("Mənbə:", "").strip()
         cap = cap + "\n\nReportBaku, %s xəbərinə istinadən." % src_name
     elif post.get("with_source") and post.get("src_name"):
@@ -973,6 +1039,14 @@ def main():
         print("Telegram bağlantısı alınmadı (növbəti dəfə yenidən cəhd olunacaq):", str(e)[:120])
         return
     if not updates:
+        if ND_ENABLED and PENDING_FILE.exists():
+            pending = json.loads(PENDING_FILE.read_text(encoding="utf-8"))
+            missing = {x["id"]: x for x in pending if x.get("viewer_source")
+                       and x.get("kind") == "news" and x.get("status") == "awaiting_media"
+                       and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
+            if missing:
+                send_touch_messages({"entries": missing})
+                save(pending)
         print("Yeni düymə basılması və ya mesaj yoxdur.")
         return
 

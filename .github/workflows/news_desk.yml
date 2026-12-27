@@ -31,9 +31,31 @@ jobs:
             echo "Refusing to use existing publishing bot"
             exit 1
           fi
+      - name: Verify configured approval bot identity
+        id: bridge_target
+        if: vars.NEWS_DESK_BRIDGE_ENABLED == 'true'
+        env:
+          APPROVAL_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os, urllib.request
+          ok = False
+          try:
+              token = os.environ.get("APPROVAL_TOKEN", "")
+              with urllib.request.urlopen("https://api.telegram.org/bot" + token + "/getMe", timeout=15) as response:
+                  obj = json.load(response)
+              ok = bool(obj.get("ok") and obj["result"].get("username", "").lower() == "report_baku_approve_bot")
+          except Exception:
+              pass
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write("verified=" + str(ok).lower() + "\n")
+          print("Approval bot identity verified." if ok else "Approval bot identity not verified; bridge transfer will be refused.")
+          PYCODE
       - name: Process new bot messages
         env:
           NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
           NEWS_DESK_ADMIN_ID: ${{ secrets.NEWS_DESK_ADMIN_ID || secrets.TELEGRAM_CHAT_ID }}
           NEWS_DESK_BOT_USERNAME: ${{ vars.NEWS_DESK_BOT_USERNAME }}
+          NEWS_DESK_BRIDGE_ENABLED: ${{ vars.NEWS_DESK_BRIDGE_ENABLED }}
+          NEWS_DESK_BRIDGE_TARGET_OK: ${{ steps.bridge_target.outputs.verified }}
         run: python3 news_desk.py
