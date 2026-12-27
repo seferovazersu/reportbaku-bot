@@ -17485,5 +17485,35 @@
   "count": 0,
   "by": {},
   "limit": 30
+ },
+ {
+  "id": "nd-6600882bb5020a33a643f47f",
+  "kind": "news",
+  "created": "2026-12-27T19:18:32.078217+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkDAAIgR2sxZIxZkIYCvuXZ4DV1hBQpKq3bAALStQACHOeJSUdRljhuu55jPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: izləyicidən gələn məlumat",
+  "source_title": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "link": "",
+  "sensitive": false,
+  "viewer_source": true,
+  "custom_source": "Mənbə: izləyicidən gələn məlumat",
+  "show_source": true,
+  "acc_asked": true,
+  "card_id": 8264
  }
 ]
