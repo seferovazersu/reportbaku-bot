@@ -17482,28 +17482,28 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-27T19:10:28.719496+00:00",
-  "count": 0,
-  "by": {},
-  "limit": 30
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
+  "limit": 30,
+  "date": "2026-12-27",
+  "warn80": false,
+  "warn100": false
  },
  {
   "id": "nd-6600882bb5020a33a643f47f",
   "kind": "news",
   "created": "2026-12-27T19:18:32.078217+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkDAAIgR2sxZIxZkIYCvuXZ4DV1hBQpKq3bAALStQACHOeJSUdRljhuu55jPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "Bakıda çəkilmiş sınaq videosudur",
+  "summary": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "caption_text": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "voiceover": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
   "hashtags": [],
   "highlight": [],
   "source_note": "Mənbə: izləyicidən gələn məlumat",
@@ -17516,6 +17516,58 @@
   "acc_asked": true,
   "card_id": 8265,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür."
+ },
+ {
+  "created": "2026-12-27T19:20:31.571914+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda çəkilmiş sınaq videosudur",
+  "summary": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "source_note": "Mənbə: izləyicidən gələn məlumat",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda çəkilmiş sınaq videosudur\n\nBakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.\n\nMənbə: izləyicidən gələn məlumat\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "custom_source": "Mənbə: izləyicidən gələn məlumat",
+  "account": "bz",
+  "viewer_source": true,
+  "src_name": "izləyicidən gələn məlumat",
+  "id": "nd-6600882bb5020a33a643f47f-r",
+  "kind": "reel",
+  "video": "nd-6600882bb5020a33a643f47f-r.mp4",
+  "voiceover": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkDAAIgR2sxZIxZkIYCvuXZ4DV1hBQpKq3bAALStQACHOeJSUdRljhuu55jPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "nd-6600882bb5020a33a643f47f-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkDAAIgR2sxZIxZkIYCvuXZ4DV1hBQpKq3bAALStQACHOeJSUdRljhuu55jPQQ"
+ },
+ {
+  "created": "2026-12-27T19:20:31.571914+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakıda çəkilmiş sınaq videosudur",
+  "summary": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "source_note": "Mənbə: izləyicidən gələn məlumat",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda çəkilmiş sınaq videosudur\n\nBakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.\n\nMənbə: izləyicidən gələn məlumat\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Bakıda çəkilmiş sınaq videosudur. Yalnız sistemin yoxlanılması üçündür.",
+  "custom_source": "Mənbə: izləyicidən gələn məlumat",
+  "account": "bz",
+  "viewer_source": true,
+  "src_name": "izləyicidən gələn məlumat",
+  "id": "nd-6600882bb5020a33a643f47f-r-st",
+  "kind": "story",
+  "image": "posts/nd-6600882bb5020a33a643f47f-r-st.jpg"
  }
 ]
