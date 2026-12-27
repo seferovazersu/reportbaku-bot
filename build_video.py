@@ -29,7 +29,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from make_post import (MARGIN, NAVY, NAVY_DEEP, ELECTRIC, RED, cover,
                        font, wrap_words, fit_block, highlight_indices, draw_lines,
                        draw_tag, draw_topbar, draw_footer, background, gradient_mask, darken,
-                       az_upper, baku_today, draw_logo, MUTED)
+                       az_upper, baku_today, draw_logo, MUTED, clean_text)
+from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
 VW, VH = 1080, 1920
 FPS = 24
@@ -324,10 +325,12 @@ def pick_caption_size(probe, chunks, max_w, cap_h):
     return 34
 
 
-def make_cover_image(photo, category, headline, out, highlight=None, date=None):
+def make_cover_image(photo, category, headline, out, highlight=None, date=None, source_note=""):
     """Reels örtüyü (1080x1920). Profil grid-i 3:4 kəsdiyi üçün başlıq mərkəzdə (y≈500-1400), böyük yazılır,
     arxasında oxunaqlı tünd qat olur."""
     date = date or baku_today()
+    headline, category = clean_text(headline) or "Xəbər", clean_text(category)
+    highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     img = background(photo, (VW, VH), base_y=VH - 4).convert("RGBA")
     dark = Image.new("RGBA", (VW, VH), (4, 12, 30, 0))
     dark_a = Image.new("L", (VW, VH), 0)
@@ -350,7 +353,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None):
     draw_lines(d, MARGIN, y, words, lines, f, size, 1.08,
                lambda i: ELECTRIC if i in hl else (255, 255, 255))
     foot = Image.new("RGBA", (VW, 96), (0, 0, 0, 0))
-    draw_footer(foot, 0, "")
+    draw_footer(foot, 0, clean_text(source_note))
     img.paste(foot, (0, 1570), foot)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     img.save(out, quality=93)
@@ -439,7 +442,14 @@ def mix_original(out, src, vol=0.12):
 def make_video(category, headline, summary, source_note, out, photo=None,
                highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
-    headline, summary = headline.strip(), (summary or "").strip()
+    if source_note == VIEWER_SOURCE:
+        headline = strip_viewer_label(headline)
+        summary = strip_viewer_label(summary)
+        voiceover = strip_viewer_label(voiceover)
+    headline, summary = clean_text(headline) or "Xəbər", clean_text(summary)
+    category, source_note = clean_text(category), clean_text(source_note)
+    voiceover = clean_text(voiceover)
+    highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
         src = inset["path"]
         seg_a = str(Path(out).with_name("seg_a.mp4"))
@@ -501,6 +511,9 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     date = date or baku_today()
     top_h = FULL_TOP if inset else TOP_H
     footer_y = FULL_FOOTER if inset else FOOTER_Y
+    if inset and source_note:
+        # Keep the viewer credit above the bottom Instagram overlay.
+        footer_y = min(footer_y, VH - 340)
     print("  Səs: %.1f san. (%s), video: %.1f san., %d söz" % (speech, model, total, len(script.split())))
 
     # --- Yuxarı hissə ---
@@ -595,6 +608,10 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             frame.paste(shade, (0, 0), shade_mask)
             frame.paste(bot_shade, (0, bot_y), bot_mask)         # üst loqonun oxunması üçün kölgə
         frame.paste(topbar, (0, 120), topbar)
+        if use_media and source_note:
+            # Full-screen media covers the base background, so draw the
+            # footer again AFTER the media/shading, never under the image.
+            frame.paste(footer, (0, footer_y), footer)
         for lay, x, y, ta in layers:
             paste_fade(frame, lay, x, y, clamp((t - ta) / 0.35))
         frame.paste(WM, (VW - 250, top_h - 250), WM)         # yarımşəffaf RB logosu

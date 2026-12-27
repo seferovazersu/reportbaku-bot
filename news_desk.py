@@ -14,6 +14,8 @@ from datetime import datetime, timedelta, timezone
 import urllib.error
 import urllib.request
 
+from news_bridge import (APPROVAL_USERNAME, BridgeError, encode, payload_for, visual_text, strip_viewer_label)
+
 TOKEN = os.getenv("NEWS_DESK_TOKEN", "").strip()
 ADMIN = os.getenv("NEWS_DESK_ADMIN_ID", "").strip()
 USERNAME = os.getenv("NEWS_DESK_BOT_USERNAME", "").strip().lstrip("@").lower()
@@ -24,6 +26,8 @@ SEEN_CONTENT = set()
 SEEN_REVIEWS = set()
 REVIEW_TITLE = "📥 İZLƏYİCİ XƏBƏRİ"
 APPROVAL_BOT = "https://t.me/Report_baku_approve_bot"
+BRIDGE_ENABLED = os.getenv("NEWS_DESK_BRIDGE_ENABLED", "").lower() == "true"
+BRIDGE_TARGET_OK = os.getenv("NEWS_DESK_BRIDGE_TARGET_OK", "").lower() == "true"
 CONSENT_TITLE = "📩 Materialı redaksiyaya göndərək?"
 
 
@@ -103,7 +107,7 @@ ADMIN_HELP = """🛠 Xəbər masası – redaktor (yalnız admin)
 Gələn xəbərə cavab (Reply) verib /yoxla reportbaku və ya /yoxla bakuzoom da yaza bilərsən.
 Qayda əsaslı yoxlama: orfoqrafiya nümunələri, oxunaqlılıq, mənbə və mümkün məzmun riskləri.
 Nəticə ilkin rəydir, fakt yoxlaması və Meta qərarı deyil.
-Hazır paylaşım botuna təsir etmir."""
+Avtomatik keçid aktivdirsə, yalnız təsdiqlənmiş material əsas botun xəbər növbəsinə göndərilir; paylaşım yenə sənin qərarındır.\n/mətn əvəzinə /metn Xəbər mətni (açıqlaması olmayan mediaya Reply)."""
 
 # Conservative corrections rather than guessing unknown words or names.
 SPELLING = {
@@ -215,25 +219,7 @@ def inbox_id(chat_id, message_id):
 
 
 def clean_overlay_text(text):
-    # Remove emoji clusters and font-incompatible/control characters while
-    # preserving Azerbaijani letters, ordinary punctuation and line breaks.
-    text = unicodedata.normalize("NFC", str(text or ""))
-    text = re.sub(r"[0-9#*]\ufe0f?\u20e3", "", text)
-    text = text.replace("₼", " manat ").replace("•", "-").replace("→", " - ")
-    kept = []
-    for ch in text:
-        cp = ord(ch)
-        cat = unicodedata.category(ch)
-        if (cat in {"So", "Sk", "Cs", "Co", "Cn", "Cf"} or
-                0xFE00 <= cp <= 0xFE0F or 0xE0100 <= cp <= 0xE01EF or
-                cp == 0x20E3 or 0x1F000 <= cp <= 0x1FAFF):
-            kept.append(" ")
-        elif cat == "Cc" and ch not in "\n\t":
-            kept.append(" ")
-        else:
-            kept.append(ch)
-    lines = [" ".join(line.split()) for line in "".join(kept).splitlines()]
-    return "\n".join(line for line in lines if line).strip()
+    return visual_text(strip_viewer_label(text), multiline=True)
 
 
 def review_data(action, copied_id):
@@ -370,7 +356,7 @@ def deliver_source(chat_id, source):
     ref = source.get("reply_to_message") or {}
     if ref.get("message_id") and ref.get("from", {}).get("id") == chat_id:
         card += f"Əlaqəli mesaj: {inbox_id(chat_id, ref['message_id'])}\n"
-    card += "\nBu kart yalnız redaksiya üçündür. Məlumatı və yayım hüququnu yoxla."
+    card += "\nBu kart yalnız redaksiya üçündür. Məlumatı, yayım hüququnu və məxfiliyi yoxla. Təsdiqlənmiş xəbər əsas sistemin açıq repozitoriyasında emal edilə bilər; göndərən şəxsin identifikatorları ötürülmür."
     api("sendMessage", chat_id=int(ADMIN), text=card,
         reply_parameters={"message_id": copied_id, "allow_sending_without_reply": False},
         reply_markup={"inline_keyboard": [[
@@ -384,6 +370,29 @@ def finish_review(prompt, status):
     # Keep the original sender and case ID visible after the review.
     original = str(prompt.get("text") or "")
     finish_prompt(prompt["chat"]["id"], prompt["message_id"], original + "\n\nStatus: " + status)
+
+
+def submit_bridge(copied, text):
+    """Admin-confirmed handoff. Delivery to Telegram is not publication."""
+    if not BRIDGE_TARGET_OK:
+        raise BridgeError("Əsas botun istifadəçi adı mövcud Telegram tokeni ilə təsdiqlənmədi. GitHub ayarını yoxla.")
+    payload = payload_for(TOKEN, ADMIN, copied, text)
+    wire = encode(TOKEN, payload)
+    api("sendMessage", chat_id=APPROVAL_USERNAME, text=wire,
+        link_preview_options={"is_disabled": True})
+    return "nd-" + payload["id"]
+
+
+def bridge_feedback(chat_id, source, text):
+    try:
+        ref = submit_bridge(source, text)
+    except BridgeError as exc:
+        reply_user(chat_id, "⚠️ " + str(exc) + "\nMətni/faylı düzəlt. Mediada açıqlama yoxdursa, botun sənə kopyaladığı foto/videoya Reply edib /metn və ən azı 40 simvolluq təsdiqlənmiş xəbər mətni yaz.")
+        return None
+    except TelegramError:
+        reply_user(chat_id, "⚠️ Əsas bota ötürmə alınmadı. Bot-to-Bot ayarını və workflow-u yoxla; sonra həmin materialı yenidən təsdiqlə. Heç bir avtomatik paylaşım edilməyib.")
+        return None
+    return ref
 
 
 def handle_review(query):
@@ -422,8 +431,15 @@ def handle_review(query):
     if not clean and not (copied.get("photo") or copied.get("video")):
         reply_user(chat_id, "⚠️ Təmizləmədən sonra mətn qalmadı. Xəbəri əl ilə redaktə et.")
         return
-    # A separate approved copy, WITHOUT sender identity or source label in
-    # the content. The legacy bot is intentionally not called by this version.
+    if BRIDGE_ENABLED:
+        ref = bridge_feedback(chat_id, copied, clean)
+        if ref is None:
+            return  # leave review button available for retry
+        SEEN_REVIEWS.add(prompt_id)
+        finish_review(prompt, f"✅ Əsas bota ötürmə sorğusu göndərildi ({ref}). Hesab və format seçimi əsas botda olacaq; hələ yayımlanmayıb.")
+        return
+    # Off switch: retain the existing safe manual handoff unchanged.
+    # A separate approved copy WITHOUT sender identity or source label.
     if copied.get("photo") or copied.get("video"):
         if len(clean.encode("utf-16-le")) // 2 <= 1024:
             api("copyMessage", chat_id=chat_id, from_chat_id=chat_id,
@@ -520,6 +536,23 @@ def handle(message):
     cmd, body = command(text)
     if cmd in ("start", "help"):
         reply_user(chat_id, PUBLIC_HELP + ("\n\n" + ADMIN_HELP if is_admin else ""))
+        return
+    if cmd == "metn":
+        if not is_admin:
+            reply_user(chat_id, "Bu yalnız redaksiya üçündür.")
+            return
+        if not BRIDGE_ENABLED:
+            reply_user(chat_id, "Avtomatik ötürmə aktiv deyil.")
+            return
+        source = message.get("reply_to_message") or {}
+        if (source.get("chat", {}).get("id") != chat_id
+                or str(source.get("from", {}).get("id")) != TOKEN.split(":", 1)[0]
+                or not (source.get("photo") or source.get("video") or source.get("text"))):
+            reply_user(chat_id, "Botun sənə kopyaladığı materialın özünə Reply et və /metn Xəbər mətni yaz.")
+            return
+        ref = bridge_feedback(chat_id, source, body)
+        if ref:
+            reply_user(chat_id, f"✅ Əsas bota ötürmə sorğusu göndərildi ({ref}). Hələ yayımlanmayıb.")
         return
     if cmd == "yoxla":
         if not is_admin:

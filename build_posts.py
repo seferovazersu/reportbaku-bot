@@ -121,6 +121,9 @@ CTAS = ["Bu sizə necə təsir edəcək? Şərhdə yazın.",
 
 def source_line(d):
     """Mənbəli xəbərdə: 'ReportBaku, X xəbərinə istinadən.' cümləsi."""
+    if d.get("viewer_source"):
+        from news_bridge import VIEWER_SOURCE
+        return VIEWER_SOURCE
     cs = d.get("custom_source", "")
     if not cs:
         return ""

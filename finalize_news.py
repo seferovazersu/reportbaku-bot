@@ -14,6 +14,7 @@ import os
 import subprocess
 import sys
 import time
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -22,6 +23,7 @@ import requests
 from make_post import make_post, make_collage, set_brand
 from build_video import make_video, make_cover_image, VW, VH
 from build_posts import build_caption, cleanup
+from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
 PENDING_FILE = Path("pending.json")
 POSTS_DIR = Path("posts")
@@ -108,20 +110,40 @@ def extract_frame(video, out, second=1):
         and Path(out).exists()
 
 
-def transcode_carousel(src, out, start=0.0):
-    """Karusel üçün video: 4:5 (1080x1350), kəsilmədən sığdırılır (bulanıq fon), H.264/AAC, ≤58 san."""
+def viewer_credit_strip(source_note):
+    from PIL import Image, ImageDraw
+    from make_post import font, clean_text
+    layer = Image.new("RGBA", (1080, 96), (4, 12, 30, 225))
+    d = ImageDraw.Draw(layer)
+    d.text((64, 29), clean_text(source_note), font=font(29, "semibold"), fill=(255, 255, 255, 255))
+    return layer
+
+
+def transcode_carousel(src, out, start=0.0, source_note=""):
+    """Karusel videosu: 4:5, H.264/AAC, maksimum 58 saniyə."""
     flt = ("[0:v]split[a][b];[a]scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350,boxblur=25:3[bg];"
            "[b]scale=1080:1350:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p")
-    return run_ffmpeg(["-ss", str(start), "-i", str(src), "-t", "58", "-filter_complex", flt, "-r", "30",
-                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-                       "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)])
+    opts = ["-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
+    if not source_note:
+        return run_ffmpeg(["-ss", str(start), "-i", str(src), "-t", "58", "-filter_complex", flt] + opts)
+    with tempfile.TemporaryDirectory(prefix="viewer-credit-") as tmp:
+        overlay = Path(tmp) / "credit.png"
+        viewer_credit_strip(source_note).save(overlay)
+        flt += "[base];[base][1:v]overlay=0:H-h-30:format=auto,format=yuv420p[credited]"
+        return run_ffmpeg(["-ss", str(start), "-i", str(src), "-i", str(overlay), "-t", "58",
+                           "-filter_complex", flt, "-map", "[credited]", "-map", "0:a?"] + opts)
 
 
-def photo_45(src, out):
+def photo_45(src, out, source_note=""):
     """Karusel üçün şəkil: 4:5 (1080x1350), kəsilmədən sığdırılır."""
     from PIL import Image
     from build_video import fit_blur
-    fit_blur(Image.open(src), (1080, 1350)).save(out, quality=92)
+    image = fit_blur(Image.open(src), (1080, 1350))
+    if source_note:
+        layer = viewer_credit_strip(source_note)
+        image.paste(layer, (0, 1350 - layer.height - 30), layer)
+    image.save(out, quality=92)
     return True
 
 
@@ -282,28 +304,35 @@ def build_for(e, pending):
         e["custom_source"] = ("Mənbə: " + src[:120]) if src else ""
     if e.get("show_source") and e.get("source_note"):
         e["custom_source"] = e["source_note"]
+    viewer_credit = VIEWER_SOURCE if e.get("viewer_source") else ""
+    if viewer_credit:
+        e["source_note"] = e["custom_source"] = viewer_credit
+        # Credit is stored only in the metadata/visual footer, not in TTS.
+        for field in ("headline", "summary", "hook", "voiceover", "caption_text", "tg_caption"):
+            if e.get(field):
+                e[field] = strip_viewer_label(e[field])
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
         img_path = POSTS_DIR / (base + "-p.jpg")
         make_post(photo, e["category"], e["headline"], e["summary"], str(img_path), variant=variant,
-                  highlight=e.get("highlight", []), source_note="")
+                  highlight=e.get("highlight", []), source_note=viewer_credit)
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
         for n, ph in enumerate(extra_photos, 2):
             pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
-            if photo_45(ph, pth):
+            if photo_45(ph, pth, source_note=viewer_credit):
                 items.append({"type": "image", "path": str(pth).replace("\\", "/")})
         import math
         from build_video import probe_duration
@@ -311,7 +340,7 @@ def build_for(e, pending):
             dur = probe_duration(vd) or 58.0
             for k in range(max(1, math.ceil(dur / 58.0))):
                 name = "%s-k%d_%d.mp4" % (base, n, k + 1)
-                if transcode_carousel(vd, VIDEOS_DIR / name, start=k * 58.0):
+                if transcode_carousel(vd, VIDEOS_DIR / name, start=k * 58.0, source_note=viewer_credit):
                     items.append({"type": "video", "file": name})
         items = items[:10]
         if len(items) > 1:
@@ -367,7 +396,7 @@ def build_for(e, pending):
                     vo_use = " ".join(sents[:2])
             import build_video as _BV
             _BV.TTS_PURPOSE = "reel"
-            res = make_video(e["category"], e.get("hook") or e["headline"], e["summary"], "", str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
+            res = make_video(e["category"], e.get("hook") or e["headline"], e["summary"], viewer_credit, str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                              audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")))
             if not res:
@@ -389,7 +418,7 @@ def build_for(e, pending):
                 cover = VIDEOS_DIR / (rid + ".jpg")
                 if photo:
                     try:
-                        make_cover_image(photo, e["category"], e.get("hook") or e["headline"], str(cover), highlight=e.get("highlight", []))
+                        make_cover_image(photo, e["category"], e.get("hook") or e["headline"], str(cover), highlight=e.get("highlight", []), source_note=viewer_credit)
                         reel["cover"] = cover.name
                     except Exception as ex:
                         print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])
@@ -420,7 +449,7 @@ def build_for(e, pending):
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
                     try:
-                        make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+                        make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit)
                     except Exception:
                         run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
                                     "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
@@ -436,7 +465,7 @@ def build_for(e, pending):
         sid = base + "-s"
         story_img = POSTS_DIR / (sid + ".jpg")
         try:
-            make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []))
+            make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit)
             pending.append(dict(entry_common, id=sid, kind="story", image=str(story_img).replace("\\", "/")))
             with open(story_img, "rb") as f:
                 tg_post("sendPhoto", {"caption": (warn + "📲 STORY (24 saat)\n\n" + e["headline"])[:900],
@@ -459,7 +488,7 @@ def rebuild_original(r, pending):
     src = folder / "src.mp4"
     src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_from=str(src))
     if not res:
@@ -503,7 +532,7 @@ def rebuild_voice(r, pending):
         path, typ = ordered[0]
         inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
     if not res:
         import build_video as BV
@@ -552,7 +581,7 @@ def rebuild_mode(r, pending):
     else:
         audio_mode = "mix"
         label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
-    res = make_video(r["category"], r["headline"], r["summary"], "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_mode=audio_mode)
     if not res:
