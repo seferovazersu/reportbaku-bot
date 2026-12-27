@@ -17534,5 +17534,31 @@
   "published_at": "2026-12-27T08:55:52.574262+00:00",
   "instagram_id": "18004457279823338",
   "permalink": ""
+ },
+ {
+  "id": "20261227-155636-u",
+  "kind": "news",
+  "created": "2026-12-27T11:56:36.897939+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. Görüntülər qısa zamanda viral olub.\n\nQaynana baxışı 😄",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIf8msw_MsLKgj_FF4rIIQXTUHn1lHjAAIlsQACHOeJSenmIMaztYlzPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycanda yeni doğulan körpənin ciddi baxışları sosial şəbəkələrdə maraqla qarşılanıb. Görüntülər qısa zamanda viral ",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
