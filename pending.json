@@ -17877,6 +17877,34 @@
   "groups": [
    "14387213942681682"
   ],
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "id": "20261228-001303-u",
+  "kind": "news",
+  "created": "2026-12-27T20:13:03.249797+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🗓 Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nBu gün Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb Xanlarovanın anadan olmasının 90 illiyi tamam olur. Sənətkar 1936-cı il dekabrın 28-də Bakıda dünyaya gəlib.\n\n1961-ci ildə Asəf Zeynallı adına Bakı Musiqi Texnikumunu bitirən Zeynəb Xanlarova həmin ildən Azərbaycan Dövlət Opera və Balet Teatrının solisti kimi fəaliyyətə başlayıb. Üzeyir Hacıbəylinin “Leyli və Məcnun” və “Əsli və Kərəm” operalarında Leyli və Əsli obrazlarını yaradıb.\n\nSənətkarın repertuarında muğamlar, təsniflər, xalq və bəstəkar mahnıları, eləcə də müxtəlif xalqların musiqi nümunələri geniş yer tutur. Dünyanın bir çox ölkələrində konsertlər verərək Azərbaycan musiqisini beynəlxalq səhnələrdə təbliğ edib.\n\nZeynəb Xanlarova 1975-ci ildə Azərbaycanın Xalq artisti, 1980-ci ildə isə SSRİ Xalq artisti fəxri adlarına layiq görülüb. Azərbaycan mədəniyyətinin inkişafında xüsusi xidmətlərinə görə 2016-cı ildə “Heydər Əliyev” ordeni ilə təltif olunub.\n\nZeynəb Xanlarovanı 90 illik yubileyi münasibətilə təbrik edir, ona cansağlığı və xoş günlər arzulayırıq!",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgZmsxcJkr_7P_IUpBLyMu7O7GTjqeAAKPN2sbHOeJSaqVmPcKUuJ0AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🗓 Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nBu gün Azərbaycan musiqi sənətini",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🗓 Xalq artisti Zeynəb Xanlarovanın 90 illik yubileyidir\n\nBu gün Azərbaycan musiqi sənətinin görkəmli nümayəndəsi Zeynəb ",
+  "link": "",
+  "sensitive": false,
   "acc_asked": true
  }
 ]
