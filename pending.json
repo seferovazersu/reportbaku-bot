@@ -2551,7 +2551,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 142,
+  "count": 144,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17407,7 +17407,7 @@
  },
  {
   "created": "2026-12-27T08:41:02.374624+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Müdafiə naziri artilleriya hərbi hissəsində olub",
   "summary": "Müdafiə naziri Zakir Həsənov Quru Qoşunlarının artilleriya hərbi hissəsində olub. O, park-təsərrüfat günündə görülən işlərlə tanış olub və şəxsi heyəti bayramlar münasibətilə təbrik edib.",
@@ -17421,18 +17421,22 @@
   "src_name": "Trend.az",
   "id": "20261227-121729-01-r-st",
   "kind": "story",
-  "image": "posts/20261227-121729-01-r-st.jpg"
+  "image": "posts/20261227-121729-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T08:53:31.334245+00:00",
+  "instagram_id": "17895812898622128",
+  "permalink": ""
  },
  {
   "created": "2026-12-27T08:42:16.959527+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HAVA",
   "headline": "Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb",
   "summary": "Polşa və Finlandiya Rusiya hərbi aparatlarının hava məkanını pozduğunu açıqlayıb. Hər iki ölkə insidentlərlə bağlı araşdırmalara başlayıb.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/polsa-ve-finlandiya-rusiya-aviasiyasinin-hava-mekanini-yeniden-pozdugunu-aciqlayib",
   "sensitive": true,
-  "caption": "Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb\n\nPolşa ordusu Rusiyaya məxsus pilotsuz uçuş aparatının ölkənin hava məkanına daxil olduğunu açıqlayıb. Hərbçilərin ehtimalına görə, PUA Xrubeşuv şəhərindən cənubda yerə düşüb və axtarışa xüsusi qrup göndərilib. Eyni zamanda Finlandiya Rusiya hərbi təyyarəsi tərəfindən hava məkanının pozulması ilə bağlı şübhəli hal aşkarladığını bəyan edib. Finlandiya Müdafiə Nazirliyi məsələyə münasibət bildirib. Müdafiə naziri Antti Hakkanen açıqlamasında \"Biz ərazi pozuntusu şübhəsinə ciddi yanaşırıq və dərhal araşdırmaya başlanılıb\", - deyə bildirib. Hadisələr fonunda NATO ölkələrində narahatlıqlar artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Finlandiya #Rusiya #NATO",
+  "caption": "Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb\n\nPolşa ordusu Rusiyaya məxsus pilotsuz uçuş aparatının ölkənin hava məkanına daxil olduğunu açıqlayıb. Hərbçilərin ehtimalına görə, PUA Xrubeşuv şəhərindən cənubda yerə düşüb və axtarışa xüsusi qrup göndərilib. Eyni zamanda Finlandiya Rusiya hərbi təyyarəsi tərəfindən hava məkanının pozulması ilə bağlı şübhəli hal aşkarladığını bəyan edib. Finlandiya Müdafiə Nazirliyi məsələyə münasibət bildirib. Müdafiə naziri Antti Hakkanen açıqlamasında \"Biz ərazi pozuntusu şübhəsinə ciddi yanaşırıq və dərhal araşdırmaya başlanılıb\", - deyə bildirib. Hadisələr fonunda NATO ölkələrində narahatlıqlar artıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/950\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Polşa #Finlandiya #Rusiya #NATO",
   "tg_caption": "✈️ Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb.\n\nPolşa ordusu Rusiyaya məxsus pilotsuz uçuş aparatının ölkənin hava məkanına daxil olduğunu açıqlayıb. İlkin araşdırmalar göstərir ki, Ukrayna tərəfinin elektron siqnalları pozmaq cəhdləri PUA-nın trayektoriyasından yayınmasına səbəb ola bilər. Hərbçilərin ehtimalına görə, PUA Xrubeşuv şəhərindən cənubda yerə düşüb və axtarışı üçün əraziyə xüsusi qrup göndərilib.\n\nDigər tərəfdən, Finlandiya Rusiya hərbi təyyarəsi tərəfindən hava məkanının pozulması ilə bağlı yeni şübhəli hal aşkarladığını bəyan edib. Təyyarə Fin körfəzi üzərində müşahidə olunub. Finlandiyanın müdafiə naziri Antti Hakkanen açıqlamasında \"Biz ərazi pozuntusu şübhəsinə ciddi yanaşırıq və dərhal araşdırmaya başlanılıb\", - deyə bildirib.\n\nBaş verən insidentlər Rusiyanın Ukraynadakı müharibəsinin NATO ölkələrinə təsir edə biləcəyi ilə bağlı narahatlıqları artırıb.",
   "custom_source": "",
   "account": "bz",
@@ -17448,11 +17452,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-121729-02-r.jpg"
+  "cover": "20261227-121729-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/950",
+  "published_at": "2026-12-27T08:54:14.612293+00:00",
+  "instagram_id": "18139821976674494",
+  "permalink": "https://www.instagram.com/reel/Dhci0SiMJCZ/"
  },
  {
   "created": "2026-12-27T08:42:16.959527+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HAVA",
   "headline": "Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb",
   "summary": "Polşa və Finlandiya Rusiya hərbi aparatlarının hava məkanını pozduğunu açıqlayıb. Hər iki ölkə insidentlərlə bağlı araşdırmalara başlayıb.",
@@ -17466,18 +17475,22 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261227-121729-02-r-st",
   "kind": "story",
-  "image": "posts/20261227-121729-02-r-st.jpg"
+  "image": "posts/20261227-121729-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T08:54:36.140516+00:00",
+  "instagram_id": "18119139989276207",
+  "permalink": ""
  },
  {
   "created": "2026-12-27T08:42:52.435915+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Kəlbəcərdəki qızıl yatağında çalışan 7 işçi qida zəhərlənməsi keçirib",
   "summary": "Kəlbəcər qızıl mədənində əmək fəaliyyəti göstərən 7 nəfərin yeməkdən zəhərləndiyi güman edilir. Xəstələr dərhal xəstəxana, yəni yerli tibb məntəqəsinə aparılıb, təhqiqat davam edir.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/hadise/655033.html",
   "sensitive": true,
-  "caption": "Kəlbəcərdəki qızıl yatağında çalışan 7 işçi qida zəhərlənməsi keçirib\n\nKəlbəcər ərazisindəki qızıl mədənində işləyən 7 nəfərin qida məhsullarından zəhərləndiyi ehtimal olunur. Zəhərlənmə əlamətləri aşkar edilən vətəndaşlar qwaxtla Kəlbəcərdəki tibb məntəqəsinə təhvil veriliblər. Hadisə ilə əlaqədar lazımi araşdırmalar həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Kəlbəcər #zəhərlənmə #tibb",
+  "caption": "Kəlbəcərdəki qızıl yatağında çalışan 7 işçi qida zəhərlənməsi keçirib\n\nKəlbəcər ərazisindəki qızıl mədənində işləyən 7 nəfərin qida məhsullarından zəhərləndiyi ehtimal olunur. Zəhərlənmə əlamətləri aşkar edilən vətəndaşlar qwaxtla Kəlbəcərdəki tibb məntəqəsinə təhvil veriliblər. Hadisə ilə əlaqədar lazımi araşdırmalar həyata keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/951\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Kəlbəcər #zəhərlənmə #tibb",
   "tg_caption": "🏥 Kəlbəcər qızıl mədənində zəhərlənmə halı baş verib. Obyektdə çalışan 7 işçinin qidadan zəhərləndiyi ehtimal edilir. \n\nZərərçəkən şəxslər vaxtında Kəlbəcərdəki tibb məntəqəsinə çatdırılaraq zəruri tibbi dəstək alıblar. İlkin bilgilərə əsasən, zəhərlənənlərin ümumi sayı 7 nəfərdir. Olub-bitənlərin səbəblərinin araşdırılması istiqamətində işlər aparılır.",
   "custom_source": "",
   "account": "rb",
@@ -17493,11 +17506,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261227-121729-03-r.jpg"
+  "cover": "20261227-121729-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/951",
+  "published_at": "2026-12-27T08:55:39.048497+00:00",
+  "instagram_id": "18002809242028478",
+  "permalink": "https://www.instagram.com/reel/Dhci-tjxwB_/"
  },
  {
   "created": "2026-12-27T08:42:52.435915+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Kəlbəcərdəki qızıl yatağında çalışan 7 işçi qida zəhərlənməsi keçirib",
   "summary": "Kəlbəcər qızıl mədənində əmək fəaliyyəti göstərən 7 nəfərin yeməkdən zəhərləndiyi güman edilir. Xəstələr dərhal xəstəxana, yəni yerli tibb məntəqəsinə aparılıb, təhqiqat davam edir.",
@@ -17511,6 +17529,10 @@
   "src_name": "Publika",
   "id": "20261227-121729-03-r-st",
   "kind": "story",
-  "image": "posts/20261227-121729-03-r-st.jpg"
+  "image": "posts/20261227-121729-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-27T08:55:52.574262+00:00",
+  "instagram_id": "18004457279823338",
+  "permalink": ""
  }
 ]
