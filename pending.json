@@ -195,8 +195,10 @@
   "date": "2026-12-27",
   "warn80": true,
   "warn100": true,
-  "count": 0,
-  "by": {},
+  "count": 6,
+  "by": {
+   "reel": 6
+  },
   "limit": 30
  },
  {
@@ -17414,7 +17416,7 @@
   "id": "20261227-203702-01",
   "kind": "news",
   "created": "2026-12-27T16:37:02.103067+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "HADİSƏ",
@@ -17439,13 +17441,18 @@
   "source_title": "Antalyadan havaya qalxan 3 təyyarəyə ildırım düşdü",
   "link": "https://www.qafqazinfo.az/news/detail/antalyadan-havaya-qalxan-3-teyyareye-ildirim-dusdu-533428",
   "sensitive": true,
-  "card_id": 8230
+  "card_id": 8230,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261227-203702-02",
   "kind": "news",
   "created": "2026-12-27T16:37:02.103067+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "DÜNYA",
@@ -17471,13 +17478,18 @@
   "source_title": "İsrail Ordusu Livanın şərqinə hava zərbələri endirib",
   "link": "https://apa.az/asia/israil-ordusu-livanin-serqine-hava-zerbeleri-endirib-1026580",
   "sensitive": true,
-  "card_id": 8231
+  "card_id": 8231,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261227-203702-03",
   "kind": "news",
   "created": "2026-12-27T16:37:02.103067+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -17504,13 +17516,18 @@
   "source_title": "Британия хочет забрать все. В Кремле отреагировали",
   "link": "https://haqqin.az/newsarchive/402439",
   "sensitive": false,
-  "card_id": 8232
+  "card_id": 8232,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261227-203702-04",
   "kind": "news",
   "created": "2026-12-27T16:37:02.103067+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "SİYASƏT",
@@ -17536,6 +17553,191 @@
   "source_title": "Slovakiya hökumətinə məxsus təyyarə Rusiyaya yola düşdü",
   "link": "https://publika.az/news/avropa/655080.html",
   "sensitive": false,
-  "card_id": 8233
+  "card_id": 8233,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-27T16:45:04.526882+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Antalyadan səmaya qalxan üç təyyarəni ildırım vurdu",
+  "summary": "Türkiyədə Antalyadan uçuş edən üç sərnişin təyyarəsinə ildırım çaxıb. Olaydan dərhal sonra uçuş aparatları təhlükəsizlik məqsədilə alternativ aerodromlara istiqamətləndirilib.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/antalyadan-havaya-qalxan-3-teyyareye-ildirim-dusdu-533428",
+  "sensitive": true,
+  "caption": "Antalyadan səmaya qalxan üç təyyarəni ildırım vurdu\n\nTürkiyənin Antalya bölgəsindən müxtəlif marşrutlar üzrə yola çıxan üç sərnişin təyyarəsini ildırım vurub. Təhlükəsizlik tədbirlərinə əsasən, aviaşirkətlər hava nəqliyyat vasitələrini ehtiyat hava limanlarına yönləndiriblər. Qeyd edilib ki, “SunExpress” şirkətinin Vyana marşrutu İzmirə, “Pegasus”un Krakov və Kopenhagen istiqamətindəki təyyarələri isə İstanbula eniş edib. Bütün hava gəmiləri sağ-salamat yerə enib və indi texniki baxışdan keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Antalya #təyyarə #ildırım",
+  "tg_caption": "🚨 Antalyadan uçuşa başlayan üç sərnişin təyyarəsini ildırım vurdu. \n\nInsidentdən sonra aviaşirkətlər təhlükəsizlik tədbirləri çərçivəsində hava nəqliyyatını ehtiyat aerodromlara istiqamətləndiriblər. “SunExpress” şirkətinin Antalya-Vyana reysi ilə hərəkət edən təyyarəsi İzmir şəhərinə enib. “Pegasus” aviaşirkətinin Krakov və Kopenhagen istiqamətində uçan iki təyyarəsi isə İstanbuldakı Sabiha Gökçən Hava Limanına istiqamətləndirilib.\n\nDiqqətə çatdırılıb ki, hər üç hava gəmisi heç bir problem yaşatmadan yerə enib və hazırda texniki müayinədən keçirilir. Sərnişinlərin son ünvana çatdırılması üçün əlavə təyyarələrin təmin edilməsi nəzərdə tutulur.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Qafqazinfo",
+  "id": "20261227-203702-01-r",
+  "kind": "reel",
+  "video": "20261227-203702-01-r.mp4",
+  "voiceover": "Antalyadan yola düşən üç sərnişin təyyarəsinə ildırım çaxıb. Təhlükəsizlik tədbirləri nəzərə alınaraq, uçuş aparatları ehtiyat hava limanlarına yönəldilib. Hava gəmilərinin hamısı heç bir qəza baş vermədən eniş edib və hazırda texniki yoxlamadan keçirilir.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgK2sxQCjsodZ7ZVjmcafXC5nIMOzsAAIZNmsbHOeJSbdDcR686wfJAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261227-203702-01-r.jpg"
+ },
+ {
+  "created": "2026-12-27T16:45:04.526882+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Antalyadan səmaya qalxan üç təyyarəni ildırım vurdu",
+  "summary": "Türkiyədə Antalyadan uçuş edən üç sərnişin təyyarəsinə ildırım çaxıb. Olaydan dərhal sonra uçuş aparatları təhlükəsizlik məqsədilə alternativ aerodromlara istiqamətləndirilib.",
+  "source_note": "Mənbə: Qafqazinfo",
+  "link": "https://www.qafqazinfo.az/news/detail/antalyadan-havaya-qalxan-3-teyyareye-ildirim-dusdu-533428",
+  "sensitive": true,
+  "caption": "Antalyadan səmaya qalxan üç təyyarəni ildırım vurdu\n\nTürkiyənin Antalya bölgəsindən müxtəlif marşrutlar üzrə yola çıxan üç sərnişin təyyarəsini ildırım vurub. Təhlükəsizlik tədbirlərinə əsasən, aviaşirkətlər hava nəqliyyat vasitələrini ehtiyat hava limanlarına yönləndiriblər. Qeyd edilib ki, “SunExpress” şirkətinin Vyana marşrutu İzmirə, “Pegasus”un Krakov və Kopenhagen istiqamətindəki təyyarələri isə İstanbula eniş edib. Bütün hava gəmiləri sağ-salamat yerə enib və indi texniki baxışdan keçirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Antalya #təyyarə #ildırım",
+  "tg_caption": "🚨 Antalyadan uçuşa başlayan üç sərnişin təyyarəsini ildırım vurdu. \n\nInsidentdən sonra aviaşirkətlər təhlükəsizlik tədbirləri çərçivəsində hava nəqliyyatını ehtiyat aerodromlara istiqamətləndiriblər. “SunExpress” şirkətinin Antalya-Vyana reysi ilə hərəkət edən təyyarəsi İzmir şəhərinə enib. “Pegasus” aviaşirkətinin Krakov və Kopenhagen istiqamətində uçan iki təyyarəsi isə İstanbuldakı Sabiha Gökçən Hava Limanına istiqamətləndirilib.\n\nDiqqətə çatdırılıb ki, hər üç hava gəmisi heç bir problem yaşatmadan yerə enib və hazırda texniki müayinədən keçirilir. Sərnişinlərin son ünvana çatdırılması üçün əlavə təyyarələrin təmin edilməsi nəzərdə tutulur.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Qafqazinfo",
+  "id": "20261227-203702-01-r-st",
+  "kind": "story",
+  "image": "posts/20261227-203702-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-27T16:45:38.155814+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "İsrail Ordusu Livanın şərqinə hava zərbələri endirib",
+  "summary": "İsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. Hücumdan əvvəl Nabi-Şit kəndindəki bina ilə bağlı təxliyə xəbərdarlığı yayılıb. Livan Prezidenti Cozef Aun hücumları qəbuledilməz adlandıraraq pisləyib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/asia/israil-ordusu-livanin-serqine-hava-zerbeleri-endirib-1026580",
+  "sensitive": true,
+  "caption": "İsrail Ordusu Livanın şərqinə hava zərbələri endirib\n\nİsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. Hücumdan əvvəl ölkənin şərqindəki Nabi-Şit kəndində yerləşən bina ilə bağlı təxliyə xəbərdarlığı yayılıb. Bildirilib ki, “Hizbullah” terror təşkilatının fəaliyyəti hərbi infrastruktura qarşı əməliyyat keçirməyə səbəb olub. Livan Prezidenti Cozef Aun hücumları pisləyərək bunun suverenliyin pozulması olduğunu qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #Livan #Hizbullah #DünyaXəbərləri",
+  "tg_caption": "✈️ İsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. \n\nƏməliyyatdan əvvəl Livanın şərqində yerləşən Nabi-Şit kəndindəki bina ilə əlaqədar təxliyə xəbərdarlığı verilib. Məlumata görə, “Hizbullah” təşkilatının fəaliyyəti hərbi infrastruktura qarşı zərbələr endirilməsinə səbəb olub. \n\nLivan Prezidenti Cozef Aun son hücumları pisləyərək bunu təhlükəli eskalasiya və suverenliyin pozulması adlandırıb. O bildirib ki, ölkənin təhlükəsizliyini təmin etmək üçün diplomatik kanallar vasitəsilə fəaliyyət davam etdiriləcək.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "APA",
+  "id": "20261227-203702-02-r",
+  "kind": "reel",
+  "video": "20261227-203702-02-r.mp4",
+  "voiceover": "İsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. Hücumdan əvvəl Nabi-Şit kəndindəki bina ilə bağlı təxliyə xəbərdarlığı yayılıb. Livan Prezidenti Cozef Aun hücumları pisləyərək bunu suverenliyin kobud şəkildə pozulması adlandırıb.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgLGsxQDnfGGp4NbVbXlvjz3qvRsFKAAIaNmsbHOeJSQSQee20bASHAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261227-203702-02-r.jpg"
+ },
+ {
+  "created": "2026-12-27T16:45:38.155814+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "İsrail Ordusu Livanın şərqinə hava zərbələri endirib",
+  "summary": "İsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. Hücumdan əvvəl Nabi-Şit kəndindəki bina ilə bağlı təxliyə xəbərdarlığı yayılıb. Livan Prezidenti Cozef Aun hücumları qəbuledilməz adlandıraraq pisləyib.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/asia/israil-ordusu-livanin-serqine-hava-zerbeleri-endirib-1026580",
+  "sensitive": true,
+  "caption": "İsrail Ordusu Livanın şərqinə hava zərbələri endirib\n\nİsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. Hücumdan əvvəl ölkənin şərqindəki Nabi-Şit kəndində yerləşən bina ilə bağlı təxliyə xəbərdarlığı yayılıb. Bildirilib ki, “Hizbullah” terror təşkilatının fəaliyyəti hərbi infrastruktura qarşı əməliyyat keçirməyə səbəb olub. Livan Prezidenti Cozef Aun hücumları pisləyərək bunun suverenliyin pozulması olduğunu qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #Livan #Hizbullah #DünyaXəbərləri",
+  "tg_caption": "✈️ İsrail Ordusu Livanın şərqinə silsilə hava zərbələri endirib. \n\nƏməliyyatdan əvvəl Livanın şərqində yerləşən Nabi-Şit kəndindəki bina ilə əlaqədar təxliyə xəbərdarlığı verilib. Məlumata görə, “Hizbullah” təşkilatının fəaliyyəti hərbi infrastruktura qarşı zərbələr endirilməsinə səbəb olub. \n\nLivan Prezidenti Cozef Aun son hücumları pisləyərək bunu təhlükəli eskalasiya və suverenliyin pozulması adlandırıb. O bildirib ki, ölkənin təhlükəsizliyini təmin etmək üçün diplomatik kanallar vasitəsilə fəaliyyət davam etdiriləcək.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "APA",
+  "id": "20261227-203702-02-r-st",
+  "kind": "story",
+  "image": "posts/20261227-203702-02-r-st.jpg"
+ },
+ {
+  "created": "2026-12-27T16:46:11.464300+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Kremldən Londonun dondurulmuş Rusiya aktivləri planına reaksiya",
+  "summary": "Rusiya dondurulmuş aktivlərin alınmasına cəhd edənləri məhkəməyə verəcək. Kremlin sözçüsü Dmitri Peskov bu bəyanatla çıxış edib. Britaniya baş naziri isə Kiyevə bu vəsaitə çıxış imkanı yaratmaq istədiyini bildirib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402439",
+  "sensitive": false,
+  "caption": "Kremldən Londonun dondurulmuş Rusiya aktivləri planına reaksiya\n\nRusiya dondurulmuş aktivlərin ələ keçirilməsi cəhdlərinə qarşı hüquqi addımlar atacaq. Prezidentin mətbuat katibi Dmitri Peskov bildirib ki, dövlət və ya korporativ səviyyədə buna qoşulanlar hüquqi müstəvidə təqib ediləcək. Britaniya baş naziri isə ölkəsinin digər dövlətlərlə birlikdə Kiyevə dondurulmuş vəsaitlərə çıxış imkanı vermək üçün yollar axtaracağını açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Rusiya #BöyükBritaniya #Krem",
+  "tg_caption": "🏛 Rusiya dondurulmuş aktivlərin ələ keçirilməsi və ya istifadəsi cəhdlərinə qarşı hüquqi müstəvidə mübarizə aparacaq. Prezidentin mətbuat katibi Dmitri Peskov bildirib ki, bu prosesə qoşulan hər kəs qanunvericilik çərçivəsində təqib olunacaq. \"Hər kəsi qanunla təqib edəcəyik\", - deyə Peskov qeyd edib. \n\nBritaniya baş naziri isə ölkəsinin digər tərəfdaşlarla birlikdə Kiyevə dondurulmuş Rusiya vəsaitlərinə çıxış imkanı yaratmaq üçün yollar axtardığını bildirib. Qərb ölkələrində Rusiya Mərkəzi Bankının təxminən 300 milyard avro dəyərində ehtiyatları bloklanıb. Böyük Britaniya rəhbəri bu addımın müharibənin gedişatını dəyişə biləcəyini vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Haqqin.az",
+  "id": "20261227-203702-03-r",
+  "kind": "reel",
+  "video": "20261227-203702-03-r.mp4",
+  "voiceover": "Rusiya dondurulmuş aktivlərin ələ keçirilməsi cəhdlərinə qarşı hüquqi müstəvidə addımlar atacaq. Kremlin sözçüsü Dmitri Peskov bildirib ki, bu prosesdə iştirak edən hər kəs təqib olunacaq. Britaniya baş naziri isə Kiyevə dondurulmuş Rusiya vəsaitlərinə çıxış imkanı yaratmaq istədiyini açıqlayıb.",
+  "mood": "gərgin",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgLWsxQErZbgqDA42nbmtK9W6U-yvnAAIbNmsbHOeJSVUzz6pO-RJ8AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261227-203702-03-r.jpg"
+ },
+ {
+  "created": "2026-12-27T16:46:11.464300+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Kremldən Londonun dondurulmuş Rusiya aktivləri planına reaksiya",
+  "summary": "Rusiya dondurulmuş aktivlərin alınmasına cəhd edənləri məhkəməyə verəcək. Kremlin sözçüsü Dmitri Peskov bu bəyanatla çıxış edib. Britaniya baş naziri isə Kiyevə bu vəsaitə çıxış imkanı yaratmaq istədiyini bildirib.",
+  "source_note": "Mənbə: Haqqin.az",
+  "link": "https://haqqin.az/newsarchive/402439",
+  "sensitive": false,
+  "caption": "Kremldən Londonun dondurulmuş Rusiya aktivləri planına reaksiya\n\nRusiya dondurulmuş aktivlərin ələ keçirilməsi cəhdlərinə qarşı hüquqi addımlar atacaq. Prezidentin mətbuat katibi Dmitri Peskov bildirib ki, dövlət və ya korporativ səviyyədə buna qoşulanlar hüquqi müstəvidə təqib ediləcək. Britaniya baş naziri isə ölkəsinin digər dövlətlərlə birlikdə Kiyevə dondurulmuş vəsaitlərə çıxış imkanı vermək üçün yollar axtaracağını açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Rusiya #BöyükBritaniya #Krem",
+  "tg_caption": "🏛 Rusiya dondurulmuş aktivlərin ələ keçirilməsi və ya istifadəsi cəhdlərinə qarşı hüquqi müstəvidə mübarizə aparacaq. Prezidentin mətbuat katibi Dmitri Peskov bildirib ki, bu prosesə qoşulan hər kəs qanunvericilik çərçivəsində təqib olunacaq. \"Hər kəsi qanunla təqib edəcəyik\", - deyə Peskov qeyd edib. \n\nBritaniya baş naziri isə ölkəsinin digər tərəfdaşlarla birlikdə Kiyevə dondurulmuş Rusiya vəsaitlərinə çıxış imkanı yaratmaq üçün yollar axtardığını bildirib. Qərb ölkələrində Rusiya Mərkəzi Bankının təxminən 300 milyard avro dəyərində ehtiyatları bloklanıb. Böyük Britaniya rəhbəri bu addımın müharibənin gedişatını dəyişə biləcəyini vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Haqqin.az",
+  "id": "20261227-203702-03-r-st",
+  "kind": "story",
+  "image": "posts/20261227-203702-03-r-st.jpg"
+ },
+ {
+  "created": "2026-12-27T16:46:41.044887+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində uçur",
+  "summary": "Slovakiyanın hökumətə məxsus təyyarəsi Rusiya istiqamətində hərəkət edir. Uçuş Çexiya və Almaniya üzərindən həyata keçirilib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/avropa/655080.html",
+  "sensitive": false,
+  "caption": "Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində uçur\n\nSlovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində hərəkət edir. Polşanın uçuşa qadağa qoyduğu, yoxsa Slovakiyanın icazə üçün müraciət etmədiyi hələlik məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Slovakiya #Rusiya #Avropa",
+  "tg_caption": "🏛 Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində hərəkət edir.\n\n\"Dennik N\" portalının yaydığı məlumata görə, təyyarə Polşa və Baltikyanı ölkələrin hava məkanından yan keçib, Çexiya və Almaniya üzərindən uçaraq şərq istiqamətində yolunu davam etdirib.\n\nNəşr qeyd edib ki, Polşanın öz hava məkanı üzərindən uçuşa qadağa qoyduğu, yoxsa Slovakiyanın bu dəfə ümumiyyətlə icazə üçün müraciət etmədiyi hələlik məlum deyil.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Publika",
+  "id": "20261227-203702-04-r",
+  "kind": "reel",
+  "video": "20261227-203702-04-r.mp4",
+  "voiceover": "Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində hərəkət edir. \"Dennik N\" portalının məlumatına görə, hava gəmisi Polşa və Baltikyanı ölkələrin hava məkanından yan keçərək Çexiya və Almaniya üzərindən uçub. Polşanın qadağa qoyduğu, yoxsa Slovakiyanın icazə üçün müraciət etmədiyi hələlik bilinmir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIgLmsxQFr7YSem-6koS57NwhSWQ51xAAIcNmsbHOeJSb6LHFfO6mOmAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261227-203702-04-r.jpg"
+ },
+ {
+  "created": "2026-12-27T16:46:41.044887+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində uçur",
+  "summary": "Slovakiyanın hökumətə məxsus təyyarəsi Rusiya istiqamətində hərəkət edir. Uçuş Çexiya və Almaniya üzərindən həyata keçirilib.",
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/avropa/655080.html",
+  "sensitive": false,
+  "caption": "Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində uçur\n\nSlovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində hərəkət edir. Polşanın uçuşa qadağa qoyduğu, yoxsa Slovakiyanın icazə üçün müraciət etmədiyi hələlik məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Slovakiya #Rusiya #Avropa",
+  "tg_caption": "🏛 Slovakiyanın hökumətə məxsus xüsusi təyyarəsi Rusiya istiqamətində hərəkət edir.\n\n\"Dennik N\" portalının yaydığı məlumata görə, təyyarə Polşa və Baltikyanı ölkələrin hava məkanından yan keçib, Çexiya və Almaniya üzərindən uçaraq şərq istiqamətində yolunu davam etdirib.\n\nNəşr qeyd edib ki, Polşanın öz hava məkanı üzərindən uçuşa qadağa qoyduğu, yoxsa Slovakiyanın bu dəfə ümumiyyətlə icazə üçün müraciət etmədiyi hələlik məlum deyil.",
+  "custom_source": "",
+  "account": "rb",
+  "src_name": "Publika",
+  "id": "20261227-203702-04-r-st",
+  "kind": "story",
+  "image": "posts/20261227-203702-04-r-st.jpg"
  }
 ]
