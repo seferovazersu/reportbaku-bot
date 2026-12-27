@@ -17577,7 +17577,12 @@
   "created": "2026-12-27T08:17:29.232524+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIf1GswyjnA2ddN7uAAAaeO9HKjj5lwKAAC664AAhzniUkMsd_Iwra7Xj0E",
+    "type": "video"
+   }
+  ],
   "category": "SİYASƏT",
   "account": "rb",
   "headline": "Müdafiə naziri artilleriya hərbi hissəsində olub",
@@ -17600,7 +17605,8 @@
   "source_title": "Müdafiə naziri artilleriya hərbi hissəsində olub (FOTO/VİDEO)",
   "link": "https://az.trend.az/azerbaijan/politics/4261996.html",
   "sensitive": false,
-  "card_id": 8142
+  "card_id": 8142,
+  "card_sent": true
  },
  {
   "id": "20261227-121729-02",
@@ -17608,7 +17614,12 @@
   "created": "2026-12-27T08:17:29.232524+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIf1WswymCzyPWqiQk2KV0JHF0UaoFtAAKcMGsbHOeJSdkHLpg97nOoAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HAVA",
   "account": "bz",
   "headline": "Polşa və Finlandiya Rusiya tərəfindən hava məkanının pozulduğunu açıqlayıb",
@@ -17633,7 +17644,8 @@
   "source_title": "Polşa və Finlandiya Rusiya aviasiyasının hava məkanını yenidən pozduğunu açıqlayıb",
   "link": "https://xezerxeber.az/az/dunya/polsa-ve-finlandiya-rusiya-aviasiyasinin-hava-mekanini-yeniden-pozdugunu-aciqlayib",
   "sensitive": true,
-  "card_id": 8143
+  "card_id": 8143,
+  "card_sent": true
  },
  {
   "id": "20261227-121729-03",
@@ -17641,7 +17653,12 @@
   "created": "2026-12-27T08:17:29.232524+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIf1mswynj19kfKGiBmAAF7bi8AAZC-vPQAAp0waxsc54lJcYoDQxq6qywBAAMCAAN4AAM9BA",
+    "type": "photo"
+   }
+  ],
   "category": "SAĞLAMLIQ",
   "account": "rb",
   "headline": "Kəlbəcərdəki qızıl yatağında çalışan 7 işçi qida zəhərlənməsi keçirib",
@@ -17664,7 +17681,8 @@
   "source_title": "Kəlbəcərdə 7 nəfər qidadan zəhərləndi - Araşdırma aparılır",
   "link": "https://publika.az/news/hadise/655033.html",
   "sensitive": true,
-  "card_id": 8144
+  "card_id": 8144,
+  "card_sent": true
  },
  {
   "id": "20261227-121729-04",
@@ -17672,7 +17690,12 @@
   "created": "2026-12-27T08:17:29.232524+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIf12swyoerZfF0UkK-knp2upv-WJtKAAKeMGsbHOeJSa4jAAG7AXDzVQEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "account": "rb",
   "headline": "Cənubi Sudanda hərbi helikopterin partlaması nəticəsində 15 nəfər ölüb",
@@ -17696,7 +17719,8 @@
   "source_title": "Hərbi helikopter havada partladı, 15 nəfər öldü",
   "link": "https://www.qafqazinfo.az/news/detail/herbi-helikopter-havada-partladi-15-nefer-oldu-cenubi-sudanda-facie-533377",
   "sensitive": true,
-  "card_id": 8145
+  "card_id": 8145,
+  "card_sent": true
  },
  {
   "id": "20261227-121729-05",
@@ -17704,7 +17728,12 @@
   "created": "2026-12-27T08:17:29.232524+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIf2GswyprDuGEi2hHv0dwOTWnLxfj4AAKfMGsbHOeJSe94av-Hkm8OAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SAĞLAMLIQ",
   "account": "rb",
   "headline": "İkinci tip şəkərli diabet ehtimalını 31 faiz endirməyin üsulu tapılıb",
@@ -17727,6 +17756,7 @@
   "source_title": "Şəkərli diabet riskini 31 faiz azaltmağın yolu AÇIQLANDI",
   "link": "https://news.day.az/azerinews/1884165.html",
   "sensitive": true,
-  "card_id": 8146
+  "card_id": 8146,
+  "card_sent": true
  }
 ]
