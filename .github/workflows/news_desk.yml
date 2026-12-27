@@ -1,0 +1,39 @@
+name: NEWS DESK - ReportBaku and BakuZoom
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: news-desk-independent
+  cancel-in-progress: false
+jobs:
+  news-desk:
+    # Scheduled runs remain disabled until the repository variable is set.
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.NEWS_DESK_AUTO == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Ensure the new bot is not the existing publishing bot
+        env:
+          NEW_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
+          OLD_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          if [ -z "$NEW_TOKEN" ]; then
+            echo "NEWS_DESK_TOKEN is missing"
+            exit 1
+          fi
+          if [ -n "$OLD_TOKEN" ] && [ "${NEW_TOKEN%%:*}" = "${OLD_TOKEN%%:*}" ]; then
+            echo "Refusing to use existing publishing bot"
+            exit 1
+          fi
+      - name: Process new bot messages
+        env:
+          NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
+          NEWS_DESK_ADMIN_ID: ${{ secrets.NEWS_DESK_ADMIN_ID || secrets.TELEGRAM_CHAT_ID }}
+          NEWS_DESK_BOT_USERNAME: ${{ vars.NEWS_DESK_BOT_USERNAME }}
+        run: python3 news_desk.py
