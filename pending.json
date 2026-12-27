@@ -17657,28 +17657,73 @@
   "id": "20261228-011702-u",
   "kind": "news",
   "created": "2026-12-27T21:17:02.682905+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIghmsxgEgoYxugJC-4SBqWp22sIxcHAALQN2sbHOeJSX6GqvJjMUFrAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Serbiyada prezident seçkilərində Radomir Saiçiç qalib gəlib",
+  "summary": "Serbiyada keçirilən növbədənkənar prezident seçkilərində Radomir Saiçiç ilk turda qələbə qazanıb. CRTA-nın qeyri-rəsmi nəticələrinə görə, akademik səslərin 83,7 faizini əldə edib.",
+  "caption_text": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
+  "voiceover": "Serbiyada keçirilən növbədənkənar prezident seçkilərində Radomir Saiçiç ilk turda qalib gəlib. CRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.",
+  "hashtags": [
+   "#Serbiya",
+   "#RadomirSaiçiç",
+   "#prezident",
+   "#seçki"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Serbiyada",
+   "Radomir Saiçiç"
+  ],
   "source_note": "",
   "source_title": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-27T21:17:55.813088+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Serbiyada prezident seçkilərində Radomir Saiçiç qalib gəlib",
+  "summary": "Serbiyada keçirilən növbədənkənar prezident seçkilərində Radomir Saiçiç ilk turda qələbə qazanıb. CRTA-nın qeyri-rəsmi nəticələrinə görə, akademik səslərin 83,7 faizini əldə edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Serbiyada prezident seçkilərində Radomir Saiçiç qalib gəlib\n\n🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Serbiya #RadomirSaiçiç #prezident #seçki",
+  "tg_caption": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-011702-u-p",
+  "kind": "post",
+  "image": "posts/20261228-011702-u-p.jpg"
+ },
+ {
+  "created": "2026-12-27T21:17:55.813088+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Serbiyada prezident seçkilərində Radomir Saiçiç qalib gəlib",
+  "summary": "Serbiyada keçirilən növbədənkənar prezident seçkilərində Radomir Saiçiç ilk turda qələbə qazanıb. CRTA-nın qeyri-rəsmi nəticələrinə görə, akademik səslərin 83,7 faizini əldə edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Serbiyada prezident seçkilərində Radomir Saiçiç qalib gəlib\n\n🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Serbiya #RadomirSaiçiç #prezident #seçki",
+  "tg_caption": "🇷🇸 Serbiyada keçirilən növbədənkənar prezident seçkilərində “Tələbə siyahısı”nın namizədi Radomir Saiçiç ilk turda qalib gəlib.\n\nCRTA-nın qeyri-rəsmi nəticələrinə əsasən, 65 yaşlı akademik səslərin 83,7 faizini toplayıb.\n\nİvitsa Daçiç 9,2 faiz, Boqolyub Kariç isə 4,1 faiz səs qazanıb. Seçkilərdə iştirak səviyyəsi 33,2 faiz təşkil edib.\n\nSeçkiləri boykot etməyə çağıran keçmiş prezident Aleksandar Vuçiç Saiçiçi qələbə münasibətilə təbrik edib.\n\nBelqrad Universitetinin Kimya fakültəsində çalışan Saiçiç oktyabr ayında “Tələbə siyahısı”ndan deputat seçilmişdi.\n\nSeçkilərin yekun nəticələri Respublika Seçki Komissiyası tərəfindən açıqlanacaq.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-011702-u-s",
+  "kind": "story",
+  "image": "posts/20261228-011702-u-s.jpg"
  }
 ]
