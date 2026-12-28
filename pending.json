@@ -16898,10 +16898,12 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-27T19:10:28.719496+00:00",
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "warn80": false,
   "warn100": false
  },
@@ -17739,28 +17741,82 @@
   "id": "20261228-064432-u",
   "kind": "news",
   "created": "2026-12-28T02:44:32.697841+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❗️⚡️⚡️⚡️İran ordusu Fars körfəzi ərazisində ABŞ-yə aid \"MQM-170\" pilotsuz uçuş aparatının (PUA) məhv edildiyini açıqlayıb.\n\n\"Report\" xəbər verir ki, ordunun müvafiq bəyanatını \"Tasnim\" agentliyi yayıb.\n\nQeyd olunub ki, Hava Hücumundan Müdafiə Qüvvələrinin hava hərəkətlərini izləməsi nəticəsində müşahidə edilən \"MQM-170\" PUA-sı vurulub. Dronun körfəz sularına \"qərq olduğu\" vurğulanıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Fars körfəzində ABŞ PUA-sının məhv edildiyini İran silahlı qüvvələri bəyan edib",
+  "summary": "İran hərbi qurumunun məlumatına görə, Fars körfəzi akvatoriyasında Birləşmiş Ştatlara məxsus \"MQM-170\" pilotsuz uçuş aparatı zərərsizləşdirilib. Hava Hücumundan Müdafiə Bölmələrinin nəzarəti sayəsində hədəfə alınan dron vurularaq dənizə qərq olub.",
+  "caption_text": "❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.",
+  "voiceover": "İran Silahlı Qüvvələri Fars körfəzində ABŞ-yə məxsus MQM-170 pilotsuz uçuş aparatının vurulduğunu elan edib. Açıqlamada qeyd olunur ki, Hava Hücumundan Müdafiə Qüvvələrinin izləməsi nəticəsində üzə çıxarılan PUA atəşə tutularaq körfəzə düşüb.",
+  "hashtags": [
+   "#İran",
+   "#ABŞ",
+   "#FarsKörfəzi",
+   "#HərbiXəbər"
+  ],
+  "highlight": [
+   "Fars körfəzi"
+  ],
+  "source_note": "",
+  "source_title": "❗️⚡️⚡️⚡️İran ordusu Fars körfəzi ərazisində ABŞ-yə aid \"MQM-170\" pilotsuz uçuş aparatının (PUA) məhv edildiyini açıqlayı",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-28T02:45:58.227159+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Fars körfəzində ABŞ PUA-sının məhv edildiyini İran silahlı qüvvələri bəyan edib",
+  "summary": "İran hərbi qurumunun məlumatına görə, Fars körfəzi akvatoriyasında Birləşmiş Ştatlara məxsus \"MQM-170\" pilotsuz uçuş aparatı zərərsizləşdirilib. Hava Hücumundan Müdafiə Bölmələrinin nəzarəti sayəsində hədəfə alınan dron vurularaq dənizə qərq olub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Fars körfəzində ABŞ PUA-sının məhv edildiyini İran silahlı qüvvələri bəyan edib\n\n❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #ABŞ #FarsKörfəzi #HərbiXəbər",
+  "tg_caption": "❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-064432-u-r",
+  "kind": "reel",
+  "video": "20261228-064432-u-r.mp4",
+  "voiceover": "İran Silahlı Qüvvələri Fars körfəzində ABŞ-yə məxsus MQM-170 pilotsuz uçuş aparatının vurulduğunu elan edib. Açıqlamada qeyd olunur ki, Hava Hücumundan Müdafiə Qüvvələrinin izləməsi nəticəsində üzə çıxarılan PUA atəşə tutularaq körfəzə düşüb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "AgACAgIAAxkBAAIgjGsxzNWOg72-y7ZdWBurfX5obclqAAKmJGsbEOuRSfYXqIVRbcCVAQADAgADeQADPQQ",
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "❗️⚡️⚡️⚡️İran ordusu Fars körfəzi ərazisində ABŞ-yə aid \"MQM-170\" pilotsuz uçuş aparatının ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261228-064432-u-r.jpg"
+ },
+ {
+  "created": "2026-12-28T02:45:58.227159+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Fars körfəzində ABŞ PUA-sının məhv edildiyini İran silahlı qüvvələri bəyan edib",
+  "summary": "İran hərbi qurumunun məlumatına görə, Fars körfəzi akvatoriyasında Birləşmiş Ştatlara məxsus \"MQM-170\" pilotsuz uçuş aparatı zərərsizləşdirilib. Hava Hücumundan Müdafiə Bölmələrinin nəzarəti sayəsində hədəfə alınan dron vurularaq dənizə qərq olub.",
   "source_note": "",
-  "source_title": "❗️⚡️⚡️⚡️İran ordusu Fars körfəzi ərazisində ABŞ-yə aid \"MQM-170\" pilotsuz uçuş aparatının (PUA) məhv edildiyini açıqlayı",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Fars körfəzində ABŞ PUA-sının məhv edildiyini İran silahlı qüvvələri bəyan edib\n\n❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #ABŞ #FarsKörfəzi #HərbiXəbər",
+  "tg_caption": "❗️⚡️⚡️⚡️İran hərbi qüvvələri Fars körfəzi bölgəsində Amerika Birləşmiş Ştatlarına məxsus olan \"MQM-170\" markalı pilotsuz uçuş aparatının vurduğunu bəyan edib.\n\n\"Report\"un məlumatına görə, ordunun bu barədəki rəsmi açıqlamasını \"Tasnim\" agentliyi yayımlayıb.\n\nVurğulanıb ki, Hava Hücumundan Müdafiə Qoşunlarının səmanın izlənməsi istiqamətində həyata keçirdiyi tədbirlər zamanı aşkarlanan \"MQM-170\" PUA-sı zərərsizləşdirilib. Həmçinin pilotsuz aparatın körfəz sularına \"qərq olduğu\" diqqətə çatdırılıb.",
+  "custom_source": "",
   "account": "rb",
-  "card_sent": true
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-064432-u-r-st",
+  "kind": "story",
+  "image": "posts/20261228-064432-u-r-st.jpg"
  }
 ]
