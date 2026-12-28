@@ -47,6 +47,39 @@ BRANCH = os.environ.get("BRANCH", "main")
 MEDIA_BRANCH = os.environ.get("MEDIA_BRANCH", "media")
 MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "24"))   # bundan köhnə xəbər paylaşılmır
 PENDING_FILE = Path("pending.json")
+
+
+def safe_load_pending(path=None):
+    """pending.json-u oxuyur; bozuqdursa ehtiyat nüsxəsindən (pending.json.bak) oxuyur. Heç vaxt çökmür."""
+    import json as _j
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    for cand in (p, _P(str(p) + ".bak")):
+        if cand.exists():
+            try:
+                data = _j.loads(cand.read_text(encoding="utf-8"))
+                if isinstance(data, list):
+                    if cand != p:
+                        print("  pending.json bozuq idi, ehtiyat nüsxədən oxundu.")
+                    return data
+            except Exception as ex:
+                print("  Oxuma xətası (%s): %s" % (cand, str(ex)[:120]))
+    return []
+
+
+def safe_save_pending(data, path=None):
+    """Əvvəl ehtiyat nüsxə, sonra müvəqqəti fayl, sonda atomik dəyişdirmə ilə yazır."""
+    import json as _j, os as _o, shutil as _sh
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    if p.exists():
+        try:
+            _sh.copyfile(p, _P(str(p) + ".bak"))
+        except Exception:
+            pass
+    tmp = _P(str(p) + ".tmp")
+    tmp.write_text(_j.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    _o.replace(tmp, p)
 GRAPH = "https://graph.facebook.com/"
 SLOTS = [s.strip() for s in os.environ.get("SLOTS", "09:00,12:30,16:00,19:30,21:30").split(",") if s.strip()]  # Bakı vaxtı
 MIN_GAP_MIN = 60          # planlaşdırılmış paylaşımlar arası minimum fasilə (dəq.)
@@ -1056,7 +1089,7 @@ def _publish_impl(post):
 
 
 def save(pending):
-    PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+    safe_save_pending(pending, PENDING_FILE)
 
 
 def main():
@@ -1071,7 +1104,7 @@ def main():
         return
     if not updates:
         if ND_ENABLED and PENDING_FILE.exists():
-            pending = json.loads(PENDING_FILE.read_text(encoding="utf-8"))
+            pending = safe_load_pending(PENDING_FILE)
             missing = {x["id"]: x for x in pending if x.get("viewer_source")
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
@@ -1081,7 +1114,7 @@ def main():
         print("Yeni düymə basılması və ya mesaj yoxdur.")
         return
 
-    pending = json.loads(PENDING_FILE.read_text(encoding="utf-8")) if PENDING_FILE.exists() else []
+    pending = safe_load_pending(PENDING_FILE)
     by_id = {p["id"]: p for p in pending}
     max_update = 0
     touched = {}

@@ -26,6 +26,39 @@ from build_posts import build_caption, cleanup
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
 PENDING_FILE = Path("pending.json")
+
+
+def safe_load_pending(path=None):
+    """pending.json-u oxuyur; bozuqdursa ehtiyat nüsxəsindən (pending.json.bak) oxuyur. Heç vaxt çökmür."""
+    import json as _j
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    for cand in (p, _P(str(p) + ".bak")):
+        if cand.exists():
+            try:
+                data = _j.loads(cand.read_text(encoding="utf-8"))
+                if isinstance(data, list):
+                    if cand != p:
+                        print("  pending.json bozuq idi, ehtiyat nüsxədən oxundu.")
+                    return data
+            except Exception as ex:
+                print("  Oxuma xətası (%s): %s" % (cand, str(ex)[:120]))
+    return []
+
+
+def safe_save_pending(data, path=None):
+    """Əvvəl ehtiyat nüsxə, sonra müvəqqəti fayl, sonda atomik dəyişdirmə ilə yazır."""
+    import json as _j, os as _o, shutil as _sh
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    if p.exists():
+        try:
+            _sh.copyfile(p, _P(str(p) + ".bak"))
+        except Exception:
+            pass
+    tmp = _P(str(p) + ".tmp")
+    tmp.write_text(_j.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    _o.replace(tmp, p)
 POSTS_DIR = Path("posts")
 VIDEOS_DIR = Path("videos_out")
 INCOMING = Path("incoming")
@@ -627,7 +660,7 @@ def main():
     if not PENDING_FILE.exists():
         print("pending.json yoxdur.")
         return
-    pending = cleanup(json.loads(PENDING_FILE.read_text(encoding="utf-8")))
+    pending = cleanup(safe_load_pending(PENDING_FILE))
     todo = [p for p in pending if p.get("kind") == "news" and p.get("status") == "building"]
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_mode"]:
         try:
@@ -635,7 +668,7 @@ def main():
         except Exception as ex:
             r["status"] = "pending"
             notify("⚠️ Rejim üzrə hazırlanmadı: %s" % str(ex)[:200])
-        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+        safe_save_pending(pending, PENDING_FILE)
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_voice"]:
         print("Başqa səslə yenidən hazırlanır:", r["headline"])
         try:
@@ -644,7 +677,7 @@ def main():
             r["status"] = "pending"
             print("  XƏTA:", str(ex)[:200])
             notify("⚠️ Başqa səslə hazırlanmadı: %s" % str(ex)[:200])
-        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+        safe_save_pending(pending, PENDING_FILE)
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_orig"]:
         print("Orijinal səslə yenidən hazırlanır:", r["headline"])
         try:
@@ -653,7 +686,7 @@ def main():
             r["status"] = "pending"
             print("  XƏTA:", str(ex)[:200])
             notify("⚠️ Orijinal səslə hazırlanmadı: %s" % str(ex)[:200])
-        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+        safe_save_pending(pending, PENDING_FILE)
     if not todo:
         print("Hazırlanacaq xəbər yoxdur.")
         return
@@ -666,7 +699,7 @@ def main():
             print("  XƏTA:", str(ex)[:200])
             notify("⚠️ Xəbər hazırlanmadı: %s\n%s" % (e["headline"][:80], str(ex)[:200]))
         sync_tts(pending)
-        PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+        safe_save_pending(pending, PENDING_FILE)
         time.sleep(2)
 
 

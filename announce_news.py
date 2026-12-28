@@ -18,6 +18,39 @@ import requests
 
 IN_FILE = Path("post_drafts.json")
 PENDING_FILE = Path("pending.json")
+
+
+def safe_load_pending(path=None):
+    """pending.json-u oxuyur; bozuqdursa ehtiyat nüsxəsindən (pending.json.bak) oxuyur. Heç vaxt çökmür."""
+    import json as _j
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    for cand in (p, _P(str(p) + ".bak")):
+        if cand.exists():
+            try:
+                data = _j.loads(cand.read_text(encoding="utf-8"))
+                if isinstance(data, list):
+                    if cand != p:
+                        print("  pending.json bozuq idi, ehtiyat nüsxədən oxundu.")
+                    return data
+            except Exception as ex:
+                print("  Oxuma xətası (%s): %s" % (cand, str(ex)[:120]))
+    return []
+
+
+def safe_save_pending(data, path=None):
+    """Əvvəl ehtiyat nüsxə, sonra müvəqqəti fayl, sonda atomik dəyişdirmə ilə yazır."""
+    import json as _j, os as _o, shutil as _sh
+    from pathlib import Path as _P
+    p = _P(path or "pending.json")
+    if p.exists():
+        try:
+            _sh.copyfile(p, _P(str(p) + ".bak"))
+        except Exception:
+            pass
+    tmp = _P(str(p) + ".tmp")
+    tmp.write_text(_j.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    _o.replace(tmp, p)
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 ANNOUNCE_COUNT = int(os.environ.get("ANNOUNCE_COUNT", "3"))   # hər işləmədə neçə xəbər kartı
@@ -112,7 +145,7 @@ def main():
         return
     now = datetime.now(timezone.utc)
     stamp = (now + timedelta(hours=4)).strftime("%Y%m%d-%H%M%S")
-    pending = json.loads(PENDING_FILE.read_text(encoding="utf-8")) if PENDING_FILE.exists() else []
+    pending = safe_load_pending(PENDING_FILE)
     chosen = drafts[:ANNOUNCE_COUNT]
     for i, d in enumerate(chosen, 1):
         entry = {
@@ -141,7 +174,7 @@ def main():
         entry["card_id"] = send_card(entry, i, len(chosen))
         pending.append(entry)
         print("Xəbər kartı göndərildi:", entry["headline"])
-    PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=1), encoding="utf-8")
+    safe_save_pending(pending, PENDING_FILE)
     if chosen and TG_TOKEN and TG_CHAT:
         kb = {"inline_keyboard": [
             [{"text": "🎬 Hamısını Reels et (diktor)", "callback_data": "reelall:" + stamp}],
