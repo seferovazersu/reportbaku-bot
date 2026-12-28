@@ -857,5 +857,31 @@
   "published_at": "2026-12-28T16:13:46.203622+00:00",
   "instagram_id": "18255618754313311",
   "permalink": ""
+ },
+ {
+  "id": "20261228-201625-u",
+  "kind": "news",
+  "created": "2026-12-28T16:16:25.675275+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün idarə etdiyi “Range Rover” döngədə əvvəlcə digər avtomobilə və səkiyə çırpılıb, daha sonra aşıb.\n\nHadisə zamanı ətrafdakı şəxslər sürücüyə kömək ediblər. Onun ağır xəsarət almadığı bildirilir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhBmsyiwX_stkEw0FiJKAQO9LYHYepAAJ4sQACEOuZSUrOjaEmDVZlPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün id",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün idarə etdiyi “Range Rover” döngə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
