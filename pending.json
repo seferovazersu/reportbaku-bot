@@ -695,7 +695,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 163,
+  "count": 165,
   "created": "2026-12-21T09:05:51.937707+00:00"
  },
  {
@@ -17845,14 +17845,14 @@
  },
  {
   "created": "2026-12-28T02:59:48.602291+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Şirvan sakinləri bərbad vəziyyətdə olan Naxçıvan küçəsindən şikayətdirlər",
   "summary": "Şirvan şəhərinin Naxçıvan küçəsinin sakinləri hər gün keçilməz vəziyyətdə olan yoldan istifadə etməli olurlar. Vətəndaşlar mövcud duruma görə narazılıqlarını ifadə ediblər.",
   "source_note": "Mənbə: Oxu.az",
   "link": "https://oxu.az/cemiyyet/sirvanda-sakinler-berbad-yoldan-sikayetcidirler-olsek-bizi-buradan-aparan-olmayacaq-video",
   "sensitive": false,
-  "caption": "Şirvan sakinləri bərbad vəziyyətdə olan Naxçıvan küçəsindən şikayətdirlər\n\nŞirvan şəhərinin Naxçıvan küçəsinin sakinləri bərbad vəziyyətdə olan yoldan istifadə etməyə məcbur qalıblar. Hər gün bu yoldan keçməyin çətinliyindən şikayətlənən sakinlər mövcud problemlə bağlı narazılıqlarını dilə gətiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Şirvan #Yol #Şikayət #Xəbərlər",
+  "caption": "Şirvan sakinləri bərbad vəziyyətdə olan Naxçıvan küçəsindən şikayətdirlər\n\nŞirvan şəhərinin Naxçıvan küçəsinin sakinləri bərbad vəziyyətdə olan yoldan istifadə etməyə məcbur qalıblar. Hər gün bu yoldan keçməyin çətinliyindən şikayətlənən sakinlər mövcud problemlə bağlı narazılıqlarını dilə gətiriblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/974\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Şirvan #Yol #Şikayət #Xəbərlər",
   "tg_caption": "🚗 Şirvan şəhərinin Naxçıvan küçəsində yaşayan sakinlər uzun müddətdir bərbad vəziyyətdə olan yoldan şikayət edirlər. Vətəndaşlar hər gün keçilməz olan bu yoldan istifadə etmək məcburiyyətində qaldıqlarını bildiriblər. Sakinlər yolların yararsız halda olmasından ciddi çətinlik çəkdiklərini vurğulayıblar. Mövcud problem ərazidə hərəkəti xeyli çətinləşdirib.",
   "custom_source": "",
   "account": "bz",
@@ -17869,11 +17869,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-065122-01-r.jpg"
+  "cover": "20261228-065122-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/974",
+  "published_at": "2026-12-28T03:03:31.878243+00:00",
+  "instagram_id": "18675184438027050",
+  "permalink": "https://www.instagram.com/reel/DhefeiIIu0F/"
  },
  {
   "created": "2026-12-28T02:59:48.602291+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Şirvan sakinləri bərbad vəziyyətdə olan Naxçıvan küçəsindən şikayətdirlər",
   "summary": "Şirvan şəhərinin Naxçıvan küçəsinin sakinləri hər gün keçilməz vəziyyətdə olan yoldan istifadə etməli olurlar. Vətəndaşlar mövcud duruma görə narazılıqlarını ifadə ediblər.",
@@ -17888,18 +17893,22 @@
   "src_name": "Oxu.az",
   "id": "20261228-065122-01-r-st",
   "kind": "story",
-  "image": "posts/20261228-065122-01-r-st.jpg"
+  "image": "posts/20261228-065122-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T03:03:43.062941+00:00",
+  "instagram_id": "17931034449241405",
+  "permalink": ""
  },
  {
   "created": "2026-12-28T03:00:19.124399+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada İŞİD terror təşkilatı ilə bağı olan şəxs tutulub",
   "summary": "Almaniya ərazisində terror şəbəkəsi ilə əməkdaşlıqda şübhə doğuran vətəndaş ələ keçirilib. Dekabrın 23-də Amsterdam aeroportunda əandanlann şəxs Hamburqdakı istintaq təcridxanasına göndərilib.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/world/1383279.html",
   "sensitive": true,
-  "caption": "Almaniyada İŞİD terror təşkilatı ilə bağı olan şəxs tutulub\n\nAlmaniyada İŞİD terror qruplaşması ilə əlaqəsi olduğu güman edilən 23 yaşlı Hamburq sakini ələ keçib. Verilən məlumata əsasən, həm Almaniya, həm də Əfqanıstan pasportu daşıyan bu şəxsin Əfqanıstanda terrorçularla əlaqə quraraq təlim keçdiyi ehtimal edilir. O, dekabrın 23-də Amsterdam hava limanında tutulub. Hazırda Hamburq təcridxanasında olan həmin şəxsin hər hansı hücum planlaşdırıb-planlaşdırmadığı hələlik məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #İŞİD #Hamburq #istinad",
+  "caption": "Almaniyada İŞİD terror təşkilatı ilə bağı olan şəxs tutulub\n\nAlmaniyada İŞİD terror qruplaşması ilə əlaqəsi olduğu güman edilən 23 yaşlı Hamburq sakini ələ keçib. Verilən məlumata əsasən, həm Almaniya, həm də Əfqanıstan pasportu daşıyan bu şəxsin Əfqanıstanda terrorçularla əlaqə quraraq təlim keçdiyi ehtimal edilir. O, dekabrın 23-də Amsterdam hava limanında tutulub. Hazırda Hamburq təcridxanasında olan həmin şəxsin hər hansı hücum planlaşdırıb-planlaşdırmadığı hələlik məlum deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/975\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Almaniya #İŞİD #Hamburq #istinad",
   "tg_caption": "🚨 Almaniyada İŞİD terror qruplaşması ilə əlaqədə şübhəli bilinən 23 yaşlı Hamburq sakini saxlanılıb.\n\nMəlumata əsasən, Almaniya və Əfqanıstan vətəndaşlığı olan bu şəxsin Əfqanıstanda terror təşkilatının üzvlərilə əlaqə saxladığı və təlimlərə qatıldığı güman olunur. Şübhəli şəxs dekabrın 23-də Amsterdam aeroportunda ələ keçirilib.\n\nHazırda Hamburqdakı istintaq təcridxanasında saxlanılan şəxsin hər hansı terror planı olub-olmadığı h hələlik dəqiq bilinmir. Təhlükəsizlik qüvvələri tərəfindən araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -17916,11 +17925,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-065122-03-r.jpg"
+  "cover": "20261228-065122-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/975",
+  "published_at": "2026-12-28T03:04:27.756194+00:00",
+  "instagram_id": "18050662499837049",
+  "permalink": "https://www.instagram.com/reel/DheflKECHVX/"
  },
  {
   "created": "2026-12-28T03:00:19.124399+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Almaniyada İŞİD terror təşkilatı ilə bağı olan şəxs tutulub",
   "summary": "Almaniya ərazisində terror şəbəkəsi ilə əməkdaşlıqda şübhə doğuran vətəndaş ələ keçirilib. Dekabrın 23-də Amsterdam aeroportunda əandanlann şəxs Hamburqdakı istintaq təcridxanasına göndərilib.",
@@ -17935,7 +17949,11 @@
   "src_name": "Sia.az",
   "id": "20261228-065122-03-r-st",
   "kind": "story",
-  "image": "posts/20261228-065122-03-r-st.jpg"
+  "image": "posts/20261228-065122-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T03:04:38.738541+00:00",
+  "instagram_id": "17951655810379813",
+  "permalink": ""
  },
  {
   "created": "2026-12-28T03:00:50.560965+00:00",
