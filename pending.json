@@ -235,11 +235,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-28T03:27:05.248593+00:00",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -1876,29 +1878,38 @@
   "id": "20261229-004847-u",
   "kind": "news",
   "created": "2026-12-28T20:48:47.500156+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIhWGsyyyzHviIAAbZtzR27SU5_VFf9rQACSzNrGxDrmUl0cicropM7lgEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Kuba Prezidenti ABŞ-nin hücumundan sonra xalqa müraciət edib",
+  "summary": "Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib. Ölkənin silahlı qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.",
+  "caption_text": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.",
+  "voiceover": "Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib. RBK məlumat yayıb ki, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib. Dövlət başçısı bildirib ki, ölkə heç vaxt hücum etməyəcək, lakin suveren hüququndan geri çəkilməyəcək.",
+  "hashtags": [
+   "#Kuba",
+   "#ABŞ",
+   "#Prezident",
+   "#Xəbər",
+   "#Dünya"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Kuba Prezidenti",
+   "ABŞ"
+  ],
   "source_note": "",
   "source_title": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnu",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-28T20:49:11.657836+00:00",
@@ -1955,5 +1966,52 @@
   "published_at": "2026-12-28T20:53:53.474811+00:00",
   "instagram_id": "17904797505611392",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-28T20:55:04.853292+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Kuba Prezidenti ABŞ-nin hücumundan sonra xalqa müraciət edib",
+  "summary": "Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib. Ölkənin silahlı qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kuba Prezidenti ABŞ-nin hücumundan sonra xalqa müraciət edib\n\n⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Kuba #ABŞ #Prezident #Dünya",
+  "tg_caption": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-004847-u-r",
+  "kind": "reel",
+  "video": "20261229-004847-u-r.mp4",
+  "voiceover": "Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib. RBK məlumat yayıb ki, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib. Dövlət başçısı bildirib ki, ölkə heç vaxt hücum etməyəcək, lakin suveren hüququndan geri çəkilməyəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhWGsyyyzHviIAAbZtzR27SU5_VFf9rQACSzNrGxDrmUl0cicropM7lgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261229-004847-u-r.jpg"
+ },
+ {
+  "created": "2026-12-28T20:55:04.853292+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Kuba Prezidenti ABŞ-nin hücumundan sonra xalqa müraciət edib",
+  "summary": "Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib. Ölkənin silahlı qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Kuba Prezidenti ABŞ-nin hücumundan sonra xalqa müraciət edib\n\n⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Kuba #ABŞ #Prezident #Dünya",
+  "tg_caption": "⚡️⚡️⚡️ Kuba Prezidenti Migel Dias-Kanel ABŞ-nin hücumundan sonra xalqa müraciət edib.\n\nBu barədə RBK məlumat yayıb.\n\nOnun sözlərinə görə, Kuba Silahlı Qüvvələri tam döyüş hazırlığı vəziyyətinə gətirilib.\n\n\"Kuba heç vaxt ABŞ-yə və ya hər hansı digər ölkəyə hücum etməyəcək, lakin özünümüdafiə ilə bağlı suveren hüququndan da heç vaxt geri çəkilməyəcək\", - deyə dövlət başçısı vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-004847-u-r-st",
+  "kind": "story",
+  "image": "posts/20261229-004847-u-r-st.jpg"
  }
 ]
