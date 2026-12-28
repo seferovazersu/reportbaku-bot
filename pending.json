@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 16,
+  "count": 17,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1902,14 +1902,14 @@
  },
  {
   "created": "2026-12-28T20:49:11.657836+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İsmayıllı sakinlərinin oğurluq üçün avtomobil qaçırdığı məlum olub",
   "summary": "İsmayıllı rayonunda maşın qaçırmaqla yanaşı, üç ayrı mağazanı da qarət etməkdə təqsirləndirilən iki nəfər ələ keçirilib. Araşdırma zamanı ümumi dəyəri 2200 manat təşkil edən nağd pulun və müxtəlif malların oğurlandığı üzə çıxıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İsmayıllı sakinlərinin oğurluq üçün avtomobil qaçırdığı məlum olub\n\nİsmayıllıda qeydə alınan insident zamanı nəqliyyat vasitəsini qaçıraraq üç fərqli mağazadan oğurluq törədən iki şübhəli şəxs yaxalanıb. Həyata keçirilən tədbirlər nəticəsində onların 2200 manat dəyərində pul və müxtəlif əşyalar götürdükləri, həmçinin avtomobili ələ keçirdikləri təsdiqini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #oğurluq #polis #xəbərlər",
+  "caption": "İsmayıllı sakinlərinin oğurluq üçün avtomobil qaçırdığı məlum olub\n\nİsmayıllıda qeydə alınan insident zamanı nəqliyyat vasitəsini qaçıraraq üç fərqli mağazadan oğurluq törədən iki şübhəli şəxs yaxalanıb. Həyata keçirilən tədbirlər nəticəsində onların 2200 manat dəyərində pul və müxtəlif əşyalar götürdükləri, həmçinin avtomobili ələ keçirdikləri təsdiqini tapıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/992\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İsmayıllı #oğurluq #polis #xəbərlər",
   "tg_caption": "🚨 İsmayıllı rayonunda ələ keçirilən avtomobil vasitəsilə üç mağazanın soyulduğu bəlli olub.\n\nPolis əməkdaşlarının həyata keçirdiyi tədbirlər nəticəsində 2200 manat məbləğində pul və müxtəlif malları mənimsəməkdə şübhəli bilinən iki nəfər tutulub. İstintaqla müəyyənləşdirilib ki, bu şəxslər əvvəlcə maşın qaçırıb, daha sonra həmin nəqliyyat vasitəsilə üç mağazaya girərək oğurluq ediblər.\n\nFaktla əlaqədar araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -1926,11 +1926,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-004527-u-r.jpg"
+  "cover": "20261229-004527-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/992",
+  "published_at": "2026-12-28T20:53:36.352056+00:00",
+  "instagram_id": "17917862958598176",
+  "permalink": "https://www.instagram.com/reel/DhgZ73rtGUG/"
  },
  {
   "created": "2026-12-28T20:49:11.657836+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İsmayıllı sakinlərinin oğurluq üçün avtomobil qaçırdığı məlum olub",
   "summary": "İsmayıllı rayonunda maşın qaçırmaqla yanaşı, üç ayrı mağazanı da qarət etməkdə təqsirləndirilən iki nəfər ələ keçirilib. Araşdırma zamanı ümumi dəyəri 2200 manat təşkil edən nağd pulun və müxtəlif malların oğurlandığı üzə çıxıb.",
@@ -1945,6 +1950,10 @@
   "src_name": "",
   "id": "20261229-004527-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-004527-u-r-st.jpg"
+  "image": "posts/20261229-004527-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T20:53:53.474811+00:00",
+  "instagram_id": "17904797505611392",
+  "permalink": ""
  }
 ]
