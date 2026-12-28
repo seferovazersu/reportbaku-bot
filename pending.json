@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 9,
+  "count": 10,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1257,14 +1257,14 @@
  },
  {
   "created": "2026-12-28T17:27:32.264311+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib",
   "summary": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib. Bu barədə məlumat yayımlanıb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib\n\nErmənistan Baş naziri Nikol Paşinyan balıq bişirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #NikolPaşinyan #Ermənistan #Başnazir",
+  "caption": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib\n\nErmənistan Baş naziri Nikol Paşinyan balıq bişirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/985\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #NikolPaşinyan #Ermənistan #Başnazir",
   "tg_caption": "🏛 Ermənistan Baş naziri Nikol Paşinyan balıq bişirib. Bu barədə məlumat rəsmi olaraq paylaşımlarda əksini tapıb.",
   "custom_source": "",
   "account": "rb",
@@ -1281,11 +1281,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-211116-u-r.jpg"
+  "cover": "20261228-211116-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/985",
+  "published_at": "2026-12-28T17:33:05.844869+00:00",
+  "instagram_id": "18386478178213488",
+  "permalink": "https://www.instagram.com/reel/DhgC89BswFL/"
  },
  {
   "created": "2026-12-28T17:27:32.264311+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib",
   "summary": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib. Bu barədə məlumat yayımlanıb.",
@@ -1300,6 +1305,10 @@
   "src_name": "",
   "id": "20261228-211116-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-211116-u-r-st.jpg"
+  "image": "posts/20261228-211116-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T17:33:18.550421+00:00",
+  "instagram_id": "18097594796199683",
+  "permalink": ""
  }
 ]
