@@ -1,0 +1,43 @@
+name: SMART NEWS PRO - Trend radar
+on:
+  workflow_dispatch:
+  schedule:
+    # 09:17, 14:17, 20:17 Baku. Optional, disabled by default.
+    - cron: '17 5,10,16 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: smart-news-radar-only
+  cancel-in-progress: false
+jobs:
+  radar:
+    if: ${{ vars.SMART_NEWS_ENABLED == 'true' && (github.event_name == 'workflow_dispatch' || vars.SMART_NEWS_RADAR_AUTO == 'true') && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Offline tests
+        run: python3 -m unittest -q test_smart_news
+      - name: Restore deduplication fingerprints
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/smart-news-radar/state.json
+          key: smart-news-radar-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: smart-news-radar-v1-
+      - name: Scan RSS and notify private editor
+        env:
+          SMART_NEWS_ENABLED: ${{ vars.SMART_NEWS_ENABLED }}
+          NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
+          NEWS_DESK_ADMIN_ID: ${{ secrets.NEWS_DESK_ADMIN_ID || secrets.TELEGRAM_CHAT_ID }}
+          NEWS_DESK_BOT_USERNAME: ${{ vars.NEWS_DESK_BOT_USERNAME }}
+          SMART_RADAR_STATE: ${{ runner.temp }}/smart-news-radar/state.json
+        run: python3 smart_news.py
+      - name: Save public headline hashes only
+        if: ${{ success() }}
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/smart-news-radar/state.json
+          key: smart-news-radar-v1-${{ github.run_id }}-${{ github.run_attempt }}
