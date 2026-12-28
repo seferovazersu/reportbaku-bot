@@ -1480,5 +1480,31 @@
   "published_at": "2026-12-28T19:00:03.980626+00:00",
   "instagram_id": "17984754066154886",
   "permalink": ""
+ },
+ {
+  "id": "20261228-234736-u",
+  "kind": "news",
+  "created": "2026-12-28T19:47:36.481034+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhNWsyvJJWWXdQzOg42XImhv1ni1srAALbtAACEOuZSc1qcB0fV_x3PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
