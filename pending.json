@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 12,
+  "count": 13,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1512,14 +1512,14 @@
  },
  {
   "created": "2026-12-28T19:49:24.399768+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
   "summary": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib\n\n🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib\n\n🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/988\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
   "custom_source": "",
   "account": "rb",
@@ -1536,11 +1536,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-234736-u-r.jpg"
+  "cover": "20261228-234736-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/988",
+  "published_at": "2026-12-28T20:11:51.686790+00:00",
+  "instagram_id": "18142241494660780",
+  "permalink": "https://www.instagram.com/reel/DhgVK61P7GE/"
  },
  {
   "created": "2026-12-28T19:49:24.399768+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
   "summary": "🔴Türkiyədə kişi metal detektoru ilə şirniyyat mağazasına gəlib",
@@ -1555,6 +1560,10 @@
   "src_name": "",
   "id": "20261228-234736-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-234736-u-r-st.jpg"
+  "image": "posts/20261228-234736-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T20:12:05.239616+00:00",
+  "instagram_id": "18023538527987441",
+  "permalink": ""
  }
 ]
