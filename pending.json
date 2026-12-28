@@ -640,7 +640,12 @@
   "created": "2026-12-28T16:05:40.058179+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIg-msyiPAJVCcDgOGvPWNf26HjT-VsAAJaMWsbEOuZSVmcnVSN99O9AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "account": "rb",
   "headline": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı",
@@ -665,13 +670,14 @@
   "source_title": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı",
   "link": "https://metbuat.az/news/1569511/zaqatalada-serhedi-qanunsuz-kecmeye-cehd-eden-pakistanli-sax.html",
   "sensitive": true,
-  "card_id": 8438
+  "card_id": 8438,
+  "card_sent": true
  },
  {
   "id": "20261228-200540-02",
   "kind": "news",
   "created": "2026-12-28T16:05:40.058179+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": false,
   "media": [],
   "category": "YOL",
@@ -697,7 +703,8 @@
   "source_title": "Bakının bəzi yollarında nəqliyyatın hərəkətində sıxlıq yaranıb – SİYAHI",
   "link": "https://xezerxeber.az/az/cemiyyet/bakinin-bezi-yollarinda-neqliyyatin-hereketinde-sixliq-yaranib-si-yahi",
   "sensitive": false,
-  "card_id": 8439
+  "card_id": 8439,
+  "raw_text": ""
  },
  {
   "id": "20261228-200540-03",
@@ -705,7 +712,12 @@
   "created": "2026-12-28T16:05:40.058179+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIg-2syiRb0dWVQIFmfWmkykWMysletAAJbMWsbEOuZScWwkwHTjflDAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "account": "rb",
   "headline": "Putin Finlandiya hava məkanına düşən raketin Rusiyaya məxsus olduğunu etiraf edib",
@@ -731,6 +743,7 @@
   "source_title": "Putin Stubba Finlandiyanın hava məkanına daxil olan raketin Rusiyaya məxsus olduğunu etiraf edib",
   "link": "https://apa.az/europe/putin-stubba-finlandiyanin-hava-mekanina-daxil-olan-raketin-rusiyaya-mexsus-oldugunu-etiraf-edib-1026920",
   "sensitive": true,
-  "card_id": 8440
+  "card_id": 8440,
+  "card_sent": true
  }
 ]
