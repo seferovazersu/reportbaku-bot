@@ -1,5 +1,6 @@
 """Independent Telegram tip inbox and Azerbaijani rule-based editor.
-No Instagram access, repository writes, external AI, or local message storage.
+No publishing, repository writes, external AI, or local message storage.
+Optional Smart News SMM reads basic account statistics only on admin request.
 """
 import hashlib
 import hmac
@@ -29,6 +30,26 @@ APPROVAL_BOT = "https://t.me/Report_baku_approve_bot"
 BRIDGE_ENABLED = os.getenv("NEWS_DESK_BRIDGE_ENABLED", "").lower() == "true"
 BRIDGE_TARGET_OK = os.getenv("NEWS_DESK_BRIDGE_TARGET_OK", "").lower() == "true"
 CONSENT_TITLE = "📩 Materialı redaksiyaya göndərək?"
+SMART_ENABLED = os.getenv("SMART_NEWS_ENABLED", "").lower() == "true"
+SMART_REQUESTS = 0
+
+
+def smart_call(chat_id, action):
+    # Bound expensive requests per poll; keep existing intake and bridge responsive.
+    global SMART_REQUESTS
+    import smart_news
+    if action in ("trend", "smm_rb", "smm_bz"):
+        if SMART_REQUESTS >= 2:
+            reply_user(chat_id, "SMART NEWS: cari yoxlamada sorğu limiti doldu. Növbəti yoxlamada yenidən düyməni bas.")
+            return
+        SMART_REQUESTS += 1
+    try:
+        smart_news.action(api, chat_id, action)
+    except TelegramError:
+        # Do not hide Telegram transport errors from the existing retry logic.
+        raise
+    except Exception:
+        reply_user(chat_id, "SMART NEWS: sorğu tamamlanmadı. Mövcud xəbər sistemi dəyişdirilməyib.")
 
 
 
@@ -356,6 +377,15 @@ def deliver_source(chat_id, source):
     ref = source.get("reply_to_message") or {}
     if ref.get("message_id") and ref.get("from", {}).get("id") == chat_id:
         card += f"Əlaqəli mesaj: {inbox_id(chat_id, ref['message_id'])}\n"
+    if SMART_ENABLED:
+        try:
+            from smart_news import risk_report
+            card += "\n🛡️ " + risk_report(source.get("text") or source.get("caption") or "", "",
+                media=bool(source.get("photo") or source.get("video")),
+                forwarded=bool(source.get("forward_origin") or source.get("forward_date")), compact=True) + "\n"
+        except Exception:
+            # Advisory checks must never prevent an original tip from arriving.
+            card += "\nSMART NEWS: ilkin risk yoxlaması alınmadı; əl ilə yoxla.\n"
     card += "\nBu kart yalnız redaksiya üçündür. Məlumatı, yayım hüququnu və məxfiliyi yoxla. Təsdiqlənmiş xəbər əsas sistemin açıq repozitoriyasında emal edilə bilər; göndərən şəxsin identifikatorları ötürülmür."
     api("sendMessage", chat_id=int(ADMIN), text=card,
         reply_parameters={"message_id": copied_id, "allow_sending_without_reply": False},
@@ -469,6 +499,13 @@ def handle_review(query):
 def handle_callback(query):
     # A private admin-only bridge card is distinct from old user-consent cards.
     ack_callback(query)
+    data = str(query.get("data") or "")
+    if data.startswith("sn1:"):
+        chat = (query.get("message") or {}).get("chat") or {}
+        if (SMART_ENABLED and chat.get("type") == "private" and str(chat.get("id")) == ADMIN
+                and str(query.get("from", {}).get("id")) == ADMIN):
+            smart_call(chat["id"], data[4:])
+        return
     if str(query.get("data") or "").startswith("nd3:"):
         handle_review(query)
         return
@@ -535,7 +572,27 @@ def handle(message):
     text = str(message.get("text") or message.get("caption") or "").strip()
     cmd, body = command(text)
     if cmd in ("start", "help"):
-        reply_user(chat_id, PUBLIC_HELP + ("\n\n" + ADMIN_HELP if is_admin else ""))
+        reply_user(chat_id, PUBLIC_HELP + ("\n\n" + ADMIN_HELP if is_admin else "")
+                   + ("\n\nSMART NEWS PRO: /panel" if SMART_ENABLED and is_admin else ""))
+        return
+    if SMART_ENABLED and cmd in ("panel", "risk", "trend"):
+        if not is_admin:
+            reply_user(chat_id, "Bu funksiya yalnız redaksiya üçündür.")
+            return
+        if cmd in ("panel", "trend"):
+            smart_call(chat_id, "menu" if cmd == "panel" else "trend")
+            return
+        args = body.split(maxsplit=1)
+        brand = {"reportbaku": "rb", "bakuzoom": "bz"}.get(args[0].lower()) if args else None
+        if not brand:
+            reply_user(chat_id, "/risk reportbaku Xəbər mətni və ya /risk bakuzoom Xəbər mətni. Reply də olar.")
+            return
+        source = message.get("reply_to_message") or {}
+        value = args[1] if len(args) > 1 else source.get("text") or source.get("caption") or ""
+        from smart_news import risk_report
+        reply_user(chat_id, risk_report(value[:4000], brand,
+            media=bool(source.get("photo") or source.get("video")),
+            forwarded=bool(source.get("forward_origin") or source.get("forward_date"))))
         return
     if cmd == "metn":
         if not is_admin:
@@ -597,6 +654,8 @@ def handle(message):
 
 
 def main():
+    global SMART_REQUESTS
+    SMART_REQUESTS = 0
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", TOKEN):
         raise ValueError("NEWS_DESK_TOKEN missing or invalid")
     if not re.fullmatch(r"[1-9]\d*", ADMIN):

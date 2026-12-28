@@ -58,4 +58,13 @@ jobs:
           NEWS_DESK_BOT_USERNAME: ${{ vars.NEWS_DESK_BOT_USERNAME }}
           NEWS_DESK_BRIDGE_ENABLED: ${{ vars.NEWS_DESK_BRIDGE_ENABLED }}
           NEWS_DESK_BRIDGE_TARGET_OK: ${{ steps.bridge_target.outputs.verified }}
+          SMART_NEWS_ENABLED: ${{ vars.SMART_NEWS_ENABLED }}
+          SMART_NEWS_RADAR_AUTO: ${{ vars.SMART_NEWS_RADAR_AUTO }}
+          INSTAGRAM_TOKEN: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_TOKEN || '' }}
+          INSTAGRAM_USER_ID: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_USER_ID || '' }}
+          INSTAGRAM_TOKEN_2: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_TOKEN_2 || '' }}
+          INSTAGRAM_USER_ID_2: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_USER_ID_2 || '' }}
+          SMM_GRAPH_HOST: ${{ vars.SMM_GRAPH_HOST }}
+          SMM_GRAPH_HOST_2: ${{ vars.SMM_GRAPH_HOST_2 }}
+          SMM_GRAPH_VERSION: ${{ vars.SMM_GRAPH_VERSION }}
         run: python3 news_desk.py
