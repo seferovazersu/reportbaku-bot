@@ -1647,5 +1647,31 @@
   "published_at": "2026-12-28T20:33:29.506491+00:00",
   "instagram_id": "17883543228568097",
   "permalink": ""
+ },
+ {
+  "id": "20261229-003413-u",
+  "kind": "news",
+  "created": "2026-12-28T20:34:13.835804+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşyaları oğurlamaqda şübhəli bilinən iki nəfər saxlanılıb. Onların avtomobil qaçırdıqları da müəyyən edilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhQmsyx79hxak41SZvIUc8pTEwzuudAAKEtQACEOuZSamLr_jeGqtfPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşya",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşyaları oğurlamaqda şübhəli bilin",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
