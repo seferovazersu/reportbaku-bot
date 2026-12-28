@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 11,
+  "count": 12,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1427,14 +1427,14 @@
  },
  {
   "created": "2026-12-28T17:52:26.034575+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
   "summary": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/987\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
   "custom_source": "",
   "account": "rb",
@@ -1451,11 +1451,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-215003-u-r.jpg"
+  "cover": "20261228-215003-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/987",
+  "published_at": "2026-12-28T18:59:54.785390+00:00",
+  "instagram_id": "17899595661432798",
+  "permalink": "https://www.instagram.com/reel/DhgM5R2yomy/"
  },
  {
   "created": "2026-12-28T17:52:26.034575+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
   "summary": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
@@ -1470,6 +1475,10 @@
   "src_name": "",
   "id": "20261228-215003-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-215003-u-r-st.jpg"
+  "image": "posts/20261228-215003-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T19:00:03.980626+00:00",
+  "instagram_id": "17984754066154886",
+  "permalink": ""
  }
 ]
