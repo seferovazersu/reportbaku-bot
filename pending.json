@@ -1032,5 +1032,31 @@
   "id": "20261228-202854-u-r-st",
   "kind": "story",
   "image": "posts/20261228-202854-u-r-st.jpg"
+ },
+ {
+  "id": "20261228-205953-u",
+  "kind": "news",
+  "created": "2026-12-28T16:59:53.937740+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhDGsyjebj6RZR4I86Q88eikxBRb2QAAKssQACEOuZScqXBjM-sj62PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
