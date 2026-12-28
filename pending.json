@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 10,
+  "count": 11,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1342,14 +1342,14 @@
  },
  {
   "created": "2026-12-28T17:39:46.111913+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
   "summary": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub\n\n🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub\n\n🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/986\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
   "custom_source": "",
   "account": "rb",
@@ -1366,11 +1366,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-213606-u-r.jpg"
+  "cover": "20261228-213606-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/986",
+  "published_at": "2026-12-28T17:49:08.103998+00:00",
+  "instagram_id": "18151067098591408",
+  "permalink": "https://www.instagram.com/reel/DhgE0llq7XW/"
  },
  {
   "created": "2026-12-28T17:39:46.111913+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
   "summary": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
@@ -1385,6 +1390,10 @@
   "src_name": "",
   "id": "20261228-213606-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-213606-u-r-st.jpg"
+  "image": "posts/20261228-213606-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T17:49:19.792240+00:00",
+  "instagram_id": "18118179845167604",
+  "permalink": ""
  }
 ]
