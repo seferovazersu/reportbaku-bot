@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 4,
+  "count": 6,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -748,14 +748,14 @@
  },
  {
   "created": "2026-12-28T16:08:57.238635+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı",
   "summary": "Dövlət Sərhəd Xidmətinin məlumatına əsasən, Zaqatalada Gürcüstan istiqamətinə sərhədi pozmağa cəhd edən Pakistan vətəndaşı saxlanılıb. Faktla bağlı əməliyyat-istintaq tədbirləri davam etdirilir.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569511/zaqatalada-serhedi-qanunsuz-kecmeye-cehd-eden-pakistanli-sax.html",
   "sensitive": true,
-  "caption": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı\n\nDövlət Sərhəd Xidmətinin məlumatına əsasən, Zaqatalada Gürcüstan istiqamətinə sərhədi pozmağa cəhd edən Pakistan vətəndaşı saxlanılıb. Faktla bağlı əməliyyat-istintaq tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Zaqatala #DSX #Sərhəd",
+  "caption": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı\n\nDövlət Sərhəd Xidmətinin məlumatına əsasən, Zaqatalada Gürcüstan istiqamətinə sərhədi pozmağa cəhd edən Pakistan vətəndaşı saxlanılıb. Faktla bağlı əməliyyat-istintaq tədbirləri davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/981\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Zaqatala #DSX #Sərhəd",
   "tg_caption": "🚨 Zaqatalada Azərbaycan Respublikasından Gürcüstan istiqamətinə dövlət sərhədini qanunsuz keçməyə cəhd edən şəxs tutulub.\n\nDövlət Sərhəd Xidmətinin Sərhəd Qoşunlarının “Zaqatala” sərhəd dəstəsinin xidməti ərazisində əməliyyat-qoşun tədbirləri həyata keçirilib.\n\nKeçirilən tədbirlər nəticəsində Pakistan İslam Respublikası vətəndaşı sərhədi pozmağa cəhd edərkən saxlanılıb.\n\nHazırda faktla bağlı müvafiq əməliyyat-istintaq tədbirləri davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -772,11 +772,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-200540-01-r.jpg"
+  "cover": "20261228-200540-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/981",
+  "published_at": "2026-12-28T16:12:15.173942+00:00",
+  "instagram_id": "18124290037988064",
+  "permalink": "https://www.instagram.com/reel/Dhf5vfIBYaB/"
  },
  {
   "created": "2026-12-28T16:08:57.238635+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Zaqatalada sərhədi qanunsuz keçməyə cəhd edən pakistanlı saxlanıldı",
   "summary": "Dövlət Sərhəd Xidmətinin məlumatına əsasən, Zaqatalada Gürcüstan istiqamətinə sərhədi pozmağa cəhd edən Pakistan vətəndaşı saxlanılıb. Faktla bağlı əməliyyat-istintaq tədbirləri davam etdirilir.",
@@ -791,18 +796,22 @@
   "src_name": "Metbuat.az",
   "id": "20261228-200540-01-r-st",
   "kind": "story",
-  "image": "posts/20261228-200540-01-r-st.jpg"
+  "image": "posts/20261228-200540-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T16:12:45.043299+00:00",
+  "instagram_id": "17916168138303972",
+  "permalink": ""
  },
  {
   "created": "2026-12-28T16:09:33.567428+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Putin Finlandiya hava məkanına düşən raketin Rusiyaya məxsus olduğunu etiraf edib",
   "summary": "Rusiya Prezidenti Vladimir Putin Finlandiya hava məkanına daxil olan raketin texniki nasazlıq səbəbindən marşrutundan yayındığını bildirib. Bu barədə o, Finlandiya lideri Aleksandr Stubb ilə telefon danışığı zamanı danışıb.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/europe/putin-stubba-finlandiyanin-hava-mekanina-daxil-olan-raketin-rusiyaya-mexsus-oldugunu-etiraf-edib-1026920",
   "sensitive": true,
-  "caption": "Putin Finlandiya hava məkanına düşən raketin Rusiyaya məxsus olduğunu etiraf edib\n\nRusiya Prezidenti Vladimir Putin dekabrın 23-də Finlandiyanın hava məkanına daxil olan raketin texniki nasazlıq üzündən istiqamətindən yayındığını və ölkəsinə məxsus olduğunu təsdiqləyib. Aleksandr Stubb hadisənin təhlükəli xarakter daşıdığını və Rusiyanın məsuliyyət daşıdığını vurğulayaraq, belə halların təkrarlanmamalı olduğunu qeyd edib. Finlandiya tərəfi gələcək addımlarla bağlı qərarı milli səviyyədə, həmçinin Avropa İttifaqı və NATO müttəfiqləri ilə birlikdə verəcək. Kreml hələ ki bu telefon danışığı ilə bağlı açıqlama verməyib. Xatırladaq ki, həmin tarixdə Finlandiya hava məkanına daxil olan və ölkənin Hərbi Hava Qüvvələri tərəfindən vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyən edilmişdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Putin #Stubb #Finlandiya #Rusiya",
+  "caption": "Putin Finlandiya hava məkanına düşən raketin Rusiyaya məxsus olduğunu etiraf edib\n\nRusiya Prezidenti Vladimir Putin dekabrın 23-də Finlandiyanın hava məkanına daxil olan raketin texniki nasazlıq üzündən istiqamətindən yayındığını və ölkəsinə məxsus olduğunu təsdiqləyib. Aleksandr Stubb hadisənin təhlükəli xarakter daşıdığını və Rusiyanın məsuliyyət daşıdığını vurğulayaraq, belə halların təkrarlanmamalı olduğunu qeyd edib. Finlandiya tərəfi gələcək addımlarla bağlı qərarı milli səviyyədə, həmçinin Avropa İttifaqı və NATO müttəfiqləri ilə birlikdə verəcək. Kreml hələ ki bu telefon danışığı ilə bağlı açıqlama verməyib. Xatırladaq ki, həmin tarixdə Finlandiya hava məkanına daxil olan və ölkənin Hərbi Hava Qüvvələri tərəfindən vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyən edilmişdi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/982\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Putin #Stubb #Finlandiya #Rusiya",
   "tg_caption": "🌐 Rusiya Prezidenti Vladimir Putin dekabrın 23-də Finlandiyanın hava məkanına daxil olan raketin texniki nasazlıq səbəbindən marşrutundan yayındığını və Rusiyaya məxsus olduğunu etiraf edib.\n\nFinlandiya Prezidentinin Administrasiyasının yaydığı məlumata görə, bu barədə Vladimir Putin həmkarı Aleksandr Stubb ilə baş tutan telefon danışığı zamanı danışıb. Stubb ötən həftə baş verən hadisənin təhlükəli xarakterini və Rusiyanın məsuliyyətini vurğulayıb, həmçinin belə halların bir daha təkrarlanmamalı olduğunu bildirib.\n\nFinlandiya rəhbəri ölkəsinin bundan sonra atacağı addımlarla bağlı qərarı həm milli səviyyədə, həm də Avropa İttifaqı və NATO müttəfiqləri ilə birlikdə qəbul edəcəyini qeyd edib. Kreml hələ ki telefon danışığına dair hər hansı məlumat yaymayıb.\n\nXatırladaq ki, dekabrın 23-də Finlandiya hava məkanına daxil olan və ölkənin Hərbi Hava Qüvvələri tərəfindən vurulan obyektin Rusiya istehsalı X-101 qanadlı raketi olduğu müəyyənləşd",
   "custom_source": "",
   "account": "rb",
@@ -819,11 +828,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-200540-03-r.jpg"
+  "cover": "20261228-200540-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/982",
+  "published_at": "2026-12-28T16:13:28.691291+00:00",
+  "instagram_id": "18126021491327139",
+  "permalink": "https://www.instagram.com/reel/Dhf54oTJYqh/"
  },
  {
   "created": "2026-12-28T16:09:33.567428+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Putin Finlandiya hava məkanına düşən raketin Rusiyaya məxsus olduğunu etiraf edib",
   "summary": "Rusiya Prezidenti Vladimir Putin Finlandiya hava məkanına daxil olan raketin texniki nasazlıq səbəbindən marşrutundan yayındığını bildirib. Bu barədə o, Finlandiya lideri Aleksandr Stubb ilə telefon danışığı zamanı danışıb.",
@@ -838,6 +852,10 @@
   "src_name": "APA",
   "id": "20261228-200540-03-r-st",
   "kind": "story",
-  "image": "posts/20261228-200540-03-r-st.jpg"
+  "image": "posts/20261228-200540-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T16:13:46.203622+00:00",
+  "instagram_id": "18255618754313311",
+  "permalink": ""
  }
 ]
