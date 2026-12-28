@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 14,
+  "count": 15,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1733,18 +1733,20 @@
   "source_title": "Hakerlər Fransanın Böyük Mason Lojasına kiberhücum edərək üzvlərin şəxsi məlumatlarını ələ keçiriblər.\n\nMəlumata görə, “",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "created": "2026-12-28T20:44:54.016978+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Salyanda keçirilən əməliyyat nəticəsində 4 nəfər həbs olunub",
   "summary": "Salyanda keçirilən əməliyyat zamanı dörd nəfər saxlanılıb. Onlardan iki kiloqrama yaxın narkotik vasitə aşkarlanıb və barələrində həbs qətimkan tədbiri seçilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Salyanda keçirilən əməliyyat nəticəsində 4 nəfər həbs olunub\n\nSalyanda həyata keçirilən tədbirlər çərçivəsində dörd nəfər saxlanılıb. Şübhəli şəxslərdən iki kiloqrama yaxın narkotik vasitə aşkarlanaraq götürülüb. Saxlanılan şəxslər barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Salyan #məhkəmə #əməliyyat #narkotik",
+  "caption": "Salyanda keçirilən əməliyyat nəticəsində 4 nəfər həbs olunub\n\nSalyanda həyata keçirilən tədbirlər çərçivəsində dörd nəfər saxlanılıb. Şübhəli şəxslərdən iki kiloqrama yaxın narkotik vasitə aşkarlanaraq götürülüb. Saxlanılan şəxslər barəsində məhkəmənin qərarı ilə həbs qətimkan tədbiri seçilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/990\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Salyan #məhkəmə #əməliyyat #narkotik",
   "tg_caption": "🚨 Salyan rayonunda keçirilən əməliyyat tədbirləri nəticəsində dörd nəfər saxlanılıb.\n\nSaxlanılan şəxslərdən ümumilikdə iki kiloqrama yaxın narkotik vasitə aşkarlanıb. Aparılan araşdırmalardan sonra onların barəsində həbs qətimkan tədbiri seçilib. Hüquq-mühafizə orqanları tərəfindən araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "",
@@ -1752,11 +1754,16 @@
   "src_name": "",
   "id": "20261229-003505-u-p",
   "kind": "post",
-  "image": "posts/20261229-003505-u-p.jpg"
+  "image": "posts/20261229-003505-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/990",
+  "published_at": "2026-12-28T20:45:41.797480+00:00",
+  "instagram_id": "18003801599833153",
+  "permalink": "https://www.instagram.com/p/DhgZE9vJHPU/"
  },
  {
   "created": "2026-12-28T20:44:54.016978+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Salyanda keçirilən əməliyyat nəticəsində 4 nəfər həbs olunub",
   "summary": "Salyanda keçirilən əməliyyat zamanı dörd nəfər saxlanılıb. Onlardan iki kiloqrama yaxın narkotik vasitə aşkarlanıb və barələrində həbs qətimkan tədbiri seçilib.",
@@ -1771,6 +1778,36 @@
   "src_name": "",
   "id": "20261229-003505-u-s",
   "kind": "story",
-  "image": "posts/20261229-003505-u-s.jpg"
+  "image": "posts/20261229-003505-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T20:45:52.646820+00:00",
+  "instagram_id": "18044318054899574",
+  "permalink": ""
+ },
+ {
+  "id": "20261229-004527-u",
+  "kind": "news",
+  "created": "2026-12-28T20:45:27.860748+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşyaları oğurlamaqda şübhəli bilinən iki nəfər saxlanılıb. Onların avtomobil qaçırdıqları da müəyyən edilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhQmsyx79hxak41SZvIUc8pTEwzuudAAKEtQACEOuZSamLr_jeGqtfPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşya",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşyaları oğurlamaqda şübhəli bilin",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
