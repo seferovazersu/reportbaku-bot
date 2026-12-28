@@ -1713,29 +1713,33 @@
   "id": "20261229-004444-u",
   "kind": "news",
   "created": "2026-12-28T20:44:44.553154+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Hakerlər Fransanın Böyük Mason Lojasına kiberhücum edərək üzvlərin şəxsi məlumatlarını ələ keçiriblər.\n\nMəlumata görə, “LunarisSec” adlı qrup 37 min sənədi ələ keçirib. Məlumatların özəl podratçı tərəfindən idarə olunan platformada saxlanıldığı bildirilir.\n\nMasonlar hadisə ilə bağlı polisə şikayət ediblər.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIhSWsyyORrS6G2YWU43R5dcReI8b-MAAJAM2sbEOuZSYVprs-A4L5pAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Fransanın Böyük Mason Lojası hədəfə alınıb",
+  "summary": "Kiberhücumçular Fransanın Böyük Mason Lojasının sisteminə sızaraq 37 min sənədi oğurlayıblar. Qurum bu insidentlə bağlı hüquq-mühafizə orqanlarına müraciət edib.",
+  "caption_text": "Fransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.",
+  "voiceover": "Fransanın Böyük Mason Lojası kiberhücuma uğrayıb. LunarisSec adlı qrup otuz yeddi min sənədi ələ keçirməyə müvəffəq olub. Sənədlərin xüsusi podratçı tərəfindən idarə olunan platformada saxlanıldığı bildirilir. Masonlar məsələ ilə əlaqədar polisə müraciət ünvanlayıblar.",
+  "hashtags": [
+   "#Fransa",
+   "#Kiberhücum",
+   "#Haker",
+   "#DünyaXəbərləri"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Hakerlər Fransanın Böyük Mason Lojasına kiberhücum edərək üzvlərin şəxsi məlumatlarını ələ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Hakerlər Fransanın Böyük Mason Lojasına kiberhücum edərək üzvlərin şəxsi məlumatlarını ələ keçiriblər.\n\nMəlumata görə, “",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "Fransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-28T20:44:54.016978+00:00",
@@ -1808,6 +1812,46 @@
   "source_title": "🚨 İsmayıllıda qaçırılan avtomobillə 3 mağazadan oğurluq edildi \n\n2 200 manat və digər əşyaları oğurlamaqda şübhəli bilin",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-28T20:46:18.939393+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Fransanın Böyük Mason Lojası hədəfə alınıb",
+  "summary": "Kiberhücumçular Fransanın Böyük Mason Lojasının sisteminə sızaraq 37 min sənədi oğurlayıblar. Qurum bu insidentlə bağlı hüquq-mühafizə orqanlarına müraciət edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Fransanın Böyük Mason Lojası hədəfə alınıb\n\nFransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Fransa #Kiberhücum #Haker #DünyaXəbərləri",
+  "tg_caption": "Fransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-004444-u-p",
+  "kind": "post",
+  "image": "posts/20261229-004444-u-p.jpg"
+ },
+ {
+  "created": "2026-12-28T20:46:18.939393+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Fransanın Böyük Mason Lojası hədəfə alınıb",
+  "summary": "Kiberhücumçular Fransanın Böyük Mason Lojasının sisteminə sızaraq 37 min sənədi oğurlayıblar. Qurum bu insidentlə bağlı hüquq-mühafizə orqanlarına müraciət edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Fransanın Böyük Mason Lojası hədəfə alınıb\n\nFransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Fransa #Kiberhücum #Haker #DünyaXəbərləri",
+  "tg_caption": "Fransanın Böyük Mason Lojası kiberhücuma məruz qalıb və nəticədə hakerlər təşkilat üzvlərinin konfidensial məlumatlarını əldə ediblər.\n\nVerilən xəbərə görə, “LunarisSec” adını daşıyan haker dəstəsi 37 min sənədi oğurlayıb. Həmin informasiyaların kənar podratçı tərəfindən idarə edilən bir platformada qorunduğu qeyd olunur.\n\nMasonlar baş verən insidentlə əlaqədar hüquq-mühafizə orqanlarına müraciət ediblər.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-004444-u-s",
+  "kind": "story",
+  "image": "posts/20261229-004444-u-s.jpg"
  }
 ]
