@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 8,
+  "count": 9,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1195,14 +1195,14 @@
  },
  {
   "created": "2026-12-28T17:12:12.867728+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Gəncənin Məhsəti qəsəbəsində sexdə baş verən partlayışda yaralananların vəziyyəti açıqlandı",
   "summary": "Gəncədə sexdəki partlayış zamanı xəsarət alan iki nəfər xəstəxanaya yerləşdirilib. Onların müalicəsi davam etdirilir, sağlamlıq durumları orta ağırdır.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Gəncənin Məhsəti qəsəbəsində sexdə baş verən partlayışda yaralananların vəziyyəti açıqlandı\n\nGəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər verir ki, 15:10 radələrindən başlayaraq 2 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Təcili tibbi yardım şöbəsinə hospitalizasiya olunub.\n\nÜz nahiyəsinin yanığı, bədənin bir neçə nahiyəsinin deşilmiş yarası diaqnozu təyin edilən pasiyentlərə zəruri tibbi xidmətlər göstərilib.\n\nHazırda müvafiq şöbədə onların müalicələri davam etdirilir, vəziyyətləri orta ağır qiymətləndirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #partlayış",
+  "caption": "Gəncənin Məhsəti qəsəbəsində sexdə baş verən partlayışda yaralananların vəziyyəti açıqlandı\n\nGəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər verir ki, 15:10 radələrindən başlayaraq 2 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Təcili tibbi yardım şöbəsinə hospitalizasiya olunub.\n\nÜz nahiyəsinin yanığı, bədənin bir neçə nahiyəsinin deşilmiş yarası diaqnozu təyin edilən pasiyentlərə zəruri tibbi xidmətlər göstərilib.\n\nHazırda müvafiq şöbədə onların müalicələri davam etdirilir, vəziyyətləri orta ağır qiymətləndirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/984\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Gəncə #partlayış",
   "tg_caption": "Gəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər verir ki, 15:10 radələrindən başlayaraq 2 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Təcili tibbi yardım şöbəsinə hospitalizasiya olunub.\n\nÜz nahiyəsinin yanığı, bədənin bir neçə nahiyəsinin deşilmiş yarası diaqnozu təyin edilən pasiyentlərə zəruri tibbi xidmətlər göstərilib.\n\nHazırda müvafiq şöbədə onların müalicələri davam etdirilir, vəziyyətləri orta ağır qiymətləndirilir.",
   "custom_source": "",
   "account": "rb",
@@ -1219,11 +1219,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-210800-u-r.jpg"
+  "cover": "20261228-210800-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/984",
+  "published_at": "2026-12-28T17:18:08.432523+00:00",
+  "instagram_id": "17956209603055696",
+  "permalink": "https://www.instagram.com/reel/DhgBRTLqbYd/"
  },
  {
   "created": "2026-12-28T17:12:12.867728+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Gəncənin Məhsəti qəsəbəsində sexdə baş verən partlayışda yaralananların vəziyyəti açıqlandı",
   "summary": "Gəncədə sexdəki partlayış zamanı xəsarət alan iki nəfər xəstəxanaya yerləşdirilib. Onların müalicəsi davam etdirilir, sağlamlıq durumları orta ağırdır.",
@@ -1238,6 +1243,10 @@
   "src_name": "",
   "id": "20261228-210800-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-210800-u-r-st.jpg"
+  "image": "posts/20261228-210800-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T17:18:37.597362+00:00",
+  "instagram_id": "17993724333108731",
+  "permalink": ""
  }
 ]
