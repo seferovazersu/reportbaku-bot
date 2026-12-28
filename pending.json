@@ -416,7 +416,12 @@
   "created": "2026-12-28T14:30:42.892274+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIg6Wsycrs7oB3QwCuQEcSU85hTN0tpAAKzMGsbEOuZSTRs7fqMQluSAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
@@ -442,7 +447,8 @@
   "source_title": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis əməkdaşı yaralanıb, yollar bağlanıb",
   "link": "https://xezerxeber.az/az/dunya/livanda-hizbullah-terefdarlari-ile-toqqusmalarda-8-polis-emekdasi-yaralanib-yollar-baglanib",
   "sensitive": true,
-  "card_id": 8421
+  "card_id": 8421,
+  "card_sent": true
  },
  {
   "id": "20261228-183042-02",
