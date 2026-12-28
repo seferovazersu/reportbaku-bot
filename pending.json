@@ -1400,20 +1400,15 @@
   "id": "20261228-215003-u",
   "kind": "news",
   "created": "2026-12-28T17:50:03.028553+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIhLmsyoUQdL6oNLA7oX5I9N1bEZsnuAAIyswACEOuZSWPgDz0e3PIzPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "summary": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "caption_text": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "voiceover": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
@@ -1422,6 +1417,59 @@
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-28T17:52:26.034575+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "summary": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-215003-u-r",
+  "kind": "reel",
+  "video": "20261228-215003-u-r.mp4",
+  "voiceover": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhLmsyoUQdL6oNLA7oX5I9N1bEZsnuAAIyswACEOuZSWPgDz0e3PIzPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261228-215003-u-r.jpg"
+ },
+ {
+  "created": "2026-12-28T17:52:26.034575+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "summary": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-215003-u-r-st",
+  "kind": "story",
+  "image": "posts/20261228-215003-u-r-st.jpg"
  }
 ]
