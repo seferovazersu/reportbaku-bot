@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 7,
+  "count": 8,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1073,7 +1073,7 @@
  },
  {
   "created": "2026-12-28T17:02:09.390157+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı-Quba yolunun Şabran hissəsində asfalt örtüyü dağılıb",
   "summary": "Bakı-Quba magistral yolunun Şabran rayonundan keçən hissəsində yol örtüyü dağılıb. Hadisə ilə əlaqədar sürücülərdən ehtiyatlı olmaları tələb olunur.",
@@ -1097,11 +1097,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-205953-u-r.jpg"
+  "cover": "20261228-205953-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T17:10:03.569537+00:00",
+  "instagram_id": "18101691614667709",
+  "permalink": "https://www.instagram.com/reel/DhgAUYmMW47/"
  },
  {
   "created": "2026-12-28T17:02:09.390157+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı-Quba yolunun Şabran hissəsində asfalt örtüyü dağılıb",
   "summary": "Bakı-Quba magistral yolunun Şabran rayonundan keçən hissəsində yol örtüyü dağılıb. Hadisə ilə əlaqədar sürücülərdən ehtiyatlı olmaları tələb olunur.",
@@ -1116,6 +1120,36 @@
   "src_name": "",
   "id": "20261228-205953-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-205953-u-r-st.jpg"
+  "image": "posts/20261228-205953-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T17:10:22.553866+00:00",
+  "instagram_id": "18130323797294007",
+  "permalink": ""
+ },
+ {
+  "id": "20261228-210800-u",
+  "kind": "news",
+  "created": "2026-12-28T17:08:00.947704+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Gəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər verir ki, 15:10 radələrindən başlayaraq 2 nəfər Gəncə Şəhər Birləşmiş Xəstəxanasının nəzdində olan Abbas Səhhət adına xəstəxananın Təcili tibbi yardım şöbəsinə hospitalizasiya olunub.\n\nÜz nahiyəsinin yanığı, bədənin bir neçə nahiyəsinin deşilmiş yarası diaqnozu təyin edilən pasiyentlərə zəruri tibbi xidmətlər göstərilib.\n\nHazırda müvafiq şöbədə onların müalicələri davam etdirilir, vəziyyətləri orta ağır qiymətləndirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhGWsylvbacvnuny6n1hNfAAFdJTfOeAAC_jFrGxDrmUkWPH0oFxEriwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Gəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"R",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Gəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər ver",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
