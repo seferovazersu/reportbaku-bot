@@ -5,7 +5,7 @@
   },
   "Oxu.az": {
     "url": "https://oxu.az/feed",
-    "state": "OK (195 təzə xəbər, HTTP 200)"
+    "state": "OK (196 təzə xəbər, HTTP 200)"
   },
   "Publika": {
     "url": "https://publika.az/rss/",
@@ -29,11 +29,11 @@
   },
   "Qafqazinfo": {
     "url": "https://qafqazinfo.az/rss",
-    "state": "OK (89 təzə xəbər, HTTP 200)"
+    "state": "OK (94 təzə xəbər, HTTP 200)"
   },
   "Xəzər Xəbər": {
     "url": "https://xezerxeber.az/rss",
-    "state": "OK (48 təzə xəbər, HTTP 301)"
+    "state": "OK (49 təzə xəbər, HTTP 301)"
   },
   "Haqqin.az": {
     "url": "https://haqqin.az/rss.xml",
@@ -57,11 +57,11 @@
   },
   "Baku.ws": {
     "url": "https://baku.ws/show-business",
-    "state": "0 xəbər linki tapıldı (qayda uyğun deyil və ya səhifə JavaScript ilə yüklənir)"
+    "state": "SƏHİFƏ AÇILMADI (HTTPError)"
   },
   "Baku TV": {
     "url": "https://baku.tv/rss",
-    "state": "OK (58 təzə xəbər, HTTP 200)"
+    "state": "OK (60 təzə xəbər, HTTP 200)"
   },
   "Daxili İşlər Nazirliyi": {
     "url": "https://t.me/s/polisazerbaycan",
