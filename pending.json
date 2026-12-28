@@ -238,10 +238,8 @@
   "date": "2026-12-28",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -862,28 +860,84 @@
   "id": "20261228-201625-u",
   "kind": "news",
   "created": "2026-12-28T16:16:25.675275+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün idarə etdiyi “Range Rover” döngədə əvvəlcə digər avtomobilə və səkiyə çırpılıb, daha sonra aşıb.\n\nHadisə zamanı ətrafdakı şəxslər sürücüyə kömək ediblər. Onun ağır xəsarət almadığı bildirilir.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü",
+  "summary": "Xəzər rayonunda qadın sürücünün idarəetməsindəki avtomobil döngədə qəzaya uğrayıb. Hadisə nəticəsində sürücünün ağır xəsarət almadığı bildirilib.",
+  "caption_text": "Xəzər rayonunda qadın sürücünün idarə etdiyi \"Range Rover\" markalı avtomobil döngədə hərəkətdə olarkən digər nəqliyyat vasitəsinə və səkiyə çırpılıb, daha sonra isə aşıb. Qəza baş verən zaman ərazi sakinləri sürücüyə dərhal yardım göstəriblər. İlkin məlumata əsasən, qəza nəticəsində sürücü ağır xəsarət almayıb.",
+  "voiceover": "Bakıda Range Rover markalı avtomobil aşaraq qəza törətdi. Xəzər rayonunda qadın sürücünün idarə etdiyi maşın döngədə digər avtomobilə və səkiyə çırpılaraq aşıb. Hadisə zamanı ətrafdakılar sürücüyə kömək ediblər və onun ağır xəsarət almadığı bildirilib.",
+  "hashtags": [
+   "#Bakı",
+   "#qəza",
+   "#RangeRover",
+   "#xəbərlər"
+  ],
+  "highlight": [
+   "Bakıda",
+   "Range Rover"
+  ],
+  "source_note": "",
+  "source_title": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün idarə etdiyi “Range Rover” döngə",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚨 Xəzər rayonunda \"Range Rover\" markalı avtomobilin iştirakı ilə yol-nəqliyyat hadisəsi baş verib.\n\nQadın sürücünün idarə etdiyi avtomobil döngədə hərəkətdə olarkən əvvəlcə başqa bir maşına, daha sonra isə səkiyə çırpılaraq aşıb. Hadisə şhidləri dərhal sürücünün köməyinə çatıblar. Yayılan məlumata görə, qəza zamanı xanım sürücü ağır xəsarət almayıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-28T16:26:00.971655+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü",
+  "summary": "Xəzər rayonunda qadın sürücünün idarəetməsindəki avtomobil döngədə qəzaya uğrayıb. Hadisə nəticəsində sürücünün ağır xəsarət almadığı bildirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü\n\nXəzər rayonunda qadın sürücünün idarə etdiyi \"Range Rover\" markalı avtomobil döngədə hərəkətdə olarkən digər nəqliyyat vasitəsinə və səkiyə çırpılıb, daha sonra isə aşıb. Qəza baş verən zaman ərazi sakinləri sürücüyə dərhal yardım göstəriblər. İlkin məlumata əsasən, qəza nəticəsində sürücü ağır xəsarət almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #RangeRover #xəbərlər",
+  "tg_caption": "🚨 Xəzər rayonunda \"Range Rover\" markalı avtomobilin iştirakı ilə yol-nəqliyyat hadisəsi baş verib.\n\nQadın sürücünün idarə etdiyi avtomobil döngədə hərəkətdə olarkən əvvəlcə başqa bir maşına, daha sonra isə səkiyə çırpılaraq aşıb. Hadisə şhidləri dərhal sürücünün köməyinə çatıblar. Yayılan məlumata görə, qəza zamanı xanım sürücü ağır xəsarət almayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-201625-u-r",
+  "kind": "reel",
+  "video": "20261228-201625-u-r.mp4",
+  "voiceover": "Bakıda Range Rover markalı avtomobil aşaraq qəza törətdi. Xəzər rayonunda qadın sürücünün idarə etdiyi maşın döngədə digər avtomobilə və səkiyə çırpılaraq aşıb. Hadisə zamanı ətrafdakılar sürücüyə kömək ediblər və onun ağır xəsarət almadığı bildirilib.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIhBmsyiwX_stkEw0FiJKAQO9LYHYepAAJ4sQACEOuZSUrOjaEmDVZlPQQ",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün id",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261228-201625-u-r.jpg"
+ },
+ {
+  "created": "2026-12-28T16:26:00.971655+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü",
+  "summary": "Xəzər rayonunda qadın sürücünün idarəetməsindəki avtomobil döngədə qəzaya uğrayıb. Hadisə nəticəsində sürücünün ağır xəsarət almadığı bildirilib.",
   "source_note": "",
-  "source_title": "🚘 Bakıda “Range Rover” aşdı: xanım sürücü qəzaya düşdü\n\nXəzər rayonunda xanım sürücünün idarə etdiyi “Range Rover” döngə",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü\n\nXəzər rayonunda qadın sürücünün idarə etdiyi \"Range Rover\" markalı avtomobil döngədə hərəkətdə olarkən digər nəqliyyat vasitəsinə və səkiyə çırpılıb, daha sonra isə aşıb. Qəza baş verən zaman ərazi sakinləri sürücüyə dərhal yardım göstəriblər. İlkin məlumata əsasən, qəza nəticəsində sürücü ağır xəsarət almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #RangeRover #xəbərlər",
+  "tg_caption": "🚨 Xəzər rayonunda \"Range Rover\" markalı avtomobilin iştirakı ilə yol-nəqliyyat hadisəsi baş verib.\n\nQadın sürücünün idarə etdiyi avtomobil döngədə hərəkətdə olarkən əvvəlcə başqa bir maşına, daha sonra isə səkiyə çırpılaraq aşıb. Hadisə şhidləri dərhal sürücünün köməyinə çatıblar. Yayılan məlumata görə, qəza zamanı xanım sürücü ağır xəsarət almayıb.",
+  "custom_source": "",
   "account": "rb",
-  "card_sent": true
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261228-201625-u-r-st",
+  "kind": "story",
+  "image": "posts/20261228-201625-u-r-st.jpg"
  }
 ]
