@@ -238,9 +238,9 @@
   "date": "2026-12-28",
   "warn80": false,
   "warn100": false,
-  "count": 7,
+  "count": 1,
   "by": {
-   "reel": 7
+   "reel": 1
   },
   "limit": 30
  },
@@ -414,14 +414,9 @@
   "id": "20261228-183042-01",
   "kind": "news",
   "created": "2026-12-28T14:30:42.892274+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIg6Wsycrs7oB3QwCuQEcSU85hTN0tpAAKzMGsbEOuZSTRs7fqMQluSAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "account": "bz",
   "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
@@ -448,7 +443,11 @@
   "link": "https://xezerxeber.az/az/dunya/livanda-hizbullah-terefdarlari-ile-toqqusmalarda-8-polis-emekdasi-yaralanib-yollar-baglanib",
   "sensitive": true,
   "card_id": 8421,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "raw_text": ""
  },
  {
   "id": "20261228-183042-02",
@@ -456,7 +455,12 @@
   "created": "2026-12-28T14:30:42.892274+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIg7msyc_yYtdwpIF4E7xfoP0czDWfIAAIrsAACEOuZSeeiU_FVUMAgPQQ",
+    "type": "video"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
@@ -480,7 +484,8 @@
   "source_title": "Göyçay-Bərgüşad yolunda təmir işlərinə başlanıldı -",
   "link": "https://metbuat.az/news/1569512/goycay-bergusad-esas-avtomobil-yolunda-temir-islerine-baslan.html",
   "sensitive": false,
-  "card_id": 8422
+  "card_id": 8422,
+  "card_sent": true
  },
  {
   "id": "20261228-183042-03",
@@ -488,7 +493,12 @@
   "created": "2026-12-28T14:30:42.892274+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIg7Wsyc_uqHIpeZxB23xjCGN8du5rTAAK9MGsbEOuZSR-_R-N8WKN8AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "account": "rb",
   "headline": "Əli Əsədov və Mixail Mişustin telefon danışığı aparıb",
@@ -512,6 +522,54 @@
   "source_title": "Асадов провел переговоры с Мишустиным по телефону: что обсудили",
   "link": "https://minval.az/news/124569243",
   "sensitive": false,
-  "card_id": 8423
+  "card_id": 8423,
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-28T14:36:57.849088+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
+  "summary": "Livanda baş verən etirazlar zamanı 8 polis əməkdaşı xəsarət alıb. Hadisələr səbəbindən əsas yollar bağlanıb, təhlükəsizlik qüvvələri gözyaşardıcı qaz tətbiq edib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/dunya/livanda-hizbullah-terefdarlari-ile-toqqusmalarda-8-polis-emekdasi-yaralanib-yollar-baglanib",
+  "sensitive": true,
+  "caption": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb\n\nLivanda Hizbullah tərəfdarlarının etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı xəsarət alıb. Beyrutda etirazçılardan birinin polisə qumbara atması nəticəsində yaralananlar olub. Hadisələr fonunda paytaxtda və ölkənin şərqindəki Bəqa bölgəsində əsas yollar bağlanıb, hüquq-mühafizə orqanları gözyaşardıcı qazdan istifadə ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb. Etirazlar hərbi rəhbərlərdən Məhəmməd Əli Şərəfin İsrailin zərbəsi nəticəsində öldürülməsindən sonra başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Livan #Hizbullah #Beyrut #Dünya",
+  "tg_caption": "🚨 Livanda Hizbullah tərəfdarlarının keçirdiyi etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı yaralanıb. Beyrutda aksiya iştirakçılarından birinin polisə qumbara atması nəticəsində xəsarət alanlar olub. Hadisələr səbəbindən paytaxtda və ölkənin şərqindəki Bəqa bölgəsində bir sıra əsas yollar bağlanıb. Təhlükəsizlik qüvvələri etirazçılara qarşı gözyaşardıcı qaz tətbiq ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb.\n\nEtirazlar Hizbullahın hərbi rəhbərlərindən Məhəmməd Əli Şərəfin İsrailin Beyrutun cənubuna endirdiyi hava zərbəsi nəticəsində öldürülməsindən sonrakı dəfn mərasimindən sonra yenidən başlayıb. Daha əvvəl tərəfdarların hava limanı yolundakı 18 saatlıq aksiyası 30-dan çox uçuşun ləğvinə səbəb olmuşdu. Hizbullahın İcraiyyə Şurasının rəhbəri Əli Dəamuş hökumətin qərarlarına qarşı etirazların davam edəcəyini bildirib. O, hökuməti ABŞ və İsrailin tələblərinə tabe olmaqda və Hizbullahı hədə",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Xəzər Xəbər",
+  "id": "20261228-183042-01-r",
+  "kind": "reel",
+  "video": "20261228-183042-01-r.mp4",
+  "voiceover": "Livanda Hizbullah tərəfdarlarının etirazları zamanı 8 polis əməkdaşı yaralanıb. Beyrutda etirazçılardan birinin polisə qumbara atması nəticəsində xəsarət alanlar olub. Hadisələr fonunda paytaxtda və Bəqa bölgəsində əsas yollar bağlanıb. Təhlükəsizlik qüvvələri gözyaşardıcı qazdan istifadə ediblər.",
+  "mood": "narahat",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIg6Wsycrs7oB3QwCuQEcSU85hTN0tpAAKzMGsbEOuZSTRs7fqMQluSAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261228-183042-01-r.jpg"
+ },
+ {
+  "created": "2026-12-28T14:36:57.849088+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
+  "summary": "Livanda baş verən etirazlar zamanı 8 polis əməkdaşı xəsarət alıb. Hadisələr səbəbindən əsas yollar bağlanıb, təhlükəsizlik qüvvələri gözyaşardıcı qaz tətbiq edib.",
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "link": "https://xezerxeber.az/az/dunya/livanda-hizbullah-terefdarlari-ile-toqqusmalarda-8-polis-emekdasi-yaralanib-yollar-baglanib",
+  "sensitive": true,
+  "caption": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb\n\nLivanda Hizbullah tərəfdarlarının etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı xəsarət alıb. Beyrutda etirazçılardan birinin polisə qumbara atması nəticəsində yaralananlar olub. Hadisələr fonunda paytaxtda və ölkənin şərqindəki Bəqa bölgəsində əsas yollar bağlanıb, hüquq-mühafizə orqanları gözyaşardıcı qazdan istifadə ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb. Etirazlar hərbi rəhbərlərdən Məhəmməd Əli Şərəfin İsrailin zərbəsi nəticəsində öldürülməsindən sonra başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Livan #Hizbullah #Beyrut #Dünya",
+  "tg_caption": "🚨 Livanda Hizbullah tərəfdarlarının keçirdiyi etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı yaralanıb. Beyrutda aksiya iştirakçılarından birinin polisə qumbara atması nəticəsində xəsarət alanlar olub. Hadisələr səbəbindən paytaxtda və ölkənin şərqindəki Bəqa bölgəsində bir sıra əsas yollar bağlanıb. Təhlükəsizlik qüvvələri etirazçılara qarşı gözyaşardıcı qaz tətbiq ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb.\n\nEtirazlar Hizbullahın hərbi rəhbərlərindən Məhəmməd Əli Şərəfin İsrailin Beyrutun cənubuna endirdiyi hava zərbəsi nəticəsində öldürülməsindən sonrakı dəfn mərasimindən sonra yenidən başlayıb. Daha əvvəl tərəfdarların hava limanı yolundakı 18 saatlıq aksiyası 30-dan çox uçuşun ləğvinə səbəb olmuşdu. Hizbullahın İcraiyyə Şurasının rəhbəri Əli Dəamuş hökumətin qərarlarına qarşı etirazların davam edəcəyini bildirib. O, hökuməti ABŞ və İsrailin tələblərinə tabe olmaqda və Hizbullahı hədə",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Xəzər Xəbər",
+  "id": "20261228-183042-01-r-st",
+  "kind": "story",
+  "image": "posts/20261228-183042-01-r-st.jpg"
  }
 ]
