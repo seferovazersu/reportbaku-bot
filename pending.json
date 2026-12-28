@@ -1310,5 +1310,31 @@
   "published_at": "2026-12-28T17:33:18.550421+00:00",
   "instagram_id": "18097594796199683",
   "permalink": ""
+ },
+ {
+  "id": "20261228-213606-u",
+  "kind": "news",
+  "created": "2026-12-28T17:36:06.912485+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhJ2syndTZqBjyNCfOzHDjYpWLlXGRAALssgACEOuZSfVXioDBo7UaPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇮🇳 Hindistanda nazir dəsmalın gecikdirilməsinə görə mühafizəçini vurub",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
