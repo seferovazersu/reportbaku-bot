@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 13,
+  "count": 14,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -1603,14 +1603,14 @@
  },
  {
   "created": "2026-12-28T20:32:06.520854+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Balakən Rayon Xəstəxanasının şöbə müdiri Könül Mustafayeva vəfat edib",
   "summary": "Balakən Rayon Xəstəxanasının Terapiya şöbəsinin müdiri Könül Mustafayeva dünyasını dəyişib. Tibb müəssisəsinin əməkdaşı vəfat edib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Balakən Rayon Xəstəxanasının şöbə müdiri Könül Mustafayeva vəfat edib\n\nBalakən Rayon Xəstəxanasının Terapiya şöbəsinin müdiri Könül Mustafayeva vəfat edib. Tibb müəssisəsinin məsul əməkdaşının ölümü ilə bağlı məlumat yayılıb. Onun həyatını itirməsi xəstəxana kollektivi tərəfindən kədərlə qarşılanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Balakən #Xəstəxana #Həkim #Vəfat",
+  "caption": "Balakən Rayon Xəstəxanasının şöbə müdiri Könül Mustafayeva vəfat edib\n\nBalakən Rayon Xəstəxanasının Terapiya şöbəsinin müdiri Könül Mustafayeva vəfat edib. Tibb müəssisəsinin məsul əməkdaşının ölümü ilə bağlı məlumat yayılıb. Onun həyatını itirməsi xəstəxana kollektivi tərəfindən kədərlə qarşılanıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/989\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #Balakən #Xəstəxana #Həkim #Vəfat",
   "tg_caption": "🏥 Balakən Rayon Xəstəxanasının Terapiya şöbəsinin müdiri Könül Mustafayeva vəfat edib. Rayon xəstəxanasının tanınmış həkiminin ölümü tibb ictimaiyyətində kədərlə qarşılanıb. Mərhumun vəfat səbəbi ilə bağlı əlavə rəsmi məlumat verilməyib. Kollektiv onun yaxınlarına başsağlığı verib.",
   "custom_source": "",
   "account": "rb",
@@ -1618,11 +1618,16 @@
   "src_name": "",
   "id": "20261229-002446-u-p",
   "kind": "post",
-  "image": "posts/20261229-002446-u-p.jpg"
+  "image": "posts/20261229-002446-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/989",
+  "published_at": "2026-12-28T20:33:43.022842+00:00",
+  "instagram_id": "18116397569302593",
+  "permalink": "https://www.instagram.com/p/DhgXtUbvQs0/"
  },
  {
   "created": "2026-12-28T20:32:06.520854+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Balakən Rayon Xəstəxanasının şöbə müdiri Könül Mustafayeva vəfat edib",
   "summary": "Balakən Rayon Xəstəxanasının Terapiya şöbəsinin müdiri Könül Mustafayeva dünyasını dəyişib. Tibb müəssisəsinin əməkdaşı vəfat edib.",
@@ -1637,6 +1642,10 @@
   "src_name": "",
   "id": "20261229-002446-u-s",
   "kind": "story",
-  "image": "posts/20261229-002446-u-s.jpg"
+  "image": "posts/20261229-002446-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T20:33:29.506491+00:00",
+  "instagram_id": "17883543228568097",
+  "permalink": ""
  }
 ]
