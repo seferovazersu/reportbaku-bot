@@ -1395,5 +1395,31 @@
   "published_at": "2026-12-28T17:49:19.792240+00:00",
   "instagram_id": "18118179845167604",
   "permalink": ""
+ },
+ {
+  "id": "20261228-215003-u",
+  "kind": "news",
+  "created": "2026-12-28T17:50:03.028553+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhLmsyoUQdL6oNLA7oX5I9N1bEZsnuAAIyswACEOuZSWPgDz0e3PIzPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Putin Finlandiya səmasında \"X-101\" raketi ilə bağlı insidentin təfərrüatını açıqladı",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
