@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 3,
+  "count": 4,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -581,7 +581,7 @@
  },
  {
   "created": "2026-12-28T14:39:38.143742+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
   "summary": "Göyçay və Ucar rayonlarını birləşdirən 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir işlərinə start verilib. Layihə ümumilikdə 14 kəndi və 10 mindən çox əhalini əhatə edir.",
@@ -605,11 +605,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-183042-02-r.jpg"
+  "cover": "20261228-183042-02-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T15:30:37.132440+00:00",
+  "instagram_id": "18214869235371710",
+  "permalink": "https://www.instagram.com/reel/Dhf079uODdH/"
  },
  {
   "created": "2026-12-28T14:39:38.143742+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
   "summary": "Göyçay və Ucar rayonlarını birləşdirən 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir işlərinə start verilib. Layihə ümumilikdə 14 kəndi və 10 mindən çox əhalini əhatə edir.",
@@ -624,6 +628,10 @@
   "src_name": "Metbuat.az",
   "id": "20261228-183042-02-r-st",
   "kind": "story",
-  "image": "posts/20261228-183042-02-r-st.jpg"
+  "image": "posts/20261228-183042-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T15:29:00.501564+00:00",
+  "instagram_id": "18425694478089499",
+  "permalink": ""
  }
 ]
