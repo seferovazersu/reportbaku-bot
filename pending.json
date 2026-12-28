@@ -1150,6 +1150,34 @@
   "source_title": "Gəncənin Məhsəti qəsəbəsində sexdə partlayışda yaralananların vəziyyəti orta ağırdır.\n\n \"Report\"un Qərb bürosu xəbər ver",
   "link": "",
   "sensitive": false,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "id": "20261228-211116-u",
+  "kind": "news",
+  "created": "2026-12-28T17:11:16.970964+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhGmsyl7p43SnGp4t9pI5uaIy011WZAAIlsgACEOuZSb3PUnr0o9QzPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ermənistan Baş naziri Nikol Paşinyan balıq bişirib.",
+  "link": "",
+  "sensitive": false,
   "acc_asked": true
  }
 ]
