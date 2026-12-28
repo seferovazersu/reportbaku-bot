@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 6,
+  "count": 7,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -895,14 +895,14 @@
  },
  {
   "created": "2026-12-28T16:26:00.971655+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü",
   "summary": "Xəzər rayonunda qadın sürücünün idarəetməsindəki avtomobil döngədə qəzaya uğrayıb. Hadisə nəticəsində sürücünün ağır xəsarət almadığı bildirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü\n\nXəzər rayonunda qadın sürücünün idarə etdiyi \"Range Rover\" markalı avtomobil döngədə hərəkətdə olarkən digər nəqliyyat vasitəsinə və səkiyə çırpılıb, daha sonra isə aşıb. Qəza baş verən zaman ərazi sakinləri sürücüyə dərhal yardım göstəriblər. İlkin məlumata əsasən, qəza nəticəsində sürücü ağır xəsarət almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #RangeRover #xəbərlər",
+  "caption": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü\n\nXəzər rayonunda qadın sürücünün idarə etdiyi \"Range Rover\" markalı avtomobil döngədə hərəkətdə olarkən digər nəqliyyat vasitəsinə və səkiyə çırpılıb, daha sonra isə aşıb. Qəza baş verən zaman ərazi sakinləri sürücüyə dərhal yardım göstəriblər. İlkin məlumata əsasən, qəza nəticəsində sürücü ağır xəsarət almayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/983\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #qəza #RangeRover #xəbərlər",
   "tg_caption": "🚨 Xəzər rayonunda \"Range Rover\" markalı avtomobilin iştirakı ilə yol-nəqliyyat hadisəsi baş verib.\n\nQadın sürücünün idarə etdiyi avtomobil döngədə hərəkətdə olarkən əvvəlcə başqa bir maşına, daha sonra isə səkiyə çırpılaraq aşıb. Hadisə şhidləri dərhal sürücünün köməyinə çatıblar. Yayılan məlumata görə, qəza zamanı xanım sürücü ağır xəsarət almayıb.",
   "custom_source": "",
   "account": "rb",
@@ -919,11 +919,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261228-201625-u-r.jpg"
+  "cover": "20261228-201625-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/983",
+  "published_at": "2026-12-28T16:28:36.715733+00:00",
+  "instagram_id": "18136340776691422",
+  "permalink": "https://www.instagram.com/reel/Dhf7lg6OrhI/"
  },
  {
   "created": "2026-12-28T16:26:00.971655+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda Range Rover markalı avtomobil aşaraq qəza törөtdü",
   "summary": "Xəzər rayonunda qadın sürücünün idarəetməsindəki avtomobil döngədə qəzaya uğrayıb. Hadisə nəticəsində sürücünün ağır xəsarət almadığı bildirilib.",
@@ -938,6 +943,36 @@
   "src_name": "",
   "id": "20261228-201625-u-r-st",
   "kind": "story",
-  "image": "posts/20261228-201625-u-r-st.jpg"
+  "image": "posts/20261228-201625-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T16:28:50.228827+00:00",
+  "instagram_id": "18219997009368155",
+  "permalink": ""
+ },
+ {
+  "id": "20261228-202854-u",
+  "kind": "news",
+  "created": "2026-12-28T16:28:54.055417+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhDGsyjebj6RZR4I86Q88eikxBRb2QAAKssQACEOuZScqXBjM-sj62PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı-Quba yolunun Şabran ərazisində yol örtüyü dağılıb",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
