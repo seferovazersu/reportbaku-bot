@@ -238,10 +238,8 @@
   "date": "2026-12-28",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -407,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 2,
+  "count": 3,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -453,14 +451,9 @@
   "id": "20261228-183042-02",
   "kind": "news",
   "created": "2026-12-28T14:30:42.892274+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIg7msyc_yYtdwpIF4E7xfoP0czDWfIAAIrsAACEOuZSeeiU_FVUMAgPQQ",
-    "type": "video"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "account": "bz",
   "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
@@ -485,7 +478,12 @@
   "link": "https://metbuat.az/news/1569512/goycay-bergusad-esas-avtomobil-yolunda-temir-islerine-baslan.html",
   "sensitive": false,
   "card_id": 8422,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "raw_text": ""
  },
  {
   "id": "20261228-183042-03",
@@ -527,14 +525,14 @@
  },
  {
   "created": "2026-12-28T14:36:57.849088+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
   "summary": "Livanda baş verən etirazlar zamanı 8 polis əməkdaşı xəsarət alıb. Hadisələr səbəbindən əsas yollar bağlanıb, təhlükəsizlik qüvvələri gözyaşardıcı qaz tətbiq edib.",
   "source_note": "Mənbə: Xəzər Xəbər",
   "link": "https://xezerxeber.az/az/dunya/livanda-hizbullah-terefdarlari-ile-toqqusmalarda-8-polis-emekdasi-yaralanib-yollar-baglanib",
   "sensitive": true,
-  "caption": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb\n\nLivanda Hizbullah tərəfdarlarının etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı xəsarət alıb. Beyrutda etirazçılardan birinin polisə qumbara atması nəticəsində yaralananlar olub. Hadisələr fonunda paytaxtda və ölkənin şərqindəki Bəqa bölgəsində əsas yollar bağlanıb, hüquq-mühafizə orqanları gözyaşardıcı qazdan istifadə ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb. Etirazlar hərbi rəhbərlərdən Məhəmməd Əli Şərəfin İsrailin zərbəsi nəticəsində öldürülməsindən sonra başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Livan #Hizbullah #Beyrut #Dünya",
+  "caption": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb\n\nLivanda Hizbullah tərəfdarlarının etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı xəsarət alıb. Beyrutda etirazçılardan birinin polisə qumbara atması nəticəsində yaralananlar olub. Hadisələr fonunda paytaxtda və ölkənin şərqindəki Bəqa bölgəsində əsas yollar bağlanıb, hüquq-mühafizə orqanları gözyaşardıcı qazdan istifadə ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb. Etirazlar hərbi rəhbərlərdən Məhəmməd Əli Şərəfin İsrailin zərbəsi nəticəsində öldürülməsindən sonra başlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/980\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Livan #Hizbullah #Beyrut #Dünya",
   "tg_caption": "🚨 Livanda Hizbullah tərəfdarlarının keçirdiyi etiraz aksiyaları zamanı daxili təhlükəsizlik qüvvələrinin 8 əməkdaşı yaralanıb. Beyrutda aksiya iştirakçılarından birinin polisə qumbara atması nəticəsində xəsarət alanlar olub. Hadisələr səbəbindən paytaxtda və ölkənin şərqindəki Bəqa bölgəsində bir sıra əsas yollar bağlanıb. Təhlükəsizlik qüvvələri etirazçılara qarşı gözyaşardıcı qaz tətbiq ediblər. Ordunun müdaxiləsindən sonra hava limanına gedən yol açılıb.\n\nEtirazlar Hizbullahın hərbi rəhbərlərindən Məhəmməd Əli Şərəfin İsrailin Beyrutun cənubuna endirdiyi hava zərbəsi nəticəsində öldürülməsindən sonrakı dəfn mərasimindən sonra yenidən başlayıb. Daha əvvəl tərəfdarların hava limanı yolundakı 18 saatlıq aksiyası 30-dan çox uçuşun ləğvinə səbəb olmuşdu. Hizbullahın İcraiyyə Şurasının rəhbəri Əli Dəamuş hökumətin qərarlarına qarşı etirazların davam edəcəyini bildirib. O, hökuməti ABŞ və İsrailin tələblərinə tabe olmaqda və Hizbullahı hədə",
   "custom_source": "",
   "account": "bz",
@@ -551,11 +549,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261228-183042-01-r.jpg"
+  "cover": "20261228-183042-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/980",
+  "published_at": "2026-12-28T14:39:12.823579+00:00",
+  "instagram_id": "18120049370272336",
+  "permalink": "https://www.instagram.com/reel/DhfvFgYhyA7/"
  },
  {
   "created": "2026-12-28T14:36:57.849088+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Livanda Hizbullah tərəfdarları ilə toqquşmalarda 8 polis yaralanıb",
   "summary": "Livanda baş verən etirazlar zamanı 8 polis əməkdaşı xəsarət alıb. Hadisələr səbəbindən əsas yollar bağlanıb, təhlükəsizlik qüvvələri gözyaşardıcı qaz tətbiq edib.",
@@ -570,6 +573,57 @@
   "src_name": "Xəzər Xəbər",
   "id": "20261228-183042-01-r-st",
   "kind": "story",
-  "image": "posts/20261228-183042-01-r-st.jpg"
+  "image": "posts/20261228-183042-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-28T14:39:34.251474+00:00",
+  "instagram_id": "17919945294393974",
+  "permalink": ""
+ },
+ {
+  "created": "2026-12-28T14:39:38.143742+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
+  "summary": "Göyçay və Ucar rayonlarını birləşdirən 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir işlərinə start verilib. Layihə ümumilikdə 14 kəndi və 10 mindən çox əhalini əhatə edir.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569512/goycay-bergusad-esas-avtomobil-yolunda-temir-islerine-baslan.html",
+  "sensitive": false,
+  "caption": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb\n\nGöyçay rayonunda istismara yararsız vəziyyətdə olan 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb. Sözügedən yol Bakı-Şamaxı-Yevlax və Bakı-Ələt-Qazax-Gürcüstan dövlət sərhədi avtomobil yollarını birləşdirən əsas alternativ marşrutlardandır. Eyni zamanda, bu yol Göyçay və Ucar rayonlarının 14 kəndinin mərkəzi ilə nəqliyyat əlaqəsini təmin edir və ərazidə 10 mindən çox əhali yaşayır. AAYDA-nın rəsmisi Anar Nəcəfli bildirib ki, respublika əhəmiyyətli bu yolda orta təmir işləri həyata keçirilir. İşlər çərçivəsində istismar müddəti aşmış asfalt-beton örtüyü frezlənərək yenisi ilə əvəz olunur. Məqsəd yol örtüyünün keyfiyyətini yüksəltmək, hərəkət təhlükəsizliyini artırmaq və sürücülərin rahat gediş-gəlişini təmin etməkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Göyçay #Bərgüşad #YolTəmiri #AAYDA",
+  "tg_caption": "🚗 Göyçay rayonunda uzun müddətdir təmirsiz qalan və hərəkəti çətinləşdirən Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb.\n\nÜmumi uzunluğu 18 kilometr olan bu yol Bakı-Şamaxı-Yevlax və Bakı-Ələt-Qazax-Gürcüstan dövlət sərhədi magistrallarını birləşdirən əsas alternativ marşrutlardandır. Eyni zamanda, marşrut Göyçay və Ucar rayonlarının bir neçə kəndinin rayon mərkəzi ilə əlaqəsini təmin edir.\n\nAAYDA-nın İctimaiyyətlə əlaqələr və kommunikasiya departamentinin müdiri Anar Nəcəfli bildirib ki, respublika əhəmiyyətli yolda orta təmir işləri həyata keçirilir: \"Təmir işləri çərçivəsində istismar müddəti aşmış və bərpaya ehtiyacı olan yol hissələrinin mövcud asfalt-beton örtüyü frezlənərək yenisi ilə əvəz olunur\".\n\nQeyd edək ki, təmir edilən yol ümumilikdə 14 kəndi əhatə edir. Bunların 12-si Göyçay, 2-si isə Ucar rayonunun payına düşür. Yolun əhatə dairəsində 10 mindən çox sakin yaşayır.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Metbuat.az",
+  "id": "20261228-183042-02-r",
+  "kind": "reel",
+  "video": "20261228-183042-02-r.mp4",
+  "voiceover": "Göyçay rayonunda istismara yararsız vəziyyətdə olan 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir işlərinə başlanılıb. Yol Bakı-Şamaxı-Yevlax və Bakı-Ələt-Qazax-Gürcüstan dövlət sərhədi magistrallarını birləşdirən əsas alternativ marşrutlardandır. Layihə Göyçay və Ucar rayonlarının 14 kəndini və 10 mindən çox əhalini əhatə edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIg7msyc_yYtdwpIF4E7xfoP0czDWfIAAIrsAACEOuZSeeiU_FVUMAgPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261228-183042-02-r.jpg"
+ },
+ {
+  "created": "2026-12-28T14:39:38.143742+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb",
+  "summary": "Göyçay və Ucar rayonlarını birləşdirən 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir işlərinə start verilib. Layihə ümumilikdə 14 kəndi və 10 mindən çox əhalini əhatə edir.",
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569512/goycay-bergusad-esas-avtomobil-yolunda-temir-islerine-baslan.html",
+  "sensitive": false,
+  "caption": "Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb\n\nGöyçay rayonunda istismara yararsız vəziyyətdə olan 18 kilometrlik Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb. Sözügedən yol Bakı-Şamaxı-Yevlax və Bakı-Ələt-Qazax-Gürcüstan dövlət sərhədi avtomobil yollarını birləşdirən əsas alternativ marşrutlardandır. Eyni zamanda, bu yol Göyçay və Ucar rayonlarının 14 kəndinin mərkəzi ilə nəqliyyat əlaqəsini təmin edir və ərazidə 10 mindən çox əhali yaşayır. AAYDA-nın rəsmisi Anar Nəcəfli bildirib ki, respublika əhəmiyyətli bu yolda orta təmir işləri həyata keçirilir. İşlər çərçivəsində istismar müddəti aşmış asfalt-beton örtüyü frezlənərək yenisi ilə əvəz olunur. Məqsəd yol örtüyünün keyfiyyətini yüksəltmək, hərəkət təhlükəsizliyini artırmaq və sürücülərin rahat gediş-gəlişini təmin etməkdir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Göyçay #Bərgüşad #YolTəmiri #AAYDA",
+  "tg_caption": "🚗 Göyçay rayonunda uzun müddətdir təmirsiz qalan və hərəkəti çətinləşdirən Göyçay-Bərgüşad avtomobil yolunda təmir-bərpa işlərinə başlanılıb.\n\nÜmumi uzunluğu 18 kilometr olan bu yol Bakı-Şamaxı-Yevlax və Bakı-Ələt-Qazax-Gürcüstan dövlət sərhədi magistrallarını birləşdirən əsas alternativ marşrutlardandır. Eyni zamanda, marşrut Göyçay və Ucar rayonlarının bir neçə kəndinin rayon mərkəzi ilə əlaqəsini təmin edir.\n\nAAYDA-nın İctimaiyyətlə əlaqələr və kommunikasiya departamentinin müdiri Anar Nəcəfli bildirib ki, respublika əhəmiyyətli yolda orta təmir işləri həyata keçirilir: \"Təmir işləri çərçivəsində istismar müddəti aşmış və bərpaya ehtiyacı olan yol hissələrinin mövcud asfalt-beton örtüyü frezlənərək yenisi ilə əvəz olunur\".\n\nQeyd edək ki, təmir edilən yol ümumilikdə 14 kəndi əhatə edir. Bunların 12-si Göyçay, 2-si isə Ucar rayonunun payına düşür. Yolun əhatə dairəsində 10 mindən çox sakin yaşayır.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Metbuat.az",
+  "id": "20261228-183042-02-r-st",
+  "kind": "story",
+  "image": "posts/20261228-183042-02-r-st.jpg"
  }
 ]
