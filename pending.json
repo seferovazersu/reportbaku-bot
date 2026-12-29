@@ -5197,7 +5197,7 @@
  {
   "id": "gr-d32efcf1f0bbff2a9d04cee5-s",
   "created": "2026-12-29T20:20:51.755979+00:00",
-  "status": "pending",
+  "status": "published",
   "account": "bz",
   "headline": "Bakıda ən sevdiyiniz məkan hansıdır?",
   "summary": "Köhnə Bakı Müasir Bakı Təbiət",
@@ -5211,6 +5211,10 @@
   "link": "",
   "voiceover": "",
   "kind": "story",
-  "image": "posts/gr-d32efcf1f0bbff2a9d04cee5-s.jpg"
+  "image": "posts/gr-d32efcf1f0bbff2a9d04cee5-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T20:25:05.713381+00:00",
+  "instagram_id": "18138910648740308",
+  "permalink": ""
  }
 ]
