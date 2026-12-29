@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 28,
+  "count": 29,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3085,14 +3085,14 @@
  },
  {
   "created": "2026-12-29T11:54:03.035368+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Səhiyyə Nazirliyi Natiq Cavadlının ölüm səbəbini açıqladı",
   "summary": "Səhiyyə Nazirliyi Bakı İstintaq Təcridxanasında vəfat edən Natiq Cavadlının ölüm səbəbinin kəskin miokard infarktı olduğunu açıqlayıb.",
   "source_note": "Mənbə: Publika, Qafqazinfo, APA",
   "link": "https://publika.az/news/nida_xeber/655380.html",
   "sensitive": true,
-  "caption": "Səhiyyə Nazirliyi Natiq Cavadlının ölüm səbəbini açıqladı\n\nSəhiyyə Nazirliyi Bakı İstintaq Təcridxanasında dünyasını dəyişən Natiq Cavadlının ölüm səbəbi ilə bağlı açıqlama yayıb. Qurumdan bildirilib ki, dekabrın 21-də Sabunçu Rayon Prokurorluğunun qərarına əsasən mərhumun meyiti məhkəmə-tibbi ekspertizasından keçirilib.\n\nMüayinələrin nəticələrinə görə, N.Cavadlının ölümünə sol mədəciyin ön divarının kəskin miokard infarktı səbəb olub. Ekspertiza bu halın tac arteriyalarının stenozlaşan aterosklerozu və diffuz xırdaocaqlı kardioskleroz fonunda yarandığını müəyyənləşdirib. Həmçinin bədənində heç bir xəsarət izinin tapılmadığı qeyd olunub.\n\nHadisə günü onlarda döş qəfəsində ağrı, soyuq tər və təzyiqin enməsi kimi əlamətlər müşahidə edilib, EKQ müayinəsində infarkt dəyişiklikləri aşkarlanıb. Təcili tibbi yardım göstərilməsinə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb. Xatırladaq ki, o, 2024-cü ilin dekabrında qaçaqmalçılıq ittihamı ilə həbs edilmişdi.\n\nMənbə: Publika, Qafqazinfo, APA\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Səhiyyə Nazirliyi Natiq Cavadlının ölüm səbəbini açıqladı\n\nSəhiyyə Nazirliyi Bakı İstintaq Təcridxanasında dünyasını dəyişən Natiq Cavadlının ölüm səbəbi ilə bağlı açıqlama yayıb. Qurumdan bildirilib ki, dekabrın 21-də Sabunçu Rayon Prokurorluğunun qərarına əsasən mərhumun meyiti məhkəmə-tibbi ekspertizasından keçirilib.\n\nMüayinələrin nəticələrinə görə, N.Cavadlının ölümünə sol mədəciyin ön divarının kəskin miokard infarktı səbəb olub. Ekspertiza bu halın tac arteriyalarının stenozlaşan aterosklerozu və diffuz xırdaocaqlı kardioskleroz fonunda yarandığını müəyyənləşdirib. Həmçinin bədənində heç bir xəsarət izinin tapılmadığı qeyd olunub.\n\nHadisə günü onlarda döş qəfəsində ağrı, soyuq tər və təzyiqin enməsi kimi əlamətlər müşahidə edilib, EKQ müayinəsində infarkt dəyişiklikləri aşkarlanıb. Təcili tibbi yardım göstərilməsinə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb. Xatırladaq ki, o, 2024-cü ilin dekabrında qaçaqmalçılıq ittihamı ilə həbs edilmişdi.\n\nMənbə: Publika, Qafqazinfo, APA\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1008",
   "tg_caption": "Səhiyyə Nazirliyi Natiq Cavadlının ölüm səbəbini açıqladı\n\nSəhiyyə Nazirliyi Bakı İstintaq Təcridxanasında dünyasını dəyişən Natiq Cavadlının ölüm səbəbi ilə bağlı açıqlama yayıb. Qurumdan bildirilib ki, dekabrın 21-də Sabunçu Rayon Prokurorluğunun qərarına əsasən mərhumun meyiti məhkəmə-tibbi ekspertizasından keçirilib.\n\nMüayinələrin nəticələrinə görə, N.Cavadlının ölümünə sol mədəciyin ön divarının kəskin miokard infarktı səbəb olub. Ekspertiza bu halın tac arteriyalarının stenozlaşan aterosklerozu və diffuz xırdaocaqlı kardioskleroz fonunda yarandığını müəyyənləşdirib. Həmçinin bədənində heç bir xəsarət izinin tapılmadığı qeyd olunub.\n\nHadisə günü onlarda döş qəfəsində ağrı, soyuq tər və təzyiqin enməsi kimi əlamətlər müşahidə edilib, EKQ müayinəsində infarkt dəyişiklikləri aşkarlanıb. Təcili tibbi yardım göstərilməsinə baxmayaraq, onun həyatını xilas etmək mümkün olmayıb. Xatırladaq ki, o, 2024-cü ilin dekabrında qaçaqmalçılıq ittihamı ilə həbs edilmişdi.",
   "custom_source": "Mənbə: Publika, Qafqazinfo, APA",
   "account": "rb",
@@ -3107,11 +3107,16 @@
   "src_name": "Publika, Qafqazinfo, APA",
   "id": "tr-1006b827d0175853681d-rb-p",
   "kind": "post",
-  "image": "posts/tr-1006b827d0175853681d-rb-p.jpg"
+  "image": "posts/tr-1006b827d0175853681d-rb-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1008",
+  "published_at": "2026-12-29T11:54:35.476772+00:00",
+  "instagram_id": "17869171995693604",
+  "permalink": "https://www.instagram.com/p/DhiBGMjBsbw/"
  },
  {
   "created": "2026-12-29T11:54:03.035368+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Səhiyyə Nazirliyi Natiq Cavadlının ölüm səbəbini açıqladı",
   "summary": "Səhiyyə Nazirliyi Bakı İstintaq Təcridxanasında vəfat edən Natiq Cavadlının ölüm səbəbinin kəskin miokard infarktı olduğunu açıqlayıb.",
@@ -3133,6 +3138,10 @@
   "src_name": "Publika, Qafqazinfo, APA",
   "id": "tr-1006b827d0175853681d-rb-s",
   "kind": "story",
-  "image": "posts/tr-1006b827d0175853681d-rb-s.jpg"
+  "image": "posts/tr-1006b827d0175853681d-rb-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T11:54:44.848836+00:00",
+  "instagram_id": "17933832315439188",
+  "permalink": ""
  }
 ]
