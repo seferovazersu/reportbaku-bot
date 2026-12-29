@@ -491,7 +491,9 @@ def send_touch_messages(touched):
             n=len(e.get("media",[]))
             rows=kb_rows(e["id"],sum(m["type"]=="video" for m in e["media"]),
                          sum(m["type"]=="photo" for m in e["media"]))
-            text=("🚀 TREND QARALAMASI | "+label+"\n"+e["raw_text"][:1000]+
+            text=("🚀 TREND QARALAMASI | "+label+"\n"+
+                  (e["headline"]+"\n\n" if e.get("trend_expanded") else "")+
+                  e["raw_text"][:1200 if e.get("trend_expanded") else 1000]+
                   "\n\n"+e["source_note"]+"\n"+e["link"]+
                   f"\n\n{n} media. İcazəli foto/video varsa bu karta Reply ilə göndər. "
                   "Mediasız da hazırlamaq olar (illüstrativ fon). Faktları yoxla; son paylaşım ayrıca.")
@@ -812,6 +814,8 @@ def send_manual_pack(post):
         if path and os.path.exists(path):
             _tg_send_file(meth, field, path, {"chat_id": TG_CHAT, "caption": (head + cap)[:1000],
                                               "reply_markup": json.dumps(kb)})
+            if post.get("trend_expanded") and len(head+cap)>1000:
+                tg("sendMessage", {"chat_id": TG_CHAT, "text": "📝 Tam paylaşım mətni:\n\n"+cap})
             if post.get("kind") == "reel" and post.get("cover"):
                 cov = os.path.join("videos_out", post["cover"])
                 if os.path.exists(cov):

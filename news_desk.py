@@ -670,8 +670,11 @@ def handle(message):
 def main():
     global SMART_REQUESTS
     SMART_REQUESTS = 0
-    from trend_cards import SEEN as TREND_SEEN
+    from trend_cards import SEEN as TREND_SEEN, EXPANDED_SEEN
     TREND_SEEN.clear()
+    EXPANDED_SEEN.clear()
+    import trend_expand
+    trend_expand.REQUESTS = 0
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", TOKEN):
         raise ValueError("NEWS_DESK_TOKEN missing or invalid")
     if not re.fullmatch(r"[1-9]\d*", ADMIN):
