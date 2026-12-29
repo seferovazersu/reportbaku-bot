@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 29,
+  "count": 30,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3178,14 +3178,14 @@
  },
  {
   "created": "2026-12-29T12:06:11.855985+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "Azərbaycanda qrip əleyhinə peyvənd olunanların sayı açıqlandı",
   "summary": "23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyindəki tibb müəssisələrində minlərlə vətəndaş peyvənd olunub. Proses ölkə üzrə davam etdirilir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanda qrip əleyhinə peyvənd olunanların sayı açıqlandı\n\nAzərbaycanda 23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində olan tibb müəssisələrində ümumilikdə 29,831 nəfər qrip əleyhinə peyvənd olunub. Bu barədə Tibbi Ərazi Bölmələrini İdarəetmə Birliyindən bildirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #TƏBİB #qrip #peyvənd",
+  "caption": "Azərbaycanda qrip əleyhinə peyvənd olunanların sayı açıqlandı\n\nAzərbaycanda 23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində olan tibb müəssisələrində ümumilikdə 29,831 nəfər qrip əleyhinə peyvənd olunub. Bu barədə Tibbi Ərazi Bölmələrini İdarəetmə Birliyindən bildirilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1010\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #TƏBİB #qrip #peyvənd",
   "tg_caption": "🏥 Azərbaycanda qrip əleyhinə peyvəndlənmə prosesi ilə bağlı rəsmi rəqəmlər açıqlanıb.\n\n23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində fəaliyyət göstərən tibb müəssisələrində ümumilikdə 29,831 nəfər qripə qarşı peyvənd olunub. Bu barədə qurumdan məlumat verilib. Vətəndaşların sağlamlığının qorunması məqsədilə həyata keçirilən immunizasiya tədbirləri davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -3193,7 +3193,12 @@
   "src_name": "",
   "id": "20261229-160352-u-p",
   "kind": "post",
-  "image": "posts/20261229-160352-u-p.jpg"
+  "image": "posts/20261229-160352-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1010",
+  "published_at": "2026-12-29T12:06:41.522196+00:00",
+  "instagram_id": "18363274315175729",
+  "permalink": "https://www.instagram.com/p/DhiCehbtgwE/"
  },
  {
   "created": "2026-12-29T12:06:11.855985+00:00",
