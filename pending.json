@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 38,
+  "count": 40,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -4415,14 +4415,14 @@
  },
  {
   "created": "2026-12-29T18:02:04.624913+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Rafael Ağayev Karate Federasiyasının vitse-prezidenti təyin olunub",
   "summary": "Tanınmış karateçi Rafael Ağayev Azərbaycan Karate Federasiyasının vitse-prezidenti postuna gətirilib. İdmançı sosial şəbəkə hesabında bu barədə paylaşım edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Rafael Ağayev Karate Federasiyasının vitse-prezidenti təyin olunub\n\n📣📣📣 Azərbaycanın tanınmış karateçisi Rafael Ağayev Azərbaycan Karate Federasiyasının vitse-prezidenti vəzifəsinə təyin olunub.\n\nİdmançı bu barədə öz sosial media hesabında paylaşım edib.\n\nO, göstərilən etimada görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban Əliyevaya təşəkkürünü bildirib, üzərinə düşən vəzifəni layiqincə yerinə yetirəcəyini qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #RafaelAgayev #Karate #Federasiya",
+  "caption": "Rafael Ağayev Karate Federasiyasının vitse-prezidenti təyin olunub\n\n📣📣📣 Azərbaycanın tanınmış karateçisi Rafael Ağayev Azərbaycan Karate Federasiyasının vitse-prezidenti vəzifəsinə təyin olunub.\n\nİdmançı bu barədə öz sosial media hesabında paylaşım edib.\n\nO, göstərilən etimada görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban Əliyevaya təşəkkürünü bildirib, üzərinə düşən vəzifəni layiqincə yerinə yetirəcəyini qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1019\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #RafaelAgayev #Karate #Federasiya",
   "tg_caption": "📣📣📣 Azərbaycanın tanınmış karateçisi Rafael Ağayev Azərbaycan Karate Federasiyasının vitse-prezidenti vəzifəsinə təyin olunub.\n\nİdmançı bu barədə öz sosial media hesabında paylaşım edib.\n\nO, göstərilən etimada görə Prezident İlham Əliyevə və Birinci vitse-prezident Mehriban Əliyevaya təşəkkürünü bildirib, üzərinə düşən vəzifəni layiqincə yerinə yetirəcəyini qeyd edib.",
   "custom_source": "",
   "account": "rb",
@@ -4439,11 +4439,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-220005-u-r.jpg"
+  "cover": "20261229-220005-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1019",
+  "published_at": "2026-12-29T18:05:38.749480+00:00",
+  "instagram_id": "18516887950100570",
+  "permalink": "https://www.instagram.com/reel/DhirfXXvn4A/"
  },
  {
   "created": "2026-12-29T18:02:04.624913+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Rafael Ağayev Karate Federasiyasının vitse-prezidenti təyin olunub",
   "summary": "Tanınmış karateçi Rafael Ağayev Azərbaycan Karate Federasiyasının vitse-prezidenti postuna gətirilib. İdmançı sosial şəbəkə hesabında bu barədə paylaşım edib.",
@@ -4458,18 +4463,22 @@
   "src_name": "",
   "id": "20261229-220005-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-220005-u-r-st.jpg"
+  "image": "posts/20261229-220005-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T18:05:52.252425+00:00",
+  "instagram_id": "18107030912394584",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T18:03:16.451794+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Britaniya ABŞ-nin Kubaya zərbələrini əsaslandıracaq sübuta malik deyil",
   "summary": "Britaniyanın BMT-dəki daimi nümayəndəsi Sara Makintoş ölkəsinin ABŞ-nin Kubaya hərbi zərbələrini əsaslandıracaq sübutlara malik olmadığını bildirib. O, Londonun hərbi əməliyyatdan narahat olduğunu və problemlərin hərbi yolla həll edilə bilməyəcəyini vurğulayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Britaniya ABŞ-nin Kubaya zərbələrini əsaslandıracaq sübuta malik deyil\n\n⚡️💬Britaniya beynəlxalq hüquq baxımından ABŞ-nin Kubaya hərbi zərbələrini əsaslandıracaq sübutlara malik deyil.\n\n\"Report\" \"Sky News\"a istinadən xəbər verir ki, bunu ölkənin BMT-dəki daimi nümayəndəsi Sara Makintoş BMT Təhlükəsizlik Şurasının iclasında bildirib.\n\nDiplomat qeyd edib ki, London Amerikanın Kubaya qarşı hərbi əməliyyatından narahatdır və beynəlxalq hüquqa riayət olunmasının vacibliyini vurğulayıb.\n\nOnun sözlərinə görə, Kubanın problemlərini hərbi yolla həll etmək mümkün deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Britaniya #ABS #Kuba #BMT",
+  "caption": "Britaniya ABŞ-nin Kubaya zərbələrini əsaslandıracaq sübuta malik deyil\n\n⚡️💬Britaniya beynəlxalq hüquq baxımından ABŞ-nin Kubaya hərbi zərbələrini əsaslandıracaq sübutlara malik deyil.\n\n\"Report\" \"Sky News\"a istinadən xəbər verir ki, bunu ölkənin BMT-dəki daimi nümayəndəsi Sara Makintoş BMT Təhlükəsizlik Şurasının iclasında bildirib.\n\nDiplomat qeyd edib ki, London Amerikanın Kubaya qarşı hərbi əməliyyatından narahatdır və beynəlxalq hüquqa riayət olunmasının vacibliyini vurğulayıb.\n\nOnun sözlərinə görə, Kubanın problemlərini hərbi yolla həll etmək mümkün deyil.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1020\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Britaniya #ABS #Kuba #BMT",
   "tg_caption": "⚡️💬Britaniya beynəlxalq hüquq baxımından ABŞ-nin Kubaya hərbi zərbələrini əsaslandıracaq sübutlara malik deyil.\n\n\"Report\" \"Sky News\"a istinadən xəbər verir ki, bunu ölkənin BMT-dəki daimi nümayəndəsi Sara Makintoş BMT Təhlükəsizlik Şurasının iclasında bildirib.\n\nDiplomat qeyd edib ki, London Amerikanın Kubaya qarşı hərbi əməliyyatından narahatdır və beynəlxalq hüquqa riayət olunmasının vacibliyini vurğulayıb.\n\nOnun sözlərinə görə, Kubanın problemlərini hərbi yolla həll etmək mümkün deyil.",
   "custom_source": "",
   "account": "rb",
@@ -4477,11 +4486,16 @@
   "src_name": "",
   "id": "20261229-220117-u-p",
   "kind": "post",
-  "image": "posts/20261229-220117-u-p.jpg"
+  "image": "posts/20261229-220117-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1020",
+  "published_at": "2026-12-29T18:06:03.619184+00:00",
+  "instagram_id": "18130456441919114",
+  "permalink": "https://www.instagram.com/p/DhirnASHasX/"
  },
  {
   "created": "2026-12-29T18:03:16.451794+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Britaniya ABŞ-nin Kubaya zərbələrini əsaslandıracaq sübuta malik deyil",
   "summary": "Britaniyanın BMT-dəki daimi nümayəndəsi Sara Makintoş ölkəsinin ABŞ-nin Kubaya hərbi zərbələrini əsaslandıracaq sübutlara malik olmadığını bildirib. O, Londonun hərbi əməliyyatdan narahat olduğunu və problemlərin hərbi yolla həll edilə bilməyəcəyini vurğulayıb.",
@@ -4496,6 +4510,10 @@
   "src_name": "",
   "id": "20261229-220117-u-s",
   "kind": "story",
-  "image": "posts/20261229-220117-u-s.jpg"
+  "image": "posts/20261229-220117-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T18:06:13.002359+00:00",
+  "instagram_id": "18022589723968934",
+  "permalink": ""
  }
 ]
