@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 48,
+  "count": 49,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5393,14 +5393,14 @@
  },
  {
   "created": "2026-12-29T20:59:12.469878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Zelenski Rusiyanın Ukraynaya yeni hücum hazırlığını tənqid edib",
   "summary": "Ukrayna Prezidenti Volodimir Zelenski Rusiyanın hərəkətlərini sərt şəkildə qınayıb. O, ölkəsinə qarşı yeni hücum hazırlığını ikiyüzlü və ağılsızca adlandırıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Zelenski Rusiyanın Ukraynaya yeni hücum hazırlığını tənqid edib\n\nUkrayna Prezidenti Volodimir Zelenski Rusiyanın mövqeyini tənqid edib. O, ölkəsinə qarşı yeni və miqyaslı hücum hazırlığını sərt şəkildə qınayıb.\n\nZelenski bildirib: “Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya yeni ve büyük bir saldırı hazırlaması son derece ikiyüzlüce ve düpedüz aptalca.\n\nSavaşa karşıysanız her yerde karşı çıkın, sadece işinize geldiğinde değil.”\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Zelenski #Ukrayna #Rusiya",
+  "caption": "Zelenski Rusiyanın Ukraynaya yeni hücum hazırlığını tənqid edib\n\nUkrayna Prezidenti Volodimir Zelenski Rusiyanın mövqeyini tənqid edib. O, ölkəsinə qarşı yeni və miqyaslı hücum hazırlığını sərt şəkildə qınayıb.\n\nZelenski bildirib: “Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya yeni ve büyük bir saldırı hazırlaması son derece ikiyüzlüce ve düpedüz aptalca.\n\nSavaşa karşıysanız her yerde karşı çıkın, sadece işinize geldiğinde değil.”\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1029\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Zelenski #Ukrayna #Rusiya",
   "tg_caption": "🏛 Ukrayna Prezidenti Volodimir Zelenski Rusiyanın mövqeyinə dair sərt açıqlama verib.\n\nO, ölkəsinə qarşı yeni və miqyaslı hücum hazırlığını tənqid edib. Zelenski qeyd edib ki, müharibəyə yalnız sərfəli olan hallarda deyil, bütün hallarda qarşı çıxmaq lazımdır.\n\nZelenski vurğulayıb: “Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya yeni ve büyük bir saldırı hazırlaması son derece ikiyüzlüce ve düpedüz aptalca.\n\nSavaşa karşıysanız her yerde karşı çıkın, sadece işinize geldiğinde değil.”",
   "custom_source": "",
   "account": "rb",
@@ -5417,11 +5417,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-005457-u-r.jpg"
+  "cover": "20261230-005457-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1029",
+  "published_at": "2026-12-29T21:02:01.102685+00:00",
+  "instagram_id": "18045447050849329",
+  "permalink": "https://www.instagram.com/reel/Dhi_rvfoFWC/"
  },
  {
   "created": "2026-12-29T20:59:12.469878+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Zelenski Rusiyanın Ukraynaya yeni hücum hazırlığını tənqid edib",
   "summary": "Ukrayna Prezidenti Volodimir Zelenski Rusiyanın hərəkətlərini sərt şəkildə qınayıb. O, ölkəsinə qarşı yeni hücum hazırlığını ikiyüzlü və ağılsızca adlandırıb.",
@@ -5436,6 +5441,10 @@
   "src_name": "",
   "id": "20261230-005457-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-005457-u-r-st.jpg"
+  "image": "posts/20261230-005457-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T21:02:12.581909+00:00",
+  "instagram_id": "17871610239693424",
+  "permalink": ""
  }
 ]
