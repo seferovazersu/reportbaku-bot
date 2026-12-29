@@ -5261,5 +5261,31 @@
   "published_at": "2026-12-29T20:30:53.433888+00:00",
   "instagram_id": "18124544869951913",
   "permalink": ""
+ },
+ {
+  "id": "20261230-003320-u",
+  "kind": "news",
+  "created": "2026-12-29T20:33:20.393063+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Quba-Qusar yolunda beton nasosu quraşdırılmış yük avtomobili aşıb\n\nDekabrın 29-da axşam saatlarında Quba-Qusar avtomobil yolunda beton nasosu quraşdırılmış “Mercedes” markalı yük avtomobili aşıb. Hadisə yolun Quba rayonunun Qırmızı Qəsəbə ərazisindən keçən hissəsində baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIiXWs0GN8omK4lydg1MrXTtSa0TuQ_AAJfsgACFVqhSZYpwbnCji89PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Quba-Qusar yolunda beton nasosu quraşdırılmış yük avtomobili aşıb\n\nDekabrın 29-da axşam sa",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Quba-Qusar yolunda beton nasosu quraşdırılmış yük avtomobili aşıb\n\nDekabrın 29-da axşam saatlarında Quba-Qusar avtomobil",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
