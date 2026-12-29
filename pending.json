@@ -3499,28 +3499,84 @@
   "id": "20261229-181954-u",
   "kind": "news",
   "created": "2026-12-29T14:19:54.439913+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Kobra Murat gəlinləri ilə şou göstərdi: Dollarlar havada uçuşdu",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIh0GszwUAxeXMogDFco2o16KFMOFxrAAKGpgACEOuhSbhUtV6vuR87PQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "ŞOU-BİZNES",
+  "headline": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu",
+  "summary": "Kobra Murat gəlinləri ilə birlikdə şou göstərib. Həmin anlarda dollarlar havada uçuşub.",
+  "caption_text": "Kobra Murat gəlinləri ilə birgə şou nümayiş etdirib. Tədbir zamanı dollarların havada uçuşduğu qeyd olunub.",
+  "voiceover": "Kobra Murat gəlinləri ilə şou göstərdi. Həmin anlarda dollarlar havada uçuşdu.",
+  "hashtags": [
+   "#KobraMurat",
+   "#şou",
+   "#musiqi",
+   "#əyləncə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Kobra Murat gəlinləri ilə şou göstərdi: Dollarlar havada uçuşdu",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Kobra Murat",
+   "dollarlar"
+  ],
   "source_note": "",
   "source_title": "Kobra Murat gəlinləri ilə şou göstərdi: Dollarlar havada uçuşdu",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "💃 Kobra Murat gəlinləri ilə birlikdə maraqlı şou göstərib. Şou zamanı baş verən maraqlı anlarda dollarlar havada uçuşub. Sənətçinin bu performansı diqqət çəkib.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-29T14:21:25.958676+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu",
+  "summary": "Kobra Murat gəlinləri ilə birlikdə şou göstərib. Həmin anlarda dollarlar havada uçuşub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu\n\nKobra Murat gəlinləri ilə birgə şou nümayiş etdirib. Tədbir zamanı dollarların havada uçuşduğu qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #KobraMurat #şou #musiqi #əyləncə",
+  "tg_caption": "💃 Kobra Murat gəlinləri ilə birlikdə maraqlı şou göstərib. Şou zamanı baş verən maraqlı anlarda dollarlar havada uçuşub. Sənətçinin bu performansı diqqət çəkib.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-181954-u-r",
+  "kind": "reel",
+  "video": "20261229-181954-u-r.mp4",
+  "voiceover": "Kobra Murat gəlinləri ilə şou göstərdi. Həmin anlarda dollarlar havada uçuşdu.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIh0GszwUAxeXMogDFco2o16KFMOFxrAAKGpgACEOuhSbhUtV6vuR87PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261229-181954-u-r.jpg"
+ },
+ {
+  "created": "2026-12-29T14:21:25.958676+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu",
+  "summary": "Kobra Murat gəlinləri ilə birlikdə şou göstərib. Həmin anlarda dollarlar havada uçuşub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu\n\nKobra Murat gəlinləri ilə birgə şou nümayiş etdirib. Tədbir zamanı dollarların havada uçuşduğu qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #KobraMurat #şou #musiqi #əyləncə",
+  "tg_caption": "💃 Kobra Murat gəlinləri ilə birlikdə maraqlı şou göstərib. Şou zamanı baş verən maraqlı anlarda dollarlar havada uçuşub. Sənətçinin bu performansı diqqət çəkib.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-181954-u-r-st",
+  "kind": "story",
+  "image": "posts/20261229-181954-u-r-st.jpg"
  }
 ]
