@@ -2846,5 +2846,39 @@
   "id": "tr-772398d05d90b85f18df-rb-s",
   "kind": "story",
   "image": "posts/tr-772398d05d90b85f18df-rb-s.jpg"
+ },
+ {
+  "id": "tr-ad6f75a92367f72d7074-bz",
+  "kind": "news",
+  "created": "2026-12-29T10:31:02.732372+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "summary": "Bu barədə Publika, Day.az, Oxu.az məlumat yayıb.",
+  "caption_text": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "voiceover": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: Publika, Day.az, Oxu.az",
+  "source_title": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "link": "https://publika.az/news/hadise/655351.html",
+  "sensitive": false,
+  "account": "bz",
+  "acc_asked": true,
+  "trend_source": true,
+  "viewer_source": false,
+  "trend_links": [
+   "https://news.day.az/azerinews/1884672.html",
+   "https://oxu.az/hadise/baki-sumqayit-yolunda-avtomobil-yanir-video-1727288",
+   "https://publika.az/news/hadise/655351.html"
+  ],
+  "custom_source": "Mənbə: Publika, Day.az, Oxu.az",
+  "show_source": true,
+  "tg_caption": "Bakı-Sumqayıt yolunda avtomobil yandı",
+  "card_id": 8607,
+  "card_sent": true
  }
 ]
