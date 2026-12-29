@@ -94,6 +94,49 @@ class ExpandTests(unittest.TestCase):
             with self.assertRaises(BridgeError): E.expand(fixture(TITLE),"rb")
             self.assertEqual(ai.call_count,2)
 
+    def test_single_source_is_explicit_and_actual_credit(self):
+        original=fixture(TITLE)
+        sample=dict(RESULT,used=[1])
+        # Model is only given the single readable source; result must be marked accordingly.
+        with patch.dict(os.environ,{"SMART_NEWS_EXPAND":"true","SMART_NEWS_FREE_GEMINI_KEY":"fixture"}),patch.object(E,"fetch_article",side_effect=[ARTICLES[0],None]),patch.object(E,"ask_model",return_value=sample) as ai:
+            d=E.expand(original,"rb")
+            self.assertEqual(len(ai.call_args.args[2]),1)
+            self.assertEqual(d["sources"],[list(ARTICLES[0][:2])])
+            self.assertEqual(d["count"],2)
+            m,mac=card(d)
+            self.assertIn("Yalnız bir məqalədən",m["text"])
+            self.assertEqual(T.read_card(m,TOKEN,ADMIN),(d,mac))
+            e=T.create_entries(T.decode(TOKEN,T.encode(TOKEN,d,"rb")),[],P._new_custom_entry_base)[0]
+            self.assertEqual(e["source_note"],"Mənbə: APA")
+            self.assertNotIn("Oxu.az",e["source_note"])
+            self.assertEqual(e["caption_text"],d["draft"])
+            self.assertEqual(e["status"],"awaiting_media")
+            with self.assertRaises(BridgeError):
+                T.validate(dict(original,sources=d["sources"]))
+
+    def test_automatic_correction_bounded(self):
+        bad=dict(RESULT,voice=RESULT["voice"]+" 999 nəfər.")
+        def fetch(pair,title):
+            return next(a for a in ARTICLES if a[:2]==tuple(pair))
+        with patch.dict(os.environ,{"SMART_NEWS_EXPAND":"true","SMART_NEWS_FREE_GEMINI_KEY":"fixture"}),patch.object(E,"fetch_article",side_effect=fetch),patch.object(E,"ask_model",side_effect=[bad,RESULT]) as ai:
+            d=E.expand(fixture(TITLE),"bz")
+            self.assertEqual(d["suggested"],"bz")
+            self.assertEqual(ai.call_count,2)
+            self.assertIn("rəqəm",ai.call_args.kwargs["correction"])
+            self.assertEqual(E.REQUESTS,2)
+            with self.assertRaises(BridgeError):
+                E.expand(fixture(TITLE),"rb")
+            self.assertEqual(ai.call_count,2)
+        E.REQUESTS=0
+        with patch.dict(os.environ,{"SMART_NEWS_EXPAND":"true","SMART_NEWS_FREE_GEMINI_KEY":"fixture"}),patch.object(E,"fetch_article",side_effect=fetch),patch.object(E,"ask_model",return_value=bad) as ai:
+            with self.assertRaisesRegex(BridgeError,"Avtomatik düzəlişdən sonra"):
+                E.expand(fixture(TITLE),"rb")
+            self.assertEqual(ai.call_count,2)
+
+    def test_more_article_layouts(self):
+        for css in ("article__body","newsDetailText","news_text"):
+            self.assertEqual(E.extract_article(f'<meta property="og:title" content="{TITLE}"><div class="{css}"><p>{ARTICLE1}</p></div>',TITLE),ARTICLE1)
+
     def test_extended_callback_does_not_bridge(self):
         d=fixture(TITLE);m,mac=card(d)
         with patch.dict(os.environ,{"SMART_NEWS_TREND_CARDS":"true","SMART_NEWS_EXPAND":"true"}),patch.multiple(N,ADMIN=str(ADMIN),TOKEN=TOKEN,SMART_ENABLED=True,BRIDGE_ENABLED=True,BRIDGE_TARGET_OK=True,api=Mock(),finish_prompt=Mock(),send=Mock(),ack_callback=Mock()),patch.object(E,"expand",return_value=expanded("rb")) as exp:

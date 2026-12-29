@@ -55,7 +55,7 @@ def topic_id(title):
     return hashlib.sha256(normalized_title(title).encode()).hexdigest()[:20]
 
 
-def checked_sources(values):
+def checked_sources(values, minimum=2):
     out=[]
     if not isinstance(values,list):
         raise BridgeError("Mənbə formatı uyğun deyil.")
@@ -66,8 +66,8 @@ def checked_sources(values):
         clean=canonical_url(name,url)
         if clean and not any(n==name for n,_ in out):
             out.append([name,clean])
-    if len(out)<2:
-        raise BridgeError("Ən azı iki etibarlı RSS mənbə keçidi olmalıdır.")
+    if len(out)<minimum:
+        raise BridgeError("Kifayət qədər etibarlı mənbə keçidi yoxdur.")
     return out[:3]
 
 
@@ -94,7 +94,7 @@ def validate(data, now=None):
         raise BridgeError("Xəbər mətni uyğun deyil.")
     if data["suggested"] not in ("rb","bz","both") or type(data["count"]) is not int or not 2<=data["count"]<=len(SOURCES):
         raise BridgeError("Kartın formatı uyğun deyil.")
-    sources=checked_sources(data["sources"])
+    sources=checked_sources(data["sources"], minimum=1 if data.get("expanded") else 2)
     if sources!=data["sources"] or len(sources)>data["count"]:
         raise BridgeError("Mənbə formatı uyğun deyil.")
     return data
@@ -123,7 +123,7 @@ def card_text(data, token, admin):
             "Rejim: "+mode, "Başlıq: "+data["title"], "Qaralama: "+data["draft"],
             "Qısa xülasə: "+data["summary"], "Diktor: "+data["voice"], "Mənbələr:",
             *[f"{n}: {u}" for n,u in data["sources"]],
-            "Mənbələri və yayım hüququnu yoxla. Bu, fakt təsdiqi deyil.",
+            ("⚠️ Yalnız bir məqalədən istifadə olunub. Müstəqil təsdiq yoxdur; faktları və yayım hüququnu yoxla." if len(data["sources"])==1 else "Mənbələri və yayım hüququnu yoxla. Bu, fakt təsdiqi deyil."),
             "Hazırla → əsas botda önizləmə, son paylaşım ayrıca."])
     else:
         body="\n".join([HEADER, f"Tövsiyə: {label}", f"Mənbə sayı: {data['count']}",
