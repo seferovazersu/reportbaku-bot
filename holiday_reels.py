@@ -3,7 +3,6 @@ import json
 import math
 import os
 import random
-import re
 from datetime import date, datetime, timedelta, timezone
 
 from PIL import Image, ImageDraw
@@ -14,7 +13,7 @@ EVENTS = {
     "new_year": ("new_year", None),
     "jan20": ("mourning", (1, 20)),
     "khojaly": ("mourning", (2, 26)),
-    "women": ("women", (3, 8)),
+    "women": ("women", None),
     "novruz": ("novruz", None),
     "march31": ("mourning", (3, 31)),
     "may9": ("flag", (5, 9)),
@@ -39,21 +38,8 @@ LUNAR = {
     "ramadan": (date(2027, 3, 9), date(2027, 3, 10)),
     "qurban": (date(2027, 5, 16), date(2027, 5, 17)),
 }
-# Azerbaijani stems; conservative text screening, not image/audio analysis.
-SENSITIVE = re.compile(
-    r"\b(?:ölüm|ölüb|ölən|öldür|öldü|ölməsi|vəfat|mərhum|mərhumə|mərhumu|"
-    r"həlak|meyit|cəsəd|şəhid|qəza|toqquşma|faciə|yas|matəm|soyqırım|"
-    r"yaral|xəsarət|intihar|qətl|cinayət|zorakılıq|partlayış|yanğın|"
-    r"təbii fəlakət|zəlzələ|təcavüz|terror|müharibə|hücum|silahlı|"
-    r"infarkt|xəstəlik|itkin|dəfn|məhkəmə|həbs|qanlı|uçqun|döyüş|atəş|işgəncə|istismar|üzgün|narahat)\w*", re.IGNORECASE)
-
-
 def baku_date():
     return datetime.now(timezone(timedelta(hours=4))).date()
-
-
-def sensitive_text(*texts):
-    return bool(SENSITIVE.search(" ".join(str(x or "") for x in texts).replace("İ", "i").replace("I", "ı").lower()))
 
 
 def lunar_range(name, today, env):
@@ -75,15 +61,17 @@ def lunar_range(name, today, env):
 def active_event(name, day, env):
     if name == "new_year":
         return day.month == 12 or (day.month == 1 and day.day <= 15)
+    if name == "women":
+        return day.month == 3 and 6 <= day.day <= 8
     if name == "novruz":
-        return day.month == 3 and 20 <= day.day <= 24
+        return day.month == 3 and 1 <= day.day <= 25
     if name in LUNAR:
         return lunar_range(name, day, env)
     return EVENTS[name][1] == (day.month, day.day)
 
 
 def select_theme(day=None, *, sensitive=False, text="", env=None):
-    """Returns visual theme or None. Explicit off and disallowed themes fail closed."""
+    """Calendar-only theme. Legacy sensitive/text arguments retained for compatibility."""
     env = os.environ if env is None else env
     day = day or baku_date()
     mode = (env.get("HOLIDAY_MODE") or "off").strip().lower()
@@ -97,18 +85,17 @@ def select_theme(day=None, *, sensitive=False, text="", env=None):
         # Do not show festive graphics on memorial days even in manual mode.
         return "mourning" if enabled(memorial) else None
     if mode == "auto":
-        # Specific events win over the broader New Year interval.
-        matches = [n for n in EVENTS if n != "new_year" and active_event(n, day, env)]
+        # Specific dates (including lunar holidays) take precedence over
+        # the multi-week Novruz and New Year seasonal graphics.
+        matches = [n for n in EVENTS if n not in ("new_year", "novruz") and active_event(n, day, env)]
         name = next(iter(matches), None)
-        if name is None and active_event("new_year", day, env):
-            name = "new_year"
+        if name is None:
+            name = next((n for n in ("novruz", "new_year") if active_event(n, day, env)), None)
     else:
         name = mode
     if not name or not enabled(name):
         return None
     theme = EVENTS[name][0]
-    if theme != "mourning" and (sensitive or sensitive_text(text)):
-        return None
     # If snow is disabled, solidarity can still display the flag.
     if theme == "solidarity":
         if "flag" in disabled and "new_year" in disabled:
