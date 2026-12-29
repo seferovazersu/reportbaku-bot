@@ -2762,5 +2762,39 @@
   "id": "20261229-115151-04-r-st",
   "kind": "story",
   "image": "posts/20261229-115151-04-r-st.jpg"
+ },
+ {
+  "id": "tr-772398d05d90b85f18df-rb",
+  "kind": "news",
+  "created": "2026-12-29T10:13:44.907344+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "summary": "Bu barədə Publika, Trend.az, Day.az məlumat yayıb.",
+  "caption_text": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "voiceover": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: Publika, Trend.az, Day.az",
+  "source_title": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "link": "https://publika.az/news/sosial/655338.html",
+  "sensitive": false,
+  "account": "rb",
+  "acc_asked": true,
+  "trend_source": true,
+  "viewer_source": false,
+  "trend_links": [
+   "https://az.trend.az/azerbaijan/society/4262504.html",
+   "https://news.day.az/azerinews/1884658.html",
+   "https://publika.az/news/sosial/655338.html"
+  ],
+  "custom_source": "Mənbə: Publika, Trend.az, Day.az",
+  "show_source": true,
+  "tg_caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "card_id": 8602,
+  "card_sent": true
  }
 ]
