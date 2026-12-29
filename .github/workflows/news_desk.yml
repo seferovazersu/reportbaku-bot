@@ -59,6 +59,7 @@ jobs:
           NEWS_DESK_BRIDGE_ENABLED: ${{ vars.NEWS_DESK_BRIDGE_ENABLED }}
           NEWS_DESK_BRIDGE_TARGET_OK: ${{ steps.bridge_target.outputs.verified }}
           SMART_NEWS_ENABLED: ${{ vars.SMART_NEWS_ENABLED }}
+          SMART_NEWS_TREND_CARDS: ${{ vars.SMART_NEWS_TREND_CARDS }}
           SMART_NEWS_RADAR_AUTO: ${{ vars.SMART_NEWS_RADAR_AUTO }}
           INSTAGRAM_TOKEN: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_TOKEN || '' }}
           INSTAGRAM_USER_ID: ${{ vars.SMART_NEWS_ENABLED == 'true' && secrets.INSTAGRAM_USER_ID || '' }}
