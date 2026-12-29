@@ -513,12 +513,14 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     date = date or baku_today()
     holiday = None
     try:
-        theme = select_theme(sensitive=sensitive, text=" ".join((category, headline, summary, voiceover, holiday_text or "", mood or "")))
+        theme = select_theme()  # Calendar-only header, independent of the news content.
         if theme:
             wordmark = "BAKUZOOM" if BRAND["mode"] == "bz" else "REPORTBAKU"
             brand_end = MARGIN + 84 + 22 + ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(wordmark, font=font(36, "extrabold"))
             holiday = HolidayOverlay(theme, brand_end)
             print("  Bayram rejimi:", theme)
+        else:
+            print("  Bayram rejimi: standart (təqvim və ya parametr)")
     except Exception:
         print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
     top_h = FULL_TOP if inset else TOP_H

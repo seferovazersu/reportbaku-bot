@@ -1,7 +1,7 @@
 import unittest
 from datetime import date
 from PIL import Image, ImageDraw, ImageChops
-from holiday_reels import EVENTS, select_theme, HolidayOverlay, sensitive_text
+from holiday_reels import EVENTS, select_theme, HolidayOverlay
 from make_post import MARGIN, draw_topbar, font, set_brand
 
 
@@ -18,14 +18,18 @@ class HolidayTests(unittest.TestCase):
         for name,(theme,md) in EVENTS.items():
             if md:
                 self.assertEqual(self.select(2027,*md),theme)
-        for i in range(20,25):
-            self.assertEqual(self.select(2027,3,i),"novruz")
-        self.assertIsNone(self.select(2027,3,25))
+        self.assertIsNone(self.select(2027,2,28))
+        for i in range(1,26):
+            expected = "women" if 6 <= i <= 8 else "ramadan" if 9 <= i <= 10 else "novruz"
+            self.assertEqual(self.select(2027,3,i),expected)
+        self.assertIsNone(self.select(2027,3,26))
+        self.assertEqual(self.select(2028,3,9),"novruz")
+        self.assertEqual(self.select(2027,3,31),"mourning")
     def test_lunar(self):
         for m,days,theme in ((3,(9,10),"ramadan"),(5,(16,17),"qurban")):
             for d in days:
                 self.assertEqual(self.select(2027,m,d),theme)
-                self.assertIsNone(self.select(2028,m,d))
+                self.assertEqual(self.select(2028,m,d),"novruz" if m==3 else None)
         self.assertEqual(self.select(2028,2,20,HOLIDAY_DATES='{"ramadan":["2028-02-20","2028-02-21"]}'),"ramadan")
         self.assertIsNone(self.select(2028,2,20,HOLIDAY_DATES='invalid'))
     def test_control(self):
@@ -39,13 +43,16 @@ class HolidayTests(unittest.TestCase):
         self.assertIsNone(self.select(2027,1,20,"off"))
         self.assertEqual(self.select(2026,12,31,HOLIDAY_DISABLED="new_year"),"flag")
         self.assertEqual(self.select(2026,12,31,HOLIDAY_DISABLED="flag"),"new_year")
-    def test_risk(self):
-        for text in ("Natiqin ölüm səbəbi", "Şəhidlər anılıb", "QƏZADA XƏSARƏT", "İnfarkt", "uçqun", "Vəfat edib"):
-            self.assertTrue(sensitive_text(text))
-            self.assertIsNone(select_theme(date(2026,12,29),text=text,env={"HOLIDAY_MODE":"auto"}))
-        self.assertIsNone(select_theme(date(2026,12,29),sensitive=True,env={"HOLIDAY_MODE":"new_year"}))
-        self.assertEqual(select_theme(date(2027,1,20),sensitive=True,env={"HOLIDAY_MODE":"auto"}),"mourning")
-        self.assertFalse(sensitive_text("Parkda yeni festival keçirilir"))
+    def test_content_independence(self):
+        env={"HOLIDAY_MODE":"auto"}
+        dates = [(date(2026,12,29),"new_year"),(date(2026,12,31),"solidarity"),
+                 (date(2027,3,6),"women"),(date(2027,3,25),"novruz"),
+                 (date(2027,1,20),"mourning"),(date(2027,11,9),"flag")]
+        for day, theme in dates:
+            for sensitive in (True,False):
+                for text in ("Pirotexniki vasitə aşkarlanıb","Qəza baş verib","Şəhərdə yeni park açılıb",""):
+                    self.assertEqual(select_theme(day,sensitive=sensitive,text=text,env=env),theme)
+        self.assertIsNone(select_theme(date(2026,12,29),sensitive=True,env={"HOLIDAY_MODE":"off"}))
     def test_header_bounds_and_animation(self):
         for brand,name in (("rb","REPORTBAKU"),("bz","BAKUZOOM")):
             set_brand(brand)
