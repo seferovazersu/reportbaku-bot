@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 30,
+  "count": 31,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3401,14 +3401,14 @@
  },
  {
   "created": "2026-12-29T12:43:41.405445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Badamdarda 32 min manatlıq pirotexniki vasitə aşkarlanıb",
   "summary": "Səbail rayonunun Badamdar qəsəbəsində keçirilən tədbir zamanı 32 min manatlıq pirotexniki vasitə aşkarlanıb. Qanunsuz satışla məşğul olan 4 nəfər saxlanılıb və barələrində inzibati tədbirlər görülüb.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Badamdarda 32 min manatlıq pirotexniki vasitə aşkarlanıb\n\nBadamdar qəsəbəsində 32 min manat dəyərində pirotexniki məmulat tapılıb: 4 nəfər tutulub\n\nSəbail rayonunun Badamdar qəsəbəsində hüquq-mühafizə orqanlarının əməkdaşları tərəfindən pirotexniki malların qanunsuz realizə edilməsinə qarşı növbəti əməliyyat gerçəkləşdirilib.\n\nAparılan tədbirlər nəticəsində dörd nəfər məsuliyyətə cəlb olunub. Həmin şəxslərdən və Badamdar qəsəbəsində yerləşən anbardan ümumi məbləği 32 min manat olan pirotexniki vasitələr aşkar edilib.\n\nTutulan şəxslər barəsində inzibati tənbeh tədbirləri tətbiq olunub. Pirotexniki məmulatların qanunsuz dövriyyəsinə son qoyulması məqsədilə polis tərəfindən yoxlamalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Badamdar #Pirotexnika #Polis",
+  "caption": "Badamdarda 32 min manatlıq pirotexniki vasitə aşkarlanıb\n\nBadamdar qəsəbəsində 32 min manat dəyərində pirotexniki məmulat tapılıb: 4 nəfər tutulub\n\nSəbail rayonunun Badamdar qəsəbəsində hüquq-mühafizə orqanlarının əməkdaşları tərəfindən pirotexniki malların qanunsuz realizə edilməsinə qarşı növbəti əməliyyat gerçəkləşdirilib.\n\nAparılan tədbirlər nəticəsində dörd nəfər məsuliyyətə cəlb olunub. Həmin şəxslərdən və Badamdar qəsəbəsində yerləşən anbardan ümumi məbləği 32 min manat olan pirotexniki vasitələr aşkar edilib.\n\nTutulan şəxslər barəsində inzibati tənbeh tədbirləri tətbiq olunub. Pirotexniki məmulatların qanunsuz dövriyyəsinə son qoyulması məqsədilə polis tərəfindən yoxlamalar davam etdirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1011\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Badamdar #Pirotexnika #Polis",
   "tg_caption": "Badamdar qəsəbəsində 32 min manat dəyərində pirotexniki məmulat tapılıb: 4 nəfər tutulub\n\nSəbail rayonunun Badamdar qəsəbəsində hüquq-mühafizə orqanlarının əməkdaşları tərəfindən pirotexniki malların qanunsuz realizə edilməsinə qarşı növbəti əməliyyat gerçəkləşdirilib.\n\nAparılan tədbirlər nəticəsində dörd nəfər məsuliyyətə cəlb olunub. Həmin şəxslərdən və Badamdar qəsəbəsində yerləşən anbardan ümumi məbləği 32 min manat olan pirotexniki vasitələr aşkar edilib.\n\nTutulan şəxslər barəsində inzibati tənbeh tədbirləri tətbiq olunub. Pirotexniki məmulatların qanunsuz dövriyyəsinə son qoyulması məqsədilə polis tərəfindən yoxlamalar davam etdirilir.",
   "custom_source": "",
   "account": "rb",
@@ -3425,11 +3425,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-164227-u-r.jpg"
+  "cover": "20261229-164227-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1011",
+  "published_at": "2026-12-29T12:46:36.112696+00:00",
+  "instagram_id": "18033232364698692",
+  "permalink": "https://www.instagram.com/reel/DhiG_2YsZPs/"
  },
  {
   "created": "2026-12-29T12:43:41.405445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Badamdarda 32 min manatlıq pirotexniki vasitə aşkarlanıb",
   "summary": "Səbail rayonunun Badamdar qəsəbəsində keçirilən tədbir zamanı 32 min manatlıq pirotexniki vasitə aşkarlanıb. Qanunsuz satışla məşğul olan 4 nəfər saxlanılıb və barələrində inzibati tədbirlər görülüb.",
@@ -3444,6 +3449,10 @@
   "src_name": "",
   "id": "20261229-164227-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-164227-u-r-st.jpg"
+  "image": "posts/20261229-164227-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T12:47:15.532191+00:00",
+  "instagram_id": "18196012909408858",
+  "permalink": ""
  }
 ]
