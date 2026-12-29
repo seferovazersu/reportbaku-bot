@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 43,
+  "count": 45,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -4864,14 +4864,14 @@
  },
  {
   "created": "2026-12-29T19:25:02.983911+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Yuventus türkiyəli futbolçu Kenan Yıldız üçün 120 milyon avro istəyir",
   "summary": "Turin təmsilçisi Kenan Yıldızın transfer qiymətini açıqlayıb. PSJ qış transfer pəncərəsində oyunçu ilə ciddi maraqlanır.",
   "source_note": "Mənbə: Sia.az",
   "link": "https://sia.az/az/news/sport/1383804.html",
   "sensitive": false,
-  "caption": "Yuventus türkiyəli futbolçu Kenan Yıldız üçün 120 milyon avro istəyir\n\nİtaliyanın \"Yuventus\" klubu türkiyəli hücumçusu Kenan Yıldız üçün transfer məbləğini müəyyənləşdirib. Turin təmsilçisi 20 yaşlı futbolçusunu təxminən 120 milyon avro dəyərində qiymətləndirib. \"Sky Sport\" nəşrinin yaydığı məlumata əsasən, PSJ qış transfer pəncərəsində hücum xəttini gücləndirmək məqsədilə oyunçu ilə ciddi şəkildə maraqlanır. Lakin Paris təmsilçisi Luis Kamposun vəzifəyə gəldiyi 2022-ci ildən bəri heç bir futbolçu üçün bu qədər böyük məbləğ ödəməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Yuventus #KenanYıldız #İdman #Futbol",
+  "caption": "Yuventus türkiyəli futbolçu Kenan Yıldız üçün 120 milyon avro istəyir\n\nİtaliyanın \"Yuventus\" klubu türkiyəli hücumçusu Kenan Yıldız üçün transfer məbləğini müəyyənləşdirib. Turin təmsilçisi 20 yaşlı futbolçusunu təxminən 120 milyon avro dəyərində qiymətləndirib. \"Sky Sport\" nəşrinin yaydığı məlumata əsasən, PSJ qış transfer pəncərəsində hücum xəttini gücləndirmək məqsədilə oyunçu ilə ciddi şəkildə maraqlanır. Lakin Paris təmsilçisi Luis Kamposun vəzifəyə gəldiyi 2022-ci ildən bəri heç bir futbolçu üçün bu qədər böyük məbləğ ödəməyib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1024\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #Yuventus #KenanYıldız #İdman #Futbol",
   "tg_caption": "⚽️ \"Yuventus\" klubu heyətində çıxış edən türkiyəli hücumçu Kenan Yıldızın transfer dəyərini açıqlayıb.\n\nTurin təmsilçisi gənc futbolçunu təxminən 120 milyon avro qiymətləndirib. \"Sky Sport\"un məlumatına görə, Fransa təmsilçisi PSJ qış transfer pəncərəsində hücum xəttini gücləndirmək niyyətindədir və oyunçunun xidmətində maraqlıdır. Buna baxmayaraq, Paris klubu Luis Kamposun 2022-ci ildə vəzifəyə başlamasından bu yana heç bir transfer üçün belə yüksək məbləğ ödəməyib.",
   "custom_source": "",
   "account": "rb",
@@ -4888,11 +4888,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-231836-01-r.jpg"
+  "cover": "20261229-231836-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1024",
+  "published_at": "2026-12-29T19:27:51.544613+00:00",
+  "instagram_id": "18124504964077133",
+  "permalink": "https://www.instagram.com/reel/Dhi06r2P9x6/"
  },
  {
   "created": "2026-12-29T19:25:02.983911+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "Yuventus türkiyəli futbolçu Kenan Yıldız üçün 120 milyon avro istəyir",
   "summary": "Turin təmsilçisi Kenan Yıldızın transfer qiymətini açıqlayıb. PSJ qış transfer pəncərəsində oyunçu ilə ciddi maraqlanır.",
@@ -4907,18 +4912,22 @@
   "src_name": "Sia.az",
   "id": "20261229-231836-01-r-st",
   "kind": "story",
-  "image": "posts/20261229-231836-01-r-st.jpg"
+  "image": "posts/20261229-231836-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T19:28:03.144106+00:00",
+  "instagram_id": "17887643484548949",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T19:25:34.933994+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Argentina qızıl pasport qiymətini 500 min dollara qaldırdı",
   "summary": "Argentina investisiya müqabilində vətəndaşlıq proqramı çərçivəsində rüsumu 500 min dollara artırıb. Yeni qaydalara əsasən, ödəniş vətəndaşlıq əldə edildikdən sonra edilə bilər.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/dunya/655446.html",
   "sensitive": false,
-  "caption": "Argentina qızıl pasport qiymətini 500 min dollara qaldırdı\n\nArgentina investisiya müqabilində vətəndaşlıq əldə etməyin qiymətini 500 min dollara qədər artırıb. Bu dəyişiklik ölkənin qızıl pasportlar proqramının işə salınmasına hazırlaşdığını göstərir. Yeni qaydalara əsasən, geri qaytarılmayan ödəniş əvvəlki 350 min dollarla müqayisədə artırılıb. Müraciət edənlər vətəndaşlıq üçün ödənişi ərizə təqdim edərkən deyil, vətəndaşlıq əldə etdikdən sonra edə bilərlər. Alternativ variant olaraq yeddi il müddətinə nəzərdə tutulan, vaxtından əvvəl satılması mümkün olmayan 1 milyon dollarlıq xüsusi faizsiz dövlət istiqrazlarının alınması təklif edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Argentina #DünyaXəbərləri #İqtisadiyyat #Vətəndaşlıq",
+  "caption": "Argentina qızıl pasport qiymətini 500 min dollara qaldırdı\n\nArgentina investisiya müqabilində vətəndaşlıq əldə etməyin qiymətini 500 min dollara qədər artırıb. Bu dəyişiklik ölkənin qızıl pasportlar proqramının işə salınmasına hazırlaşdığını göstərir. Yeni qaydalara əsasən, geri qaytarılmayan ödəniş əvvəlki 350 min dollarla müqayisədə artırılıb. Müraciət edənlər vətəndaşlıq üçün ödənişi ərizə təqdim edərkən deyil, vətəndaşlıq əldə etdikdən sonra edə bilərlər. Alternativ variant olaraq yeddi il müddətinə nəzərdə tutulan, vaxtından əvvəl satılması mümkün olmayan 1 milyon dollarlıq xüsusi faizsiz dövlət istiqrazlarının alınması təklif edilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1025\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Argentina #DünyaXəbərləri #İqtisadiyyat #Vətəndaşlıq",
   "tg_caption": "💰 Argentina investisiya müqabilində vətəndaşlıq əldə etməyin qiymətini 500 min dollara qədər artırıb. Bu addım ölkənin qızıl pasportlar proqramının işə salınmasına hazırlaşdığını göstərir.\n\nBloomberg agentliyinin məlumatına görə, yeni qaydalara əsasən bir nəfər üçün geri qaytarılmayan ödəniş əvvəllər elan edilmiş 350 min dollarla müqayisədə 150 min dollar artırılıb. Proqramdan yararlanmaq istəyənlər ödənişi ərizə verərkən deyil, vətəndaşlıq əldə etdikdən sonra edə bilərlər.\n\nAlternativ variant kimi yeddi il müddətinə nəzərdə tutulan və vaxtından əvvəl satılması mümkün olmayan 1 milyon dollar dəyərində xüsusi faizsiz dövlət istiqrazlarının alınması nəzərdə tutulub. Qərar Avropa Komissiyasının faktiki yaşayış tələbi olmadan pasport verən ölkələrlə Avropa İttifaqı arasında vizasız rejimin yenidən nəzərdən keçirilə biləcəyi barədə xəbərdarlıq etdiyi hesabatın dərcindən sonraya təsadüf edib.",
   "custom_source": "",
   "account": "rb",
@@ -4935,11 +4944,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-231836-02-r.jpg"
+  "cover": "20261229-231836-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1025",
+  "published_at": "2026-12-29T19:28:46.150926+00:00",
+  "instagram_id": "17971635969211303",
+  "permalink": "https://www.instagram.com/reel/Dhi1BYuBYeR/"
  },
  {
   "created": "2026-12-29T19:25:34.933994+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Argentina qızıl pasport qiymətini 500 min dollara qaldırdı",
   "summary": "Argentina investisiya müqabilində vətəndaşlıq proqramı çərçivəsində rüsumu 500 min dollara artırıb. Yeni qaydalara əsasən, ödəniş vətəndaşlıq əldə edildikdən sonra edilə bilər.",
@@ -4954,6 +4968,10 @@
   "src_name": "Publika",
   "id": "20261229-231836-02-r-st",
   "kind": "story",
-  "image": "posts/20261229-231836-02-r-st.jpg"
+  "image": "posts/20261229-231836-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T19:28:58.539543+00:00",
+  "instagram_id": "17958868404351341",
+  "permalink": ""
  }
 ]
