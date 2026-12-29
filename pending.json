@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 42,
+  "count": 43,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -4740,14 +4740,14 @@
  },
  {
   "created": "2026-12-29T19:09:45.387439+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır",
   "summary": "Burhanettin Duran bildirib ki, Avropa İttifaqı Türkiyəni özündən uzaqlaşdırmamalıdır. Brüssel Türkiyənin proseslərdən kənarda qalmasının risklərini nəzərdən keçirməlidir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır\n\n❗️💬 Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır\n\n\"Report\" xəbər verir ki, bunu Türkiyə Prezidenti Administrasiyasının Kommunikasiya İdarəsinin rəhbəri Burhanettin Duran \"TRT Haber\"in efirində deyib.\n\nO bildirib ki, Avropa ilə coğrafi və iqtisadi baxımdan sıx əlaqələrə malik, təchizat zəncirlərinə inteqrasiya olunan Türkiyənin təxminən 90 milyonluq böyük bazar kimi Aİ üçün əhəmiyyəti nəzərə alınmalıdır.\n\nB. Duranın sözlərinə görə, Brüssel Türkiyənin proseslərdən kənarda saxlanılmasının mümkün risklərini yenidən qiymətləndirməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #BurhanettinDuran #Avropaİttifaqı #Türkiyə",
+  "caption": "Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır\n\n❗️💬 Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır\n\n\"Report\" xəbər verir ki, bunu Türkiyə Prezidenti Administrasiyasının Kommunikasiya İdarəsinin rəhbəri Burhanettin Duran \"TRT Haber\"in efirində deyib.\n\nO bildirib ki, Avropa ilə coğrafi və iqtisadi baxımdan sıx əlaqələrə malik, təchizat zəncirlərinə inteqrasiya olunan Türkiyənin təxminən 90 milyonluq böyük bazar kimi Aİ üçün əhəmiyyəti nəzərə alınmalıdır.\n\nB. Duranın sözlərinə görə, Brüssel Türkiyənin proseslərdən kənarda saxlanılmasının mümkün risklərini yenidən qiymətləndirməlidir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1023\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #BurhanettinDuran #Avropaİttifaqı #Türkiyə",
   "tg_caption": "❗️💬 Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır\n\n\"Report\" xəbər verir ki, bunu Türkiyə Prezidenti Administrasiyasının Kommunikasiya İdarəsinin rəhbəri Burhanettin Duran \"TRT Haber\"in efirində deyib.\n\nO bildirib ki, Avropa ilə coğrafi və iqtisadi baxımdan sıx əlaqələrə malik, təchizat zəncirlərinə inteqrasiya olunan Türkiyənin təxminən 90 milyonluq böyük bazar kimi Aİ üçün əhəmiyyəti nəzərə alınmalıdır.\n\nB. Duranın sözlərinə görə, Brüssel Türkiyənin proseslərdən kənarda saxlanılmasının mümkün risklərini yenidən qiymətləndirməlidir.",
   "custom_source": "",
   "account": "rb",
@@ -4755,11 +4755,16 @@
   "src_name": "",
   "id": "20261229-230659-u-p",
   "kind": "post",
-  "image": "posts/20261229-230659-u-p.jpg"
+  "image": "posts/20261229-230659-u-p.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/1023",
+  "published_at": "2026-12-29T19:10:25.862179+00:00",
+  "instagram_id": "18035745446689902",
+  "permalink": "https://www.instagram.com/p/Dhiy85eJ89a/"
  },
  {
   "created": "2026-12-29T19:09:45.387439+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Burhanettin Duran: Aİ Türkiyəni özündən uzaqlaşdırmamalıdır",
   "summary": "Burhanettin Duran bildirib ki, Avropa İttifaqı Türkiyəni özündən uzaqlaşdırmamalıdır. Brüssel Türkiyənin proseslərdən kənarda qalmasının risklərini nəzərdən keçirməlidir.",
@@ -4774,6 +4779,10 @@
   "src_name": "",
   "id": "20261229-230659-u-s",
   "kind": "story",
-  "image": "posts/20261229-230659-u-s.jpg"
+  "image": "posts/20261229-230659-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T19:10:36.410503+00:00",
+  "instagram_id": "18032763788925535",
+  "permalink": ""
  }
 ]
