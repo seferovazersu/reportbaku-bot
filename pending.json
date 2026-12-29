@@ -3784,7 +3784,12 @@
   "created": "2026-12-29T16:42:34.788882+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh62sz43QoGtctJZC2poN13RNTK89xAAKLLGsbFVqhSdV9GduBv5YUAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "account": "rb",
   "headline": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq",
@@ -3807,7 +3812,8 @@
   "source_title": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq",
   "link": "https://publika.az/news/maraqliavto/655427.html",
   "sensitive": false,
-  "card_id": 8677
+  "card_id": 8677,
+  "card_sent": true
  },
  {
   "id": "20261229-204234-02",
@@ -3815,7 +3821,12 @@
   "created": "2026-12-29T16:42:34.788882+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh7Gsz45iNIRMGihdr-ZZfn1ZPGzitAAKOLGsbFVqhSdT8Y-ybnS6vAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "\"Qarabağ\" Jeremi Qnali ilə müqaviləyə xitam verib",
@@ -3839,7 +3850,8 @@
   "source_title": "“Qarabağ” Jeremi Qnali ilə yollarını ayırıb",
   "link": "https://www.qafqazinfo.az/news/detail/qarabag-jeremi-qnali-ile-yollarini-ayirib-533659",
   "sensitive": false,
-  "card_id": 8678
+  "card_id": 8678,
+  "card_sent": true
  },
  {
   "id": "20261229-204234-03",
@@ -3847,7 +3859,12 @@
   "created": "2026-12-29T16:42:34.788882+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh7Wsz47WQRCqejuf3VEQMvStootEGAAKQLGsbFVqhSQIs3ldzsJpRAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "YOL",
   "account": "rb",
   "headline": "İsmayıllı rayonunda dağ uçqunu qeydə alınıb, nəqliyyatın gedişi çətinləşib",
@@ -3871,7 +3888,8 @@
   "source_title": "İsmayıllıda uçqun olub, yolda hərəkət məhdudlaşıb - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/i-smayillida-ucqun-olub-yolda-hereket-mehdudlasib-vi-deo",
   "sensitive": true,
-  "card_id": 8679
+  "card_id": 8679,
+  "card_sent": true
  },
  {
   "id": "20261229-204234-04",
@@ -3879,7 +3897,12 @@
   "created": "2026-12-29T16:42:34.788882+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh7msz48JKugkVJRXUgn4hpC9hasrBAAKRLGsbFVqhSWQU1ZaaturaAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "account": "rb",
   "headline": "Volodimir Zelenski hava məkanına nəzarətin müharibənin gedişini dəyişəcəyini bildirib",
@@ -3903,7 +3926,8 @@
   "source_title": "Зеленский назвал условие поражения Путина в войне",
   "link": "https://minval.az/news/124569419",
   "sensitive": true,
-  "card_id": 8680
+  "card_id": 8680,
+  "card_sent": true
  },
  {
   "id": "20261229-204234-05",
@@ -3911,7 +3935,12 @@
   "created": "2026-12-29T16:42:34.788882+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh72sz49_rKtNJPHFSi1DbySHM73VwAAKTLGsbFVqhSTzPuU59NrQkAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "SİYASƏT",
   "account": "rb",
   "headline": "Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazananlarla görüşüb",
@@ -3934,7 +3963,8 @@
   "source_title": "Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazanan namizədlərlə görüşüb",
   "link": "https://news.day.az/azerinews/1884806.html",
   "sensitive": false,
-  "card_id": 8681
+  "card_id": 8681,
+  "card_sent": true
  },
  {
   "id": "20261229-205157-01",
