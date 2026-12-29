@@ -5242,7 +5242,7 @@
  {
   "id": "gr-3ffe9b0393f809aacb8e28eb-s",
   "created": "2026-12-29T20:29:58.389202+00:00",
-  "status": "pending",
+  "status": "published",
   "account": "rb",
   "headline": "Bu həftə hansı ictimai məsələni araşdırmağımızı istəyirsiniz?",
   "summary": "Nəqliyyat Kommunal xidmətlər Təhsil",
@@ -5256,6 +5256,10 @@
   "link": "",
   "voiceover": "",
   "kind": "story",
-  "image": "posts/gr-3ffe9b0393f809aacb8e28eb-s.jpg"
+  "image": "posts/gr-3ffe9b0393f809aacb8e28eb-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T20:30:53.433888+00:00",
+  "instagram_id": "18124544869951913",
+  "permalink": ""
  }
 ]
