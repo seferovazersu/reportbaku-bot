@@ -1,5 +1,5 @@
 """
-ReportBaku - Instagram post şəkli generatoru (1080x1350).
+ReportBaku / BakuZoom - tam fonlu Instagram post şəkli generatoru (1080x1350).
 
 İstifadə:
     from make_post import make_post
@@ -16,7 +16,7 @@ import random
 import subprocess
 from functools import lru_cache
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 # ---------------- Marka ----------------
 W, H = 1080, 1350
@@ -411,15 +411,18 @@ def draw_footer(img, y_line, source_note):
 
 # ---------------- Şablonlar ----------------
 def _overlay(photo, category, headline, summary, highlight, source_note, date):
-    img = background(photo, (W, H), base_y=680)
-    mask = ImageChops.lighter(
-        gradient_mask((W, H), 300, 730, 0.0, 0.97),
-        gradient_mask((W, H), 0, 280, 0.62, 0.0),
-    )
-    img = darken(img, mask)
-    d = ImageDraw.Draw(img)
-    draw_topbar(img, date)
+    """Photo fills the 4:5 canvas; only smooth shading, never a solid lower panel.
+    The shared background/footer helpers used by Reels are unchanged.
+    """
+    if photo and os.path.exists(photo):
+        with Image.open(photo) as src:
+            img = cover(ImageOps.exif_transpose(src).convert("RGB"), (W, H))
+        # A mild unified brand tint, preserving the original photograph.
+        img = Image.blend(img, Image.new("RGB", (W, H), NAVY), 0.08)
+    else:
+        img = branded_background((W, H), base_y=H-4)
 
+    d = ImageDraw.Draw(img)
     max_w = W - 2 * MARGIN
     footer_y = 1244
     s_words = summary.split()
@@ -427,19 +430,29 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     s_h = len(s_lines) * int(ssize * 1.38) if s_words else 0
     s_top = footer_y - 36 - s_h
 
-    h_words = headline.split()
+    h_words = (headline or "Xəbər").split()
     hf, hsize, h_lines, h_trunc = fit_block(
-        d, h_words, "extrabold", max_w, 88, 50, 6, 1.12, max_h=(s_top - 36) - 600)
+        d, h_words, "extrabold", max_w, 88, 48, 6, 1.12, max_h=max(145, s_top - 36 - 480))
     h_h = len(h_lines) * int(hsize * 1.12)
     h_top = s_top - 36 - h_h
 
-    draw_tag(img, MARGIN, h_top - 28 - 48, category)
+    # Darkness tracks the actual headline position, so short headlines leave
+    # more of the photo visible. The maximum opacity never reaches 100%.
+    bottom = gradient_mask((W, H), max(220, h_top - 310), max(440, h_top - 20), 0.03, 0.73)
+    foot = gradient_mask((W, H), max(h_top, 900), H-1, 0.0, 0.80)
+    top = gradient_mask((W, H), 30, 270, 0.67, 0.0)
+    img = darken(img, ImageChops.lighter(ImageChops.lighter(bottom, foot), top))
+    d = ImageDraw.Draw(img)
+    draw_topbar(img, date)
+    if category:
+        draw_tag(img, MARGIN, h_top - 28 - 48, category)
     hl = highlight_indices(h_words, highlight)
+    # White and lighter brand blue remain legible on darkened photography.
     draw_lines(d, MARGIN, h_top, h_words, h_lines, hf, hsize, 1.12,
-               lambda i: ELECTRIC if i in hl else WHITE, h_trunc)
+               lambda i: (161, 204, 255) if i in hl else WHITE, h_trunc)
     if s_words:
         draw_lines(d, MARGIN, s_top, s_words, s_lines, sf, ssize, 1.38,
-                   lambda i: MUTED, s_trunc)
+                   lambda i: (235, 241, 252), s_trunc)
     draw_footer(img, footer_y, source_note)
     return img
 
@@ -513,10 +526,10 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
     category = az_upper(clean_text(category)) if category else ""
     source_note = clean_text(source_note)
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
-    if variant == "panel" and False:
-        pass
-    builder = _panel if variant == "panel" else _overlay
-    img = builder(photo, category, headline.strip(), summary.strip(),
+    # Both historical variant values are accepted for backward compatibility.
+    # The caller may still alternate "panel" and "overlay"; every photo post
+    # now uses the same full-bleed design. Reels/Story never call this function.
+    img = _overlay(photo, category, headline.strip(), summary.strip(),
                   highlight or [], source_note, date)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     if out.lower().endswith((".jpg", ".jpeg")):
