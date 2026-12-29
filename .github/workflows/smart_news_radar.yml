@@ -19,7 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Offline tests
-        run: python3 -m unittest -q test_smart_news test_trend_cards
+        run: python3 -m unittest -q test_smart_news test_trend_cards test_trend_expand
       - name: Restore deduplication fingerprints
         uses: actions/cache/restore@v4
         with:
@@ -29,6 +29,7 @@ jobs:
       - name: Scan RSS and notify private editor
         env:
           SMART_NEWS_ENABLED: ${{ vars.SMART_NEWS_ENABLED }}
+          SMART_NEWS_EXPAND: ${{ vars.SMART_NEWS_EXPAND }}
           SMART_NEWS_TREND_CARDS: ${{ vars.SMART_NEWS_TREND_CARDS }}
           NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
           NEWS_DESK_ADMIN_ID: ${{ secrets.NEWS_DESK_ADMIN_ID || secrets.TELEGRAM_CHAT_ID }}

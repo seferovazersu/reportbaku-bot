@@ -357,7 +357,7 @@ def build_for(e, pending):
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", [])} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
@@ -367,7 +367,7 @@ def build_for(e, pending):
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", [])} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
@@ -486,6 +486,8 @@ def build_for(e, pending):
                         _ok = tg_post("sendDocument", {"caption": _cap, "reply_markup": _kb}, files={"document": f})
                 if not _ok:
                     notify("⚠️ Reels önizləməsi göndərilmədi (video Telegram-a yüklənmədi). Səbəb: %s" % TG_LAST_ERR[:200])
+                if e.get("trend_expanded") and not e.get("want_post", True):
+                    notify("📝 Instagram-da görünəcək geniş mətn (Reels):\n\n" + caption)
                 sid_r = rid + "-st"
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
