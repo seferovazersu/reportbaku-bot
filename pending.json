@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 45,
+  "count": 46,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5037,14 +5037,14 @@
  },
  {
   "created": "2026-12-29T19:35:49.031475+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova dünyasını dəyişib",
   "summary": "Mingəçevir şəhərində uzun müddət ibtidai sinif müəllimi kimi çalışmış 80 yaşlı Minayə Məmmədova vəfat edib. Müəllim məhz doğum günündə gözlərini əbədi yumub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova dünyasını dəyişib\n\nMingəçevirdə illər boyu ibtidai sinif müəllimi işləmiş Minayə Məmmədova dünyasını dəyişib. Səksən yaşlı pedaqoq məhz doğum günündə həyatını itirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Mingəçevir #müəllim #xəbərlər",
+  "caption": "Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova dünyasını dəyişib\n\nMingəçevirdə illər boyu ibtidai sinif müəllimi işləmiş Minayə Məmmədova dünyasını dəyişib. Səksən yaşlı pedaqoq məhz doğum günündə həyatını itirib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1026\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Mingəçevir #müəllim #xəbərlər",
   "tg_caption": "🕯️ Mingəçevirdə uzun illər ibtidai sinif müəllimi işləmiş Minayə Məmmədova vəfat edib.\n\nSəksən yaşlı pedaqoq doğum günündə dünyasını dəyişib. O, bu şəhərdə uzun müddət ibtidai sinif müəllimi kimi çalışmışdı.",
   "custom_source": "",
   "account": "rb",
@@ -5061,11 +5061,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-233223-u-r.jpg"
+  "cover": "20261229-233223-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1026",
+  "published_at": "2026-12-29T19:56:02.392813+00:00",
+  "instagram_id": "18131496313681246",
+  "permalink": "https://www.instagram.com/reel/Dhi4I6fBM2S/"
  },
  {
   "created": "2026-12-29T19:35:49.031475+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova dünyasını dəyişib",
   "summary": "Mingəçevir şəhərində uzun müddət ibtidai sinif müəllimi kimi çalışmış 80 yaşlı Minayə Məmmədova vəfat edib. Müəllim məhz doğum günündə gözlərini əbədi yumub.",
@@ -5080,6 +5085,10 @@
   "src_name": "",
   "id": "20261229-233223-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-233223-u-r-st.jpg"
+  "image": "posts/20261229-233223-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T19:56:15.805390+00:00",
+  "instagram_id": "18122034815127860",
+  "permalink": ""
  }
 ]
