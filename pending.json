@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 32,
+  "count": 33,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3629,14 +3629,14 @@
  },
  {
   "created": "2026-12-29T14:28:44.243999+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Prezident İlham Əliyev Zeynəb Xanlarovaya Şərəf ordenini təqdim edib",
   "summary": "Prezident İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib. Görkəmli sənətçiyə bu yüksək mükafat dövlət başçısı tərəfindən şəxsən verilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Prezident İlham Əliyev Zeynəb Xanlarovaya Şərəf ordenini təqdim edib\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #ZeynəbXanlarova #ŞərəfOrdeni",
+  "caption": "Prezident İlham Əliyev Zeynəb Xanlarovaya Şərəf ordenini təqdim edib\n\nAzərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1013\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #Prezident #İlhamƏliyev #ZeynəbXanlarova #ŞərəfOrdeni",
   "tg_caption": "🏛 Azərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib. Ölkə başçısı tərəfindən təqdim olunan bu yüksək mükafat sənətkarın mədəniyyət sahəsindəki xidmətlərini ehtiva edir.",
   "custom_source": "",
   "account": "rb",
@@ -3653,11 +3653,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-182726-u-r.jpg"
+  "cover": "20261229-182726-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1013",
+  "published_at": "2026-12-29T14:32:13.094632+00:00",
+  "instagram_id": "17987739057004603",
+  "permalink": "https://www.instagram.com/reel/DhiTDbrzmTK/"
  },
  {
   "created": "2026-12-29T14:28:44.243999+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Prezident İlham Əliyev Zeynəb Xanlarovaya Şərəf ordenini təqdim edib",
   "summary": "Prezident İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib. Görkəmli sənətçiyə bu yüksək mükafat dövlət başçısı tərəfindən şəxsən verilib.",
@@ -3672,6 +3677,10 @@
   "src_name": "",
   "id": "20261229-182726-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-182726-u-r-st.jpg"
+  "image": "posts/20261229-182726-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T14:32:24.206355+00:00",
+  "instagram_id": "18160372645534050",
+  "permalink": ""
  }
 ]
