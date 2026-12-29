@@ -319,6 +319,22 @@ def handle_bridge_message(m, pending, by_id, touched):
     """Only authenticated private bot-to-bot envelopes; never a publish action."""
     if not ND_ENABLED or not TG_CHAT.isdigit() or not from_expected_bot(m, ND_TOKEN, TG_TOKEN):
         return False
+    from trend_cards import PREFIX as TREND_PREFIX, decode as decode_trend, create_entries
+    if str(m.get("text") or "").startswith(TREND_PREFIX):
+        try:
+            payload = decode_trend(ND_TOKEN,m["text"])
+            entries = create_entries(payload,pending,_new_custom_entry_base)
+        except BridgeError:
+            return True
+        for entry in entries:
+            pending.append(entry)
+            by_id[entry["id"]]=entry
+            touched.setdefault("entries",{})[entry["id"]]=entry
+        if entries:
+            save(pending)
+        else:
+            notify("ℹ️ Bu trend seçilən hesab(lar) üçün artıq növbədədir və ya emal edilib.")
+        return True
     try:
         payload = decode_bridge(ND_TOKEN, m.get("text", ""))
     except BridgeError:
@@ -415,9 +431,9 @@ def handle_message(m, pending, by_id, touched):
         by_id[entry["id"]] = entry
         touched["current"] = entry
     else:
-        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source")]
+        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source") and not p.get("trend_source")]
         entry = touched.get("current")
-        if entry is not None and not (entry.get("custom") or len(waiting) == 1):
+        if entry is not None and (entry.get("trend_source") or not (entry.get("custom") or len(waiting) == 1)):
             entry = None                      # bir neçə xəbər gözləyirsə, yalnız Reply ilə əlaqələndirilir
         if entry is None:
             if len(waiting) == 1:
@@ -468,6 +484,28 @@ def ask_account(e):
 def send_touch_messages(touched):
     """Media əlavə olunan hər xəbər üçün düymələrlə mesaj: ✅ Hazırla, 🔊 Orijinal səslə (videoda), ❌ Ləğv et."""
     for e in (touched.get("entries") or {}).values():
+        if e.get("trend_source"):
+            if e.get("status") != "awaiting_media":
+                continue
+            label = "ReportBaku" if e.get("account")=="rb" else "BakuZoom"
+            n=len(e.get("media",[]))
+            rows=kb_rows(e["id"],sum(m["type"]=="video" for m in e["media"]),
+                         sum(m["type"]=="photo" for m in e["media"]))
+            text=("🚀 TREND QARALAMASI | "+label+"\n"+e["raw_text"][:1000]+
+                  "\n\n"+e["source_note"]+"\n"+e["link"]+
+                  f"\n\n{n} media. İcazəli foto/video varsa bu karta Reply ilə göndər. "
+                  "Mediasız da hazırlamaq olar (illüstrativ fon). Faktları yoxla; son paylaşım ayrıca.")
+            try:
+                sent=tg("sendMessage",{"chat_id":TG_CHAT,"text":text,
+                        "reply_markup":json.dumps({"inline_keyboard":rows}),"disable_web_page_preview":"true"})
+                if isinstance(sent,dict) and sent.get("message_id"):
+                    e["card_id"]=sent["message_id"]
+                    e["card_sent"]=True
+                else:
+                    e["card_sent"]=False
+            except ApiError:
+                e["card_sent"]=False
+            continue
         if e.get("custom") and not e.get("acc_asked"):
             e["acc_asked"] = True
             try:
@@ -540,6 +578,9 @@ def handle_news_action(cq, action, e, pending):
         answer(cq, "Əvvəl şəkil/video göndərin (karta REPLY edərək), sonra düyməyə basın. Media istəmirsinizsə ⏭ Mediasız basın.")
         return
     if action in ("accbz", "accrb"):
+        if e.get("trend_source"):
+            answer(cq,"Trend üçün hesab əvvəlcədən seçilib.")
+            return
         e["account"] = "bz" if action == "accbz" else "rb"
         label = "🎪 BakuZoom" if e["account"] == "bz" else "📰 Reportbaku"
         answer(cq, "Seçildi: " + label)
@@ -693,7 +734,9 @@ def publish_telegram_channel(post):
         return ""
     base = post.get("tg_caption") or post.get("headline") or ""
     cap = scrub_sources(base)
-    if post.get("viewer_source"):
+    if post.get("trend_source"):
+        cap = base+"\n\n"+post.get("source_note","")
+    elif post.get("viewer_source"):
         cap = cap[:950] + "\n\n" + VIEWER_SOURCE
     elif post.get("custom_source"):
         src_name = post["custom_source"].replace("Mənbə:", "").strip()
@@ -1105,7 +1148,7 @@ def main():
     if not updates:
         if ND_ENABLED and PENDING_FILE.exists():
             pending = safe_load_pending(PENDING_FILE)
-            missing = {x["id"]: x for x in pending if x.get("viewer_source")
+            missing = {x["id"]: x for x in pending if (x.get("viewer_source") or x.get("trend_source"))
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
             if missing:

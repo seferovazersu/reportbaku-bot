@@ -500,6 +500,10 @@ def handle_callback(query):
     # A private admin-only bridge card is distinct from old user-consent cards.
     ack_callback(query)
     data = str(query.get("data") or "")
+    if data.startswith("tr1:"):
+        from trend_cards import handle_callback as trend_callback
+        trend_callback(sys.modules[__name__],query)
+        return
     if data.startswith("sn1:"):
         chat = (query.get("message") or {}).get("chat") or {}
         if (SMART_ENABLED and chat.get("type") == "private" and str(chat.get("id")) == ADMIN
@@ -594,6 +598,13 @@ def handle(message):
             media=bool(source.get("photo") or source.get("video")),
             forwarded=bool(source.get("forward_origin") or source.get("forward_date"))))
         return
+    if cmd == "trendmetn":
+        from trend_cards import enabled, edit_card
+        if is_admin and SMART_ENABLED and enabled():
+            edit_card(sys.modules[__name__],message,body)
+        else:
+            reply_user(chat_id,"Bu funksiya yalnız redaksiya üçündür və aktiv olmalıdır.")
+        return
     if cmd == "metn":
         if not is_admin:
             reply_user(chat_id, "Bu yalnız redaksiya üçündür.")
@@ -606,6 +617,9 @@ def handle(message):
                 or str(source.get("from", {}).get("id")) != TOKEN.split(":", 1)[0]
                 or not (source.get("photo") or source.get("video") or source.get("text"))):
             reply_user(chat_id, "Botun sənə kopyaladığı materialın özünə Reply et və /metn Xəbər mətni yaz.")
+            return
+        if str(source.get("text") or "").startswith("🚀 TREND XƏBƏRİ"):
+            reply_user(chat_id,"Trend kartı üçün /trendmetn istifadə et.")
             return
         ref = bridge_feedback(chat_id, source, body)
         if ref:
@@ -656,6 +670,8 @@ def handle(message):
 def main():
     global SMART_REQUESTS
     SMART_REQUESTS = 0
+    from trend_cards import SEEN as TREND_SEEN
+    TREND_SEEN.clear()
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", TOKEN):
         raise ValueError("NEWS_DESK_TOKEN missing or invalid")
     if not re.fullmatch(r"[1-9]\d*", ADMIN):

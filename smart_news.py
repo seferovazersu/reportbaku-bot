@@ -275,16 +275,21 @@ def digest_key(value):
 def group_keys(group):
     return {digest_key("url:"+x["link"].split("#")[0]) for x in group}|{digest_key("title:"+normalize(x["title"])) for x in group}
 
-def radar(now=None, previous=None, limit=2):
-    now = now or datetime.now(timezone.utc)
+def scan_radar(now, previous=None):
     previous = previous or {}
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(lambda e:fetch_feed(e,now),FEEDS))
     good = sum(r is not None for r in results)
     rows = [r for result in results if result for r in result]
     groups = [g for g in clusters(rows) if len({r["source"] for r in g})>=2 and not group_keys(g)&previous.keys()]
+    return groups, good, len(rows)
+
+
+def radar(now=None, previous=None, limit=2):
+    now = now or datetime.now(timezone.utc)
+    groups, good, total = scan_radar(now, previous)
     out = [f"🚀 TREND RADARI | {now.astimezone(BAKU):%d.%m %H:%M} Bakı",
-           f"RSS: {good}/{len(FEEDS)} mənbə oxundu • {len(rows)} son 12 saatlıq başlıq",
+           f"RSS: {good}/{len(FEEDS)} mənbə oxundu • {total} son 12 saatlıq başlıq",
            "Mövzu tezliyi üzrə təxmini siqnal; real Instagram baxış/trend ölçüsü və fakt təsdiqi deyil."]
     seen = set()
     for b, pattern in [("rb",GENERAL),("bz",CITY)]:
@@ -302,6 +307,51 @@ def radar(now=None, previous=None, limit=2):
         if not ranked:
             out.append("Yeni, bir neçə mənbədə görünən uyğun mövzu tapılmadı.")
     return "\n".join(out)[:3900], seen, good
+
+def interactive_radar(api, admin, token, now=None, previous=None, limit=2, notify_empty=True):
+    """One signed card per selected topic. A shared topic has a single card."""
+    from trend_cards import make_data, send_card, canonical_url
+    from news_bridge import BridgeError
+    now=now or datetime.now(timezone.utc)
+    groups,good,total=scan_radar(now,previous)
+    # Only known source domains, not arbitrary URLs embedded in feeds.
+    groups=[g for g in groups if len({r["source"] for r in g if canonical_url(r["source"],r["link"])})>=2]
+    general=r"qanun|hökumət|prezident|iqtisad|qiymət|təhsil|səhiyyə|rəsmi|nazir|dünya|məhkəmə|hadisə|qəza"
+    entertainment=r"konsert|festival|müğənni|aktyor|şou|serial|film|mədəniyyət|idman|park|teatr|turizm|sərgi|metro|nəqliyyat|yol|hava|sakin"
+    politics=r"prezident|parlament|nazir|dövlət başçısı|siyasi|müharibə|diplomat"
+    def title(g):
+        return " ".join(normalize(r["title"]) for r in g)
+    def count(g):
+        return len({r["source"] for r in g})
+    rb=sorted(groups,key=lambda g:(count(g),bool(re.search(general,title(g))),g[0]["date"]),reverse=True)[:limit]
+    bz=sorted([g for g in groups if re.search(entertainment,title(g)) and not re.search(politics,title(g))],
+              key=lambda g:(bool(re.search(r"konsert|festival|müğənni|aktyor|şou|film|teatr|sərgi",title(g))),count(g),g[0]["date"]),reverse=True)[:limit]
+    selection=[]
+    for g in rb+bz:
+        if g not in selection:
+            selection.append(g)
+    cards=[]
+    for g in selection:
+        tag="both" if g in rb and g in bz else "rb" if g in rb else "bz"
+        try:
+            cards.append((make_data(g,tag,now),g))
+        except BridgeError:
+            continue
+    msg=(f"🚀 TREND RADARI | {now.astimezone(BAKU):%d.%m %H:%M} Bakı\n"
+         f"RSS: {good}/{len(FEEDS)} mənbə • {total} başlıq • {len(cards)} trend kartı\n"
+         "Mənbələrdə yayılma üzrə ilkin siqnal (Instagram trendləri deyil).")
+    if not bz:
+        msg+="\nBakuZoom üçün uyğun çoxmənbəli mövzu tapılmadı."
+    if not cards:
+        msg+="\nYeni uyğun trend tapılmadı."
+    if cards or notify_empty:
+        api("sendMessage",chat_id=admin,text=msg,reply_markup={"inline_keyboard":[[{"text":"↩ SMART NEWS menyu","callback_data":"sn1:menu"}]]})
+    seen=set()
+    for data,g in cards:
+        send_card(api,admin,token,data)
+        seen.update(group_keys(g))
+    return seen,good
+
 
 def keyboard():
     return {"inline_keyboard":[
@@ -322,6 +372,11 @@ def action(api, admin, name):
         menu(api,admin)
         return
     if name=="trend":
+        from trend_cards import enabled
+        if enabled():
+            import news_desk as N
+            interactive_radar(api,admin,N.TOKEN)
+            return
         msg=radar()[0]
     elif name=="editor":
         msg="🧠 Redaktor\nXəbərə Reply edib /yoxla reportbaku və ya /yoxla bakuzoom yaz.\nRisk üçün /risk reportbaku və ya /risk bakuzoom yaz; ayrıca mətn də göndərə bilərsən."
@@ -357,11 +412,17 @@ def scheduled():
     now=datetime.now(timezone.utc)
     prev=load_json(path,dict) or {}
     prev={k:v for k,v in prev.items() if re.fullmatch(r"[0-9a-f]{64}",k) and isinstance(v,(int,float)) and now.timestamp()-86400*2<=v<=now.timestamp()}
-    msg,keys,good=radar(now,prev,limit=2)
+    from trend_cards import enabled as cards_enabled
+    if cards_enabled():
+        keys,good=interactive_radar(N.api,int(N.ADMIN),N.TOKEN,now,prev,limit=2,notify_empty=False)
+        msg=None
+    else:
+        msg,keys,good=radar(now,prev,limit=2)
     if not good:
         raise ValueError("All RSS sources unavailable")
     if keys:
-        N.send(int(N.ADMIN),msg)
+        if msg is not None:
+            N.send(int(N.ADMIN),msg)
         prev.update({k:now.timestamp() for k in keys})
         print("Radar: new digest delivered.")
     else:
