@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 21,
+  "count": 22,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -2340,14 +2340,14 @@
  },
  {
   "created": "2026-12-29T03:36:55.000004+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Ararat Mirzoyan: Türkiyə Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb",
   "summary": "Türkiyə Qarsdan Ermənistanla sərhədədək olan dəmir yolunun tikintisini yekunlaşdırıb. Ermənistan isə öz ərazisində hələ yalnız layihələndirmə mərhələsindədir.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/cis-countries/mirzoyan-turkiye-ermenistanla-serhededek-demir-yolunun-tikintisini-basa-catdirib-1026970",
   "sensitive": false,
-  "caption": "Ararat Mirzoyan: Türkiyə Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb\n\nTürkiyə Qarsdan Ermənistanla sərhədədək uzanan dəmir yolunun tikintisini demək olar ki, başa çatdırıb. Bunu Ermənistanın xarici işlər naziri Ararat Mirzoyan bildirib. Nazirin sözlərinə görə, Türkiyə tərəfində tikinti işləri yekunlaşmaq üzrə olduğu halda, Ermənistan öz ərazisindəki dəmir yolu hissəsinin hələ layihələndirilməsi mərhələsindədir. “Türkiyə Qarsdan Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb. Biz isə hələ tikintiyə başlamamışıq, yalnız layihələndirmə ilə məşğuluq. Türkiyə tərəfində sadəcə bir neçə metrlik körpünün və ya onun yarısının tikintisi qalıb”, – deyə Mirzoyan qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AraratMirzoyan #Türkiyə #Ermənistan #dəmiryolu",
+  "caption": "Ararat Mirzoyan: Türkiyə Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb\n\nTürkiyə Qarsdan Ermənistanla sərhədədək uzanan dəmir yolunun tikintisini demək olar ki, başa çatdırıb. Bunu Ermənistanın xarici işlər naziri Ararat Mirzoyan bildirib. Nazirin sözlərinə görə, Türkiyə tərəfində tikinti işləri yekunlaşmaq üzrə olduğu halda, Ermənistan öz ərazisindəki dəmir yolu hissəsinin hələ layihələndirilməsi mərhələsindədir. “Türkiyə Qarsdan Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb. Biz isə hələ tikintiyə başlamamışıq, yalnız layihələndirmə ilə məşğuluq. Türkiyə tərəfində sadəcə bir neçə metrlik körpünün və ya onun yarısının tikintisi qalıb”, – deyə Mirzoyan qeyd edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/998\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AraratMirzoyan #Türkiyə #Ermənistan #dəmiryolu",
   "tg_caption": "🏛 Türkiyə Qarsdan Ermənistanla sərhədədək uzanan dəmir yolunun tikintisini demək olar ki, başa çatdırıb.\n\nBunu Ermənistanın xarici işlər naziri Ararat Mirzoyan ölkənin İctimai Televiziyasına müsahibəsində bildirib. Nazirin sözlərinə görə, Türkiyə tərəfində tikinti işləri yekunlaşmaq üzrə olduğu halda, Ermənistan öz ərazisindəki dəmir yolu hissəsinin hələ layihələndirilməsi mərhələsindədir.\n\n“Türkiyə Qarsdan Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb. Biz isə hələ tikintiyə başlamamışıq, yalnız layihələndirmə ilə məşğuluq. Türkiyə tərəfində sadəcə bir neçə metrlik körpünün və ya onun yarısının tikintisi qalıb”, – deyə Mirzoyan bildirib. Nazirin fikrincə, Ankaranın dəmir yolu infrastrukturuna investisiya yatırması Türkiyənin Ermənistanla sərhədi açmaq niyyətindən xəbər verir.",
   "custom_source": "",
   "account": "bz",
@@ -2364,11 +2364,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-071200-04-r.jpg"
+  "cover": "20261229-071200-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/998",
+  "published_at": "2026-12-29T03:53:59.687348+00:00",
+  "instagram_id": "18041319071729560",
+  "permalink": "https://www.instagram.com/reel/DhhKDsBB12h/"
  },
  {
   "created": "2026-12-29T03:36:55.000004+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Ararat Mirzoyan: Türkiyə Ermənistanla sərhədədək dəmir yolunun tikintisini başa çatdırıb",
   "summary": "Türkiyə Qarsdan Ermənistanla sərhədədək olan dəmir yolunun tikintisini yekunlaşdırıb. Ermənistan isə öz ərazisində hələ yalnız layihələndirmə mərhələsindədir.",
@@ -2383,6 +2388,10 @@
   "src_name": "APA",
   "id": "20261229-071200-04-r-st",
   "kind": "story",
-  "image": "posts/20261229-071200-04-r-st.jpg"
+  "image": "posts/20261229-071200-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T03:54:11.558375+00:00",
+  "instagram_id": "18193519981419128",
+  "permalink": ""
  }
 ]
