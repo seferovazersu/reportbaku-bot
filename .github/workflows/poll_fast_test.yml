@@ -34,6 +34,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
           NEWS_DESK_BRIDGE_ENABLED: ${{ vars.NEWS_DESK_BRIDGE_ENABLED }}
+          SMART_GROWTH_ENABLED: ${{ vars.SMART_GROWTH_ENABLED }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
@@ -41,6 +42,7 @@ jobs:
           INSTAGRAM_USER_ID_2: ${{ secrets.INSTAGRAM_USER_ID_2 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           HOLIDAY_MODE: ${{ vars.HOLIDAY_MODE }}
+          SMART_REELS_PRO: ${{ vars.SMART_REELS_PRO }}
           HOLIDAY_DISABLED: ${{ vars.HOLIDAY_DISABLED }}
           HOLIDAY_DATES: ${{ vars.HOLIDAY_DATES }}
           GH_TOKEN: ${{ github.token }}

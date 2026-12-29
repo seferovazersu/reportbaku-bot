@@ -51,6 +51,12 @@ def cleanup(pending):
         except Exception:
             age = timedelta(0)
         if age > timedelta(days=KEEP_DAYS_IMAGES):
+            # Growth carousel assets use their own prefix; preserve other media cleanup.
+            if p.get("growth_post") and p.get("kind")=="carousel":
+                for item in p.get("items",[]):
+                    path=Path(item.get("path") or "")
+                    if path.parent==Path("posts") and path.name.startswith(str(p.get("id"))+"-") and path.is_file():
+                        path.unlink()
             image = p.get("image")
             if image and Path(image).is_file():
                 Path(image).unlink()

@@ -216,7 +216,7 @@ def edit(text, brand):
 
 
 def command(text):
-    m = re.match(r"^/([A-Za-z_]+)(?:@([A-Za-z0-9_]+))?(?:\s+|$)", text)
+    m = re.match(r"^/([A-Za-z_][A-Za-z_0-9]*)(?:@([A-Za-z0-9_]+))?(?:\s+|$)", text)
     if not m or (m.group(2) and m.group(2).lower() != USERNAME):
         return "", text
     return m.group(1).lower(), text[m.end():].strip()
@@ -500,6 +500,10 @@ def handle_callback(query):
     # A private admin-only bridge card is distinct from old user-consent cards.
     ack_callback(query)
     data = str(query.get("data") or "")
+    if data.startswith("gr1:"):
+        from growth_news import callback
+        callback(sys.modules[__name__], query)
+        return
     if data.startswith("tr1:"):
         from trend_cards import handle_callback as trend_callback
         trend_callback(sys.modules[__name__],query)
@@ -578,6 +582,13 @@ def handle(message):
     if cmd in ("start", "help"):
         reply_user(chat_id, PUBLIC_HELP + ("\n\n" + ADMIN_HELP if is_admin else "")
                    + ("\n\nSMART NEWS PRO: /panel" if SMART_ENABLED and is_admin else ""))
+        return
+    if cmd in ("growth", "gunun5", "growthstory", "karusel", "bakirubrika"):
+        if is_admin:
+            from growth_news import command as growth_command
+            growth_command(sys.modules[__name__], cmd, body)
+        else:
+            reply_user(chat_id, "Bu funksiya yalnız redaksiya üçündür.")
         return
     if SMART_ENABLED and cmd in ("panel", "risk", "trend"):
         if not is_admin:

@@ -151,6 +151,9 @@ def keyboard(mac,data=None):
         rows += [[prep["rb"],prep["bz"]],[button("✅ Hər iki səhifə "+label,"both")]]
     else:
         rows += [[prep[target]]]
+    from growth_payload import enabled as growth_enabled
+    if growth_enabled():
+        rows += [[{"text":"📈 Viral köməkçi","callback_data":"gr1:trendviral"}]]
     rows += [[button("🔗 Mənbələri göstər","sources"),button("❌ Keç","skip")]]
     return {"inline_keyboard":rows}
 

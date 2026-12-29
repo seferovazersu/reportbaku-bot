@@ -354,7 +354,8 @@ def interactive_radar(api, admin, token, now=None, previous=None, limit=2, notif
 
 
 def keyboard():
-    return {"inline_keyboard":[
+    from growth_payload import enabled as growth_enabled
+    rows = [
         [{"text":"🛡️ ReportBaku riski","callback_data":"sn1:risk_rb"},{"text":"🛡️ BakuZoom riski","callback_data":"sn1:risk_bz"}],
         [{"text":"🚀 Trend radarı","callback_data":"sn1:trend"},{"text":"🧠 Xəbər redaktoru","callback_data":"sn1:editor"}],
         [{"text":"📊 ReportBaku SMM","callback_data":"sn1:smm_rb"},{"text":"📊 BakuZoom SMM","callback_data":"sn1:smm_bz"}],
@@ -362,7 +363,10 @@ def keyboard():
         [{"text":"⚙️ Sistem","callback_data":"sn1:status"},{"text":"🔄 Menyu","callback_data":"sn1:menu"}],
         [{"text":"Əsas paylaşım botu","url":"https://t.me/Report_baku_approve_bot"},
          {"text":"Tam SMM workflow","url":"https://github.com/seferovazersu/reportbaku-bot/actions/workflows/smm_pro.yml"}]
-    ]}
+    ]
+    if growth_enabled():
+        rows.insert(-1,[{"text":"📈 SMART GROWTH PRO","callback_data":"gr1:menu"}])
+    return {"inline_keyboard":rows}
 
 def menu(api, admin):
     api("sendMessage",chat_id=admin,text="SMART NEWS PRO | ReportBaku & BakuZoom\nYalnız redaksiya. Düymələr növbəti News Desk yoxlamasında işlənir.\n/risk reportbaku Mətn • /risk bakuzoom Mətn (Reply də olar).",reply_markup=keyboard())
