@@ -2400,7 +2400,12 @@
   "created": "2026-12-29T07:51:51.794608+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhgWsza17ETCqCKPuhk-STcnXhLq8QAAJbogACEOuhSQvusNgipoXCPQQ",
+    "type": "video"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "Bakı Metropolitenində istilik sisteminin olmaması iddia edilib",
@@ -2424,7 +2429,8 @@
   "source_title": "Bakı metrosunda işçilər soyuqdan donur",
   "link": "https://publika.az/news/neqliyyat/655333.html",
   "sensitive": false,
-  "card_id": 8572
+  "card_id": 8572,
+  "card_sent": true
  },
  {
   "id": "20261229-115151-02",
@@ -2432,7 +2438,12 @@
   "created": "2026-12-29T07:51:51.794608+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhgmsza85EYXyybMWEkms7ILs9jIhFAALxJWsbEOuhSRRbkq-QqlfRAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "Tovuzda ölümlə nəticələnən yol qəzası baş verib",
@@ -2456,7 +2467,8 @@
   "source_title": "Tovuzda ölümlə nəticələnən yol qəzası baş verib",
   "link": "https://apa.az/incident/tovuzda-olumle-neticelenen-yol-qezasi-bas-verib-1027081",
   "sensitive": true,
-  "card_id": 8573
+  "card_id": 8573,
+  "card_sent": true
  },
  {
   "id": "20261229-115151-03",
@@ -2464,7 +2476,12 @@
   "created": "2026-12-29T07:51:51.794608+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhg2sza-kCEY81AU8vOgKOKNzGjbYuAALyJWsbEOuhSQABnIVrq16NowEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İQTİSADİYYAT",
   "account": "rb",
   "headline": "Parisdə 1856-cı ildən fəaliyyət göstərən BHV mağazası bağlandı",
@@ -2488,7 +2505,8 @@
   "source_title": "Parisdəki 170 illik mağaza bağlandı",
   "link": "https://metbuat.az/news/1569547/parisdeki-170-illik-magaza-baglandi.html",
   "sensitive": false,
-  "card_id": 8574
+  "card_id": 8574,
+  "card_sent": true
  },
  {
   "id": "20261229-115151-04",
@@ -2496,7 +2514,12 @@
   "created": "2026-12-29T07:51:51.794608+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhhGszbAAB-LbsCNbz1xpvU623M44q1gAC8yVrGxDroUlxBE2KCJoe6QEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "account": "rb",
   "headline": "Havanada minlərlə sakin ABŞ zərbələrinə qarşı küçələrə çıxıb",
@@ -2520,6 +2543,7 @@
   "source_title": "Havana küçələrə çıxdı",
   "link": "https://www.qafqazinfo.az/news/detail/havana-kucelere-cixdi-istirak-etmeyenin-maasi-kesilecek-fotolar-533561",
   "sensitive": true,
-  "card_id": 8575
+  "card_id": 8575,
+  "card_sent": true
  }
 ]
