@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 18,
+  "count": 21,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -2176,14 +2176,14 @@
  },
  {
   "created": "2026-12-29T03:35:40.454575+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Türkiyə XİN Kubadakı vəziyyətin beynəlxalq hüquq yolu ilə həllini dəstəkləyir",
   "summary": "Türkiyə Xarici İşlər Nazirliyi Kubadakı hadisələrin beynəlxalq hüquq və dialoq yolu ilə həllini dəstəklədiyini açıqlayıb. Qurum regional sabitliyin və sülhün qorunmasının vacibliyini bildirib.",
   "source_note": "Mənbə: Trend.az",
   "link": "https://az.trend.az/other/world/4262357.html",
   "sensitive": true,
-  "caption": "Türkiyə XİN Kubadakı vəziyyətin beynəlxalq hüquq yolu ilə həllini dəstəkləyir\n\nTürkiyə Xarici İşlər Nazirliyi Kubadakı hadisələrin inkişafını diqqətlə izlədiyini və problemlərin beynəlxalq hüquq normaları əsasında, dialoq yolu ilə həllinin tərəfdarı olduğunu bəyan edib. Qurum regional sabitliyin, sülhün və Kuba xalqının rifahının qorunmasına böyük əhəmiyyət verdiyini vurğulayıb. Bəyanatda baş verən hadisələrin beynəlxalq təhlükəsizliyə mənfi təsir göstərməməli olduğu qeyd olunub. Xatırladaq ki, dekabrın 28-də ABŞ Prezidenti Donald Tramp ABŞ-nin Kubaya zərbə endirdiyini, hərbi obyekti və gəmiqayırma zavodunu məhv etdiyini açıqlamışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Türkiyə #Kuba #XİN #Siyasət",
+  "caption": "Türkiyə XİN Kubadakı vəziyyətin beynəlxalq hüquq yolu ilə həllini dəstəkləyir\n\nTürkiyə Xarici İşlər Nazirliyi Kubadakı hadisələrin inkişafını diqqətlə izlədiyini və problemlərin beynəlxalq hüquq normaları əsasında, dialoq yolu ilə həllinin tərəfdarı olduğunu bəyan edib. Qurum regional sabitliyin, sülhün və Kuba xalqının rifahının qorunmasına böyük əhəmiyyət verdiyini vurğulayıb. Bəyanatda baş verən hadisələrin beynəlxalq təhlükəsizliyə mənfi təsir göstərməməli olduğu qeyd olunub. Xatırladaq ki, dekabrın 28-də ABŞ Prezidenti Donald Tramp ABŞ-nin Kubaya zərbə endirdiyini, hərbi obyekti və gəmiqayırma zavodunu məhv etdiyini açıqlamışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/996\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Türkiyə #Kuba #XİN #Siyasət",
   "tg_caption": "🌐 Türkiyə Kubadakı vəziyyətin beynəlxalq hüquq yolu ilə həllini dəstəkləyir\n\nTürkiyə Xarici İşlər Nazirliyi Kubadakı hadisələrlə bağlı bəyanat yayıb. Qurumdan bildirilib ki, rəsmi Ankara ölkədəki prosesləri diqqətlə izləyir və problemlərin beynəlxalq hüquq normaları əsasında, dialoq yolu ilə həllini dəstəkləyir.\n\n\"Biz Kubadakı hadisələrin inkişafını diqqətlə izləyirik. Türkiyə regional sabitliyin, sülhün və Kuba xalqının rifahının qorunmasına böyük əhəmiyyət verir. Baş verən hadisələr beynəlxalq təhlükəsizliyə mənfi təsir göstərməməlidir. Problemlərin beynəlxalq hüquq normaları əsasında və dialoq yolu ilə həllini dəstəkləyirik\", – deyə nazirliyin açıqlamasında qeyd olunub.\n\nQeyd edək ki, dekabrın 28-də ABŞ Prezidenti Donald Tramp ölkəsinin Kubaya zərbə endirdiyini, hərbi obyekti və gəmiqayırma zavodunu məhv etdiyini bəyan etmişdi.",
   "custom_source": "",
   "account": "rb",
@@ -2200,11 +2200,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-071200-01-r.jpg"
+  "cover": "20261229-071200-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/996",
+  "published_at": "2026-12-29T03:48:08.013640+00:00",
+  "instagram_id": "18246288265318118",
+  "permalink": "https://www.instagram.com/reel/DhhJX4hzory/"
  },
  {
   "created": "2026-12-29T03:35:40.454575+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Türkiyə XİN Kubadakı vəziyyətin beynəlxalq hüquq yolu ilə həllini dəstəkləyir",
   "summary": "Türkiyə Xarici İşlər Nazirliyi Kubadakı hadisələrin beynəlxalq hüquq və dialoq yolu ilə həllini dəstəklədiyini açıqlayıb. Qurum regional sabitliyin və sülhün qorunmasının vacibliyini bildirib.",
@@ -2219,18 +2224,22 @@
   "src_name": "Trend.az",
   "id": "20261229-071200-01-r-st",
   "kind": "story",
-  "image": "posts/20261229-071200-01-r-st.jpg"
+  "image": "posts/20261229-071200-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T03:48:25.460902+00:00",
+  "instagram_id": "18123145655040095",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T03:36:05.878280+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "İrəvanda idmançılar arasında insident baş verdi",
   "summary": "Hype FC turnirinin mətbuat konfransında Şarabutdin Maqomedov və Giga Çikadze arasında mübahisə yaşanıb. Tərəflər arasında yaranan qarşıdurma fiziki itələməyə çevrilib.",
   "source_note": "Mənbə: Haqqin.az",
   "link": "https://haqqin.az/newsarchive/402580",
   "sensitive": true,
-  "caption": "İrəvanda idmançılar arasında insident baş verdi\n\nİrəvanda keçirilən Hype FC turnirinin mətbuat konfransında idmançılar arasında dava düşüb. Rusiya təmsilçisi Şarabutdin Maqomedov ilə gürcü döyüşçü Giga Çikadze arasında mübahisə yaranıb. Söz savaşı zamanı tərəflər bir-birini itələyib və Çikadze zərbə endirməyə cəhd edib. Qarşıdurma nəticəsində Çikadze qarşılıqlı zərbə alaraq müvazinətini itirib. Qeyd olunub ki, bu, son dövrdə dağstanlılar və gürcülər arasında baş verən növbəti insidentdir. Hype FC turniri dekabrın 30-da İrəvanda baş tutacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #dava #mətbuatkonfransı #HypeFC",
+  "caption": "İrəvanda idmançılar arasında insident baş verdi\n\nİrəvanda keçirilən Hype FC turnirinin mətbuat konfransında idmançılar arasında dava düşüb. Rusiya təmsilçisi Şarabutdin Maqomedov ilə gürcü döyüşçü Giga Çikadze arasında mübahisə yaranıb. Söz savaşı zamanı tərəflər bir-birini itələyib və Çikadze zərbə endirməyə cəhd edib. Qarşıdurma nəticəsində Çikadze qarşılıqlı zərbə alaraq müvazinətini itirib. Qeyd olunub ki, bu, son dövrdə dağstanlılar və gürcülər arasında baş verən növbəti insidentdir. Hype FC turniri dekabrın 30-da İrəvanda baş tutacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/995\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #idman #dava #mətbuatkonfransı #HypeFC",
   "tg_caption": "🏟 İrəvanda keçirilən Hype FC turnirinin mətbuat konfransında idmançılar arasında insident baş verib.\n\nRusiyalı döyüşçü Şarabutdin Maqomedov ilə gürcü idmançı Giga Çikadze arasında mübahisə yaranıb. Maqomedov Çikadzenin güləş bacarıqlarını tənqid edib və Zabit Maqomedşaripovla döyüşünü xatırladaraq sərt fikirlər səsləndirib. Söhbət zamanı Maqomedov “Bорьба и он - несовместимые вещи” deyə bildirib. \n\nSöz savaşı tezliklə fiziki qarşıdurmaya çevrilib və idmançılar bir-birini itələyiblər. Çikadze zərbə endirməyə çalışsa da, qarşı tərəfdən cavab zərbəsi alaraq müvazinətini itirib. Bu hadisə son zamanlar müxtəlif idmançılar arasında yaşanan qarşıdurmaların davamı olub. Xatırladaq ki, Hype FC turniri dekabrın 30-da İrəvanda keçiriləcək.",
   "custom_source": "",
   "account": "rb",
@@ -2247,11 +2256,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-071200-02-r.jpg"
+  "cover": "20261229-071200-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/995",
+  "published_at": "2026-12-29T03:47:21.109585+00:00",
+  "instagram_id": "18085239359394878",
+  "permalink": "https://www.instagram.com/reel/DhhJSrbv-H8/"
  },
  {
   "created": "2026-12-29T03:36:05.878280+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İDMAN",
   "headline": "İrəvanda idmançılar arasında insident baş verdi",
   "summary": "Hype FC turnirinin mətbuat konfransında Şarabutdin Maqomedov və Giga Çikadze arasında mübahisə yaşanıb. Tərəflər arasında yaranan qarşıdurma fiziki itələməyə çevrilib.",
@@ -2266,18 +2280,22 @@
   "src_name": "Haqqin.az",
   "id": "20261229-071200-02-r-st",
   "kind": "story",
-  "image": "posts/20261229-071200-02-r-st.jpg"
+  "image": "posts/20261229-071200-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T03:48:19.383555+00:00",
+  "instagram_id": "18110304911010147",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T03:36:37.225940+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Türkiyənin Qara dəniz sahilində naməlum pilotsuz uçuş aparatı tapılıb",
   "summary": "Türkiyənin Sakarya vilayətində Qara dəniz sahilinə naməlum pilotsuz aparat düşüb. Aparatın mənşəyi hələ ki müəyyən edilməyib.",
   "source_note": "Mənbə: Minval.az",
   "link": "https://minval.az/news/124569296",
   "sensitive": false,
-  "caption": "Türkiyənin Qara dəniz sahilində naməlum pilotsuz uçuş aparatı tapılıb\n\nTürkiyənin Sakarya vilayətində Qara dəniz sahilinə naməlum pilotsuz uçuş aparatı atılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #QaraDəniz #Drone",
+  "caption": "Türkiyənin Qara dəniz sahilində naməlum pilotsuz uçuş aparatı tapılıb\n\nTürkiyənin Sakarya vilayətində Qara dəniz sahilinə naməlum pilotsuz uçuş aparatı atılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/997\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #QaraDəniz #Drone",
   "tg_caption": "🚨 Türkiyənin Qara dəniz sahilində naməlum pilotsuz uçuş aparatı aşkarlanıb.\n\nSakarya vilayətinin sahilinə dalğaların çıxardığı aparatın mənşəyi hələlik məlum deyil. Türkiyə mətbuatının yaydığı məlumata əsasən, qurğunun hansı ölkəyə və ya quruma məxsus olduğunu müəyyənləşdirmək üçün araşdırmalara başlanılıb. Hadisə yerində aidiyyəti qurumlar tərəfindən araşdırma aparılır.",
   "custom_source": "",
   "account": "rb",
@@ -2294,7 +2312,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-071200-03-r.jpg"
+  "cover": "20261229-071200-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/997",
+  "published_at": "2026-12-29T03:49:05.187737+00:00",
+  "instagram_id": "17896044231688998",
+  "permalink": "https://www.instagram.com/reel/DhhJfFXBLyb/"
  },
  {
   "created": "2026-12-29T03:36:37.225940+00:00",
