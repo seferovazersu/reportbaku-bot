@@ -1,0 +1,26 @@
+name: SMART GROWTH - Daily digest
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 16 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: growth-daily-readonly
+  cancel-in-progress: false
+jobs:
+  digest:
+    if: ${{ github.ref == 'refs/heads/main' && vars.SMART_GROWTH_ENABLED == 'true' && (github.event_name == 'workflow_dispatch' || vars.SMART_GROWTH_DAILY_AUTO == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Send private daily draft cards
+        env:
+          SMART_GROWTH_ENABLED: ${{ vars.SMART_GROWTH_ENABLED }}
+          NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
+          NEWS_DESK_ADMIN_ID: ${{ secrets.NEWS_DESK_ADMIN_ID || secrets.TELEGRAM_CHAT_ID }}
+          NEWS_DESK_BOT_USERNAME: ${{ vars.NEWS_DESK_BOT_USERNAME }}
+        run: python3 growth_news.py
