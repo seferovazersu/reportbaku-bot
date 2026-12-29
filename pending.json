@@ -2854,7 +2854,12 @@
   "status": "awaiting_media",
   "custom": true,
   "raw_text": "Bakı-Sumqayıt yolunda avtomobil yandı",
-  "media": [],
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIhoWszjHiCMzf838Jpfqfgmqp0ZmtoAAKrowACEOuhSazKa4iaEp5IPQQ",
+    "type": "video"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "headline": "Bakı-Sumqayıt yolunda avtomobil yandı",
   "summary": "Bu barədə Publika, Day.az, Oxu.az məlumat yayıb.",
@@ -2878,7 +2883,7 @@
   "custom_source": "Mənbə: Publika, Day.az, Oxu.az",
   "show_source": true,
   "tg_caption": "Bakı-Sumqayıt yolunda avtomobil yandı",
-  "card_id": 8607,
+  "card_id": 8611,
   "card_sent": true
  }
 ]
