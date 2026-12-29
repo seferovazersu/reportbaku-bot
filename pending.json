@@ -4973,5 +4973,56 @@
   "published_at": "2026-12-29T19:28:58.539543+00:00",
   "instagram_id": "17958868404351341",
   "permalink": ""
+ },
+ {
+  "id": "20261229-233223-u",
+  "kind": "news",
+  "created": "2026-12-29T19:32:23.319604+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanvar\" stansiyası ilə birləşdirən 114B nömrəli marşrutun avtobusları yenilənir. Azərbaycan Yerüstü Nəqliyyat Agentliyi bildirib ki, 2027-ci il yanvarın 1-dən xəttə 12 CNG texnologiyalı avtobus buraxılacaq.\n\nAvtobuslar sərnişinlərə 10-12 dəqiqə hərəkət intervalı ilə xidmət göstərəcək. Marşrutda ödəniş nağdsız olacaq, gedişhaqqı isə 0,70 manat müəyyən edilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiQWs0Co6lXscdN6YhTWWY1ihGsIXAAAIELmsbFVqhScMwOphjN2bqAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanva",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanvar\" stansiyası ilə birləşdirən ",
+  "link": "",
+  "sensitive": false
+ },
+ {
+  "id": "20261229-233223-u",
+  "kind": "news",
+  "created": "2026-12-29T19:32:23.703893+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🕯️ Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova vəfat edib\n\nMingəçevirdə ibtidai sinif müəllimi kimi çalışmış Minayə Məmmədova vəfat edib. Məlumata görə, pedaqoq doğum günündə dünyasını dəyişib.\n\n80 yaşlı Minayə Məmmədova uzun illər şəhərdə ibtidai sinif müəllimi kimi çalışıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiQms0CqEAAf2WHlnksdXKW13xGAmcHwACBi5rGxVaoUnY0yATgmD4gwEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🕯️ Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova vəfat edib\n\nMingəçevirdə ibtidai s",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🕯️ Mingəçevirdə ibtidai sinif müəllimi Minayə Məmmədova vəfat edib\n\nMingəçevirdə ibtidai sinif müəllimi kimi çalışmış Mi",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
