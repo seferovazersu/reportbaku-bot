@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 26,
+  "count": 27,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -2888,14 +2888,14 @@
  },
  {
   "created": "2026-12-29T10:34:00.834870+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı-Sumqayıt yolunda avtomobil yandı",
   "summary": "Bu barədə Publika, Day.az, Oxu.az məlumat yayıb.",
   "source_note": "Mənbə: Publika, Day.az, Oxu.az",
   "link": "https://publika.az/news/hadise/655351.html",
   "sensitive": false,
-  "caption": "Bakı-Sumqayıt yolunda avtomobil yandı\n\nMənbə: Publika, Day.az, Oxu.az\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "caption": "Bakı-Sumqayıt yolunda avtomobil yandı\n\nMənbə: Publika, Day.az, Oxu.az\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1005",
   "tg_caption": "Bakı-Sumqayıt yolunda avtomobil yandı",
   "custom_source": "Mənbə: Publika, Day.az, Oxu.az",
   "account": "bz",
@@ -2919,11 +2919,16 @@
    }
   ],
   "cover": "tr-ad6f75a92367f72d7074-bz-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIhoWszjHiCMzf838Jpfqfgmqp0ZmtoAAKrowACEOuhSazKa4iaEp5IPQQ"
+  "src_video_file_id": "BAACAgIAAxkBAAIhoWszjHiCMzf838Jpfqfgmqp0ZmtoAAKrowACEOuhSazKa4iaEp5IPQQ",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1005",
+  "published_at": "2026-12-29T10:37:10.042964+00:00",
+  "instagram_id": "17973911991208809",
+  "permalink": "https://www.instagram.com/reel/Dhh4LdcIL4k/"
  },
  {
   "created": "2026-12-29T10:34:00.834870+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı-Sumqayıt yolunda avtomobil yandı",
   "summary": "Bu barədə Publika, Day.az, Oxu.az məlumat yayıb.",
@@ -2944,6 +2949,10 @@
   "src_name": "Publika, Day.az, Oxu.az",
   "id": "tr-ad6f75a92367f72d7074-bz-r-st",
   "kind": "story",
-  "image": "posts/tr-ad6f75a92367f72d7074-bz-r-st.jpg"
+  "image": "posts/tr-ad6f75a92367f72d7074-bz-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T10:37:23.229031+00:00",
+  "instagram_id": "18134858194886260",
+  "permalink": ""
  }
 ]
