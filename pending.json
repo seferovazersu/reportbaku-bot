@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 31,
+  "count": 32,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3534,14 +3534,14 @@
  },
  {
   "created": "2026-12-29T14:21:25.958676+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu",
   "summary": "Kobra Murat gəlinləri ilə birlikdə şou göstərib. Həmin anlarda dollarlar havada uçuşub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu\n\nKobra Murat gəlinləri ilə birgə şou nümayiş etdirib. Tədbir zamanı dollarların havada uçuşduğu qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #KobraMurat #şou #musiqi #əyləncə",
+  "caption": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu\n\nKobra Murat gəlinləri ilə birgə şou nümayiş etdirib. Tədbir zamanı dollarların havada uçuşduğu qeyd olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1012\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #KobraMurat #şou #musiqi #əyləncə",
   "tg_caption": "💃 Kobra Murat gəlinləri ilə birlikdə maraqlı şou göstərib. Şou zamanı baş verən maraqlı anlarda dollarlar havada uçuşub. Sənətçinin bu performansı diqqət çəkib.",
   "custom_source": "",
   "account": "bz",
@@ -3558,11 +3558,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-181954-u-r.jpg"
+  "cover": "20261229-181954-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1012",
+  "published_at": "2026-12-29T14:24:37.264079+00:00",
+  "instagram_id": "18125747639060407",
+  "permalink": "https://www.instagram.com/reel/DhiSMe7uV9m/"
  },
  {
   "created": "2026-12-29T14:21:25.958676+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Kobra Murat gəlinləri ilə şou göstərdi və dollarlar havada uçuşdu",
   "summary": "Kobra Murat gəlinləri ilə birlikdə şou göstərib. Həmin anlarda dollarlar havada uçuşub.",
@@ -3577,6 +3582,10 @@
   "src_name": "",
   "id": "20261229-181954-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-181954-u-r-st.jpg"
+  "image": "posts/20261229-181954-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T14:24:50.164192+00:00",
+  "instagram_id": "18027838808957590",
+  "permalink": ""
  }
 ]
