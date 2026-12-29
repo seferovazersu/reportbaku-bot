@@ -4791,7 +4791,12 @@
   "created": "2026-12-29T19:18:36.694287+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiNWs0B7zFTFQ4hUAHp6QISAPJKgABHwAC7C1rGxVaoUm1JbQ8bm_3qgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "İDMAN",
   "account": "rb",
   "headline": "Yuventus türkiyəli futbolçu Kenan Yıldız üçün 120 milyon avro istəyir",
@@ -4816,7 +4821,8 @@
   "source_title": "\"Yuventus\" türkiyəli futbolçuya qiymət qoydu -120 milyon avro!",
   "link": "https://sia.az/az/news/sport/1383804.html",
   "sensitive": false,
-  "card_id": 8754
+  "card_id": 8754,
+  "card_sent": true
  },
  {
   "id": "20261229-231836-02",
@@ -4824,7 +4830,12 @@
   "created": "2026-12-29T19:18:36.694287+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiNms0B9XtjfUkz23Er7BRYEBdpTp4AALtLWsbFVqhSctSiXkT9jS3AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "DÜNYA",
   "account": "rb",
   "headline": "Argentina qızıl pasport qiymətini 500 min dollara qaldırdı",
@@ -4848,6 +4859,7 @@
   "source_title": "\"Qızıl pasport\"ın qiyməti 500 min dollara qaldırıldı",
   "link": "https://publika.az/news/dunya/655446.html",
   "sensitive": false,
-  "card_id": 8755
+  "card_id": 8755,
+  "card_sent": true
  }
 ]
