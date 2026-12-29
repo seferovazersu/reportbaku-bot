@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 46,
+  "count": 47,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5127,14 +5127,14 @@
  },
  {
   "created": "2026-12-29T19:57:07.526020+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "114B marşrut xəttinə 2027-ci ildən yeni avtobuslar buraxılacaq",
   "summary": "Müşfiqabad qəsəbəsi ilə \"20 Yanvar\" stansiyasını birləşdirən 114B nömrəli marşrut üzrə 2027-ci il yanvarın 1-dən 12 ədəd CNG mühərrikli avtobus xidmət göstərəcək. Sərnişinlərə 10-12 dəqiqəlik hərəkət intervalı təqdim ediləcək, gediş haqqı isə 0,70 manat təşkil edəcək və ödənişlər nağdsız həyata keçiriləcək.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "114B marşrut xəttinə 2027-ci ildən yeni avtobuslar buraxılacaq\n\n🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanvar\" stansiyası ilə birləşdirən 114B nömrəli marşrutun avtobusları yenilənir. Azərbaycan Yerüstü Nəqliyyat Agentliyi bildirib ki, 2027-ci il yanvarın 1-dən xəttə 12 CNG texnologiyalı avtobus buraxılacaq.\n\nAvtobuslar sərnişinlərə 10-12 dəqiqə hərəkət intervalı ilə xidmət göstərəcək. Marşrutda ödəniş nağdsız olacaq, gedişhaqqı isə 0,70 manat müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #114Bmarşrutu #AYNA #ictimainəqliyyat #BakıNəqliyyatı #avtobus",
+  "caption": "114B marşrut xəttinə 2027-ci ildən yeni avtobuslar buraxılacaq\n\n🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanvar\" stansiyası ilə birləşdirən 114B nömrəli marşrutun avtobusları yenilənir. Azərbaycan Yerüstü Nəqliyyat Agentliyi bildirib ki, 2027-ci il yanvarın 1-dən xəttə 12 CNG texnologiyalı avtobus buraxılacaq.\n\nAvtobuslar sərnişinlərə 10-12 dəqiqə hərəkət intervalı ilə xidmət göstərəcək. Marşrutda ödəniş nağdsız olacaq, gedişhaqqı isə 0,70 manat müəyyən edilib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1027\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #114Bmarşrutu #AYNA #ictimainəqliyyat #BakıNəqliyyatı #avtobus",
   "tg_caption": "🚌 114B marşrutunda 2027-ci ildən 12 CNG avtobus işləyəcək\n\nMüşfiqabad qəsəbəsini \"20 Yanvar\" stansiyası ilə birləşdirən 114B nömrəli marşrutun avtobusları yenilənir. Azərbaycan Yerüstü Nəqliyyat Agentliyi bildirib ki, 2027-ci il yanvarın 1-dən xəttə 12 CNG texnologiyalı avtobus buraxılacaq.\n\nAvtobuslar sərnişinlərə 10-12 dəqiqə hərəkət intervalı ilə xidmət göstərəcək. Marşrutda ödəniş nağdsız olacaq, gedişhaqqı isə 0,70 manat müəyyən edilib.",
   "custom_source": "",
   "account": "rb",
@@ -5142,11 +5142,16 @@
   "src_name": "",
   "id": "20261229-235628-u-p",
   "kind": "post",
-  "image": "posts/20261229-235628-u-p.jpg"
+  "image": "posts/20261229-235628-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1027",
+  "published_at": "2026-12-29T19:57:36.319471+00:00",
+  "instagram_id": "18120560273169894",
+  "permalink": "https://www.instagram.com/p/Dhi4X5jHMcx/"
  },
  {
   "created": "2026-12-29T19:57:07.526020+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "114B marşrut xəttinə 2027-ci ildən yeni avtobuslar buraxılacaq",
   "summary": "Müşfiqabad qəsəbəsi ilə \"20 Yanvar\" stansiyasını birləşdirən 114B nömrəli marşrut üzrə 2027-ci il yanvarın 1-dən 12 ədəd CNG mühərrikli avtobus xidmət göstərəcək. Sərnişinlərə 10-12 dəqiqəlik hərəkət intervalı təqdim ediləcək, gediş haqqı isə 0,70 manat təşkil edəcək və ödənişlər nağdsız həyata keçiriləcək.",
@@ -5161,6 +5166,10 @@
   "src_name": "",
   "id": "20261229-235628-u-s",
   "kind": "story",
-  "image": "posts/20261229-235628-u-s.jpg"
+  "image": "posts/20261229-235628-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T19:57:48.648295+00:00",
+  "instagram_id": "18006391077016142",
+  "permalink": ""
  }
 ]
