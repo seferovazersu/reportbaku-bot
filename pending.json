@@ -2954,5 +2954,38 @@
   "published_at": "2026-12-29T10:37:23.229031+00:00",
   "instagram_id": "18134858194886260",
   "permalink": ""
+ },
+ {
+  "id": "20261229-144101-u",
+  "kind": "news",
+  "created": "2026-12-29T10:41:01.332034+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhqGszjgWhdK5zLsaP_9TBLtCcXnkVAALaJmsbEOuhSfKielZapMFIAQADAgADeAADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIhqWszjgUCGkzrWnPUIVm2dJNFOEZHAALFowACEOuhSWwSoS5KQbaFPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox ad",
+  "link": "",
+  "sensitive": false,
+  "groups": [
+   "14388326447123570"
+  ],
+  "acc_asked": true
  }
 ]
