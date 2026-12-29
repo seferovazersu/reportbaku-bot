@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 22,
+  "count": 24,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -2545,14 +2545,14 @@
  },
  {
   "created": "2026-12-29T08:35:55.024831+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı Metropolitenində istilik sisteminin olmaması iddia edilib",
   "summary": "Bakı metrosunun stansiyalarındakı vestibüllərdə istilik sisteminin işləmədiyi və işçilərin soyuq şəraitdə çalışdığı iddia olunur. Bakı Metropoliteni QSC-dən isə stansiyalarda istilik sisteminin nəzərdə tutulmadığı bildirilib.",
   "source_note": "Mənbə: Publika",
   "link": "https://publika.az/news/neqliyyat/655333.html",
   "sensitive": false,
-  "caption": "Bakı Metropolitenində istilik sisteminin olmaması iddia edilib\n\nBakı metrosunun stansiyalarının foyelərində istilik sisteminin işləmədiyi və əməkdaşların soyuq şəraitdə çalışmaq məcburiyyətində qaldığı iddia olunub. Vətəndaş müraciətində metronun bələdçiləri və digər işçilərinin soyuqdan qorunmaq üçün qalın geyimdə işləməli olduğunu bildirib. Bakı Metropoliteni QSC-dən isə bildirilib ki, istifadəyə verildiyi ilk dövrdən etibarən stansiyaların platforma və vestibüllərində tikinti norma və tələblərinə uyğun olaraq istilik sistemi mövcud deyil. Qurumdan qeyd olunub ki, stansiya və tunellərdəki güclü ventilyatorlar təmiz hava ilə təmin olunmaq, habelə fövqəladə hallarda tüstünün xaric olunması üçün nəzərdə tutulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #BakıMetrosu #Metropoliten",
+  "caption": "Bakı Metropolitenində istilik sisteminin olmaması iddia edilib\n\nBakı metrosunun stansiyalarının foyelərində istilik sisteminin işləmədiyi və əməkdaşların soyuq şəraitdə çalışmaq məcburiyyətində qaldığı iddia olunub. Vətəndaş müraciətində metronun bələdçiləri və digər işçilərinin soyuqdan qorunmaq üçün qalın geyimdə işləməli olduğunu bildirib. Bakı Metropoliteni QSC-dən isə bildirilib ki, istifadəyə verildiyi ilk dövrdən etibarən stansiyaların platforma və vestibüllərində tikinti norma və tələblərinə uyğun olaraq istilik sistemi mövcud deyil. Qurumdan qeyd olunub ki, stansiya və tunellərdəki güclü ventilyatorlar təmiz hava ilə təmin olunmaq, habelə fövqəladə hallarda tüstünün xaric olunması üçün nəzərdə tutulub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/999\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #BakıMetrosu #Metropoliten",
   "tg_caption": "🚇 Bakı metrosunda istilik sisteminin işləmədiyi iddia olunur. Vətəndaş tərəfindən daxil olan müraciətdə stansiyaların foyelərində əməkdaşların soyuq şəraitdə çalışmaq məcburiyyətində qaldığı və qalın geyimlər geyindiyi bildirilib.\n\n💡 Məsələ ilə bağlı Bakı Metropoliteni QSC-dən açıqlama verilib. Qurumdan qeyd olunub ki, istifadəyə verildiyi ilk dövrdən etibarən stansiyaların platforma və vestibüllərində tikinti norma və tələblərinə uyğun olaraq istilik sistemi mövcud deyil.\n\n💨 Açıqlamada bildirilir ki, stansiya və tunellərdəki güclü ventilyatorlar yalnız təmiz hava ilə təmin olunmaq və fövqəladə hallarda tüstünün xaric olunması üçündür. Qatarların hərəkəti zamanı yaranan hava axını isidilməyə deyil, təbii hava axınının tənzimlənməsinə xidmət edir.",
   "custom_source": "",
   "account": "bz",
@@ -2569,11 +2569,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261229-115151-01-r.jpg"
+  "cover": "20261229-115151-01-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/999",
+  "published_at": "2026-12-29T08:40:44.646164+00:00",
+  "instagram_id": "17991380343137456",
+  "permalink": "https://www.instagram.com/reel/Dhhq1QegO2D/"
  },
  {
   "created": "2026-12-29T08:35:55.024831+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı Metropolitenində istilik sisteminin olmaması iddia edilib",
   "summary": "Bakı metrosunun stansiyalarındakı vestibüllərdə istilik sisteminin işləmədiyi və işçilərin soyuq şəraitdə çalışdığı iddia olunur. Bakı Metropoliteni QSC-dən isə stansiyalarda istilik sisteminin nəzərdə tutulmadığı bildirilib.",
@@ -2588,18 +2593,22 @@
   "src_name": "Publika",
   "id": "20261229-115151-01-r-st",
   "kind": "story",
-  "image": "posts/20261229-115151-01-r-st.jpg"
+  "image": "posts/20261229-115151-01-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T08:40:54.982555+00:00",
+  "instagram_id": "18179336191413280",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T08:37:13.388280+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Tovuzda ölümlə nəticələnən yol qəzası baş verib",
   "summary": "Tovuz rayonunun Abulbəyli kəndində iki minik avtomobili toqquşub. Qəza nəticəsində sürücülərdən biri aldığı xəsarətlərdən həyatını itirib.",
   "source_note": "Mənbə: APA",
   "link": "https://apa.az/incident/tovuzda-olumle-neticelenen-yol-qezasi-bas-verib-1027081",
   "sensitive": true,
-  "caption": "Tovuzda ölümlə nəticələnən yol qəzası baş verib\n\nTovuz rayonunun Abulbəyli kəndində ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayon sakini Akif Quliyevin idarə etdiyi \"VAZ-2106\" markalı avtomobil ilə Nadir Həsənovun sürdüyü \"VAZ-2107\" markalı nəqliyyat vasitəsi toqquşub. Qəza nəticəsində \"VAZ-2106\"-nın sürücüsü A.Quliyev aldığı xəsarətlərdən dünyasını dəyişib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Tovuz #YolQəzası",
+  "caption": "Tovuzda ölümlə nəticələnən yol qəzası baş verib\n\nTovuz rayonunun Abulbəyli kəndində ölümlə nəticələnən yol-nəqliyyat hadisəsi qeydə alınıb. Rayon sakini Akif Quliyevin idarə etdiyi \"VAZ-2106\" markalı avtomobil ilə Nadir Həsənovun sürdüyü \"VAZ-2107\" markalı nəqliyyat vasitəsi toqquşub. Qəza nəticəsində \"VAZ-2106\"-nın sürücüsü A.Quliyev aldığı xəsarətlərdən dünyasını dəyişib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1000\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Tovuz #YolQəzası",
   "tg_caption": "🚗 Tovuzda ölümlə nəticələnən yol qəzası baş verib.\n\nHadisə rayonun Abulbəyli kəndində qeydə alınıb. Akif Quliyevin idarə etdiyi \"VAZ-2106\" markalı avtomobil ilə Nadir Həsənovun sürdüyü \"VAZ-2107\" markalı avtomobil toqquşub.\n\nBaş verən qəza nəticəsində sürücü A.Quliyev aldığı xəsarətlərdən ölüb. Faktla bağlı araşdırmalar davam etdirilir.",
   "custom_source": "",
   "account": "bz",
@@ -2616,11 +2625,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-115151-02-r.jpg"
+  "cover": "20261229-115151-02-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1000",
+  "published_at": "2026-12-29T08:41:39.564180+00:00",
+  "instagram_id": "17895721542620616",
+  "permalink": "https://www.instagram.com/reel/Dhhq9jDogWb/"
  },
  {
   "created": "2026-12-29T08:37:13.388280+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Tovuzda ölümlə nəticələnən yol qəzası baş verib",
   "summary": "Tovuz rayonunun Abulbəyli kəndində iki minik avtomobili toqquşub. Qəza nəticəsində sürücülərdən biri aldığı xəsarətlərdən həyatını itirib.",
@@ -2635,7 +2649,11 @@
   "src_name": "APA",
   "id": "20261229-115151-02-r-st",
   "kind": "story",
-  "image": "posts/20261229-115151-02-r-st.jpg"
+  "image": "posts/20261229-115151-02-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T08:41:49.572194+00:00",
+  "instagram_id": "17957630793351478",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T08:37:39.989622+00:00",
