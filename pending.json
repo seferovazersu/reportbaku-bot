@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 33,
+  "count": 34,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -3723,14 +3723,14 @@
  },
  {
   "created": "2026-12-29T16:16:53.744817+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub",
   "summary": "Qəbələ rayonunda baş verən zəncirvari yol qəzasında beş avtomobil toqquşub. Hadisə nəticəsində yeddi nəfər xəsarət alaraq rayon mərkəzi xəstəxanasına yerləşdirilib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub\n\nQəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq tibbi yardımla təmin olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #qəza #xeberler #təcili",
+  "caption": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub\n\nQəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq tibbi yardımla təmin olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1014\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #qəza #xeberler #təcili",
   "tg_caption": "🚨 Qəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq müvafiq tibbi yardımla təmin olunublar. Hadisənin başvermə səbəbləri ilə bağlı araşdırma aparılır.",
   "custom_source": "",
   "account": "rb",
@@ -3748,11 +3748,16 @@
    }
   ],
   "cover": "20261229-201354-u-r.jpg",
-  "src_video_file_id": "BAACAgIAAxkBAAIh3msz2_hrWYx4TQABbMaUc60Gj0TzmQACRa8AAhVaoUmqUXPPiFLRST0E"
+  "src_video_file_id": "BAACAgIAAxkBAAIh3msz2_hrWYx4TQABbMaUc60Gj0TzmQACRa8AAhVaoUmqUXPPiFLRST0E",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1014",
+  "published_at": "2026-12-29T16:33:38.236621+00:00",
+  "instagram_id": "18144057859642404",
+  "permalink": "https://www.instagram.com/reel/Dhig797Jj4k/"
  },
  {
   "created": "2026-12-29T16:16:53.744817+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub",
   "summary": "Qəbələ rayonunda baş verən zəncirvari yol qəzasında beş avtomobil toqquşub. Hadisə nəticəsində yeddi nəfər xəsarət alaraq rayon mərkəzi xəstəxanasına yerləşdirilib.",
@@ -3767,6 +3772,10 @@
   "src_name": "",
   "id": "20261229-201354-u-r-st",
   "kind": "story",
-  "image": "posts/20261229-201354-u-r-st.jpg"
+  "image": "posts/20261229-201354-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T16:33:51.537269+00:00",
+  "instagram_id": "18172407130546503",
+  "permalink": ""
  }
 ]
