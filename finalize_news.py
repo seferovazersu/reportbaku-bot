@@ -23,6 +23,7 @@ import requests
 from make_post import make_post, make_collage, set_brand
 from build_video import make_video, make_cover_image, VW, VH
 from build_posts import build_caption, cleanup
+from trend_cards import credit as trend_credit
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
 PENDING_FILE = Path("pending.json")
@@ -337,14 +338,15 @@ def build_for(e, pending):
         e["custom_source"] = ("Mənbə: " + src[:120]) if src else ""
     if e.get("show_source") and e.get("source_note"):
         e["custom_source"] = e["source_note"]
-    viewer_credit = VIEWER_SOURCE if e.get("viewer_source") else ""
-    if viewer_credit:
+    from trend_cards import credit
+    viewer_credit = credit(e)
+    if e.get("viewer_source") and viewer_credit:
         e["source_note"] = e["custom_source"] = viewer_credit
         # Credit is stored only in the metadata/visual footer, not in TTS.
         for field in ("headline", "summary", "hook", "voiceover", "caption_text", "tg_caption"):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
-    if e.get("custom") and len(e.get("raw_text", "")) > 300:
+    if e.get("custom") and not e.get("trend_source") and len(e.get("raw_text", "")) > 300:
         from process_news import rewrite_full, is_official_news
         _pol = is_official_news({"category": e.get("category", ""), "headline": e.get("headline", ""), "summary": e.get("summary", "")}, e["raw_text"])
         _full = rewrite_full(e["raw_text"], political=_pol)
@@ -355,7 +357,7 @@ def build_for(e, pending):
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", [])} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
@@ -365,7 +367,7 @@ def build_for(e, pending):
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"],
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", [])} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
@@ -518,6 +520,8 @@ def build_for(e, pending):
 
 def rebuild_original(r, pending):
     """Reels-i videonun öz səsi ilə yenidən hazırlayır (media Telegram-dan yenidən yüklənir)."""
+    if r.get("trend_source"):
+        set_brand(r.get("account", ""))
     folder = INCOMING / r["id"]
     folder.mkdir(parents=True, exist_ok=True)
     info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
@@ -527,7 +531,7 @@ def rebuild_original(r, pending):
     src = folder / "src.mp4"
     src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_from=str(src))
     if not res:
@@ -546,6 +550,8 @@ VOICES = _load_voices()
 
 def rebuild_voice(r, pending):
     """Reels-i başqa diktor səsi ilə yenidən hazırlayır, yüklənmiş media eyni pəncərədə qalır."""
+    if r.get("trend_source"):
+        set_brand(r.get("account", ""))
     import build_video as _BV
     _BV.TTS_PURPOSE = "başqa səs"
     voice = VOICES[int(r.get("voice_idx", 1)) % len(VOICES)]
@@ -571,7 +577,7 @@ def rebuild_voice(r, pending):
         path, typ = ordered[0]
         inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
-    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
     if not res:
         import build_video as BV
@@ -586,6 +592,8 @@ def rebuild_voice(r, pending):
 
 def rebuild_mode(r, pending):
     """Reels-i 'zəif orijinal + diktor' və ya 'diktor girişi + orijinal' rejimi ilə yenidən hazırlayır."""
+    if r.get("trend_source"):
+        set_brand(r.get("account", ""))
     import build_video as _BV
     _BV.TTS_PURPOSE = "rejim"
     folder = INCOMING / r["id"]
@@ -620,7 +628,7 @@ def rebuild_mode(r, pending):
     else:
         audio_mode = "mix"
         label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
-    res = make_video(r["category"], r["headline"], r["summary"], VIEWER_SOURCE if r.get("viewer_source") else "", str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
+    res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
                      audio_mode=audio_mode)
     if not res:
