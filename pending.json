@@ -3587,5 +3587,31 @@
   "published_at": "2026-12-29T14:24:50.164192+00:00",
   "instagram_id": "18027838808957590",
   "permalink": ""
+ },
+ {
+  "id": "20261229-182726-u",
+  "kind": "news",
+  "created": "2026-12-29T14:27:26.975869+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdim edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIh12szwyZaAp_3eCH6_MZNpM8_DiLFAALnrQACFVqhSSNp7ItLpg9LPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanl",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan Respublikasının Prezidenti İlham Əliyev dekabrın 29-da Xalq artisti Zeynəb Xanlarovaya “Şərəf” ordenini təqdi",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
