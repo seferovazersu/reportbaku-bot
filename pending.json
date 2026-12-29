@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 47,
+  "count": 48,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5300,14 +5300,14 @@
  },
  {
   "created": "2026-12-29T20:52:51.003262+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Quba-Qusar magistralında üzərində beton nasosu olan yük maşını aşdı",
   "summary": "Dekabrın 29-cu ilin axşam çağında Quba-Qusar istiqamətində hərəkət edən iri tonnage malik yük maşını qəzaya düçar olub. İnsident yolun Qırmızı Qəsəbədən keçən hissəsində baş tutub.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Quba-Qusar magistralında üzərində beton nasosu olan yük maşını aşdı\n\nDekabrın 29-da axşam saatlarında Quba-Qusar şossesində beton nasosu daşıyan “Mercedes” markalı yük maşını çevrilib. Qəza magistralın Quba rayonunun Qırmızı Qəsəbə qəsəbəsinə düşən bölməsində qeydə alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Quba #Qusar #YolQəzası",
+  "caption": "Quba-Qusar magistralında üzərində beton nasosu olan yük maşını aşdı\n\nDekabrın 29-da axşam saatlarında Quba-Qusar şossesində beton nasosu daşıyan “Mercedes” markalı yük maşını çevrilib. Qəza magistralın Quba rayonunun Qırmızı Qəsəbə qəsəbəsinə düşən bölməsində qeydə alınıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1028\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Quba #Qusar #YolQəzası",
   "tg_caption": "🚨 Dekabrın 29-da axşam saatlarında Quba-Qusar şossesində yol-nəqliyyat hadisəsi qeydə alınıb.\n\nÜzərində beton nasosu olan “Mercedes” markalı yük maşını yol üzrə hərəkətdə olan zaman çevrilib. Qəza yolun Quba rayonunun Qırmızı Qəsəbə ərazisinə düşən hissəsində baş verib.\n\nHadisə səbəbindən avtomobilə ziyan dəyib. Qəzanın yaranma səbəbləri araşdırılır.",
   "custom_source": "",
   "account": "rb",
@@ -5324,11 +5324,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-003320-u-r.jpg"
+  "cover": "20261230-003320-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1028",
+  "published_at": "2026-12-29T20:55:40.301022+00:00",
+  "instagram_id": "18076568621502120",
+  "permalink": "https://www.instagram.com/reel/Dhi-97KuYWR/"
  },
  {
   "created": "2026-12-29T20:52:51.003262+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Quba-Qusar magistralında üzərində beton nasosu olan yük maşını aşdı",
   "summary": "Dekabrın 29-cu ilin axşam çağında Quba-Qusar istiqamətində hərəkət edən iri tonnage malik yük maşını qəzaya düçar olub. İnsident yolun Qırmızı Qəsəbədən keçən hissəsində baş tutub.",
@@ -5343,6 +5348,36 @@
   "src_name": "",
   "id": "20261230-003320-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-003320-u-r-st.jpg"
+  "image": "posts/20261230-003320-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T20:55:57.774776+00:00",
+  "instagram_id": "18117803747631357",
+  "permalink": ""
+ },
+ {
+  "id": "20261230-005457-u",
+  "kind": "news",
+  "created": "2026-12-29T20:54:57.385789+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Zelenski:\n\n“Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya yeni ve büyük bir saldırı hazırlaması son derece ikiyüzlüce ve düpedüz aptalca.\n\nSavaşa karşıysanız her yerde karşı çıkın, sadece işinize geldiğinde değil.”",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIiYWs0Hbao9tZN7py6aCLtmceIfZRcAAJdrQACFVqpSeLLu0tSuJnPPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Zelenski:\n\n“Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya y",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Zelenski:\n\n“Rusya'nın Küba yönetimiyle dayanışma içinde olduğunu ilan ederken Ukrayna'ya yeni ve büyük bir saldırı hazır",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
