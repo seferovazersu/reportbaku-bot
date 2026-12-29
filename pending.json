@@ -238,10 +238,8 @@
   "date": "2026-12-29",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -2959,26 +2957,24 @@
   "id": "20261229-144101-u",
   "kind": "news",
   "created": "2026-12-29T10:41:01.332034+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIhqGszjgWhdK5zLsaP_9TBLtCcXnkVAALaJmsbEOuhSfKielZapMFIAQADAgADeAADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAIhqWszjgUCGkzrWnPUIVm2dJNFOEZHAALFowACEOuhSWwSoS5KQbaFPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "ŞOU-BİZNES",
+  "headline": "Rafael Fiziev tənqid olunan videosu ilə bağlı açıqlama yaydı",
+  "summary": "İdmançı Rafael Fiziev Fikrət Əmirovla bağlı paylaşdığı videoya görə açıqlama verib. O, səhvə yol verdiyini və düşünülməmiş zarafat etdiyini bildirib.",
+  "caption_text": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
+  "voiceover": "Rafael Fiziev narazılıqlara səbəb olan videosu barədə açıqlama verib. O, Fikrət Əmirovla bağlı yersiz və düşünülməmiş zarafat etdiyini bildirib. İdmançı heç kəsin hisslərinə toxunmaq istəmədiyini və səhvə yol verdiyini qeyd edib.",
+  "hashtags": [
+   "#RafaelFiziev",
+   "#FikrətƏmirov",
+   "#açıqlama",
+   "#xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Rafael Fiziev"
+  ],
   "source_note": "",
   "source_title": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox ad",
   "link": "",
@@ -2988,6 +2984,57 @@
   ],
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-29T10:41:52.888732+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Rafael Fiziev tənqid olunan videosu ilə bağlı açıqlama yaydı",
+  "summary": "İdmançı Rafael Fiziev Fikrət Əmirovla bağlı paylaşdığı videoya görə açıqlama verib. O, səhvə yol verdiyini və düşünülməmiş zarafat etdiyini bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Rafael Fiziev tənqid olunan videosu ilə bağlı açıqlama yaydı\n\n⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #RafaelFiziev #FikrətƏmirov #açıqlama",
+  "tg_caption": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-144101-u-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20261229-144101-u-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20261229-144101-u-k1_1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2026-12-29T10:41:52.888732+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Rafael Fiziev tənqid olunan videosu ilə bağlı açıqlama yaydı",
+  "summary": "İdmançı Rafael Fiziev Fikrət Əmirovla bağlı paylaşdığı videoya görə açıqlama verib. O, səhvə yol verdiyini və düşünülməmiş zarafat etdiyini bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Rafael Fiziev tənqid olunan videosu ilə bağlı açıqlama yaydı\n\n⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #RafaelFiziev #FikrətƏmirov #açıqlama",
+  "tg_caption": "⚡️Rafael Fiziev narazılıqlara səbəb olan videosu haqqında açıqlama verdi:\n\n🗣\"Hamıya salam aleykum, dostlar. Artıq çox adam mənim Fikrət Əmirovla bağlı dünənki videomu görüb. Orada mən yersiz, düşünülməmiş, fikirləşmədən zarafat etmişəm. Heç cür, qətiyyən kiminsə hisslərinə toxunmaq və ya bu böyük insana qarşı hörmətsizlik göstərmək istəmirdim. Bu, düşünülməmiş bir jest, düşünülməmiş bir zarafat idi və indi artıq başa düşürəm ki, haqsız olmuşam. İndi dəqiq anlayıram ki, Fikrət müəllim həmin jesti ilə deyirdi ki, \"Nəsə deməzdən əvvəl başınızla düşünün.\" Bax belə. Mənim etdiyim yanlış idi.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-144101-u-s",
+  "kind": "story",
+  "image": "posts/20261229-144101-u-s.jpg"
  }
 ]
