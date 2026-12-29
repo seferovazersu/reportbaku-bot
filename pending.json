@@ -3972,7 +3972,12 @@
   "created": "2026-12-29T16:51:57.337236+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh-msz7ZPi8WsBGaZ-uDnLUde6KNgHAALvLGsbFVqhSReMJ218TTiFAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "HADİSƏ",
   "account": "rb",
   "headline": "Zərdab və Salyanda Kür çayındakı suyun səviyyəsi fəsadlar törədib",
@@ -3998,7 +4003,8 @@
   "source_title": "Zərdabda bəzi sakinlər Kür çayının yaratdığı fəsadlara görə evlərini tərk ediblər - VİDEO",
   "link": "https://xezerxeber.az/az/veb-tv/zerdabda-bezi-sakinler-kur-cayinin-yaratdigi-fesadlara-gore-evlerini-terk-edibler-vi-deo",
   "sensitive": true,
-  "card_id": 8688
+  "card_id": 8688,
+  "card_sent": true
  },
  {
   "id": "20261229-205157-02",
@@ -4006,7 +4012,12 @@
   "created": "2026-12-29T16:51:57.337236+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh-2sz7aEWzpFhtUF7Pzr8_cCzJ-HqAALyLGsbFVqhSbN1KFoKvUACAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "YOL",
   "account": "bz",
   "headline": "Bakı Dairəvi-1 yolunda qadağa aradan qaldırıldı",
@@ -4028,7 +4039,8 @@
   "source_title": "Bakı Dairəvi-1 avtomobil yolunda məhdudiyyət aradan qaldırıldı",
   "link": "https://www.qafqazinfo.az/news/detail/baki-dairevi-1-avtomobil-yolunda-mehdudiyyet-aradan-qaldirildi-533618",
   "sensitive": false,
-  "card_id": 8689
+  "card_id": 8689,
+  "card_sent": true
  },
  {
   "id": "20261229-205157-03",
@@ -4036,7 +4048,12 @@
   "created": "2026-12-29T16:51:57.337236+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh_Gsz7a4o4L09kaScoMjUfKd4QzT1AAL1LGsbFVqhSTHyi5U4uM8bAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
   "category": "CƏMİYYƏT",
   "account": "rb",
   "headline": "Elektron Səhiyyə və Reseptim tətbiqləri mygov platformasına inteqrasiya olundu",
@@ -4062,7 +4079,8 @@
   "source_title": "“Elektron Səhiyyə” və “Reseptim” tətbiqlərinin xidmətləri “mygov”a inteqrasiya olunub",
   "link": "https://az.trend.az/azerbaijan/society/4262653.html",
   "sensitive": false,
-  "card_id": 8690
+  "card_id": 8690,
+  "card_sent": true
  },
  {
   "id": "20261229-205157-04",
@@ -4070,7 +4088,12 @@
   "created": "2026-12-29T16:51:57.337236+00:00",
   "status": "awaiting_media",
   "custom": false,
-  "media": [],
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIh_Wsz7breyN1ccej09ITKV5EAAUXaLgAC9ixrGxVaoUlrmnf6bk6-PgEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
   "category": "MƏDƏNİYYƏT",
   "account": "rb",
   "headline": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb",
@@ -4096,6 +4119,7 @@
   "source_title": "İncəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının nəticələri açıqlandı",
   "link": "https://metbuat.az/news/1569576/incesenet-mekteblerinde-tehsilverenlerin-sertifikatlasdirilm.html",
   "sensitive": false,
-  "card_id": 8691
+  "card_id": 8691,
+  "card_sent": true
  }
 ]
