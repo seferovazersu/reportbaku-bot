@@ -393,6 +393,8 @@ def add_intro(main_path, seconds=1.0, at_end=True):
         frame.paste(logo, ((VW - size) // 2, VH // 2 - size // 2 - 60), logo)
         if t > 0.5:
             sl = "HADİSƏLƏRİN DOĞRU ÜZÜ."
+            if os.getenv("SMART_REELS_PRO","").lower()=="true":
+                sl = "@bakuzoom · İzləyin" if BRAND["mode"]=="bz" else "@reportbaku · İzləyin"
             sw = ImageDraw.Draw(frame).textlength(sl, font=f_slogan)
             ImageDraw.Draw(frame).text(((VW - sw) / 2, VH // 2 + 170), sl, font=f_slogan, fill=MUTED)
         proc.stdin.write(frame.tobytes())
@@ -442,7 +444,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text=""):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     if source_note == VIEWER_SOURCE:
         headline = strip_viewer_label(headline)
@@ -587,7 +589,15 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     for li, line in enumerate(h_lines):
         lay = line_layer(h_words, line, hf, hsize, 1.12,
                          lambda i: ELECTRIC if i in hl else (255, 255, 255), max_w)
-        layers.append((lay, MARGIN, head_y + li * int(hsize * 1.12), 0.3 + 0.22 * li))
+        layers.append((lay, MARGIN, head_y + li * int(hsize * 1.12), (0.15 + 0.10 * li) if os.getenv("SMART_REELS_PRO","").lower()=="true" else (0.3 + 0.22 * li)))
+
+    # Growth captions: pre-render once, not per frame; only known narration.
+    pro = os.getenv("SMART_REELS_PRO","").lower()=="true"
+    caption_layers = []
+    if growth_digest or (pro and not audio_from and "səssiz" not in model.lower() and speech>0):
+        from growth_reels import captions
+        caption_layers = captions(script, growth_digest, highlight, lead, speech)
+    cap_index=0
 
     # --- Kadrları yaz ---
     Path(out).parent.mkdir(parents=True, exist_ok=True)
@@ -639,6 +649,14 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         for lay, x, y, ta in layers:
             paste_fade(frame, lay, x, y, clamp((t - ta) / 0.35))
         frame.paste(WM, (VW - 250, top_h - 250), WM)         # yarımşəffaf RB logosu
+        if caption_layers and t>=lead:
+            while cap_index<len(caption_layers) and t>=caption_layers[cap_index][1]:
+                cap_index+=1
+            if cap_index<len(caption_layers):
+                start,end,layer=caption_layers[cap_index]
+                if start<=t<end:
+                    cy = (340 if growth_digest else tag_y - layer.height - 25)
+                    paste_fade(frame,layer,(VW-layer.width)//2,cy,clamp((t-start)/0.12))
         d = ImageDraw.Draw(frame)                          # irəliləyiş xətti
         d.rectangle([MARGIN, bar_y, MARGIN + bar_w, bar_y + 5], fill=(30, 46, 80))
         d.rectangle([MARGIN, bar_y, MARGIN + int(bar_w * clamp(t / total)), bar_y + 5], fill=ELECTRIC)

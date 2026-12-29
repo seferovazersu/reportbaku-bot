@@ -319,6 +319,22 @@ def handle_bridge_message(m, pending, by_id, touched):
     """Only authenticated private bot-to-bot envelopes; never a publish action."""
     if not ND_ENABLED or not TG_CHAT.isdigit() or not from_expected_bot(m, ND_TOKEN, TG_TOKEN):
         return False
+    from growth_payload import PREFIX as GROWTH_PREFIX, enabled as growth_enabled, decode as decode_growth, create_entry
+    if str(m.get("text") or "").startswith(GROWTH_PREFIX):
+        if not growth_enabled():
+            return True
+        try:
+            entry = create_entry(decode_growth(ND_TOKEN,m["text"]),pending,_new_custom_entry_base)
+        except BridgeError:
+            return True
+        if entry:
+            pending.append(entry)
+            by_id[entry["id"]]=entry
+            save(pending)
+            notify("📈 Growth qaralaması növbədədir. Hələ paylaşılmayıb.")
+        else:
+            notify("ℹ️ Bu Growth qaralaması artıq növbəyə alınmışdır.")
+        return True
     from trend_cards import PREFIX as TREND_PREFIX, decode as decode_trend, create_entries
     if str(m.get("text") or "").startswith(TREND_PREFIX):
         try:
@@ -1155,6 +1171,10 @@ def main():
             missing = {x["id"]: x for x in pending if (x.get("viewer_source") or x.get("trend_source"))
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
+            if any(x.get("growth") and x.get("status")=="building" for x in pending):
+                out=os.environ.get("GITHUB_OUTPUT")
+                if out:
+                    with open(out,"a") as f:f.write("has_work=true\n")
             if missing:
                 send_touch_messages({"entries": missing})
                 save(pending)

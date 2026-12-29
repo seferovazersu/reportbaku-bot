@@ -298,6 +298,15 @@ def _pick_voice(seed):
 
 def build_for(e, pending):
     set_brand(e.get("account", ""))
+    if e.get("growth"):
+        from growth_payload import enabled
+        if not enabled():
+            e["status"] = "cancelled"
+            return
+        from growth_render import build
+        import sys
+        build(e,pending,sys.modules[__name__])
+        return
     _bzc = bz_category(str(e.get("category", "")).upper(), e.get("headline", "") + " " + e.get("summary", ""))
     if _bzc:
         e["category"] = _bzc
@@ -437,7 +446,7 @@ def build_for(e, pending):
                     vo_use = " ".join(sents[:2])
             import build_video as _BV
             _BV.TTS_PURPOSE = "reel"
-            res = make_video(e["category"], e.get("hook") or e["headline"], e["summary"], viewer_credit, str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
+            res = make_video(e["category"], e["headline"] if os.getenv("SMART_REELS_PRO","").lower()=="true" else (e.get("hook") or e["headline"]), e["summary"], viewer_credit, str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                              audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")), sensitive=bool(e.get("sensitive")),
                              holiday_text=e.get("caption_text", ""))
