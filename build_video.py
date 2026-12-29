@@ -31,6 +31,8 @@ from make_post import (MARGIN, NAVY, NAVY_DEEP, ELECTRIC, RED, cover,
                        draw_tag, draw_topbar, draw_footer, background, gradient_mask, darken,
                        az_upper, baku_today, draw_logo, MUTED, clean_text)
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
+from holiday_reels import HolidayOverlay, select_theme
+from make_post import BRAND
 
 VW, VH = 1080, 1920
 FPS = 24
@@ -440,7 +442,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text=""):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
     if source_note == VIEWER_SOURCE:
         headline = strip_viewer_label(headline)
@@ -455,9 +457,9 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig")
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig", sensitive=sensitive, holiday_text=holiday_text)
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
-                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood)
+                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood, sensitive=sensitive, holiday_text=holiday_text)
         if not ra or not rb:
             return None
         lst = str(Path(out).with_name("seg_list.txt"))
@@ -509,6 +511,16 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             tail = total - lead - speech
     n_frames = int(total * FPS)
     date = date or baku_today()
+    holiday = None
+    try:
+        theme = select_theme(sensitive=sensitive, text=" ".join((category, headline, summary, voiceover, holiday_text or "", mood or "")))
+        if theme:
+            wordmark = "BAKUZOOM" if BRAND["mode"] == "bz" else "REPORTBAKU"
+            brand_end = MARGIN + 84 + 22 + ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(wordmark, font=font(36, "extrabold"))
+            holiday = HolidayOverlay(theme, brand_end)
+            print("  Bayram rejimi:", theme)
+    except Exception:
+        print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
     top_h = FULL_TOP if inset else TOP_H
     footer_y = FULL_FOOTER if inset else FOOTER_Y
     if inset and source_note:
@@ -607,7 +619,17 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         if use_media:
             frame.paste(shade, (0, 0), shade_mask)
             frame.paste(bot_shade, (0, bot_y), bot_mask)         # üst loqonun oxunması üçün kölgə
+        if holiday:
+            try:
+                holiday.background(frame, t)
+            except Exception:
+                holiday = None
         frame.paste(topbar, (0, 120), topbar)
+        if holiday:
+            try:
+                holiday.foreground(frame, t)
+            except Exception:
+                holiday = None
         if use_media and source_note:
             # Full-screen media covers the base background, so draw the
             # footer again AFTER the media/shading, never under the image.
