@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 34,
+  "count": 35,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -4261,14 +4261,14 @@
  },
  {
   "created": "2026-12-29T17:33:26.924788+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb",
   "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Prosesdə iştirak edən namizədlərin 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569576/incesenet-mekteblerinde-tehsilverenlerin-sertifikatlasdirilm.html",
   "sensitive": false,
-  "caption": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb\n\nMədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəb və mərkəzlərində çalışan müəllimlərin sertifikatlaşdırılma prosesinin müsahibə mərhələsi başa çatıb. Qeyd olunan dövrdə nəzərdə tutulan 1134 nəfərdən 1122 təhsilverən müsahibələrə qatılıb. Onlardan 889 nəfər, yəni namizədlərin 79,23 faizi tələb olunan keçid balını toplayaraq imtahanı uğurla başa vurub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MədəniyyətNazirliyi #DİM #Sertifikatlaşdırma #İncəsənətMəktəbləri",
+  "caption": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb\n\nMədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəb və mərkəzlərində çalışan müəllimlərin sertifikatlaşdırılma prosesinin müsahibə mərhələsi başa çatıb. Qeyd olunan dövrdə nəzərdə tutulan 1134 nəfərdən 1122 təhsilverən müsahibələrə qatılıb. Onlardan 889 nəfər, yəni namizədlərin 79,23 faizi tələb olunan keçid balını toplayaraq imtahanı uğurla başa vurub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1015\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #MədəniyyətNazirliyi #DİM #Sertifikatlaşdırma #İncəsənətMəktəbləri",
   "tg_caption": "🎨 Mədəniyyət Nazirliyinin tabeliyində fəaliyyət göstərən incəsənət məktəb və mərkəzlərində çalışan təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb.\n\nDövlət İmtahan Mərkəzindən verilən məlumata əsasən, dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında təşkil olunan müsahibələr 14 ixtisası əhatə edib. Bu ixtisaslara fortepiano, musiqişünaslıq, xor dirijorluğu, violin, xanəndəlik, qarmon, kamança, tar, saz, nağara, klarnet, balaban, xoreoqrafiya sənəti və rəssamlıq daxildir.\n\nBildirilib ki, müsahibədə iştirakı nəzərdə tutulan 1134 təhsilverəndən 1122 nəfər prosesə qatılıb. İştirak edən namizədlərdən 889 nəfəri, yəni 79,23 faizi müvafiq keçid balını toplayaraq sertifikatlaşdırma prosesini uğurla başa vurub.",
   "custom_source": "",
   "account": "rb",
@@ -4285,11 +4285,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-205157-04-r.jpg"
+  "cover": "20261229-205157-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1015",
+  "published_at": "2026-12-29T17:37:00.019105+00:00",
+  "instagram_id": "17961641637297087",
+  "permalink": "https://www.instagram.com/reel/DhioOw9MpXc/"
  },
  {
   "created": "2026-12-29T17:33:26.924788+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb",
   "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Prosesdə iştirak edən namizədlərin 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
@@ -4304,6 +4309,10 @@
   "src_name": "Metbuat.az",
   "id": "20261229-205157-04-r-st",
   "kind": "story",
-  "image": "posts/20261229-205157-04-r-st.jpg"
+  "image": "posts/20261229-205157-04-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T17:37:11.720813+00:00",
+  "instagram_id": "17869481430693279",
+  "permalink": ""
  }
 ]
