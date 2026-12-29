@@ -238,8 +238,10 @@
   "date": "2026-12-29",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -3687,28 +3689,84 @@
   "id": "20261229-201354-u",
   "kind": "news",
   "created": "2026-12-29T16:13:54.888895+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində yeddi nəfərin xəsarət aldığı bildirilir.\n\nXəsarət alanlar rayon mərkəzi xəstəxanasına çatdırılıb.",
-  "media": [
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub",
+  "summary": "Qəbələ rayonunda baş verən zəncirvari yol qəzasında beş avtomobil toqquşub. Hadisə nəticəsində yeddi nəfər xəsarət alaraq rayon mərkəzi xəstəxanasına yerləşdirilib.",
+  "caption_text": "Qəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq tibbi yardımla təmin olunublar.",
+  "voiceover": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza baş verib. Hadisə nəticəsində 7 nəfər xəsarət alıb. Yaralı şəxslər rayon mərkəzi xəstəxanasına aparılıb.",
+  "hashtags": [
+   "#Qəbələ",
+   "#qəza",
+   "#xeberler",
+   "#təcili"
+  ],
+  "highlight": [
+   "Qəbələdə",
+   "beş avtomobilin"
+  ],
+  "source_note": "",
+  "source_title": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində yeddi nəfərin xəsarət aldığı b",
+  "link": "",
+  "sensitive": true,
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "intro_orig",
+  "tg_caption": "🚨 Qəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq müvafiq tibbi yardımla təmin olunublar. Hadisənin başvermə səbəbləri ilə bağlı araşdırma aparılır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-29T16:16:53.744817+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub",
+  "summary": "Qəbələ rayonunda baş verən zəncirvari yol qəzasında beş avtomobil toqquşub. Hadisə nəticəsində yeddi nəfər xəsarət alaraq rayon mərkəzi xəstəxanasına yerləşdirilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub\n\nQəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq tibbi yardımla təmin olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #qəza #xeberler #təcili",
+  "tg_caption": "🚨 Qəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq müvafiq tibbi yardımla təmin olunublar. Hadisənin başvermə səbəbləri ilə bağlı araşdırma aparılır.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-201354-u-r",
+  "kind": "reel",
+  "video": "20261229-201354-u-r.mp4",
+  "voiceover": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza baş verib. Hadisə nəticəsində 7 nəfər xəsarət alıb. Yaralı şəxslər rayon mərkəzi xəstəxanasına aparılıb.",
+  "mood": "neytral",
+  "media_fids": [
    {
     "file_id": "BAACAgIAAxkBAAIh3msz2_hrWYx4TQABbMaUc60Gj0TzmQACRa8AAhVaoUmqUXPPiFLRST0E",
     "type": "video"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "cover": "20261229-201354-u-r.jpg",
+  "src_video_file_id": "BAACAgIAAxkBAAIh3msz2_hrWYx4TQABbMaUc60Gj0TzmQACRa8AAhVaoUmqUXPPiFLRST0E"
+ },
+ {
+  "created": "2026-12-29T16:16:53.744817+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub",
+  "summary": "Qəbələ rayonunda baş verən zəncirvari yol qəzasında beş avtomobil toqquşub. Hadisə nəticəsində yeddi nəfər xəsarət alaraq rayon mərkəzi xəstəxanasına yerləşdirilib.",
   "source_note": "",
-  "source_title": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində yeddi nəfərin xəsarət aldığı b",
   "link": "",
-  "sensitive": false,
-  "acc_asked": true,
+  "sensitive": true,
+  "caption": "Qəbələdə beş avtomobilin iştirakı ilə zəncirvari qəza olub\n\nQəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq tibbi yardımla təmin olunublar.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qəbələ #qəza #xeberler #təcili",
+  "tg_caption": "🚨 Qəbələ rayonunda beş avtomobilin iştirakı ilə zəncirvari yol nəqliyyat hadisəsi qeydə alınıb. İddiaya görə, baş verən toqquşma nəticəsində yeddi nəfər müxtəlif dərəcəli xəsarətlər alıb. Yaralılar dərhal rayon mərkəzi xəstəxanasına çatdırılaraq müvafiq tibbi yardımla təmin olunublar. Hadisənin başvermə səbəbləri ilə bağlı araşdırma aparılır.",
+  "custom_source": "",
   "account": "rb",
-  "card_sent": true
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261229-201354-u-r-st",
+  "kind": "story",
+  "image": "posts/20261229-201354-u-r-st.jpg"
  }
 ]
