@@ -50,6 +50,9 @@ jobs:
         if: steps.poll.outputs.has_work == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HOLIDAY_MODE: ${{ vars.HOLIDAY_MODE }}
+          HOLIDAY_DISABLED: ${{ vars.HOLIDAY_DISABLED }}
+          HOLIDAY_DATES: ${{ vars.HOLIDAY_DATES }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python run_safe.py finalize_news.py

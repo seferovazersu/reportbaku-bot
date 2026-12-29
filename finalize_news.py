@@ -439,7 +439,8 @@ def build_for(e, pending):
             _BV.TTS_PURPOSE = "reel"
             res = make_video(e["category"], e.get("hook") or e["headline"], e["summary"], viewer_credit, str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
-                             audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")))
+                             audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")), sensitive=bool(e.get("sensitive")),
+                             holiday_text=e.get("caption_text", ""))
             if not res:
                 import build_video as _BV2
                 if "429" in (_BV2.TTS_LAST_ERROR or "") and not e.get("silent_video") and not ua_path and not e.get("original_audio"):
@@ -522,8 +523,7 @@ def build_for(e, pending):
 
 def rebuild_original(r, pending):
     """Reels-i videonun öz səsi ilə yenidən hazırlayır (media Telegram-dan yenidən yüklənir)."""
-    if r.get("trend_source"):
-        set_brand(r.get("account", ""))
+    set_brand(r.get("account", ""))
     folder = INCOMING / r["id"]
     folder.mkdir(parents=True, exist_ok=True)
     info = requests.post("https://api.telegram.org/bot%s/getFile" % TG_TOKEN,
@@ -535,7 +535,7 @@ def rebuild_original(r, pending):
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
-                     audio_from=str(src))
+                     audio_from=str(src), sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""))
     if not res:
         raise RuntimeError("Orijinal səslə video hazırlanmadı")
     r["status"] = "pending"
@@ -552,8 +552,7 @@ VOICES = _load_voices()
 
 def rebuild_voice(r, pending):
     """Reels-i başqa diktor səsi ilə yenidən hazırlayır, yüklənmiş media eyni pəncərədə qalır."""
-    if r.get("trend_source"):
-        set_brand(r.get("account", ""))
+    set_brand(r.get("account", ""))
     import build_video as _BV
     _BV.TTS_PURPOSE = "başqa səs"
     voice = VOICES[int(r.get("voice_idx", 1)) % len(VOICES)]
@@ -580,7 +579,7 @@ def rebuild_voice(r, pending):
         inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
-                     voiceover=r.get("voiceover", ""), inset=inset, voice=voice)
+                     voiceover=r.get("voiceover", ""), inset=inset, voice=voice, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""))
     if not res:
         import build_video as BV
         raise RuntimeError("Başqa səslə video hazırlanmadı. Səbəb: " + (BV.TTS_LAST_ERROR or "məlum deyil")[:300])
@@ -594,8 +593,7 @@ def rebuild_voice(r, pending):
 
 def rebuild_mode(r, pending):
     """Reels-i 'zəif orijinal + diktor' və ya 'diktor girişi + orijinal' rejimi ilə yenidən hazırlayır."""
-    if r.get("trend_source"):
-        set_brand(r.get("account", ""))
+    set_brand(r.get("account", ""))
     import build_video as _BV
     _BV.TTS_PURPOSE = "rejim"
     folder = INCOMING / r["id"]
@@ -632,7 +630,7 @@ def rebuild_mode(r, pending):
         label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
-                     audio_mode=audio_mode)
+                     audio_mode=audio_mode, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""))
     if not res:
         raise RuntimeError("Rejim üzrə video hazırlanmadı")
     r["status"] = "pending"

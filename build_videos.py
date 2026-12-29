@@ -117,7 +117,7 @@ def main():
         res = make_video(p["category"], p["headline"], p["summary"], "",      # videoda mənbə yazılmır
                          str(out), photo=pick_photo(p["headline"]),
                          highlight=p.get("highlight", []), voiceover=p.get("voiceover", ""),
-                         inset=inset)
+                         inset=inset, sensitive=bool(p.get("sensitive")), holiday_text=p.get("caption", ""))
         time.sleep(PAUSE_SECONDS)
         if not res:
             p["status"] = "failed"

@@ -40,6 +40,9 @@ jobs:
           INSTAGRAM_TOKEN_2: ${{ secrets.INSTAGRAM_TOKEN_2 }}
           INSTAGRAM_USER_ID_2: ${{ secrets.INSTAGRAM_USER_ID_2 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HOLIDAY_MODE: ${{ vars.HOLIDAY_MODE }}
+          HOLIDAY_DISABLED: ${{ vars.HOLIDAY_DISABLED }}
+          HOLIDAY_DATES: ${{ vars.HOLIDAY_DATES }}
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "reportbaku-bot"
