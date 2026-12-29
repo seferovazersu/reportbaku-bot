@@ -238,10 +238,8 @@
   "date": "2026-12-29",
   "warn80": false,
   "warn100": false,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -2767,9 +2765,9 @@
   "id": "tr-772398d05d90b85f18df-rb",
   "kind": "news",
   "created": "2026-12-29T10:13:44.907344+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "raw_text": "",
   "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
@@ -2795,6 +2793,58 @@
   "show_source": true,
   "tg_caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
   "card_id": 8602,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false
+ },
+ {
+  "created": "2026-12-29T10:15:41.639278+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "summary": "Bu barədə Publika, Trend.az, Day.az məlumat yayıb.",
+  "source_note": "Mənbə: Publika, Trend.az, Day.az",
+  "link": "https://publika.az/news/sosial/655338.html",
+  "sensitive": false,
+  "caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı\n\nMənbə: Publika, Trend.az, Day.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "custom_source": "Mənbə: Publika, Trend.az, Day.az",
+  "account": "rb",
+  "viewer_source": false,
+  "trend_source": true,
+  "trend_links": [
+   "https://az.trend.az/azerbaijan/society/4262504.html",
+   "https://news.day.az/azerinews/1884658.html",
+   "https://publika.az/news/sosial/655338.html"
+  ],
+  "src_name": "Publika, Trend.az, Day.az",
+  "id": "tr-772398d05d90b85f18df-rb-p",
+  "kind": "post",
+  "image": "posts/tr-772398d05d90b85f18df-rb-p.jpg"
+ },
+ {
+  "created": "2026-12-29T10:15:41.639278+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "summary": "Bu barədə Publika, Trend.az, Day.az məlumat yayıb.",
+  "source_note": "Mənbə: Publika, Trend.az, Day.az",
+  "link": "https://publika.az/news/sosial/655338.html",
+  "sensitive": false,
+  "caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı\n\nMənbə: Publika, Trend.az, Day.az\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Karantin rejiminin müddəti daha 6 ay uzadıldı",
+  "custom_source": "Mənbə: Publika, Trend.az, Day.az",
+  "account": "rb",
+  "viewer_source": false,
+  "trend_source": true,
+  "trend_links": [
+   "https://az.trend.az/azerbaijan/society/4262504.html",
+   "https://news.day.az/azerinews/1884658.html",
+   "https://publika.az/news/sosial/655338.html"
+  ],
+  "src_name": "Publika, Trend.az, Day.az",
+  "id": "tr-772398d05d90b85f18df-rb-s",
+  "kind": "story",
+  "image": "posts/tr-772398d05d90b85f18df-rb-s.jpg"
  }
 ]
