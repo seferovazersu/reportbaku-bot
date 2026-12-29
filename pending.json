@@ -238,8 +238,10 @@
   "date": "2026-12-29",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 4,
+  "by": {
+   "reel": 4
+  },
   "limit": 30
  },
  {
@@ -4520,7 +4522,7 @@
   "id": "20261229-222047-01",
   "kind": "news",
   "created": "2026-12-29T18:20:47.060462+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "CƏMİYYƏT",
@@ -4546,13 +4548,18 @@
   "source_title": "Naxçıvanda \"TəhsilPlus\" kartları ilə bağlı yenilik tətbiq olunacaq",
   "link": "https://oxu.az/cemiyyet/naxcivanda-tehsilplus-kartlari-ile-bagli-yenilik-tetbiq-olunacaq",
   "sensitive": false,
-  "card_id": 8734
+  "card_id": 8734,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
  },
  {
   "id": "20261229-222047-02",
   "kind": "news",
   "created": "2026-12-29T18:20:47.060462+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
   "media": [],
   "category": "İQTİSADİYYAT",
@@ -4578,6 +4585,105 @@
   "source_title": "Mehmanxana və sanatoriyalar əcnəbi turistlər və onların ödənişləri barədə məlumat verəcək",
   "link": "https://apa.az/official-news/mehmanxana-ve-sanatoriyalar-ecnebi-turistler-ve-onlarin-odenisleri-barede-melumat-verecek-1027269",
   "sensitive": false,
-  "card_id": 8735
+  "card_id": 8735,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "card_sent": true,
+  "raw_text": ""
+ },
+ {
+  "created": "2026-12-29T18:38:43.453222+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Naxçıvanda digər təhsil müəssisəsi əməkdaşlarına da \"TəhsilPlus\" kartları veriləcək",
+  "summary": "Naxçıvanda gələn ildən etibarən digər təhsil pillələrinin müəssisələrində çalışan işçilərə \"TəhsilPlus\" kartları təqdim olunacaq. Bu yenilik muxtar respublikanın təhsil sektorunda tətbiq ediləcək.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/naxcivanda-tehsilplus-kartlari-ile-bagli-yenilik-tetbiq-olunacaq",
+  "sensitive": false,
+  "caption": "Naxçıvanda digər təhsil müəssisəsi əməkdaşlarına da \"TəhsilPlus\" kartları veriləcək\n\nNaxçıvan Muxtar Respublikasında gələn ildən etibarən digər təhsil pillələrini əhatə edən müəssisələrin əməkdaşlarına da \"TəhsilPlus\" kartlarının verilməsi nəzərdə tutulur. Bu addım bölgədə təhsil sahəsində çalışan şəxslərin sosial imkanlarının genişləndirilməsinə xidmət edəcək. Yeniliyin tətbiqi ilə bağlı digər təfərrüatlar yaxın vaxtlarda açıqlanacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Naxçıvan #TəhsilPlus #Təhsil #Yenilik",
+  "tg_caption": "💳 Naxçıvanda təhsil işçiləri üçün \"TəhsilPlus\" kartları ilə bağlı yenilik tətbiq olunacaq.\n\nGələn il Naxçıvan Muxtar Respublikasında digər təhsil pillələri üzrə müəssisələrdə çalışan əməkdaşlara da \"TəhsilPlus\" kartları veriləcək. Bu qərar muxtar respublikanın təhsil sistemində çalışan şəxslərin dəstəklənməsi istiqamətində atılan addımlardan biridir. Yeni kartların paylanılması prosesinin təfərrüatları və mexanizmi barədə əlavə məlumatların açıqlanması gözlənilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "Oxu.az",
+  "id": "20261229-222047-01-r",
+  "kind": "reel",
+  "video": "20261229-222047-01-r.mp4",
+  "voiceover": "Naxçıvanda gələn ildən digər təhsil müəssisələrinin əməkdaşlarına da \"TəhsilPlus\" kartları veriləcək. Yenilik muxtar respublikanın təhsil sektorunu əhatə edəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiIWsz_YYZXrah8TF7iUKf9GfcSOmXAAJfLWsbFVqhSX1Ua3heZ3QmAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261229-222047-01-r.jpg"
+ },
+ {
+  "created": "2026-12-29T18:38:43.453222+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Naxçıvanda digər təhsil müəssisəsi əməkdaşlarına da \"TəhsilPlus\" kartları veriləcək",
+  "summary": "Naxçıvanda gələn ildən etibarən digər təhsil pillələrinin müəssisələrində çalışan işçilərə \"TəhsilPlus\" kartları təqdim olunacaq. Bu yenilik muxtar respublikanın təhsil sektorunda tətbiq ediləcək.",
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/naxcivanda-tehsilplus-kartlari-ile-bagli-yenilik-tetbiq-olunacaq",
+  "sensitive": false,
+  "caption": "Naxçıvanda digər təhsil müəssisəsi əməkdaşlarına da \"TəhsilPlus\" kartları veriləcək\n\nNaxçıvan Muxtar Respublikasında gələn ildən etibarən digər təhsil pillələrini əhatə edən müəssisələrin əməkdaşlarına da \"TəhsilPlus\" kartlarının verilməsi nəzərdə tutulur. Bu addım bölgədə təhsil sahəsində çalışan şəxslərin sosial imkanlarının genişləndirilməsinə xidmət edəcək. Yeniliyin tətbiqi ilə bağlı digər təfərrüatlar yaxın vaxtlarda açıqlanacaq.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Naxçıvan #TəhsilPlus #Təhsil #Yenilik",
+  "tg_caption": "💳 Naxçıvanda təhsil işçiləri üçün \"TəhsilPlus\" kartları ilə bağlı yenilik tətbiq olunacaq.\n\nGələn il Naxçıvan Muxtar Respublikasında digər təhsil pillələri üzrə müəssisələrdə çalışan əməkdaşlara da \"TəhsilPlus\" kartları veriləcək. Bu qərar muxtar respublikanın təhsil sistemində çalışan şəxslərin dəstəklənməsi istiqamətində atılan addımlardan biridir. Yeni kartların paylanılması prosesinin təfərrüatları və mexanizmi barədə əlavə məlumatların açıqlanması gözlənilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "Oxu.az",
+  "id": "20261229-222047-01-r-st",
+  "kind": "story",
+  "image": "posts/20261229-222047-01-r-st.jpg"
+ },
+ {
+  "created": "2026-12-29T18:39:07.406258+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Mehmanxana və sanatoriyalar əcnəbi turistlər barədə məlumat verəcək",
+  "summary": "Prezidentin fərmanına əsasən, İqtisadiyyat Nazirliyi üç ayda mehmanxana və sanatoriyaların əcnəbi turistlər və onların ödənişləri barədə məlumat formasını təsdiqləməlidir. Bu qurumlar həmin məlumatları hazırlayaraq Prezidentə təqdim edəcəklər.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/official-news/mehmanxana-ve-sanatoriyalar-ecnebi-turistler-ve-onlarin-odenisleri-barede-melumat-verecek-1027269",
+  "sensitive": false,
+  "caption": "Mehmanxana və sanatoriyalar əcnəbi turistlər barədə məlumat verəcək\n\nPrezident İlham Əliyevin müvafiq fərmanına əsasən, İqtisadiyyat Nazirliyi üç ay müddətində mehmanxana və sanatoriya fəaliyyəti ilə məşğul olan şəxslər tərəfindən təqdim ediləcək məlumatların formasını təsdiqləməlidir. Sənədə görə, həmin obyektlər rüb ərzində xidmət göstərdikləri əcnəbi turistlər, vətəndaşlığı olmayan şəxslər və onların etdiyi ödənişlər barədə məlumatı hazırlayıb Prezidentə məlumat verməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İqtisadiyyat #Turizm #Hotel #Sanatoriya",
+  "tg_caption": "💰 Mehmanxana və sanatoriyalar əcnəbi turistlər və onların ödənişləri barədə məlumat verəcək.\n\nPrezident İlham Əliyevin imzaladığı müvafiq fərmana əsasən, İqtisadiyyat Nazirliyi üç ay müddətində yeni qaydaların tətbiqi ilə bağlı addımlar atmalıdır. Fərmana görə, nazirlik mehmanxana və sanatoriya fəaliyyəti ilə məşğul olan şəxslər tərəfindən rüb ərzində xidmət göstərilən əcnəbilər, vətəndaşlığı olmayan şəxslər və onların etdiyi ödənişlər barədə məlumatın formasını təsdiq edərək Prezidentə məlumat təqdim etməlidir. Bu yenilik turizm sektorunda uçotun və hesabatlılığın təkmilləşdirilməsinə xidmət edəcək.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "APA",
+  "id": "20261229-222047-02-r",
+  "kind": "reel",
+  "video": "20261229-222047-02-r.mp4",
+  "voiceover": "Mehmanxana və sanatoriyalar əcnəbi turistlər və onların ödənişləri barədə məlumat verəcək. Prezidentin fərmanına əsasən, İqtisadiyyat Nazirliyi üç ay müddətində bu məlumatların formasını təsdiqləməlidir. Obyektlər rüblük hesabatları hazırlayaraq Prezidentə təqdim edəcəklər.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiImsz_ZxuYGW6vaQnEGJH8xqDWl_oAAJgLWsbFVqhSe8hIQzJamYBAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261229-222047-02-r.jpg"
+ },
+ {
+  "created": "2026-12-29T18:39:07.406258+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Mehmanxana və sanatoriyalar əcnəbi turistlər barədə məlumat verəcək",
+  "summary": "Prezidentin fərmanına əsasən, İqtisadiyyat Nazirliyi üç ayda mehmanxana və sanatoriyaların əcnəbi turistlər və onların ödənişləri barədə məlumat formasını təsdiqləməlidir. Bu qurumlar həmin məlumatları hazırlayaraq Prezidentə təqdim edəcəklər.",
+  "source_note": "Mənbə: APA",
+  "link": "https://apa.az/official-news/mehmanxana-ve-sanatoriyalar-ecnebi-turistler-ve-onlarin-odenisleri-barede-melumat-verecek-1027269",
+  "sensitive": false,
+  "caption": "Mehmanxana və sanatoriyalar əcnəbi turistlər barədə məlumat verəcək\n\nPrezident İlham Əliyevin müvafiq fərmanına əsasən, İqtisadiyyat Nazirliyi üç ay müddətində mehmanxana və sanatoriya fəaliyyəti ilə məşğul olan şəxslər tərəfindən təqdim ediləcək məlumatların formasını təsdiqləməlidir. Sənədə görə, həmin obyektlər rüb ərzində xidmət göstərdikləri əcnəbi turistlər, vətəndaşlığı olmayan şəxslər və onların etdiyi ödənişlər barədə məlumatı hazırlayıb Prezidentə məlumat verməlidirlər.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #İqtisadiyyat #Turizm #Hotel #Sanatoriya",
+  "tg_caption": "💰 Mehmanxana və sanatoriyalar əcnəbi turistlər və onların ödənişləri barədə məlumat verəcək.\n\nPrezident İlham Əliyevin imzaladığı müvafiq fərmana əsasən, İqtisadiyyat Nazirliyi üç ay müddətində yeni qaydaların tətbiqi ilə bağlı addımlar atmalıdır. Fərmana görə, nazirlik mehmanxana və sanatoriya fəaliyyəti ilə məşğul olan şəxslər tərəfindən rüb ərzində xidmət göstərilən əcnəbilər, vətəndaşlığı olmayan şəxslər və onların etdiyi ödənişlər barədə məlumatın formasını təsdiq edərək Prezidentə məlumat təqdim etməlidir. Bu yenilik turizm sektorunda uçotun və hesabatlılığın təkmilləşdirilməsinə xidmət edəcək.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "APA",
+  "id": "20261229-222047-02-r-st",
+  "kind": "story",
+  "image": "posts/20261229-222047-02-r-st.jpg"
  }
 ]
