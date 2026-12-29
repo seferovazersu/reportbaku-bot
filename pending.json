@@ -3143,5 +3143,31 @@
   "published_at": "2026-12-29T11:54:44.848836+00:00",
   "instagram_id": "17933832315439188",
   "permalink": ""
+ },
+ {
+  "id": "20261229-160352-u",
+  "kind": "news",
+  "created": "2026-12-29T12:03:52.800887+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Azərbaycanda 23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində olan tibb müəssisələrində ümumilikdə 29,831 nəfər qrip əleyhinə peyvənd olunub.\n\nBu barədə Tibbi Ərazi Bölmələrini İdarəetmə Birliyindən (TƏBİB) bildirilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIhtWszoYAuGE1REM_bm0mDfuYC1rVBAAJHJ2sbEOuhSShkAoxFfGOQAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Azərbaycanda 23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində olan tibb müəssisələrində ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Azərbaycanda 23 oktyabrdan 28 dekabradək TƏBİB-in tabeliyində olan tibb müəssisələrində ümumilikdə 29,831 nəfər qrip ə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
