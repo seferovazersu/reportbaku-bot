@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 24,
+  "count": 26,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -2657,14 +2657,14 @@
  },
  {
   "created": "2026-12-29T08:37:39.989622+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Parisdə 1856-cı ildən fəaliyyət göstərən BHV mağazası bağlandı",
   "summary": "Fransanın paytaxtında 170 illik tarixə malik məşhur BHV mağazası fəaliyyətini dayandırıb. Qərar təxminən 650 əməkdaşın işinə təsir edib.",
   "source_note": "Mənbə: Metbuat.az",
   "link": "https://metbuat.az/news/1569547/parisdeki-170-illik-magaza-baglandi.html",
   "sensitive": false,
-  "caption": "Parisdə 1856-cı ildən fəaliyyət göstərən BHV mağazası bağlandı\n\nFransanın paytaxtı Parisdə 1856-cı ildən bəri fəaliyyət göstərən məşhur BHV mağazası 170 illik tarixindən sonra qapılarını bağlayıb. Sena çayının sahilində yerləşən ticarət mərkəzi son müştərilərini qəbul etdikdən sonra işini dayandırıb. Həmçinin mağazanın paytaxt yaxınlığındakı \"Parly 2\" ticarət mərkəzindəki filialı da bağlanıb. Yaranan vəziyyət təxminən 650 əməkdaşın işinə təsir göstərib. Uzun illər müxtəlif məişət əşyaları və lüks malların satışı ilə tanınan müəssisənin maliyyə çətinlikləri təchizatçılarla yaranan problemlər səbəbindən dərinləşib. Mağaza 2023-cü ildə \"Galeries Lafayette\" tərəfindən \"Societe des Grands Magasins\" şirkətinə satılmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Paris #BHV",
+  "caption": "Parisdə 1856-cı ildən fəaliyyət göstərən BHV mağazası bağlandı\n\nFransanın paytaxtı Parisdə 1856-cı ildən bəri fəaliyyət göstərən məşhur BHV mağazası 170 illik tarixindən sonra qapılarını bağlayıb. Sena çayının sahilində yerləşən ticarət mərkəzi son müştərilərini qəbul etdikdən sonra işini dayandırıb. Həmçinin mağazanın paytaxt yaxınlığındakı \"Parly 2\" ticarət mərkəzindəki filialı da bağlanıb. Yaranan vəziyyət təxminən 650 əməkdaşın işinə təsir göstərib. Uzun illər müxtəlif məişət əşyaları və lüks malların satışı ilə tanınan müəssisənin maliyyə çətinlikləri təchizatçılarla yaranan problemlər səbəbindən dərinləşib. Mağaza 2023-cü ildə \"Galeries Lafayette\" tərəfindən \"Societe des Grands Magasins\" şirkətinə satılmışdı.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1003\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #Paris #BHV",
   "tg_caption": "🛒 Fransanın paytaxtı Parisdə 1856-cı ildən fəaliyyət göstərən məşhur BHV mağazası 170 illik tarixindən sonra fəaliyyətini dayandırıb.\n\nŞəhərin mərkəzində, Sena çayının sahilində yerləşən ticarət obyekti sonuncu müştərilərini qəbul etdikdən sonra bağlanıb. Eyni zamanda, mağazanın Paris yaxınlığındakı \"Parly 2\" ticarət mərkəzindəki filialı da işini dayandırıb. Qərar nəticəsində təxminən 650 əməkdaşın işinə təsir edilib.\n\nUzun illər lüks məhsullardan tutmuş müxtəlif məişət əşyalarına qədər geniş çeşiddə malların satışı ilə tanınan müəssisənin maliyyə çətinlikləri təchizatçılarla yaşanan problemlər fonunda dərinləşib. 2025-ci ilin sonlarında Çin mənşəli sürətli moda şirkəti \"Shein\"lə əməkdaşlıq isə əlavə mübahisələrə yol açıb. Xatırladaq ki, mağaza 2023-cü ildə \"Galeries Lafayette\" tərəfindən \"Societe des Grands Magasins\" şirkətinə satılmışdı. Müəssisənin sonrakı idarəetmə və satış prosesində yaranan çətinliklər də böhranın böyüməsinə təsir",
   "custom_source": "",
   "account": "rb",
@@ -2681,11 +2681,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-115151-03-r.jpg"
+  "cover": "20261229-115151-03-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1003",
+  "published_at": "2026-12-29T09:06:01.258077+00:00",
+  "instagram_id": "18123387880805246",
+  "permalink": "https://www.instagram.com/reel/Dhhtw42Bp2k/"
  },
  {
   "created": "2026-12-29T08:37:39.989622+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Parisdə 1856-cı ildən fəaliyyət göstərən BHV mağazası bağlandı",
   "summary": "Fransanın paytaxtında 170 illik tarixə malik məşhur BHV mağazası fəaliyyətini dayandırıb. Qərar təxminən 650 əməkdaşın işinə təsir edib.",
@@ -2700,18 +2705,22 @@
   "src_name": "Metbuat.az",
   "id": "20261229-115151-03-r-st",
   "kind": "story",
-  "image": "posts/20261229-115151-03-r-st.jpg"
+  "image": "posts/20261229-115151-03-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-29T09:04:19.017471+00:00",
+  "instagram_id": "17962687755299531",
+  "permalink": ""
  },
  {
   "created": "2026-12-29T08:38:14.552893+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Havanada minlərlə sakin ABŞ zərbələrinə qarşı küçələrə çıxıb",
   "summary": "ABŞ-nin zərbələrindən sonra Havanada minlərlə kubalı nümayişə çıxıb. Müxalifət isə dövlət işçilərinin aksiyaya məcbur qatıldığını bildirib.",
   "source_note": "Mənbə: Qafqazinfo",
   "link": "https://www.qafqazinfo.az/news/detail/havana-kucelere-cixdi-istirak-etmeyenin-maasi-kesilecek-fotolar-533561",
   "sensitive": true,
-  "caption": "Havanada minlərlə sakin ABŞ zərbələrinə qarşı küçələrə çıxıb\n\nABŞ-nin Kuba hərbi obyektlərinə endirdiyi zərbələrdən və hökumətin çağırışından sonra minlərlə sakin paytaxt Havanada nümayişə çıxıb. Aksiyada iştirak edənlər hərbi hücuma etiraz edərək təcavüzə müqavimətə hazır olduqlarını bəyan ediblər. Nümayişdə iştirakçılardan bəziləri sabiq Prezident Raul Kastronun şəkilləri olan plakatlar daşıyblar. Digər tərəfdən, müxalifət bu aksiyaların tam könüllü olmadığını, dövlət müəssisələrində çalışanların işdən çıxarılma və maaş kəsintisi hədəsi ilə məcburi şəkildə cəlb edildiyini iddia edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kuba #Havana #ABŞ #DünyaXəbərləri",
+  "caption": "Havanada minlərlə sakin ABŞ zərbələrinə qarşı küçələrə çıxıb\n\nABŞ-nin Kuba hərbi obyektlərinə endirdiyi zərbələrdən və hökumətin çağırışından sonra minlərlə sakin paytaxt Havanada nümayişə çıxıb. Aksiyada iştirak edənlər hərbi hücuma etiraz edərək təcavüzə müqavimətə hazır olduqlarını bəyan ediblər. Nümayişdə iştirakçılardan bəziləri sabiq Prezident Raul Kastronun şəkilləri olan plakatlar daşıyblar. Digər tərəfdən, müxalifət bu aksiyaların tam könüllü olmadığını, dövlət müəssisələrində çalışanların işdən çıxarılma və maaş kəsintisi hədəsi ilə məcburi şəkildə cəlb edildiyini iddia edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1001\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Kuba #Havana #ABŞ #DünyaXəbərləri",
   "tg_caption": "🌍 ABŞ-nin Kuba hərbi obyektlərinə endirdiyi zərbələrdən və hökumətin çağırışından sonra minlərlə sakin paytaxt Havanada küçələrə çıxıb.\n\nKeçirilən nümayişlərdə iştirakçılar hərbi hücuma etiraz edərək gələcək təcavüzə müqavimət göstərməyə hazır olduqlarını bəyan ediblər. Aksiya zamanı iştirakçıların bir qismi əllərində Kubanın keçmiş Prezidenti Raul Kastronun şəkilləri olan plakatlar tutublar.\n\nBununla belə, ölkədə təşkil olunan nümayişlərdə iştirakın hər zaman könüllü olmadığı qeyd olunur. Müxalifətin yaydığı məlumata görə, dövlət müəssisələrinin əməkdaşları aksiyaya qatılmağa məcbur ediliblər. İştirakdan imtina edəcəkləri təqdirdə həmin şəxslərin maaşlarının kəsiləcəyi və ya iş yerlərində digər problemlərlə üzləşəcəkləri barədə hədələndiyi bildirilir.",
   "custom_source": "",
   "account": "rb",
@@ -2728,7 +2737,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20261229-115151-04-r.jpg"
+  "cover": "20261229-115151-04-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1001",
+  "published_at": "2026-12-29T09:04:07.938556+00:00",
+  "instagram_id": "18152005966578069",
+  "permalink": "https://www.instagram.com/reel/Dhhtinph6aF/"
  },
  {
   "created": "2026-12-29T08:38:14.552893+00:00",
