@@ -3935,5 +3935,137 @@
   "link": "https://news.day.az/azerinews/1884806.html",
   "sensitive": false,
   "card_id": 8681
+ },
+ {
+  "id": "20261229-205157-01",
+  "kind": "news",
+  "created": "2026-12-29T16:51:57.337236+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "HADİSƏ",
+  "account": "rb",
+  "headline": "Zərdab və Salyanda Kür çayındakı suyun səviyyəsi fəsadlar törədib",
+  "summary": "Kür çayında suyun artması və qrunt sularının səviyyəsinin yüksəlməsi nəticəsində Zərdab və Salyanda evləri və həyətləri su basıb. Bəzi sakinlər evlərini tərk etməli olub, qurumlar tərəfindən suların kənarlaşdırılması işləri aparılır.",
+  "caption_text": "Zərdabın Qumlu qəsəbəsində Kür çayında suyun səviyyəsinin artması və qrunt sularının üzə çıxması nəticəsində bəzi yaşayış evləri və həyətlər su altında qalıb. Vəziyyətin ağırlaşması səbəbindən bəzi sakinlər evlərini tərk etmək məcburiyyətində qalıb. Zərdab şəhər inzibati ərazi dairəsi üzrə nümayəndəliyin baş məsləhətçisi Kamil Məmmədov bildirib ki, intensiv yağışlar və çayda suyun qalxması ilə əlaqədar toplanan qrunt suları xüsusi suçəkən nasoslar vasitəsilə çəkilir. Salyanın Təzəkənd kəndində də 15-ə yaxın fərdi yaşayış evinin həyətyanı sahəsi qrunt suları altında qalıb, sakinlər 20 gündən çoxdur çətinlik çəkdiklərini bildiriblər. Salyan Rayon İcra Hakimiyyətindən isə qeyd olunub ki, ərazilər nəzarətdə saxlanılır və suyun kənarlaşdırılması üçün kollektorun təmizlənməsinə texnika cəlb olunub.",
+  "tg_caption": "🚨 Zərdab və Salyan rayonlarında Kür çayında suyun səviyyəsinin yüksəlməsi və qrunt sularının səviyyəsinin artması ciddi fəsadlar törədib.\n\nZərdabın Qumlu qəsəbəsində suyun artması nəticəsində evləri və həyətləri su basıb, bəzi sakinlər evlərini tərk etməli olub. Zərdab şəhər inzibati ərazi dairəsi üzrə nümayəndəliyin baş məsləhətçisi Kamil Məmmədov bildirib ki, əraziyə baxış keçirilib və xüsusi suçəkən nasoslar vasitəsilə həyətlərə yığılmış qrunt sularının çəkilməsi daxili imkanlar hesabına təmin olunur.\n\nOxşar vəziyyət Salyanın Təzəkənd kəndində də müşahidə olunur. Çayın səviyyəsinin qalxması nəticəsində 15-ə yaxın fərdi yaşayış evinin həyətyanı sahəsi qrunt suları altında qalıb. Sakinlər 20 gündən çoxdur bu problemlə üzləşdiklərini və təsərrüfatlarının zərər gördüyünü deyirlər. Salyan Rayon İcra Hakimiyyətindən isə bildirilib ki, Kürətrafı yaşayış məntəqələri daim nəzarətdə saxlanılır və Təzəkənd kəndində suyun kənarlaşdırılması üçün ",
+  "mood": "narahat",
+  "hook": "Kür çayında suyun səviyyəsi qalxıb, evləri su basıb",
+  "voiceover": "Zərdab və Salyanda Kür çayındakı suyun səviyyəsi fəsadlar törədib. Qumlu qəsəbəsində və Təzəkənd kəndində evlərin həyətlərini qrunt suları basıb. Bəzi sakinlər evlərini tərk etmək məcburiyyətində qalıb. Qurumlar ərazidə suların kənarlaşdırılması istiqamətində işlər həyata keçirir.",
+  "hashtags": [
+   "#Zərdab",
+   "#Salyan",
+   "#Kürçayı",
+   "#hadisə",
+   "#xəbər"
+  ],
+  "highlight": [
+   "Zərdab",
+   "Salyan",
+   "Kür çayı"
+  ],
+  "source_note": "Mənbə: Xəzər Xəbər",
+  "source_title": "Zərdabda bəzi sakinlər Kür çayının yaratdığı fəsadlara görə evlərini tərk ediblər - VİDEO",
+  "link": "https://xezerxeber.az/az/veb-tv/zerdabda-bezi-sakinler-kur-cayinin-yaratdigi-fesadlara-gore-evlerini-terk-edibler-vi-deo",
+  "sensitive": true,
+  "card_id": 8688
+ },
+ {
+  "id": "20261229-205157-02",
+  "kind": "news",
+  "created": "2026-12-29T16:51:57.337236+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "YOL",
+  "account": "bz",
+  "headline": "Bakı Dairəvi-1 yolunda qadağa aradan qaldırıldı",
+  "summary": "Bakı Dairəvi-1 magistralında sürüşmə təhlükəsinə qarşı aparılan möhkəmləndirmə tədbirləri yekunlaşıb. Avtomobillərin hərəkəti üzrə tətbiq edilən bütün məhdudiyyətlərə son qoyulub.",
+  "caption_text": "Bakı Dairəvi-1 magistral yolunda sürüşmənin qarşısının alınması məqsədilə aparılan möhkəmləndirmə tədbirləri başa çatdırılıb. Baş Dövlət Yol Polisi İdarəsinin verdiyi məlumata əsasən, həmin istiqamətdə avtomobillərin hərəkətinə zolaqlar üzrə qoyulmuş qadağa ləğv olunub. Xatırladaq ki, bundan əvvəl yolun altıncı kilometrliyində, Qaradağ rayonu istiqamətində gediş-gəliş qismən məhdudlaşdırılmışdı.",
+  "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda həyata keçirilən möhkəmləndirmə işləri başa çatıb.\n\nBaş Dövlət Yol Polisi İdarəsinin təqdim etdiyi məlumata əsasən, sürüşmə əleyhinə tədbirlərin yekunlaşması ilə əlaqədar olaraq nəqliyyat vasitələrinin hərəkətinə zolaqlar üzrə qoyulan məhdudiyyət götürülüb.\n\nNəzərinizə çatdıraq ki, daha əvvəl bu yolun altıncı kilometrində, Qaradağ rayonu istiqamətində avtomobillərin hərəkəti qismən məhdudlaşdırılmışdı. Hazırda sürücülər həmin yolla heç bir maneə ilə qarşılaşmadan hərəkətlərini davam etdirə bilərlər.",
+  "mood": "neytral",
+  "hook": "Bakı Dairəvi-1 yolunda məhdudiyyət aradan qaldırıldı",
+  "voiceover": "Bakı Dairəvi-1 yolunda sürüşməyə qarşı aparılan möhkəmləndirmə işləri yekunlaşdı. Baş Dövlət Yol Polisi İdarəsindən bildirilib ki, nəqliyyat vasitələrinin hərəkətinə qoyulan məhdudiyyət artıq aradan qaldırılıb.",
+  "hashtags": [
+   "#BakıDairəvi1",
+   "#YolPolisi",
+   "#Nəqliyyat"
+  ],
+  "highlight": [
+   "Bakı Dairəvi-1"
+  ],
+  "source_note": "Mənbə: Qafqazinfo",
+  "source_title": "Bakı Dairəvi-1 avtomobil yolunda məhdudiyyət aradan qaldırıldı",
+  "link": "https://www.qafqazinfo.az/news/detail/baki-dairevi-1-avtomobil-yolunda-mehdudiyyet-aradan-qaldirildi-533618",
+  "sensitive": false,
+  "card_id": 8689
+ },
+ {
+  "id": "20261229-205157-03",
+  "kind": "news",
+  "created": "2026-12-29T16:51:57.337236+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "account": "rb",
+  "headline": "Elektron Səhiyyə və Reseptim tətbiqləri mygov platformasına inteqrasiya olundu",
+  "summary": "Səhiyyə Nazirliyinin Elektron Səhiyyə və Reseptim tətbiqlərinin vətəndaşlar üçün xidmətləri mygov platformasına inteqrasiya edilib. Bununla əlaqədar olaraq hər iki tətbiqin vətəndaş istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb.",
+  "caption_text": "Səhiyyə Nazirliyinin Elektron Səhiyyə və Reseptim mobil tətbiqlərinin vətəndaşlar üçün xidmətləri mygov platformasına inteqrasiya olunub. Bu dəyişiklikdən sonra həmin tətbiqlərin vətəndaşların istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Vətəndaşlar artıq tibbi arayışlar, peyvənd məlumatları, xəstəlik vərəqələri və elektron reseptlər kimi xidmətlərdən mygov vasitəsilə yararlana bilərlər.",
+  "tg_caption": "🏛 Səhiyyə Nazirliyinin təqdim etdiyi \"Elektron Səhiyyə\" və \"Reseptim\" mobil tətbiqlərinin vətəndaşlar üçün nəzərdə tutulmuş xidmətləri \"mygov\" platformasına inteqrasiya olunub.\n\nİnteqrasiya nəticəsində hər iki tətbiqin vətəndaşların istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Bundan sonra vətəndaşlar tibb müəssisələri və sağlamlıqla bağlı məlumatlardan, eləcə də elektron reseptlərdən \"mygov\" vasitəsilə istifadə edə biləcəklər.\n\n\"Elektron Səhiyyə\" tətbiqindəki övladın doğum haqqında tibbi şəhadətnaməsi, ölüm haqqında tibbi şəhadətnamə, elektron xəstəlik vərəqələri, epikriz məlumatları və peyvənd qeydləri müvafiq olaraq \"mygov\"a köçürülüb. Həmçinin profilaktik peyvəndlərin vaxtı barədə bildirişlər də işlək olacaq.\n\n\"mygov\"un \"Sağlamlıq\" bölməsində artıq 10 istiqamət üzrə xidmət təqdim edilir. Bu yenilik vətəndaşların müxtəlif tətbiqlər arasında keçid etmədən zəruri xidmətlərə operativ çıxışını təmin edir.",
+  "mood": "neytral",
+  "hook": "Elektron Səhiyyə və Reseptim mygov-a inteqrasiya olundu",
+  "voiceover": "Elektron Səhiyyə və Reseptim tətbiqləri mygov platformasına inteqrasiya olunub. Bununla əlaqədar tətbiqlərin vətəndaşlar üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Vətəndaşlar səhiyyə xidmətlərindən artıq vahid platforma üzərindən yararlana bilərlər.",
+  "hashtags": [
+   "#mygov",
+   "#ElektronSəhiyyə",
+   "#Reseptim",
+   "#SəhiyyəNazirliyi",
+   "#Rəqəmsalİnkişaf"
+  ],
+  "highlight": [
+   "Elektron Səhiyyə",
+   "Reseptim",
+   "mygov"
+  ],
+  "source_note": "Mənbə: Trend.az",
+  "source_title": "“Elektron Səhiyyə” və “Reseptim” tətbiqlərinin xidmətləri “mygov”a inteqrasiya olunub",
+  "link": "https://az.trend.az/azerbaijan/society/4262653.html",
+  "sensitive": false,
+  "card_id": 8690
+ },
+ {
+  "id": "20261229-205157-04",
+  "kind": "news",
+  "created": "2026-12-29T16:51:57.337236+00:00",
+  "status": "awaiting_media",
+  "custom": false,
+  "media": [],
+  "category": "MƏDƏNİYYƏT",
+  "account": "rb",
+  "headline": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb",
+  "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Prosesdə iştirak edən namizədlərin 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
+  "caption_text": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəb və mərkəzlərində çalışan müəllimlərin sertifikatlaşdırılma prosesinin müsahibə mərhələsi başa çatıb. Dövlət İmtahan Mərkəzinin məlumatına görə, dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında keçirilən müsahibələr 14 ixtisası əhatə edib. Qeyd olunan dövrdə nəzərdə tutulan 1134 nəfərdən 1122 təhsilverən müsahibələrə qatılıb. Onlardan 889 nəfər, yəni namizədlərin 79,23 faizi tələb olunan keçid balını toplayaraq imtahanı uğurla başa vurub.",
+  "tg_caption": "🎨 Mədəniyyət Nazirliyinin tabeliyində fəaliyyət göstərən incəsənət məktəb və mərkəzlərində çalışan təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb.\n\nDövlət İmtahan Mərkəzindən verilən məlumata əsasən, dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında təşkil olunan müsahibələr 14 ixtisası əhatə edib. Bu ixtisaslara fortepiano, musiqişünaslıq, xor dirijorluğu, violin, xanəndəlik, qarmon, kamança, tar, saz, nağara, klarnet, balaban, xoreoqrafiya sənəti və rəssamlıq daxildir.\n\nBildirilib ki, müsahibədə iştirakı nəzərdə tutulan 1134 təhsilverəndən 1122 nəfər prosesə qatılıb. İştirak edən namizədlərdən 889 nəfəri, yəni 79,23 faizi müvafiq keçid balını toplayaraq sertifikatlaşdırma prosesini uğurla başa vurub.",
+  "mood": "neytral",
+  "hook": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının nəticələri açıqlanıb",
+  "voiceover": "İncəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında təşkil olunan müsahibələr 14 ixtisası əhatə edib. Prosesdə iştirak edən 1122 namizəddən 889 nəfəri, yəni 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
+  "hashtags": [
+   "#MədəniyyətNazirliyi",
+   "#DİM",
+   "#Sertifikatlaşdırma",
+   "#İncəsənətMəktəbləri",
+   "#Təhsil"
+  ],
+  "highlight": [
+   "İncəsənət məktəblərində",
+   "sertifikatlaşdırılmasının",
+   "müsahibə mərhələsi"
+  ],
+  "source_note": "Mənbə: Metbuat.az",
+  "source_title": "İncəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının nəticələri açıqlandı",
+  "link": "https://metbuat.az/news/1569576/incesenet-mekteblerinde-tehsilverenlerin-sertifikatlasdirilm.html",
+  "sensitive": false,
+  "card_id": 8691
  }
 ]

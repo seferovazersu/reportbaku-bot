@@ -1,150 +1,125 @@
 [
   {
-    "category": "İQTİSADİYYAT",
-    "headline": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq",
-    "summary": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv edilir. Dəyişiklik Prezident İlham Əliyevin imzaladığı fərmanda əksini tapıb.",
-    "caption_text": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq. Bu məsələ Prezident İlham Əliyevin tətbiqi barədə Fərman imzaladığı “Tullantılar haqqında” qanuna dəyişiklikdə əksini tapıb. Qərara əsasən, utilizasiya ilə bağlı funksiyaların maliyyələşdirilməsi dövlət büdcəsi hesabına həyata keçiriləcək.",
-    "voiceover": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq. Bu, Prezident İlham Əliyevin imzaladığı fərmanda əksini tapıb. Utilizasiya ilə bağlı funksiyaların maliyyələşdirilməsi dövlət büdcəsi vəsaiti hesabına təmin ediləcək.",
-    "tg_caption": "💰 Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq.\n\nBu dəyişiklik Prezident İlham Əliyevin tətbiqi barədə Fərman imzaladığı “Tullantılar haqqında” qanunda öz əksini tapıb. Fondun ləğvi ilə əlaqədar nəqliyyat vasitələrinin utilizasiyası, güzəşt və birdəfəlik ödənişlərlə bağlı funksiyaların icrasının təşkili dövlət büdcəsi vəsaiti hesabına maliyyələşdiriləcək.\n\nNazirlər Kabineti altı ay müddətində maliyyələşdirmə qaydasını təsdiq edərək dövlət başçısına məlumat verməlidir.",
-    "mood": "neytral",
-    "hook": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq",
+    "category": "HADİSƏ",
+    "headline": "Zərdab və Salyanda Kür çayındakı suyun səviyyəsi fəsadlar törədib",
+    "summary": "Kür çayında suyun artması və qrunt sularının səviyyəsinin yüksəlməsi nəticəsində Zərdab və Salyanda evləri və həyətləri su basıb. Bəzi sakinlər evlərini tərk etməli olub, qurumlar tərəfindən suların kənarlaşdırılması işləri aparılır.",
+    "caption_text": "Zərdabın Qumlu qəsəbəsində Kür çayında suyun səviyyəsinin artması və qrunt sularının üzə çıxması nəticəsində bəzi yaşayış evləri və həyətlər su altında qalıb. Vəziyyətin ağırlaşması səbəbindən bəzi sakinlər evlərini tərk etmək məcburiyyətində qalıb. Zərdab şəhər inzibati ərazi dairəsi üzrə nümayəndəliyin baş məsləhətçisi Kamil Məmmədov bildirib ki, intensiv yağışlar və çayda suyun qalxması ilə əlaqədar toplanan qrunt suları xüsusi suçəkən nasoslar vasitəsilə çəkilir. Salyanın Təzəkənd kəndində də 15-ə yaxın fərdi yaşayış evinin həyətyanı sahəsi qrunt suları altında qalıb, sakinlər 20 gündən çoxdur çətinlik çəkdiklərini bildiriblər. Salyan Rayon İcra Hakimiyyətindən isə qeyd olunub ki, ərazilər nəzarətdə saxlanılır və suyun kənarlaşdırılması üçün kollektorun təmizlənməsinə texnika cəlb olunub.",
+    "voiceover": "Zərdab və Salyanda Kür çayındakı suyun səviyyəsi fəsadlar törədib. Qumlu qəsəbəsində və Təzəkənd kəndində evlərin həyətlərini qrunt suları basıb. Bəzi sakinlər evlərini tərk etmək məcburiyyətində qalıb. Qurumlar ərazidə suların kənarlaşdırılması istiqamətində işlər həyata keçirir.",
+    "tg_caption": "🚨 Zərdab və Salyan rayonlarında Kür çayında suyun səviyyəsinin yüksəlməsi və qrunt sularının səviyyəsinin artması ciddi fəsadlar törədib.\n\nZərdabın Qumlu qəsəbəsində suyun artması nəticəsində evləri və həyətləri su basıb, bəzi sakinlər evlərini tərk etməli olub. Zərdab şəhər inzibati ərazi dairəsi üzrə nümayəndəliyin baş məsləhətçisi Kamil Məmmədov bildirib ki, əraziyə baxış keçirilib və xüsusi suçəkən nasoslar vasitəsilə həyətlərə yığılmış qrunt sularının çəkilməsi daxili imkanlar hesabına təmin olunur.\n\nOxşar vəziyyət Salyanın Təzəkənd kəndində də müşahidə olunur. Çayın səviyyəsinin qalxması nəticəsində 15-ə yaxın fərdi yaşayış evinin həyətyanı sahəsi qrunt suları altında qalıb. Sakinlər 20 gündən çoxdur bu problemlə üzləşdiklərini və təsərrüfatlarının zərər gördüyünü deyirlər. Salyan Rayon İcra Hakimiyyətindən isə bildirilib ki, Kürətrafı yaşayış məntəqələri daim nəzarətdə saxlanılır və Təzəkənd kəndində suyun kənarlaşdırılması üçün ",
+    "mood": "narahat",
+    "hook": "Kür çayında suyun səviyyəsi qalxıb, evləri su basıb",
     "hashtags": [
-      "#utilizasiya",
-      "#fond",
-      "#avtomobil",
-      "#iqtisadiyyat"
+      "#Zərdab",
+      "#Salyan",
+      "#Kürçayı",
+      "#hadisə",
+      "#xəbər"
     ],
     "image_url": null,
-    "source_title": "Nəqliyyat vasitələrinin utilizasiyası fondu ləğv olunacaq",
+    "source_title": "Zərdabda bəzi sakinlər Kür çayının yaratdığı fəsadlara görə evlərini tərk ediblər - VİDEO",
     "visual_keywords": [
-      "car utilization",
-      "state budget",
-      "official documents"
+      "flooded houses",
+      "river water rise",
+      "pump draining water"
     ],
     "highlight": [
-      "Nəqliyyat vasitələrinin utilizasiyası fondu"
+      "Zərdab",
+      "Salyan",
+      "Kür çayı"
     ],
-    "source_note": "Mənbə: Publika",
-    "link": "https://publika.az/news/maraqliavto/655427.html",
-    "sensitive": false
-  },
-  {
-    "category": "İDMAN",
-    "headline": "\"Qarabağ\" Jeremi Qnali ilə müqaviləyə xitam verib",
-    "summary": "\"Qarabağ\" klubu fransalı müdafiəçi Jeremi Qnali ilə yollarını ayırıb. Futbolçu ilə imzalanan müqaviləyə qarşılıqlı razılıq əsasında son qoyulub.",
-    "caption_text": "\"Qarabağ\" klubu fransalı müdafiəçi Jeremi Qnali ilə müqaviləyə xitam verib. Tərəflər arasında anlaşma qarşılıqlı razılaşma əsasında pozulub. Klub futbolçuya göstərdiyi peşəkarlığa görə təşəkkür edərək gələcək karyerasında uğurlar arzulayıb.",
-    "voiceover": "\"Qarabağ\" klubu fransalı müdafiəçi Jeremi Qnali ilə yollarını ayırıb. Futbolçu ilə müqaviləyə qarşılıqlı razılaşma əsasında xitam verilib. Klub oyunçuya göstərdiyi peşəkarlığa görə təşəkkür edib.",
-    "tg_caption": "⚽️ \"Qarabağ\" klubu heyətində dəyişiklik edib və fransalı müdafiəçi Jeremi Qnali ilə yollarını ayırıb.\n\nFutbolçu ilə imzalanan müqaviləyə qarşılıqlı razılaşma əsasında son qoyulub. Klub oyunçuya göstərdiyi peşəkarlığa görə minnətdarlıq edib və gələcək karyerasında uğurlar arzulayıb.",
-    "mood": "neytral",
-    "hook": "\"Qarabağ\" Jeremi Qnali ilə yollarını ayırıb",
-    "hashtags": [
-      "#Qarabağ",
-      "#JeremiQnali",
-      "#Futbol",
-      "#Transfer"
-    ],
-    "image_url": null,
-    "source_title": "“Qarabağ” Jeremi Qnali ilə yollarını ayırıb",
-    "visual_keywords": [
-      "football club",
-      "soccer player",
-      "stadium"
-    ],
-    "highlight": [
-      "Qarabağ",
-      "Jeremi Qnali"
-    ],
-    "source_note": "Mənbə: Qafqazinfo",
-    "link": "https://www.qafqazinfo.az/news/detail/qarabag-jeremi-qnali-ile-yollarini-ayirib-533659",
-    "sensitive": false
+    "source_note": "Mənbə: Xəzər Xəbər",
+    "link": "https://xezerxeber.az/az/veb-tv/zerdabda-bezi-sakinler-kur-cayinin-yaratdigi-fesadlara-gore-evlerini-terk-edibler-vi-deo",
+    "sensitive": true
   },
   {
     "category": "YOL",
-    "headline": "İsmayıllı rayonunda dağ uçqunu qeydə alınıb, nəqliyyatın gedişi çətinləşib",
-    "summary": "Lahıc-Burovdal istiqamətindəki yolda qeydə alınan uçqun nəticəsində gediş-gəlişdə problemlər yaranıb. Avtomobil Yolları Dövlət Agentliyinin əməkdaşları tərəfindən həyata keçirilən təmizləmə tədbirləri ilə mənfi təsirlər aradan qaldırılıb.",
-    "caption_text": "🚗 İsmayıllının Lahıc-Burovdal avtomobil yolunda dağ uçqunu baş verib. Qaya parçalarının yola tökülməsi avtomobillərin hərəkətini çətinləşdirib.\n\nAvtomobil Yolları Dövlət Agentliyinin verdiyi məlumata görə, hadisə yolun 17-ci kilometrliyində qeydə alınıb. Dərhal əraziyə 9 nömrəli yol istismar MMC-nin maşın-mexanizmləri göndərilib və təmizlik işləri icra olunub. Hazırda yoldakı maneələr tamamilə aradan qaldırılıb.",
-    "voiceover": "İsmayıllının Lahıc-Burovdal yolunda dağ uçqunu qeydə alınıb. Qaya parıcalarının hərəkət zolağına tökülməsi nəqliyyat vasitələrinin hərəkətini çətinləşdirib. Avtomobil Yolları Dövlət Agentliyinin açıqlamasına əsasən, yolun 17-ci kilometrliyində baş verən uçqunun mənfi nəticələri aradan qaldırılıb, lazımi texnika əraziyə səfərbər olunub.",
-    "tg_caption": "🚨 İsmayıllı rayonunun Lahıc-Burovdal yolunda dağ uçqunu baş verib, nəqliyyatın hərəkətinə məhdudiyyət qoyulub.\n\nHəmin istiqamətdə yol alan sürücülərin verdiyi məlumata görə, qaya və daş kütləsinin hərəkət hissəsinə səpilməsi maşınların gedişində ciddi maneələr yaradıb. \n\nAvtomobil Yolları Dövlət Agentliyinin açıqlamasına əsasən, bu hadisə yolun 17-ci kilometrliyində baş vermişdir. Dərhal bölgəyə 9 nömrəli yol istismar MMC-nin texnikası səfərbər edilib. Görülən təmizlik işləri sayəsində təbii fəlakətin fəsadları aradan qaldırılıb.",
-    "mood": "narahat",
-    "hook": "İsmayıllıda dağ uçqunu olub",
+    "headline": "Bakı Dairəvi-1 yolunda qadağa aradan qaldırıldı",
+    "summary": "Bakı Dairəvi-1 magistralında sürüşmə təhlükəsinə qarşı aparılan möhkəmləndirmə tədbirləri yekunlaşıb. Avtomobillərin hərəkəti üzrə tətbiq edilən bütün məhdudiyyətlərə son qoyulub.",
+    "caption_text": "Bakı Dairəvi-1 magistral yolunda sürüşmənin qarşısının alınması məqsədilə aparılan möhkəmləndirmə tədbirləri başa çatdırılıb. Baş Dövlət Yol Polisi İdarəsinin verdiyi məlumata əsasən, həmin istiqamətdə avtomobillərin hərəkətinə zolaqlar üzrə qoyulmuş qadağa ləğv olunub. Xatırladaq ki, bundan əvvəl yolun altıncı kilometrliyində, Qaradağ rayonu istiqamətində gediş-gəliş qismən məhdudlaşdırılmışdı.",
+    "voiceover": "Bakı Dairəvi-1 yolunda sürüşməyə qarşı aparılan möhkəmləndirmə işləri yekunlaşdı. Baş Dövlət Yol Polisi İdarəsindən bildirilib ki, nəqliyyat vasitələrinin hərəkətinə qoyulan məhdudiyyət artıq aradan qaldırılıb.",
+    "tg_caption": "🚗 Bakı Dairəvi-1 avtomobil yolunda həyata keçirilən möhkəmləndirmə işləri başa çatıb.\n\nBaş Dövlət Yol Polisi İdarəsinin təqdim etdiyi məlumata əsasən, sürüşmə əleyhinə tədbirlərin yekunlaşması ilə əlaqədar olaraq nəqliyyat vasitələrinin hərəkətinə zolaqlar üzrə qoyulan məhdudiyyət götürülüb.\n\nNəzərinizə çatdıraq ki, daha əvvəl bu yolun altıncı kilometrində, Qaradağ rayonu istiqamətində avtomobillərin hərəkəti qismən məhdudlaşdırılmışdı. Hazırda sürücülər həmin yolla heç bir maneə ilə qarşılaşmadan hərəkətlərini davam etdirə bilərlər.",
+    "mood": "neytral",
+    "hook": "Bakı Dairəvi-1 yolunda məhdudiyyət aradan qaldırıldı",
     "hashtags": [
-      "#İsmayıllı",
-      "#Uçqun",
-      "#Yol",
-      "#Xəbərlər",
-      "#ReportBaku"
+      "#BakıDairəvi1",
+      "#YolPolisi",
+      "#Nəqliyyat"
     ],
     "image_url": null,
-    "source_title": "İsmayıllıda uçqun olub, yolda hərəkət məhdudlaşıb - VİDEO",
+    "source_title": "Bakı Dairəvi-1 avtomobil yolunda məhdudiyyət aradan qaldırıldı",
     "visual_keywords": [
-      "mountain road landslide",
-      "road blockage rocks",
-      "highway cleaning machinery"
+      "highway traffic Baku",
+      "asphalt road cars"
     ],
     "highlight": [
-      "dağ uçqunu"
+      "Bakı Dairəvi-1"
     ],
-    "source_note": "Mənbə: Xəzər Xəbər",
-    "link": "https://xezerxeber.az/az/veb-tv/i-smayillida-ucqun-olub-yolda-hereket-mehdudlasib-vi-deo",
-    "sensitive": true
+    "source_note": "Mənbə: Qafqazinfo",
+    "link": "https://www.qafqazinfo.az/news/detail/baki-dairevi-1-avtomobil-yolunda-mehdudiyyet-aradan-qaldirildi-533618",
+    "sensitive": false
   },
   {
-    "category": "SİYASƏT",
-    "headline": "Volodimir Zelenski hava məkanına nəzarətin müharibənin gedişini dəyişəcəyini bildirib",
-    "summary": "Ukrayna Prezidenti Volodimir Zelenski hava məkanına tam nəzarətin əldə olunmasının Rusiya ilə müharibənin gedişini dəyişə biləcəyini bəyan edib. O, səmanın bağlanacağı təqdirdə Vladimir Putinin məğlub olacağını qeyd edib.",
-    "caption_text": "Ukrayna Prezidenti Volodimir Zelenski hava məkanına tam nəzarətin təmin olunmasının Rusiya ilə müharibənin gedişini dəyişə biləcəyini bəyan edib. O, \"Как только мы закроем небо, Путин проиграет...\" ifadəsini işlədib.",
-    "voiceover": "Ukrayna Prezidenti Volodimir Zelenski hava məkanına tam nəzarətin müharibənin gedişini dəyişə biləcəyini bildirib. Dövlət başçısı səmanın bağlanacağı təqdirdə Vladimir Putinin məğlub olacağını qeyd edib.",
-    "tg_caption": "🏛 Ukrayna Prezidenti Volodimir Zelenski hava məkanına tam nəzarətin bərqərar edilməsinin Rusiya ilə müharibənin gedişatını kökündən dəyişə biləcəyini açıqlayıb. Dövlət başçısı bu addımın qarşıdurmanın taleyinə birbaşa təsir göstərəcəyini vurğulayıb. Zelenski məsələ ilə bağlı olaraq \"Как только мы закроем небо, Путин проиграет...\" sözlərini ifadə edib. Verilən açıqlamada hava məkanının təhlükəsizliyinin təmin olunmasının əhəmiyyəti diqqətə çatdırılıb.",
+    "category": "CƏMİYYƏT",
+    "headline": "Elektron Səhiyyə və Reseptim tətbiqləri mygov platformasına inteqrasiya olundu",
+    "summary": "Səhiyyə Nazirliyinin Elektron Səhiyyə və Reseptim tətbiqlərinin vətəndaşlar üçün xidmətləri mygov platformasına inteqrasiya edilib. Bununla əlaqədar olaraq hər iki tətbiqin vətəndaş istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb.",
+    "caption_text": "Səhiyyə Nazirliyinin Elektron Səhiyyə və Reseptim mobil tətbiqlərinin vətəndaşlar üçün xidmətləri mygov platformasına inteqrasiya olunub. Bu dəyişiklikdən sonra həmin tətbiqlərin vətəndaşların istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Vətəndaşlar artıq tibbi arayışlar, peyvənd məlumatları, xəstəlik vərəqələri və elektron reseptlər kimi xidmətlərdən mygov vasitəsilə yararlana bilərlər.",
+    "voiceover": "Elektron Səhiyyə və Reseptim tətbiqləri mygov platformasına inteqrasiya olunub. Bununla əlaqədar tətbiqlərin vətəndaşlar üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Vətəndaşlar səhiyyə xidmətlərindən artıq vahid platforma üzərindən yararlana bilərlər.",
+    "tg_caption": "🏛 Səhiyyə Nazirliyinin təqdim etdiyi \"Elektron Səhiyyə\" və \"Reseptim\" mobil tətbiqlərinin vətəndaşlar üçün nəzərdə tutulmuş xidmətləri \"mygov\" platformasına inteqrasiya olunub.\n\nİnteqrasiya nəticəsində hər iki tətbiqin vətəndaşların istifadəsi üçün nəzərdə tutulan hissəsi fəaliyyətini dayandırıb. Bundan sonra vətəndaşlar tibb müəssisələri və sağlamlıqla bağlı məlumatlardan, eləcə də elektron reseptlərdən \"mygov\" vasitəsilə istifadə edə biləcəklər.\n\n\"Elektron Səhiyyə\" tətbiqindəki övladın doğum haqqında tibbi şəhadətnaməsi, ölüm haqqında tibbi şəhadətnamə, elektron xəstəlik vərəqələri, epikriz məlumatları və peyvənd qeydləri müvafiq olaraq \"mygov\"a köçürülüb. Həmçinin profilaktik peyvəndlərin vaxtı barədə bildirişlər də işlək olacaq.\n\n\"mygov\"un \"Sağlamlıq\" bölməsində artıq 10 istiqamət üzrə xidmət təqdim edilir. Bu yenilik vətəndaşların müxtəlif tətbiqlər arasında keçid etmədən zəruri xidmətlərə operativ çıxışını təmin edir.",
     "mood": "neytral",
-    "hook": "Zelenski hava məkanına nəzarət şərtini açıqladı",
+    "hook": "Elektron Səhiyyə və Reseptim mygov-a inteqrasiya olundu",
     "hashtags": [
-      "#Ukrayna",
-      "#Zelenski",
-      "#Rusiya",
-      "#Müharibə",
-      "#Siyasət"
+      "#mygov",
+      "#ElektronSəhiyyə",
+      "#Reseptim",
+      "#SəhiyyəNazirliyi",
+      "#Rəqəmsalİnkişaf"
     ],
     "image_url": null,
-    "source_title": "Зеленский назвал условие поражения Путина в войне",
+    "source_title": "“Elektron Səhiyyə” və “Reseptim” tətbiqlərinin xidmətləri “mygov”a inteqrasiya olunub",
     "visual_keywords": [
-      "Volodymyr Zelenskyy",
-      "air space",
-      "Ukraine war"
+      "mobile application",
+      "digital healthcare",
+      "smartphone screen"
     ],
     "highlight": [
-      "Volodimir Zelenski"
+      "Elektron Səhiyyə",
+      "Reseptim",
+      "mygov"
     ],
-    "source_note": "Mənbə: Minval.az",
-    "link": "https://minval.az/news/124569419",
-    "sensitive": true
+    "source_note": "Mənbə: Trend.az",
+    "link": "https://az.trend.az/azerbaijan/society/4262653.html",
+    "sensitive": false
   },
   {
-    "category": "SİYASƏT",
-    "headline": "Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazananlarla görüşüb",
-    "summary": "Xarici işlər naziri Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazanmış namizədlərlə görüşüb. Görüşdə 81 namizədin müsabiqəni uğurla başa vurduğu bildirilib.",
-    "caption_text": "Xarici işlər naziri Ceyhun Bayramov dekabrın 29-da Xarici İşlər Nazirliyində diplomatik xidmətə qəbul müsabiqəsində uğur qazanmış namizədlərlə görüşüb. Tədbirdə Kadrlar idarəsinin rəisi Raman Məmmədov müsabiqənin nəticələri barədə məlumat verib. Nazir Ceyhun Bayramov gəncləri təbrik edərək onlara tövsiyələrini verib. Qeyd edək ki, yazılı imtahan və müsahibə mərhələlərindən ibarət müsabiqənin nəticələrinə əsasən, ümumilikdə 81 nəfər namizəd müsahibə mərhələsini müvəffəqiyyətlə başa vurub.",
-    "voiceover": "Xarici işlər naziri Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazanan namizədlərlə görüşüb. Tədbirdə ikimərhələli müsabiqənin nəticələri açıqlanıb. Qeyd olunub ki, imtahan və müsahibələri müvəffəqiyyətlə keçən 81 namizəd diplomatik xidmət orqanlarında fəaliyyətə başlayacaq.",
-    "tg_caption": "🏛 Xarici işlər naziri Ceyhun Bayramov dekabrın 29-da Xarici İşlər Nazirliyində diplomatik xidmətə qəbul müsabiqəsində uğur qazanmış namizədlərlə görüş keçirib.\n\nTədbirin əvvəlində Kadrlar idarəsinin rəisi Raman Məmmədov çıxış edərək ikimərhələli müsabiqə proqramının təşkili və nəticələri barədə məlumat verib.\n\nNazir Ceyhun Bayramov müsabiqəni uğurla başa vuran namizədləri təbrik edib və onlara tövsiyələrini çatdırıb. Görüşdə ölkənin xarici siyasət kursu, regional sülh, beynəlxalq əlaqələr və digər prioritet məsələlər müzakirə olunub.\n\nXatırladaq ki, cari ildə keçirilən yazılı imtahan və müsahibə mərhələlərindən ibarət işə qəbul müsabiqəsinin nəticələrinə əsasən, ümumilikdə 81 nəfər (49 qadın və 32 kişi) namizəd uğur qazanıb.",
+    "category": "MƏDƏNİYYƏT",
+    "headline": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb",
+    "summary": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Prosesdə iştirak edən namizədlərin 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
+    "caption_text": "Mədəniyyət Nazirliyinin tabeliyindəki incəsənət məktəb və mərkəzlərində çalışan müəllimlərin sertifikatlaşdırılma prosesinin müsahibə mərhələsi başa çatıb. Dövlət İmtahan Mərkəzinin məlumatına görə, dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında keçirilən müsahibələr 14 ixtisası əhatə edib. Qeyd olunan dövrdə nəzərdə tutulan 1134 nəfərdən 1122 təhsilverən müsahibələrə qatılıb. Onlardan 889 nəfər, yəni namizədlərin 79,23 faizi tələb olunan keçid balını toplayaraq imtahanı uğurla başa vurub.",
+    "voiceover": "İncəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi yekunlaşıb. Dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında təşkil olunan müsahibələr 14 ixtisası əhatə edib. Prosesdə iştirak edən 1122 namizəddən 889 nəfəri, yəni 79,23 faizi keçid balını toplayaraq uğur qazanıb.",
+    "tg_caption": "🎨 Mədəniyyət Nazirliyinin tabeliyində fəaliyyət göstərən incəsənət məktəb və mərkəzlərində çalışan təhsilverənlərin sertifikatlaşdırılmasının müsahibə mərhələsi başa çatıb.\n\nDövlət İmtahan Mərkəzindən verilən məlumata əsasən, dekabrın 21-dən 29-dək Bakı Xoreoqrafiya Akademiyasında təşkil olunan müsahibələr 14 ixtisası əhatə edib. Bu ixtisaslara fortepiano, musiqişünaslıq, xor dirijorluğu, violin, xanəndəlik, qarmon, kamança, tar, saz, nağara, klarnet, balaban, xoreoqrafiya sənəti və rəssamlıq daxildir.\n\nBildirilib ki, müsahibədə iştirakı nəzərdə tutulan 1134 təhsilverəndən 1122 nəfər prosesə qatılıb. İştirak edən namizədlərdən 889 nəfəri, yəni 79,23 faizi müvafiq keçid balını toplayaraq sertifikatlaşdırma prosesini uğurla başa vurub.",
     "mood": "neytral",
-    "hook": "Ceyhun Bayramov diplomatik xidmətə qəbul olanlarla görüşüb",
+    "hook": "İncəsənət məktəblərində müəllimlərin sertifikatlaşdırılmasının nəticələri açıqlanıb",
     "hashtags": [
-      "#CeyhunBayramov",
-      "#XİN",
-      "#Diplomatiya",
-      "#Azərbaycan"
+      "#MədəniyyətNazirliyi",
+      "#DİM",
+      "#Sertifikatlaşdırma",
+      "#İncəsənətMəktəbləri",
+      "#Təhsil"
     ],
     "image_url": null,
-    "source_title": "Ceyhun Bayramov diplomatik xidmətə qəbul müsabiqəsində uğur qazanan namizədlərlə görüşüb",
+    "source_title": "İncəsənət məktəblərində təhsilverənlərin sertifikatlaşdırılmasının nəticələri açıqlandı",
     "visual_keywords": [
-      "diplomatic meeting",
-      "ministry of foreign affairs",
-      "official meeting"
+      "art school",
+      "teachers interview",
+      "education process"
     ],
     "highlight": [
-      "Ceyhun Bayramov"
+      "İncəsənət məktəblərində",
+      "sertifikatlaşdırılmasının",
+      "müsahibə mərhələsi"
     ],
-    "source_note": "Mənbə: Day.az",
-    "link": "https://news.day.az/azerinews/1884806.html",
+    "source_note": "Mənbə: Metbuat.az",
+    "link": "https://metbuat.az/news/1569576/incesenet-mekteblerinde-tehsilverenlerin-sertifikatlasdirilm.html",
     "sensitive": false
   }
 ]
