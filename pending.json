@@ -3682,5 +3682,31 @@
   "published_at": "2026-12-29T14:32:24.206355+00:00",
   "instagram_id": "18160372645534050",
   "permalink": ""
+ },
+ {
+  "id": "20261229-201354-u",
+  "kind": "news",
+  "created": "2026-12-29T16:13:54.888895+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində yeddi nəfərin xəsarət aldığı bildirilir.\n\nXəsarət alanlar rayon mərkəzi xəstəxanasına çatdırılıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIh3msz2_hrWYx4TQABbMaUc60Gj0TzmQACRa8AAhVaoUmqUXPPiFLRST0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 Qəbələdə zəncirvari avtomobil qəzası baş verib.\n\nBeş avtomobilin toqquşması nəticəsində yeddi nəfərin xəsarət aldığı b",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
