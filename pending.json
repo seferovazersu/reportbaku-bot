@@ -8274,15 +8274,16 @@
   "created": "2026-12-30T19:18:15.685765+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "",
+  "raw_text": "Röya Mir Yusifin evində onlar üçün süfrə açdı\n\nToyugun bir qanadidi birde iki dene qabirga sümükyleri sanki kiminse qabaginnan qalan yemeydi\nYanıtla Çevirisine Bak",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAIjSWs1WJ_u0Bnd86K8FyhDpt7BtRs1AAKStwACFVqxSRtW5g4_otlkPQQ",
-    "type": "video"
+    "type": "video",
+    "file": "incoming/20261230-231815-u-30a61d78/1.mp4"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "",
+  "headline": "Röya Mir Yusifin evində onlar üçün süfrə açdı",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
@@ -8293,14 +8294,19 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9035,
+  "card_id": 9037,
   "manual_card_ids": [
    9034,
-   9035
+   9035,
+   9037
   ],
   "acc_asked": true,
   "account": "bz",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "text_mode": "ocr",
+  "tg_caption": "",
+  "hook": "",
+  "ocr_done": true
  }
 ]
