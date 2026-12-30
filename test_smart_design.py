@@ -1,5 +1,6 @@
 """Offline checks for SMART DESIGN PRO 2.0; no Telegram or AI calls."""
 import tempfile
+import json
 import subprocess
 import shutil
 from unittest.mock import patch
@@ -7,7 +8,7 @@ import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
 from smart_design import (contain_rect, place_photo, DEEP, reel_area, handle, watermark,
-    editorial_photo, editorial_background, split_portrait_collage, watermark_geometry, full_bleed_photo, full_bleed_filter)
+    editorial_photo, editorial_background, split_portrait_collage, watermark_geometry, blurred_photo, blurred_video_filter, media_rect)
 from make_post import set_brand, font, make_post
 from growth_reels import captions
 from build_video import make_cover_image, make_video
@@ -106,22 +107,47 @@ class SmartDesignTests(unittest.TestCase):
         set_brand("rb")
 
     @unittest.skipUnless(shutil.which("ffmpeg"),"ffmpeg required")
-    def test_landscape_video_cover_filter_uses_actual_pixels_to_bottom(self):
+    def test_landscape_video_has_all_four_edges_and_moving_blur(self):
         with tempfile.TemporaryDirectory() as tmp:
             p=Path(tmp)
-            source=p/"source.png";frame=p/"frame.png"
-            im=Image.new("RGB",(640,360),(47,109,186))
-            d=ImageDraw.Draw(im)
-            d.rectangle((0,180,639,359),fill=(160,80,50))
-            im.save(source)
-            subprocess.run(["ffmpeg","-y","-loglevel","error","-i",str(source),
-                "-vf",full_bleed_filter(1080,1920,pixel_format="rgb24"),
-                "-frames:v","1",str(frame)],check=True)
-            with Image.open(frame) as im:
+            for i,base in enumerate(((47,109,186),(160,80,50))):
+                im=Image.new("RGB",(640,360),base);d=ImageDraw.Draw(im)
+                d.rectangle((0,0,40,40),fill="red")
+                d.rectangle((599,0,639,40),fill="lime")
+                d.rectangle((0,319,40,359),fill="blue")
+                d.rectangle((599,319,639,359),fill="yellow")
+                im.save(p/f"src{i}.png")
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-filter_threads","1","-framerate","1","-i",
+                str(p/"src%d.png"),"-vf",blurred_video_filter(1080,1920,pixel_format="rgb24"),
+                "-frames:v","2",str(p/"frame%d.png")],check=True)
+            x,y,r,b=media_rect((640,360),(1080,1920))
+            with Image.open(p/"frame1.png") as im,Image.open(p/"frame2.png") as im2:
                 self.assertEqual(im.size,(1080,1920))
-                for x in (0,540,1079):
-                    self.assertGreater(im.getpixel((x,0))[2],150)
-                    self.assertGreater(im.getpixel((x,1919))[0],140)
+                corners=[im.getpixel(pt) for pt in ((x+10,y+10),(r-10,y+10),(x+10,b-10),(r-10,b-10))]
+                self.assertGreater(corners[0][0],200);self.assertGreater(corners[1][1],200)
+                self.assertGreater(corners[2][2],200);self.assertGreater(corners[3][0],200)
+                self.assertNotEqual(im.getpixel((540,1800)),im2.getpixel((540,1800)))
+
+    @unittest.skipUnless(shutil.which("ffmpeg"),"ffmpeg required")
+    def test_original_audio_keeps_duration_stereo_and_does_not_call_tts_or_outro(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp);src=p/"original.mp4";out=p/"out.mp4"
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","color=c=blue:s=640x360:r=8:d=2",
+                "-f","lavfi","-i","sine=frequency=440:sample_rate=48000:duration=2",
+                "-ac","2","-c:v","libx264","-c:a","aac","-shortest",str(src)],check=True)
+            with patch("build_video.FPS",8),patch("build_video.select_theme",return_value=None), \
+                 patch("build_video.tts_pcm",side_effect=AssertionError("No TTS")), \
+                 patch("build_video.add_intro",side_effect=AssertionError("No outro")):
+                result=make_video("CƏMİYYƏT","Sınaq xəbəri","","",str(out),
+                    inset={"kind":"video","path":str(src)},audio_from=str(src))
+            self.assertTrue(result)
+            probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-of","json",str(out)]))
+            a=next(s for s in probe["streams"] if s["codec_type"]=="audio")
+            v=next(s for s in probe["streams"] if s["codec_type"]=="video")
+            self.assertEqual(a["channels"],2);self.assertEqual(a["sample_rate"],"48000")
+            self.assertAlmostEqual(float(v["duration"]),2,delta=.15)
+            self.assertAlmostEqual(float(a["duration"]),2,delta=.15)
+            self.assertEqual((v["width"],v["height"]),(1080,1920))
 
     def test_photo_and_cover_both_brands(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -17,7 +17,7 @@ import subprocess
 from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
-from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE, editorial_photo
+from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE, editorial_photo, blurred_photo
 
 # ---------------- Marka ----------------
 W, H = 1080, 1350
@@ -219,7 +219,7 @@ def make_collage(paths, out, size=(1080, 1080)):
         cw = W // cols
         for c in range(cols):
             im = imgs[idx]; idx += 1
-            tile, _ = place_photo(im, (cw, rh), fill=NAVY_DEEP)
+            tile, _ = blurred_photo(im, (cw, rh))
             base.paste(tile, (c*cw, r*rh))
     base.save(out, quality=93)
     return out
@@ -237,7 +237,7 @@ def cover(img, size):
 
 def background(photo, size, base_y):
     if photo and os.path.exists(photo):
-        img, _ = place_photo(load_photo(photo), size)
+        img, _ = blurred_photo(load_photo(photo), size)
         return Image.blend(img, Image.new("RGB", size, NAVY), 0.22)  # marka tonu
     return branded_background(size, base_y)
 
@@ -409,7 +409,7 @@ def draw_footer(img, y_line, source_note):
 # ---------------- Şablonlar ----------------
 def _overlay(photo, category, headline, summary, highlight, source_note, date):
     """Preserve the existing 4:5 headline style with uncropped media.
-    A solid brand background is used only where aspect ratios differ.
+    Only a blurred copy fills unused space; the original is never cropped.
     """
     rect = None
     if photo and os.path.exists(photo):
@@ -417,7 +417,7 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
         # Preserve the full image. For wide sources place it toward the top
         # so the existing title/summary zone does not swallow the subject.
         area = (0, 145, W, min(H, 145 + round(W*src.height/src.width))) if src.width/src.height >= 1.15 else (0,0,W,H)
-        img, rect = editorial_photo(src, (W,H), area)
+        img, rect = blurred_photo(src, (W,H), area)
         img = Image.blend(img, Image.new("RGB", (W, H), NAVY), 0.08)
     else:
         img = branded_background((W, H), base_y=H-4)
@@ -469,7 +469,7 @@ def clean_text(text):
 
 def fit_photo(path, size):
     """Foto kəsilmədən, bulanıqsız brend fonunda sığdırılır."""
-    return place_photo(load_photo(path), size)[0]
+    return blurred_photo(load_photo(path), size)[0]
 
 
 def _panel(photo, category, headline, summary, highlight, source_note, date):
@@ -522,7 +522,7 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     # Both historical variant values are accepted for backward compatibility.
     # The caller may still alternate "panel" and "overlay"; every photo post
-    # now uses the same full-bleed design. Reels/Story never call this function.
+    # now uses the same intact-media design. Reels/Story never call this function.
     img = _overlay(photo, category, headline.strip(), summary.strip(),
                   highlight or [], source_note, date)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
