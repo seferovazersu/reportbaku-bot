@@ -57,15 +57,76 @@ def video_size(path):
         return None
 
 def reel_area(source):
-    # Vertical media gets the full canvas; wide/square lives in a dedicated
-    # large space above captions/headline. Never crop or zoom into source.
-    if source and source[0]/source[1] <= 0.80:
-        return (0,0,1080,1920)
-    if source and source[0]/source[1] < 1.45:
-        # Square-ish media benefits from a taller viewport, but the
-        # lower caption may overlap slightly; header reserves the top.
-        return (0,190,1080,1020)
-    return REEL_MEDIA
+    """Use the complete available width; reserve no fixed short media slot."""
+    if not source:return (0,0,1080,1520)
+    ratio=source[0]/source[1]
+    if ratio<=0.80:return (0,0,1080,1920)
+    # Landscape media is centred higher, with text following immediately.
+    # Square and portrait-like media can extend behind the lower text.
+    h=min(1510,round(1080/ratio))
+    top=max(110, min(320, (1180-h)//2))
+    # FFmpeg YUV padding needs even offsets and dimensions.
+    top=top//2*2
+    h=max(2,h//2*2)
+    return (0,top,1080,top+h)
+
+def editorial_background(im,size):
+    """Continuous brand-tinted colour gradient, NOT blurred/duplicated footage."""
+    w,h=size
+    sample=im.convert("RGB").resize((24,24))
+    def tint(box, strength):
+        rgb=ImageStat.Stat(sample.crop(box)).median
+        return tuple(round(DEEP[i]*(1-strength)+rgb[i]*strength) for i in range(3))
+    top=tint((0,0,24,5),.35)
+    mid=tint((0,8,24,20),.46)
+    bottom=tint((0,19,24,24),.29)
+    col=Image.new("RGB",(1,h))
+    for y in range(h):
+        t=y/max(1,h-1)
+        a,b,f=(top,mid,t/.52) if t<.52 else (mid,bottom,(t-.52)/.48)
+        col.putpixel((0,y),tuple(round(x+(z-x)*f) for x,z in zip(a,b)))
+    return col.resize(size)
+
+def editorial_photo(im,size=(1080,1920),area=None):
+    """Fit uncropped source over a coordinated, non-photographic background."""
+    im=ImageOps.exif_transpose(im).convert("RGB")
+    rect=contain_rect(im.size,area or (0,0,*size))
+    x,y,r,b=rect
+    canvas=editorial_background(im,size)
+    canvas.paste(im.resize((r-x,b-y),Image.Resampling.LANCZOS),(x,y))
+    return canvas,rect
+
+def split_portrait_collage(im):
+    """Only split a wide, visibly separated pair of portrait images.
+    The near-centre white/black separator must be continuous. No face inference,
+    no split for ordinary landscape photos. Every column stays in one panel.
+    """
+    w,h=im.size
+    if w<100 or not 1.25<=w/h<=2.1:return None
+    # Keep original horizontal resolution, sample 100 rows for separator.
+    samp=im.convert("RGB").resize((w,100))
+    pix=samp.load()
+    # Both panels must also have a warm-toned subject-sized region near
+    # the top half; a random architectural divider alone is not enough.
+    for left,right in ((0,w//2),(w//2,w)):
+        sample=samp.crop((left,0,right,65)).resize((32,32))
+        tones=sum(1 for r,g,b in sample.getdata() if r>72 and r>=g and r-b>=10 and g>=b-5 and r-g<=100)
+        if tones<32:return None
+    for x in sorted(range(int(w*.46),int(w*.54)),key=lambda q:abs(q-w/2)):
+        if x<3 or x>w-4:continue
+        colors=[pix[x,y] for y in range(100)]
+        light=sum(min(c)>=220 and max(c)-min(c)<=18 for c in colors)
+        dark=sum(max(c)<=30 for c in colors)
+        if max(light,dark)<94:continue
+        # Thin separator must contrast with BOTH neighbouring panels.
+        offset=max(3,round(w*.012))
+        if x-offset<0 or x+offset>=w:continue
+        differences=[]
+        for side in (-offset,offset):
+            differences.append(sum(sum(abs(a-b) for a,b in zip(pix[x,y],pix[x+side,y]))/3>35 for y in range(100)))
+        if min(differences)<60:continue
+        return im.crop((0,0,x,h)),im.crop((x,0,w,h))
+    return None
 
 def contain_filter(width, height, area=None, fps=None, pixel_format="yuv420p"):
     """FFmpeg fit/pad, not crop/blur. Normalise SAR before fitting."""
@@ -90,27 +151,28 @@ def handle(brand):
     return "@bakuzoom" if brand=="bz" else "@reportbaku"
 
 def watermark_geometry(img, rect, f, avoid=()):
-    """Choose a quiet edge region within the actual image, not padded margins.
-    This is a deterministic brightness/detail/skin-colour heuristic, not face AI.
-    """
+    """Prefer safe edge areas. Refuse skin-like or very detailed areas."""
     x0,y0,x1,y1=rect
     d=ImageDraw.Draw(img)
     box=d.textbbox((0,0),"@reportbaku",font=f,stroke_width=1)
     tw,th=box[2]-box[0]+8,box[3]-box[1]+10
-    if x1-x0<tw+16 or y1-y0<th+16:return None
-    xs=[x0+12,x1-tw-12]
-    ys=[y0+int((y1-y0)*v) for v in (.22,.39,.57,.72)]
+    if x1-x0<tw+20 or y1-y0<th+20:return None
+    xs=[x0+16,x1-tw-16]
+    ys=[y0+int((y1-y0)*v) for v in (.10,.22,.39,.57,.72,.86)]
     best=None
     for x in xs:
         for yy in ys:
             y=max(y0+8,min(y1-th-8,yy))
             region=(x,y,x+tw,y+th)
             if any(x<a[2] and x+tw>a[0] and y<a[3] and y+th>a[1] for a in avoid):continue
-            sample=img.crop(region).resize((24,8)).convert("RGB")
+            # Look beyond the lettering itself to avoid clipping a nearby face.
+            sample=img.crop((max(x0,x-15),max(y0,y-22),min(x1,x+tw+15),min(y1,y+th+22))).resize((32,16)).convert("RGB")
             stat=ImageStat.Stat(sample.convert("L"))
             pix=list(sample.getdata())
-            skin=sum(1 for r,g,b in pix if r>90 and r>g*1.08 and g>b*1.05 and r-b>18)/len(pix)
-            cost=stat.stddev[0]+70*skin
+            skin=sum(1 for r,g,b in pix if r>72 and r>=g and r-b>=10 and g>=b-5 and r-g<=100)/len(pix)
+            if skin>.08 or stat.stddev[0]>54:continue
+            # Avoid the outermost cropped-by-UI edge; choose least detail.
+            cost=stat.stddev[0]+200*skin
             if best is None or cost<best[0]:best=(cost,region)
     return best[1] if best else None
 
