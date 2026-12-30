@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 68,
+  "count": 69,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -8204,7 +8204,7 @@
  },
  {
   "created": "2026-12-30T19:08:59.510200+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hövsan qəsəbəsində sürücünün park edib uzaqlaşdığı BMW markalı maşın gözlənilmədən odda qalıb",
   "summary": "Hövsan qəsəbəsində sürücünün atıb getdiyi minik maşını qəflətən alışıb. Yanğın baş verən anda avtomobildə heç kəs yox idi.",
@@ -8213,7 +8213,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Hövsan qəsəbəsində sürücünün park edib uzaqlaşdığı BMW markalı maşın gözlənilmədən odda qalıb\n\nBakının Hövsan qəsəbəsində sürücü tərəfindən saxlanılaraq tərk edilən \"BMW\" markalı avtomobildə gözlənilmədən yanğın baş verib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hövsan #BMW #yanğın",
+  "caption": "Hövsan qəsəbəsində sürücünün park edib uzaqlaşdığı BMW markalı maşın gözlənilmədən odda qalıb\n\nBakının Hövsan qəsəbəsində sürücü tərəfindən saxlanılaraq tərk edilən \"BMW\" markalı avtomobildə gözlənilmədən yanğın baş verib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1053\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hövsan #BMW #yanğın",
   "tg_caption": "Bakının Hövsan qəsəbəsində sürücü tərəfindən saxlanılaraq tərk edilən \"BMW\" markalı avtomobildə gözlənilmədən yanğın baş verib.",
   "custom_source": "",
   "show_source": false,
@@ -8233,11 +8233,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-230252-u-r.jpg"
+  "cover": "20261230-230252-u-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/1053",
+  "published_at": "2026-12-30T19:12:52.860957+00:00",
+  "instagram_id": "18160011646492522",
+  "permalink": "https://www.instagram.com/reel/DhlYAEGhsDr/"
  },
  {
   "created": "2026-12-30T19:08:59.510200+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hövsan qəsəbəsində sürücünün park edib uzaqlaşdığı BMW markalı maşın gözlənilmədən odda qalıb",
   "summary": "Hövsan qəsəbəsində sürücünün atıb getdiyi minik maşını qəflətən alışıb. Yanğın baş verən anda avtomobildə heç kəs yox idi.",
@@ -8257,6 +8262,10 @@
   "src_name": "",
   "id": "20261230-230252-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-230252-u-r-st.jpg"
+  "image": "posts/20261230-230252-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T19:13:05.451857+00:00",
+  "instagram_id": "18109707524446554",
+  "permalink": ""
  }
 ]
