@@ -35,7 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
-                          editorial_background, editorial_photo,
+                          full_bleed_photo, full_bleed_filter,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -334,7 +334,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     rect = None
     if photo and os.path.exists(photo):
         src = load_photo(photo)
-        img, rect = editorial_photo(src, (VW,VH), reel_area(src.size))
+        img, rect = full_bleed_photo(src, (VW,VH))
     else:
         img = background(None, (VW,VH), base_y=VH-4)
     # Keep media readable and text within the central grid-safe area.
@@ -344,16 +344,12 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
                                          title_cap(headline,88), 42, 5, 1.12, max_h=310)
     y = 1320 - len(lines)*int(size*1.12)
-    wide_layout=bool(rect and rect[3]<=1100)
-    if wide_layout:
-        y=max(794,min(1074,rect[3]+92))
-        f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
-            title_cap(headline,88),42,5,1.12,max_h=1390-y)
     if rect:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     img = darken(img, ImageChops.lighter(
-        gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.22 if wide_layout else 0.83),
-        gradient_mask((VW,VH),130,350,0.70,0.0)))
+        ImageChops.multiply(gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.65),
+                            gradient_mask((VW,VH),1500,1919,1.0,0.44)),
+        gradient_mask((VW,VH),130,350,0.53,0.0)))
     top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
     img.paste(top,(0,120),top)
     if category:draw_tag(img,MARGIN,y-65,az_upper(category))
@@ -541,16 +537,12 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
     print("  Səs: %.1f san. (%s), video: %.1f san., %d söz" % (speech, model, total, len(script.split())))
     reader, piece_img, last_inset, media_rect = None, None, None, None
-    video_bg=None
     if inset and inset.get("kind") == "video":
         try:
-            src_size=video_size(inset["path"])
-            area=reel_area(src_size)
-            # Unknown metadata still uses contain, never a crop.
-            media_rect=contain_rect(src_size,area) if src_size else None
+            media_rect=(0,0,VW,VH)
             reader=subprocess.Popen(
                 ["ffmpeg","-loglevel","error","-filter_threads","1","-stream_loop","-1","-i",inset["path"],
-                 "-vf",contain_filter(VW,VH,area,FPS,"rgb24"),
+                 "-vf",full_bleed_filter(VW,VH,FPS,"rgb24"),
                  "-f","rawvideo","-pix_fmt","rgb24","-"],
                 stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
         except Exception as e:
@@ -559,14 +551,14 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     elif inset and inset.get("path"):
         try:
             src=load_photo(inset["path"])
-            piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
+            piece_img,media_rect=full_bleed_photo(src,(VW,VH))
         except Exception as e:
             print("  Media hazırlanmadı:",str(e)[:100])
     if reader is None and piece_img is None:
         if photo and os.path.exists(photo):
             try:
                 src=load_photo(photo)
-                piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
+                piece_img,media_rect=full_bleed_photo(src,(VW,VH))
             except Exception:
                 piece_img=None
         if piece_img is None:
@@ -575,13 +567,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     footer=reel_footer(source_note)
     footer_y=REEL_FOOTER
     tag_y,head_y=REEL_TAG,REEL_HEAD
-    # Keep intact landscape photographs as wide as possible. Place their
-    # title immediately beneath them, with a separate compact caption band.
-    wide_layout=bool(media_rect and media_rect[3]<=1100)
-    if wide_layout:
-        tag_y=max(730,min(1010,media_rect[3]+28))
-        head_y=tag_y+64
-    title_space=footer_y-40-head_y-(122 if wide_layout else 0)
+    title_space=footer_y-40-head_y
     max_w=REEL_RIGHT-MARGIN
     probe=ImageDraw.Draw(Image.new("RGB",(10,10)))
     h_words=headline.split()
@@ -605,12 +591,11 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         from growth_reels import captions
         caption_layers=captions(script,growth_digest,highlight,lead,speech)
     cap_index=0
-    # Restrict shading to top branding and bottom headlines. Landscape
-    # media is in its own region, so its pixels receive no heavy shading.
+    # Translucent shading over real image pixels, never a solid text panel.
     shade_mask=ImageChops.lighter(
-        gradient_mask((VW,VH),95,310,0.70,0.0),
-        ImageChops.multiply(gradient_mask((VW,VH),max(310,tag_y-80),head_y-20,0.0,0.22 if wide_layout else 0.86),
-                             gradient_mask((VW,VH),1510,1890,1.0,0.25)))
+        gradient_mask((VW,VH),95,310,0.53,0.0),
+        ImageChops.multiply(gradient_mask((VW,VH),max(310,tag_y-80),head_y-20,0.0,0.66),
+                             gradient_mask((VW,VH),1510,1890,1.0,0.44)))
     shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
     wm_pos,wm_layers=None,None
     wm_font=font(31,"semibold")
@@ -643,15 +628,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 Path(out).unlink(missing_ok=True)
                 print("  Mənbə video kadrı oxunmadı.")
                 return None
-            # Keep the decoded media pixels; fill only unused canvas with a
-            # colour gradient from the first frame. No blurred duplicate.
-            if video_bg is None and media_rect and media_rect!=(0,0,VW,VH):
-                video_bg=editorial_background(last_inset.crop(media_rect),(VW,VH))
-            if video_bg is not None:
-                frame=video_bg.copy()
-                frame.paste(last_inset.crop(media_rect),media_rect[:2])
-            else:
-                frame=last_inset.copy()
+            frame=last_inset.copy()
             current_rect=media_rect
         else:
             # The original editorial composition is always preserved.
@@ -686,8 +663,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             if cap_index<len(caption_layers):
                 start,end,layer=caption_layers[cap_index]
                 if start<=t<end:
-                    # Wide media: subtitle below headline; portrait: reserved lower band.
-                    cy=footer_y-23-layer.height if wide_layout else (1505 if current_rect and current_rect[3]>1010 else REEL_TAG-layer.height-12)
+                    # Compact timed subtitle below the headline; no separate media panel.
+                    cy=1505 if current_rect else REEL_TAG-layer.height-12
                     paste_fade(frame,layer,MARGIN,cy,clamp((t-start)/0.08),rise=0)
         d=ImageDraw.Draw(frame)
         d.rectangle([MARGIN,bar_y,MARGIN+bar_w,bar_y+5],fill=(30,46,80))
