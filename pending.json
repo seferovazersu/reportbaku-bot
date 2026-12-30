@@ -238,10 +238,8 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -6336,29 +6334,36 @@
   "id": "20261230-110349-u",
   "kind": "news",
   "created": "2026-12-30T07:03:49.366735+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIisms0rKVk-taeeZQBmaAlKV-_2qGyAAIuH2sbFVqpSbiWN3GXOccOAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hall",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb",
+  "summary": "Ölkədə qanunsuz ov hallarına qarşı aparılan yoxlamalar zamanı 120 nəfər saxlanılıb. Qayda pozucularına ümumilikdə 124 500 manat cərimə tətbiq olunub.",
+  "caption_text": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.",
+  "voiceover": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyinin məlumatına görə, reydlər zamanı qayda pozucularından 67 ov silahı götürülüb. Həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı isə 202 pozuntu aşkarlanaraq 69 min 650 manat cərimə kəsilib.",
+  "hashtags": [
+   "#ov",
+   "#qanunsuzov",
+   "#ekologiya",
+   "#azerbaycan"
+  ],
+  "highlight": [
+   "120 nəfər",
+   "qanunsuz ova"
+  ],
   "source_note": "",
   "source_title": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər ",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false,
+  "tg_caption": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-30T07:03:55.730723+00:00",
@@ -6415,5 +6420,43 @@
   "published_at": "2026-12-30T07:06:54.681079+00:00",
   "instagram_id": "18583453729072080",
   "permalink": ""
+ },
+ {
+  "created": "2026-12-30T07:16:04.560549+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb",
+  "summary": "Ölkədə qanunsuz ov hallarına qarşı aparılan yoxlamalar zamanı 120 nəfər saxlanılıb. Qayda pozucularına ümumilikdə 124 500 manat cərimə tətbiq olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\n🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ov #qanunsuzov #ekologiya #azerbaycan",
+  "tg_caption": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-110349-u-p",
+  "kind": "post",
+  "image": "posts/20261230-110349-u-p.jpg"
+ },
+ {
+  "created": "2026-12-30T07:16:04.560549+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb",
+  "summary": "Ölkədə qanunsuz ov hallarına qarşı aparılan yoxlamalar zamanı 120 nəfər saxlanılıb. Qayda pozucularına ümumilikdə 124 500 manat cərimə tətbiq olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\n🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #ov #qanunsuzov #ekologiya #azerbaycan",
+  "tg_caption": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər zamanı ov qaydalarını pozan 120 nəfər saxlanılıb. Ekologiya və Təbii Sərvətlər Nazirliyi bildirib ki, onlardan 67 ov silahı götürülüb.\n\nNazirliyin məlumatına görə, həmin şəxslərə 124 500 manat cərimə tətbiq edilib. Qanunsuz kömür istehsalına qarşı reydlər zamanı isə 202 qanun pozuntusu aşkarlanıb və 69 min 650 manat cərimə tətbiq olunub.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-110349-u-s",
+  "kind": "story",
+  "image": "posts/20261230-110349-u-s.jpg"
  }
 ]
