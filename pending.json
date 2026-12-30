@@ -8687,15 +8687,17 @@
   "created": "2026-12-30T21:27:13.857500+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "",
+  "raw_text": "Röya Mir Yusifin evində onlar üçün süfrə açdı",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAIjSWs1WJ_u0Bnd86K8FyhDpt7BtRs1AAKStwACFVqxSRtW5g4_otlkPQQ",
-    "type": "video"
+    "type": "video",
+    "file": "incoming/20261231-012713-u-14c1fd62/1.mp4",
+    "overlay_status": "unsafe"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "",
+  "headline": "Röya Mir Yusifin evində onlar üçün süfrə açdı",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
@@ -8706,14 +8708,19 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9069,
+  "card_id": 9072,
   "manual_card_ids": [
    9068,
-   9069
+   9069,
+   9072
   ],
   "acc_asked": true,
   "account": "bz",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "text_mode": "ocr",
+  "tg_caption": "",
+  "hook": "",
+  "ocr_done": true
  }
 ]
