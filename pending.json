@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 63,
+  "count": 64,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -7541,14 +7541,14 @@
  },
  {
   "created": "2026-12-30T16:02:11.646604+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda “Gənclik Mall” parkinqində qadın sürücülərlə tanış olmaq istəyən şəxs saxlanılıb",
   "summary": "Paytaxtdakı ticarət mərkəzinin dayanacağında qadın sürücülərin avtomobillərinə saxta qeydlər yapışdıran şəxs polis tərəfindən saxlanılıb. Sosial şəbəkələrdə yayılan şikayətlər əsasında araşdırma aparılıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda “Gənclik Mall” parkinqində qadın sürücülərlə tanış olmaq istəyən şəxs saxlanılıb\n\n🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gənclik Mall”un parkinqində xanım sürücülərin avtomobillərinə saxta qeydlər yapışdıraraq onlarla tanış olmağa çalışan şəxs saxlanılıb.\n\nLent.az xəbər verir ki, sosial şəbəkələrdə yayılan görüntü və şikayətlər əsasında polis araşdırma aparıb. Şəxsin avtomobillərə “Maşın sürtülüb, azca dəyib” qeydi və telefon nömrəsini yapışdırdığı bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #GənclikMall #Polis",
+  "caption": "Bakıda “Gənclik Mall” parkinqində qadın sürücülərlə tanış olmaq istəyən şəxs saxlanılıb\n\n🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gənclik Mall”un parkinqində xanım sürücülərin avtomobillərinə saxta qeydlər yapışdıraraq onlarla tanış olmağa çalışan şəxs saxlanılıb.\n\nLent.az xəbər verir ki, sosial şəbəkələrdə yayılan görüntü və şikayətlər əsasında polis araşdırma aparıb. Şəxsin avtomobillərə “Maşın sürtülüb, azca dəyib” qeydi və telefon nömrəsini yapışdırdığı bildirilir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1048\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #GənclikMall #Polis",
   "tg_caption": "🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gənclik Mall”un parkinqində xanım sürücülərin avtomobillərinə saxta qeydlər yapışdıraraq onlarla tanış olmağa çalışan şəxs saxlanılıb.\n\nLent.az xəbər verir ki, sosial şəbəkələrdə yayılan görüntü və şikayətlər əsasında polis araşdırma aparıb. Şəxsin avtomobillərə “Maşın sürtülüb, azca dəyib” qeydi və telefon nömrəsini yapışdırdığı bildirilir.",
   "custom_source": "",
   "account": "rb",
@@ -7565,11 +7565,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-195920-u-r.jpg"
+  "cover": "20261230-195920-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1048",
+  "published_at": "2026-12-30T16:09:28.122182+00:00",
+  "instagram_id": "17899407726438358",
+  "permalink": "https://www.instagram.com/reel/DhlDAGIq7Ld/"
  },
  {
   "created": "2026-12-30T16:02:11.646604+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bakıda “Gənclik Mall” parkinqində qadın sürücülərlə tanış olmaq istəyən şəxs saxlanılıb",
   "summary": "Paytaxtdakı ticarət mərkəzinin dayanacağında qadın sürücülərin avtomobillərinə saxta qeydlər yapışdıran şəxs polis tərəfindən saxlanılıb. Sosial şəbəkələrdə yayılan şikayətlər əsasında araşdırma aparılıb.",
@@ -7584,6 +7589,10 @@
   "src_name": "",
   "id": "20261230-195920-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-195920-u-r-st.jpg"
+  "image": "posts/20261230-195920-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T16:09:46.070923+00:00",
+  "instagram_id": "18134282287871929",
+  "permalink": ""
  }
 ]
