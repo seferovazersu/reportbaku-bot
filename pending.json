@@ -5882,7 +5882,7 @@
  {
   "id": "20261230-091418-cc-cb05a5e3cd60868da39f822f-s",
   "created": "2026-12-30T05:15:35.434541+00:00",
-  "status": "pending",
+  "status": "published",
   "account": "rb",
   "headline": "Bakıda ən sevdiyiniz məkan hansıdır?",
   "summary": "İçərişəhər Bulvar Dağüstü park",
@@ -5896,6 +5896,10 @@
   "link": "",
   "voiceover": "",
   "kind": "story",
-  "image": "posts/20261230-091418-cc-cb05a5e3cd60868da39f822f-s.jpg"
+  "image": "posts/20261230-091418-cc-cb05a5e3cd60868da39f822f-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T05:16:19.653259+00:00",
+  "instagram_id": "18139399741688620",
+  "permalink": ""
  }
 ]
