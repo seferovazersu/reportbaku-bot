@@ -8680,5 +8680,36 @@
   "id": "20261231-011829-u-cf32be3c-r-st",
   "kind": "story",
   "image": "posts/20261231-011829-u-cf32be3c-r-st.jpg"
+ },
+ {
+  "id": "20261231-012713-u-14c1fd62",
+  "kind": "news",
+  "created": "2026-12-30T21:27:13.857500+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjSWs1WJ_u0Bnd86K8FyhDpt7BtRs1AAKStwACFVqxSRtW5g4_otlkPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9068,
+  "manual_card_ids": [
+   9068
+  ],
+  "acc_asked": true
  }
 ]
