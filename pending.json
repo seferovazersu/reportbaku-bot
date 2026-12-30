@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 50,
+  "count": 51,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5600,18 +5600,20 @@
   "source_title": "ABŞ-ın Arizona ştatında, Tuskondakı hava limanında iki F-16 qırıcı təyyarəsi uçuş-enmə zolağında toqquşaraq yanıb.\n\n“Reu",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "created": "2026-12-30T03:11:46.010671+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb",
   "summary": "Çeçenistan rəhbərinin böyük oğlu “Çeçenistan Qəhrəmanı” adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidentinin təşəkkürü elan edilib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\n🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #AxmatKadırov #Çeçenistan #RamzanKadırov #DünyaXəbərləri",
+  "caption": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\n🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1031\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #AxmatKadırov #Çeçenistan #RamzanKadırov #DünyaXəbərləri",
   "tg_caption": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
   "custom_source": "",
   "account": "rb",
@@ -5628,11 +5630,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-065037-u-r.jpg"
+  "cover": "20261230-065037-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1031",
+  "published_at": "2026-12-30T03:14:22.302759+00:00",
+  "instagram_id": "18121360994461046",
+  "permalink": "https://www.instagram.com/reel/DhjqTzIx_CP/"
  },
  {
   "created": "2026-12-30T03:11:46.010671+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb",
   "summary": "Çeçenistan rəhbərinin böyük oğlu “Çeçenistan Qəhrəmanı” adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidentinin təşəkkürü elan edilib.",
@@ -5647,6 +5654,10 @@
   "src_name": "",
   "id": "20261230-065037-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-065037-u-r-st.jpg"
+  "image": "posts/20261230-065037-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T03:14:31.284094+00:00",
+  "instagram_id": "18131594585291885",
+  "permalink": ""
  }
 ]
