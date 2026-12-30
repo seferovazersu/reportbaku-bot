@@ -18,6 +18,7 @@ from pathlib import Path
 import requests
 
 from make_post import make_post
+from smart_design import official_entry
 
 IN_FILE = Path("post_drafts.json")
 PENDING_FILE = Path("pending.json")
@@ -261,6 +262,7 @@ def main():
                 "created": datetime.now(timezone.utc).isoformat(),
                 "status": "queued",
                 "category": d["category"],
+                "no_brand": official_entry(d),
                 "headline": d["headline"],
                 "summary": d["summary"],
                 "voiceover": d.get("voiceover", ""),
@@ -285,6 +287,7 @@ def main():
             photo, d["category"], d["headline"], d["summary"], str(out),
             variant=variant,
             highlight=d.get("highlight", []),
+            no_brand=official_entry(d),
             source_note="",            # şəkildə mənbə yazılmır, yalnız Instagram mətnində olur
         )
         entry = {
@@ -292,6 +295,7 @@ def main():
             "created": datetime.now(timezone.utc).isoformat(),
             "status": "pending",
             "category": d["category"],
+            "no_brand": official_entry(d),
             "headline": d["headline"],
             "summary": d["summary"],
             "source_note": d.get("source_note", ""),

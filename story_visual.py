@@ -49,7 +49,9 @@ def overlay(p,style="city",illustrative=False):
     for y in range(H):
         alpha=int(170*max(0,1-y/650)+145*max(0,(y-860)/1060)+12)
         d.line((0,y,W,y),fill=(4,12,28,min(235,alpha)))
-    draw_topbar(im,baku_today())
+    from smart_design import official_visual
+    no_brand=official_visual("",p.get("title",""),*(p.get("items") or []))
+    draw_topbar(im,baku_today(),show_brand=not no_brand)
     d.rounded_rectangle((58,238,1022,695),radius=36,fill=(7,18,36,150),outline=(120,166,220,80),width=2)
     accent=(105,189,255) if p["brand"]=="rb" else (255,189,113)
     d.text((93,292),"GÜNÜN SUALI",font=font(34,"bold"),fill=accent)
@@ -62,7 +64,7 @@ def overlay(p,style="city",illustrative=False):
         block(d,item,188,y+28,760,step-55,46,24)
     d.text((93,1590),"Fikrinizi bizə yazın",font=font(36,"semibold"),fill=(255,255,255))
     if illustrative:d.text((64,1680),"İllüstrativ fon",font=font(25,"regular"),fill=(239,244,255))
-    d.text((64,1730),"@reportbaku" if p["brand"]=="rb" else "@bakuzoom",font=font(30,"bold"),fill=(255,255,255))
+    if not no_brand:d.text((64,1730),"@reportbaku" if p["brand"]=="rb" else "@bakuzoom",font=font(30,"bold"),fill=(255,255,255))
     return im
 
 def render(p,style="city",path=None):

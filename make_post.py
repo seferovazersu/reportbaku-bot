@@ -17,7 +17,7 @@ import subprocess
 from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
-from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE, editorial_photo, blurred_photo
+from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE, editorial_photo, blurred_photo, official_visual
 
 # ---------------- Marka ----------------
 W, H = 1080, 1350
@@ -366,17 +366,18 @@ def az_date(date):
     return "%d %s %d" % (date.day, az_upper(AZ_MONTHS[date.month - 1]), date.year)
 
 
-def draw_topbar(img, date):
-    logo = draw_logo(84, "light")
-    img.paste(logo, (MARGIN, 56), logo)
+def draw_topbar(img, date, show_brand=True):
     d = ImageDraw.Draw(img)
-    f = font(36, "extrabold")
-    bb = d.textbbox((0, 0), "REPORT", font=f)
-    ty = 56 + (84 - (bb[3] - bb[1])) / 2 - bb[1]
-    x = MARGIN + 84 + 22
-    p1, p2 = ("BAKU", "ZOOM") if BRAND["mode"] == "bz" else ("REPORT", "BAKU")
-    d.text((x, ty), p1, font=f, fill=WHITE)
-    d.text((x + d.textlength(p1, font=f), ty), p2, font=f, fill=ELECTRIC)
+    if show_brand:
+        logo = draw_logo(84, "light")
+        img.paste(logo, (MARGIN, 56), logo)
+        f = font(36, "extrabold")
+        bb = d.textbbox((0, 0), "REPORT", font=f)
+        ty = 56 + (84 - (bb[3] - bb[1])) / 2 - bb[1]
+        x = MARGIN + 84 + 22
+        p1, p2 = ("BAKU", "ZOOM") if BRAND["mode"] == "bz" else ("REPORT", "BAKU")
+        d.text((x, ty), p1, font=f, fill=WHITE)
+        d.text((x + d.textlength(p1, font=f), ty), p2, font=f, fill=ELECTRIC)
     f2 = font(23, "semibold")
     txt = az_date(date)
     tw = tracked_width(d, txt, f2, 2)
@@ -385,9 +386,17 @@ def draw_topbar(img, date):
     draw_tracked(d, W - MARGIN - tw, ty2, txt, f2, MUTED, 2)
 
 
-def draw_footer(img, y_line, source_note):
+def draw_footer(img, y_line, source_note, show_brand=True):
     """Alt zolaq. Mənbə yazısı yoxdursa (şəkil/videoda mənbə göstərilmir), yalnız şüar solda yazılır."""
     d = ImageDraw.Draw(img)
+    if not show_brand:
+        if source_note:
+            safe_note=clean_text(source_note)
+            size=26
+            while size>18 and d.textlength(safe_note,font=font(size,"semibold"))>W-2*MARGIN:
+                size-=1
+            d.text((MARGIN,y_line+26),safe_note,font=font(size,"semibold"),fill=MUTED)
+        return
     d.line([(MARGIN, y_line), (W - MARGIN, y_line)], fill=(58, 76, 112), width=2)
     f2 = font(20, "bold")
     slogan = "BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"] == "bz" else SLOGAN
@@ -407,7 +416,7 @@ def draw_footer(img, y_line, source_note):
 
 
 # ---------------- Şablonlar ----------------
-def _overlay(photo, category, headline, summary, highlight, source_note, date):
+def _overlay(photo, category, headline, summary, highlight, source_note, date, no_brand=False):
     """Preserve the existing 4:5 headline style with uncropped media.
     Only a blurred copy fills unused space; the original is never cropped.
     """
@@ -441,11 +450,11 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     bottom = gradient_mask((W, H), max(220, h_top - 310), max(440, h_top - 20), 0.03, 0.73)
     foot = gradient_mask((W, H), max(h_top, 900), H-1, 0.0, 0.80)
     top = gradient_mask((W, H), 30, 270, 0.67, 0.0)
-    if rect:
+    if rect and not no_brand:
         watermark(img, rect, BRAND["mode"], font, [(0,0,W,160),(0,h_top-85,W,H)])
     img = darken(img, ImageChops.lighter(ImageChops.lighter(bottom, foot), top))
     d = ImageDraw.Draw(img)
-    draw_topbar(img, date)
+    draw_topbar(img, date, show_brand=not no_brand)
     if category:
         draw_tag(img, MARGIN, h_top - 28 - 48, category)
     hl = highlight_indices(h_words, highlight)
@@ -455,7 +464,7 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     if s_words:
         draw_lines(d, MARGIN, s_top, s_words, s_lines, sf, ssize, 1.38,
                    lambda i: (235, 241, 252), s_trunc)
-    draw_footer(img, footer_y, source_note)
+    draw_footer(img, footer_y, source_note, show_brand=not no_brand)
     return img
 
 
@@ -514,7 +523,7 @@ def baku_today():
 
 
 def make_post(photo, category, headline, summary, out, variant="overlay",
-              highlight=None, source_note="", date=None):
+              highlight=None, source_note="", date=None, no_brand=False):
     headline, summary = clean_text(headline), clean_text(summary)
     date = date or baku_today()
     category = az_upper(clean_text(category)) if category else ""
@@ -524,7 +533,7 @@ def make_post(photo, category, headline, summary, out, variant="overlay",
     # The caller may still alternate "panel" and "overlay"; every photo post
     # now uses the same intact-media design. Reels/Story never call this function.
     img = _overlay(photo, category, headline.strip(), summary.strip(),
-                  highlight or [], source_note, date)
+                  highlight or [], source_note, date, no_brand=bool(no_brand) or official_visual(category,headline,summary))
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     if out.lower().endswith((".jpg", ".jpeg")):
         img.save(out, quality=93, subsampling=0)
