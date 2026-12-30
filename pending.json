@@ -5901,5 +5901,31 @@
   "published_at": "2026-12-30T05:16:19.653259+00:00",
   "instagram_id": "18139399741688620",
   "permalink": ""
+ },
+ {
+  "id": "20261230-092000-u",
+  "kind": "news",
+  "created": "2026-12-30T05:20:00.573335+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇺🇸Məşhur bloqer Vüqar İmanov ABŞ-yə köçdü\n\nVüqar İmanov Azərbaycanı tərk edib.\n\nOxu.Az xəbər verir ki, CVN TV-də yayımlanan \"Salamatı budur\" əyləncəli layihəsi ilə tanınan V.İmanov ailəsi ilə birlikdə ABŞ-yə köçüb.\n\nO, bundan sonra həyatını Boston şəhərində davam etdirəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIijWs0lHbkir7ODhh6TDnw-e1AGcerAALNHmsbFVqpSTRq8_ND6gr0AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇺🇸Məşhur bloqer Vüqar İmanov ABŞ-yə köçdü\n\nVüqar İmanov Azərbaycanı tərk edib.\n\nOxu.Az xəb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇺🇸Məşhur bloqer Vüqar İmanov ABŞ-yə köçdü\n\nVüqar İmanov Azərbaycanı tərk edib.\n\nOxu.Az xəbər verir ki, CVN TV-də yayımla",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
