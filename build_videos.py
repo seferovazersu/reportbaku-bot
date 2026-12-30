@@ -17,6 +17,7 @@ from pathlib import Path
 import requests
 
 from build_video import make_video, VW, VH
+from smart_design import official_entry
 from build_posts import pick_photo
 import stock_media
 from stock_media import find_clip
@@ -117,7 +118,7 @@ def main():
         res = make_video(p["category"], p["headline"], p["summary"], "",      # videoda mənbə yazılmır
                          str(out), photo=pick_photo(p["headline"]),
                          highlight=p.get("highlight", []), voiceover=p.get("voiceover", ""),
-                         inset=inset, sensitive=bool(p.get("sensitive")), holiday_text=p.get("caption", ""))
+                         inset=inset, sensitive=bool(p.get("sensitive")), holiday_text=p.get("caption", ""), no_brand=official_entry(p))
         time.sleep(PAUSE_SECONDS)
         if not res:
             p["status"] = "failed"

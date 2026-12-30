@@ -8,7 +8,7 @@ from make_post import (BRAND, MARGIN, font, fit_block, draw_lines, highlight_ind
                        draw_topbar, draw_tag, az_upper, baku_today, clean_text,
                        gradient_mask, darken, branded_background, WHITE, MUTED, RED)
 from smart_design import (load_photo, blurred_photo,
-                          watermark, title_cap, LIGHT_BLUE)
+                          watermark, title_cap, LIGHT_BLUE, official_visual)
 
 W,H=1080,1920
 SAFE_TOP,SAFE_BOTTOM=180,1655
@@ -21,12 +21,13 @@ def _story_canvas(src):
     canvas,rect=blurred_photo(src,(W,H))
     return canvas,[rect],"portrait" if src.width/src.height<=0.83 else "wide"
 
-def make_story_image(photo,category,headline,out,highlight=None,date=None,source_note="",summary=""):
+def make_story_image(photo,category,headline,out,highlight=None,date=None,source_note="",summary="",no_brand=False):
     date=date or baku_today()
     headline=clean_text(headline) or "Xəbər"
     category=clean_text(category)
     source_note=clean_text(source_note)
     summary=clean_text(summary)
+    no_brand=bool(no_brand) or official_visual(category,headline,summary)
     src=None
     if photo and Path(photo).is_file():
         try:src=load_photo(photo)
@@ -55,14 +56,14 @@ def make_story_image(photo,category,headline,out,highlight=None,date=None,source
     top=gradient_mask((W,H),90,355,0.53,0.0)
     for rect in rects:
         # As in Reels, omit only if every candidate could obscure a subject.
-        watermark(img,rect,BRAND["mode"],font,[(0,0,W,295),(0,tag_y-18,W,H)])
+        if not no_brand:watermark(img,rect,BRAND["mode"],font,[(0,0,W,295),(0,tag_y-18,W,H)])
     shade=ImageChops.lighter(top,ImageChops.multiply(lower,tail))
     for rect in rects:
         if rect[1]>=295 and rect[3]<=tag_y:
             shade.paste(0,rect)
     img=darken(img,shade)
     bar=Image.new("RGBA",(W,160))
-    draw_topbar(bar,date)
+    draw_topbar(bar,date,show_brand=not no_brand)
     img.paste(bar,(0,120),bar)
     if category:draw_tag(img,STORY_MARGIN,tag_y,az_upper(category))
     d=ImageDraw.Draw(img)
@@ -74,14 +75,15 @@ def make_story_image(photo,category,headline,out,highlight=None,date=None,source
                    lambda i:(235,241,252),strunc)
     # Story footer intentionally independent of fixed Reels footer.
     fy=1608
-    txt=source_note or ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ.")
+    txt=source_note or ("" if no_brand else ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ."))
     fs=24
     while fs>17 and d.textlength(txt,font=font(fs,"semibold"))>w-22:fs-=1
     sf=font(fs,"semibold")
     while txt and d.textlength(txt+"…",font=sf)>w-22:txt=txt[:-1]
-    if txt!=(source_note or ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ.")):txt=txt.rstrip()+"…"
-    d.rectangle((STORY_MARGIN,fy+3,STORY_MARGIN+6,fy+27),fill=RED)
-    d.text((STORY_MARGIN+15,fy),txt,font=sf,fill=MUTED)
+    if txt and not no_brand and txt!=(source_note or ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ.")):txt=txt.rstrip()+"…"
+    if txt:
+        d.rectangle((STORY_MARGIN,fy+3,STORY_MARGIN+6,fy+27),fill=RED)
+        d.text((STORY_MARGIN+15,fy),txt,font=sf,fill=MUTED)
     Path(out).parent.mkdir(parents=True,exist_ok=True)
     img.save(out,quality=94,subsampling=0)
     return out

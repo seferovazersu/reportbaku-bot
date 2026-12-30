@@ -35,7 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
-                          blurred_photo, blurred_video_filter, media_rect as intact_media_rect,
+                          blurred_photo, blurred_video_filter, media_rect as intact_media_rect, official_visual,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -325,11 +325,12 @@ def pick_caption_size(probe, chunks, max_w, cap_h):
     return 34
 
 
-def make_cover_image(photo, category, headline, out, highlight=None, date=None, source_note=""):
+def make_cover_image(photo, category, headline, out, highlight=None, date=None, source_note="", no_brand=False):
     """Reels örtüyü (1080x1920). Profil grid-i 3:4 kəsdiyi üçün başlıq mərkəzdə (y≈500-1400), böyük yazılır,
     arxasında oxunaqlı tünd qat olur."""
     date = date or baku_today()
     headline, category = clean_text(headline) or "Xəbər", clean_text(category)
+    no_brand=bool(no_brand) or official_visual(category,headline)
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     rect = None
     if photo and os.path.exists(photo):
@@ -348,7 +349,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
         y=max(y,rect[3]+76)
         f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
             title_cap(headline,88),42,5,1.12,max_h=REEL_FOOTER-30-y)
-    if rect:
+    if rect and not no_brand:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     shade = ImageChops.lighter(
         ImageChops.multiply(gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.65),
@@ -357,13 +358,13 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     if rect and rect[1]>=300 and rect[3]<=y-65:
         shade.paste(0,rect)
     img = darken(img,shade)
-    top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
+    top = Image.new("RGBA", (VW,160)); draw_topbar(top,date,show_brand=not no_brand)
     img.paste(top,(0,120),top)
     if category:draw_tag(img,MARGIN,y-65,az_upper(category))
     hl=highlight_indices(words,highlight)
     draw_lines(ImageDraw.Draw(img),MARGIN,y,words,lines,f,size,1.12,
                lambda i: LIGHT_BLUE if i in hl else (255,255,255),truncated)
-    foot = reel_footer(source_note)
+    foot = reel_footer(source_note,show_brand=not no_brand)
     img.paste(foot,(0,REEL_FOOTER),foot)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     img.save(out, quality=93)
@@ -371,10 +372,11 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
 
 
 # ---------------- Brend: intro və şəffaf logo ----------------
-def reel_footer(source_note):
+def reel_footer(source_note, show_brand=True):
     """Compact footer clear of the Instagram right/bottom controls."""
     layer=Image.new("RGBA",(VW,58))
     d=ImageDraw.Draw(layer)
+    if not show_brand and not clean_text(source_note):return layer
     txt=clean_text(source_note) or ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ.")
     size=24
     while size>17 and d.textlength(txt,font=font(size,"semibold"))>REEL_RIGHT-MARGIN-16:
@@ -461,7 +463,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None, no_brand=False):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi; məlum diktor mətnindən altyazı). {'duration':..., 'model':..., 'words':...} və ya None."""
     if source_note == VIEWER_SOURCE:
         headline = strip_viewer_label(headline)
@@ -470,15 +472,18 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     headline, summary = clean_text(headline) or "Xəbər", clean_text(summary)
     category, source_note = clean_text(category), clean_text(source_note)
     voiceover = clean_text(voiceover)
+    no_brand=bool(no_brand) or official_visual(category,headline,summary,voiceover,holiday_text,*(growth_digest or []))
+    if no_brand and source_note.casefold().strip("@") in ("reportbaku","bakuzoom"):
+        source_note=""
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     if audio_mode == "intro_orig" and inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
         src = inset["path"]
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig", sensitive=sensitive, holiday_text=holiday_text)
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig", sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand)
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
-                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood, sensitive=sensitive, holiday_text=holiday_text)
+                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood, sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand)
         if not ra or not rb:
             return None
         lst = str(Path(out).with_name("seg_list.txt"))
@@ -492,8 +497,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 pass
         if not ok:
             return None
-        add_intro(out, at_end=True)
-        return {"duration": ra["duration"] + rb["duration"] + 1.0, "model": ra["model"], "words": ra["words"]}
+        if not no_brand:add_intro(out, at_end=True)
+        return {"duration": ra["duration"] + rb["duration"] + (0.0 if no_brand else 1.0), "model": ra["model"], "words": ra["words"]}
     script = (voiceover or "").strip() or (headline.rstrip(".") + ". " + summary)
     script = fix_turkish(expand_abbreviations(script))
     lead, tail = LEAD, TAIL
@@ -543,7 +548,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     date = date or baku_today()
     holiday = None
     try:
-        theme = select_theme()  # Calendar-only header, independent of the news content.
+        theme = None if no_brand else select_theme()  # Calendar-only header, independent of the news content.
         if theme:
             wordmark = "BAKUZOOM" if BRAND["mode"] == "bz" else "REPORTBAKU"
             brand_end = MARGIN + 84 + 22 + ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(wordmark, font=font(36, "extrabold"))
@@ -583,8 +588,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 piece_img=None
         if piece_img is None:
             piece_img=background(None,(VW,VH),base_y=VH-4)
-    topbar=Image.new("RGBA",(VW,160)); draw_topbar(topbar,date)
-    footer=reel_footer(source_note)
+    topbar=Image.new("RGBA",(VW,160)); draw_topbar(topbar,date,show_brand=not no_brand)
+    footer=reel_footer(source_note,show_brand=not no_brand)
     footer_y=REEL_FOOTER
     tag_y,head_y=REEL_TAG,REEL_HEAD
     title_space=footer_y-40-head_y
@@ -675,7 +680,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             # No portrait ranking, automatic split or unrelated cutaway.
             current_rect=media_rect
             frame=piece_img.copy()
-        if current_rect and (i==0 or (reader is not None and i%max(1,2*FPS)==0)):
+        if not no_brand and current_rect and (i==0 or (reader is not None and i%max(1,2*FPS)==0)):
             # Evaluate the real media BEFORE the gradient darkens skin tones.
             wm_pos=watermark_geometry(frame,current_rect,wm_font,avoid)
             wm_layers=None
@@ -724,11 +729,11 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         print("  ffmpeg xətası")
         return None
     if not skip_brand and not direct_original:
-        add_intro(out, at_end=True)
+        if not no_brand:add_intro(out, at_end=True)
         if audio_mode == "mix" and inset and inset.get("kind") == "video":
             mix_original(out, inset["path"])
         # fon tonu söndürülüb (uğultu kimi səslənirdi); real musiqi faylı ilə yenidən qurula bilər
-    return {"duration": total + (0.0 if skip_brand or direct_original else 1.0), "model": model, "words": len(script.split())}
+    return {"duration": total + (0.0 if skip_brand or direct_original or no_brand else 1.0), "model": model, "words": len(script.split())}
 
 
 # ---------------- Sınaq ----------------

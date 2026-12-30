@@ -1,5 +1,6 @@
 """Local-only SMART DESIGN 2.0 rendering helpers. No model/API dependencies."""
 import json
+import re
 import subprocess
 from PIL import Image, ImageDraw, ImageOps, ImageStat, ImageFilter
 
@@ -211,6 +212,33 @@ def contain_filter(width, height, area=None, fps=None, pixel_format="yuv420p"):
     chain += ",setsar=1"
     if fps: chain += f",fps={fps}"
     return chain + f",format={pixel_format}"
+
+# Conservative text-only rule: never try to identify a person from a face.
+# Categories, official roles and state/security institutions disable branding.
+_OFFICIAL_VISUAL_RX=re.compile(
+    r"\b(?:siyas\w*|prezident\w*|dövlət\s+(?:başç\w*|lider\w*|rəhbər\w*|rəsm\w*|orqan\w*|təhlükəsizli[ky]\w*)|"
+    r"baş\s+nazir\w*|nazir\w*|hökumət\w*|deputat\w*|parlament\w*|milli\s+məclis\w*|"
+    r"səfir\w*|diplomat\w*|icra\s+(?:hakimiyyət\w*|başç\w*)|qubernator\w*|"
+    r"prokuror\w*|məhkəmə\w*|general\w*|admiral\w*|polkovnik\w*|"
+    r"polis\w*|ordu\w*|silahlı\s+qüvvə\w*|hərbi\s+(?:rəhbər\w*|komandan\w*|qulluqçu\w*)|"
+    r"məmur\w*|rəsmi\s+(?:şəxs\w*|nümayəndə\w*)|dövlət\s+qulluqçu\w*|baş\s+komandan\w*|hərbçi\w*|baş\s+qərargah\w*|"
+    r"güc\s+orqan\w*|sərhəd\s+xidmət\w*|təhlükəsizli[ky]\w*\s+xidmət\w*|"
+    r"komitə\s+sədr\w*|partiya\s+(?:sədr\w*|lider\w*)|xarici\s+işlər|xin|dtx|dsx)\b",
+    re.IGNORECASE)
+
+def _az_fold(value):
+    return str(value or "").replace("İ","i").replace("I","ı").casefold()
+
+def official_visual(category="",*texts):
+    cat=_az_fold(category)
+    if any(x in cat for x in ("siyasət","siyaset","politic","rəsmi","hüquq","ordu","hərbi","təhlükəsizlik")):
+        return True
+    return bool(_OFFICIAL_VISUAL_RX.search(" ".join(_az_fold(t) for t in texts)) or re.search(r"\bDİN\b", " ".join(str(t or "") for t in texts)))
+
+def official_entry(entry):
+    return bool(entry.get("no_brand")) or official_visual(
+        entry.get("category"),*(entry.get(k,"") for k in
+        ("headline","summary","hook","voiceover","raw_text","caption","caption_text","tg_caption")))
 
 def title_cap(text, maximum):
     n=len(text.split())

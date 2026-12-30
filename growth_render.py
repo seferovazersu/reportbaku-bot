@@ -40,7 +40,8 @@ def base(p,h):
     set_brand(p["brand"])
     im=Image.new("RGB",(W,h),BG);d=ImageDraw.Draw(im)
     d.rectangle((0,0,W,200),fill=(14,35,69))
-    draw_topbar(im,baku_today())
+    from smart_design import official_visual
+    draw_topbar(im,baku_today(),show_brand=not official_visual("",p.get("title",""),*(p.get("items") or [])))
     return im,d
 
 def footer(d,source,y):
