@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 58,
+  "count": 59,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6506,14 +6506,14 @@
  },
  {
   "created": "2026-12-30T07:20:22.115300+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Alyona Əliyeva kitab təqdimatında iştirak edib",
   "summary": "Prezident İlham Əliyevin gəlini Alyona Əliyeva Bakı Kitab Mərkəzində təqdimat mərasimində olub. O, islam ilahiyyatçısının kitabının tədbiri barədə paylaşım edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Alyona Əliyeva kitab təqdimatında iştirak edib\n\nPrezident İlham Əliyevin gəlini Alyona Əliyeva Bakı Kitab Mərkəzində tanınmış islam ilahiyyatçısı və ictimai xadim Şeyx Nuriddin Xoliqnazarın \"Gənc nəslə nəsihətlərim\" kitabının təqdimat mərasimində iştirak edib. O, bu barədə rəsmi \"Instagram\" səhifəsində paylaşım edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AlyonaƏliyeva #BakıKitabMərkəzi #kitab",
+  "caption": "Alyona Əliyeva kitab təqdimatında iştirak edib\n\nPrezident İlham Əliyevin gəlini Alyona Əliyeva Bakı Kitab Mərkəzində tanınmış islam ilahiyyatçısı və ictimai xadim Şeyx Nuriddin Xoliqnazarın \"Gənc nəslə nəsihətlərim\" kitabının təqdimat mərasimində iştirak edib. O, bu barədə rəsmi \"Instagram\" səhifəsində paylaşım edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1038\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AlyonaƏliyeva #BakıKitabMərkəzi #kitab",
   "tg_caption": "🏛 Prezident İlham Əliyevin gəlini Alyona Əliyeva Bakı Kitab Mərkəzində tədbirə qatılıb.\n\nO, tanınmış islam ilahiyyatçısı və ictimai xadim Şeyx Nuriddin Xoliqnazarın \"Gənc nəslə nəsihətlərim\" kitabının təqdimat mərasimində iştirak edib.\n\nAlyona Əliyeva sözügedən tədbir barədə rəsmi \"Instagram\" səhifəsində paylaşım edərək məlumat verib.",
   "custom_source": "",
   "account": "rb",
@@ -6542,11 +6542,16 @@
     "type": "image",
     "path": "posts/20261230-111737-u-c5.jpg"
    }
-  ]
+  ],
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1038",
+  "published_at": "2026-12-30T07:23:12.246143+00:00",
+  "instagram_id": "18648211177060912",
+  "permalink": "https://www.instagram.com/p/DhkG1M5hBnZ/"
  },
  {
   "created": "2026-12-30T07:20:22.115300+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Alyona Əliyeva kitab təqdimatında iştirak edib",
   "summary": "Prezident İlham Əliyevin gəlini Alyona Əliyeva Bakı Kitab Mərkəzində təqdimat mərasimində olub. O, islam ilahiyyatçısının kitabının tədbiri barədə paylaşım edib.",
@@ -6561,6 +6566,10 @@
   "src_name": "",
   "id": "20261230-111737-u-s",
   "kind": "story",
-  "image": "posts/20261230-111737-u-s.jpg"
+  "image": "posts/20261230-111737-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T07:23:22.205782+00:00",
+  "instagram_id": "18506353909108138",
+  "permalink": ""
  }
 ]
