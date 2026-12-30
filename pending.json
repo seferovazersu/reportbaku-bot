@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 60,
+  "count": 61,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -7111,14 +7111,14 @@
  },
  {
   "created": "2026-12-30T13:12:23.345957+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Əli Əsədov 5 rayonda mənzil-kommunal müəssisələrinin yaradılması barədə qərarlar imzalayıb",
   "summary": "Baş nazir Əli Əsədov beş rayonda yeni kommunal müəssisələrin təsis edilməsi ilə bağlı sənədlərə imza atıb. Qərarlar Salyan, Qəbələ, Xaçmaz, Ucar və Qax rayonlarını əhatə edir.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Əli Əsədov 5 rayonda mənzil-kommunal müəssisələrinin yaradılması barədə qərarlar imzalayıb\n\n📝 Əli Əsədov 5 rayonda müəssisələrin yaradılması barədə qərarlar imzalayıb\n\nBaş nazir Əli Əsədov 5 rayonda mənzil-kommunal təsərrüfatı müəssisələrinin yaradılması barədə qərarlar imzalayıb. Nazirlər Kabineti bu qərarları Salyan, Qəbələ, Xaçmaz, Ucar və Qax rayonları ilə bağlı qəbul edib.\n\nQərarlara əsasən, həmin rayonların icra hakimiyyəti başçılarının tabeliyində müvafiq \"Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC-lər yaradılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ƏliƏsədov #NazirlərKabineti #Salyan #Qəbələ",
+  "caption": "Əli Əsədov 5 rayonda mənzil-kommunal müəssisələrinin yaradılması barədə qərarlar imzalayıb\n\n📝 Əli Əsədov 5 rayonda müəssisələrin yaradılması barədə qərarlar imzalayıb\n\nBaş nazir Əli Əsədov 5 rayonda mənzil-kommunal təsərrüfatı müəssisələrinin yaradılması barədə qərarlar imzalayıb. Nazirlər Kabineti bu qərarları Salyan, Qəbələ, Xaçmaz, Ucar və Qax rayonları ilə bağlı qəbul edib.\n\nQərarlara əsasən, həmin rayonların icra hakimiyyəti başçılarının tabeliyində müvafiq \"Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC-lər yaradılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1045\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ƏliƏsədov #NazirlərKabineti #Salyan #Qəbələ",
   "tg_caption": "📝 Əli Əsədov 5 rayonda müəssisələrin yaradılması barədə qərarlar imzalayıb\n\nBaş nazir Əli Əsədov 5 rayonda mənzil-kommunal təsərrüfatı müəssisələrinin yaradılması barədə qərarlar imzalayıb. Nazirlər Kabineti bu qərarları Salyan, Qəbələ, Xaçmaz, Ucar və Qax rayonları ilə bağlı qəbul edib.\n\nQərarlara əsasən, həmin rayonların icra hakimiyyəti başçılarının tabeliyində müvafiq \"Rayon Mənzil-kommunal Təsərrüfatı Müəssisəsi\" MMC-lər yaradılıb.",
   "custom_source": "",
   "account": "rb",
@@ -7135,11 +7135,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-170830-u-r.jpg"
+  "cover": "20261230-170830-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1045",
+  "published_at": "2026-12-30T13:14:57.363479+00:00",
+  "instagram_id": "17975064954197632",
+  "permalink": "https://www.instagram.com/reel/DhkvBzCtzir/"
  },
  {
   "created": "2026-12-30T13:12:23.345957+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Əli Əsədov 5 rayonda mənzil-kommunal müəssisələrinin yaradılması barədə qərarlar imzalayıb",
   "summary": "Baş nazir Əli Əsədov beş rayonda yeni kommunal müəssisələrin təsis edilməsi ilə bağlı sənədlərə imza atıb. Qərarlar Salyan, Qəbələ, Xaçmaz, Ucar və Qax rayonlarını əhatə edir.",
@@ -7154,6 +7159,10 @@
   "src_name": "",
   "id": "20261230-170830-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-170830-u-r-st.jpg"
+  "image": "posts/20261230-170830-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T13:15:08.894777+00:00",
+  "instagram_id": "18228535237352149",
+  "permalink": ""
  }
 ]
