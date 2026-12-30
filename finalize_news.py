@@ -15,6 +15,7 @@ import subprocess
 import sys
 import time
 import tempfile
+import copy
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -266,6 +267,8 @@ def fill_from_text(e):
     from process_news import ask_gemini, is_official_news
     raw = e["raw_text"]
     item = {"source": "ReportBaku (öz məlumatımız)", "title": raw.split("\n")[0][:120], "link": ""}
+    if e.get("manual_text_flow"):
+        item["editorial_brand"]="BakuZoom" if e.get("account")=="bz" else "ReportBaku"
     try:
         res = ask_gemini(item, raw, [])
     except Exception:
@@ -388,7 +391,7 @@ def build_for(e, pending):
             # Keep all input facts in the rewrite, then remove a repeated standalone title.
             first, sep, tail = raw.partition("\n")
             raw = strip_news_credit(raw)
-            full = rewrite_full(raw, strict=True)
+            full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
             full = strip_news_credit(full)
             full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
             if not full:
@@ -406,6 +409,8 @@ def build_for(e, pending):
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
+    if e.get("manual_text_flow"):
+        warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
         img_path = POSTS_DIR / (base + "-p.jpg")
@@ -416,6 +421,8 @@ def build_for(e, pending):
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
+        if e.get("manual_text_flow"):
+            warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
         for n, ph in enumerate(extra_photos, 2):
@@ -443,7 +450,7 @@ def build_for(e, pending):
             with open(img_path, "rb") as f:
                 tg_post("sendPhoto", {"caption": (warn + "🖼 FOTO POST\n\n" + e["headline"])[:900],
                                       "reply_markup": buttons("✅ Paylaş", "pub", pid)}, files={"photo": f})
-        notify("📝 Instagram-da görünəcək mətn:\n\n" + caption)
+        notify(("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n") + "📝 Instagram-da görünəcək mətn:\n\n" + caption if e.get("manual_text_flow") else "📝 Instagram-da görünəcək mətn:\n\n" + caption)
 
     if e.get("want_reel", True):
         # --- 2) Reels ---
@@ -534,8 +541,8 @@ def build_for(e, pending):
                         _ok = tg_post("sendDocument", {"caption": _cap, "reply_markup": _kb}, files={"document": f})
                 if not _ok:
                     notify("⚠️ Reels önizləməsi göndərilmədi (video Telegram-a yüklənmədi). Səbəb: %s" % TG_LAST_ERR[:200])
-                if e.get("trend_expanded") and not e.get("want_post", True):
-                    notify("📝 Instagram-da görünəcək geniş mətn (Reels):\n\n" + caption)
+                if (e.get("trend_expanded") or e.get("manual_text_flow")) and not e.get("want_post", True):
+                    notify(("🏷 "+("BakuZoom" if e.get("account")=="bz" else "ReportBaku")+"\n" if e.get("manual_text_flow") else "")+"📝 Instagram-da görünəcək geniş mətn (Reels):\n\n" + caption)
                 sid_r = rid + "-st"
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
@@ -547,7 +554,7 @@ def build_for(e, pending):
                                     "-q:v", "2", str(story_img)])
                     pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
                     with open(story_img, "rb") as sf:
-                        tg_post("sendPhoto", {"caption": "📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
+                        tg_post("sendPhoto", {"caption": (("🏷 "+("BakuZoom" if e.get("account")=="bz" else "ReportBaku")+"\n") if e.get("manual_text_flow") else "")+"📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
                                               "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"photo": sf})
                 except Exception as ex:
                     print("  Reels story hazırlanmadı:", str(ex)[:100])
@@ -563,6 +570,8 @@ def build_for(e, pending):
                                       "reply_markup": buttons("📲 Story paylaş", "story", sid)}, files={"photo": f})
         except Exception as ex:
             print("  Story hazırlanmadı:", str(ex)[:100])
+    if e.get("manual_text_flow") and e.get("status")=="awaiting_media":
+        return
     e["status"] = "built"
     e["raw_text"] = ""          # repo açıqdır: göndərdiyiniz xam mətn və fayl yolları saxlanılmır
     e["media"] = []
@@ -720,6 +729,56 @@ def sync_tts(pending):
                % (meta["count"], meta["limit"], by_txt))
 
 
+def read_media_draft(e):
+    """OCR is explicitly chosen, then reviewed on the usual confirmation card."""
+    from media_text import recognize, MediaTextError
+    from poll_approvals import send_touch_messages
+    problem=None
+    try:
+        download_media(e)
+        raw=recognize(e.get("media",[]))
+        e["raw_text"]=raw
+        e["headline"]=raw.splitlines()[0][:90]
+        for field in ("summary","caption_text","tg_caption","voiceover","hook"):
+            e[field]=""
+        e["ocr_done"]=True
+        e["text_mode"]="ocr"
+        e.pop("await_manual_text",None)
+        # OCR is untrusted text, not a factual verification.
+        notify("📖 Görüntüdən oxunan mətni yoxlayın. Videonun seçilmiş kadrları oxunur; bütün kadr və danışıq yoxlanılmır. Faktları təsdiqləyin.")
+    except Exception as ex:
+        e.pop("text_mode",None)
+        e.pop("ocr_done",None)
+        problem=str(ex)[:200] if isinstance(ex,MediaTextError) else "Media oxunmadı. Yenidən göndərin."
+    e["status"]="awaiting_media"
+    e["card_sent"]=False
+    if problem:
+        notify("⚠️ OCR alınmadı: "+problem+"\nÖz mətninizi seçə və ya başqa media göndərə bilərsiniz.")
+    send_touch_messages({"entries":{e["id"]:e}})
+
+
+def expand_dual(pending):
+    """Two independent brand drafts; shared OCR text/fids, unique publication IDs."""
+    changed=False
+    for e in list(pending):
+        if not (e.get("manual_text_flow") and e.get("dual_accounts") and e.get("kind")=="news" and e.get("status")=="building"):
+            continue
+        other=e["id"]+"-bz"
+        if not any(x.get("id")==other for x in pending):
+            clone=copy.deepcopy(e)
+            clone.update(id=other,account="bz",dual_accounts=False)
+            clone.pop("card_id",None)
+            clone.pop("manual_card_ids",None)
+            clone.pop("groups",None)
+            # A separately rendered record gets its own temporary file paths.
+            for m in clone.get("media",[]):m.pop("file",None)
+            pending.append(clone)
+        e["account"]="rb"
+        e["dual_accounts"]=False
+        changed=True
+    return changed
+
+
 def main():
     if not PENDING_FILE.exists():
         print("pending.json yoxdur.")
@@ -727,6 +786,12 @@ def main():
     pending = cleanup(safe_load_pending(PENDING_FILE))
     from control_state import apply_render
     apply_render(pending)
+    for e in [p for p in pending if p.get("manual_text_flow") and p.get("status")=="reading_media"]:
+        read_media_draft(e)
+        safe_save_pending(pending,PENDING_FILE)
+    if expand_dual(pending):
+        # Persist the split before processing either account (prevents repeat cloning).
+        safe_save_pending(pending,PENDING_FILE)
     todo = [p for p in pending if p.get("kind") == "news" and p.get("status") == "building"]
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_mode"]:
         try:
