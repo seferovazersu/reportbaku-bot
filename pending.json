@@ -238,8 +238,10 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -6117,29 +6119,37 @@
   "id": "20261230-104545-u",
   "kind": "news",
   "created": "2026-12-30T06:45:45.548036+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) baş direktoru Tedros Adhanom Qebreyesus dünyada yeni pandemiya təhlükəsi barədə xəbərdarlıq edib.\n\nO bildirib ki, dünya növbəti qlobal epidemioloji böhrana hələ də hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIin2s0qDxu2Pn5jy5qpCF9-lF1D7g0AAITH2sbFVqpSdgF_hPeQlxbAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SAĞLAMLIQ",
+  "headline": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq",
+  "summary": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bəşəriyyəti başqa bir pandemiya riski barədə xəbərdar edib. Onun sözlərinə görə, dünya qarşıdakı qlobal böhrana qarşı hələlik hazırlıqlı deyil.",
+  "caption_text": "⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
+  "voiceover": "Ümumdünya Səhiyyə Təşkilatının baş direktoru Tedros Adhanom Qebreyesus növbəti pandemiya təhlükəsi haqqında xəbərdarlıqla çıxış edib. O qeyd edib ki, dünya qarşıdan gələn qlobal epidemioloji böhrana hələ də hazır deyil və bu təhlükə hər an meydana çıxa bilər.",
+  "hashtags": [
+   "#ÜST",
+   "#pandemiya",
+   "#sağlamlıq",
+   "#təhlükə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) b",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "ÜST",
+   "pandemiya"
+  ],
   "source_note": "",
   "source_title": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) baş direktoru Tedros Adhanom Qe",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
+  "custom_source": ""
  },
  {
   "id": "20261230-104717-u",
@@ -6168,5 +6178,52 @@
   "acc_asked": true,
   "account": "rb",
   "card_sent": true
+ },
+ {
+  "created": "2026-12-30T06:49:10.496441+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq",
+  "summary": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bəşəriyyəti başqa bir pandemiya riski barədə xəbərdar edib. Onun sözlərinə görə, dünya qarşıdakı qlobal böhrana qarşı hələlik hazırlıqlı deyil.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq\n\n⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #pandemiya #təhlükə",
+  "tg_caption": "⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-104545-u-r",
+  "kind": "reel",
+  "video": "20261230-104545-u-r.mp4",
+  "voiceover": "Ümumdünya Səhiyyə Təşkilatının baş direktoru Tedros Adhanom Qebreyesus növbəti pandemiya təhlükəsi haqqında xəbərdarlıqla çıxış edib. O qeyd edib ki, dünya qarşıdan gələn qlobal epidemioloji böhrana hələ də hazır deyil və bu təhlükə hər an meydana çıxa bilər.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIin2s0qDxu2Pn5jy5qpCF9-lF1D7g0AAITH2sbFVqpSdgF_hPeQlxbAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261230-104545-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T06:49:10.496441+00:00",
+  "status": "pending",
+  "category": "SAĞLAMLIQ",
+  "headline": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq",
+  "summary": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bəşəriyyəti başqa bir pandemiya riski barədə xəbərdar edib. Onun sözlərinə görə, dünya qarşıdakı qlobal böhrana qarşı hələlik hazırlıqlı deyil.",
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq\n\n⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #pandemiya #təhlükə",
+  "tg_caption": "⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-104545-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-104545-u-r-st.jpg"
  }
 ]
