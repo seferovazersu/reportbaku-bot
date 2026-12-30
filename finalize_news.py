@@ -26,6 +26,7 @@ from smart_design import (place_photo, load_photo, video_size, reel_area, contai
 from build_video import make_video, make_cover_image, VW, VH
 from story_news import make_story_image
 from build_posts import build_caption, cleanup
+from editorial_text import source_name, strip_news_credit, remove_heading, citation_line
 from trend_cards import credit as trend_credit
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
@@ -262,7 +263,7 @@ def bz_category(cat, text):
 def fill_from_text(e):
     """Özünüzün göndərdiyi mətndən başlıq, xülasə, caption, səsləndirmə mətni hazırlayır.
     AI cavab verməsə və ya xəbər kimi qəbul etməsə, mətnin özündən istifadə olunur."""
-    from process_news import ask_gemini
+    from process_news import ask_gemini, is_official_news
     raw = e["raw_text"]
     item = {"source": "ReportBaku (öz məlumatımız)", "title": raw.split("\n")[0][:120], "link": ""}
     try:
@@ -293,6 +294,7 @@ def fill_from_text(e):
     e["hashtags"] = [h for h in (res.get("hashtags") or []) if isinstance(h, str) and h.startswith("#")][:5]
     e["highlight"] = [w for w in (res.get("highlight") or []) if isinstance(w, str) and w in e["headline"]][:3]
     e["sensitive"] = bool(res.get("sensitive"))
+    e["preserve_text"] = is_official_news(res, raw)
     return bool(e["headline"] and e["summary"])
 
 
@@ -360,18 +362,11 @@ def build_for(e, pending):
     base = e["id"]
     POSTS_DIR.mkdir(exist_ok=True)
     VIDEOS_DIR.mkdir(exist_ok=True)
-    if e.get("custom"):
-        raw_t = e.get("raw_text", "")
-        src = None
-        ms = re.search(r"mənbə\s*[:\-]\s*(.+)", raw_t, re.IGNORECASE)
-        if ms:
-            src = ms.group(1).strip()
-        elif re.search(r"istinad|mənbə|mənbədən", raw_t, re.IGNORECASE):
-            md = re.search(r"\b([\w-]+\.(?:az|com|tv|info|org|net))\b", raw_t, re.IGNORECASE)
-            src = md.group(1) if md else None
-        e["custom_source"] = ("Mənbə: " + src[:120]) if src else ""
-    if e.get("show_source") and e.get("source_note"):
-        e["custom_source"] = e["source_note"]
+    if e.get("custom") and not e.get("trend_source") and not e.get("viewer_source"):
+        name = source_name(e.get("raw_text", ""))
+        if name and not e.get("source_note"):
+            e["source_note"] = "Mənbə: " + name
+        e["custom_source"] = e.get("source_note", "")
     from trend_cards import credit
     viewer_credit = credit(e)
     if e.get("viewer_source") and viewer_credit:
@@ -380,12 +375,28 @@ def build_for(e, pending):
         for field in ("headline", "summary", "hook", "voiceover", "caption_text", "tg_caption"):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
-    if e.get("custom") and not e.get("trend_source") and len(e.get("raw_text", "")) > 300:
+    if e.get("custom") and not e.get("trend_source"):
         from process_news import rewrite_full, is_official_news
-        _pol = is_official_news({"category": e.get("category", ""), "headline": e.get("headline", ""), "summary": e.get("summary", "")}, e["raw_text"])
-        _full = rewrite_full(e["raw_text"], political=_pol)
-        e["caption_text"] = _full
-        e["tg_caption"] = _full
+        raw = e.get("raw_text", "").strip()
+        e["preserve_text"] = bool(e.get("preserve_text") or is_official_news(e, raw))
+        if e.get("viewer_source"):
+            raw = strip_viewer_label(raw)
+        if e["preserve_text"]:
+            full = raw
+            e["caption_text"] = e["tg_caption"] = full
+        else:
+            # Keep all input facts in the rewrite, then remove a repeated standalone title.
+            first, sep, tail = raw.partition("\n")
+            raw = strip_news_credit(raw)
+            full = rewrite_full(raw, strict=True)
+            full = strip_news_credit(full)
+            full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
+            if not full:
+                raise RuntimeError("Redaktə olunmuş mətn boşdur. Xəbəri yenidən göndərin.")
+            e["caption_text"] = e["tg_caption"] = full
+            for field in ("headline", "summary", "hook", "voiceover"):
+                if e.get(field): e[field] = strip_news_credit(e[field])
+    e["generated_source_line"] = citation_line(e)
     no_brand=president_entry(e)
     no_watermark=official_entry(e)
     caption = build_caption(e)
@@ -393,7 +404,7 @@ def build_for(e, pending):
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"], "president_brandless": no_brand, "no_watermark": no_watermark,
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
@@ -403,7 +414,7 @@ def build_for(e, pending):
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
                         "category": e["category"], "headline": e["headline"], "summary": e["summary"], "president_brandless": no_brand, "no_watermark": no_watermark,
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
+                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]

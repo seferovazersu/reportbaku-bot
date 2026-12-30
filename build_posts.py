@@ -19,6 +19,7 @@ import requests
 
 from make_post import make_post
 from smart_design import official_entry, president_entry
+from editorial_text import strip_news_credit, ordinary_body, citation_line, source_label
 
 IN_FILE = Path("post_drafts.json")
 PENDING_FILE = Path("pending.json")
@@ -104,23 +105,8 @@ def build_hashtags(d):
     return " ".join(out[:MAX_TAGS])
 
 
-SRC_NAMES = ["AZƏRTAC", "AZERTAC", "APA", "Trend", "Report", "Day.az", "Oxu.az", "Oxu", "Publika", "Sia.az", "Sia",
-             "Qafqazinfo", "Xəzər Xəbər", "Haqqin.az", "Metbuat.az", "Minval.az", "Baku TV", "Baku.ws", "AzTV",
-             "İctimai TV", "Musavat", "Milli.az", "1news", "Modern.az", "Interfax", "BBC", "Azadlıq", "Sputnik",
-             "Reuters", "Xinhua"]
-SRC_RX = re.compile(r"(?<![\w.])(" + "|".join(re.escape(x) for x in sorted(SRC_NAMES, key=len, reverse=True)) + r")(?![\w.])",
-                    re.IGNORECASE)
-SRC_PHRASE_RX = re.compile(r"\b(məlumatına görə|xəbər verir|xəbər verib|məlumat verir|yazır ki)\b", re.IGNORECASE)
-
-
 def scrub_src(text):
-    """Mənbə adı və ya mənbə ifadəsi olan cümləni çıxarır (Instagram mətni üçün)."""
-    parts = re.split(r"(?<=[.!?])\s+|\n+", text or "")
-    kept = [s for s in parts if s.strip() and not SRC_RX.search(s) and not SRC_PHRASE_RX.search(s)]
-    if kept:
-        return " ".join(kept).strip()
-    cleaned = SRC_PHRASE_RX.sub("", SRC_RX.sub("", text or ""))
-    return re.sub(r"\s{2,}", " ", cleaned).strip(" ,.-:")
+    return strip_news_credit(text)
 
 
 CTAS = ["Bu sizə necə təsir edəcək? Şərhdə yazın.",
@@ -136,26 +122,24 @@ def source_line(d):
     if d.get("viewer_source"):
         from news_bridge import VIEWER_SOURCE
         return VIEWER_SOURCE
-    cs = d.get("custom_source", "")
-    if not cs:
-        return ""
-    return "ReportBaku, %s xəbərinə istinadən." % cs.replace("Mənbə:", "").strip()
+    return citation_line(d)
 
 
 def build_caption(d, credit=""):
-    """Instagram-da görünəcək mətn: başlıq, ətraflı yazı, mənbə, foto krediti, heştaqlar."""
+    """Caption has a single heading; official submitted text stays verbatim."""
     body = d.get("caption_text") or d["summary"]
     if d.get("trend_source"):
-        # No invented location, duplicate headline, or brand-specific credit.
         headline=d["headline"]
         return "\n\n".join(p for p in (headline,body if body!=headline else "",
             source_line(d),build_hashtags(d).replace("#ReportBaku","#BakuZoom") if d.get("account")=="bz" else build_hashtags(d)) if p)
+    tags = build_hashtags(d)
+    if d.get("account") == "bz":
+        tags = tags.replace("#ReportBaku", "#BakuZoom")
     chan = os.environ.get("TELEGRAM_CHANNEL_ID", "")
     tg_line = ("📲 Ətraflı və tam xəbər: t.me/%s" % chan.lstrip("@")) if chan.startswith("@") else ""
-    keep = (lambda x: x) if d.get("custom") else scrub_src      # öz yazdığınız mətn təmizlənmir
-    parts = [scrub_src(d["headline"]), keep(body), source_line(d),
-             "📍 Bakı", tg_line,
-             ("Foto: " + credit) if credit else "", build_hashtags(d)]
+    headline = "" if d.get("preserve_text") else scrub_src(d["headline"])
+    body = ordinary_body(d, body)
+    parts = [headline, body, tg_line, ("Foto: " + credit) if credit else "", tags, source_line(d)]
     return "\n\n".join(p for p in parts if p)
 
 
@@ -269,6 +253,8 @@ def main():
                 "visual_keywords": d.get("visual_keywords", []),
                 "highlight": d.get("highlight", []),
                 "source_note": d.get("source_note", ""),
+                "src_name": source_label(d), "tg_caption": d.get("tg_caption") or d.get("caption_text") or d["summary"],
+                "preserve_text": bool(d.get("preserve_text")),
                 "link": d.get("link", ""),
                 "sensitive": False,
                 "video": "",
@@ -299,6 +285,8 @@ def main():
             "headline": d["headline"],
             "summary": d["summary"],
             "source_note": d.get("source_note", ""),
+                "src_name": source_label(d), "tg_caption": d.get("tg_caption") or d.get("caption_text") or d["summary"],
+                "preserve_text": bool(d.get("preserve_text")),
             "link": d.get("link", ""),
             "sensitive": bool(d.get("sensitive")),
             "highlight": d.get("highlight", []),
