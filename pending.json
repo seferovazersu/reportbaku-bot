@@ -6698,7 +6698,7 @@
  },
  {
   "created": "2026-12-30T11:16:57.771125+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "SİYASƏT",
   "headline": "Sumqayıt icra başçısının müavini Akif Quliyev vəzifəsindən azad olunub",
   "summary": "Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini Akif Quliyev tutduğu vəzifədən kənarlaşdırılıb. İcra başçısı Zakir Fərəcov bununla bağlı əmr imzalayıb. Hələlik bu vəzifəyə yeni təyinat həyata keçirilməyib.",
@@ -6726,7 +6726,7 @@
  },
  {
   "created": "2026-12-30T11:16:57.771125+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "SİYASƏT",
   "headline": "Sumqayıt icra başçısının müavini Akif Quliyev vəzifəsindən azad olunub",
   "summary": "Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini Akif Quliyev tutduğu vəzifədən kənarlaşdırılıb. İcra başçısı Zakir Fərəcov bununla bağlı əmr imzalayıb. Hələlik bu vəzifəyə yeni təyinat həyata keçirilməyib.",
@@ -6742,5 +6742,31 @@
   "id": "20261230-151305-u-r-st",
   "kind": "story",
   "image": "posts/20261230-151305-u-r-st.jpg"
+ },
+ {
+  "id": "20261230-154217-u",
+  "kind": "news",
+  "created": "2026-12-30T11:42:17.012574+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini Akif Quliyev vəzifəsindən azad olunub. Bununla bağlı icra başçısı Zakir Fərəcov Əmr imzalayıb.\n\nHələlik həmin vəzifəyə yeni təyinat olmayıb.\n\nQeyd edək ki, A.Quliyev Dövlət Sərhəd Xidmətinin rəisi general-polkovnik Elçin Quliyevin qardaşıdır.\n\nO, uzun illərdir Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini vəzifəsində çalışırdı. A.Quliyev 2016-cı ildə “Dövlət qulluğunda fərqlənməyə görə” medalı ilə təltif olunub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIi02s07ezptnunQdPvxAgkO6-ASx6VAAJxIGsbFVqpSfgGkUeKS9_2AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini Akif Quliyev vəzifəsindən azad olunub. ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Sumqayıt Şəhər İcra Hakimiyyəti başçısının müavini Akif Quliyev vəzifəsindən azad olunub. Bununla bağlı icra başçısı Zak",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
