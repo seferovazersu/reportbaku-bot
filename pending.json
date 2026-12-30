@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 53,
+  "count": 54,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6060,7 +6060,7 @@
  },
  {
   "created": "2026-12-30T06:38:25.701591+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb",
   "summary": "Daxili İşlər Nazirliyi bayram günlərində yola çıxan vətəndaşlara diqqətli olmağı tövsiyə edib. Qurum təhlükəsizliyin məsuliyyətli davranışdan asılı olduğunu bildirib.",
@@ -6084,11 +6084,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-102752-u-r.jpg"
+  "cover": "20261230-102752-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T06:45:33.637819+00:00",
+  "instagram_id": "18035141294691311",
+  "permalink": "https://www.instagram.com/reel/DhkCcB5KWiy/"
  },
  {
   "created": "2026-12-30T06:38:25.701591+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb",
   "summary": "Daxili İşlər Nazirliyi bayram günlərində yola çıxan vətəndaşlara diqqətli olmağı tövsiyə edib. Qurum təhlükəsizliyin məsuliyyətli davranışdan asılı olduğunu bildirib.",
@@ -6103,6 +6107,36 @@
   "src_name": "",
   "id": "20261230-102752-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-102752-u-r-st.jpg"
+  "image": "posts/20261230-102752-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T06:45:45.125381+00:00",
+  "instagram_id": "18025433993978573",
+  "permalink": ""
+ },
+ {
+  "id": "20261230-104545-u",
+  "kind": "news",
+  "created": "2026-12-30T06:45:45.548036+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) baş direktoru Tedros Adhanom Qebreyesus dünyada yeni pandemiya təhlükəsi barədə xəbərdarlıq edib.\n\nO bildirib ki, dünya növbəti qlobal epidemioloji böhrana hələ də hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIin2s0qDxu2Pn5jy5qpCF9-lF1D7g0AAITH2sbFVqpSdgF_hPeQlxbAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) b",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️ ÜST: Yeni pandemiya istənilən an başlaya bilər\n\n🦠Ümumdünya Səhiyyə Təşkilatının (ÜST) baş direktoru Tedros Adhanom Qe",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
