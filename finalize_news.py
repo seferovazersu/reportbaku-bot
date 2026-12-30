@@ -494,11 +494,11 @@ def build_for(e, pending):
                 cover = VIDEOS_DIR / (rid + ".jpg")
                 if photo:
                     try:
-                        make_cover_image(photo, e["category"], e.get("hook") or e["headline"], str(cover), highlight=e.get("highlight", []), source_note=viewer_credit)
+                        make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []), source_note=viewer_credit)
                         reel["cover"] = cover.name
                     except Exception as ex:
                         print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])
-                if not reel.get("cover") and extract_frame(out, cover, 3):
+                if not reel.get("cover") and extract_frame(out, cover, 0):
                     reel["cover"] = cover.name
                 vid_fid = next((m.get("file_id") for m in e.get("media", []) if m.get("type") == "video" and m.get("file_id")), None)
                 if vid_fid and not e.get("original_audio"):

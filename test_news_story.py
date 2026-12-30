@@ -5,7 +5,6 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 from make_post import set_brand
 from story_news import make_story_image, _story_canvas
-from smart_design import split_portrait_collage
 from build_video import make_cover_image
 
 class NewsStoryTests(unittest.TestCase):
@@ -18,19 +17,16 @@ class NewsStoryTests(unittest.TestCase):
         d.ellipse((525,50,675,200),fill=(202,166,143))
         return im
 
-    def test_story_duo_keeps_both_full_panels(self):
+    def test_story_collage_preserves_original_composition(self):
         src=self.collage()
-        pair=split_portrait_collage(src,soft_separator=True)
-        self.assertIsNotNone(pair)
-        self.assertEqual(sum(x.width for x in pair),src.width)
         out,rects,kind=_story_canvas(src)
-        self.assertEqual(kind,"duo")
+        self.assertEqual(kind,"wide")
         self.assertEqual(out.size,(1080,1920))
-        self.assertEqual(len(rects),2)
-        self.assertGreater(rects[0][2]-rects[0][0],540)
-        self.assertGreater(rects[1][2]-rects[1][0],540)
-        self.assertGreaterEqual(rects[1][1],rects[0][3])
-        self.assertEqual(rects[1][3],1920)
+        self.assertEqual(len(rects),1)
+        x,y,r,b=rects[0]
+        self.assertEqual(r-x,1080)
+        self.assertEqual(out.crop(rects[0]).tobytes(),
+                         src.resize((r-x,b-y),Image.Resampling.LANCZOS).tobytes())
 
     def test_full_vertical_has_no_padded_edges(self):
         src=Image.new("RGB",(108,192),(40,70,120))

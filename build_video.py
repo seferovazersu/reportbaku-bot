@@ -35,7 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
-                          editorial_background, editorial_photo, split_portrait_collage,
+                          editorial_background, editorial_photo,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -344,10 +344,15 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
                                          title_cap(headline,88), 42, 5, 1.12, max_h=310)
     y = 1320 - len(lines)*int(size*1.12)
+    wide_layout=bool(rect and rect[3]<=1100)
+    if wide_layout:
+        y=max(794,min(1074,rect[3]+92))
+        f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
+            title_cap(headline,88),42,5,1.12,max_h=1390-y)
     if rect:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     img = darken(img, ImageChops.lighter(
-        gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.83),
+        gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.22 if wide_layout else 0.83),
         gradient_mask((VW,VH),130,350,0.70,0.0)))
     top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
     img.paste(top,(0,120),top)
@@ -536,7 +541,6 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
     print("  Səs: %.1f san. (%s), video: %.1f san., %d söz" % (speech, model, total, len(script.split())))
     reader, piece_img, last_inset, media_rect = None, None, None, None
-    photo_panels=[]
     video_bg=None
     if inset and inset.get("kind") == "video":
         try:
@@ -556,8 +560,6 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         try:
             src=load_photo(inset["path"])
             piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
-            pair=split_portrait_collage(src)
-            if pair:photo_panels=[editorial_photo(panel,(VW,VH),reel_area(panel.size)) for panel in pair]
         except Exception as e:
             print("  Media hazırlanmadı:",str(e)[:100])
     if reader is None and piece_img is None:
@@ -565,8 +567,6 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             try:
                 src=load_photo(photo)
                 piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
-                pair=split_portrait_collage(src)
-                if pair:photo_panels=[editorial_photo(panel,(VW,VH),reel_area(panel.size)) for panel in pair]
             except Exception:
                 piece_img=None
         if piece_img is None:
@@ -575,23 +575,30 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     footer=reel_footer(source_note)
     footer_y=REEL_FOOTER
     tag_y,head_y=REEL_TAG,REEL_HEAD
+    # Keep intact landscape photographs as wide as possible. Place their
+    # title immediately beneath them, with a separate compact caption band.
+    wide_layout=bool(media_rect and media_rect[3]<=1100)
+    if wide_layout:
+        tag_y=max(730,min(1010,media_rect[3]+28))
+        head_y=tag_y+64
+    title_space=footer_y-40-head_y-(122 if wide_layout else 0)
     max_w=REEL_RIGHT-MARGIN
     probe=ImageDraw.Draw(Image.new("RGB",(10,10)))
     h_words=headline.split()
     hf,hsize,h_lines,h_trunc=fit_block(probe,h_words,"extrabold",max_w,
-                        title_cap(headline,76),38,5,1.10,max_h=footer_y-40-head_y)
+                        title_cap(headline,76),38,5,1.10,max_h=title_space)
     hl=highlight_indices(h_words,highlight)
     layers=[]
     if category:
         tag_layer=Image.new("RGBA",(max_w,52))
         draw_tag(tag_layer,0,0,az_upper(category))
-        layers.append((tag_layer,MARGIN,tag_y,0.08))
+        layers.append((tag_layer,MARGIN,tag_y))
     # Display the full caption if possible; use safe ellipsis if an extreme
     # headline cannot fit. Complete title remains in the Instagram caption.
     headline_layer=Image.new("RGBA",(max_w,len(h_lines)*int(hsize*1.10)+12))
     draw_lines(ImageDraw.Draw(headline_layer),0,0,h_words,h_lines,hf,hsize,1.10,
                lambda i: LIGHT_BLUE if i in hl else (255,255,255),h_trunc)
-    layers.append((headline_layer,MARGIN,head_y,0.12))
+    layers.append((headline_layer,MARGIN,head_y))
     # Captions use the actual narration script; no fabricated transcript for original audio.
     caption_layers=[]
     if growth_digest or (not audio_from and speech>0):
@@ -602,13 +609,12 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     # media is in its own region, so its pixels receive no heavy shading.
     shade_mask=ImageChops.lighter(
         gradient_mask((VW,VH),95,310,0.70,0.0),
-        ImageChops.multiply(gradient_mask((VW,VH),1010,1140,0.0,0.86),
+        ImageChops.multiply(gradient_mask((VW,VH),max(310,tag_y-80),head_y-20,0.0,0.22 if wide_layout else 0.86),
                              gradient_mask((VW,VH),1510,1890,1.0,0.25)))
     shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
     wm_pos,wm_layers=None,None
     wm_font=font(31,"semibold")
-    avoid=[(0,0,VW,300),(0,1020,VW,VH),(REEL_RIGHT,0,VW,VH)]
-    previous_panel=-2
+    avoid=[(0,0,VW,300),(0,tag_y-20,VW,VH),(REEL_RIGHT,0,VW,VH)]
     bar_y=footer_y-15
     bar_w=REEL_RIGHT-MARGIN
 
@@ -647,26 +653,18 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             else:
                 frame=last_inset.copy()
             current_rect=media_rect
-            panel=-1
         else:
-            # A clearly separated two-portrait collage is first shown intact,
-            # then each complete panel is shown at maximum size in turn.
-            panel=-1
-            if photo_panels and total>=5 and t>=1.4:
-                panel=0 if t < 1.4+(total-1.4)/2 else 1
-            if panel>=0:
-                source,current_rect=photo_panels[panel]
-            else:
-                source,current_rect=piece_img,media_rect
-            frame=source.copy()
-        if current_rect and (i==0 or panel!=previous_panel or (reader is not None and i%max(1,2*FPS)==0)):
+            # The original editorial composition is always preserved.
+            # No portrait ranking, automatic split or unrelated cutaway.
+            current_rect=media_rect
+            frame=piece_img.copy()
+        if current_rect and (i==0 or (reader is not None and i%max(1,2*FPS)==0)):
             # Evaluate the real media BEFORE the gradient darkens skin tones.
             wm_pos=watermark_geometry(frame,current_rect,wm_font,avoid)
             wm_layers=None
             if wm_pos:
                 wm_layers=watermark_layers(handle(BRAND["mode"]),wm_font,
                                           (wm_pos[2]-wm_pos[0],wm_pos[3]-wm_pos[1]))
-        previous_panel=panel
         frame.paste(shade_img,(0,0),shade_mask)
         if wm_layers:
             paste_watermark(frame,wm_pos,wm_layers)
@@ -678,17 +676,18 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             try:holiday.foreground(frame,t)
             except Exception:holiday=None
         frame.paste(footer,(0,footer_y),footer)
-        for lay,x,y,ta in layers:
-            paste_fade(frame,lay,x,y,clamp((t-ta)/0.25),rise=0)
+        # The very first encoded frame is an informative news cover.
+        # Do not fade in the category or title.
+        for lay,x,y in layers:
+            frame.paste(lay,(x,y),lay)
         if caption_layers and t>=lead:
             while cap_index<len(caption_layers) and t>=caption_layers[cap_index][1]:
                 cap_index+=1
             if cap_index<len(caption_layers):
                 start,end,layer=caption_layers[cap_index]
                 if start<=t<end:
-                    # Below wide media, above the headline; portrait content
-                    # may be overlaid only in this reserved lower band.
-                    cy=1505 if current_rect and current_rect[3]>1010 else REEL_TAG-layer.height-12
+                    # Wide media: subtitle below headline; portrait: reserved lower band.
+                    cy=footer_y-23-layer.height if wide_layout else (1505 if current_rect and current_rect[3]>1010 else REEL_TAG-layer.height-12)
                     paste_fade(frame,layer,MARGIN,cy,clamp((t-start)/0.08),rise=0)
         d=ImageDraw.Draw(frame)
         d.rectangle([MARGIN,bar_y,MARGIN+bar_w,bar_y+5],fill=(30,46,80))
