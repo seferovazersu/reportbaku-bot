@@ -319,6 +319,12 @@ def handle_bridge_message(m, pending, by_id, touched):
     """Only authenticated private bot-to-bot envelopes; never a publish action."""
     if not ND_ENABLED or not TG_CHAT.isdigit() or not from_expected_bot(m, ND_TOKEN, TG_TOKEN):
         return False
+    from control_state import PREFIX as CONTROL_PREFIX
+    if str(m.get("text") or "").startswith(CONTROL_PREFIX):
+        import sys
+        from control_bridge import receive
+        receive(sys.modules[__name__],m,pending,by_id,touched)
+        return True
     from growth_payload import PREFIX as GROWTH_PREFIX, enabled as growth_enabled, decode as decode_growth, create_entry
     if str(m.get("text") or "").startswith(GROWTH_PREFIX):
         if not growth_enabled():
@@ -447,7 +453,7 @@ def handle_message(m, pending, by_id, touched):
         by_id[entry["id"]] = entry
         touched["current"] = entry
     else:
-        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source") and not p.get("trend_source")]
+        waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source") and not p.get("trend_source") and not p.get("control_entry")]
         entry = touched.get("current")
         if entry is not None and (entry.get("trend_source") or not (entry.get("custom") or len(waiting) == 1)):
             entry = None                      # bir neçə xəbər gözləyirsə, yalnız Reply ilə əlaqələndirilir
@@ -493,7 +499,7 @@ def ask_account(e):
                  e["raw_text"][:1600] + "\n\n" + VIEWER_SOURCE +
                  "\n🏷 Hansı səhifə üçün hazırlayaq? Instagram-da hələ yayımlanmayıb.")
     sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb), "text": label})
-    if e.get("viewer_source") and isinstance(sent, dict) and sent.get("message_id"):
+    if (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
         e["card_id"] = sent["message_id"]
 
 
@@ -540,6 +546,9 @@ def send_touch_messages(touched):
         vids = sum(1 for m in e["media"] if m["type"] == "video")
         nph = sum(1 for m in e["media"] if m["type"] == "photo")
         rows = kb_rows(e["id"], vids, nph)
+        if e.get("control_reel"):
+            rows=[[{"text":"🎬 Reels · səs seç","callback_data":"reelq:"+e["id"]}],
+                  [{"text":"❌ Ləğv et","callback_data":"del:"+e["id"]}]]
         head = "📝 Sizin xəbəriniz qəbul edildi:\n\n%s\n\n" % e["raw_text"][:400] if (e.get("custom") and not e.get("card_sent")) else ""
         if e.get("viewer_source"):
             head = "📩 İzləyici xəbəri | " + e["id"] + "\n" + e.get("raw_text", "")[:400] + "\n" + VIEWER_SOURCE + "\n\n"
@@ -547,12 +556,12 @@ def send_touch_messages(touched):
         try:
             sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps({"inline_keyboard": rows}),
                                "text": head + "📎 %d fayl (%d video) əlavə olundu. Seçin:" % (n, vids)})
-            if e.get("viewer_source") and isinstance(sent, dict) and sent.get("message_id"):
+            if (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
                 e["card_id"] = sent["message_id"]
-            elif e.get("viewer_source"):
+            elif (e.get("viewer_source") or e.get("control_entry")):
                 e["card_sent"] = False
         except ApiError as ex:
-            if e.get("viewer_source"):
+            if (e.get("viewer_source") or e.get("control_entry")):
                 e["card_sent"] = False
             print("  Düymə mesajı göndərilmədi:", str(ex)[:100])
 
@@ -1168,10 +1177,10 @@ def main():
     if not updates:
         if ND_ENABLED and PENDING_FILE.exists():
             pending = safe_load_pending(PENDING_FILE)
-            missing = {x["id"]: x for x in pending if (x.get("viewer_source") or x.get("trend_source"))
+            missing = {x["id"]: x for x in pending if (x.get("viewer_source") or x.get("trend_source") or x.get("control_entry"))
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
-            if any(x.get("growth") and x.get("status")=="building" for x in pending):
+            if any((x.get("growth") or x.get("control_entry")) and x.get("status")=="building" for x in pending):
                 out=os.environ.get("GITHUB_OUTPUT")
                 if out:
                     with open(out,"a") as f:f.write("has_work=true\n")
@@ -1234,6 +1243,11 @@ def main():
             finish_message(cq, "ℹ️ Bu post artıq emal olunub (%s)" % post["status"])
             continue
 
+        if action == "ccstyle":
+            from control_bridge import change_style
+            import sys
+            change_style(sys.modules[__name__],cq,post,pending,by_id)
+            continue
         if action == "del":
             post["status"] = "cancelled"
             save(pending)

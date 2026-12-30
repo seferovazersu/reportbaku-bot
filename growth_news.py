@@ -59,6 +59,9 @@ def digest_data(brand, rows=None, now=None):
     return make(brand,"digest",title,items,source,now.timestamp())
 
 def send_card(N,p):
+    from control_state import override
+    if p["kind"]=="story" and override("story") is False:
+        N.send(int(N.ADMIN),"Story köməkçisi söndürülüb.");return
     text,mac=card_text(p,N.TOKEN,N.ADMIN)
     return N.api("sendMessage",chat_id=int(N.ADMIN),text=text,link_preview_options={"is_disabled":True},
                  reply_markup={"inline_keyboard":[[{"text":"✅ Əsas botda hazırla","callback_data":"gr1:prepare:"+mac}],
@@ -148,6 +151,8 @@ def callback(N,q):
     m=q.get("message") or {}; chat=m.get("chat") or {}
     if chat.get("type")!="private" or str(chat.get("id"))!=N.ADMIN:return
     action=str(q.get("data","")).removeprefix("gr1:")
+    from control_state import override
+    if action in ("viral","trendviral") and override("viral") is False:return
     admin=int(N.ADMIN)
     try:
         if action=="menu": menu(N);return
@@ -157,6 +162,7 @@ def callback(N,q):
         if ":" in action:
             verb,mac=action.split(":",1)
             p,expected=read_card(m,N.TOKEN,N.ADMIN)
+            if p["kind"]=="story" and override("story") is False:raise BridgeError("Story köməkçisi söndürülüb.")
             if not hmac.compare_digest(mac,expected) or verb not in ("prepare","skip"):
                 raise BridgeError("Düymə etibarsızdır.")
             key=m["message_id"]
@@ -183,6 +189,8 @@ def daily():
     # Only send daily draft cards; no update polling, no state changes/publication.
     import news_desk as N
     if not enabled():return
+    from control_state import enabled as cc_enabled, preference
+    if cc_enabled() and os.getenv("GITHUB_EVENT_NAME")=="schedule" and not preference("daily"):return
     if not N.ADMIN.isdigit() or not N.USERNAME or N.USERNAME=="report_baku_approve_bot":raise ValueError("Admin/bot configuration missing")
     me=N.api("getMe");chat=N.api("getChat",chat_id=int(N.ADMIN))
     if str(me.get("username","")).lower()!=N.USERNAME or chat.get("type")!="private" or str(chat.get("id"))!=N.ADMIN:raise ValueError("Bot or admin mismatch")
