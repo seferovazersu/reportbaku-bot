@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 64,
+  "count": 65,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -7716,14 +7716,14 @@
  },
  {
   "created": "2026-12-30T17:02:25.562660+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb",
   "summary": "BTV-nin baş redaktoru Mais Ağayev vəzifəsindən istefa etdiyini bəyan edib. O, əməkhaqlarının uzun müddət verilmədiyini və rəhbərliyin məsələyə laqeyd yanaşdığını qeyd edib.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb\n\nBTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BTV #MaisAğayev #Media #İstefa",
+  "caption": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb\n\nBTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1049\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BTV #MaisAğayev #Media #İstefa",
   "tg_caption": "BTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.",
   "custom_source": "",
   "account": "rb",
@@ -7740,11 +7740,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-210009-u-r.jpg"
+  "cover": "20261230-210009-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1049",
+  "published_at": "2026-12-30T17:04:21.479368+00:00",
+  "instagram_id": "18139821871789106",
+  "permalink": "https://www.instagram.com/reel/DhlJS-utIUc/"
  },
  {
   "created": "2026-12-30T17:02:25.562660+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb",
   "summary": "BTV-nin baş redaktoru Mais Ağayev vəzifəsindən istefa etdiyini bəyan edib. O, əməkhaqlarının uzun müddət verilmədiyini və rəhbərliyin məsələyə laqeyd yanaşdığını qeyd edib.",
@@ -7759,6 +7764,36 @@
   "src_name": "",
   "id": "20261230-210009-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-210009-u-r-st.jpg"
+  "image": "posts/20261230-210009-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T17:04:31.364339+00:00",
+  "instagram_id": "18114277277631897",
+  "permalink": ""
+ },
+ {
+  "id": "20261230-210344-u",
+  "kind": "news",
+  "created": "2026-12-30T17:03:44.476286+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIi8ms1A-yl9vmVHocukcG5cE9-RLKsAAITsgACFVqpSUNeh4KdiOcmPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
