@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 59,
+  "count": 60,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6603,14 +6603,14 @@
  },
  {
   "created": "2026-12-30T10:59:37.342382+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə",
   "summary": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə\n\n🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə\n\n🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1044\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
   "custom_source": "",
   "account": "rb",
@@ -6627,11 +6627,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-145742-u-r.jpg"
+  "cover": "20261230-145742-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1044",
+  "published_at": "2026-12-30T11:08:49.683618+00:00",
+  "instagram_id": "18048319082839686",
+  "permalink": "https://www.instagram.com/reel/DhkgmwQN2wM/"
  },
  {
   "created": "2026-12-30T10:59:37.342382+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə",
   "summary": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
@@ -6646,6 +6651,10 @@
   "src_name": "",
   "id": "20261230-145742-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-145742-u-r-st.jpg"
+  "image": "posts/20261230-145742-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T11:09:00.764179+00:00",
+  "instagram_id": "18120618962135821",
+  "permalink": ""
  }
 ]
