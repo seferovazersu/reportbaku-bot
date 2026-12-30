@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 54,
+  "count": 55,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6181,14 +6181,14 @@
  },
  {
   "created": "2026-12-30T06:49:10.496441+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq",
   "summary": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bəşəriyyəti başqa bir pandemiya riski barədə xəbərdar edib. Onun sözlərinə görə, dünya qarşıdakı qlobal böhrana qarşı hələlik hazırlıqlı deyil.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq\n\n⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #pandemiya #təhlükə",
+  "caption": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq\n\n⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1034\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #sağlamlıq #ÜST #pandemiya #təhlükə",
   "tg_caption": "⚡️ ÜST: Növbəti pandemiya hər an başlamaq ehtimalına malikdir\n\n🦠Dünya Səhiyyə Təşkilatının (ÜST) rəhbəri Tedros Adhanom Qebreyesus qlobal miqyasda yeni pandemiya riski ilə bağlı xəbərdarlıq səsləndirib.\n\nOnun sözlərinə görə, bəşəriyyət hələ də növbəti qlobal epidemiya böhranını qarşılamağa hazır deyil.\n\n“Məsələ növbəti pandemiyanın baş verib-verməyəcəyində deyil, nə vaxt baş verəcəyindədir. Yeni pandemiya istənilən an başlaya bilər”, – deyə ÜST rəhbəri vurğulayıb.",
   "custom_source": "",
   "account": "rb",
@@ -6205,11 +6205,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-104545-u-r.jpg"
+  "cover": "20261230-104545-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1034",
+  "published_at": "2026-12-30T06:53:19.103827+00:00",
+  "instagram_id": "18663680551020329",
+  "permalink": "https://www.instagram.com/reel/DhkDXayh9Nt/"
  },
  {
   "created": "2026-12-30T06:49:10.496441+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SAĞLAMLIQ",
   "headline": "ÜST-dən yeni pandemiya təhlükəsi ilə bağlı xəbərdarlıq",
   "summary": "Ümumdünya Səhiyyə Təşkilatının rəhbəri bəşəriyyəti başqa bir pandemiya riski barədə xəbərdar edib. Onun sözlərinə görə, dünya qarşıdakı qlobal böhrana qarşı hələlik hazırlıqlı deyil.",
@@ -6224,6 +6229,36 @@
   "src_name": "",
   "id": "20261230-104545-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-104545-u-r-st.jpg"
+  "image": "posts/20261230-104545-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T06:53:31.462316+00:00",
+  "instagram_id": "18117808553271227",
+  "permalink": ""
+ },
+ {
+  "id": "20261230-105331-u",
+  "kind": "news",
+  "created": "2026-12-30T06:53:31.964443+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı xəttində hərəkət edən qatarda texniki nasazlıq ehtimalı ilə əlaqədar baxış keçirilib.\n\n“Bakı Metropoliteni” QSC-dən AZƏRTAC-a bildirilib ki, “Sahil” stansiyasından “İçərişəhər” istiqamətində hərəkət edən qatarda texniki baxışın keçirilməsi zərurəti yaranıb. Müvafiq yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.\n\nQeyd olunan müddətdə Qırmızı xətt üzrə qatarların hərəkətində müvafiq tənzimləmə tədbirləri həyata keçirilib. M2 – Yaşıl və M3 – Bənövşəyi xətlərdə isə qatarların hərəkəti qrafikə uyğun normal qaydada davam etdirilib.\n\nBakı Metropoliteni yaranmış vəziyyətlə əlaqədar sərnişinlərə anlayış göstərdikləri üçün təşəkkür edib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIiqms0qe2dt1ATa2d60HOUtx3nXFCCAAIdH2sbFVqpSQg2ryg4EXCUAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
