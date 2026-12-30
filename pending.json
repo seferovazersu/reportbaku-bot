@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 69,
+  "count": 70,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -8505,7 +8505,7 @@
  },
  {
   "created": "2026-12-30T21:12:27.232461+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulda hərəkətdə olan kommersiya avtomobili yanıb",
   "summary": "İstanbulun Çekmeköy rayonunda hərəkətdə olan kommersiya avtomobili alışıb. Sürücü maşından düşdükdən sonra nəqliyyat vasitəsi hərəkət edərək park edilmiş avtomobilə çırpılıb.",
@@ -8514,7 +8514,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İstanbulda hərəkətdə olan kommersiya avtomobili yanıb\n\nİstanbulun Çekmeköy rayonunda hərəkətdə olarkən od tutub yanmağa başlayan kommersiya tipli nəqliyyat vasitəsi sürücüsü bayıra çıxdıqdan sonra hərəkətini davam etdirərək park edilən bir minik avtomobilinə çırpılıb. Yanğın nəticəsində sözügedən avtomobil yararsız hala düşüb, alovun keçdiyi digər 3 minik maşınında isə zərər yaranıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Çekmeköy #yanğın #avtomobil",
+  "caption": "İstanbulda hərəkətdə olan kommersiya avtomobili yanıb\n\nİstanbulun Çekmeköy rayonunda hərəkətdə olarkən od tutub yanmağa başlayan kommersiya tipli nəqliyyat vasitəsi sürücüsü bayıra çıxdıqdan sonra hərəkətini davam etdirərək park edilən bir minik avtomobilinə çırpılıb. Yanğın nəticəsində sözügedən avtomobil yararsız hala düşüb, alovun keçdiyi digər 3 minik maşınında isə zərər yaranıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1054\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İstanbul #Çekmeköy #yanğın #avtomobil",
   "tg_caption": "İstanbulun Çekmeköy rayonunda hərəkətdə olarkən od tutub yanmağa başlayan kommersiya tipli nəqliyyat vasitəsi sürücüsü bayıra çıxdıqdan sonra hərəkətini davam etdirərək park edilən bir minik avtomobilinə çırpılıb. Yanğın nəticəsində sözügedən avtomobil yararsız hala düşüb, alovun keçdiyi digər 3 minik maşınında isə zərər yaranıb.",
   "custom_source": "",
   "show_source": false,
@@ -8534,11 +8534,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-011115-u-3cb42146-r.jpg"
+  "cover": "20261231-011115-u-3cb42146-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1054",
+  "published_at": "2026-12-30T21:16:53.045822+00:00",
+  "instagram_id": "18186172597438708",
+  "permalink": "https://www.instagram.com/reel/DhlmLs8IdkO/"
  },
  {
   "created": "2026-12-30T21:12:27.232461+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İstanbulda hərəkətdə olan kommersiya avtomobili yanıb",
   "summary": "İstanbulun Çekmeköy rayonunda hərəkətdə olan kommersiya avtomobili alışıb. Sürücü maşından düşdükdən sonra nəqliyyat vasitəsi hərəkət edərək park edilmiş avtomobilə çırpılıb.",
@@ -8558,6 +8563,10 @@
   "src_name": "",
   "id": "20261231-011115-u-3cb42146-r-st",
   "kind": "story",
-  "image": "posts/20261231-011115-u-3cb42146-r-st.jpg"
+  "image": "posts/20261231-011115-u-3cb42146-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T21:17:07.461827+00:00",
+  "instagram_id": "17919664011566712",
+  "permalink": ""
  }
 ]
