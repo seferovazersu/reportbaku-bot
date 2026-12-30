@@ -238,10 +238,8 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -6027,28 +6025,84 @@
   "id": "20261230-102752-u",
   "kind": "news",
   "created": "2026-12-30T06:27:52.327087+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIimGs0pDdk4wABppvfP2wtxJT9pNDywAACwa4AAhVaqUnQVdKjtbMdgT0E",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "YOL",
+  "headline": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb",
+  "summary": "Daxili İşlər Nazirliyi bayram günlərində yola çıxan vətəndaşlara diqqətli olmağı tövsiyə edib. Qurum təhlükəsizliyin məsuliyyətli davranışdan asılı olduğunu bildirib.",
+  "caption_text": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.",
+  "voiceover": "Daxili İşlər Nazirliyi bayram günlərində təhlükəsizliklə bağlı video yayımlayıb. Qurum yola çıxarkən diqqətli olmağa çağırıb. Bildirilib ki, bayram sevincinin yarımçıq qalmaması üçün təhlükəsizlik ilk növbədə məsuliyyətli davranışdan asılıdır.",
+  "hashtags": [
+   "#DİN",
+   "#YolPolisi",
+   "#Təhlükəsizlik",
+   "#Bayram",
+   "#ReportBaku"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaş",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "bayram"
+  ],
   "source_note": "",
   "source_title": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımı",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-30T06:38:25.701591+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb",
+  "summary": "Daxili İşlər Nazirliyi bayram günlərində yola çıxan vətəndaşlara diqqətli olmağı tövsiyə edib. Qurum təhlükəsizliyin məsuliyyətli davranışdan asılı olduğunu bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb\n\nDaxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #DİN #YolPolisi #Təhlükəsizlik #Bayram",
+  "tg_caption": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-102752-u-r",
+  "kind": "reel",
+  "video": "20261230-102752-u-r.mp4",
+  "voiceover": "Daxili İşlər Nazirliyi bayram günlərində təhlükəsizliklə bağlı video yayımlayıb. Qurum yola çıxarkən diqqətli olmağa çağırıb. Bildirilib ki, bayram sevincinin yarımçıq qalmaması üçün təhlükəsizlik ilk növbədə məsuliyyətli davranışdan asılıdır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIimGs0pDdk4wABppvfP2wtxJT9pNDywAACwa4AAhVaqUnQVdKjtbMdgT0E",
+    "type": "video"
+   }
+  ],
+  "cover": "20261230-102752-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T06:38:25.701591+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb",
+  "summary": "Daxili İşlər Nazirliyi bayram günlərində yola çıxan vətəndaşlara diqqətli olmağı tövsiyə edib. Qurum təhlükəsizliyin məsuliyyətli davranışdan asılı olduğunu bildirib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "DİN bayram günlərində təhlükəsizliklə bağlı video yayımlayıb\n\nDaxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #DİN #YolPolisi #Təhlükəsizlik #Bayram",
+  "tg_caption": "Daxili İşlər Nazirliyi xüsusi ilə  bayram günlərində daha diqqətli olmaq üçün video paylaşım edib. Bayramlar doğmalarımıza qovuşduğumuz, ailəmizlə bir araya gəldiyimiz ən özəl günlərdir. \n\n⚠️ Bayram sevinciniz yarımçıq qalmasın deyə yola çıxarkən unutmayın: təhlükəsizliyimiz ilk növbədə öz məsuliyyətli davranışımızdan asılıdır.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-102752-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-102752-u-r-st.jpg"
  }
 ]
