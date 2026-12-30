@@ -8478,14 +8478,18 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9052,
+  "card_id": 9053,
   "manual_card_ids": [
    9051,
-   9052
+   9052,
+   9053
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
