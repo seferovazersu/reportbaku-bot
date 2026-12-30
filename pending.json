@@ -8044,7 +8044,7 @@
   "id": "20261230-225824-u",
   "kind": "news",
   "created": "2026-12-30T18:58:24.786717+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "Tovuz rayonunda it hücumuna məruz qalan şəxs xəstəxanaya yerləşdirilib\n\nHadisə rayonun Azaflı kəndində baş verib.\n\nBelə ki, kənd sakini, 1994-cü il təvəllüdlü C.Quliyev itin hücumuna məruz qalaraq xəsarət alıb.\n\nYaralı xəstəxanaya çatdırılıb və ona zəruri tibbi yardım göstərilib. Vəziyyətinin orta ağır olduğu bildirilir.",
   "media": [
@@ -8066,6 +8066,8 @@
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": true,
+  "want_reel": false
  }
 ]
