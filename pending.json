@@ -7674,5 +7674,31 @@
   "id": "20261230-201107-u-r-st",
   "kind": "story",
   "image": "posts/20261230-201107-u-r-st.jpg"
+ },
+ {
+  "id": "20261230-210009-u",
+  "kind": "news",
+  "created": "2026-12-30T17:00:09.148986+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərinə görə, son üç ay ərzində kanal əməkdaşlarının əməkhaqlarının ödənilməsində ciddi gecikmələr yaranıb. O bildirib ki, bəzi əməkdaşlar iki, digərləri isə üç aydır maaş ala bilmirlər.\n\nBaş redaktor yaranmış vəziyyətlə bağlı dəfələrlə kanalın fəaliyyətinə faktiki rəhbərlik edən Sahil İmanova müraciət etdiyini, lakin problemin həll olunmadığını qeyd edib.\n\nMais Ağayev vəzifəsindən ayrıldığını və bundan sonra BTV-nin idarəetməsi və gələcək fəaliyyəti ilə bağlı məsuliyyət daşımadığını bildirib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjGGs1NtFpXGLUM6uMydcXkVZzFTTXAAIwI2sbFVqxSY61L_YeFOekAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərin",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərinə görə, son üç ay ərzində kana",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
