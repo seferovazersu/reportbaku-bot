@@ -1,43 +1,42 @@
 [
   {
+    "source": "Minval.az",
+    "title": "Буданов объяснил, зачем Украине продолжать переговоры с Россией",
+    "snippet": "Переговоры между Украиной и Россией нельзя считать формальностью, поскольку именно они остаются необходимым шагом на пути к завершению войны, заявил глава Офиса президента (ОП) Украины...",
+    "needs_fulltext": false,
+    "link": "https://minval.az/news/124569451",
+    "published": "2026-12-29T20:59:46+00:00"
+  },
+  {
+    "source": "Xəzər Xəbər",
+    "title": "Balaxanıdakı 69 nömrəli məktəbdə şagirdlərdən pul yığılır? - VİDEO",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://xezerxeber.az/az/veb-tv/balaxanidaki-69-nomreli-mektebde-sagirdlerden-pul-yigilir-vi-deo",
+    "published": "2026-12-29T17:00:00+00:00"
+  },
+  {
     "source": "APA",
-    "title": "ƏƏSMN: Əmək Məcəlləsində yeni dəyişikliklər işçilərin əməyinin dəyərinin qorunmasına xidmət edir",
+    "title": "“Bitcoin”in qiyməti 48 min dollardan aşağı düşüb",
     "snippet": "",
     "needs_fulltext": true,
-    "link": "https://apa.az/social/eesmn-emek-mecellesinde-yeni-deyisiklikler-iscilerin-emeyinin-deyerinin-qorunmasina-xidmet-edir-1027257",
-    "published": "2026-12-29T13:20:52+00:00"
+    "link": "https://apa.az/cryptocurrency/bitcoinin-qiymeti-48-min-dollardan-asagi-dusub-1027408",
+    "published": "2026-12-30T04:16:29+00:00"
   },
   {
-    "image_url": "https://cdn4.telesco.pe/file/HxVOz2B0UByMvWbqk23l0sGTkC_JAZRcpZK3sH4T-Py_6SgVmk9XfOFzRrKAkVdv4xaGI6fWlt1esnkxCKdcqHaxxtABZXx6Ze1vBi67vzYypkz2hX1fHAv7CYLjEEOiLqWKVzatpWdZJGpn_zwHOr6fIE6t0JTSgRX54dR6Q2pjgXU640tCnQoKchJSeQTrOhTNdyPLufyPUkE1piig84kuSk8cxcng74bD8g1zjc71Yu9kZ0BRs8jpt5ZzdGtS2U3gqMRdhLTSMSaaBSNgiTXUWpqDP5JlleinqXe2RASHe8OddXQ8HKCKOBSVU1xyVBgnZRqsX6KUyACbZik_Tw.jpg",
-    "source": "Daxili İşlər Nazirliyi",
-    "title": "🚔 ✈️ Bayram ərəfəsində xarici ölkələrə səfər edən vətəndaşlarımızın, eləcə də ölkəmizə gələn turistlərin təhlükəsiz gediş-gəlişi hava limanında polis tərəfindən",
-    "snippet": "🚔 ✈️ Bayram ərəfəsində xarici ölkələrə səfər edən vətəndaşlarımızın, eləcə də ölkəmizə gələn turistlərin təhlükəsiz gediş-gəlişi hava limanında polis tərəfindən təmin edilir.",
+    "source": "Qafqazinfo",
+    "title": "Nərimanovda FHN tərəfindən bağlanan obyektlərin sahibkarları narazıdır",
+    "snippet": "",
+    "needs_fulltext": true,
+    "link": "https://www.qafqazinfo.az/news/detail/nerimanovda-fhn-terefinden-baglanan-obyektlerin-sahibkarlari-narazidir-fotolar-533465",
+    "published": "2026-12-30T04:00:00+00:00"
+  },
+  {
+    "source": "Haqqin.az",
+    "title": "Взрывы в Киеве: Россия атакует баллистическими ракетами",
+    "snippet": "В ночь на 30 декабря Россия атакует Киев баллистическими ракетами. В городе слышны взрывы, пишут украинские СМИ. Мэр Киева Виталий Кличко сообщил в соцсетях, что «в Днепровском районе — по...",
     "needs_fulltext": false,
-    "link": "https://t.me/polisazerbaycan/7342",
-    "published": "2026-12-29T15:46:47+00:00"
-  },
-  {
-    "source": "Sia.az",
-    "title": "\"Yuventus\" türkiyəli futbolçuya qiymət qoydu -120 milyon avro!",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://sia.az/az/news/sport/1383804.html",
-    "published": "2026-12-29T18:32:00+00:00"
-  },
-  {
-    "source": "Publika",
-    "title": "\"Qızıl pasport\"ın qiyməti 500 min dollara qaldırıldı",
-    "snippet": "",
-    "needs_fulltext": true,
-    "link": "https://publika.az/news/dunya/655446.html",
-    "published": "2026-12-29T19:00:00+00:00"
-  },
-  {
-    "source": "Baku TV",
-    "title": "Bakıda saxta yol-nəqliyyat hadisələri təşkil edənlərin əməlləri üzə çıxdı - Baku TV CANLI",
-    "snippet": "Baku TV – Azərbaycan xəbərləri, son xəbərlər, son dəqiqə xəbərləri və gündəmin ən aktual hadisələri.",
-    "needs_fulltext": false,
-    "link": "https://baku.tv/hadise/bakida-saxta-yol-neqliyyat-hadiseleri-teskil-edenlerin-emelleri-uze-cixdi-baku-tv-canli",
-    "published": "2026-12-29T11:51:34+00:00"
+    "link": "https://haqqin.az/newsarchive/402676",
+    "published": "2026-12-29T22:44:00+00:00"
   }
 ]
