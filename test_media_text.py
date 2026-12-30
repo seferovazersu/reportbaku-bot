@@ -156,7 +156,7 @@ class OCRTests(unittest.TestCase):
             path=Path(tmp)/"photo.jpg";Image.new("RGB",(500,600),"white").save(path)
             media=[{"type":"photo","file":str(path)}]
             def response(txt,uncertain):
-                return io.BytesIO(json.dumps({"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":json.dumps({"text":txt,"uncertain":uncertain})}]}}]}).encode())
+                return io.BytesIO(json.dumps({"candidates":[{"finishReason":"STOP","content":{"parts":[{"text":json.dumps({"text":txt,"uncertain":uncertain,"excluded_comments":[]})}]}}]}).encode())
             with patch("process_news.API_KEY","test"),patch("media_text.urllib.request.urlopen",return_value=response("Müğənni yeni layihə təqdim edib.",False)) as api:
                 self.assertEqual(M.recognize(media),"Müğənni yeni layihə təqdim edib.")
                 api.assert_called_once()

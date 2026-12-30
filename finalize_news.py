@@ -319,6 +319,29 @@ def download_media(e):
         m["file"] = str(path)
 
 
+
+def render_media_path(m, src, warn=True):
+    """Rendering copy only: keep Telegram source IDs/files intact for rebuilds."""
+    from media_text import clean_video_edges, valid_crop
+    if m.get("type") != "video" or not valid_crop(m.get("overlay_crop")):
+        return str(src)
+    try:
+        return clean_video_edges(src, m["overlay_crop"])
+    except Exception:
+        if warn:
+            notify("⚠️ Videonun kənar yazıları təmizlənmədi. Orijinal görüntü saxlanıldı; önizləməni yoxlayın.")
+        return str(src)
+
+
+def rendering_media(e):
+    rendered=[]
+    for m in e.get("media", []):
+        item=dict(m)
+        if item.get("file") and Path(item["file"]).is_file():
+            item["file"]=render_media_path(item,item["file"])
+        rendered.append(item)
+    return rendered
+
 def _pick_voice(seed):
     """Hər Reels üçün işləyən səslərdən biri (ID-yə görə sabit, müxtəlif səslər)."""
     import hashlib
@@ -347,8 +370,9 @@ def build_for(e, pending):
         if e.get("force_category"):
             e["category"] = e["force_category"]
 
-    photos = [m["file"] for m in e.get("media", []) if m["type"] == "photo" and Path(m["file"]).exists()]
-    videos = [m["file"] for m in e.get("media", []) if m["type"] == "video" and Path(m["file"]).exists()]
+    render_media = rendering_media(e)
+    photos = [m["file"] for m in render_media if m["type"] == "photo" and Path(m["file"]).exists()]
+    videos = [m["file"] for m in render_media if m["type"] == "video" and Path(m["file"]).exists()]
     if e.get("media") and not (photos or videos):
         raise RuntimeError("Göndərdiyiniz media yüklənmədi, yenidən göndərin")
     photo = photos[0] if photos else None
@@ -460,7 +484,7 @@ def build_for(e, pending):
             rid = base + "-r"
             out = VIDEOS_DIR / (rid + ".mp4")
             inset = None
-            ordered = [(m["file"], m["type"]) for m in e.get("media", []) if m.get("file") and Path(m["file"]).exists()]
+            ordered = [(m["file"], m["type"]) for m in render_media if m.get("file") and Path(m["file"]).exists()]
             mont = INCOMING / e["id"] / "montage.mp4"
             if e.get("original_audio") and video:
                 inset = {"path": video, "kind": "video", "credit": "", "keyword": "xəbərin videosu"}
@@ -510,7 +534,7 @@ def build_for(e, pending):
                     notify("⚠️ Reels hazırlanmadı: %s" % ((_BV2.TTS_LAST_ERROR or "səs xətası")[:200]))
             else:
                 reel = dict(entry_common, id=rid, kind="reel", video=out.name, voiceover=e.get("voiceover", ""), mood=e.get("mood", "neytral"))
-                reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"]} for m in e.get("media", []) if m.get("file_id")]
+                reel["media_fids"] = [{"file_id": m["file_id"], "type": m["type"], **({"overlay_crop": m["overlay_crop"]} if m.get("overlay_crop") else {})} for m in e.get("media", []) if m.get("file_id")]
                 cover = VIDEOS_DIR / (rid + ".jpg")
                 if photo:
                     try:
@@ -588,6 +612,8 @@ def rebuild_original(r, pending):
         raise RuntimeError("Video Telegram-dan alınmadı (20 MB-dan böyük ola bilər)")
     src = folder / "src.mp4"
     src.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
+    info_m = next((m for m in r.get("media_fids", []) if m.get("file_id")==r.get("src_video_file_id")), {})
+    src = Path(render_media_path(info_m,src))
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
@@ -627,7 +653,7 @@ def rebuild_voice(r, pending):
         ext = os.path.splitext(info["file_path"])[1] or (".jpg" if m["type"] == "photo" else ".mp4")
         path = folder / ("%d%s" % (n, ext))
         path.write_bytes(data)
-        ordered.append((str(path), m["type"]))
+        ordered.append((render_media_path(m,path), m["type"]))
     inset = None
     if len(ordered) >= 2:
         mont = folder / "montage.mp4"
@@ -670,7 +696,7 @@ def rebuild_mode(r, pending):
         ext = os.path.splitext(info["file_path"])[1] or (".jpg" if m["type"] == "photo" else ".mp4")
         path = folder / ("%d%s" % (n, ext))
         path.write_bytes(requests.get("https://api.telegram.org/file/bot%s/%s" % (TG_TOKEN, info["file_path"]), timeout=180).content)
-        ordered.append((str(path), m["type"]))
+        ordered.append((render_media_path(m,path), m["type"]))
     if not ordered:
         raise RuntimeError("Video Telegram-dan alınmadı (20 MB-dan böyük ola bilər)")
     src = folder / "src.mp4"
@@ -736,6 +762,9 @@ def read_media_draft(e):
     problem=None
     try:
         download_media(e)
+        for m in e.get("media", []):
+            m.pop("overlay_crop",None)
+            m.pop("overlay_status",None)
         raw=recognize(e.get("media",[]))
         e["raw_text"]=raw
         e["headline"]=raw.splitlines()[0][:90]
@@ -745,7 +774,12 @@ def read_media_draft(e):
         e["text_mode"]="ocr"
         e.pop("await_manual_text",None)
         # OCR is untrusted text, not a factual verification.
-        notify("📖 Görüntüdən oxunan mətni yoxlayın. Videonun seçilmiş kadrları oxunur; bütün kadr və danışıq yoxlanılmır. Faktları təsdiqləyin.")
+        notify("📖 Yalnız paylaşımın orijinal yazısı oxundu; izləyici şərhləri xəbər mətni deyil. Seçilmiş kadrlar əsasında nəticəni yoxlayın.")
+        statuses=[m.get("overlay_status","unknown") for m in e.get("media",[]) if m.get("type")=="video"]
+        if "edge" in statuses:
+            notify("✂️ Təhlükəsiz görünən kənar yazı zolaqları önizləmədə kəsiləcək. Yazıların tamam silindiyini və kadrın qorunduğunu yoxlayın.")
+        if any(x in ("unsafe","unknown") for x in statuses):
+            notify("⚠️ Bəzi videolarda yazılar kadrın ortasında, vacib görüntünün üstündə və ya qeyri-müəyyəndir. Onları silərkən orijinal görüntü itə bilər. Həmin video dəyişdirilməyəcək; yazısız orijinalı varsa göndərin.")
     except Exception as ex:
         e.pop("text_mode",None)
         e.pop("ocr_done",None)
