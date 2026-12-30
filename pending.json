@@ -238,10 +238,8 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -7169,28 +7167,82 @@
   "id": "20261230-171619-u",
   "kind": "news",
   "created": "2026-12-30T13:16:19.065516+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIi8ms1A-yl9vmVHocukcG5cE9-RLKsAAITsgACFVqpSUNeh4KdiOcmPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb",
+  "summary": "Paytaxtın dəmiryol vağzalında əlilliyi olan şəxslərin gediş-gəlişi üçün lazımi şərait yaradılıb. Sərnişinlərin sərbəst hərəkəti istiqamətində əlverişli şərtlər təmin olunub.",
+  "caption_text": "Bakı Dəmiryol Vağzalında fiziki məhdudiyyətli sərnişinlər üçün hərtərəfli inklüziv şərait qurulub. Kompleksin ərazisində həmin qrupdan olan insanların rahatlığı və sərbəst hərəkət etməsi üچün zəruri imkanlar yaradılıb.",
+  "voiceover": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün hərtərəfli inklüziv şərait formalaşdırılıb. Vağzalətrafı ərazidə vətəndaşların sərbəst gediş-gəlişi üçün lazım olan şərtlər təmin olunub.",
+  "hashtags": [
+   "#BakıDəmiryolVağzalı",
+   "#İnklüzivİmkanlar",
+   "#Cəmiyyət"
+  ],
+  "highlight": [
+   "Bakı Dəmiryol Vağzalında"
+  ],
   "source_note": "",
   "source_title": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏢 Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur. Vağzal binasında və ərazisində bu kateqoriyadan olan vətəndaşların rahat hərəkətini təmin etmək məqsədilə müvafiq şərait yaradılıb. Görülən tədbirlər hər kəs üçün bərabər səyahət imkanlarının yaradılmasına xidmət edir. Sərnişinlərin vağzal xidmətlərindən sərbəst şəkildə yararlanması üçün işlər davam etdirilir.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-30T13:20:04.479146+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb",
+  "summary": "Paytaxtın dəmiryol vağzalında əlilliyi olan şəxslərin gediş-gəlişi üçün lazımi şərait yaradılıb. Sərnişinlərin sərbəst hərəkəti istiqamətində əlverişli şərtlər təmin olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb\n\nBakı Dəmiryol Vağzalında fiziki məhdudiyyətli sərnişinlər üçün hərtərəfli inklüziv şərait qurulub. Kompleksin ərazisində həmin qrupdan olan insanların rahatlığı və sərbəst hərəkət etməsi üچün zəruri imkanlar yaradılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıDəmiryolVağzalı #İnklüzivİmkanlar",
+  "tg_caption": "🏢 Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur. Vağzal binasında və ərazisində bu kateqoriyadan olan vətəndaşların rahat hərəkətini təmin etmək məqsədilə müvafiq şərait yaradılıb. Görülən tədbirlər hər kəs üçün bərabər səyahət imkanlarının yaradılmasına xidmət edir. Sərnişinlərin vağzal xidmətlərindən sərbəst şəkildə yararlanması üçün işlər davam etdirilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-171619-u-r",
+  "kind": "reel",
+  "video": "20261230-171619-u-r.mp4",
+  "voiceover": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün hərtərəfli inklüziv şərait formalaşdırılıb. Vağzalətrafı ərazidə vətəndaşların sərbəst gediş-gəlişi üçün lazım olan şərtlər təmin olunub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIi8ms1A-yl9vmVHocukcG5cE9-RLKsAAITsgACFVqpSUNeh4KdiOcmPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261230-171619-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T13:20:04.479146+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb",
+  "summary": "Paytaxtın dəmiryol vağzalında əlilliyi olan şəxslərin gediş-gəlişi üçün lazımi şərait yaradılıb. Sərnişinlərin sərbəst hərəkəti istiqamətində əlverişli şərtlər təmin olunub.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb\n\nBakı Dəmiryol Vağzalında fiziki məhdudiyyətli sərnişinlər üçün hərtərəfli inklüziv şərait qurulub. Kompleksin ərazisində həmin qrupdan olan insanların rahatlığı və sərbəst hərəkət etməsi üچün zəruri imkanlar yaradılıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BakıDəmiryolVağzalı #İnklüzivİmkanlar",
+  "tg_caption": "🏢 Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur. Vağzal binasında və ərazisində bu kateqoriyadan olan vətəndaşların rahat hərəkətini təmin etmək məqsədilə müvafiq şərait yaradılıb. Görülən tədbirlər hər kəs üçün bərabər səyahət imkanlarının yaradılmasına xidmət edir. Sərnişinlərin vağzal xidmətlərindən sərbəst şəkildə yararlanması üçün işlər davam etdirilir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-171619-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-171619-u-r-st.jpg"
  }
 ]
