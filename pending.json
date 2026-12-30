@@ -7594,5 +7594,31 @@
   "published_at": "2026-12-30T16:09:46.070923+00:00",
   "instagram_id": "18134282287871929",
   "permalink": ""
+ },
+ {
+  "id": "20261230-201107-u",
+  "kind": "news",
+  "created": "2026-12-30T16:11:07.408214+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjEms1LRrTYflpHRDDGAZ047YNKG1_AALDtQACFVqxSWCmaU5n-zvZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həm",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşı",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
