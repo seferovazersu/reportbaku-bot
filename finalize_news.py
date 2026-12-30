@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 
 from make_post import make_post, make_collage, set_brand, BRAND, font
-from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, blurred_photo, blurred_video_filter, media_rect as intact_media_rect, official_entry, watermark,
+from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, blurred_photo, blurred_video_filter, media_rect as intact_media_rect, official_entry, president_entry, watermark,
                           watermark_geometry, watermark_layers, handle)
 from build_video import make_video, make_cover_image, VW, VH
 from story_news import make_story_image
@@ -386,11 +386,12 @@ def build_for(e, pending):
         _full = rewrite_full(e["raw_text"], political=_pol)
         e["caption_text"] = _full
         e["tg_caption"] = _full
-    no_brand=official_entry(e)
+    no_brand=president_entry(e)
+    no_watermark=official_entry(e)
     caption = build_caption(e)
     variant = VARIANTS[len(pending) % 2]
     entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
-                        "category": e["category"], "headline": e["headline"], "summary": e["summary"], "no_brand": no_brand,
+                        "category": e["category"], "headline": e["headline"], "summary": e["summary"], "president_brandless": no_brand, "no_watermark": no_watermark,
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
@@ -398,9 +399,9 @@ def build_for(e, pending):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
         img_path = POSTS_DIR / (base + "-p.jpg")
         make_post(photo, e["category"], e["headline"], e["summary"], str(img_path), variant=variant,
-                  highlight=e.get("highlight", []), source_note=viewer_credit, no_brand=no_brand)
+                  highlight=e.get("highlight", []), source_note=viewer_credit, no_brand=no_brand, no_watermark=no_watermark)
         entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
-                        "category": e["category"], "headline": e["headline"], "summary": e["summary"], "no_brand": no_brand,
+                        "category": e["category"], "headline": e["headline"], "summary": e["summary"], "president_brandless": no_brand, "no_watermark": no_watermark,
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
@@ -408,7 +409,7 @@ def build_for(e, pending):
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
         for n, ph in enumerate(extra_photos, 2):
             pth = POSTS_DIR / ("%s-c%d.jpg" % (base, n))
-            if photo_45(ph, pth, source_note=viewer_credit, no_brand=no_brand):
+            if photo_45(ph, pth, source_note=viewer_credit, no_brand=no_watermark):
                 items.append({"type": "image", "path": str(pth).replace("\\", "/")})
         import math
         from build_video import probe_duration
@@ -416,7 +417,7 @@ def build_for(e, pending):
             dur = probe_duration(vd) or 58.0
             for k in range(max(1, math.ceil(dur / 58.0))):
                 name = "%s-k%d_%d.mp4" % (base, n, k + 1)
-                if transcode_carousel(vd, VIDEOS_DIR / name, start=k * 58.0, source_note=viewer_credit, no_brand=no_brand):
+                if transcode_carousel(vd, VIDEOS_DIR / name, start=k * 58.0, source_note=viewer_credit, no_brand=no_watermark):
                     items.append({"type": "video", "file": name})
         items = items[:10]
         if len(items) > 1:
@@ -475,7 +476,7 @@ def build_for(e, pending):
             res = make_video(e["category"], e["headline"] if os.getenv("SMART_REELS_PRO","").lower()=="true" else (e.get("hook") or e["headline"]), e["summary"], viewer_credit, str(out), mood=e.get("mood", "neytral"), voice=_pick_voice(e["id"]),
                              highlight=e.get("highlight", []), voiceover=vo_use, inset=inset,
                              audio_from=(ua_path or (video if (e.get("original_audio") and video) else None)), audio_mode=(None if e.get("silent_video") else amode), silent=bool(e.get("silent_video")), sensitive=bool(e.get("sensitive")),
-                             holiday_text=e.get("caption_text", ""), no_brand=no_brand)
+                             holiday_text=e.get("caption_text", ""), no_brand=no_brand, no_watermark=no_watermark)
             if not res:
                 import build_video as _BV2
                 if "429" in (_BV2.TTS_LAST_ERROR or "") and not e.get("silent_video") and not ua_path and not e.get("original_audio"):
@@ -495,7 +496,7 @@ def build_for(e, pending):
                 cover = VIDEOS_DIR / (rid + ".jpg")
                 if photo:
                     try:
-                        make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []), source_note=viewer_credit, no_brand=no_brand)
+                        make_cover_image(photo, e["category"], e["headline"], str(cover), highlight=e.get("highlight", []), source_note=viewer_credit, no_brand=no_brand, no_watermark=no_watermark)
                         reel["cover"] = cover.name
                     except Exception as ex:
                         print("  Örtük şəkli hazırlanmadı:", str(ex)[:100])
@@ -528,7 +529,7 @@ def build_for(e, pending):
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
                     try:
-                        make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""), no_brand=no_brand)
+                        make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""), no_brand=no_brand, no_watermark=no_watermark)
                     except Exception:
                         run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
                                     "-vf", contain_filter(1080,1920),
@@ -544,7 +545,7 @@ def build_for(e, pending):
         sid = base + "-s"
         story_img = POSTS_DIR / (sid + ".jpg")
         try:
-            make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""), no_brand=no_brand)
+            make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""), no_brand=no_brand, no_watermark=no_watermark)
             pending.append(dict(entry_common, id=sid, kind="story", image=str(story_img).replace("\\", "/")))
             with open(story_img, "rb") as f:
                 tg_post("sendPhoto", {"caption": (warn + "📲 STORY (24 saat)\n\n" + e["headline"])[:900],
@@ -570,7 +571,7 @@ def rebuild_original(r, pending):
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover="", inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
-                     audio_from=str(src), sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=official_entry(r))
+                     audio_from=str(src), sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=president_entry(r), no_watermark=official_entry(r))
     if not res:
         raise RuntimeError("Orijinal səslə video hazırlanmadı")
     cover=VIDEOS_DIR/(r["id"]+".jpg")
@@ -617,7 +618,7 @@ def rebuild_voice(r, pending):
         inset = {"path": path, "kind": "video" if typ == "video" else "photo", "credit": "", "keyword": "xəbərin mediası"}
     out = VIDEOS_DIR / r["video"]
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
-                     voiceover=r.get("voiceover", ""), inset=inset, voice=voice, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=official_entry(r))
+                     voiceover=r.get("voiceover", ""), inset=inset, voice=voice, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=president_entry(r), no_watermark=official_entry(r))
     if not res:
         import build_video as BV
         raise RuntimeError("Başqa səslə video hazırlanmadı. Səbəb: " + (BV.TTS_LAST_ERROR or "məlum deyil")[:300])
@@ -671,7 +672,7 @@ def rebuild_mode(r, pending):
         label = "🔉 ZƏİF ORİJİNAL + DİKTOR"
     res = make_video(r["category"], r["headline"], r["summary"], trend_credit(r), str(out), mood=r.get("mood", "neytral"), highlight=r.get("highlight", []),
                      voiceover=vo, inset={"path": str(src), "kind": "video", "credit": "", "keyword": "xəbərin videosu"},
-                     audio_mode=audio_mode, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=official_entry(r))
+                     audio_mode=audio_mode, sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""), no_brand=president_entry(r), no_watermark=official_entry(r))
     if not res:
         raise RuntimeError("Rejim üzrə video hazırlanmadı")
     if official_entry(r):

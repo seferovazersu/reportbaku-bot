@@ -8,7 +8,7 @@ from make_post import (BRAND, MARGIN, font, fit_block, draw_lines, highlight_ind
                        draw_topbar, draw_tag, az_upper, baku_today, clean_text,
                        gradient_mask, darken, branded_background, WHITE, MUTED, RED)
 from smart_design import (load_photo, blurred_photo,
-                          watermark, title_cap, LIGHT_BLUE, official_visual)
+                          watermark, title_cap, LIGHT_BLUE, official_visual, president_visual)
 
 W,H=1080,1920
 SAFE_TOP,SAFE_BOTTOM=180,1655
@@ -21,13 +21,14 @@ def _story_canvas(src):
     canvas,rect=blurred_photo(src,(W,H))
     return canvas,[rect],"portrait" if src.width/src.height<=0.83 else "wide"
 
-def make_story_image(photo,category,headline,out,highlight=None,date=None,source_note="",summary="",no_brand=False):
+def make_story_image(photo,category,headline,out,highlight=None,date=None,source_note="",summary="",no_brand=False,no_watermark=False):
     date=date or baku_today()
     headline=clean_text(headline) or "Xəbər"
     category=clean_text(category)
     source_note=clean_text(source_note)
     summary=clean_text(summary)
-    no_brand=bool(no_brand) or official_visual(category,headline,summary)
+    no_brand=bool(no_brand) or president_visual(headline,summary)
+    no_watermark=bool(no_watermark) or no_brand or official_visual(category,headline,summary)
     src=None
     if photo and Path(photo).is_file():
         try:src=load_photo(photo)
@@ -56,7 +57,7 @@ def make_story_image(photo,category,headline,out,highlight=None,date=None,source
     top=gradient_mask((W,H),90,355,0.53,0.0)
     for rect in rects:
         # As in Reels, omit only if every candidate could obscure a subject.
-        if not no_brand:watermark(img,rect,BRAND["mode"],font,[(0,0,W,295),(0,tag_y-18,W,H)])
+        if not no_watermark:watermark(img,rect,BRAND["mode"],font,[(0,0,W,295),(0,tag_y-18,W,H)])
     shade=ImageChops.lighter(top,ImageChops.multiply(lower,tail))
     for rect in rects:
         if rect[1]>=295 and rect[3]<=tag_y:
