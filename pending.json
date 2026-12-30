@@ -238,8 +238,10 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -7679,28 +7681,84 @@
   "id": "20261230-210009-u",
   "kind": "news",
   "created": "2026-12-30T17:00:09.148986+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərinə görə, son üç ay ərzində kanal əməkdaşlarının əməkhaqlarının ödənilməsində ciddi gecikmələr yaranıb. O bildirib ki, bəzi əməkdaşlar iki, digərləri isə üç aydır maaş ala bilmirlər.\n\nBaş redaktor yaranmış vəziyyətlə bağlı dəfələrlə kanalın fəaliyyətinə faktiki rəhbərlik edən Sahil İmanova müraciət etdiyini, lakin problemin həll olunmadığını qeyd edib.\n\nMais Ağayev vəzifəsindən ayrıldığını və bundan sonra BTV-nin idarəetməsi və gələcək fəaliyyəti ilə bağlı məsuliyyət daşımadığını bildirib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIjGGs1NtFpXGLUM6uMydcXkVZzFTTXAAIwI2sbFVqxSY61L_YeFOekAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərin",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb",
+  "summary": "BTV-nin baş redaktoru Mais Ağayev vəzifəsindən istefa etdiyini bəyan edib. O, əməkhaqlarının uzun müddət verilmədiyini və rəhbərliyin məsələyə laqeyd yanaşdığını qeyd edib.",
+  "caption_text": "BTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.",
+  "voiceover": "BTV kanalının baş redaktoru Mais Ağayev tutduğu vəzifəni tərk edib. O, əməkdaşların maaşlarının iki-üç ay verilməməsi və məsələnin öz həllini tapmaması üzündən bu qərarı verdiyini bildirib.",
+  "hashtags": [
+   "#BTV",
+   "#MaisAğayev",
+   "#Xəbər",
+   "#Media",
+   "#İstefa"
+  ],
+  "highlight": [
+   "Mais Ağayev",
+   "BTV"
+  ],
   "source_note": "",
   "source_title": "BTV kanalının baş redaktoru Mais Ağayev vəzifəsindən ayrıldığını açıqlayıb.\n\nOnun sözlərinə görə, son üç ay ərzində kana",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "BTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-30T17:02:25.562660+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb",
+  "summary": "BTV-nin baş redaktoru Mais Ağayev vəzifəsindən istefa etdiyini bəyan edib. O, əməkhaqlarının uzun müddət verilmədiyini və rəhbərliyin məsələyə laqeyd yanaşdığını qeyd edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb\n\nBTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BTV #MaisAğayev #Media #İstefa",
+  "tg_caption": "BTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-210009-u-r",
+  "kind": "reel",
+  "video": "20261230-210009-u-r.mp4",
+  "voiceover": "BTV kanalının baş redaktoru Mais Ağayev tutduğu vəzifəni tərk edib. O, əməkdaşların maaşlarının iki-üç ay verilməməsi və məsələnin öz həllini tapmaması üzündən bu qərarı verdiyini bildirib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjGGs1NtFpXGLUM6uMydcXkVZzFTTXAAIwI2sbFVqxSY61L_YeFOekAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261230-210009-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T17:02:25.562660+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb",
+  "summary": "BTV-nin baş redaktoru Mais Ağayev vəzifəsindən istefa etdiyini bəyan edib. O, əməkhaqlarının uzun müddət verilmədiyini və rəhbərliyin məsələyə laqeyd yanaşdığını qeyd edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Mais Ağayev BTV-nin baş redaktoru vəzifəsindən uzaqlaşıb\n\nBTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #BTV #MaisAğayev #Media #İstefa",
+  "tg_caption": "BTV-nin baş redaktoru Mais Ağayev postundan istefa verdiyini bəyan edib. O, son 3 ay ərzində telekanal işçilərinin maaşlarının verilməsində böyük ləngimələrin müşahidə olunduğunu vurğulayıb. Ağayevin sözlərinə görə, işçi heyətinin müəyyən hissəsi 2, digərləri isə düz 3 aydır ki, qazancını ala bilmir. Keçmiş baş redaktor problemlə əlaqədar olaraq BTV-nin işinə faktiki olaraq rəhbərlik edən Sahil İmanova dəfələrlə müraciət etdiyini, ancaq məsələnin müsbət həllini tapmadığını söyləyib. Mais Ağayev vəzifəsindən çıxdığını və bundan sonra BTV-nin rəhbərliyinə, həmçinin gələcək fəaliyyətinə heç bir aidiyyəti olmadığını diqqətə çatdırıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-210009-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-210009-u-r-st.jpg"
  }
 ]
