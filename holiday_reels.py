@@ -236,7 +236,7 @@ class HolidayOverlay:
             frame.paste(self.hat,(48,129),self.hat)
             # Under the end of the wordmark, below its baseline.
             layer=Image.new("RGBA",(145,55)); d=ImageDraw.Draw(layer)
-            for i,(color,shine) in enumerate((("#c12e41","#ffadac"),("#d4a64a","#fff0ab"),("#2874c4","#b5deff"))):
+            for i,(color,shine) in enumerate((("#00a3df","#b5e8ff"),("#ef3340","#ffb6bd"),("#509e2f","#c0efac"))):
                 x=26+i*45; length=15+i*5
                 dx=math.sin(t*2.0+i)*5
                 d.line((x,1,x+dx,length),fill="#d4dcea",width=1)
