@@ -161,7 +161,7 @@ PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
 
-def rewrite_full(text, political=False, strict=False):
+def rewrite_full(text, political=False, strict=False, style=""):
     """Mətni QISALTMADAN, məzmunu eyni saxlayaraq cümlə-cümlə öz sözlərimizlə yenidən yazır.
     Siyasi/rəsmi mətnlərdə dəyişdirmir (olduğu kimi qaytarır). Rəqəm və sitat qorunmazsa, strict rejimində xəta verilir; əks halda orijinal qaytarılır."""
     text = (text or "").strip()
@@ -170,6 +170,8 @@ def rewrite_full(text, political=False, strict=False):
     prompt = ("Aşağıdakı mətni Azərbaycan dilində yenidən yaz: BÜTÜN məzmunu, bütün faktları, rəqəmləri və adları saxla, "
               "heç nəyi qısaltma və əlavə etmə. Cümlələri öz sözlərinlə, fərqli quruluşla yaz ki, kopya kimi görünməsin. "
               "Dırnaq içi sitatlara toxunma. Başlığı ayrıca təkrarlama, yalnız başlıqda olan faktları da əsas mətndə saxla. Heştaq və ayrıca mənbə sətri əlavə etmə; xəbər agentliyinin giriş ifadəsini təkrarlama, amma iddianın kimə aid olduğunu və qeyri-müəyyənliyi saxla. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
+    if style=="bakuzoom":
+        prompt += "Üslub: BakuZoom üçün sadə, axıcı və cəlbedici, lakin neytral. İddianı fakt kimi təqdim etmə.\n"
     try:
         body = {"contents": [{"parts": [{"text": prompt + text}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5}}
@@ -246,6 +248,8 @@ def proofread_fields(res):
 
 def ask_gemini(item, text, previous):
     prompt = PROMPT
+    if item.get("editorial_brand")=="BakuZoom":
+        prompt += "\nBakuZoom üçün maqazin və gündəlik mövzuları sadə, axıcı və cəlbedici ifadə et; siyasi/rəsmi, həssas və ittiham mövzularında ciddi və neytral üslubu saxla. Klikbeyt və əlavə məlumat yoxdur."
     if previous:
         prompt += (
             "\n\nARTIQ HAZIRLANMIŞ XƏBƏRLƏRİN BAŞLIQLARI:\n- "

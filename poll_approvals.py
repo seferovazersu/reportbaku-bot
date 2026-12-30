@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from editorial_text import strip_news_credit, apply_citation, citation_line
+from media_text import manual_mode_rows, remember_card, matches_card
 from news_bridge import (VIEWER_SOURCE, BridgeError, decode as decode_bridge,
                          from_expected_bot, transfer_media)
 
@@ -316,6 +317,27 @@ def _new_custom_entry_base(text):
     }
 
 
+def manual_entry(text):
+    # Unique across multiple albums/updates in one second, unlike old custom IDs.
+    import uuid
+    entry=new_custom_entry(text)
+    entry["id"] += "-" + uuid.uuid4().hex[:8]
+    entry["manual_text_flow"]=True
+    return entry
+
+
+def set_manual_text(e,text):
+    text, forced=split_target(text)
+    e["raw_text"]=text[:4000]
+    e["headline"]=text[:90]
+    for k in ("summary","caption_text","tg_caption","voiceover","hook"):
+        e[k]=""
+    e["text_mode"]="own"
+    e.pop("ocr_done",None)
+    e.pop("await_manual_text",None)
+    if forced:e["force_category"]=forced
+
+
 def handle_bridge_message(m, pending, by_id, touched):
     """Only authenticated private bot-to-bot envelopes; never a publish action."""
     if not ND_ENABLED or not TG_CHAT.isdigit() or not from_expected_bot(m, ND_TOKEN, TG_TOKEN):
@@ -417,14 +439,30 @@ def handle_message(m, pending, by_id, touched):
     text = (m.get("caption") or m.get("text") or "").strip()
     if media and m.get("reply_to_message"):
         rid_card = (m.get("reply_to_message") or {}).get("message_id")
-        busy = next((x for x in pending if x.get("kind") == "news" and x.get("card_id") == rid_card
-                     and x.get("status") in ("building", "built")), None)
+        busy = next((x for x in pending if x.get("kind") == "news" and matches_card(x,rid_card)
+                     and x.get("status") in ("reading_media","building", "built")), None)
         if busy is not None:
             notify("⚠️ Bu xəbər artıq hazırlanır, bu media ona çatmadı. Mediani əvvəl göndərin, sonra düyməyə basın.")
             return
     if not media:
+        if text and not text.startswith("/"):
+            mid=(m.get("reply_to_message") or {}).get("message_id")
+            matched=next((x for x in pending if x.get("manual_text_flow") and matches_card(x,mid)),None)
+            if matched and matched.get("status")!="awaiting_media":
+                notify("⚠️ Bu qaralama artıq emal olunur. Yeni xəbər göndərin.");return
+            waits=[x for x in pending if x.get("manual_text_flow") and x.get("status")=="awaiting_media" and x.get("await_manual_text")]
+            target=matched or (waits[0] if not mid and len(waits)==1 else None)
+            if not mid and not target and len(waits)>1:
+                notify("⚠️ Mətnin aid olduğu kartı Reply ilə seçin.");return
+            if target:
+                if len(text)<8:
+                    notify("ℹ️ Xəbər mətnini aydın yazın (ən azı 8 simvol).");return
+                set_manual_text(target,text)
+                touched.setdefault("entries",{})[target["id"]]=target
+                touched["current"]=target
+                return
         if text and not text.startswith("/") and len(text) >= 40:
-            entry = new_custom_entry(text)
+            entry = manual_entry(text)
             pending.append(entry)
             by_id[entry["id"]] = entry
             touched.setdefault("entries", {})[entry["id"]] = entry
@@ -433,21 +471,34 @@ def handle_message(m, pending, by_id, touched):
             notify("ℹ️ Xəbər mətni ən azı 40 simvol olmalıdır. Və ya şəkil/video göndərin.")
         return
     kind, file_id = media
+    try:
+        info = tg("getFile", {"file_id": file_id})   # yalnız yoxlama (≤20 MB); yükləmə hazırlama zamanı olur
+        if not info or not info.get("file_path"):
+            raise ApiError("fayl tapılmadı")
+    except ApiError as e:
+        notify("⚠️ Fayl qəbul edilmədi: %s (Telegram botlar üçün fayl ölçüsü 20 MB-dan çox ola bilməz)" % str(e)[:150])
+        return
     gid = m.get("media_group_id")
     reply_to = (m.get("reply_to_message") or {}).get("message_id")
     target = None
     if reply_to:                                              # kartın cavabı kimi göndərilib
-        target = next((p for p in pending if p.get("kind") == "news" and p.get("card_id") == reply_to), None)
+        target = next((p for p in pending if p.get("kind") == "news" and matches_card(p,reply_to)), None)
     if target is None and gid:                                # eyni albomun əvvəlki şəkli
         target = next((p for p in pending if p.get("kind") == "news" and gid in p.get("groups", [])), None)
+    if target is not None and target.get("status")!="awaiting_media":
+        notify("⚠️ Bu albom/xəbər artıq emal olunur. Media əlavə edilmədi.")
+        return
     if target is not None and target.get("status") == "awaiting_media":
         if gid and gid not in target.setdefault("groups", []):
             target["groups"].append(gid)
         touched["current"] = target
         entry = target
+        if entry.get("manual_text_flow") and text and not entry.get("raw_text"):
+            set_manual_text(entry,text)
+            entry.pop("text_mode",None)  # ask explicitly when a caption arrives with an album
         text = ""
-    elif len(text) >= 40:
-        entry = new_custom_entry(text)
+    elif text and (len(text) >= 40 or not target):
+        entry = manual_entry(text)
         if gid:
             entry["groups"] = [gid]
         pending.append(entry)
@@ -456,26 +507,25 @@ def handle_message(m, pending, by_id, touched):
     else:
         waiting = [p for p in pending if p.get("kind") == "news" and p.get("status") == "awaiting_media" and not p.get("viewer_source") and not p.get("trend_source") and not p.get("control_entry")]
         entry = touched.get("current")
-        if entry is not None and (entry.get("trend_source") or not (entry.get("custom") or len(waiting) == 1)):
+        if entry is not None and (entry.get("status")!="awaiting_media" or entry.get("trend_source") or not (entry.get("custom") or len(waiting) == 1)):
             entry = None                      # bir neçə xəbər gözləyirsə, yalnız Reply ilə əlaqələndirilir
         if entry is None:
-            if len(waiting) == 1:
-                entry = waiting[0]
-            elif len(waiting) > 1:
-                notify("⚠️ Bir neçə xəbər gözləyir. Mediani aid olduğu xəbər kartına REPLY (cavab) edərək göndərin.")
-                return
+            if len(waiting)==1 and waiting[0].get("custom") and waiting[0].get("raw_text") and not waiting[0].get("media"):
+                entry=waiting[0]   # keep text-first manual workflow
+            # Otherwise make a fresh media draft; use Reply to add to an existing collected card.
         if entry is None:
-            notify("⚠️ Bu media hansı xəbərə aid olduğu bəlli deyil. 'Xeber topla' ilə xəbər gətirin və ya "
-                   "mediaya xəbər mətni (ən azı 40 simvol) yazın.")
-            return
+            entry=manual_entry("")
+            if gid:entry["groups"]=[gid]
+            pending.append(entry)
+            by_id[entry["id"]]=entry
         touched["current"] = entry
-    try:
-        info = tg("getFile", {"file_id": file_id})   # yalnız yoxlama (≤20 MB); yükləmə hazırlama zamanı olur
-        if not info or not info.get("file_path"):
-            raise ApiError("fayl tapılmadı")
-    except ApiError as e:
-        notify("⚠️ Fayl qəbul edilmədi: %s (Telegram botlar üçün fayl ölçüsü 20 MB-dan çox ola bilməz)" % str(e)[:150])
-        return
+    # Album members must stay together even when Telegram delivers them in separate polls.
+    if gid and gid not in entry.setdefault("groups",[]):entry["groups"].append(gid)
+    if entry.get("manual_text_flow") and entry.get("text_mode")=="ocr" and entry.get("ocr_done"):
+        entry["raw_text"]=""
+        entry["headline"]=""
+        entry.pop("ocr_done",None)
+        entry.pop("text_mode",None)
     entry["media"].append({"file_id": file_id, "type": kind})
     touched.setdefault("entries", {})[entry["id"]] = entry
 
@@ -495,12 +545,18 @@ def ask_account(e):
     kb = {"inline_keyboard": [[{"text": "🎪 BakuZoom", "callback_data": "accbz:" + e["id"]},
                                {"text": "📰 Reportbaku", "callback_data": "accrb:" + e["id"]}]]}
     label = "🏷 Bu xəbər hansı səhifədə paylaşılsın?\n(seçməsəniz Reportbaku-ya gedəcək)"
+    if e.get("manual_text_flow"):
+        kb["inline_keyboard"].append([{"text":"✅ Hər iki səhifə","callback_data":"accboth:"+e["id"]}])
+        kb["inline_keyboard"].append([{"text":"❌ Ləğv et","callback_data":"del:"+e["id"]}])
+        label="🏷 Hansı səhifə üçün hazırlayaq?\n"+(e.get("raw_text") or "Foto/video xəbəri")[:350]
     if e.get("viewer_source"):
         label = ("📩 İZLƏYİCİDƏN GƏLƏN XƏBƏR | " + e["id"] + "\n\n" +
                  e["raw_text"][:1600] + "\n\n" + VIEWER_SOURCE +
                  "\n🏷 Hansı səhifə üçün hazırlayaq? Instagram-da hələ yayımlanmayıb.")
     sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb), "text": label})
-    if (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
+    if e.get("manual_text_flow"):
+        e["acc_asked"]=remember_card(e,sent)
+    elif (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
         e["card_id"] = sent["message_id"]
 
 
@@ -528,6 +584,34 @@ def send_touch_messages(touched):
                     e["card_sent"]=True
                 else:
                     e["card_sent"]=False
+            except ApiError:
+                e["card_sent"]=False
+            continue
+        if e.get("manual_text_flow"):
+            if e.get("status")!="awaiting_media":
+                continue
+            try:
+                if not e.get("account"):
+                    # Do not repost the same account question on every album member.
+                    if not e.get("acc_asked"):
+                        ask_account(e)
+                    continue
+                n=len(e.get("media",[]))
+                if e.get("await_manual_text"):
+                    continue
+                if not e.get("text_mode"):
+                    rows=manual_mode_rows(e["id"])
+                    label="📖 Xəbər mətni necə hazırlansın? (%d media)\n"%n
+                elif e.get("raw_text"):
+                    rows=kb_rows(e["id"],sum(m["type"]=="video" for m in e["media"]),sum(m["type"]=="photo" for m in e["media"]))
+                    label=("📝 Mətn hazırdır. (%d media)\n"%n)+e["raw_text"][:3400]+ "\n\nFormatı seçin. Düzəliş üçün bu karta Reply ilə mətn göndərin."
+                else:
+                    rows=manual_mode_rows(e["id"])
+                    label="Əvvəl görüntü və ya mətn göndərin."
+                brand_label="Hər iki səhifə" if e.get("dual_accounts") else ("BakuZoom" if e["account"]=="bz" else "ReportBaku")
+                sent=tg("sendMessage",{"chat_id":TG_CHAT,"text":"🏷 "+brand_label+"\n"+label,
+                                        "reply_markup":json.dumps({"inline_keyboard":rows})})
+                e["card_sent"]=remember_card(e,sent)
             except ApiError:
                 e["card_sent"]=False
             continue
@@ -571,6 +655,37 @@ def handle_news_action(cq, action, e, pending):
     if e["status"] != "awaiting_media":
         answer(cq, "Bu xəbər artıq: " + e["status"])
         return
+    if e.get("manual_text_flow"):
+        if action in ("textown","textocr"):
+            if not e.get("account"):
+                answer(cq,"Əvvəl səhifəni seçin.");return
+            if action=="textocr":
+                if not e.get("media"):
+                    answer(cq,"Əvvəl bu karta foto/video Reply ilə göndərin.");return
+                e.pop("await_manual_text",None)
+                e["status"]="reading_media"
+                e["text_mode"]="ocr"
+                e["card_sent"]=False
+                save(pending)
+                answer(cq,"Yazı oxunur...")
+                finish_message(cq,"⏳ Görüntüdəki yazı oxunacaq. Nəticə yoxlama üçün göndəriləcək.")
+            elif not e.get("raw_text") or e.get("ocr_done"):
+                e["await_manual_text"]=True
+                e.pop("text_mode",None)
+                save(pending)
+                answer(cq,"Mətni bu karta cavab olaraq göndərin.")
+                notify("📝 Mövcud xəbər kartına Reply ilə xəbər mətnini göndərin.")
+            else:
+                set_manual_text(e,e["raw_text"])
+                save(pending)
+                answer(cq,"Mətniniz seçildi.")
+                finish_message(cq,"📝 Göndərdiyiniz mətnlə hazırlanacaq.")
+                send_touch_messages({"entries":{e["id"]:e}})
+                save(pending)
+            return
+        # Old/stale format buttons must not bypass the chosen input mode.
+        if action not in ("accbz","accrb","accboth","del","src") and (not e.get("account") or not e.get("text_mode") or not e.get("raw_text")):
+            answer(cq,"Əvvəl səhifə və mətn üsulunu seçin.");return
     if action == "src":
         e["show_source"] = True
         save(pending)
@@ -605,12 +720,16 @@ def handle_news_action(cq, action, e, pending):
             and not e.get("nomedia_ok") and action != "reelq":
         answer(cq, "Əvvəl şəkil/video göndərin (karta REPLY edərək), sonra düyməyə basın. Media istəmirsinizsə ⏭ Mediasız basın.")
         return
-    if action in ("accbz", "accrb"):
+    if action in ("accbz", "accrb", "accboth"):
+        if action=="accboth" and not e.get("manual_text_flow"):
+            answer(cq,"Bu seçim yalnız yeni şəxsi xəbər üçündür.");return
         if e.get("trend_source"):
             answer(cq,"Trend üçün hesab əvvəlcədən seçilib.")
             return
         e["account"] = "bz" if action == "accbz" else "rb"
-        label = "🎪 BakuZoom" if e["account"] == "bz" else "📰 Reportbaku"
+        if e.get("manual_text_flow"):
+            e["dual_accounts"]=(action=="accboth")
+        label = "✅ Hər iki səhifə" if e.get("dual_accounts") else ("🎪 BakuZoom" if e["account"] == "bz" else "📰 Reportbaku")
         answer(cq, "Seçildi: " + label)
         try:
             tg("editMessageText", {"chat_id": cq["message"]["chat"]["id"], "message_id": cq["message"]["message_id"],
@@ -620,6 +739,7 @@ def handle_news_action(cq, action, e, pending):
         save(pending)
         try:
             send_touch_messages({"entries": {e["id"]: e}})
+            save(pending)
         except ApiError:
             pass
         return
@@ -1165,12 +1285,12 @@ def main():
         print("Telegram bağlantısı alınmadı (növbəti dəfə yenidən cəhd olunacaq):", str(e)[:120])
         return
     if not updates:
-        if ND_ENABLED and PENDING_FILE.exists():
+        if PENDING_FILE.exists():
             pending = safe_load_pending(PENDING_FILE)
-            missing = {x["id"]: x for x in pending if (x.get("viewer_source") or x.get("trend_source") or x.get("control_entry"))
+            missing = {x["id"]: x for x in pending if (x.get("manual_text_flow") or (ND_ENABLED and (x.get("viewer_source") or x.get("trend_source") or x.get("control_entry"))))
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
-            if any((x.get("growth") or x.get("control_entry")) and x.get("status")=="building" for x in pending):
+            if any(x.get("status") in ("building","reading_media") and x.get("kind")=="news" for x in pending):
                 out=os.environ.get("GITHUB_OUTPUT")
                 if out:
                     with open(out,"a") as f:f.write("has_work=true\n")
@@ -1325,7 +1445,7 @@ def main():
     check_limit_notice(pending)
     send_touch_messages(touched)
     save(pending)
-    if any((p.get("kind") == "news" and p.get("status") == "building") or p.get("status") == "rebuild_orig" for p in pending):
+    if any((p.get("kind") == "news" and p.get("status") in ("building","reading_media")) or p.get("status") == "rebuild_orig" for p in pending):
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
             with open(out, "a") as f:
