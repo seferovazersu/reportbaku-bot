@@ -24,6 +24,7 @@ from make_post import make_post, make_collage, set_brand, BRAND, font
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, watermark,
                           watermark_geometry, watermark_layers, handle)
 from build_video import make_video, make_cover_image, VW, VH
+from story_news import make_story_image
 from build_posts import build_caption, cleanup
 from trend_cards import credit as trend_credit
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
@@ -526,7 +527,7 @@ def build_for(e, pending):
                 story_img = POSTS_DIR / (sid_r + ".jpg")
                 try:
                     try:
-                        make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit)
+                        make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""))
                     except Exception:
                         run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
                                     "-vf", contain_filter(1080,1920),
@@ -542,7 +543,7 @@ def build_for(e, pending):
         sid = base + "-s"
         story_img = POSTS_DIR / (sid + ".jpg")
         try:
-            make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit)
+            make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""))
             pending.append(dict(entry_common, id=sid, kind="story", image=str(story_img).replace("\\", "/")))
             with open(story_img, "rb") as f:
                 tg_post("sendPhoto", {"caption": (warn + "📲 STORY (24 saat)\n\n" + e["headline"])[:900],

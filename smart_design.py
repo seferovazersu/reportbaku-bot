@@ -96,7 +96,7 @@ def editorial_photo(im,size=(1080,1920),area=None):
     canvas.paste(im.resize((r-x,b-y),Image.Resampling.LANCZOS),(x,y))
     return canvas,rect
 
-def split_portrait_collage(im):
+def split_portrait_collage(im, soft_separator=False):
     """Only split a wide, visibly separated pair of portrait images.
     The near-centre white/black separator must be continuous. No face inference,
     no split for ordinary landscape photos. Every column stays in one panel.
@@ -117,14 +117,17 @@ def split_portrait_collage(im):
         colors=[pix[x,y] for y in range(100)]
         light=sum(min(c)>=220 and max(c)-min(c)<=18 for c in colors)
         dark=sum(max(c)<=30 for c in colors)
-        if max(light,dark)<94:continue
+        # Story-only tolerance for a thin antialiased bright separator.
+        if soft_separator:
+            light=max(light,sum(min(c)>=170 and max(c)-min(c)<=30 and sum(c)/3>=205 for c in colors))
+        if max(light,dark)<(90 if soft_separator else 94):continue
         # Thin separator must contrast with BOTH neighbouring panels.
         offset=max(3,round(w*.012))
         if x-offset<0 or x+offset>=w:continue
         differences=[]
         for side in (-offset,offset):
             differences.append(sum(sum(abs(a-b) for a,b in zip(pix[x,y],pix[x+side,y]))/3>35 for y in range(100)))
-        if min(differences)<60:continue
+        if min(differences)<(80 if soft_separator else 60):continue
         return im.crop((0,0,x,h)),im.crop((x,0,w,h))
     return None
 
