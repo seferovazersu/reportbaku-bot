@@ -7408,5 +7408,31 @@
   "id": "20261230-191922-u-r-st",
   "kind": "story",
   "image": "posts/20261230-191922-u-r-st.jpg"
+ },
+ {
+  "id": "20261230-195100-u",
+  "kind": "news",
+  "created": "2026-12-30T15:51:00.998746+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda ofis binalarından birində partlayış baş verib və yanğın başlayıb. Vitali Kliçko ilkin məlumata görə, dağıntılar altında insanların qala biləcəyini bildirib.\n\nHadisə yerinə təcili xidmətlər göndərilib. Kiyev polisi Svyatoşin rayonundakı ofis mərkəzində partlayışı təsdiqləyib, polis əməkdaşlarının, xilasedicilərin və həkimlərin əraziyə cəlb olunduğunu açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjBGs1KD-MnoN3iJWJC4CpaobLeFJjAALGImsbFVqxSUfL5v3o08VvAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda o",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda ofis binalarından birində partl",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
