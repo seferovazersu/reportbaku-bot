@@ -1,5 +1,8 @@
 """Offline checks for SMART DESIGN PRO 2.0; no Telegram or AI calls."""
 import tempfile
+import subprocess
+import shutil
+from unittest.mock import patch
 import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -7,7 +10,7 @@ from smart_design import (contain_rect, place_photo, DEEP, reel_area, handle, wa
     editorial_photo, editorial_background, split_portrait_collage, watermark_geometry)
 from make_post import set_brand, font, make_post
 from growth_reels import captions
-from build_video import make_cover_image
+from build_video import make_cover_image, make_video
 
 class SmartDesignTests(unittest.TestCase):
     def test_upscale_and_keep_edges(self):
@@ -67,6 +70,41 @@ class SmartDesignTests(unittest.TestCase):
             self.assertLess(start,end)
             self.assertLessEqual(im.height,122)
             self.assertLessEqual(im.width,836)
+    @unittest.skipUnless(shutil.which("ffmpeg"),"ffmpeg required")
+    def test_reel_opening_title_and_collage_stay_visible(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            src=Image.new("RGB",(800,500),(65,110,160))
+            d=ImageDraw.Draw(src)
+            d.rectangle((402,0,799,499),fill=(145,90,45))
+            d.rectangle((398,0,401,499),fill="white")
+            d.ellipse((125,50,275,210),fill=(202,166,143))
+            d.ellipse((525,50,675,210),fill=(202,166,143))
+            photo=p/"source.png";src.save(photo)
+            for brand in ("rb","bz"):
+                set_brand(brand)
+                out=p/(brand+".mp4")
+                with patch("build_video.FPS",2), patch("build_video.select_theme",return_value=None):
+                    result=make_video("CƏMİYYƏT","Şəhərdə yeni layihə təqdim edildi","","",str(out),
+                        photo=str(photo),silent=True,skip_brand=True)
+                self.assertTrue(result)
+                for n,t in enumerate((0,2,5)):
+                    frame=p/(brand+str(n)+".png")
+                    subprocess.run(["ffmpeg","-y","-loglevel","error","-ss",str(t),"-i",str(out),
+                        "-frames:v","1",str(frame)],check=True)
+                    with Image.open(frame) as im:
+                        self.assertEqual(im.size,(1080,1920))
+                        # Both sides of the original collage stay in the frame,
+                        # including after the previous 1.4-second split point.
+                        l=im.getpixel((40,530));r=im.getpixel((1030,530))
+                        self.assertGreater(l[2],l[0]+40)
+                        self.assertGreater(r[0],r[2]+40)
+                        # Headline white pixels are present from frame zero,
+                        # not only after the former fade-in.
+                        text=im.crop((64,1010,900,1310))
+                        self.assertGreater(sum(min(c)>220 for c in text.getdata()),1000)
+        set_brand("rb")
+
     def test_photo_and_cover_both_brands(self):
         with tempfile.TemporaryDirectory() as tmp:
             p=Path(tmp)

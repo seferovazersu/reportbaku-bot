@@ -77,9 +77,21 @@ def editorial_background(im,size):
     def tint(box, strength):
         rgb=ImageStat.Stat(sample.crop(box)).median
         return tuple(round(DEEP[i]*(1-strength)+rgb[i]*strength) for i in range(3))
-    top=tint((0,0,24,5),.35)
-    mid=tint((0,8,24,20),.46)
-    bottom=tint((0,19,24,24),.29)
+    # Richer editorial colours rather than an almost-black empty slab.
+    # Limit brightness so white and light-blue headlines stay legible.
+    def balanced(rgb):
+        rgb=tuple(max(v,base) for v,base in zip(rgb,(19,31,56)))
+        scale=min(1.0,105/max(rgb))
+        return tuple(round(v*scale) for v in rgb)
+    if h/w>=1.7:
+        top=balanced(tint((0,0,24,5),.45))
+        mid=balanced(tint((0,8,24,20),.60))
+        bottom=balanced(tint((0,19,24,24),.47))
+    else:
+        # Preserve the already-approved 4:5 photo-post design.
+        top=tint((0,0,24,5),.35)
+        mid=tint((0,8,24,20),.46)
+        bottom=tint((0,19,24,24),.29)
     col=Image.new("RGB",(1,h))
     for y in range(h):
         t=y/max(1,h-1)
