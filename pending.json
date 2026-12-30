@@ -6140,5 +6140,31 @@
   "acc_asked": true,
   "account": "rb",
   "card_sent": true
+ },
+ {
+  "id": "20261230-104717-u",
+  "kind": "news",
+  "created": "2026-12-30T06:47:17.963280+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçün xüsusi icazə tələbi ləğv edilib.\n\nMəlumata görə, bununla bağlı müvafiq qərar qəbul olunub.\n\n🏠 Evlərdə, kafe, restoran və hotellərdə istifadə olunan radiomodemlər və “Wi-Fi” baza stansiyaları xüsusi icazə tələb edilən avadanlıqların siyahısından çıxarılıb.\n\n📲 Dəyişiklik mobil cihazları da əhatə edir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIio2s0qPKHysqjGJl91TkFeTKaBBh1AAIXH2sbFVqpSeix34sX6PjCAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçü",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçün xüsusi icazə tələbi ləğv edi",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
