@@ -5451,29 +5451,37 @@
   "id": "20261230-064936-u",
   "kind": "news",
   "created": "2026-12-30T02:49:36.482273+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "💬 Neymarın beşinci övladı dünyaya gəlib. Görüntülər sosil şəbəkədə maraqla qarşılanıb",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIibGs0cRzUjmecRldjq3qfb9l7Ktu5AAL6rQACFVqpSbWeYB01_EagPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "ŞOU-BİZNES",
+  "headline": "Neymarın beşinci övladı dünyaya gəlib",
+  "summary": "Məşhur futbolçu Neymarın sayca beşinci övladı doğulub. Körpənin dünyaya gəlişi ilə əlaqədar paylaşılan fotolar və videolar internet istifadəçiləri tərəfindən rəğbətlə qarşılanıb.",
+  "caption_text": "Tanınmış idmançı Neymar ata olub və onun beşinci övladı doğulub. Yeni doğulan körpə ilə əlaqədar yayılan video və fotolar sosial media izləyicilərinin diqqətini cəlb edib. Hadisə ictimaiyyət tərəfindən geniş şəkildə müzakirə olunub.",
+  "voiceover": "Məşhur oyunçu Neymarın beşinci övladı dünyaya gəlib. Körpənin doğulması ilə bağlı yayımlanan kadrlar sosial şəbəkələrdə maraqla qarşılanıb. Baş verən bu yenilik izləyicilərin diqqət mərkəzində olub.",
+  "hashtags": [
+   "#Neymar",
+   "#futbol",
+   "#şoubiznes"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "💬 Neymarın beşinci övladı dünyaya gəlib. Görüntülər sosil şəbəkədə maraqla qarşılanıb",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Neymarın",
+   "beşinci övladı"
+  ],
   "source_note": "",
   "source_title": "💬 Neymarın beşinci övladı dünyaya gəlib. Görüntülər sosil şəbəkədə maraqla qarşılanıb",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "bz",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "⚽️ Məşhur futbolçu Neymarın beşinci övladı dünyaya gəlib. \n\nKörpənin doğulması ilə əlaqədar yayılan görüntülər sosial şəbəkələrdə böyük maraq doğurub. İzləyicilər internetdə paylaşılan kadrlara müxtəlif şərhlər yazaraq öz münasibətlərini bildiriblər. Bu xəbər qısa zaman kəsiyində müzakirələrin mərkəzinə çevrilib.",
+  "custom_source": ""
  },
  {
   "id": "20261230-065037-u",
@@ -5499,6 +5507,55 @@
   "source_title": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyü",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-30T02:51:00.463700+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Neymarın beşinci övladı dünyaya gəlib",
+  "summary": "Məşhur futbolçu Neymarın sayca beşinci övladı doğulub. Körpənin dünyaya gəlişi ilə əlaqədar paylaşılan fotolar və videolar internet istifadəçiləri tərəfindən rəğbətlə qarşılanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Neymarın beşinci övladı dünyaya gəlib\n\nTanınmış idmançı Neymar ata olub və onun beşinci övladı doğulub. Yeni doğulan körpə ilə əlaqədar yayılan video və fotolar sosial media izləyicilərinin diqqətini cəlb edib. Hadisə ictimaiyyət tərəfindən geniş şəkildə müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Neymar #futbol #şoubiznes",
+  "tg_caption": "⚽️ Məşhur futbolçu Neymarın beşinci övladı dünyaya gəlib. \n\nKörpənin doğulması ilə əlaqədar yayılan görüntülər sosial şəbəkələrdə böyük maraq doğurub. İzləyicilər internetdə paylaşılan kadrlara müxtəlif şərhlər yazaraq öz münasibətlərini bildiriblər. Bu xəbər qısa zaman kəsiyində müzakirələrin mərkəzinə çevrilib.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-064936-u-r",
+  "kind": "reel",
+  "video": "20261230-064936-u-r.mp4",
+  "voiceover": "Məşhur oyunçu Neymarın beşinci övladı dünyaya gəlib. Körpənin doğulması ilə bağlı yayımlanan kadrlar sosial şəbəkələrdə maraqla qarşılanıb. Baş verən bu yenilik izləyicilərin diqqət mərkəzində olub.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIibGs0cRzUjmecRldjq3qfb9l7Ktu5AAL6rQACFVqpSbWeYB01_EagPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261230-064936-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T02:51:00.463700+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Neymarın beşinci övladı dünyaya gəlib",
+  "summary": "Məşhur futbolçu Neymarın sayca beşinci övladı doğulub. Körpənin dünyaya gəlişi ilə əlaqədar paylaşılan fotolar və videolar internet istifadəçiləri tərəfindən rəğbətlə qarşılanıb.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Neymarın beşinci övladı dünyaya gəlib\n\nTanınmış idmançı Neymar ata olub və onun beşinci övladı doğulub. Yeni doğulan körpə ilə əlaqədar yayılan video və fotolar sosial media izləyicilərinin diqqətini cəlb edib. Hadisə ictimaiyyət tərəfindən geniş şəkildə müzakirə olunub.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #Neymar #futbol #şoubiznes",
+  "tg_caption": "⚽️ Məşhur futbolçu Neymarın beşinci övladı dünyaya gəlib. \n\nKörpənin doğulması ilə əlaqədar yayılan görüntülər sosial şəbəkələrdə böyük maraq doğurub. İzləyicilər internetdə paylaşılan kadrlara müxtəlif şərhlər yazaraq öz münasibətlərini bildiriblər. Bu xəbər qısa zaman kəsiyində müzakirələrin mərkəzinə çevrilib.",
+  "custom_source": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-064936-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-064936-u-r-st.jpg"
  }
 ]
