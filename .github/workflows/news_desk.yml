@@ -60,6 +60,10 @@ jobs:
           NEWS_DESK_BRIDGE_TARGET_OK: ${{ steps.bridge_target.outputs.verified }}
           SMART_NEWS_ENABLED: ${{ vars.SMART_NEWS_ENABLED }}
           SMART_GROWTH_ENABLED: ${{ vars.SMART_GROWTH_ENABLED }}
+          CONTROL_CENTER_ENABLED: ${{ vars.CONTROL_CENTER_ENABLED }}
+          SMART_REELS_PRO: ${{ vars.SMART_REELS_PRO }}
+          HOLIDAY_MODE: ${{ vars.HOLIDAY_MODE }}
+          SMART_GROWTH_DAILY_AUTO: ${{ vars.SMART_GROWTH_DAILY_AUTO }}
           SMART_NEWS_EXPAND: ${{ vars.SMART_NEWS_EXPAND }}
           SMART_NEWS_FREE_GEMINI_KEY: ${{ vars.SMART_NEWS_EXPAND == 'true' && secrets.SMART_NEWS_FREE_GEMINI_KEY || '' }}
           SMART_NEWS_TREND_CARDS: ${{ vars.SMART_NEWS_TREND_CARDS }}

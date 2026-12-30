@@ -376,6 +376,9 @@ def action(api, admin, name):
         menu(api,admin)
         return
     if name=="trend":
+        from control_state import override
+        if override("trend") is False:
+            api("sendMessage",chat_id=admin,text="Trend radarı söndürülüb. Ayarlardan aktiv et.");return
         from trend_cards import enabled
         if enabled():
             import news_desk as N
@@ -403,6 +406,9 @@ def scheduled():
     # Isolated sending only. Never call getUpdates or change bot settings.
     import news_desk as N
     if not enabled():
+        return
+    from control_state import enabled as cc_enabled, preference, override
+    if override("trend") is False or (cc_enabled() and os.getenv("GITHUB_EVENT_NAME")=="schedule" and not preference("trend")):
         return
     if not re.fullmatch(r"[1-9]\d*",N.ADMIN) or not N.USERNAME:
         raise ValueError("Admin/bot configuration missing")

@@ -46,6 +46,9 @@ def cleanup(pending):
     now = datetime.now(timezone.utc)
     keep = []
     for p in pending:
+        if p.get("id")=="meta-control-center" and p.get("kind")=="meta":
+            keep.append(p)
+            continue
         try:
             age = now - datetime.fromisoformat(p["created"])
         except Exception:

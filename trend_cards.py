@@ -152,7 +152,8 @@ def keyboard(mac,data=None):
     else:
         rows += [[prep[target]]]
     from growth_payload import enabled as growth_enabled
-    if growth_enabled():
+    from control_state import override
+    if growth_enabled() and override("viral") is not False:
         rows += [[{"text":"📈 Viral köməkçi","callback_data":"gr1:trendviral"}]]
     rows += [[button("🔗 Mənbələri göstər","sources"),button("❌ Keç","skip")]]
     return {"inline_keyboard":rows}

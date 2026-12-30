@@ -168,7 +168,7 @@ def _read_media(token, file_id):
         raise BridgeError("Telegram media download failed") from None
 
 
-def transfer_media(new_token, old_token, admin, media, entry_id):
+def transfer_media(new_token, old_token, admin, media, entry_id, label="İzləyici xəbəri (təsdiqlənmiş)"):
     """Read the file with the new bot, upload only to the old bot's private
     admin chat, and return its old-bot-scoped file_id. No files on GitHub."""
     data = _read_media(new_token, media["file_id"])
@@ -177,7 +177,7 @@ def transfer_media(new_token, old_token, admin, media, entry_id):
     method = "sendPhoto" if typ == "photo" else "sendVideo"
     boundary = uuid.uuid4().hex
     parts = []
-    for k, value in {"chat_id": str(admin), "caption": "📎 İzləyici xəbəri (təsdiqlənmiş) | " + entry_id}.items():
+    for k, value in {"chat_id": str(admin), "caption": "📎 " + label + " | " + entry_id}.items():
         parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{value}\r\n".encode())
     parts.extend([
         f"--{boundary}\r\nContent-Disposition: form-data; name=\"{field}\"; filename=\"{filename}\"\r\nContent-Type: {mime}\r\n\r\n".encode(),

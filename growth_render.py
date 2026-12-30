@@ -100,11 +100,34 @@ def build(e,pending,F):
     note=("⚠️ Həssas məzmunu əl ilə yoxla.\n" if level>=3 else "")
     note+=" | "+BRANDS[p["brand"]]+" | Hələ paylaşılmayıb"
     if kind=="story":
-        path=F.POSTS_DIR/(post["id"]+".jpg");story(p).save(path,quality=92)
-        post.update(kind="story",image=path.as_posix())
-        with path.open("rb") as f:
-            ok=F.tg_post("sendPhoto",{"caption":"STORY"+note+"\nReal səsvermə stikeri: Instagram-da əl ilə əlavə et.","reply_markup":F.buttons("","story",post["id"])},files={"photo":f})
+        from control_state import enabled as control_enabled
+        import story_visual
+        media=(e.get("media") or [])
+        if media:F.download_media(e)
+        src=media[0].get("file") if media else None
+        style=e.get("story_style","city")
+        post.update(kind="story")
+        data={"caption":"STORY"+note+"\nReal səsvermə stikeri: Instagram-da əl ilə əlavə et.","reply_markup":F.buttons("","story",post["id"])}
+        if control_enabled() and not src:
+            post.update(story_design=p,story_style=style,story_root=e.get("story_root",post["id"]))
+            # Existing approval button plus a safe regeneration button.
+            kb=json.loads(data["reply_markup"])
+            kb["inline_keyboard"].insert(0,[{"text":"🔄 Dizaynı dəyiş","callback_data":"ccstyle:"+post["id"]}])
+            data["reply_markup"]=json.dumps(kb)
+        if src and media[0]["type"]=="video":
+            F.VIDEOS_DIR.mkdir(parents=True,exist_ok=True)
+            stamp=datetime.now(timezone.utc).astimezone(__import__("zoneinfo").ZoneInfo("Asia/Baku")).strftime("%Y%m%d-%H%M%S")
+            path=F.VIDEOS_DIR/(stamp+"-"+post["id"]+".mp4")
+            story_visual.video(p,src,path,style)
+            post["video"]=path.name
+            with path.open("rb") as f:ok=F.tg_post("sendVideo",dict(data,supports_streaming="true"),files={"video":f})
+        else:
+            path=F.POSTS_DIR/(post["id"]+".jpg")
+            (story_visual.render(p,style,src) if control_enabled() or src else story(p)).save(path,quality=92)
+            post["image"]=path.as_posix()
+            with path.open("rb") as f:ok=F.tg_post("sendPhoto",data,files={"photo":f})
         if not ok:raise RuntimeError("Story önizləməsi göndərilmədi")
+        e["media"]=[]
     elif kind=="carousel":
         post.update(kind="carousel",items=[])
         images=carousel(p)
@@ -120,7 +143,8 @@ def build(e,pending,F):
             raise RuntimeError("Karusel paylaşım düymələri göndərilmədi")
     else:
         F.VIDEOS_DIR.mkdir(parents=True,exist_ok=True)
-        path=F.VIDEOS_DIR/(post["id"]+".mp4")
+        stamp=datetime.now(timezone.utc).astimezone(__import__("zoneinfo").ZoneInfo("Asia/Baku")).strftime("%Y%m%d-%H%M%S")
+        path=F.VIDEOS_DIR/(stamp+"-"+post["id"]+".mp4")
         script=" ".join(f"{i}. {x.rstrip('.!?')}." for i,x in enumerate(p["items"],1))
         # Reuses current TTS; if unavailable, shows the same headline sequence silently.
         import build_video as BV
@@ -132,7 +156,7 @@ def build(e,pending,F):
                              voiceover=script,growth_digest=p["items"],silent=True,sensitive=level>=3)
         if not res:raise RuntimeError("Günün icmalı hazırlanmadı")
         post.update(kind="reel",video=path.name,voiceover=script)
-        cover=F.VIDEOS_DIR/(post["id"]+".jpg")
+        cover=path.with_suffix(".jpg")
         if F.extract_frame(path,cover,0.7):post["cover"]=cover.name
         with path.open("rb") as f:
             ok=F.tg_post("sendVideo",{"caption":"GÜNÜN İCMALI"+note+"\n"+res["model"],

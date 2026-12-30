@@ -500,6 +500,10 @@ def handle_callback(query):
     # A private admin-only bridge card is distinct from old user-consent cards.
     ack_callback(query)
     data = str(query.get("data") or "")
+    if data.startswith("cc2:"):
+        from control_center import callback
+        callback(sys.modules[__name__],query)
+        return
     if data.startswith("gr1:"):
         from growth_news import callback
         callback(sys.modules[__name__], query)
@@ -578,6 +582,10 @@ def handle(message):
     chat_id = chat.get("id")
     is_admin = str(chat_id) == ADMIN and str(message.get("from", {}).get("id")) == ADMIN
     text = str(message.get("text") or message.get("caption") or "").strip()
+    if is_admin:
+        from control_center import handle as control_handle
+        if control_handle(sys.modules[__name__],message):
+            return
     cmd, body = command(text)
     if cmd in ("start", "help"):
         reply_user(chat_id, PUBLIC_HELP + ("\n\n" + ADMIN_HELP if is_admin else "")

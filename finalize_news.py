@@ -678,6 +678,8 @@ def main():
         print("pending.json yoxdur.")
         return
     pending = cleanup(safe_load_pending(PENDING_FILE))
+    from control_state import apply_render
+    apply_render(pending)
     todo = [p for p in pending if p.get("kind") == "news" and p.get("status") == "building"]
     for r in [p for p in pending if p.get("kind") == "reel" and p.get("status") == "rebuild_mode"]:
         try:
