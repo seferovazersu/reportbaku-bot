@@ -1,7 +1,7 @@
 """Local-only SMART DESIGN 2.0 rendering helpers. No model/API dependencies."""
 import json
 import subprocess
-from PIL import Image, ImageDraw, ImageOps, ImageStat
+from PIL import Image, ImageDraw, ImageOps, ImageStat, ImageFilter
 
 NAVY = (9, 24, 56)
 DEEP = (4, 12, 30)
@@ -143,61 +143,59 @@ def split_portrait_collage(im, soft_separator=False):
         return im.crop((0,0,x,h)),im.crop((x,0,w,h))
     return None
 
-def _portrait_center(im):
-    """Estimate a central warm-toned portrait region, without identifying people."""
-    thumb=im.resize((80,80),Image.Resampling.BILINEAR)
-    counts=[0]*80
-    for y in range(7,48):
-        for x in range(15,65):
-            r,g,b=thumb.getpixel((x,y))
-            if r>105 and 8<=r-g<=65 and 12<=r-b<=95 and g>=b-3:
-                counts[x]+=1
-    n=sum(counts)
-    if n<120:return .5
-    cursor=0
-    for x,v in enumerate(counts):
-        cursor+=v
-        if cursor>=n/2:
-            center=x/79
-            # Small offsets in the warm region can be caused by shadows.
-            # Keep ordinary central portraits near the optical centre.
-            return .53 if .43<=center<=.57 else max(.35,min(.65,center))
-    return .5
-
-def full_bleed_photo(im,size=(1080,1920)):
-    """Actual source pixels cover every edge; use proportional crop, never pad.
-
-    A clearly divided two-portrait source retains both panels side by side,
-    in original order, at equal prominence. No person identification or
-    synthetic image extension. Horizontal edges may be cropped.
-    """
-    im=ImageOps.exif_transpose(im).convert("RGB")
+def media_rect(source, size):
+    """Uncropped foreground; locate landscape content above the headline."""
     w,h=size
-    pair=split_portrait_collage(im,soft_separator=True) if h>w else None
-    if pair:
-        canvas=Image.new("RGB",size)
-        for panel,x0,x1 in ((pair[0],0,w//2),(pair[1],w//2,w)):
-            pw=x1-x0
-            # Position the actual crop around the central portrait region.
-            crop_w=min(panel.width,panel.height*pw/h)
-            center=_portrait_center(panel)*panel.width
-            left=max(0,min(panel.width-crop_w,center-crop_w/2))
-            if crop_w<panel.width:
-                part=panel.resize((pw,h),Image.Resampling.LANCZOS,
-                                  box=(left,0,left+crop_w,panel.height))
-            else:
-                part=ImageOps.fit(panel,(pw,h),Image.Resampling.LANCZOS)
-            canvas.paste(part,(x0,0))
-        return canvas,(0,0,w,h)
-    return ImageOps.fit(im,size,Image.Resampling.LANCZOS,centering=(.5,.42)),(0,0,w,h)
+    x0,y0,x1,y1=contain_rect(source,(0,0,w,h))
+    fw,fh=x1-x0,y1-y0
+    if (fw,fh)==(w,h):return (0,0,w,h)
+    # Align the bottom of wide media near the safe title zone.
+    # 9:16 titles begin near y=1090; 4:5 captions begin higher.
+    limit=int(h*(.55 if h/w>=1.7 else .64))
+    y=min((h-fh)//2,max(0,limit-fh))
+    return (x0,y,x0+fw,y+fh)
+
+def blurred_photo(im,size=(1080,1920),area=None):
+    """Only the background is enlarged/blurred. Every foreground edge remains."""
+    im=ImageOps.exif_transpose(im).convert("RGB")
+    rect=contain_rect(im.size,area) if area else media_rect(im.size,size)
+    x,y,r,b=rect
+    if rect==(0,0,*size):
+        return im.resize(size,Image.Resampling.LANCZOS),rect
+    # Low-resolution background is faster and avoids identifiable repeated faces.
+    small=(max(2,size[0]//6),max(2,size[1]//6))
+    bg=ImageOps.fit(im,small,Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(9))
+    bg=bg.resize(size,Image.Resampling.BILINEAR)
+    bg=Image.blend(bg,Image.new("RGB",size,DEEP),.13)
+    bg.paste(im.resize((r-x,b-y),Image.Resampling.LANCZOS),(x,y))
+    return bg,rect
+
+def blurred_video_filter(width,height,fps=None,pixel_format="yuv420p"):
+    """Moving blurred backdrop from each actual frame; intact foreground.
+
+    No crop applies to the visible original. Only the blurred copy fills
+    the canvas. Equal-aspect source covers the canvas naturally.
+    """
+    bw,bh=max(2,(width//6)//2*2),max(2,(height//6)//2*2)
+    limit=int(height*(.55 if height/width>=1.7 else .64))
+    chain=("scale='max(2,trunc(iw*if(gt(sar,0),sar,1)/2)*2)':ih,setsar=1")
+    if fps:chain+=f",fps={fps}"
+    chain+=(",split=2[safe_bg][safe_fg];"
+            f"[safe_bg]scale={bw}:{bh}:force_original_aspect_ratio=increase:force_divisible_by=2,"
+            f"crop={bw}:{bh},gblur=sigma=9,eq=brightness=-0.035:saturation=0.9,"
+            f"scale={width}:{height},setsar=1[safe_back];"
+            f"[safe_fg]scale={width}:{height}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
+            f"setsar=1[safe_front];[safe_back][safe_front]"
+            f"overlay=x='(W-w)/2':y='min((H-h)/2,max(0,{limit}-h))':shortest=1,"
+            f"setsar=1,format={pixel_format}")
+    return chain
+
+# Backward-safe names: no old call can crop the foreground.
+def full_bleed_photo(im,size=(1080,1920)):
+    return blurred_photo(im,size)
 
 def full_bleed_filter(width,height,fps=None,pixel_format="yuv420p"):
-    """Aspect-correct scale-to-cover for video, no coloured pad or inset."""
-    chain=("scale='max(2,trunc(iw*sar/2)*2)':ih,setsar=1,"
-           f"scale={width}:{height}:force_original_aspect_ratio=increase:force_divisible_by=2,"
-           f"crop={width}:{height}:(iw-ow)/2:(ih-oh)*0.42,setsar=1")
-    if fps:chain+=f",fps={fps}"
-    return chain+f",format={pixel_format}"
+    return blurred_video_filter(width,height,fps,pixel_format)
 
 def contain_filter(width, height, area=None, fps=None, pixel_format="yuv420p"):
     """FFmpeg fit/pad, not crop/blur. Normalise SAR before fitting."""

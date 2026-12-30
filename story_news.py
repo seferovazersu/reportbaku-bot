@@ -1,13 +1,13 @@
 """Dedicated 9:16 NEWS Story (independent of the Reels cover and growth Stories).
 
-Source photographs cover the whole canvas; titles overlay actual photo pixels.
+Original photos remain intact with a soft photo-derived background.
 """
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageChops
 from make_post import (BRAND, MARGIN, font, fit_block, draw_lines, highlight_indices,
                        draw_topbar, draw_tag, az_upper, baku_today, clean_text,
                        gradient_mask, darken, branded_background, WHITE, MUTED, RED)
-from smart_design import (load_photo, full_bleed_photo,
+from smart_design import (load_photo, blurred_photo,
                           watermark, title_cap, LIGHT_BLUE)
 
 W,H=1080,1920
@@ -18,7 +18,7 @@ def _story_canvas(src):
     """Return canvas, original source rectangles and layout class."""
     if src is None:
         return branded_background((W,H),base_y=H-4),[],"none"
-    canvas,rect=full_bleed_photo(src,(W,H))
+    canvas,rect=blurred_photo(src,(W,H))
     return canvas,[rect],"portrait" if src.width/src.height<=0.83 else "wide"
 
 def make_story_image(photo,category,headline,out,highlight=None,date=None,source_note="",summary=""):
@@ -57,6 +57,9 @@ def make_story_image(photo,category,headline,out,highlight=None,date=None,source
         # As in Reels, omit only if every candidate could obscure a subject.
         watermark(img,rect,BRAND["mode"],font,[(0,0,W,295),(0,tag_y-18,W,H)])
     shade=ImageChops.lighter(top,ImageChops.multiply(lower,tail))
+    for rect in rects:
+        if rect[1]>=295 and rect[3]<=tag_y:
+            shade.paste(0,rect)
     img=darken(img,shade)
     bar=Image.new("RGBA",(W,160))
     draw_topbar(bar,date)

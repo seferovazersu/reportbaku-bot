@@ -35,7 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
-                          full_bleed_photo, full_bleed_filter,
+                          blurred_photo, blurred_video_filter, media_rect as intact_media_rect,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -334,7 +334,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     rect = None
     if photo and os.path.exists(photo):
         src = load_photo(photo)
-        img, rect = full_bleed_photo(src, (VW,VH))
+        img, rect = blurred_photo(src, (VW,VH))
     else:
         img = background(None, (VW,VH), base_y=VH-4)
     # Keep media readable and text within the central grid-safe area.
@@ -344,12 +344,19 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
                                          title_cap(headline,88), 42, 5, 1.12, max_h=310)
     y = 1320 - len(lines)*int(size*1.12)
+    if rect and rect[3]<=1080:
+        y=max(y,rect[3]+76)
+        f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
+            title_cap(headline,88),42,5,1.12,max_h=REEL_FOOTER-30-y)
     if rect:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
-    img = darken(img, ImageChops.lighter(
+    shade = ImageChops.lighter(
         ImageChops.multiply(gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.65),
                             gradient_mask((VW,VH),1500,1919,1.0,0.44)),
-        gradient_mask((VW,VH),130,350,0.53,0.0)))
+        gradient_mask((VW,VH),130,350,0.53,0.0))
+    if rect and rect[1]>=300 and rect[3]<=y-65:
+        shade.paste(0,rect)
+    img = darken(img,shade)
     top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
     img.paste(top,(0,120),top)
     if category:draw_tag(img,MARGIN,y-65,az_upper(category))
@@ -491,29 +498,40 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     script = fix_turkish(expand_abbreviations(script))
     lead, tail = LEAD, TAIL
     got = None
-    if audio_from:                                   # videonun öz səsi (diktor səsi olmadan)
+    direct_original=bool(audio_from and inset and inset.get("kind")=="video"
+        and os.path.abspath(str(audio_from))==os.path.abspath(str(inset["path"])))
+    original_duration=probe_duration(inset["path"]) if direct_original else None
+    if direct_original and (not original_duration or original_duration<=0):
+        print("  Orijinal video müddəti oxunmadı.")
+        return None
+    if audio_from and not direct_original:                                   # videonun öz səsi (diktor səsi olmadan)
         pcm0 = extract_pcm(audio_from)
         if pcm0:
             got, lead, tail = (pcm0, 24000, "original səs"), 0.0, 0.4
         else:
             print("  Videoda səs yoxdur, diktor səsi işlədilir.")
-    if silent and not got:
+    if silent and not got and not direct_original:
         est = max(6.0, len(script.split()) / 2.3)
         got = (b"\x00\x00" * int(24000 * est), 24000, "səssiz")
-    if not got:
+    if not got and not direct_original:
         got = tts_pcm(script, voice, mood)
-    if not got and "429" in TTS_LAST_ERROR and audio_mode in ("mix", "intro_orig") and inset and inset.get("kind") == "video":
+    if not direct_original and not got and "429" in TTS_LAST_ERROR and audio_mode in ("mix", "intro_orig") and inset and inset.get("kind") == "video":
         return None          # diktor səsi olmadan bu rejim hazırlanmır (orijinal səs yanlış çıxmasın)
-    if not got and "429" in TTS_LAST_ERROR:
+    if not direct_original and not got and "429" in TTS_LAST_ERROR:
         # Səs limiti bitib: səssiz (yalnız mətn və şəkil) Reels hazırlanır
         est = max(6.0, len(script.split()) / 2.3)
         got = (b"\x00\x00" * int(24000 * est), 24000, "səs limiti bitib (səssiz)")
-    if not got:
+    if not got and not direct_original:
         return None
-    pcm, rate, model = got
-    speech = len(pcm) / 2 / rate
-    total = lead + speech + tail
-    if min_total and total < min_total:
+    if direct_original:
+        pcm,rate,model=b"",24000,"original səs"
+        speech=total=original_duration
+        lead=tail=0.0
+    else:
+        pcm, rate, model = got
+        speech = len(pcm) / 2 / rate
+        total = lead + speech + tail
+    if not direct_original and min_total and total < min_total:
         total = min_total
         tail = total - lead - speech
     if inset and inset.get("kind") == "video" and not audio_from and not skip_brand:
@@ -521,7 +539,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         if vd:
             total = max(total, min(vd, 180.0))          # video səs bitəndən sonra da öz müddəti qədər davam etsin
             tail = total - lead - speech
-    n_frames = int(total * FPS)
+    n_frames = max(1,round(total * FPS)) if direct_original else int(total * FPS)
     date = date or baku_today()
     holiday = None
     try:
@@ -539,10 +557,12 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     reader, piece_img, last_inset, media_rect = None, None, None, None
     if inset and inset.get("kind") == "video":
         try:
-            media_rect=(0,0,VW,VH)
+            source_size=video_size(inset["path"])
+            media_rect=intact_media_rect(source_size,(VW,VH)) if source_size else None
             reader=subprocess.Popen(
-                ["ffmpeg","-loglevel","error","-filter_threads","1","-stream_loop","-1","-i",inset["path"],
-                 "-vf",full_bleed_filter(VW,VH,FPS,"rgb24"),
+                ["ffmpeg","-loglevel","error","-filter_threads","1"]+
+                ([] if direct_original else ["-stream_loop","-1"])+
+                ["-i",inset["path"],"-vf",blurred_video_filter(VW,VH,FPS,"rgb24"),
                  "-f","rawvideo","-pix_fmt","rgb24","-"],
                 stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
         except Exception as e:
@@ -551,14 +571,14 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     elif inset and inset.get("path"):
         try:
             src=load_photo(inset["path"])
-            piece_img,media_rect=full_bleed_photo(src,(VW,VH))
+            piece_img,media_rect=blurred_photo(src,(VW,VH))
         except Exception as e:
             print("  Media hazırlanmadı:",str(e)[:100])
     if reader is None and piece_img is None:
         if photo and os.path.exists(photo):
             try:
                 src=load_photo(photo)
-                piece_img,media_rect=full_bleed_photo(src,(VW,VH))
+                piece_img,media_rect=blurred_photo(src,(VW,VH))
             except Exception:
                 piece_img=None
         if piece_img is None:
@@ -587,7 +607,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     layers.append((headline_layer,MARGIN,head_y))
     # Captions use the actual narration script; no fabricated transcript for original audio.
     caption_layers=[]
-    if growth_digest or (not audio_from and speech>0):
+    if not direct_original and (growth_digest or (not audio_from and speech>0)):
         from growth_reels import captions
         caption_layers=captions(script,growth_digest,highlight,lead,speech)
     cap_index=0
@@ -596,6 +616,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         gradient_mask((VW,VH),95,310,0.53,0.0),
         ImageChops.multiply(gradient_mask((VW,VH),max(310,tag_y-80),head_y-20,0.0,0.66),
                              gradient_mask((VW,VH),1510,1890,1.0,0.44)))
+    if media_rect and media_rect[1]>=300 and media_rect[3]<=REEL_TAG:
+        shade_mask.paste(0,media_rect)
     shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
     wm_pos,wm_layers=None,None
     wm_font=font(31,"semibold")
@@ -606,13 +628,31 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     # --- Kadrları yaz ---
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     audio_path = str(Path(out).with_suffix(".pcm"))
-    Path(audio_path).write_bytes(b"\x00\x00" * int(rate * lead) + pcm + b"\x00\x00" * int(rate * tail))
+    if not direct_original:
+        Path(audio_path).write_bytes(b"\x00\x00" * int(rate * lead) + pcm + b"\x00\x00" * int(rate * tail))
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (VW, VH), "-r", str(FPS), "-i", "-",
-           "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", audio_path,
-           "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", str(FPS),
-           "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
-           "-movflags", "+faststart", "-shortest", str(out)]
+    ]
+    if direct_original:
+        cmd+=["-i",str(audio_from),"-map","0:v:0","-map","1:a:0?"]
+    else:
+        cmd+=["-f","s16le","-ar",str(rate),"-ac","1","-i",audio_path]
+    cmd+=["-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", str(FPS),
+           ]
+    if direct_original:
+        # Keep original sound, channel count and sample rate. AAC is compatible
+        # with the existing publishing pipeline; no artificial intro or tail.
+        try:
+            codec=subprocess.run(["ffprobe","-v","error","-select_streams","a:0",
+                "-show_entries","stream=codec_name","-of","csv=p=0",str(audio_from)],
+                capture_output=True,text=True,timeout=20).stdout.strip()
+        except Exception:
+            codec=""
+        cmd+=(["-c:a","copy"] if codec=="aac" else ["-c:a","aac","-b:a","192k"])
+        cmd+=["-t",str(total)]
+    else:
+        cmd+=["-c:a","aac","-b:a","128k","-ar","44100","-shortest"]
+    cmd+=["-movflags","+faststart",str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(n_frames):
         t=i/FPS
@@ -622,7 +662,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 last_inset=Image.frombytes("RGB",(VW,VH),raw)
             if last_inset is None:
                 # Fail visibly instead of silently approving a blank video.
-                reader.kill(); reader.wait()
+                reader.kill(); reader.wait(); reader.stdout.close()
                 proc.stdin.close(); proc.wait()
                 Path(audio_path).unlink(missing_ok=True)
                 Path(out).unlink(missing_ok=True)
@@ -675,6 +715,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     if reader is not None:
         reader.kill()
         reader.wait()
+        reader.stdout.close()
     try:
         os.remove(audio_path)
     except OSError:
@@ -682,12 +723,12 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     if proc.returncode != 0:
         print("  ffmpeg xətası")
         return None
-    if not skip_brand:
+    if not skip_brand and not direct_original:
         add_intro(out, at_end=True)
         if audio_mode == "mix" and inset and inset.get("kind") == "video":
             mix_original(out, inset["path"])
         # fon tonu söndürülüb (uğultu kimi səslənirdi); real musiqi faylı ilə yenidən qurula bilər
-    return {"duration": total + 1.0, "model": model, "words": len(script.split())}
+    return {"duration": total + (0.0 if skip_brand or direct_original else 1.0), "model": model, "words": len(script.split())}
 
 
 # ---------------- Sınaq ----------------

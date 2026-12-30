@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 
 from make_post import make_post, make_collage, set_brand, BRAND, font
-from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, full_bleed_photo, full_bleed_filter, watermark,
+from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, blurred_photo, blurred_video_filter, media_rect as intact_media_rect, watermark,
                           watermark_geometry, watermark_layers, handle)
 from build_video import make_video, make_cover_image, VW, VH
 from story_news import make_story_image
@@ -160,8 +160,8 @@ def transcode_carousel(src, out, start=0.0, source_note=""):
     """4:5, keep every source edge; retain optional audio and source note."""
     from PIL import Image, ImageStat
     import io
-    base = contain_filter(1080, 1350)
-    rect = contain_rect(video_size(src) or (16,9), (0,0,1080,1350))
+    base = blurred_video_filter(1080, 1350)
+    rect = intact_media_rect(video_size(src) or (16,9), (1080,1350))
     with tempfile.TemporaryDirectory(prefix="design-carousel-") as tmp:
         overlay = Path(tmp) / "overlay.png"
         layer = Image.new("RGBA",(1080,1350))
@@ -190,7 +190,7 @@ def transcode_carousel(src, out, start=0.0, source_note=""):
 
 def photo_45(src, out, source_note=""):
     """Karusel: 4:5, no crop or blurred copy."""
-    image,rect=place_photo(load_photo(src),(1080,1350))
+    image,rect=blurred_photo(load_photo(src),(1080,1350))
     watermark(image,rect,BRAND["mode"],font,[(0,1220,1080,1350)] if source_note else [])
     if source_note:
         layer=viewer_credit_strip(source_note)
@@ -200,7 +200,7 @@ def photo_45(src, out, source_note=""):
 
 
 def montage(items, out, photo_secs=4, video_secs=None):
-    """Full-bleed clips for the 9:16 news Reel, avoiding double scaling."""
+    """Keep every source edge in montages; only background is blurred."""
     W,H=1080,1920
     folder=Path(out).parent
     segs=[]
@@ -209,7 +209,7 @@ def montage(items, out, photo_secs=4, video_secs=None):
         if typ=="photo":
             # Apply EXIF orientation exactly once before FFmpeg.
             photo=load_photo(path)
-            photo,_=full_bleed_photo(photo,(W,H))
+            photo,_=blurred_photo(photo,(W,H))
             normalized=folder/("design_segment%d.png"%i)
             photo.save(normalized)
             pre=["-loop","1","-t",str(photo_secs),"-i",str(normalized)]
@@ -217,7 +217,7 @@ def montage(items, out, photo_secs=4, video_secs=None):
             size=video_size(path)
             normalized=None
             pre=(["-t",str(video_secs)] if video_secs else [])+["-i",str(path)]
-        flt=full_bleed_filter(W,H,24)
+        flt=blurred_video_filter(W,H,24)
         try:
             if run_ffmpeg(pre+["-filter_threads","1","-vf",flt,"-an","-c:v","libx264","-preset","veryfast",
                                 "-crf","23","-r","24",str(seg)]):
@@ -572,6 +572,9 @@ def rebuild_original(r, pending):
                      audio_from=str(src), sensitive=bool(r.get("sensitive")), holiday_text=r.get("caption", ""))
     if not res:
         raise RuntimeError("Orijinal səslə video hazırlanmadı")
+    cover=VIDEOS_DIR/(r["id"]+".jpg")
+    if extract_frame(out,cover,0):
+        r["cover"]=cover.name
     r["status"] = "pending"
     r["original_audio"] = True
     r.pop("src_video_file_id", None)
