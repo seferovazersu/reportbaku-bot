@@ -33,6 +33,9 @@ from make_post import (MARGIN, NAVY, NAVY_DEEP, ELECTRIC, RED, cover,
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
 from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
+from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
+                          title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
+                          LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
 FPS = 24
@@ -276,14 +279,8 @@ def paste_fade(frame, layer, x, y, alpha, rise=22):
 
 
 def fit_blur(img, size):
-    """Şəkli kəsmədən sığdırır; qalan yer onun bulanıq surəti ilə dolur."""
-    w, h = size
-    bgc = cover(img.convert("RGB"), size).filter(ImageFilter.GaussianBlur(26))
-    bgc = Image.blend(bgc, Image.new("RGB", size, (4, 12, 30)), 0.35)
-    fg = img.convert("RGB")
-    fg.thumbnail(size, Image.LANCZOS)
-    bgc.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
-    return bgc
+    """Compatibility name: now fits using clean navy padding, without blur."""
+    return place_photo(img, size)[0]
 
 
 def probe_duration(path):
@@ -333,42 +330,53 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     date = date or baku_today()
     headline, category = clean_text(headline) or "Xəbər", clean_text(category)
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
-    img = background(photo, (VW, VH), base_y=VH - 4).convert("RGBA")
-    dark = Image.new("RGBA", (VW, VH), (4, 12, 30, 0))
-    dark_a = Image.new("L", (VW, VH), 0)
-    dd = ImageDraw.Draw(dark_a)
-    dd.rectangle([0, 0, VW, VH], fill=110)                     # ümumi yüngül qaralma
-    dd.rectangle([0, 430, VW, 1480], fill=190)                 # başlıq zonası daha tünd
-    dark.putalpha(dark_a)
-    img = Image.alpha_composite(img, dark).convert("RGB")
-    top = Image.new("RGBA", (VW, 160), (0, 0, 0, 0))
-    draw_topbar(top, date)
-    img.paste(top, (0, 200), top)
-    d = ImageDraw.Draw(img)
+    rect = None
+    if photo and os.path.exists(photo):
+        src = load_photo(photo)
+        img, rect = place_photo(src, (VW,VH), reel_area(src.size))
+    else:
+        img = background(None, (VW,VH), base_y=VH-4)
+    # Keep media readable and text within the central grid-safe area.
     words = headline.split()
-    max_w = VW - 2 * MARGIN
-    f, size, lines, _ = fit_block(d, words, "extrabold", max_w, 132, 64, 5, 1.08, max_h=640)
-    hl = highlight_indices(words, highlight)
-    h = len(lines) * int(size * 1.08)
-    y = 940 - h // 2
-    draw_tag(img, MARGIN, y - 48 - 40, az_upper(category))
-    draw_lines(d, MARGIN, y, words, lines, f, size, 1.08,
-               lambda i: ELECTRIC if i in hl else (255, 255, 255))
-    foot = Image.new("RGBA", (VW, 96), (0, 0, 0, 0))
-    draw_footer(foot, 0, clean_text(source_note))
-    img.paste(foot, (0, 1570), foot)
+    max_w = REEL_RIGHT-MARGIN
+    d = ImageDraw.Draw(img)
+    f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
+                                         title_cap(headline,88), 42, 5, 1.12, max_h=310)
+    y = 1320 - len(lines)*int(size*1.12)
+    img = darken(img, ImageChops.lighter(
+        gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.83),
+        gradient_mask((VW,VH),130,350,0.70,0.0)))
+    if rect:
+        watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
+    top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
+    img.paste(top,(0,120),top)
+    if category:draw_tag(img,MARGIN,y-65,az_upper(category))
+    hl=highlight_indices(words,highlight)
+    draw_lines(ImageDraw.Draw(img),MARGIN,y,words,lines,f,size,1.12,
+               lambda i: LIGHT_BLUE if i in hl else (255,255,255),truncated)
+    foot = reel_footer(source_note)
+    img.paste(foot,(0,REEL_FOOTER),foot)
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     img.save(out, quality=93)
     return out
 
 
 # ---------------- Brend: intro və şəffaf logo ----------------
-def brand_watermark(size=210, alpha=0.5):
-    """Yarımşəffaf RB loqosu (videonun içində)."""
-    logo = draw_logo(size, "light").convert("RGBA")
-    a = logo.getchannel("A").point(lambda v: int(v * alpha))
-    logo.putalpha(a)
-    return logo
+def reel_footer(source_note):
+    """Compact footer clear of the Instagram right/bottom controls."""
+    layer=Image.new("RGBA",(VW,58))
+    d=ImageDraw.Draw(layer)
+    txt=clean_text(source_note) or ("BAKUZOOM · BAKININ GÜNDƏLİK ÜZÜ." if BRAND["mode"]=="bz" else "HADİSƏLƏRİN DOĞRU ÜZÜ.")
+    size=24
+    while size>17 and d.textlength(txt,font=font(size,"semibold"))>REEL_RIGHT-MARGIN-16:
+        size-=1
+    f=font(size,"semibold")
+    while txt and d.textlength(txt+"…",font=f)>REEL_RIGHT-MARGIN-16:
+        txt=txt[:-1]
+    if txt!=clean_text(source_note) and source_note:txt=txt.rstrip()+"…"
+    d.rectangle((MARGIN,12,MARGIN+6,34),fill=RED)
+    d.text((MARGIN+15,9),txt,font=f,fill=MUTED)
+    return layer
 
 
 def add_intro(main_path, seconds=1.0, at_end=True):
@@ -445,7 +453,7 @@ def mix_original(out, src, vol=0.12):
 
 def make_video(category, headline, summary, source_note, out, photo=None,
                highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None):
-    """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi, altyazı yoxdur). {'duration':..., 'model':..., 'words':...} və ya None."""
+    """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi; məlum diktor mətnindən altyazı). {'duration':..., 'model':..., 'words':...} və ya None."""
     if source_note == VIEWER_SOURCE:
         headline = strip_viewer_label(headline)
         summary = strip_viewer_label(summary)
@@ -525,79 +533,76 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             print("  Bayram rejimi: standart (təqvim və ya parametr)")
     except Exception:
         print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
-    top_h = FULL_TOP if inset else TOP_H
-    footer_y = FULL_FOOTER if inset else FOOTER_Y
-    if inset and source_note:
-        # Keep the viewer credit above the bottom Instagram overlay.
-        footer_y = min(footer_y, VH - 340)
     print("  Səs: %.1f san. (%s), video: %.1f san., %d söz" % (speech, model, total, len(script.split())))
-
-    # --- Yuxarı hissə ---
-    reader, piece_img, last_inset = None, None, None
-    if inset:
+    reader, piece_img, last_inset, media_rect = None, None, None, None
+    if inset and inset.get("kind") == "video":
         try:
-            if inset.get("kind") == "video":
-                flt = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=25:3[bg];"
-                       "[b]scale=%d:%d:force_original_aspect_ratio=decrease[fg];"
-                       "[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=%d,format=rgb24" % (VW, top_h, VW, top_h, VW, top_h, FPS))
-                reader = subprocess.Popen(
-                    ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", inset["path"],
-                     "-filter_complex", flt, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
-                    stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-            else:
-                piece_img = fit_blur(Image.open(inset["path"]), (VW, top_h))
+            src_size=video_size(inset["path"])
+            area=reel_area(src_size)
+            # Unknown metadata still uses contain, never a crop.
+            media_rect=contain_rect(src_size or (16,9),area)
+            reader=subprocess.Popen(
+                ["ffmpeg","-loglevel","error","-filter_threads","1","-stream_loop","-1","-i",inset["path"],
+                 "-vf",contain_filter(VW,VH,area,FPS,"rgb24"),
+                 "-f","rawvideo","-pix_fmt","rgb24","-"],
+                stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
         except Exception as e:
-            print("  Media hazırlanmadı:", str(e)[:100])
-            reader, piece_img = None, None
-    use_media = reader is not None or piece_img is not None
-    if not use_media:
-        top_h, footer_y = TOP_H, FOOTER_Y
-    bg = None
-    if not use_media:
-        bg = background(photo, (VW, top_h), base_y=top_h - 4)
-        bg = darken(bg, gradient_mask((VW, top_h), 0, 260, 0.65, 0.0))
-
-    base = Image.new("RGB", (VW, VH), NAVY)
-    bd = ImageDraw.Draw(base)
-    bd.rectangle([0, top_h, VW, top_h + 8], fill=ELECTRIC)
-    bd.rectangle([0, top_h, 230, top_h + 8], fill=RED)
-    topbar = Image.new("RGBA", (VW, 160), (0, 0, 0, 0))
-    draw_topbar(topbar, date)
-    footer = Image.new("RGBA", (VW, 96), (0, 0, 0, 0))
-    draw_footer(footer, 0, source_note)
-    base.paste(footer, (0, footer_y), footer)
-    bot_y = footer_y - 430 - 60
-    bot_h = VH - bot_y
-    bot_shade = Image.new("RGB", (VW, bot_h), NAVY_DEEP)
-    bot_mask = gradient_mask((VW, bot_h), 0, bot_h, 0.0, 0.95)
-    shade = Image.new("RGB", (VW, 340), NAVY_DEEP)
-    shade_mask = gradient_mask((VW, 340), 0, 340, 0.7, 0.0)
-
-    # --- Başlıq (kateqoriya etiketi mediyanın alt kənarında) ---
-    max_w = VW - 2 * MARGIN
-    probe = ImageDraw.Draw(Image.new("RGB", (10, 10)))
-    h_words = headline.split()
-    tag_y = (footer_y - 430) if use_media else top_h + 52
-    head_y = tag_y + 48 + 26
-    hf, hsize, h_lines, _ = fit_block(probe, h_words, "extrabold", max_w, 76, 46, 5, 1.12,
-                                      max_h=max(150, footer_y - 50 - head_y))
-    hl = highlight_indices(h_words, highlight)
-    layers = []
-    tag_layer = Image.new("RGBA", (700, 52), (0, 0, 0, 0))
-    draw_tag(tag_layer, 0, 0, az_upper(category))
-    layers.append((tag_layer, MARGIN, tag_y, 0.15))
-    for li, line in enumerate(h_lines):
-        lay = line_layer(h_words, line, hf, hsize, 1.12,
-                         lambda i: ELECTRIC if i in hl else (255, 255, 255), max_w)
-        layers.append((lay, MARGIN, head_y + li * int(hsize * 1.12), (0.15 + 0.10 * li) if os.getenv("SMART_REELS_PRO","").lower()=="true" else (0.3 + 0.22 * li)))
-
-    # Growth captions: pre-render once, not per frame; only known narration.
-    pro = os.getenv("SMART_REELS_PRO","").lower()=="true"
-    caption_layers = []
-    if growth_digest or (pro and not audio_from and "səssiz" not in model.lower() and speech>0):
+            print("  Video hazırlanmadı:",str(e)[:100])
+            reader=None
+    elif inset and inset.get("path"):
+        try:
+            src=load_photo(inset["path"])
+            piece_img,media_rect=place_photo(src,(VW,VH),reel_area(src.size))
+        except Exception as e:
+            print("  Media hazırlanmadı:",str(e)[:100])
+    if reader is None and piece_img is None:
+        if photo and os.path.exists(photo):
+            try:
+                src=load_photo(photo)
+                piece_img,media_rect=place_photo(src,(VW,VH),reel_area(src.size))
+            except Exception:
+                piece_img=None
+        if piece_img is None:
+            piece_img=background(None,(VW,VH),base_y=VH-4)
+    topbar=Image.new("RGBA",(VW,160)); draw_topbar(topbar,date)
+    footer=reel_footer(source_note)
+    footer_y=REEL_FOOTER
+    tag_y,head_y=REEL_TAG,REEL_HEAD
+    max_w=REEL_RIGHT-MARGIN
+    probe=ImageDraw.Draw(Image.new("RGB",(10,10)))
+    h_words=headline.split()
+    hf,hsize,h_lines,h_trunc=fit_block(probe,h_words,"extrabold",max_w,
+                        title_cap(headline,76),38,5,1.10,max_h=footer_y-40-head_y)
+    hl=highlight_indices(h_words,highlight)
+    layers=[]
+    if category:
+        tag_layer=Image.new("RGBA",(max_w,52))
+        draw_tag(tag_layer,0,0,az_upper(category))
+        layers.append((tag_layer,MARGIN,tag_y,0.08))
+    # Display the full caption if possible; use safe ellipsis if an extreme
+    # headline cannot fit. Complete title remains in the Instagram caption.
+    headline_layer=Image.new("RGBA",(max_w,len(h_lines)*int(hsize*1.10)+12))
+    draw_lines(ImageDraw.Draw(headline_layer),0,0,h_words,h_lines,hf,hsize,1.10,
+               lambda i: LIGHT_BLUE if i in hl else (255,255,255),h_trunc)
+    layers.append((headline_layer,MARGIN,head_y,0.12))
+    # Captions use the actual narration script; no fabricated transcript for original audio.
+    caption_layers=[]
+    if growth_digest or (not audio_from and speech>0):
         from growth_reels import captions
-        caption_layers = captions(script, growth_digest, highlight, lead, speech)
+        caption_layers=captions(script,growth_digest,highlight,lead,speech)
     cap_index=0
+    # Restrict shading to top branding and bottom headlines. Landscape
+    # media is in its own region, so its pixels receive no heavy shading.
+    shade_mask=ImageChops.lighter(
+        gradient_mask((VW,VH),95,310,0.70,0.0),
+        ImageChops.multiply(gradient_mask((VW,VH),930,1110,0.0,0.86),
+                             gradient_mask((VW,VH),1510,1890,1.0,0.25)))
+    shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
+    wm_pos,wm_layers=None,None
+    wm_font=font(31,"semibold")
+    avoid=[(0,0,VW,300),(0,930,VW,VH),(REEL_RIGHT,0,VW,VH)]
+    bar_y=footer_y-15
+    bar_w=REEL_RIGHT-MARGIN
 
     # --- Kadrları yaz ---
     Path(out).parent.mkdir(parents=True, exist_ok=True)
@@ -606,65 +611,64 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (VW, VH), "-r", str(FPS), "-i", "-",
            "-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", audio_path,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", str(FPS),
+           "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", str(FPS),
            "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
            "-movflags", "+faststart", "-shortest", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    WM = brand_watermark()
-    bar_y = footer_y - 18
-    bar_w = VW - 2 * MARGIN
     for i in range(n_frames):
-        t = i / FPS
-        frame = base.copy()
+        t=i/FPS
         if reader is not None:
-            raw = read_exact(reader.stdout, VW * top_h * 3)
-            if len(raw) == VW * top_h * 3:
-                last_inset = Image.frombytes("RGB", (VW, top_h), raw)
-            top = last_inset if last_inset is not None else Image.new("RGB", (VW, top_h), NAVY)
+            raw=read_exact(reader.stdout,VW*VH*3)
+            if len(raw)==VW*VH*3:
+                last_inset=Image.frombytes("RGB",(VW,VH),raw)
+            if last_inset is None:
+                # Fail visibly instead of silently approving a blank video.
+                reader.kill(); reader.wait()
+                proc.stdin.close(); proc.wait()
+                Path(audio_path).unlink(missing_ok=True)
+                Path(out).unlink(missing_ok=True)
+                print("  Mənbə video kadrı oxunmadı.")
+                return None
+            frame=last_inset.copy()
         else:
-            src = piece_img if piece_img is not None else bg
-            z = 1 + 0.05 * (t / total)                     # yavaş yaxınlaşma (zoom)
-            cw_, ch_ = VW / z, top_h / z
-            x0, y0 = (VW - cw_) / 2, (top_h - ch_) / 2
-            top = src.crop((int(x0), int(y0), int(x0 + cw_), int(y0 + ch_))).resize((VW, top_h), Image.BILINEAR)
-        frame.paste(top, (0, 0))
-        if use_media:
-            frame.paste(shade, (0, 0), shade_mask)
-            frame.paste(bot_shade, (0, bot_y), bot_mask)         # üst loqonun oxunması üçün kölgə
+            frame=piece_img.copy()
+        frame.paste(shade_img,(0,0),shade_mask)
+        if media_rect and i==0:
+            wm_pos=watermark_geometry(frame,media_rect,wm_font,avoid)
+            if wm_pos:
+                wm_layers=watermark_layers(handle(BRAND["mode"]),wm_font,
+                                          (wm_pos[2]-wm_pos[0],wm_pos[3]-wm_pos[1]))
+        if wm_layers:
+            paste_watermark(frame,wm_pos,wm_layers)
         if holiday:
-            try:
-                holiday.background(frame, t)
-            except Exception:
-                holiday = None
-        frame.paste(topbar, (0, 120), topbar)
+            try:holiday.background(frame,t)
+            except Exception:holiday=None
+        frame.paste(topbar,(0,120),topbar)
         if holiday:
-            try:
-                holiday.foreground(frame, t)
-            except Exception:
-                holiday = None
-        if use_media and source_note:
-            # Full-screen media covers the base background, so draw the
-            # footer again AFTER the media/shading, never under the image.
-            frame.paste(footer, (0, footer_y), footer)
-        for lay, x, y, ta in layers:
-            paste_fade(frame, lay, x, y, clamp((t - ta) / 0.35))
-        frame.paste(WM, (VW - 250, top_h - 250), WM)         # yarımşəffaf RB logosu
+            try:holiday.foreground(frame,t)
+            except Exception:holiday=None
+        frame.paste(footer,(0,footer_y),footer)
+        for lay,x,y,ta in layers:
+            paste_fade(frame,lay,x,y,clamp((t-ta)/0.25),rise=0)
         if caption_layers and t>=lead:
             while cap_index<len(caption_layers) and t>=caption_layers[cap_index][1]:
                 cap_index+=1
             if cap_index<len(caption_layers):
                 start,end,layer=caption_layers[cap_index]
                 if start<=t<end:
-                    cy = (340 if growth_digest else tag_y - layer.height - 25)
-                    paste_fade(frame,layer,(VW-layer.width)//2,cy,clamp((t-start)/0.12))
-        d = ImageDraw.Draw(frame)                          # irəliləyiş xətti
-        d.rectangle([MARGIN, bar_y, MARGIN + bar_w, bar_y + 5], fill=(30, 46, 80))
-        d.rectangle([MARGIN, bar_y, MARGIN + int(bar_w * clamp(t / total)), bar_y + 5], fill=ELECTRIC)
+                    # Below wide media, above the headline; portrait content
+                    # may be overlaid only in this reserved lower band.
+                    cy=REEL_TAG-layer.height-12
+                    paste_fade(frame,layer,MARGIN,cy,clamp((t-start)/0.08),rise=0)
+        d=ImageDraw.Draw(frame)
+        d.rectangle([MARGIN,bar_y,MARGIN+bar_w,bar_y+5],fill=(30,46,80))
+        d.rectangle([MARGIN,bar_y,MARGIN+int(bar_w*clamp(t/total)),bar_y+5],fill=ELECTRIC)
         proc.stdin.write(frame.tobytes())
     proc.stdin.close()
     proc.wait()
     if reader is not None:
         reader.kill()
+        reader.wait()
     try:
         os.remove(audio_path)
     except OSError:

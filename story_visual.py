@@ -3,6 +3,7 @@ import random, math, subprocess, tempfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps, ImageFilter
 from make_post import draw_topbar, baku_today, set_brand, font
+from smart_design import load_photo, place_photo, contain_filter
 W,H=1080,1920
 PALETTES={"city":((46,96,142),(227,156,112),(24,58,81)),
           "night":((8,19,55),(72,61,113),(16,35,64)),
@@ -39,8 +40,7 @@ def illustration(style="city"):
     return im
 
 def photo(path):
-    with Image.open(path) as im:
-        return ImageOps.fit(ImageOps.exif_transpose(im).convert("RGB"),(W,H),method=Image.Resampling.LANCZOS)
+    return place_photo(load_photo(path),(W,H))[0]
 
 def overlay(p,style="city",illustrative=False):
     from growth_render import block
@@ -75,6 +75,6 @@ def video(p,src,out,style="city"):
     # 15-second silent question clip; never adds music or reuses source sound.
     with tempfile.TemporaryDirectory() as tmp:
         layer=Path(tmp)/"overlay.png";overlay(p,style,False).save(layer)
-        flt="[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=24[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]"
+        flt="[0:v]"+contain_filter(W,H,fps=24)+"[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]"
         r=subprocess.run(["ffmpeg","-y","-loglevel","error","-stream_loop","-1","-i",str(src),"-i",str(layer),"-filter_complex",flt,"-map","[o]","-t","15","-an","-c:v","libx264","-preset","veryfast","-crf","23","-movflags","+faststart",str(out)],capture_output=True,timeout=180)
         if r.returncode or not Path(out).is_file():raise RuntimeError("Video Story hazırlanmadı.")

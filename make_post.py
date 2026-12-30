@@ -17,6 +17,7 @@ import subprocess
 from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
+from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE
 
 # ---------------- Marka ----------------
 W, H = 1080, 1350
@@ -206,30 +207,20 @@ def make_collage(paths, out, size=(1080, 1080)):
     """1-5 şəkildən yumşaq (feathered) kompozisiya: kənarları bir-birinə şəffaflaşaraq keçir."""
     from PIL import ImageFilter
     W, H = size
-    imgs = [Image.open(p).convert("RGB") for p in paths[:5]]
+    imgs = [load_photo(p) for p in paths[:5]]
     if len(imgs) == 1:
         imgs[0].save(out, quality=93)
         return out
     rows = {2: [2], 3: [3], 4: [2, 2], 5: [3, 2]}[len(imgs)]
     base = Image.new("RGB", (W, H), NAVY_DEEP)
-    feather = max(30, W // 14)
     idx = 0
     rh = H // len(rows)
     for r, cols in enumerate(rows):
         cw = W // cols
         for c in range(cols):
             im = imgs[idx]; idx += 1
-            tw, th = cw + feather * 2, rh + feather * 2
-            tile = cover(im, (tw, th)).convert("RGBA")
-            alpha = Image.new("L", (tw, th), 255)
-            px = alpha.load()
-            for x in range(tw):
-                hx = min(1.0, x / feather, (tw - 1 - x) / feather)
-                for y in range(th):
-                    vy = min(1.0, y / feather, (th - 1 - y) / feather)
-                    px[x, y] = int(255 * min(hx, vy))
-            tile.putalpha(alpha)
-            base.paste(tile, (c * cw - feather, r * rh - feather), tile)
+            tile, _ = place_photo(im, (cw, rh), fill=NAVY_DEEP)
+            base.paste(tile, (c*cw, r*rh))
     base.save(out, quality=93)
     return out
 
@@ -246,7 +237,7 @@ def cover(img, size):
 
 def background(photo, size, base_y):
     if photo and os.path.exists(photo):
-        img = cover(Image.open(photo).convert("RGB"), size)
+        img, _ = place_photo(load_photo(photo), size)
         return Image.blend(img, Image.new("RGB", size, NAVY), 0.22)  # marka tonu
     return branded_background(size, base_y)
 
@@ -306,7 +297,7 @@ def fit_block(d, words, weight, max_w, size_max, size_min, max_lines, line_h, ma
         f = font(size, weight)
         lines = wrap_words(d, words, f, max_w)
         h = len(lines) * int(size * line_h)
-        if len(lines) <= max_lines and (max_h is None or h <= max_h):
+        if len(lines) <= max_lines and (max_h is None or h <= max_h) and all(d.textlength(w,font=f)<=max_w for w in words):
             return f, size, lines, False
     f = font(size_min, weight)
     lines = wrap_words(d, words, f, max_w)
@@ -338,7 +329,13 @@ def draw_lines(d, x, y, words, lines, f, size, line_h, color_fn, truncated=False
             txt = words[wi]
             if truncated and li == len(lines) - 1 and wi == line[-1]:
                 txt = txt.rstrip(".,;:") + "…"
-            d.text((cx, y), txt, font=f, fill=color_fn(wi))
+            # Guard against long URLs or unbroken tokens overflowing the canvas.
+            remaining = d._image.width - x - cx
+            if d.textlength(txt,font=f)>remaining:
+                while txt and d.textlength(txt+"…",font=f)>remaining:
+                    txt=txt[:-1]
+                txt=txt+"…" if txt else ""
+            if txt:d.text((cx, y), txt, font=f, fill=color_fn(wi))
             cx += d.textlength(txt, font=f) + space
         y += step
     return y
@@ -411,13 +408,16 @@ def draw_footer(img, y_line, source_note):
 
 # ---------------- Şablonlar ----------------
 def _overlay(photo, category, headline, summary, highlight, source_note, date):
-    """Photo fills the 4:5 canvas; only smooth shading, never a solid lower panel.
-    The shared background/footer helpers used by Reels are unchanged.
+    """Preserve the existing 4:5 headline style with uncropped media.
+    A solid brand background is used only where aspect ratios differ.
     """
+    rect = None
     if photo and os.path.exists(photo):
-        with Image.open(photo) as src:
-            img = cover(ImageOps.exif_transpose(src).convert("RGB"), (W, H))
-        # A mild unified brand tint, preserving the original photograph.
+        src = load_photo(photo)
+        # Preserve the full image. For wide sources place it toward the top
+        # so the existing title/summary zone does not swallow the subject.
+        area = (0, 145, W, min(H, 145 + round(W*src.height/src.width))) if src.width/src.height >= 1.15 else (0,0,W,H)
+        img, rect = place_photo(src, (W,H), area)
         img = Image.blend(img, Image.new("RGB", (W, H), NAVY), 0.08)
     else:
         img = branded_background((W, H), base_y=H-4)
@@ -432,7 +432,7 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
 
     h_words = (headline or "Xəbər").split()
     hf, hsize, h_lines, h_trunc = fit_block(
-        d, h_words, "extrabold", max_w, 88, 48, 6, 1.12, max_h=max(145, s_top - 36 - 480))
+        d, h_words, "extrabold", max_w, title_cap(headline, 88), 48, 6, 1.12, max_h=max(145, s_top - 36 - 480))
     h_h = len(h_lines) * int(hsize * 1.12)
     h_top = s_top - 36 - h_h
 
@@ -442,6 +442,8 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     foot = gradient_mask((W, H), max(h_top, 900), H-1, 0.0, 0.80)
     top = gradient_mask((W, H), 30, 270, 0.67, 0.0)
     img = darken(img, ImageChops.lighter(ImageChops.lighter(bottom, foot), top))
+    if rect:
+        watermark(img, rect, BRAND["mode"], font, [(0,0,W,160),(0,h_top-85,W,H)])
     d = ImageDraw.Draw(img)
     draw_topbar(img, date)
     if category:
@@ -466,16 +468,8 @@ def clean_text(text):
 
 
 def fit_photo(path, size):
-    """Foto kəsilmədən sığdırılır; boş yerlər onun bulanıq surəti ilə dolur."""
-    from PIL import ImageFilter
-    img = Image.open(path).convert("RGB")
-    w, h = size
-    bgc = cover(img, size).filter(ImageFilter.GaussianBlur(26))
-    bgc = Image.blend(bgc, Image.new("RGB", size, NAVY_DEEP), 0.35)
-    fg = img.copy()
-    fg.thumbnail(size, Image.LANCZOS)
-    bgc.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2))
-    return bgc
+    """Foto kəsilmədən, bulanıqsız brend fonunda sığdırılır."""
+    return place_photo(load_photo(path), size)[0]
 
 
 def _panel(photo, category, headline, summary, highlight, source_note, date):
