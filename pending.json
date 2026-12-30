@@ -5929,5 +5929,31 @@
   "acc_asked": true,
   "account": "bz",
   "card_sent": true
+ },
+ {
+  "id": "20261230-092247-u",
+  "kind": "news",
+  "created": "2026-12-30T05:22:47.551765+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇦🇿 Şəhid atası professor elmi adını aldı\n\n🎓 Prezident yanında Ali Attestasiya Komissiyasının qərarı ilə filologiya elmləri doktoru Kamran Kazımova professor elmi adı verilib.\n\nHazırda Astara Pedaqoji Kollecinin direktoru olan Kamran Kazımovun oğlu, baş leytenant Vüsal Kazımov Vətən müharibəsində qəhrəmancasına şəhid olub. O, Füzuli, Cəbrayıl, Xocavənd və Şuşanın azadlığı uğrunda döyüşlərdə iştirak edib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIikGs0lR3peNWwid2ECyQUerhNvMRjAALQHmsbFVqpSRJgfZ4aSMzeAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇦🇿 Şəhid atası professor elmi adını aldı\n\n🎓 Prezident yanında Ali Attestasiya Komissiyasın",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇦🇿 Şəhid atası professor elmi adını aldı\n\n🎓 Prezident yanında Ali Attestasiya Komissiyasının qərarı ilə filologiya elmlə",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
