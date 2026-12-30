@@ -7164,5 +7164,31 @@
   "published_at": "2026-12-30T13:15:08.894777+00:00",
   "instagram_id": "18228535237352149",
   "permalink": ""
+ },
+ {
+  "id": "20261230-171619-u",
+  "kind": "news",
+  "created": "2026-12-30T13:16:19.065516+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIi8ms1A-yl9vmVHocukcG5cE9-RLKsAAITsgACFVqpSUNeh4KdiOcmPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş inklüziv imkanlar mövcuddur.",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
