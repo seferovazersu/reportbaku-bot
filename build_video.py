@@ -35,6 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
+                          editorial_background, editorial_photo, split_portrait_collage,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -333,7 +334,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     rect = None
     if photo and os.path.exists(photo):
         src = load_photo(photo)
-        img, rect = place_photo(src, (VW,VH), reel_area(src.size))
+        img, rect = editorial_photo(src, (VW,VH), reel_area(src.size))
     else:
         img = background(None, (VW,VH), base_y=VH-4)
     # Keep media readable and text within the central grid-safe area.
@@ -343,11 +344,11 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
                                          title_cap(headline,88), 42, 5, 1.12, max_h=310)
     y = 1320 - len(lines)*int(size*1.12)
+    if rect:
+        watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     img = darken(img, ImageChops.lighter(
         gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.83),
         gradient_mask((VW,VH),130,350,0.70,0.0)))
-    if rect:
-        watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     top = Image.new("RGBA", (VW,160)); draw_topbar(top,date)
     img.paste(top,(0,120),top)
     if category:draw_tag(img,MARGIN,y-65,az_upper(category))
@@ -535,12 +536,14 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         print("  Bayram dekoru hazırlanmadı; standart Reels davam edir.")
     print("  Səs: %.1f san. (%s), video: %.1f san., %d söz" % (speech, model, total, len(script.split())))
     reader, piece_img, last_inset, media_rect = None, None, None, None
+    photo_panels=[]
+    video_bg=None
     if inset and inset.get("kind") == "video":
         try:
             src_size=video_size(inset["path"])
             area=reel_area(src_size)
             # Unknown metadata still uses contain, never a crop.
-            media_rect=contain_rect(src_size or (16,9),area)
+            media_rect=contain_rect(src_size,area) if src_size else None
             reader=subprocess.Popen(
                 ["ffmpeg","-loglevel","error","-filter_threads","1","-stream_loop","-1","-i",inset["path"],
                  "-vf",contain_filter(VW,VH,area,FPS,"rgb24"),
@@ -552,14 +555,18 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     elif inset and inset.get("path"):
         try:
             src=load_photo(inset["path"])
-            piece_img,media_rect=place_photo(src,(VW,VH),reel_area(src.size))
+            piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
+            pair=split_portrait_collage(src)
+            if pair:photo_panels=[editorial_photo(panel,(VW,VH),reel_area(panel.size)) for panel in pair]
         except Exception as e:
             print("  Media hazırlanmadı:",str(e)[:100])
     if reader is None and piece_img is None:
         if photo and os.path.exists(photo):
             try:
                 src=load_photo(photo)
-                piece_img,media_rect=place_photo(src,(VW,VH),reel_area(src.size))
+                piece_img,media_rect=editorial_photo(src,(VW,VH),reel_area(src.size))
+                pair=split_portrait_collage(src)
+                if pair:photo_panels=[editorial_photo(panel,(VW,VH),reel_area(panel.size)) for panel in pair]
             except Exception:
                 piece_img=None
         if piece_img is None:
@@ -595,12 +602,13 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     # media is in its own region, so its pixels receive no heavy shading.
     shade_mask=ImageChops.lighter(
         gradient_mask((VW,VH),95,310,0.70,0.0),
-        ImageChops.multiply(gradient_mask((VW,VH),930,1110,0.0,0.86),
+        ImageChops.multiply(gradient_mask((VW,VH),1010,1140,0.0,0.86),
                              gradient_mask((VW,VH),1510,1890,1.0,0.25)))
     shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
     wm_pos,wm_layers=None,None
     wm_font=font(31,"semibold")
-    avoid=[(0,0,VW,300),(0,930,VW,VH),(REEL_RIGHT,0,VW,VH)]
+    avoid=[(0,0,VW,300),(0,1020,VW,VH),(REEL_RIGHT,0,VW,VH)]
+    previous_panel=-2
     bar_y=footer_y-15
     bar_w=REEL_RIGHT-MARGIN
 
@@ -629,15 +637,37 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 Path(out).unlink(missing_ok=True)
                 print("  Mənbə video kadrı oxunmadı.")
                 return None
-            frame=last_inset.copy()
+            # Keep the decoded media pixels; fill only unused canvas with a
+            # colour gradient from the first frame. No blurred duplicate.
+            if video_bg is None and media_rect and media_rect!=(0,0,VW,VH):
+                video_bg=editorial_background(last_inset.crop(media_rect),(VW,VH))
+            if video_bg is not None:
+                frame=video_bg.copy()
+                frame.paste(last_inset.crop(media_rect),media_rect[:2])
+            else:
+                frame=last_inset.copy()
+            current_rect=media_rect
+            panel=-1
         else:
-            frame=piece_img.copy()
-        frame.paste(shade_img,(0,0),shade_mask)
-        if media_rect and i==0:
-            wm_pos=watermark_geometry(frame,media_rect,wm_font,avoid)
+            # A clearly separated two-portrait collage is first shown intact,
+            # then each complete panel is shown at maximum size in turn.
+            panel=-1
+            if photo_panels and total>=5 and t>=1.4:
+                panel=0 if t < 1.4+(total-1.4)/2 else 1
+            if panel>=0:
+                source,current_rect=photo_panels[panel]
+            else:
+                source,current_rect=piece_img,media_rect
+            frame=source.copy()
+        if current_rect and (i==0 or panel!=previous_panel or (reader is not None and i%max(1,2*FPS)==0)):
+            # Evaluate the real media BEFORE the gradient darkens skin tones.
+            wm_pos=watermark_geometry(frame,current_rect,wm_font,avoid)
+            wm_layers=None
             if wm_pos:
                 wm_layers=watermark_layers(handle(BRAND["mode"]),wm_font,
                                           (wm_pos[2]-wm_pos[0],wm_pos[3]-wm_pos[1]))
+        previous_panel=panel
+        frame.paste(shade_img,(0,0),shade_mask)
         if wm_layers:
             paste_watermark(frame,wm_pos,wm_layers)
         if holiday:
@@ -658,7 +688,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
                 if start<=t<end:
                     # Below wide media, above the headline; portrait content
                     # may be overlaid only in this reserved lower band.
-                    cy=REEL_TAG-layer.height-12
+                    cy=1505 if current_rect and current_rect[3]>1010 else REEL_TAG-layer.height-12
                     paste_fade(frame,layer,MARGIN,cy,clamp((t-start)/0.08),rise=0)
         d=ImageDraw.Draw(frame)
         d.rectangle([MARGIN,bar_y,MARGIN+bar_w,bar_y+5],fill=(30,46,80))

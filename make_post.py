@@ -17,7 +17,7 @@ import subprocess
 from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
-from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE
+from smart_design import place_photo, load_photo, title_cap, watermark, LIGHT_BLUE, editorial_photo
 
 # ---------------- Marka ----------------
 W, H = 1080, 1350
@@ -417,7 +417,7 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
         # Preserve the full image. For wide sources place it toward the top
         # so the existing title/summary zone does not swallow the subject.
         area = (0, 145, W, min(H, 145 + round(W*src.height/src.width))) if src.width/src.height >= 1.15 else (0,0,W,H)
-        img, rect = place_photo(src, (W,H), area)
+        img, rect = editorial_photo(src, (W,H), area)
         img = Image.blend(img, Image.new("RGB", (W, H), NAVY), 0.08)
     else:
         img = branded_background((W, H), base_y=H-4)
@@ -441,9 +441,9 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date):
     bottom = gradient_mask((W, H), max(220, h_top - 310), max(440, h_top - 20), 0.03, 0.73)
     foot = gradient_mask((W, H), max(h_top, 900), H-1, 0.0, 0.80)
     top = gradient_mask((W, H), 30, 270, 0.67, 0.0)
-    img = darken(img, ImageChops.lighter(ImageChops.lighter(bottom, foot), top))
     if rect:
         watermark(img, rect, BRAND["mode"], font, [(0,0,W,160),(0,h_top-85,W,H)])
+    img = darken(img, ImageChops.lighter(ImageChops.lighter(bottom, foot), top))
     d = ImageDraw.Draw(img)
     draw_topbar(img, date)
     if category:

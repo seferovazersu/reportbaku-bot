@@ -3,7 +3,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
-from smart_design import contain_rect, place_photo, DEEP, reel_area, handle, watermark
+from smart_design import (contain_rect, place_photo, DEEP, reel_area, handle, watermark,
+    editorial_photo, editorial_background, split_portrait_collage, watermark_geometry)
 from make_post import set_brand, font, make_post
 from growth_reels import captions
 from build_video import make_cover_image
@@ -20,6 +21,34 @@ class SmartDesignTests(unittest.TestCase):
         self.assertEqual(frame.getpixel((rect[2]-6,rect[3]-6)),(0,255,0))
         self.assertEqual(frame.getpixel((0,0)),DEEP)
         self.assertEqual(contain_rect((1080,1920),reel_area((1080,1920))),(0,0,1080,1920))
+    def test_square_uses_full_width(self):
+        src=Image.new("RGB",(100,100),(20,160,210))
+        im,rect=editorial_photo(src,(1080,1920),reel_area(src.size))
+        self.assertEqual(rect[2]-rect[0],1080)
+        self.assertEqual(rect[3]-rect[1],1080)
+        self.assertEqual(im.getpixel((500,rect[1]+10)),(20,160,210))
+        self.assertNotEqual(im.getpixel((0,0)),im.getpixel((0,1919)))
+    def test_collage_split_preserves_all_columns_and_rejects_plain_photo(self):
+        src=Image.new("RGB",(800,500),(65,110,160))
+        d=ImageDraw.Draw(src)
+        d.rectangle((402,0,799,499),fill=(145,90,45))
+        d.rectangle((398,0,401,499),fill="white")
+        d.ellipse((125,50,275,210),fill=(202,166,143))
+        d.ellipse((525,50,675,210),fill=(202,166,143))
+        pair=split_portrait_collage(src)
+        self.assertIsNotNone(pair)
+        a,b=pair
+        self.assertEqual(a.width+b.width,src.width)
+        self.assertEqual(a.height,b.height)
+        self.assertIsNone(split_portrait_collage(Image.new("RGB",(800,500),(145,90,45))))
+    def test_watermark_avoids_skin_regions(self):
+        src=Image.new("RGB",(1080,700),(202,166,143))
+        self.assertIsNone(watermark_geometry(src,(0,0,1080,700),font(31,"semibold")))
+        d=ImageDraw.Draw(src)
+        d.rectangle((0,0,285,699),fill=(35,75,125))
+        pos=watermark_geometry(src,(0,0,1080,700),font(31,"semibold"))
+        self.assertIsNotNone(pos)
+        self.assertLess(pos[2],285)
     def test_brand_watermark_and_contrast(self):
         self.assertEqual(handle("rb"),"@reportbaku")
         self.assertEqual(handle("bz"),"@bakuzoom")
