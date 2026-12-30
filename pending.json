@@ -6576,20 +6576,15 @@
   "id": "20261230-145742-u",
   "kind": "news",
   "created": "2026-12-30T10:57:42.997650+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIixWs041J9lv12k228qu5g75Nm1XL6AAKzsAACFVqpSQuENq2DXFXNPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə",
+  "summary": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "caption_text": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "voiceover": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
@@ -6598,6 +6593,59 @@
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-30T10:59:37.342382+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə",
+  "summary": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə\n\n🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-145742-u-r",
+  "kind": "reel",
+  "video": "20261230-145742-u-r.mp4",
+  "voiceover": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIixWs041J9lv12k228qu5g75Nm1XL6AAKzsAACFVqpSQuENq2DXFXNPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261230-145742-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T10:59:37.342382+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə",
+  "summary": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə\n\n🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "🚆 12 milyon sərnişin, milyonlarla fərqli hekayə.\n\n💙 2026-cı ildə gündəlik səfərlərinizdə, unudulmaz səyahətlərinizdə və doğmalarınıza qovuşduğunuz yollarda sizə yol yoldaşı olduq.\n\nEtimadınız üçün təşəkkür edirik!",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-145742-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-145742-u-r-st.jpg"
  }
 ]
