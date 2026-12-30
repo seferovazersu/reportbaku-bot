@@ -235,11 +235,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-28T03:27:05.248593+00:00",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -5487,29 +5489,37 @@
   "id": "20261230-065037-u",
   "kind": "news",
   "created": "2026-12-30T02:50:37.817290+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIibms0cWm25yAmBbOcbg8NeHTeVRVkAAJ4HmsbFVqpSepvjVFfgB3HAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb",
+  "summary": "Çeçenistan rəhbərinin böyük oğlu “Çeçenistan Qəhrəmanı” adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidentinin təşəkkürü elan edilib.",
+  "caption_text": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
+  "voiceover": "Çeçenistan rəhbərinin böyük oğlu Axmat Çeçenistan Qəhrəmanı adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib. O, hökumətin geniş müşavirəsindən sonra mükafatlandırılıb.",
+  "hashtags": [
+   "#AxmatKadırov",
+   "#Çeçenistan",
+   "#RamzanKadırov",
+   "#DünyaXəbərləri"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Axmat Kadırov",
+   "Çeçenistan Qəhrəmanı"
+  ],
   "source_note": "",
   "source_title": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyü",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-30T02:51:00.463700+00:00",
@@ -5565,5 +5575,78 @@
   "published_at": "2026-12-30T03:09:46.123992+00:00",
   "instagram_id": "18070585775637729",
   "permalink": ""
+ },
+ {
+  "id": "20261230-071139-u",
+  "kind": "news",
+  "created": "2026-12-30T03:11:39.540114+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABŞ-ın Arizona ştatında, Tuskondakı hava limanında iki F-16 qırıcı təyyarəsi uçuş-enmə zolağında toqquşaraq yanıb.\n\n“Reuters”in məlumatına görə, hər iki pilot katapult vasitəsilə təyyarəni tərk edərək xilas olub. Onların xəsarət almadığı bildirilir.\n\nYanğın söndürülüb. Hadisənin səbəbləri araşdırılır.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIid2s0dekTzEHEskR7X040yiYFTiNKAAIErgACFVqpSStPj8ws8_5KPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABŞ-ın Arizona ştatında, Tuskondakı hava limanında iki F-16 qırıcı təyyarəsi uçuş-enmə zol",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABŞ-ın Arizona ştatında, Tuskondakı hava limanında iki F-16 qırıcı təyyarəsi uçuş-enmə zolağında toqquşaraq yanıb.\n\n“Reu",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
+ },
+ {
+  "created": "2026-12-30T03:11:46.010671+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb",
+  "summary": "Çeçenistan rəhbərinin böyük oğlu “Çeçenistan Qəhrəmanı” adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidentinin təşəkkürü elan edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\n🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #AxmatKadırov #Çeçenistan #RamzanKadırov #DünyaXəbərləri",
+  "tg_caption": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-065037-u-r",
+  "kind": "reel",
+  "video": "20261230-065037-u-r.mp4",
+  "voiceover": "Çeçenistan rəhbərinin böyük oğlu Axmat Çeçenistan Qəhrəmanı adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib. O, hökumətin geniş müşavirəsindən sonra mükafatlandırılıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIibms0cWm25yAmBbOcbg8NeHTeVRVkAAJ4HmsbFVqpSepvjVFfgB3HAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261230-065037-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T03:11:46.010671+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb",
+  "summary": "Çeçenistan rəhbərinin böyük oğlu “Çeçenistan Qəhrəmanı” adına layiq görülüb. 21 yaşlı Axmat Kadırova, həmçinin Rusiya Prezidentinin təşəkkürü elan edilib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Axmat Kadırov “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\n🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #AxmatKadırov #Çeçenistan #RamzanKadırov #DünyaXəbərləri",
+  "tg_caption": "🏅 Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Qəhrəmanı” adına layiq görülüb\n\nÇeçenistan rəhbəri Ramzan Kadırovun böyük oğlu Axmat “Çeçenistan Respublikasının Qəhrəmanı” fəxri adına layiq görülüb. Ramzan Kadırov bu barədə məlumat paylaşıb.\n\nMəlumata görə, Axmat Kadırov region hökumətinin üzvləri ilə keçirilən geniş müşavirədən sonra mükafatlandırılıb. Ona həmçinin Rusiya Prezidenti Vladimir Putinin təşəkkürü elan edilib.\n\n21 yaşlı Axmat Kadırov Çeçenistanın hökumət rəhbərinin müavini və respublikanın bədən tərbiyəsi və idman naziridir.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-065037-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-065037-u-r-st.jpg"
  }
 ]
