@@ -8423,10 +8423,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9045,
+  "card_id": 9046,
   "manual_card_ids": [
-   9045
+   9045,
+   9046
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
