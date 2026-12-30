@@ -8162,5 +8162,31 @@
   "published_at": "2026-12-30T19:02:04.126932+00:00",
   "instagram_id": "18087562235348212",
   "permalink": ""
+ },
+ {
+  "id": "20261230-230252-u",
+  "kind": "news",
+  "created": "2026-12-30T19:02:52.985362+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Hövsan qəsəbəsində sürücünün saxlayıb getdiyi \"BMW\" anidən alışıb.\noxu.az",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjQms1VVaEawech2iYuL3-N4786W_RAAJ2twACFVqxSbXkPKusunsVPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Hövsan qəsəbəsində sürücünün saxlayıb getdiyi \"BMW\" anidən alışıb.\noxu.az",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Hövsan qəsəbəsində sürücünün saxlayıb getdiyi \"BMW\" anidən alışıb.\noxu.az",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
