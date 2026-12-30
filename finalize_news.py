@@ -20,7 +20,9 @@ from pathlib import Path
 
 import requests
 
-from make_post import make_post, make_collage, set_brand
+from make_post import make_post, make_collage, set_brand, BRAND, font
+from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, watermark,
+                          watermark_geometry, watermark_layers, handle)
 from build_video import make_video, make_cover_image, VW, VH
 from build_posts import build_caption, cleanup
 from trend_cards import credit as trend_credit
@@ -154,55 +156,77 @@ def viewer_credit_strip(source_note):
 
 
 def transcode_carousel(src, out, start=0.0, source_note=""):
-    """Karusel videosu: 4:5, H.264/AAC, maksimum 58 saniyə."""
-    flt = ("[0:v]split[a][b];[a]scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350,boxblur=25:3[bg];"
-           "[b]scale=1080:1350:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=yuv420p")
-    opts = ["-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
-    if not source_note:
-        return run_ffmpeg(["-ss", str(start), "-i", str(src), "-t", "58", "-filter_complex", flt] + opts)
-    with tempfile.TemporaryDirectory(prefix="viewer-credit-") as tmp:
-        overlay = Path(tmp) / "credit.png"
-        viewer_credit_strip(source_note).save(overlay)
-        flt += "[base];[base][1:v]overlay=0:H-h-30:format=auto,format=yuv420p[credited]"
-        return run_ffmpeg(["-ss", str(start), "-i", str(src), "-i", str(overlay), "-t", "58",
-                           "-filter_complex", flt, "-map", "[credited]", "-map", "0:a?"] + opts)
+    """4:5, keep every source edge; retain optional audio and source note."""
+    from PIL import Image, ImageStat
+    import io
+    base = contain_filter(1080, 1350)
+    rect = contain_rect(video_size(src) or (16,9), (0,0,1080,1350))
+    with tempfile.TemporaryDirectory(prefix="design-carousel-") as tmp:
+        overlay = Path(tmp) / "overlay.png"
+        layer = Image.new("RGBA",(1080,1350))
+        sample = subprocess.run(["ffmpeg","-loglevel","error","-ss",str(start),"-i",str(src),
+                                 "-vf",base,"-frames:v","1","-f","image2pipe","-vcodec","png","-"],
+                                capture_output=True,timeout=60)
+        if sample.returncode==0 and sample.stdout:
+            with Image.open(io.BytesIO(sample.stdout)) as im:
+                frame=im.convert("RGB")
+            f=font(31,"semibold")
+            pos=watermark_geometry(frame,rect,f,[(0,1220,1080,1350)] if source_note else [])
+            if pos:
+                layers=watermark_layers(handle(BRAND["mode"]),f,(pos[2]-pos[0],pos[3]-pos[1]))
+                bright=ImageStat.Stat(frame.crop(pos).convert("L")).mean[0]>155
+                layer.alpha_composite(layers[int(bright)],pos[:2])
+        if source_note:
+            credit=viewer_credit_strip(source_note)
+            layer.alpha_composite(credit,(0,1350-credit.height-30))
+        layer.save(overlay)
+        flt="[0:v]"+base+"[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]"
+        return run_ffmpeg(["-ss",str(start),"-i",str(src),"-i",str(overlay),"-t","58",
+                           "-filter_complex_threads","1","-filter_complex",flt,"-map","[o]","-map","0:a?",
+                           "-r","30","-c:v","libx264","-preset","veryfast","-crf","23",
+                           "-c:a","aac","-b:a","128k","-movflags","+faststart",str(out)])
 
 
 def photo_45(src, out, source_note=""):
-    """Karusel üçün şəkil: 4:5 (1080x1350), kəsilmədən sığdırılır."""
-    from PIL import Image
-    from build_video import fit_blur
-    image = fit_blur(Image.open(src), (1080, 1350))
+    """Karusel: 4:5, no crop or blurred copy."""
+    image,rect=place_photo(load_photo(src),(1080,1350))
+    watermark(image,rect,BRAND["mode"],font,[(0,1220,1080,1350)] if source_note else [])
     if source_note:
-        layer = viewer_credit_strip(source_note)
-        image.paste(layer, (0, 1350 - layer.height - 30), layer)
-    image.save(out, quality=92)
+        layer=viewer_credit_strip(source_note)
+        image.paste(layer,(0,1350-layer.height-30),layer)
+    image.save(out,quality=92)
     return True
 
 
 def montage(items, out, photo_secs=4, video_secs=None):
-    """Bir neçə şəkil/videonu ardıcıl göstərən tam eni klip (Reels pəncərəsi üçün). items: [(yol, 'photo'|'video')]."""
-    W, H = 1080, 1060
-    flt = ("[0:v]split[a][b];[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=25:3[bg];"
-           "[b]scale=%d:%d:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=24,format=yuv420p"
-           % (W, H, W, H, W, H))
-    folder = Path(out).parent
-    segs = []
-    for i, (path, typ) in enumerate(items):
-        seg = folder / ("seg%d.mp4" % i)
-        if typ == "photo":
-            pre = ["-loop", "1", "-t", str(photo_secs), "-i", str(path)]
+    """Fit each clip directly into the final 9:16 canvas, avoiding double scaling."""
+    W,H=1080,1920
+    folder=Path(out).parent
+    segs=[]
+    for i,(path,typ) in enumerate(items):
+        seg=folder/("seg%d.mp4"%i)
+        if typ=="photo":
+            # Apply EXIF orientation exactly once before FFmpeg.
+            photo=load_photo(path)
+            size=photo.size
+            normalized=folder/("design_segment%d.png"%i)
+            photo.save(normalized)
+            pre=["-loop","1","-t",str(photo_secs),"-i",str(normalized)]
         else:
-            pre = (["-t", str(video_secs)] if video_secs else []) + ["-i", str(path)]
-        if run_ffmpeg(pre + ["-filter_complex", flt, "-an", "-c:v", "libx264", "-preset", "veryfast",
-                             "-crf", "23", "-r", "24", str(seg)]):
-            segs.append(seg)
-    if not segs:
-        return False
-    lst = folder / "list.txt"
-    lst.write_text("".join("file '%s'\n" % s.resolve() for s in segs), encoding="utf-8")
-    return run_ffmpeg(["-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+            size=video_size(path)
+            normalized=None
+            pre=(["-t",str(video_secs)] if video_secs else [])+["-i",str(path)]
+        flt=contain_filter(W,H,reel_area(size),24)
+        try:
+            if run_ffmpeg(pre+["-filter_threads","1","-vf",flt,"-an","-c:v","libx264","-preset","veryfast",
+                                "-crf","23","-r","24",str(seg)]):
+                segs.append(seg)
+        finally:
+            if normalized:normalized.unlink(missing_ok=True)
+    if not segs:return False
+    lst=folder/"list.txt"
+    lst.write_text("".join("file '%s'\n"%s.resolve() for s in segs),encoding="utf-8")
+    return run_ffmpeg(["-f","concat","-safe","0","-i",str(lst),"-c","copy",str(out)])
 
 
 BZ_CATS = {"ŞOU-BİZNES", "ƏYLƏNCƏ", "MƏDƏNİYYƏT", "HAVA", "YOL"}
@@ -505,7 +529,7 @@ def build_for(e, pending):
                         make_cover_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit)
                     except Exception:
                         run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
-                                    "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+                                    "-vf", contain_filter(1080,1920),
                                     "-q:v", "2", str(story_img)])
                     pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
                     with open(story_img, "rb") as sf:
