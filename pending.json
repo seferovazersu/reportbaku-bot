@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 65,
+  "count": 66,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -7835,7 +7835,7 @@
  },
  {
   "created": "2026-12-30T17:07:49.616445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakı Dəmiryol Vağzalında inklüziv imkanlar yaradılıb",
   "summary": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş şərait mövcuddur. Vağzal ərazisində bu kateqoriyadan olan vətəndaşlar üçün müvafiq imkanlar təmin edilib.",
@@ -7859,11 +7859,15 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-210344-u-r.jpg"
+  "cover": "20261230-210344-u-r.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T17:11:18.721371+00:00",
+  "instagram_id": "18123249644078727",
+  "permalink": "https://www.instagram.com/reel/DhlKEFsSPC4/"
  },
  {
   "created": "2026-12-30T17:07:49.616445+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Bakı Dəmiryol Vağzalında inklüziv imkanlar yaradılıb",
   "summary": "Bakı Dəmiryol Vağzalında fiziki imkanları məhdud sərnişinlər üçün geniş şərait mövcuddur. Vağzal ərazisində bu kateqoriyadan olan vətəndaşlar üçün müvafiq imkanlar təmin edilib.",
@@ -7878,6 +7882,10 @@
   "src_name": "",
   "id": "20261230-210344-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-210344-u-r-st.jpg"
+  "image": "posts/20261230-210344-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T17:11:37.508680+00:00",
+  "instagram_id": "18013966505868117",
+  "permalink": ""
  }
 ]
