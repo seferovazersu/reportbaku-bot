@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -8621,7 +8621,7 @@
  },
  {
   "created": "2026-12-30T21:23:30.698772+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Salyanın Xələc kəndində yol qəzası olub, sürücü və ya sərnişin maşında köməksiz vəziyyətdə qalıb",
   "summary": "Salyan rayonunun Xələc kəndində avtomobil qəzası baş vermişdir. Qəza səbəbindən bir nəfər maşının içində sıxılaraq qalıb.",
@@ -8630,7 +8630,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Salyanın Xələc kəndində yol qəzası olub, sürücü və ya sərnişin maşında köməksiz vəziyyətdə qalıb\n\nSalyan rayonunun Xələc kəndində qeydə alınan yol-nəqliyyat hadisəsi nəticəsində bir nəfər idarə etdiyi nəqliyyat vasitəsində sıxılmış vəziyyətdə qalmaqla köməksiz halda qalıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Salyan #qəza #YolQəzası",
+  "caption": "Salyanın Xələc kəndində yol qəzası olub, sürücü və ya sərnişin maşında köməksiz vəziyyətdə qalıb\n\nSalyan rayonunun Xələc kəndində qeydə alınan yol-nəqliyyat hadisəsi nəticəsində bir nəfər idarə etdiyi nəqliyyat vasitəsində sıxılmış vəziyyətdə qalmaqla köməksiz halda qalıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1055\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Salyan #qəza #YolQəzası",
   "tg_caption": "Salyan rayonunun Xələc kəndində qeydə alınan yol-nəqliyyat hadisəsi nəticəsində bir nəfər idarə etdiyi nəqliyyat vasitəsində sıxılmış vəziyyətdə qalmaqla köməksiz halda qalıb.",
   "custom_source": "",
   "show_source": false,
@@ -8650,7 +8650,12 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-011829-u-cf32be3c-r.jpg"
+  "cover": "20261231-011829-u-cf32be3c-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1055",
+  "published_at": "2026-12-30T21:25:56.705836+00:00",
+  "instagram_id": "18049985813838597",
+  "permalink": "https://www.instagram.com/reel/DhlnOwpBHY2/"
  },
  {
   "created": "2026-12-30T21:23:30.698772+00:00",
