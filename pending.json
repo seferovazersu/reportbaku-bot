@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 56,
+  "count": 57,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6356,18 +6356,20 @@
   "source_title": "🦌 Azərbaycanda qanunsuz ova görə 120 nəfər saxlanılıb\n\nAzərbaycanda bu il qanunsuz ov hallarına qarşı keçirilən reydlər ",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
  },
  {
   "created": "2026-12-30T07:03:55.730723+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı metrosunun Qırmızı xəttində texniki baxış başa çatdı",
   "summary": "Bakı metropoliteninin M1 xəttində qatarda texniki baxış keçirilib. Yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bakı metrosunun Qırmızı xəttində texniki baxış başa çatdı\n\nBakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı xəttində hərəkət edən qatarda texniki nasazlıq ehtimalı ilə əlaqədar baxış keçirilib.\n\n“Bakı Metropoliteni” QSC-dən AZƏRTAC-a bildirilib ki, “Sahil” stansiyasından “İçərişəhər” istiqamətində hərəkət edən qatarda texniki baxışın keçirilməsi zərurəti yaranıb. Müvafiq yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.\n\nQeyd olunan müddətdə Qırmızı xətt üzrə qatarların hərəkətində müvafiq tənzimləmə tədbirləri həyata keçirilib. M2 – Yaşıl və M3 – Bənövşəyi xətlərdə isə qatarların hərəkəti qrafikə uyğun normal qaydada davam etdirilib.\n\nBakı Metropoliteni yaranmış vəziyyətlə əlaqədar sərnişinlərə anlayış göstərdikləri üçün təşəkkür edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #BakıMetrosu #Metropoliten #QırmızıXətt",
+  "caption": "Bakı metrosunun Qırmızı xəttində texniki baxış başa çatdı\n\nBakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı xəttində hərəkət edən qatarda texniki nasazlıq ehtimalı ilə əlaqədar baxış keçirilib.\n\n“Bakı Metropoliteni” QSC-dən AZƏRTAC-a bildirilib ki, “Sahil” stansiyasından “İçərişəhər” istiqamətində hərəkət edən qatarda texniki baxışın keçirilməsi zərurəti yaranıb. Müvafiq yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.\n\nQeyd olunan müddətdə Qırmızı xətt üzrə qatarların hərəkətində müvafiq tənzimləmə tədbirləri həyata keçirilib. M2 – Yaşıl və M3 – Bənövşəyi xətlərdə isə qatarların hərəkəti qrafikə uyğun normal qaydada davam etdirilib.\n\nBakı Metropoliteni yaranmış vəziyyətlə əlaqədar sərnişinlərə anlayış göstərdikləri üçün təşəkkür edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1036\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #BakıMetrosu #Metropoliten #QırmızıXətt",
   "tg_caption": "Bakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı xəttində hərəkət edən qatarda texniki nasazlıq ehtimalı ilə əlaqədar baxış keçirilib.\n\n“Bakı Metropoliteni” QSC-dən AZƏRTAC-a bildirilib ki, “Sahil” stansiyasından “İçərişəhər” istiqamətində hərəkət edən qatarda texniki baxışın keçirilməsi zərurəti yaranıb. Müvafiq yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.\n\nQeyd olunan müddətdə Qırmızı xətt üzrə qatarların hərəkətində müvafiq tənzimləmə tədbirləri həyata keçirilib. M2 – Yaşıl və M3 – Bənövşəyi xətlərdə isə qatarların hərəkəti qrafikə uyğun normal qaydada davam etdirilib.\n\nBakı Metropoliteni yaranmış vəziyyətlə əlaqədar sərnişinlərə anlayış göstərdikləri üçün təşəkkür edib.",
   "custom_source": "",
   "account": "rb",
@@ -6384,11 +6386,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-105331-u-r.jpg"
+  "cover": "20261230-105331-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1036",
+  "published_at": "2026-12-30T07:06:38.680217+00:00",
+  "instagram_id": "17996726478118892",
+  "permalink": "https://www.instagram.com/reel/DhkE4brNdGn/"
  },
  {
   "created": "2026-12-30T07:03:55.730723+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı metrosunun Qırmızı xəttində texniki baxış başa çatdı",
   "summary": "Bakı metropoliteninin M1 xəttində qatarda texniki baxış keçirilib. Yoxlama işləri 7 dəqiqə ərzində başa çatdırılıb və qatarın hərəkəti bərpa olunub.",
@@ -6403,6 +6410,10 @@
   "src_name": "",
   "id": "20261230-105331-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-105331-u-r-st.jpg"
+  "image": "posts/20261230-105331-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T07:06:54.681079+00:00",
+  "instagram_id": "18583453729072080",
+  "permalink": ""
  }
 ]
