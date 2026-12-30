@@ -7200,7 +7200,7 @@
  },
  {
   "created": "2026-12-30T13:20:04.479146+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb",
   "summary": "Paytaxtın dəmiryol vağzalında əlilliyi olan şəxslərin gediş-gəlişi üçün lazımi şərait yaradılıb. Sərnişinlərin sərbəst hərəkəti istiqamətində əlverişli şərtlər təmin olunub.",
@@ -7228,7 +7228,7 @@
  },
  {
   "created": "2026-12-30T13:20:04.479146+00:00",
-  "status": "pending",
+  "status": "cancelled",
   "category": "CƏMİYYƏT",
   "headline": "Bakı Dəmiryol Vağzalında inklüziv mühit formalaşdırılıb",
   "summary": "Paytaxtın dəmiryol vağzalında əlilliyi olan şəxslərin gediş-gəlişi üçün lazımi şərait yaradılıb. Sərnişinlərin sərbəst hərəkəti istiqamətində əlverişli şərtlər təmin olunub.",
@@ -7244,5 +7244,31 @@
   "id": "20261230-171619-u-r-st",
   "kind": "story",
   "image": "posts/20261230-171619-u-r-st.jpg"
+ },
+ {
+  "id": "20261230-191402-u",
+  "kind": "news",
+  "created": "2026-12-30T15:14:02.054340+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🕯️ Azərbaycanda 3679 nəfər hələ də itkin sayılır\n\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının dekabrın 30-na olan məlumatına görə, Birinci və İkinci Qarabağ müharibələrində itkin düşmüş 4011 nəfərdən 3679-u hələ də itkin hesab olunur. İtkinlərdən 4005-i Birinci Qarabağ müharibəsi, 6-sı isə İkinci Qarabağ müharibəsi dövründə qeydə alınıb.\n\nKomissiya bildirib ki, indiyədək 956 insan qalığı aşkar edilərək ekshumasiya olunub. DNT və məhkəmə-tibbi ekspertiza ilə 332 nəfərin kimliyi müəyyənləşdirilib, 273 nəfərin qalıqları ailələrinə təhvil verilərək dəfn olunub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIi-Gs1H7KIvLif1ILbJA2fzD1msV_FAAKWImsbFVqxSVsivAwYVuahAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🕯️ Azərbaycanda 3679 nəfər hələ də itkin sayılır\n\nƏsir və itkin düşmüş, girov götürülmüş v",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🕯️ Azərbaycanda 3679 nəfər hələ də itkin sayılır\n\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət K",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
