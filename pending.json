@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 67,
+  "count": 68,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -8108,7 +8108,7 @@
  },
  {
   "created": "2026-12-30T19:01:20.526668+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tovuzda it dişləyən vətəndaş xəstəxanalıq olub",
   "summary": "Tovuzun Azaflı kənd sakinini it dişləyib. Xəsarət alan şəxs tibb müəssisəsinə aparılaraq müalicəyə cəlb olunub, səhhəti orta ağırdır.",
@@ -8117,7 +8117,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Tovuzda it dişləyən vətəndaş xəstəxanalıq olub\n\nTovuz rayonunun Azaflı kəndində it hücumu ilə nəticələnən insident qeydə alınıb. Kənd sakini, 1994-cü ildə anadan olmuş C.Quliyev heyvanın hücumuna mar qalaraq müxtəlif xəsarətlər alıb. Xəstəxanaya çatdırılan zərərçəkənə zəruri tibbi xidmətlər göstərilib. Onun səhhətinin orta ağır qiymətləndirildiyi deyilir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Tovuz #İtHücumu #Xəbərlər #Hadisə",
+  "caption": "Tovuzda it dişləyən vətəndaş xəstəxanalıq olub\n\nTovuz rayonunun Azaflı kəndində it hücumu ilə nəticələnən insident qeydə alınıb. Kənd sakini, 1994-cü ildə anadan olmuş C.Quliyev heyvanın hücumuna mar qalaraq müxtəlif xəsarətlər alıb. Xəstəxanaya çatdırılan zərərçəkənə zəruri tibbi xidmətlər göstərilib. Onun səhhətinin orta ağır qiymətləndirildiyi deyilir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1052\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Tovuz #İtHücumu #Xəbərlər #Hadisə",
   "tg_caption": "Tovuz rayonunun Azaflı kəndində it hücumu ilə nəticələnən insident qeydə alınıb. Kənd sakini, 1994-cü ildə anadan olmuş C.Quliyev heyvanın hücumuna mar qalaraq müxtəlif xəsarətlər alıb. Xəstəxanaya çatdırılan zərərçəkənə zəruri tibbi xidmətlər göstərilib. Onun səhhətinin orta ağır qiymətləndirildiyi deyilir.",
   "custom_source": "",
   "show_source": false,
@@ -8128,11 +8128,16 @@
   "src_name": "",
   "id": "20261230-230037-u-p",
   "kind": "post",
-  "image": "posts/20261230-230037-u-p.jpg"
+  "image": "posts/20261230-230037-u-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1052",
+  "published_at": "2026-12-30T19:01:54.333669+00:00",
+  "instagram_id": "18209170300332750",
+  "permalink": "https://www.instagram.com/p/DhlWysale1X/"
  },
  {
   "created": "2026-12-30T19:01:20.526668+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tovuzda it dişləyən vətəndaş xəstəxanalıq olub",
   "summary": "Tovuzun Azaflı kənd sakinini it dişləyib. Xəsarət alan şəxs tibb müəssisəsinə aparılaraq müalicəyə cəlb olunub, səhhəti orta ağırdır.",
@@ -8152,6 +8157,10 @@
   "src_name": "",
   "id": "20261230-230037-u-s",
   "kind": "story",
-  "image": "posts/20261230-230037-u-s.jpg"
+  "image": "posts/20261230-230037-u-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T19:02:04.126932+00:00",
+  "instagram_id": "18087562235348212",
+  "permalink": ""
  }
 ]
