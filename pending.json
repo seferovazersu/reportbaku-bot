@@ -8293,10 +8293,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9034,
+  "card_id": 9035,
   "manual_card_ids": [
-   9034
+   9034,
+   9035
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
