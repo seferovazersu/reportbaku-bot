@@ -35,7 +35,7 @@ from holiday_reels import HolidayOverlay, select_theme
 from make_post import BRAND
 from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter,
                           title_cap, handle, watermark_geometry, watermark_layers, paste_watermark, watermark,
-                          blurred_photo, blurred_video_filter, media_rect as intact_media_rect, official_visual,
+                          blurred_photo, blurred_video_filter, media_rect as intact_media_rect, official_visual, president_visual,
                           LIGHT_BLUE, REEL_TAG, REEL_HEAD, REEL_RIGHT, REEL_FOOTER)
 
 VW, VH = 1080, 1920
@@ -325,12 +325,13 @@ def pick_caption_size(probe, chunks, max_w, cap_h):
     return 34
 
 
-def make_cover_image(photo, category, headline, out, highlight=None, date=None, source_note="", no_brand=False):
+def make_cover_image(photo, category, headline, out, highlight=None, date=None, source_note="", no_brand=False, no_watermark=False):
     """Reels örtüyü (1080x1920). Profil grid-i 3:4 kəsdiyi üçün başlıq mərkəzdə (y≈500-1400), böyük yazılır,
     arxasında oxunaqlı tünd qat olur."""
     date = date or baku_today()
     headline, category = clean_text(headline) or "Xəbər", clean_text(category)
-    no_brand=bool(no_brand) or official_visual(category,headline)
+    no_brand=bool(no_brand) or president_visual(headline)
+    no_watermark=bool(no_watermark) or no_brand or official_visual(category,headline)
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
     rect = None
     if photo and os.path.exists(photo):
@@ -349,7 +350,7 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
         y=max(y,rect[3]+76)
         f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
             title_cap(headline,88),42,5,1.12,max_h=REEL_FOOTER-30-y)
-    if rect and not no_brand:
+    if rect and not no_watermark:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
     shade = ImageChops.lighter(
         ImageChops.multiply(gradient_mask((VW,VH),max(320,y-190),y-35,0.0,0.65),
@@ -463,7 +464,7 @@ def mix_original(out, src, vol=0.12):
 
 
 def make_video(category, headline, summary, source_note, out, photo=None,
-               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None, no_brand=False):
+               highlight=None, date=None, voiceover=None, inset=None, audio_from=None, voice=None, audio_mode=None, skip_brand=False, min_total=None, mood=None, silent=False, sensitive=False, holiday_text="", growth_digest=None, no_brand=False, no_watermark=False):
     """Videonu yaradır (diktor səsi və ya audio_from videosunun öz səsi; məlum diktor mətnindən altyazı). {'duration':..., 'model':..., 'words':...} və ya None."""
     if source_note == VIEWER_SOURCE:
         headline = strip_viewer_label(headline)
@@ -472,7 +473,8 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     headline, summary = clean_text(headline) or "Xəbər", clean_text(summary)
     category, source_note = clean_text(category), clean_text(source_note)
     voiceover = clean_text(voiceover)
-    no_brand=bool(no_brand) or official_visual(category,headline,summary,voiceover,holiday_text,*(growth_digest or []))
+    no_brand=bool(no_brand) or president_visual(headline,summary,voiceover,holiday_text,*(growth_digest or []))
+    no_watermark=bool(no_watermark) or no_brand or official_visual(category,headline,summary,voiceover,holiday_text,*(growth_digest or []))
     if no_brand and source_note.casefold().strip("@") in ("reportbaku","bakuzoom"):
         source_note=""
     highlight = [clean_text(x) for x in (highlight or []) if isinstance(x, str) and clean_text(x)]
@@ -481,9 +483,9 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         seg_a = str(Path(out).with_name("seg_a.mp4"))
         seg_b = str(Path(out).with_name("seg_b.mp4"))
         ra = make_video(category, headline, summary, source_note, seg_a, photo=photo, highlight=highlight, date=date,
-                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig", sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand)
+                        voiceover=voiceover, inset=inset, voice=voice, skip_brand=True, min_total=6.0, mood=mood, audio_mode="intro_orig", sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand, no_watermark=no_watermark)
         rb = make_video(category, headline, summary, source_note, seg_b, photo=photo, highlight=highlight, date=date,
-                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood, sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand)
+                        voiceover="", inset=inset, audio_from=src, skip_brand=True, mood=mood, sensitive=sensitive, holiday_text=holiday_text, no_brand=no_brand, no_watermark=no_watermark)
         if not ra or not rb:
             return None
         lst = str(Path(out).with_name("seg_list.txt"))
@@ -680,7 +682,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
             # No portrait ranking, automatic split or unrelated cutaway.
             current_rect=media_rect
             frame=piece_img.copy()
-        if not no_brand and current_rect and (i==0 or (reader is not None and i%max(1,2*FPS)==0)):
+        if not no_watermark and current_rect and (i==0 or (reader is not None and i%max(1,2*FPS)==0)):
             # Evaluate the real media BEFORE the gradient darkens skin tones.
             wm_pos=watermark_geometry(frame,current_rect,wm_font,avoid)
             wm_layers=None

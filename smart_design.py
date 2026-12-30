@@ -214,7 +214,7 @@ def contain_filter(width, height, area=None, fps=None, pixel_format="yuv420p"):
     return chain + f",format={pixel_format}"
 
 # Conservative text-only rule: never try to identify a person from a face.
-# Categories, official roles and state/security institutions disable branding.
+# Official news disables only the watermark; the Azerbaijani president disables all branding.
 _OFFICIAL_VISUAL_RX=re.compile(
     r"\b(?:siyas\w*|prezident\w*|dövlət\s+(?:başç\w*|lider\w*|rəhbər\w*|rəsm\w*|orqan\w*|təhlükəsizli[ky]\w*)|"
     r"baş\s+nazir\w*|nazir\w*|hökumət\w*|deputat\w*|parlament\w*|milli\s+məclis\w*|"
@@ -235,10 +235,26 @@ def official_visual(category="",*texts):
         return True
     return bool(_OFFICIAL_VISUAL_RX.search(" ".join(_az_fold(t) for t in texts)) or re.search(r"\bDİN\b", " ".join(str(t or "") for t in texts)))
 
+# Match the current Azerbaijani president by full name or explicit national office.
+# A bare "Prezident" is never enough for the complete branding exception.
+_PRESIDENT_AZ_RX=re.compile(
+    r"\b(?:[iı]lham\s+(?:heydər\s+oğlu\s+)?[əae]l[iı]yev\w*|"
+    r"azərbaycan(?:ın)?\s+(?:respublikasının\s+)?(?:prezident\w*|dövlət\s+başç\w*)|"
+    r"azerbaijani\s+president|president\s+of\s+azerbaijan|"
+    r"ильхам\s+алиев\w*|президент\s+азербайджана)\b", re.IGNORECASE)
+_BRAND_TEXT_FIELDS=("headline","summary","hook","voiceover","raw_text","caption","caption_text","tg_caption")
+
+def president_visual(*texts):
+    return bool(_PRESIDENT_AZ_RX.search(" ".join(_az_fold(t) for t in texts)))
+
+def president_entry(entry):
+    # Do not interpret the old 2.6 no_brand flag as a presidential match.
+    return bool(entry.get("president_brandless")) or president_visual(*(entry.get(k,"") for k in _BRAND_TEXT_FIELDS))
+
 def official_entry(entry):
-    return bool(entry.get("no_brand")) or official_visual(
-        entry.get("category"),*(entry.get(k,"") for k in
-        ("headline","summary","hook","voiceover","raw_text","caption","caption_text","tg_caption")))
+    # Old no_brand records remain watermark-free, but regain header/decor/outro.
+    return bool(entry.get("no_brand") or entry.get("no_watermark")) or president_entry(entry) or official_visual(
+        entry.get("category"),*(entry.get(k,"") for k in _BRAND_TEXT_FIELDS))
 
 def title_cap(text, maximum):
     n=len(text.split())
