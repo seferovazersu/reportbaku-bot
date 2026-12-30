@@ -16,7 +16,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from bs4 import BeautifulSoup
+from editorial_text import normalized
 
 # ---------------- Ayarlar ----------------
 MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-lite-latest")
@@ -123,6 +123,7 @@ def recent_headlines(hours=72):
 def fetch_article_text(url):
     """Xəbər səhifəsini açıb əsas mətni çıxarır (yalnız AI-yə anlamaq üçün veriləcək)."""
     try:
+        from bs4 import BeautifulSoup
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=25) as r:
             raw = r.read()
@@ -146,13 +147,10 @@ def parse_json(raw):
     return json.loads(raw)
 
 
-OFFICIAL_RX = re.compile(r"(prezident|baş nazir|nazir|nazirlik|hökumət|dövlət başçısı|rəsmi|deputat|parlament|"
-                         r"milli məclis|lider|səfir|XİN|DİN|vitse|məmur|hakim|qubernator|icra hakimiyyəti|"
-                         r"siyasi|partiya|sədr|vəzir|komitə sədri|xarici işlər|ali məhkəmə|prokurorluq)", re.IGNORECASE)
+OFFICIAL_RX = re.compile(r"\b(?:prezident\w*|baş nazir\w*|nazir\w*|hökumət\w*|dövlət başç\w*|deputat\w*|parlament\w*|milli məclis\w*|səfir\w*|XİN|DİN|vitse[- ]?prezident\w*|qubernator\w*|icra hakimiyyət\w*|siyasi\w*|partiya\w*|komitə sədri\w*|xarici işlər|ilham\s+əliyev\w*|dövlət xadim\w*|siyasi lider\w*|dövlət rəhbər\w*|ölkə rəhbər\w*|rəhbər şəxs\w*)\b", re.IGNORECASE)
 
 
 def is_official_news(res, text=""):
-    """Kateqoriya SİYASƏT olsa, və ya mətnində rəsmi/dövlət şəxsi və ya qurumu varsa True."""
     if str(res.get("category", "")).upper() == "SİYASƏT":
         return True
     blob = " ".join(str(res.get(k, "")) for k in ("headline", "summary", "caption", "tg_caption")) + " " + text
@@ -163,15 +161,15 @@ PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
 
-def rewrite_full(text, political=False):
+def rewrite_full(text, political=False, strict=False):
     """Mətni QISALTMADAN, məzmunu eyni saxlayaraq cümlə-cümlə öz sözlərimizlə yenidən yazır.
-    Siyasi/rəsmi mətnlərdə dəyişdirmir (olduğu kimi qaytarır). Rəqəm və sitat qorunmazsa, orijinal qaytarılır."""
+    Siyasi/rəsmi mətnlərdə dəyişdirmir (olduğu kimi qaytarır). Rəqəm və sitat qorunmazsa, strict rejimində xəta verilir; əks halda orijinal qaytarılır."""
     text = (text or "").strip()
     if not text or political:
         return text
     prompt = ("Aşağıdakı mətni Azərbaycan dilində yenidən yaz: BÜTÜN məzmunu, bütün faktları, rəqəmləri və adları saxla, "
               "heç nəyi qısaltma və əlavə etmə. Cümlələri öz sözlərinlə, fərqli quruluşla yaz ki, kopya kimi görünməsin. "
-              "Dırnaq içi sitatlara toxunma. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
+              "Dırnaq içi sitatlara toxunma. Başlığı ayrıca təkrarlama, yalnız başlıqda olan faktları da əsas mətndə saxla. Heştaq və ayrıca mənbə sətri əlavə etmə; xəbər agentliyinin giriş ifadəsini təkrarlama, amma iddianın kimə aid olduğunu və qeyri-müəyyənliyi saxla. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
     try:
         body = {"contents": [{"parts": [{"text": prompt + text}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5}}
@@ -183,12 +181,15 @@ def rewrite_full(text, political=False):
         new = str(parse_json(data["candidates"][0]["content"]["parts"][0]["text"]).get("text", "")).strip()
     except Exception as e:
         print("  Tam yenidən yazma alınmadı:", str(e)[:100])
+        if strict: raise RuntimeError("AI mətn redaktəsi alınmadı. Xahiş olunur xəbəri yenidən göndərin.") from e
         return text
-    if not new or len(new) < len(text) * 0.8:
+    if not new or len(new) < len(text) * 0.75 or normalized(new) == normalized(text):
+        if strict: raise RuntimeError("AI məzmunu etibarlı yenidən yazmadı. Xəbəri təkrar göndərin.")
         return text                      # çox qısalıbsa, orijinal qalır
     quotes = [m.group(0) for m in re.finditer(r"[«\"“„].+?[»\"”“]", text, re.DOTALL)]
-    nums = re.findall(r"\d[\d.,%]*", text)
-    if not all(q in new for q in quotes) or not all(n in new for n in nums):
+    nums = re.findall(r"\d+(?:[.,]\d+)*%?", text)
+    if not all(q in new for q in quotes) or set(nums) != set(re.findall(r"\d+(?:[.,]\d+)*%?", new)):
+        if strict: raise RuntimeError("AI sitat və ya rəqəmi dəyişdi. Xəbəri təkrar göndərin.")
         return text
     return new
 
@@ -272,7 +273,8 @@ def ask_gemini(item, text, previous):
             with urllib.request.urlopen(req, timeout=90) as r:
                 data = json.loads(r.read())
             raw = data["candidates"][0]["content"]["parts"][0]["text"]
-            return proofread_fields(parse_json(raw))
+            res = parse_json(raw)
+            return res if is_official_news(res, text) else proofread_fields(res)
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:200]
             if e.code in (429, 500, 503) and attempt < 2:

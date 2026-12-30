@@ -18,6 +18,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from editorial_text import strip_news_credit, apply_citation, citation_line
 from news_bridge import (VIEWER_SOURCE, BridgeError, decode as decode_bridge,
                          from_expected_bot, transfer_media)
 
@@ -715,20 +716,8 @@ def next_slot(pending):
     return None
 
 
-SOURCE_NAMES = ["AZƏRTAC", "AZERTAC", "APA", "Trend", "Trend.az", "Report", "Report.az", "Day.az", "Oxu.az", "Oxu",
-                "Publika", "Sia.az", "Sia", "Qafqazinfo", "Xəzər Xəbər", "Haqqin.az", "Metbuat.az", "Minval.az",
-                "Baku TV", "Baku.ws", "AzTV", "İctimai TV", "Musavat", "Milli.az", "1news", "Modern.az",
-                "Interfax", "BBC", "Azadlıq", "Sputnik", "Reuters", "AP", "Xinhua", "Interfax.az"]
-SOURCE_RX = re.compile(r"(?<![\w.])(" + "|".join(re.escape(x) for x in sorted(SOURCE_NAMES, key=len, reverse=True)) + r")(?![\w.])", re.IGNORECASE)
-SOURCE_PHRASE_RX = re.compile(r"\b(məlumatına görə|xəbər verir|xəbər verib|məlumat verir|yazır ki)\b", re.IGNORECASE)
-
-
 def scrub_sources(text):
-    """Mənbə adı və ya mənbə ifadəsi olan CÜMLƏNİ tamamilə çıxarır (cümlə pozulmasın deyə)."""
-    parts = re.split(r"(?<=[.!?])\s+|\n+", text or "")
-    kept = [s for s in parts if s.strip() and not SOURCE_RX.search(s) and not SOURCE_PHRASE_RX.search(s)]
-    out = " ".join(kept).strip()
-    return out or re.sub(r"\s+", " ", text or "").strip()
+    return strip_news_credit(text)
 
 
 def _tg_send_file(method, field, path, data):
@@ -760,16 +749,14 @@ def publish_telegram_channel(post):
     if not chan or post.get("kind") == "story":
         return ""
     base = post.get("tg_caption") or post.get("headline") or ""
-    cap = scrub_sources(base)
+    cap = base if post.get("preserve_text") else scrub_sources(base)
     if post.get("trend_source"):
         cap = base+"\n\n"+post.get("source_note","")
     elif post.get("viewer_source"):
-        cap = cap[:950] + "\n\n" + VIEWER_SOURCE
-    elif post.get("custom_source"):
-        src_name = post["custom_source"].replace("Mənbə:", "").strip()
-        cap = cap + "\n\nReportBaku, %s xəbərinə istinadən." % src_name
-    elif post.get("with_source") and post.get("src_name"):
-        cap = cap + "\n\nMənbə: " + post["src_name"]
+        cap = cap + "\n\n" + VIEWER_SOURCE
+    else:
+        line = citation_line(post)
+        cap = "\n\n".join(p for p in (cap, line) if p)
     cap, rest = split_long(cap, 1000)
     if rest:
         cap = cap + "\n\n(davamı aşağıda 👇)"
@@ -920,17 +907,20 @@ def run_publish(post, kind, pending, msg, channel=True):
         return
     post["status"] = "publishing"
     save(pending)
+    if post.get("caption"):
+        post["caption"] = apply_citation(post["caption"], post)
+        post["generated_source_line"] = citation_line(post)
     tg_note = publish_telegram_channel(post) if (channel and kind != "story" and not post.get("tg_link")) else ""
     if channel and post.get("tg_link") and post.get("caption"):
         if "📲 Ətraflı və tam xəbər:" in post["caption"]:
             post["caption"] = re.sub(r"📲 Ətraflı və tam xəbər: \S+",
                                      "📲 Ətraflı və tam xəbər: " + post["tg_link"], post["caption"], count=1)
         else:
-            post["caption"] += "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"]
-    if post.get("with_source") and post.get("src_name") and post.get("caption"):
-        ln = "Mənbə: " + post["src_name"]
-        if ln not in post["caption"]:
-            post["caption"] += "\n\n" + ln
+            line = post.get("generated_source_line", "")
+            if line and post["caption"].endswith("\n\n" + line):
+                post["caption"] = post["caption"][:-len(line)-2] + "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"] + "\n\n" + line
+            else:
+                post["caption"] += "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"]
     comment_rest = ""
     if len(post.get("caption") or "") > 2150:
         head_txt, comment_rest = split_long(post["caption"], 2000)
