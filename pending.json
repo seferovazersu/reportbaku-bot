@@ -238,10 +238,8 @@
   "date": "2026-12-30",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -7599,28 +7597,82 @@
   "id": "20261230-201107-u",
   "kind": "news",
   "created": "2026-12-30T16:11:07.408214+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edilib.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIjEms1LRrTYflpHRDDGAZ047YNKG1_AALDtQACFVqxSWCmaU5n-zvZPQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Prezident İlham Əliyevdən Həmrəylik Günü ilə bağlı paylaşım",
+  "summary": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü münasibətilə paylaşım edib.",
+  "caption_text": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib.",
+  "voiceover": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib.",
+  "hashtags": [
+   "#İlhamƏliyev",
+   "#HəmrəylikGünü",
+   "#Azərbaycan"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həm",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Prezident İlham Əliyev"
+  ],
   "source_note": "",
   "source_title": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşı",
   "link": "",
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "tg_caption": "🏛 Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib. Dövlət başçısı bu əlamətdar gün münasibətilə rəsmi səhifələrində məlumat yayıb.",
+  "custom_source": ""
+ },
+ {
+  "created": "2026-12-30T16:12:07.064471+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Prezident İlham Əliyevdən Həmrəylik Günü ilə bağlı paylaşım",
+  "summary": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü münasibətilə paylaşım edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyevdən Həmrəylik Günü ilə bağlı paylaşım\n\nAzərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #HəmrəylikGünü",
+  "tg_caption": "🏛 Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib. Dövlət başçısı bu əlamətdar gün münasibətilə rəsmi səhifələrində məlumat yayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-201107-u-r",
+  "kind": "reel",
+  "video": "20261230-201107-u-r.mp4",
+  "voiceover": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjEms1LRrTYflpHRDDGAZ047YNKG1_AALDtQACFVqxSWCmaU5n-zvZPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261230-201107-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T16:12:07.064471+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Prezident İlham Əliyevdən Həmrəylik Günü ilə bağlı paylaşım",
+  "summary": "Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü münasibətilə paylaşım edib.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Prezident İlham Əliyevdən Həmrəylik Günü ilə bağlı paylaşım\n\nAzərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İlhamƏliyev #HəmrəylikGünü",
+  "tg_caption": "🏛 Azərbaycan Prezidenti İlham Əliyev sosial media hesablarında Dünya Azərbaycanlılarının Həmrəyliyi Günü ilə bağlı paylaşım edib. Dövlət başçısı bu əlamətdar gün münasibətilə rəsmi səhifələrində məlumat yayıb.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-201107-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-201107-u-r-st.jpg"
  }
 ]
