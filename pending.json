@@ -6155,21 +6155,21 @@
   "id": "20261230-104717-u",
   "kind": "news",
   "created": "2026-12-30T06:47:17.963280+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçün xüsusi icazə tələbi ləğv edilib.\n\nMəlumata görə, bununla bağlı müvafiq qərar qəbul olunub.\n\n🏠 Evlərdə, kafe, restoran və hotellərdə istifadə olunan radiomodemlər və “Wi-Fi” baza stansiyaları xüsusi icazə tələb edilən avadanlıqların siyahısından çıxarılıb.\n\n📲 Dəyişiklik mobil cihazları da əhatə edir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIio2s0qPKHysqjGJl91TkFeTKaBBh1AAIXH2sbFVqpSeix34sX6PjCAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "TEXNOLOGİYA",
+  "headline": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb",
+  "summary": "Mənzillərdə, ictimai iaşə obyektlərində və mehmanxanalarda işlədilən Wi-Fi baza stansiyaları ilə radiomodemlər xüsusi razılıq tələb olunan qurğuların siyahısından xaric edilib. Yenilik həmçinin mobil aparatlara da şamil olunur.",
+  "caption_text": "⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.",
+  "voiceover": "Azərbaycanda bəzi şəbəkə avadanlıqlarına münasibətdə xüsusi razılıq alınması öhdəliyi ləğv edilib. Yaşayış evlərində, iaşə obyektlərində və otellərdə tətbiq olunan Wi-Fi baza stansiyaları, eləcə də radiomodemlər həmin siyahıdan çıxarılıb. Həmçinin sözügedən yenilik mobil telefonlara da şamil olunmaqdadır.",
+  "hashtags": [
+   "#WiFi",
+   "#İnternet",
+   "#Texnologiya",
+   "#Azərbaycan"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçü",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "⚠️ Azərbaycanda “Wi-Fi”la bağlı yeni qərar\n\n📶 Azərbaycanda bəzi internet avadanlıqları üçün xüsusi icazə tələbi ləğv edi",
@@ -6177,7 +6177,12 @@
   "sensitive": false,
   "acc_asked": true,
   "account": "rb",
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "tg_caption": "⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.",
+  "custom_source": ""
  },
  {
   "created": "2026-12-30T06:49:10.496441+00:00",
@@ -6259,6 +6264,55 @@
   "source_title": "Bakı metropoliteninin M1 xəttində texniki baxış yekunlaşıb, hərəkət tam bərpa edilib\n\nBakı metropoliteninin M1 – Qırmızı",
   "link": "",
   "sensitive": false,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "card_sent": true
+ },
+ {
+  "created": "2026-12-30T06:55:02.080262+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb",
+  "summary": "Mənzillərdə, ictimai iaşə obyektlərində və mehmanxanalarda işlədilən Wi-Fi baza stansiyaları ilə radiomodemlər xüsusi razılıq tələb olunan qurğuların siyahısından xaric edilib. Yenilik həmçinin mobil aparatlara da şamil olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb\n\n⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #WiFi #İnternet",
+  "tg_caption": "⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-104717-u-r",
+  "kind": "reel",
+  "video": "20261230-104717-u-r.mp4",
+  "voiceover": "Azərbaycanda bəzi şəbəkə avadanlıqlarına münasibətdə xüsusi razılıq alınması öhdəliyi ləğv edilib. Yaşayış evlərində, iaşə obyektlərində və otellərdə tətbiq olunan Wi-Fi baza stansiyaları, eləcə də radiomodemlər həmin siyahıdan çıxarılıb. Həmçinin sözügedən yenilik mobil telefonlara da şamil olunmaqdadır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIio2s0qPKHysqjGJl91TkFeTKaBBh1AAIXH2sbFVqpSeix34sX6PjCAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20261230-104717-u-r.jpg"
+ },
+ {
+  "created": "2026-12-30T06:55:02.080262+00:00",
+  "status": "pending",
+  "category": "TEXNOLOGİYA",
+  "headline": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb",
+  "summary": "Mənzillərdə, ictimai iaşə obyektlərində və mehmanxanalarda işlədilən Wi-Fi baza stansiyaları ilə radiomodemlər xüsusi razılıq tələb olunan qurğuların siyahısından xaric edilib. Yenilik həmçinin mobil aparatlara da şamil olunur.",
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb\n\n⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #WiFi #İnternet",
+  "tg_caption": "⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.",
+  "custom_source": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261230-104717-u-r-st",
+  "kind": "story",
+  "image": "posts/20261230-104717-u-r-st.jpg"
  }
 ]
