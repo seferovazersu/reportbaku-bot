@@ -17,16 +17,15 @@ class NewsStoryTests(unittest.TestCase):
         d.ellipse((525,50,675,200),fill=(202,166,143))
         return im
 
-    def test_story_collage_preserves_original_composition(self):
+    def test_story_collage_full_bleed_both_panels(self):
         src=self.collage()
         out,rects,kind=_story_canvas(src)
         self.assertEqual(kind,"wide")
         self.assertEqual(out.size,(1080,1920))
-        self.assertEqual(len(rects),1)
-        x,y,r,b=rects[0]
-        self.assertEqual(r-x,1080)
-        self.assertEqual(out.crop(rects[0]).tobytes(),
-                         src.resize((r-x,b-y),Image.Resampling.LANCZOS).tobytes())
+        self.assertEqual(rects,[(0,0,1080,1920)])
+        for y in (4,1100,1915):
+            self.assertEqual(out.getpixel((20,y)),(55,100,150))
+            self.assertEqual(out.getpixel((1060,y)),(75,115,65))
 
     def test_full_vertical_has_no_padded_edges(self):
         src=Image.new("RGB",(108,192),(40,70,120))
@@ -39,15 +38,13 @@ class NewsStoryTests(unittest.TestCase):
         self.assertEqual(out.getpixel((5,5)),(255,0,0))
         self.assertEqual(out.getpixel((1074,1914)),(0,255,0))
 
-    def test_wide_media_keeps_all_edges(self):
+    def test_wide_media_covers_every_edge_without_drawing_a_panel(self):
         im=Image.new("RGB",(320,180),(50,100,160))
-        d=ImageDraw.Draw(im);d.rectangle((0,0,12,12),fill="red");d.rectangle((307,167,319,179),fill="lime")
         out,rects,kind=_story_canvas(im)
         self.assertEqual(kind,"wide")
-        x,y,r,b=rects[0]
-        self.assertEqual(r-x,1080)
-        self.assertEqual(out.getpixel((x+4,y+4)),(255,0,0))
-        self.assertEqual(out.getpixel((r-5,b-5)),(0,255,0))
+        self.assertEqual(rects,[(0,0,1080,1920)])
+        for xy in ((0,0),(1079,0),(0,1919),(1079,1919),(540,1500)):
+            self.assertEqual(out.getpixel(xy),(50,100,160))
 
     def test_story_and_cover_separate_both_brands(self):
         with tempfile.TemporaryDirectory() as tmp:

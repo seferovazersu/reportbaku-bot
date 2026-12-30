@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 
 from make_post import make_post, make_collage, set_brand, BRAND, font
-from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, watermark,
+from smart_design import (place_photo, load_photo, video_size, reel_area, contain_rect, contain_filter, full_bleed_photo, full_bleed_filter, watermark,
                           watermark_geometry, watermark_layers, handle)
 from build_video import make_video, make_cover_image, VW, VH
 from story_news import make_story_image
@@ -200,7 +200,7 @@ def photo_45(src, out, source_note=""):
 
 
 def montage(items, out, photo_secs=4, video_secs=None):
-    """Fit each clip directly into the final 9:16 canvas, avoiding double scaling."""
+    """Full-bleed clips for the 9:16 news Reel, avoiding double scaling."""
     W,H=1080,1920
     folder=Path(out).parent
     segs=[]
@@ -209,7 +209,7 @@ def montage(items, out, photo_secs=4, video_secs=None):
         if typ=="photo":
             # Apply EXIF orientation exactly once before FFmpeg.
             photo=load_photo(path)
-            size=photo.size
+            photo,_=full_bleed_photo(photo,(W,H))
             normalized=folder/("design_segment%d.png"%i)
             photo.save(normalized)
             pre=["-loop","1","-t",str(photo_secs),"-i",str(normalized)]
@@ -217,7 +217,7 @@ def montage(items, out, photo_secs=4, video_secs=None):
             size=video_size(path)
             normalized=None
             pre=(["-t",str(video_secs)] if video_secs else [])+["-i",str(path)]
-        flt=contain_filter(W,H,reel_area(size),24)
+        flt=full_bleed_filter(W,H,24)
         try:
             if run_ffmpeg(pre+["-filter_threads","1","-vf",flt,"-an","-c:v","libx264","-preset","veryfast",
                                 "-crf","23","-r","24",str(seg)]):

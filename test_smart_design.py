@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
 from smart_design import (contain_rect, place_photo, DEEP, reel_area, handle, watermark,
-    editorial_photo, editorial_background, split_portrait_collage, watermark_geometry)
+    editorial_photo, editorial_background, split_portrait_collage, watermark_geometry, full_bleed_photo, full_bleed_filter)
 from make_post import set_brand, font, make_post
 from growth_reels import captions
 from build_video import make_cover_image, make_video
@@ -96,7 +96,7 @@ class SmartDesignTests(unittest.TestCase):
                         self.assertEqual(im.size,(1080,1920))
                         # Both sides of the original collage stay in the frame,
                         # including after the previous 1.4-second split point.
-                        l=im.getpixel((40,530));r=im.getpixel((1030,530))
+                        l=im.getpixel((40,870));r=im.getpixel((1030,870))
                         self.assertGreater(l[2],l[0]+40)
                         self.assertGreater(r[0],r[2]+40)
                         # Headline white pixels are present from frame zero,
@@ -104,6 +104,24 @@ class SmartDesignTests(unittest.TestCase):
                         text=im.crop((64,1010,900,1310))
                         self.assertGreater(sum(min(c)>220 for c in text.getdata()),1000)
         set_brand("rb")
+
+    @unittest.skipUnless(shutil.which("ffmpeg"),"ffmpeg required")
+    def test_landscape_video_cover_filter_uses_actual_pixels_to_bottom(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            source=p/"source.png";frame=p/"frame.png"
+            im=Image.new("RGB",(640,360),(47,109,186))
+            d=ImageDraw.Draw(im)
+            d.rectangle((0,180,639,359),fill=(160,80,50))
+            im.save(source)
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-i",str(source),
+                "-vf",full_bleed_filter(1080,1920,pixel_format="rgb24"),
+                "-frames:v","1",str(frame)],check=True)
+            with Image.open(frame) as im:
+                self.assertEqual(im.size,(1080,1920))
+                for x in (0,540,1079):
+                    self.assertGreater(im.getpixel((x,0))[2],150)
+                    self.assertGreater(im.getpixel((x,1919))[0],140)
 
     def test_photo_and_cover_both_brands(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -143,6 +143,62 @@ def split_portrait_collage(im, soft_separator=False):
         return im.crop((0,0,x,h)),im.crop((x,0,w,h))
     return None
 
+def _portrait_center(im):
+    """Estimate a central warm-toned portrait region, without identifying people."""
+    thumb=im.resize((80,80),Image.Resampling.BILINEAR)
+    counts=[0]*80
+    for y in range(7,48):
+        for x in range(15,65):
+            r,g,b=thumb.getpixel((x,y))
+            if r>105 and 8<=r-g<=65 and 12<=r-b<=95 and g>=b-3:
+                counts[x]+=1
+    n=sum(counts)
+    if n<120:return .5
+    cursor=0
+    for x,v in enumerate(counts):
+        cursor+=v
+        if cursor>=n/2:
+            center=x/79
+            # Small offsets in the warm region can be caused by shadows.
+            # Keep ordinary central portraits near the optical centre.
+            return .53 if .43<=center<=.57 else max(.35,min(.65,center))
+    return .5
+
+def full_bleed_photo(im,size=(1080,1920)):
+    """Actual source pixels cover every edge; use proportional crop, never pad.
+
+    A clearly divided two-portrait source retains both panels side by side,
+    in original order, at equal prominence. No person identification or
+    synthetic image extension. Horizontal edges may be cropped.
+    """
+    im=ImageOps.exif_transpose(im).convert("RGB")
+    w,h=size
+    pair=split_portrait_collage(im,soft_separator=True) if h>w else None
+    if pair:
+        canvas=Image.new("RGB",size)
+        for panel,x0,x1 in ((pair[0],0,w//2),(pair[1],w//2,w)):
+            pw=x1-x0
+            # Position the actual crop around the central portrait region.
+            crop_w=min(panel.width,panel.height*pw/h)
+            center=_portrait_center(panel)*panel.width
+            left=max(0,min(panel.width-crop_w,center-crop_w/2))
+            if crop_w<panel.width:
+                part=panel.resize((pw,h),Image.Resampling.LANCZOS,
+                                  box=(left,0,left+crop_w,panel.height))
+            else:
+                part=ImageOps.fit(panel,(pw,h),Image.Resampling.LANCZOS)
+            canvas.paste(part,(x0,0))
+        return canvas,(0,0,w,h)
+    return ImageOps.fit(im,size,Image.Resampling.LANCZOS,centering=(.5,.42)),(0,0,w,h)
+
+def full_bleed_filter(width,height,fps=None,pixel_format="yuv420p"):
+    """Aspect-correct scale-to-cover for video, no coloured pad or inset."""
+    chain=("scale='max(2,trunc(iw*sar/2)*2)':ih,setsar=1,"
+           f"scale={width}:{height}:force_original_aspect_ratio=increase:force_divisible_by=2,"
+           f"crop={width}:{height}:(iw-ow)/2:(ih-oh)*0.42,setsar=1")
+    if fps:chain+=f",fps={fps}"
+    return chain+f",format={pixel_format}"
+
 def contain_filter(width, height, area=None, fps=None, pixel_format="yuv420p"):
     """FFmpeg fit/pad, not crop/blur. Normalise SAR before fitting."""
     x,y,r,b = area or (0,0,width,height)
