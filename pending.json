@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 62,
+  "count": 63,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -7449,14 +7449,14 @@
  },
  {
   "created": "2026-12-30T15:55:10.206711+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kiyevin Svyatoşin rayonunda ofis binasında partlayış baş verib",
   "summary": "Kiyevin Svyatoşin rayonunda yerləşən ofis binalarından birində partlayış qeydə alınıb və yanğın çıxıb. Paytaxt meri dağıntılar altında insanların ola biləcəyini ehtimal edib.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kiyevin Svyatoşin rayonunda ofis binasında partlayış baş verib\n\n💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda ofis binalarından birində partlayış baş verib və yanğın başlayıb. Vitali Kliçko ilkin məlumata görə, dağıntılar altında insanların qala biləcəyini bildirib.\n\nHadisə yerinə təcili xidmətlər göndərilib. Kiyev polisi Svyatoşin rayonundakı ofis mərkəzində partlayışı təsdiqləyib, polis əməkdaşlarının, xilasedicilərin və həkimlərin əraziyə cəlb olunduğunu açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Kiyev #Ukrayna #Partlayış",
+  "caption": "Kiyevin Svyatoşin rayonunda ofis binasında partlayış baş verib\n\n💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda ofis binalarından birində partlayış baş verib və yanğın başlayıb. Vitali Kliçko ilkin məlumata görə, dağıntılar altında insanların qala biləcəyini bildirib.\n\nHadisə yerinə təcili xidmətlər göndərilib. Kiyev polisi Svyatoşin rayonundakı ofis mərkəzində partlayışı təsdiqləyib, polis əməkdaşlarının, xilasedicilərin və həkimlərin əraziyə cəlb olunduğunu açıqlayıb.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1047\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Kiyev #Ukrayna #Partlayış",
   "tg_caption": "💥 Kiyevin Svyatoşin rayonunda ofis binasında partlayış olub\n\nKiyevin Svyatoşin rayonunda ofis binalarından birində partlayış baş verib və yanğın başlayıb. Vitali Kliçko ilkin məlumata görə, dağıntılar altında insanların qala biləcəyini bildirib.\n\nHadisə yerinə təcili xidmətlər göndərilib. Kiyev polisi Svyatoşin rayonundakı ofis mərkəzində partlayışı təsdiqləyib, polis əməkdaşlarının, xilasedicilərin və həkimlərin əraziyə cəlb olunduğunu açıqlayıb.",
   "custom_source": "",
   "account": "rb",
@@ -7473,11 +7473,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-195100-u-r.jpg"
+  "cover": "20261230-195100-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1047",
+  "published_at": "2026-12-30T15:59:03.068749+00:00",
+  "instagram_id": "17988811662131373",
+  "permalink": "https://www.instagram.com/reel/DhlB1BHtaft/"
  },
  {
   "created": "2026-12-30T15:55:10.206711+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Kiyevin Svyatoşin rayonunda ofis binasında partlayış baş verib",
   "summary": "Kiyevin Svyatoşin rayonunda yerləşən ofis binalarından birində partlayış qeydə alınıb və yanğın çıxıb. Paytaxt meri dağıntılar altında insanların ola biləcəyini ehtimal edib.",
@@ -7492,6 +7497,36 @@
   "src_name": "",
   "id": "20261230-195100-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-195100-u-r-st.jpg"
+  "image": "posts/20261230-195100-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T15:59:17.543931+00:00",
+  "instagram_id": "17997214983080572",
+  "permalink": ""
+ },
+ {
+  "id": "20261230-195920-u",
+  "kind": "news",
+  "created": "2026-12-30T15:59:20.324507+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gənclik Mall”un parkinqində xanım sürücülərin avtomobillərinə saxta qeydlər yapışdıraraq onlarla tanış olmağa çalışan şəxs saxlanılıb.\n\nLent.az xəbər verir ki, sosial şəbəkələrdə yayılan görüntü və şikayətlər əsasında polis araşdırma aparıb. Şəxsin avtomobillərə “Maşın sürtülüb, azca dəyib” qeydi və telefon nömrəsini yapışdırdığı bildirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjCms1KZzRLvG6iUKe5vBmvXrHHnSSAALrImsbFVqxSVsnjWR3Ai6qAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gəncli",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨 “Gənclik Mall”da xanımlarla tanışlıq üçün bu yola əl atdı, polis saxladı\n\nBakıda “Gənclik Mall”un parkinqində xanım sü",
+  "link": "",
+  "sensitive": false,
+  "acc_asked": true
  }
 ]
