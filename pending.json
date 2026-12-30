@@ -8706,10 +8706,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9068,
+  "card_id": 9069,
   "manual_card_ids": [
-   9068
+   9068,
+   9069
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
