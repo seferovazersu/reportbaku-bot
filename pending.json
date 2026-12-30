@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 55,
+  "count": 56,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -6270,14 +6270,14 @@
  },
  {
   "created": "2026-12-30T06:55:02.080262+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb",
   "summary": "Mənzillərdə, ictimai iaşə obyektlərində və mehmanxanalarda işlədilən Wi-Fi baza stansiyaları ilə radiomodemlər xüsusi razılıq tələb olunan qurğuların siyahısından xaric edilib. Yenilik həmçinin mobil aparatlara da şamil olunur.",
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb\n\n⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #WiFi #İnternet",
+  "caption": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb\n\n⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1035\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #WiFi #İnternet",
   "tg_caption": "⚠️ Ölkəmizdə “Wi-Fi” sahəsində yenilik qəbul olunub\n\n📶 Respublika ərazisində müəyyən internet qurğularının istismarı üçün nəzərdə tutulan xüsusi razılıq tələbi aradan qaldırılıb.\n\nMəlumatlara əsasən, məsələ ilə əlaqədar müvafiq sənəd qüvvəyə minib.\n\n🏠 Mənzillərdə, ictimai iaşə obyektlərində, o cümlədən kafe, restoran və otellərdə tətbiq olunan radiomodemlərin, həmçinin “Wi-Fi” baza stansiyalarının xüsusi icazə tələb olunan texniki vasitələrin siyahısından xaric edildiyi bildirilir.\n\n📲 Təsdiqlənmiş yenilik mobil telefon və digər mobil avadanlıqlara da şamil olunur.",
   "custom_source": "",
   "account": "rb",
@@ -6294,11 +6294,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20261230-104717-u-r.jpg"
+  "cover": "20261230-104717-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1035",
+  "published_at": "2026-12-30T07:02:45.548590+00:00",
+  "instagram_id": "18425388646092827",
+  "permalink": "https://www.instagram.com/reel/DhkEcI1JU-U/"
  },
  {
   "created": "2026-12-30T06:55:02.080262+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Ölkəmizdə müəyyən şəbəkə qurğularının gətirilməsi və istifadəsi üçün icazə tələbi aradan qaldırılıb",
   "summary": "Mənzillərdə, ictimai iaşə obyektlərində və mehmanxanalarda işlədilən Wi-Fi baza stansiyaları ilə radiomodemlər xüsusi razılıq tələb olunan qurğuların siyahısından xaric edilib. Yenilik həmçinin mobil aparatlara da şamil olunur.",
@@ -6313,6 +6318,10 @@
   "src_name": "",
   "id": "20261230-104717-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-104717-u-r-st.jpg"
+  "image": "posts/20261230-104717-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T07:02:59.359356+00:00",
+  "instagram_id": "18130415357063922",
+  "permalink": ""
  }
 ]
