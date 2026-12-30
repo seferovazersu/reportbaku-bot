@@ -8568,5 +8568,36 @@
   "published_at": "2026-12-30T21:17:07.461827+00:00",
   "instagram_id": "17919664011566712",
   "permalink": ""
+ },
+ {
+  "id": "20261231-011829-u-cf32be3c",
+  "kind": "news",
+  "created": "2026-12-30T21:18:29.548450+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚗 Salyanın Xələc kəndində qəzada bir nəfər avtomobildə sıxılı vəziyyətdə qalıb\n\nSalyan rayonunun Xələc kəndində yol-nəqliyyat qəzası baş verib.\n\nQəza zamanı bir vətəndaş avtomobildə sıxılı vəziyyətdə qalıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjYms1dKbr1uOWFApKBYnmQXeakSo0AAK1uAACFVqxSQFTw_wOdIbMPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚗 Salyanın Xələc kəndində qəzada bir nəfər avtomobildə sıxılı vəziyyətdə qalıb\n\nSalyan ray",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚗 Salyanın Xələc kəndində qəzada bir nəfər avtomobildə sıxılı vəziyyətdə qalıb\n\nSalyan rayonunun Xələc kəndində yol-nəql",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9060,
+  "manual_card_ids": [
+   9060
+  ],
+  "acc_asked": true
  }
 ]
