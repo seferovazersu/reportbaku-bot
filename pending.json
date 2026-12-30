@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 51,
+  "count": 52,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -5670,14 +5670,14 @@
  },
  {
   "created": "2026-12-30T03:18:07.212322+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Arizonada iki F-16 qırıcısı havada toqquşaraq kül olub",
   "summary": "Birləşmiş Ştatların Tuskon hava məntəqəsində baş vermiş qəza zamanı iki F-16 tipli döyüş təyyarəsi çırpılaraq alışıb. Hər iki pilot vaxtında oturacağı ataraq canını qurtarıb və heç bir xəsarət almayıb.",
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Arizonada iki F-16 qırıcısı havada toqquşaraq kül olub\n\nİki ədəd F-16 tipli döyüş təyyarəsi ABŞ-ın Arizona ştatının Tuskon şəhərində yerləşən aeroportun uçuş-enmə zolağında çırpılaraq alovlanıb.\n\n“Reuters” agentliyinin yaydığı xəbərə əsasən, hər iki pilot vaxtında oturacağı atmaqla (katapult edərək) maşından çıxmağı bacarıb və sağ qalıb. Onların bədəninə heç bir zərər dəymədiyi qeyd olunur.\n\nYanğın söndürənlər tərəfindən söndürülüb. Qəzanın başvermə səbəbləri üzərində təhqiqat aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ABŞ #F16 #qəza #Tuskon",
+  "caption": "Arizonada iki F-16 qırıcısı havada toqquşaraq kül olub\n\nİki ədəd F-16 tipli döyüş təyyarəsi ABŞ-ın Arizona ştatının Tuskon şəhərində yerləşən aeroportun uçuş-enmə zolağında çırpılaraq alovlanıb.\n\n“Reuters” agentliyinin yaydığı xəbərə əsasən, hər iki pilot vaxtında oturacağı atmaqla (katapult edərək) maşından çıxmağı bacarıb və sağ qalıb. Onların bədəninə heç bir zərər dəymədiyi qeyd olunur.\n\nYanğın söndürənlər tərəfindən söndürülüb. Qəzanın başvermə səbəbləri üzərində təhqiqat aparılır.\n\n📍 Bakı\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1032\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #ABŞ #F16 #qəza #Tuskon",
   "tg_caption": "İki ədəd F-16 tipli döyüş təyyarəsi ABŞ-ın Arizona ştatının Tuskon şəhərində yerləşən aeroportun uçuş-enmə zolağında çırpılaraq alovlanıb.\n\n“Reuters” agentliyinin yaydığı xəbərə əsasən, hər iki pilot vaxtında oturacağı atmaqla (katapult edərək) maşından çıxmağı bacarıb və sağ qalıb. Onların bədəninə heç bir zərər dəymədiyi qeyd olunur.\n\nYanğın söndürənlər tərəfindən söndürülüb. Qəzanın başvermə səbəbləri üzərində təhqiqat aparılır.",
   "custom_source": "",
   "account": "rb",
@@ -5694,11 +5694,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261230-071139-u-r.jpg"
+  "cover": "20261230-071139-u-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1032",
+  "published_at": "2026-12-30T03:21:02.260777+00:00",
+  "instagram_id": "18135281377867525",
+  "permalink": "https://www.instagram.com/reel/DhjrEhqxwzL/"
  },
  {
   "created": "2026-12-30T03:18:07.212322+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Arizonada iki F-16 qırıcısı havada toqquşaraq kül olub",
   "summary": "Birləşmiş Ştatların Tuskon hava məntəqəsində baş vermiş qəza zamanı iki F-16 tipli döyüş təyyarəsi çırpılaraq alışıb. Hər iki pilot vaxtında oturacağı ataraq canını qurtarıb və heç bir xəsarət almayıb.",
@@ -5713,6 +5718,10 @@
   "src_name": "",
   "id": "20261230-071139-u-r-st",
   "kind": "story",
-  "image": "posts/20261230-071139-u-r-st.jpg"
+  "image": "posts/20261230-071139-u-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-30T03:21:13.589677+00:00",
+  "instagram_id": "18230480953338356",
+  "permalink": ""
  }
 ]
