@@ -8813,7 +8813,8 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "await_manual_text": true
  },
  {
   "id": "20261231-090416-u-ae609e30",
