@@ -9,6 +9,11 @@ _DOMAIN = r"(?:[\w-]+\.)+(?:az|com|net|org|tv|info|news|ru|tr|uk)"
 _NAME = r"(?:" + _DOMAIN + "|" + "|".join(map(re.escape, sorted(_NAMES,key=len,reverse=True))) + r")"
 _PREFIX = re.compile(r"(^|(?<=[.!?])\s+|\n+)(\s*)(" + _NAME + r")\s+(?:xəbər verir ki|xəbər verib ki|məlumat verir ki|yazır ki|bildirir ki|bildirib ki|məlumatına görə|xəbərinə görə|xəbərinə istinadən|məlumatına istinadən|xəbər verir|xəbər verib|yazır|bildirir|bildirib)\s*[,;:]?\s+", re.I)
 _CREDIT = re.compile(r"(?im)^\s*(?:📎\s*)?mənbə\s*[:\-]\s*([^\n]+)\s*$")
+# A standalone attribution sentence, not a statement of fact or direct quotation.
+_STANDALONE_CREDIT = re.compile(
+    r'(?im)^[ \t]*Bu barədə[ \t]+["“«](?P<name>[^"”»\n]{1,100})["”»]'
+    r'(?:ya|yə|a|ə)?[ \t]+istinadən[ \t]+(?:xəbər veririk|məlumat veririk)'
+    r'[.!]?[ \t]*$')
 _QUOTE = re.compile(r'«[^»]*»|“[^”]*”|"[^"\n]*"')
 
 def normalized(text):
@@ -18,12 +23,15 @@ def source_name(text):
     m = _CREDIT.search(text or "")
     if m:
         return m.group(1).strip()[:120]
+    m = _STANDALONE_CREDIT.search(text or "")
+    if m:
+        return m.group("name").strip()[:120]
     m = _PREFIX.search(text or "")
     return m.group(3).strip() if m else ""
 
 def strip_news_credit(text):
     """Only remove editorial boilerplate, not entire factual sentences or quotes."""
-    text = _CREDIT.sub("", text or "")
+    text = _STANDALONE_CREDIT.sub("", _CREDIT.sub("", text or ""))
     def substitute(m):
         return m.group(1) + m.group(2) + "Məlumata görə, "
     # Do not alter direct quotations (including site names in them).

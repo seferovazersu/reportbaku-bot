@@ -161,6 +161,10 @@ PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
 
+class RewriteError(RuntimeError):
+    """AI rewrite unavailable or rejected by content guards."""
+
+
 def rewrite_full(text, political=False, strict=False, style=""):
     """Mətni QISALTMADAN, məzmunu eyni saxlayaraq cümlə-cümlə öz sözlərimizlə yenidən yazır.
     Siyasi/rəsmi mətnlərdə dəyişdirmir (olduğu kimi qaytarır). Rəqəm və sitat qorunmazsa, strict rejimində xəta verilir; əks halda orijinal qaytarılır."""
@@ -183,15 +187,15 @@ def rewrite_full(text, political=False, strict=False, style=""):
         new = str(parse_json(data["candidates"][0]["content"]["parts"][0]["text"]).get("text", "")).strip()
     except Exception as e:
         print("  Tam yenidən yazma alınmadı:", str(e)[:100])
-        if strict: raise RuntimeError("AI mətn redaktəsi alınmadı. Xahiş olunur xəbəri yenidən göndərin.") from e
+        if strict: raise RewriteError("AI mətn redaktəsi alınmadı. Xahiş olunur xəbəri yenidən göndərin.") from e
         return text
     if not new or len(new) < len(text) * 0.75 or normalized(new) == normalized(text):
-        if strict: raise RuntimeError("AI məzmunu etibarlı yenidən yazmadı. Xəbəri təkrar göndərin.")
+        if strict: raise RewriteError("AI məzmunu etibarlı yenidən yazmadı. Xəbəri təkrar göndərin.")
         return text                      # çox qısalıbsa, orijinal qalır
     quotes = [m.group(0) for m in re.finditer(r"[«\"“„].+?[»\"”“]", text, re.DOTALL)]
     nums = re.findall(r"\d+(?:[.,]\d+)*%?", text)
     if not all(q in new for q in quotes) or set(nums) != set(re.findall(r"\d+(?:[.,]\d+)*%?", new)):
-        if strict: raise RuntimeError("AI sitat və ya rəqəmi dəyişdi. Xəbəri təkrar göndərin.")
+        if strict: raise RewriteError("AI sitat və ya rəqəmi dəyişdi. Xəbəri təkrar göndərin.")
         return text
     return new
 

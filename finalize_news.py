@@ -349,6 +349,36 @@ def _pick_voice(seed):
     return voices[int(hashlib.md5(seed.encode("utf-8")).hexdigest(), 16) % len(voices)]
 
 
+def _manual_exact_fields(e, raw):
+    """Rejected AI text must not leak into the preview; use only reviewed input.
+    Keep the complete caption. The visual and narration use verbatim excerpts.
+    No generated facts and no auto-publishing. Treat this draft conservatively.
+    """
+    raw = raw.strip()
+    if not raw:
+        raise RuntimeError("Xəbər mətni boşdur. Öz mətninizi göndərin.")
+    first = raw.splitlines()[0].strip()
+    first = re.sub(r"^[\W_]+", "", first).strip() or first
+    headline = re.split(r"(?<=[.!?])\s+", first)[0].rstrip(".!?")
+    if len(headline) > 100:
+        headline = headline[:100].rsplit(" ", 1)[0].rstrip(".,;:") or headline[:100]
+    def excerpt(text, limit):
+        text = " ".join(text.split())
+        if len(text) <= limit:
+            return text
+        cut = text[:limit]
+        ends = list(re.finditer(r"[.!?](?=\s|$)", cut))
+        if ends and ends[-1].end() >= 30:
+            return cut[:ends[-1].end()]
+        return cut.rsplit(" ", 1)[0].rstrip(".,;:") + "…"
+    # Use the original paragraph text, never the rejected AI summary/voiceover.
+    body = raw.partition("\n")[2].strip() or raw
+    e.update(headline=headline, summary=excerpt(body, 280),
+             voiceover=excerpt(raw, 500), hook=headline,
+             highlight=[], hashtags=[], mood="neytral", sensitive=True, manual_exact_fallback=True)
+    return raw
+
+
 def build_for(e, pending):
     set_brand(e.get("account", ""))
     if e.get("growth"):
@@ -403,7 +433,7 @@ def build_for(e, pending):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
     if e.get("custom") and not e.get("trend_source"):
-        from process_news import rewrite_full, is_official_news
+        from process_news import rewrite_full, is_official_news, RewriteError
         raw = e.get("raw_text", "").strip()
         e["preserve_text"] = bool(e.get("preserve_text") or is_official_news(e, raw))
         if e.get("viewer_source"):
@@ -415,9 +445,19 @@ def build_for(e, pending):
             # Keep all input facts in the rewrite, then remove a repeated standalone title.
             first, sep, tail = raw.partition("\n")
             raw = strip_news_credit(raw)
-            full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
-            full = strip_news_credit(full)
-            full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
+            try:
+                full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
+                full = strip_news_credit(full)
+                full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
+                e.pop("manual_exact_fallback", None)
+            except RewriteError:
+                # Only explicitly reviewed manual text is eligible; automated,
+                # viewer, and trend flows retain their existing safety rules.
+                if not (e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr") and raw):
+                    raise
+                full = _manual_exact_fields(e, raw)
+                notify("⚠️ AI redaktəsi alınmadı. Təsdiqlədiyiniz mətnlə önizləmə hazırlanır. "
+                       "Yayımdan əvvəl mətnin düzgünlüyünü, mənbəni və yayım hüququnu yoxlayın.")
             if not full:
                 raise RuntimeError("Redaktə olunmuş mətn boşdur. Xəbəri yenidən göndərin.")
             e["caption_text"] = e["tg_caption"] = full
@@ -433,6 +473,8 @@ def build_for(e, pending):
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
+    if e.get("manual_exact_fallback"):
+        warn += "⚠️ AI redaktəsi alınmadı: təsdiqlədiyiniz mətn istifadə olundu.\n\n"
     if e.get("manual_text_flow"):
         warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
     if e.get("want_post", True):
@@ -445,6 +487,8 @@ def build_for(e, pending):
                         "source_note": e.get("source_note", ""), "link": e.get("link", ""),
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
         warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
+        if e.get("manual_exact_fallback"):
+            warn += "⚠️ AI redaktəsi alınmadı: təsdiqlədiyiniz mətn istifadə olundu.\n\n"
         if e.get("manual_text_flow"):
             warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
