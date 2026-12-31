@@ -9183,5 +9183,36 @@
   "published_at": "2026-12-31T10:21:43.044103+00:00",
   "instagram_id": "18655598707061260",
   "permalink": ""
+ },
+ {
+  "id": "20261231-144913-u-bba0b4f2",
+  "kind": "news",
+  "created": "2026-12-31T10:49:13.354063+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfləyir",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjmms2Mt6z6E2eEhuGL3DNJx3n-ZluAALHowACQpawSZUbJcwAAfb1Bz0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfl",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfləyir",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9115,
+  "manual_card_ids": [
+   9115
+  ],
+  "acc_asked": true
  }
 ]
