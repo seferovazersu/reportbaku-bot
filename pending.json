@@ -9771,5 +9771,30 @@
   "published_at": "2026-12-31T17:27:33.512758+00:00",
   "instagram_id": "18111360122366088",
   "permalink": ""
+ },
+ {
+  "id": "nd-c8bf70f869a06e10318becec",
+  "kind": "news",
+  "created": "2026-12-31T17:31:56.013755+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bu gün saat 23:45-də Azərbaycan Respublikasının Prezidenti İlham Əliyevin Dünya Azərbaycanlılarının Həmrəylik Günü və Yeni il münasibətilə Azərbaycan xalqına təbriki olacaq.",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Bu gün saat 23:45-də Azərbaycan Respublikasının Prezidenti İlham Əliyevin Dünya Azərbaycan",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: izləyicidən gələn məlumat",
+  "source_title": "Bu gün saat 23:45-də Azərbaycan Respublikasının Prezidenti İlham Əliyevin Dünya Azərbaycanlılarının Həmrəylik Günü və Ye",
+  "link": "",
+  "sensitive": false,
+  "viewer_source": true,
+  "custom_source": "Mənbə: izləyicidən gələn məlumat",
+  "show_source": true,
+  "acc_asked": true,
+  "card_id": 9169
  }
 ]
