@@ -8924,5 +8924,36 @@
   "original_audio": true,
   "preserve_text": false,
   "custom_source": ""
+ },
+ {
+  "id": "20261231-103207-u-bed954c3",
+  "kind": "news",
+  "created": "2026-12-31T06:32:07.049713+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 nəfər yaralanıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjhWs19uDtjS2IFSAqEb83kzF_Y1GiAAIcoQACQpawSfdVKyGT0sF8PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 n",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 nəfər yaralanıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9094,
+  "manual_card_ids": [
+   9094
+  ],
+  "acc_asked": true
  }
 ]
