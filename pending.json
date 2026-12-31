@@ -9105,14 +9105,18 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9109,
+  "card_id": 9110,
   "manual_card_ids": [
    9108,
-   9109
+   9109,
+   9110
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
