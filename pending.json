@@ -9451,5 +9451,36 @@
   "published_at": "2026-12-31T11:10:30.515522+00:00",
   "instagram_id": "18116695199180726",
   "permalink": ""
+ },
+ {
+  "id": "20261231-201314-u-5a68b475",
+  "kind": "news",
+  "created": "2026-12-31T16:13:14.213525+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🥀🥀 Azərbaycan Dövlət Dəniz Akademiyasının (ADDA) ilk rektoru Sambur Həmdulla oğlu vəfat edib.\n\nO yaşla əlaqədar xəstəlikdən dünyasını dəyişib.\n\nQeyd edək ki, Sambur Həmdulla oğlu 1996-cı ildə ADDA yaradıldıqdan sonra akademiyanın ilk rektoru olub və bu vəzifədə 16 il çalışıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjsWs2frEJU6o584fK1xGSwyXfR2npAAJkIWsbQpawSZW7YshNnb2tAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🥀🥀 Azərbaycan Dövlət Dəniz Akademiyasının (ADDA) ilk rektoru Sambur Həmdulla oğlu vəfat ed",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🥀🥀 Azərbaycan Dövlət Dəniz Akademiyasının (ADDA) ilk rektoru Sambur Həmdulla oğlu vəfat edib.\n\nO yaşla əlaqədar xəstəlik",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9138,
+  "manual_card_ids": [
+   9138
+  ],
+  "acc_asked": true
  }
 ]
