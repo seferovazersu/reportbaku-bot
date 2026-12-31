@@ -9324,10 +9324,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9124,
+  "card_id": 9125,
   "manual_card_ids": [
-   9124
+   9124,
+   9125
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
