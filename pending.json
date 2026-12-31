@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 78,
+  "count": 79,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9909,7 +9909,7 @@
  },
  {
   "created": "2026-12-31T17:46:22.169462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb",
   "summary": "Samux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb. Yaralılara tibbi yardım göstərilib və onlar evə buraxılıblar.",
@@ -9918,7 +9918,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb.\n\nYaralılara tibbi yardım göstərilib və onlar evə buraxılıblar. İlkin məlumata görə, qəzaya “VAZ”ın sürücüsünün yol nişanının tələbini pozması səbəb olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
+  "caption": "Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb.\n\nYaralılara tibbi yardım göstərilib və onlar evə buraxılıblar. İlkin məlumata görə, qəzaya “VAZ”ın sürücüsünün yol nişanının tələbini pozması səbəb olub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1065\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "🚗 Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb.\n\nYaralılara tibbi yardım göstərilib və onlar evə buraxılıblar. İlkin məlumata görə, qəzaya “VAZ”ın sürücüsünün yol nişanının tələbini pozması səbəb olub.",
   "custom_source": "",
   "show_source": false,
@@ -9938,11 +9938,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-214453-u-a05a520e-r.jpg"
+  "cover": "20261231-214453-u-a05a520e-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1065",
+  "published_at": "2026-12-31T17:53:40.207737+00:00",
+  "instagram_id": "18142885027567084",
+  "permalink": "https://www.instagram.com/reel/DhnzuYtBweN/"
  },
  {
   "created": "2026-12-31T17:46:22.169462+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb",
   "summary": "Samux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb. Yaralılara tibbi yardım göstərilib və onlar evə buraxılıblar.",
@@ -9962,7 +9967,11 @@
   "src_name": "",
   "id": "20261231-214453-u-a05a520e-r-st",
   "kind": "story",
-  "image": "posts/20261231-214453-u-a05a520e-r-st.jpg"
+  "image": "posts/20261231-214453-u-a05a520e-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T17:53:53.693692+00:00",
+  "instagram_id": "18186922558446845",
+  "permalink": ""
  },
  {
   "id": "20261231-214853-u-d4b8b5cc",
