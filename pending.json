@@ -10353,5 +10353,36 @@
   "published_at": "2026-12-31T19:36:08.129062+00:00",
   "instagram_id": "18000340442846886",
   "permalink": ""
+ },
+ {
+  "id": "20261231-235452-u-9004cc4e",
+  "kind": "news",
+  "created": "2026-12-31T19:54:52.573925+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIj_ms2suPjV93gx6avF7zFE4-c8j6GAAKuKGsbQpa4SZBaSwfMnC76AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşa",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9215,
+  "manual_card_ids": [
+   9215
+  ],
+  "acc_asked": true
  }
 ]
