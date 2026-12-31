@@ -10007,5 +10007,36 @@
   "account": "rb",
   "dual_accounts": false,
   "card_sent": true
+ },
+ {
+  "id": "20261231-221719-u-bee87cb3",
+  "kind": "news",
+  "created": "2026-12-31T18:17:19.332505+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əliyeva ilə birlikdə qocalar evində olub.\n\nHeydər Əliyev Fondunun vitse-prezidenti, IDEA İctimai Birliyinin təsisçisi və rəhbəri Leyla Əliyeva rəsmi \"Instagram\" hesabında qocalar evindən görüntülər paylaşıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIj42s2m_m1BOM2AkrPqNWZK20lfL7EAAKGqQACQpawSVaiF6YlvhaLPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əl",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əliyeva ilə birlikdə qocalar evi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9188,
+  "manual_card_ids": [
+   9188
+  ],
+  "acc_asked": true
  }
 ]
