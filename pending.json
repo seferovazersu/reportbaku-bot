@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 80,
+  "count": 81,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10175,7 +10175,7 @@
  },
  {
   "created": "2026-12-31T19:27:53.064799+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Çində 2027-ci ilin gəlişi dron nümayişi ilə qeyd olunub",
   "summary": "Çində 2027-ci ilin gəlişi möhtəşəm dron şousu ilə qeyd edilib. Səmada rəngarəng işıq kompozisiyaları və müxtəlif fiqurlar yaradılıb.",
@@ -10184,7 +10184,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Çində 2027-ci ilin gəlişi dron nümayişi ilə qeyd olunub\n\nÇində 2027-ci ilin gəlişi möhtəşəm dron nümayişi ilə qeyd olunub. Səmada müxtəlif fiqurlar və rəngarəng işıq kompozisiyaları yaradılaraq bayram ab-havasına xüsusi gözəllik qatılıb.\n\nTexnologiya və incəsənətin vəhdətini əks etdirən nümayiş əsrarəngiz görüntülərlə yadda qalıb. 🎆\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Çin #Yeniİl #DronŞousu #Texnologiya",
+  "caption": "Çində 2027-ci ilin gəlişi dron nümayişi ilə qeyd olunub\n\nÇində 2027-ci ilin gəlişi möhtəşəm dron nümayişi ilə qeyd olunub. Səmada müxtəlif fiqurlar və rəngarəng işıq kompozisiyaları yaradılaraq bayram ab-havasına xüsusi gözəllik qatılıb.\n\nTexnologiya və incəsənətin vəhdətini əks etdirən nümayiş əsrarəngiz görüntülərlə yadda qalıb. 🎆\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1067\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Çin #Yeniİl #DronŞousu #Texnologiya",
   "tg_caption": "Çində 2027-ci ilin gəlişi möhtəşəm dron nümayişi ilə qeyd olunub. Səmada müxtəlif fiqurlar və rəngarəng işıq kompozisiyaları yaradılaraq bayram ab-havasına xüsusi gözəllik qatılıb.\n\nTexnologiya və incəsənətin vəhdətini əks etdirən nümayiş əsrarəngiz görüntülərlə yadda qalıb. 🎆",
   "custom_source": "",
   "show_source": false,
@@ -10204,11 +10204,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-232609-u-b82eb286-r.jpg"
+  "cover": "20261231-232609-u-b82eb286-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1067",
+  "published_at": "2026-12-31T19:30:29.838669+00:00",
+  "instagram_id": "17954789040127169",
+  "permalink": "https://www.instagram.com/reel/Dhn-x33tlFY/"
  },
  {
   "created": "2026-12-31T19:27:53.064799+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Çində 2027-ci ilin gəlişi dron nümayişi ilə qeyd olunub",
   "summary": "Çində 2027-ci ilin gəlişi möhtəşəm dron şousu ilə qeyd edilib. Səmada rəngarəng işıq kompozisiyaları və müxtəlif fiqurlar yaradılıb.",
@@ -10228,6 +10233,41 @@
   "src_name": "",
   "id": "20261231-232609-u-b82eb286-r-st",
   "kind": "story",
-  "image": "posts/20261231-232609-u-b82eb286-r-st.jpg"
+  "image": "posts/20261231-232609-u-b82eb286-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T19:30:38.825318+00:00",
+  "instagram_id": "17923721979501164",
+  "permalink": ""
+ },
+ {
+  "id": "20261231-233040-u-e0dd959f",
+  "kind": "news",
+  "created": "2026-12-31T19:30:40.067828+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi baş verib.\n\nƏraziyə Fövqəladə Hallar Nazirliyinin əməkdaşları cəlb olunub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIj9Gs2rRfQY_2q59a0X6-IJUlx5a4bAAK9rAACQpa4SY92HeunEkTuPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi ba",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi baş verib.\n\nƏraziyə Fövqəladə Ha",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9206,
+  "manual_card_ids": [
+   9206
+  ],
+  "acc_asked": true
  }
 ]
