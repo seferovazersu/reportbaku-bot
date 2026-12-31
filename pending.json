@@ -9298,5 +9298,36 @@
   "published_at": "2026-12-31T10:53:51.012923+00:00",
   "instagram_id": "17965313280289143",
   "permalink": ""
+ },
+ {
+  "id": "20261231-145630-u-1bc46e8f",
+  "kind": "news",
+  "created": "2026-12-31T10:56:30.269660+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️Bakı yollarını bir də belə görün.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjo2s2NHItPTEH4ehSyraFvfdMK9kTAALeowACQpawSUQLs9taxPluPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️Bakı yollarını bir də belə görün.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️Bakı yollarını bir də belə görün.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9124,
+  "manual_card_ids": [
+   9124
+  ],
+  "acc_asked": true
  }
 ]
