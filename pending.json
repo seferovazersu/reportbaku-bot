@@ -8869,5 +8869,36 @@
   "original_audio": true,
   "preserve_text": false,
   "custom_source": ""
+ },
+ {
+  "id": "20261231-090739-u-9c5ab303",
+  "kind": "news",
+  "created": "2026-12-31T05:07:39.991481+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə çox sayda xilasedici və təcili tibbi yardım briqadası yönləndirilib.\n\nƏrzurum vilayət administrasiyasının rəhbəri Aydın Baruş qəza nəticəsində 23 nəfərin həlak olduğunu açıqlayıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjdms14hCTN5dh253yKPBYoyAYEK-AAALEoAACQpawSdFP94kuW9IPPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9088,
+  "manual_card_ids": [
+   9088
+  ],
+  "acc_asked": true
  }
 ]
