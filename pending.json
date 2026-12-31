@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 77,
+  "count": 78,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9717,7 +9717,7 @@
  },
  {
   "created": "2026-12-31T17:26:40.860319+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Taner Turan \"Uzak şehir\" serialından ayrılır",
   "summary": "Taner Turan \"Uzak şehir\" layihəsi ilə yollarını ayıracaq. Sənətçi ekran işində \"Mirza\" roluna həyat verir.",
@@ -9726,7 +9726,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Taner Turan \"Uzak şehir\" serialından ayrılır\n\n\"Uzak şehir\" layihəsinin heyətində dəyişiklik gözlənilir. İddialara görə, Taner Turan ekran əsərindən ayrılacaq. Aktyor həmin serialda \"Mirza\" obrazını canlandırır. Qeyd edək ki, ekran işinin baş rollarında Sinem Ünsal ilə Ozan Akbaba çəkilirlər.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #TanerTuran #UzakŞehir #serial #kino",
+  "caption": "Taner Turan \"Uzak şehir\" serialından ayrılır\n\n\"Uzak şehir\" layihəsinin heyətində dəyişiklik gözlənilir. İddialara görə, Taner Turan ekran əsərindən ayrılacaq. Aktyor həmin serialda \"Mirza\" obrazını canlandırır. Qeyd edək ki, ekran işinin baş rollarında Sinem Ünsal ilə Ozan Akbaba çəkilirlər.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1064\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #TanerTuran #UzakŞehir #serial #kino",
   "tg_caption": "\"Uzak şehir\" layihəsinin heyətində dəyişiklik gözlənilir. İddialara görə, Taner Turan ekran əsərindən ayrılacaq. Aktyor həmin serialda \"Mirza\" obrazını canlandırır. Qeyd edək ki, ekran işinin baş rollarında Sinem Ünsal ilə Ozan Akbaba çəkilirlər.",
   "custom_source": "",
   "show_source": false,
@@ -9737,11 +9737,16 @@
   "src_name": "",
   "id": "20261231-212538-u-90c00a1d-p",
   "kind": "post",
-  "image": "posts/20261231-212538-u-90c00a1d-p.jpg"
+  "image": "posts/20261231-212538-u-90c00a1d-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1064",
+  "published_at": "2026-12-31T17:27:16.362870+00:00",
+  "instagram_id": "17922734130560822",
+  "permalink": "https://www.instagram.com/p/Dhnwv1GDbZE/"
  },
  {
   "created": "2026-12-31T17:26:40.860319+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Taner Turan \"Uzak şehir\" serialından ayrılır",
   "summary": "Taner Turan \"Uzak şehir\" layihəsi ilə yollarını ayıracaq. Sənətçi ekran işində \"Mirza\" roluna həyat verir.",
@@ -9761,6 +9766,10 @@
   "src_name": "",
   "id": "20261231-212538-u-90c00a1d-s",
   "kind": "story",
-  "image": "posts/20261231-212538-u-90c00a1d-s.jpg"
+  "image": "posts/20261231-212538-u-90c00a1d-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T17:27:33.512758+00:00",
+  "instagram_id": "18111360122366088",
+  "permalink": ""
  }
 ]
