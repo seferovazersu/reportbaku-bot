@@ -8874,26 +8874,36 @@
   "id": "20261231-090739-u-9c5ab303",
   "kind": "news",
   "created": "2026-12-31T05:07:39.991481+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə çox sayda xilasedici və təcili tibbi yardım briqadası yönləndirilib.\n\nƏrzurum vilayət administrasiyasının rəhbəri Aydın Baruş qəza nəticəsində 23 nəfərin həlak olduğunu açıqlayıb.",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAIjdms14hCTN5dh253yKPBYoyAYEK-AAALEoAACQpawSdFP94kuW9IPPQQ",
-    "type": "video"
+    "type": "video",
+    "file": "incoming/20261231-090739-u-9c5ab303/1.mp4"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən ",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "category": "HADİSƏ",
+  "headline": "Ərzurumda avtobus dərəyə aşdı, 23 nəfər dünyasını dəyişdi",
+  "summary": "Ərzurum şəhərində qeydə alınan avtobus qəzasında 23 vətəndaş həyatını itirib. Qəza baş verən ünvana xilasetmə dəstələri və həkim briqadaları səfərbər olunub.",
+  "caption_text": "Ərzurum bölgəsində sərnişin avtobusunun uçuruma yuvarlanması 23 nəfərin ölümünə səbəb olub. Hadisə yerinə operativ şəkildə xilasedicilər və təcili tibbi yardım qrupları cəlb olunub. Qəzanın başvermə səbəbləri araşdırılır.",
+  "voiceover": "Ərzurumda baş verən avtobus qəzası 23 nəfərin ölümünə yol açıb. Qəza bölgəsinə xeyli sayda xilasedici və təcili yardım işçisi yola salınıb. Ərzurum vilayətinin rəhbəri Aydın Baruş qəzada ölənlərin sayını rəsmən bildirib.",
+  "hashtags": [
+   "#Ərzurum",
+   "#Qəza",
+   "#Xəbər",
+   "#Türkiyə"
+  ],
+  "highlight": [
+   "Ərzurumda",
+   "23 nəfər",
+   "avtobus"
+  ],
   "source_note": "",
   "source_title": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə ",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_id": 9090,
   "manual_card_ids": [
@@ -8905,8 +8915,14 @@
   "account": "rb",
   "dual_accounts": false,
   "card_sent": true,
-  "tg_caption": "",
+  "tg_caption": "🚨 Ərzurumda ağır yol qəzası baş verib. Sərnişin avtobusunun dərəyə aşması nəticəsində 23 nəfər həlak olub. Hadisə nöqtəsinə dərhal xilasetmə qüvvələri və təcili tibbi yardım briqadaları göndərilib. Ərzurum vilayət administrasiyasının rəhbəri Aydın Baruş qəza nəticəsində 23 nəfərin həlak olduğunu təsdiqləyib. Hal-hazırda ərazidə xilasetmə və istintaq tədbirləri həyata keçirilir.",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "preserve_text": false,
+  "custom_source": ""
  }
 ]
