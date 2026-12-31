@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 74,
+  "count": 75,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9388,7 +9388,7 @@
  },
  {
   "created": "2026-12-31T11:08:00.543012+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Paşinyan Şaxta baba kimi zərb alətində çalıb",
   "summary": "Ermənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşüb. O, Şaxta baba papağında zərb alətində ifa bacarığını nümayiş etdirib.",
@@ -9397,7 +9397,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşərək ifa bacarığını nümayiş etdirib.\n\nVideoda siyasətçi Şaxta baba papağında izləyicilərinin qarşısına çıxıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #NikolPaşinyan #Ermənistan #Yeniİl",
+  "caption": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşərək ifa bacarığını nümayiş etdirib.\n\nVideoda siyasətçi Şaxta baba papağında izləyicilərinin qarşısına çıxıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1061\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #NikolPaşinyan #Ermənistan #Yeniİl",
   "tg_caption": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşərək ifa bacarığını nümayiş etdirib.\n\nVideoda siyasətçi Şaxta baba papağında izləyicilərinin qarşısına çıxıb.",
   "custom_source": "",
   "show_source": false,
@@ -9417,11 +9417,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-145838-u-1576141c-r.jpg"
+  "cover": "20261231-145838-u-1576141c-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1061",
+  "published_at": "2026-12-31T11:10:21.883148+00:00",
+  "instagram_id": "18162391765526971",
+  "permalink": "https://www.instagram.com/reel/DhnFlXRo0cZ/"
  },
  {
   "created": "2026-12-31T11:08:00.543012+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Paşinyan Şaxta baba kimi zərb alətində çalıb",
   "summary": "Ermənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşüb. O, Şaxta baba papağında zərb alətində ifa bacarığını nümayiş etdirib.",
@@ -9441,6 +9446,10 @@
   "src_name": "",
   "id": "20261231-145838-u-1576141c-r-st",
   "kind": "story",
-  "image": "posts/20261231-145838-u-1576141c-r-st.jpg"
+  "image": "posts/20261231-145838-u-1576141c-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T11:10:30.515522+00:00",
+  "instagram_id": "18116695199180726",
+  "permalink": ""
  }
 ]
