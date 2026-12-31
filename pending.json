@@ -9555,5 +9555,36 @@
   "published_at": "2026-12-31T16:36:06.009728+00:00",
   "instagram_id": "18022866452987844",
   "permalink": ""
+ },
+ {
+  "id": "20261231-205214-u-0161973e",
+  "kind": "news",
+  "created": "2026-12-31T16:52:14.450101+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️ Yaponiya 2027-ci ilə qədəm qoydu",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjuGs2iANzoTLKxzGiprg6J7c-iEaMAAJSqAACQpawSaQ9cn1LlTqWPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️ Yaponiya 2027-ci ilə qədəm qoydu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️ Yaponiya 2027-ci ilə qədəm qoydu",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9145,
+  "manual_card_ids": [
+   9145
+  ],
+  "acc_asked": true
  }
 ]
