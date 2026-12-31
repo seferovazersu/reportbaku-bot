@@ -9043,7 +9043,7 @@
   "id": "20261231-141714-u-5e8d0213",
   "kind": "news",
   "created": "2026-12-31T10:17:14.422977+00:00",
-  "status": "awaiting_media",
+  "status": "failed",
   "custom": true,
   "raw_text": "⚡️Bu gecə Bakı bulvarında DJ şou və atəşfəşanlıq olacaq\n\nBayram gecəsi ənənəvi atəşfəşanlıqdan əvvəl qonaqları xüsusi musiqi proqramı gözləyir.\n\nDJ şou saat 21:00-dan etibarən Dənizkənarı Milli Parkın Saat qülləsi yaxınlığında baş tutacaq. Daha sonra ənənəvi atəşfəşanlıq olacaq.",
   "media": [
@@ -9052,7 +9052,7 @@
     "type": "photo"
    }
   ],
-  "category": "CƏMİYYƏT",
+  "category": "ƏYLƏNCƏ",
   "headline": "⚡️Bu gecə Bakı bulvarında DJ şou və atəşfəşanlıq olacaq\n\nBayram gecəsi ənənəvi atəşfəşanlı",
   "summary": "",
   "caption_text": "",
@@ -9076,6 +9076,8 @@
   "card_sent": true,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
