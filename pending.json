@@ -8929,26 +8929,28 @@
   "id": "20261231-103207-u-bed954c3",
   "kind": "news",
   "created": "2026-12-31T06:32:07.049713+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 nəfər yaralanıb",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIjhWs19uDtjS2IFSAqEb83kzF_Y1GiAAIcoQACQpawSfdVKyGT0sF8PQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Qardaş ölkədə sərnişin avtobusunun iştirakı ilə baş verən qəza 23 nəfərin ölümünə, 25 nəfərin isə yaralanmasına səbəb olub",
+  "summary": "Türkiyədə qeydə alınan dəhşətli avtoqəza səbəbindən 23 fərd dünyasını dəyişib. Qəza nəticəsində, biri ağır vəziyyətdə olmaqla, 25 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb.",
+  "caption_text": "Türkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.",
+  "voiceover": "Türkiyə ərazisində qeydə alınan ağır avtobus qəzasında 23 nəfər həyatını sonlayıb. Hadisənin nəticəsində biri ağır olmaqla 25 fərd xəsarət alıb.",
+  "hashtags": [
+   "#Türkiyə",
+   "#qəza",
+   "#xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 n",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "23 nəfər",
+   "25 nəfər"
+  ],
   "source_note": "",
   "source_title": "❗️Türkiyədə avtobus aşdı: Dəhşətli qəzada 23 nəfər həyatını itirib, biri ağır olmaqla 25 nəfər yaralanıb",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_id": 9096,
   "manual_card_ids": [
@@ -8960,8 +8962,72 @@
   "account": "rb",
   "dual_accounts": false,
   "card_sent": true,
-  "tg_caption": "",
+  "tg_caption": "Türkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2026-12-31T10:08:08.529209+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qardaş ölkədə sərnişin avtobusunun iştirakı ilə baş verən qəza 23 nəfərin ölümünə, 25 nəfərin isə yaralanmasına səbəb olub",
+  "summary": "Türkiyədə qeydə alınan dəhşətli avtoqəza səbəbindən 23 fərd dünyasını dəyişib. Qəza nəticəsində, biri ağır vəziyyətdə olmaqla, 25 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qardaş ölkədə sərnişin avtobusunun iştirakı ilə baş verən qəza 23 nəfərin ölümünə, 25 nəfərin isə yaralanmasına səbəb olub\n\nTürkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #qəza",
+  "tg_caption": "Türkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261231-103207-u-bed954c3-r",
+  "kind": "reel",
+  "video": "20261231-103207-u-bed954c3-r.mp4",
+  "voiceover": "Türkiyə ərazisində qeydə alınan ağır avtobus qəzasında 23 nəfər həyatını sonlayıb. Hadisənin nəticəsində biri ağır olmaqla 25 fərd xəsarət alıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjhWs19uDtjS2IFSAqEb83kzF_Y1GiAAIcoQACQpawSfdVKyGT0sF8PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20261231-103207-u-bed954c3-r.jpg"
+ },
+ {
+  "created": "2026-12-31T10:08:08.529209+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Qardaş ölkədə sərnişin avtobusunun iştirakı ilə baş verən qəza 23 nəfərin ölümünə, 25 nəfərin isə yaralanmasına səbəb olub",
+  "summary": "Türkiyədə qeydə alınan dəhşətli avtoqəza səbəbindən 23 fərd dünyasını dəyişib. Qəza nəticəsində, biri ağır vəziyyətdə olmaqla, 25 nəfər müxtəlif dərəcəli bədən xəsarətləri alıb.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Qardaş ölkədə sərnişin avtobusunun iştirakı ilə baş verən qəza 23 nəfərin ölümünə, 25 nəfərin isə yaralanmasına səbəb olub\n\nTürkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Türkiyə #qəza",
+  "tg_caption": "Türkiyədə baş verən ağır avtobus qəzasında 23 nəfər ölüb, biri ağır olmaqla ümumilikdə 25 nəfər xəsarət alıb.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20261231-103207-u-bed954c3-r-st",
+  "kind": "story",
+  "image": "posts/20261231-103207-u-bed954c3-r-st.jpg"
  }
 ]
