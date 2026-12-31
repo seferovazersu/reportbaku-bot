@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 79,
+  "count": 80,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10059,7 +10059,7 @@
  },
  {
   "created": "2026-12-31T18:18:43.477440+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva qocalar evini ziyarət edib",
   "summary": "Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları ilə birlikdə qocalar evində olub. Leyla Əliyeva səfərlə bağlı görüntüləri sosial şəbəkə hesabında paylaşıb.",
@@ -10068,7 +10068,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əliyeva ilə birlikdə qocalar evində olub.\n\nHeydər Əliyev Fondunun vitse-prezidenti, IDEA İctimai Birliyinin təsisçisi və rəhbəri Leyla Əliyeva rəsmi \"Instagram\" hesabında qocalar evindən görüntülər paylaşıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MehribanƏliyeva #LeylaƏliyeva #ArzuƏliyeva #HeydərƏliyevFondu",
+  "caption": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əliyeva ilə birlikdə qocalar evində olub.\n\nHeydər Əliyev Fondunun vitse-prezidenti, IDEA İctimai Birliyinin təsisçisi və rəhbəri Leyla Əliyeva rəsmi \"Instagram\" hesabında qocalar evindən görüntülər paylaşıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1066\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #MehribanƏliyeva #LeylaƏliyeva #ArzuƏliyeva #HeydərƏliyevFondu",
   "tg_caption": "🇦🇿 Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları Leyla Əliyeva və Arzu Əliyeva ilə birlikdə qocalar evində olub.\n\nHeydər Əliyev Fondunun vitse-prezidenti, IDEA İctimai Birliyinin təsisçisi və rəhbəri Leyla Əliyeva rəsmi \"Instagram\" hesabında qocalar evindən görüntülər paylaşıb.",
   "custom_source": "",
   "show_source": false,
@@ -10088,11 +10088,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-221719-u-bee87cb3-r.jpg"
+  "cover": "20261231-221719-u-bee87cb3-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1066",
+  "published_at": "2026-12-31T18:21:25.609753+00:00",
+  "instagram_id": "18422706760092481",
+  "permalink": "https://www.instagram.com/reel/Dhn259FPTGR/"
  },
  {
   "created": "2026-12-31T18:18:43.477440+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Mehriban Əliyeva qocalar evini ziyarət edib",
   "summary": "Azərbaycanın Birinci vitse-prezidenti Mehriban Əliyeva qızları ilə birlikdə qocalar evində olub. Leyla Əliyeva səfərlə bağlı görüntüləri sosial şəbəkə hesabında paylaşıb.",
@@ -10112,6 +10117,10 @@
   "src_name": "",
   "id": "20261231-221719-u-bee87cb3-r-st",
   "kind": "story",
-  "image": "posts/20261231-221719-u-bee87cb3-r-st.jpg"
+  "image": "posts/20261231-221719-u-bee87cb3-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T18:20:26.660731+00:00",
+  "instagram_id": "17973309288200038",
+  "permalink": ""
  }
 ]
