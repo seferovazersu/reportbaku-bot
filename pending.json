@@ -8779,5 +8779,67 @@
   "id": "20261231-012713-u-14c1fd62-r-st",
   "kind": "story",
   "image": "posts/20261231-012713-u-14c1fd62-r-st.jpg"
+ },
+ {
+  "id": "20261231-090416-u-b01e65f8",
+  "kind": "news",
+  "created": "2026-12-31T05:04:16.036935+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjdWs14gND2Sb3Je_IGd6tzYcZeBZcAALDoAACQpawSf0b7aS7vmbPPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9079,
+  "manual_card_ids": [
+   9079
+  ],
+  "acc_asked": true
+ },
+ {
+  "id": "20261231-090416-u-ae609e30",
+  "kind": "news",
+  "created": "2026-12-31T05:04:16.968542+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə çox sayda xilasedici və təcili tibbi yardım briqadası yönləndirilib.\n\nƏrzurum vilayət administrasiyasının rəhbəri Aydın Baruş qəza nəticəsində 23 nəfərin həlak olduğunu açıqlayıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjdms14hCTN5dh253yKPBYoyAYEK-AAALEoAACQpawSdFP94kuW9IPPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Ərzurumda avtobus dərəyə aşıb, 23 nəfər həlak olub\n\nBu barədə \"Haber Global\"a istinadən xəbər veririk.\n\nHadisə yerinə ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9080,
+  "manual_card_ids": [
+   9080
+  ],
+  "acc_asked": true
  }
 ]
