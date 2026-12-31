@@ -8895,10 +8895,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9088,
+  "card_id": 9089,
   "manual_card_ids": [
-   9088
+   9088,
+   9089
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
