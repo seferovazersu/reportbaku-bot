@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 72,
+  "count": 73,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9129,7 +9129,7 @@
  },
  {
   "created": "2026-12-31T10:20:04.617480+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Bu axşam Dənizkənarı Milli Parkda atəşfəşanlıq və DJ şou təşkil olunacaq",
   "summary": "Bayram axşamı klassik atəşfəşanlıq nümayişindən əvvəl ziyarətçilərə əyləncəli musiqi nömrələri təqdim olunacaq. DJ şou saat 21:00-da Saat qülləsinin ətrafında keçiriləcək.",
@@ -9138,7 +9138,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Bu axşam Dənizkənarı Milli Parkda atəşfəşanlıq və DJ şou təşkil olunacaq\n\nBu gecə Bakı bulvarında DJ şou və atəşfəşanlıq olacaq. Bayram gecəsi klassik atəşfəşanlıq baş tutmazdan əvvəl ziyarətçilərə fərqli musiqi proqramı təqdim olunacaq. Saat 21:00-da Dənizkənarı Milli Parkın Saat qülləsi ətrafında start götürəcək DJ şousundan dərсь sonra ənənəvi atəşfəşanlıq təşkil ediləcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BakıBulvarı #Atəşfəşanlıq #DJŞou #Bayram",
+  "caption": "Bu axşam Dənizkənarı Milli Parkda atəşfəşanlıq və DJ şou təşkil olunacaq\n\nBu gecə Bakı bulvarında DJ şou və atəşfəşanlıq olacaq. Bayram gecəsi klassik atəşfəşanlıq baş tutmazdan əvvəl ziyarətçilərə fərqli musiqi proqramı təqdim olunacaq. Saat 21:00-da Dənizkənarı Milli Parkın Saat qülləsi ətrafında start götürəcək DJ şousundan dərсь sonra ənənəvi atəşfəşanlıq təşkil ediləcək.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1059\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #mədəniyyət #BakıBulvarı #Atəşfəşanlıq #DJŞou #Bayram",
   "tg_caption": "Bu gecə Bakı bulvarında DJ şou və atəşfəşanlıq olacaq. Bayram gecəsi klassik atəşfəşanlıq baş tutmazdan əvvəl ziyarətçilərə fərqli musiqi proqramı təqdim olunacaq. Saat 21:00-da Dənizkənarı Milli Parkın Saat qülləsi ətrafında start götürəcək DJ şousundan dərсь sonra ənənəvi atəşfəşanlıq təşkil ediləcək.",
   "custom_source": "",
   "show_source": false,
@@ -9149,11 +9149,16 @@
   "src_name": "",
   "id": "20261231-141915-u-e1d65893-p",
   "kind": "post",
-  "image": "posts/20261231-141915-u-e1d65893-p.jpg"
+  "image": "posts/20261231-141915-u-e1d65893-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1059",
+  "published_at": "2026-12-31T10:21:35.502032+00:00",
+  "instagram_id": "18178194331520757",
+  "permalink": "https://www.instagram.com/p/DhnAC6ehHRH/"
  },
  {
   "created": "2026-12-31T10:20:04.617480+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "MƏDƏNİYYƏT",
   "headline": "Bu axşam Dənizkənarı Milli Parkda atəşfəşanlıq və DJ şou təşkil olunacaq",
   "summary": "Bayram axşamı klassik atəşfəşanlıq nümayişindən əvvəl ziyarətçilərə əyləncəli musiqi nömrələri təqdim olunacaq. DJ şou saat 21:00-da Saat qülləsinin ətrafında keçiriləcək.",
@@ -9173,6 +9178,10 @@
   "src_name": "",
   "id": "20261231-141915-u-e1d65893-s",
   "kind": "story",
-  "image": "posts/20261231-141915-u-e1d65893-s.jpg"
+  "image": "posts/20261231-141915-u-e1d65893-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T10:21:43.044103+00:00",
+  "instagram_id": "18655598707061260",
+  "permalink": ""
  }
 ]
