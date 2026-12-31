@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 81,
+  "count": 82,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10290,7 +10290,7 @@
  },
  {
   "created": "2026-12-31T19:33:32.561997+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Abşeron rayonunun Masazır qəsəbəsindəki obyektdə yanğın baş verib",
   "summary": "Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdə yanğın qeydə alınıb. Hadisə yerinə Fövqəladə Hallar Nazirliyinin əməkdaşları göndərilib.",
@@ -10299,7 +10299,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi baş verib.\n\nƏraziyə Fövqəladə Hallar Nazirliyinin əməkdaşları cəlb olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masazır #Yanğın #FHN #Abşeron",
+  "caption": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi baş verib.\n\nƏraziyə Fövqəladə Hallar Nazirliyinin əməkdaşları cəlb olunub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1068\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masazır #Yanğın #FHN #Abşeron",
   "tg_caption": "❗️❗️Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdən birində yanğın hadisəsi baş verib.\n\nƏraziyə Fövqəladə Hallar Nazirliyinin əməkdaşları cəlb olunub.",
   "custom_source": "",
   "show_source": false,
@@ -10319,11 +10319,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-233040-u-e0dd959f-r.jpg"
+  "cover": "20261231-233040-u-e0dd959f-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/1068",
+  "published_at": "2026-12-31T19:35:56.601322+00:00",
+  "instagram_id": "17922343773509759",
+  "permalink": "https://www.instagram.com/reel/Dhn_b10BD35/"
  },
  {
   "created": "2026-12-31T19:33:32.561997+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Abşeron rayonunun Masazır qəsəbəsindəki obyektdə yanğın baş verib",
   "summary": "Abşeron rayonunun Masazır qəsəbəsində yerləşən obyektlərdə yanğın qeydə alınıb. Hadisə yerinə Fövqəladə Hallar Nazirliyinin əməkdaşları göndərilib.",
@@ -10343,6 +10348,10 @@
   "src_name": "",
   "id": "20261231-233040-u-e0dd959f-r-st",
   "kind": "story",
-  "image": "posts/20261231-233040-u-e0dd959f-r-st.jpg"
+  "image": "posts/20261231-233040-u-e0dd959f-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T19:36:08.129062+00:00",
+  "instagram_id": "18000340442846886",
+  "permalink": ""
  }
 ]
