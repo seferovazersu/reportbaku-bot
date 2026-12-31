@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 76,
+  "count": 77,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9604,7 +9604,7 @@
  },
  {
   "created": "2026-12-31T17:11:52.875178+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Gündoğan ölkə 2027-ci ilə qədəm qoydu",
   "summary": "Yaponiya 2027-ci ilə qədəm qoydu.",
@@ -9613,7 +9613,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Gündoğan ölkə 2027-ci ilə qədəm qoydu\n\nYaponiyada 2027-ci il təqvim ilinin başlanğıcı qeyd olundu\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Yaponiya",
+  "caption": "Gündoğan ölkə 2027-ci ilə qədəm qoydu\n\nYaponiyada 2027-ci il təqvim ilinin başlanğıcı qeyd olundu\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1063\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Yaponiya",
   "tg_caption": "Yaponiyada 2027-ci il təqvim ilinin başlanğıcı qeyd olundu",
   "custom_source": "",
   "show_source": false,
@@ -9633,11 +9633,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-205214-u-0161973e-r.jpg"
+  "cover": "20261231-205214-u-0161973e-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1063",
+  "published_at": "2026-12-31T17:14:53.395596+00:00",
+  "instagram_id": "18142482565649207",
+  "permalink": "https://www.instagram.com/reel/DhnvSN8oOys/"
  },
  {
   "created": "2026-12-31T17:11:52.875178+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Gündoğan ölkə 2027-ci ilə qədəm qoydu",
   "summary": "Yaponiya 2027-ci ilə qədəm qoydu.",
@@ -9657,6 +9662,10 @@
   "src_name": "",
   "id": "20261231-205214-u-0161973e-r-st",
   "kind": "story",
-  "image": "posts/20261231-205214-u-0161973e-r-st.jpg"
+  "image": "posts/20261231-205214-u-0161973e-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T17:15:03.022307+00:00",
+  "instagram_id": "18155131630602373",
+  "permalink": ""
  }
 ]
