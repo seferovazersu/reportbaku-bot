@@ -10611,10 +10611,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9230,
+  "card_id": 9231,
   "manual_card_ids": [
-   9230
+   9230,
+   9231
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": true,
+  "card_sent": true
  }
 ]
