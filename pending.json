@@ -9530,7 +9530,7 @@
  },
  {
   "created": "2026-12-31T16:35:17.081444+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycan Dövlət Dəniz Akademiyasının ilk rektoru həyatını itirib",
   "summary": "Azərbaycan Dövlət Dəniz Akademiyasının ilk rektoru Sambur Həmdulla oğlu qocalıq xəstəliyindən vəfat edib. O, 1996-cı ildə ali məktəb yaradılandan sonra düz 16 il bu postda fəaliyyət göstərib.",
@@ -9550,6 +9550,10 @@
   "src_name": "",
   "id": "20261231-201314-u-5a68b475-s",
   "kind": "story",
-  "image": "posts/20261231-201314-u-5a68b475-s.jpg"
+  "image": "posts/20261231-201314-u-5a68b475-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T16:36:06.009728+00:00",
+  "instagram_id": "18022866452987844",
+  "permalink": ""
  }
 ]
