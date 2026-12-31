@@ -9693,10 +9693,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9162,
+  "card_id": 9163,
   "manual_card_ids": [
-   9162
+   9162,
+   9163
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
