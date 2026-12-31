@@ -9337,5 +9337,36 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own"
+ },
+ {
+  "id": "20261231-145838-u-1576141c",
+  "kind": "news",
+  "created": "2026-12-31T10:58:38.643889+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyyəsini bölüşərək ifa bacarığını nümayiş etdirib.\n\nVideoda siyasətçi Şaxta baba papağında izləyicilərinin qarşısına çıxıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIjpms2NU8-Bd5JvP7T0YyxlHKiLNSuAALlowACQpawSfgmHxeKefpVPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🥁Paşinyan Şaxta baba obrazına girərək zərb alətində çalıb.\n\nErmənistanın baş naziri Nikol Paşinyan Yeni il əhvali-ruhiyy",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9129,
+  "manual_card_ids": [
+   9129
+  ],
+  "acc_asked": true
  }
 ]
