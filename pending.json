@@ -9838,7 +9838,7 @@
  },
  {
   "created": "2026-12-31T17:32:58.448468+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyev xalqı təbrik edəcək",
   "summary": "Prezident İlham Əliyevin Dünya Azərbaycanlılarının Həmrəylik Günü və Yeni il münasibətilə müraciəti yayımlanacaq. Təbrik bu gün saat 23:45-də baş tutacaq.",
@@ -9852,12 +9852,16 @@
   "custom_source": "Mənbə: izləyicidən gələn məlumat",
   "show_source": true,
   "preserve_text": true,
-  "generated_source_line": "ReportBaku, izləyicidən gələn məlumat xəbərinə istinadən.",
+  "generated_source_line": "",
   "account": "rb",
   "viewer_source": true,
   "src_name": "izləyicidən gələn məlumat",
   "id": "nd-c8bf70f869a06e10318becec-s",
   "kind": "story",
-  "image": "posts/nd-c8bf70f869a06e10318becec-s.jpg"
+  "image": "posts/nd-c8bf70f869a06e10318becec-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T17:33:22.778044+00:00",
+  "instagram_id": "18143269912646123",
+  "permalink": ""
  }
 ]
