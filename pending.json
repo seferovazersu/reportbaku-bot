@@ -10379,15 +10379,19 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9217,
+  "card_id": 9218,
   "manual_card_ids": [
    9215,
    9216,
-   9217
+   9217,
+   9218
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": true,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
