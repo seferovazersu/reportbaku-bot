@@ -10122,5 +10122,36 @@
   "published_at": "2026-12-31T18:20:26.660731+00:00",
   "instagram_id": "17973309288200038",
   "permalink": ""
+ },
+ {
+  "id": "20261231-232609-u-b82eb286",
+  "kind": "news",
+  "created": "2026-12-31T19:26:09.313247+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇨🇳 Çində möhtəşəm dron şousu ilə Yeni il şənliyi\n\nÇində 2027-ci ilin gəlişi möhtəşəm dron nümayişi ilə qeyd olunub. Səmada müxtəlif fiqurlar və rəngarəng işıq kompozisiyaları yaradılaraq bayram ab-havasına xüsusi gözəllik qatılıb.\n\nTexnologiya və incəsənətin vəhdətini əks etdirən nümayiş əsrarəngiz görüntülərlə yadda qalıb. 🎆",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIj7Gs2rB5bJa1utH2tLBZK1dAVK130AAKurAACQpa4SSvBX2FdAAE-SD0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇨🇳 Çində möhtəşəm dron şousu ilə Yeni il şənliyi\n\nÇində 2027-ci ilin gəlişi möhtəşəm dron ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇨🇳 Çində möhtəşəm dron şousu ilə Yeni il şənliyi\n\nÇində 2027-ci ilin gəlişi möhtəşəm dron nümayişi ilə qeyd olunub. Səma",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9197,
+  "manual_card_ids": [
+   9197
+  ],
+  "acc_asked": true
  }
 ]
