@@ -9863,5 +9863,36 @@
   "published_at": "2026-12-31T17:33:22.778044+00:00",
   "instagram_id": "18143269912646123",
   "permalink": ""
+ },
+ {
+  "id": "20261231-214453-u-a05a520e",
+  "kind": "news",
+  "created": "2026-12-31T17:44:53.947484+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚗 Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” markalı avtomobillər toqquşub. Qəza nəticəsində 2-si azyaşlı olmaqla 7 nəfər xəsarət alıb.\n\nYaralılara tibbi yardım göstərilib və onlar evə buraxılıblar. İlkin məlumata görə, qəzaya “VAZ”ın sürücüsünün yol nişanının tələbini pozması səbəb olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIj1ms2lEn7O0HMq2fnryl0cDAEJDf2AAILqQACQpawSTSARWHzzRpRPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚗 Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsin",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚗 Samuxda iki avtomobil toqquşub, 7 nəfər xəsarət alıb\n\nSamux rayonunun İnstitut qəsəbəsində “VAZ 2106” və “QAZ 53” mark",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9175,
+  "manual_card_ids": [
+   9175
+  ],
+  "acc_asked": true
  }
 ]
