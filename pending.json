@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 73,
+  "count": 74,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -9235,7 +9235,7 @@
  },
  {
   "created": "2026-12-31T10:50:39.615783+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Britaniya və Azərbaycan gələn il əməkdaşlığı genişləndirməyi hədəfləyir",
   "summary": "Dunkan Norman bildirib ki, Böyük Britaniya və Azərbaycan gələn il ikitərəfli əməkdaşlığı daha da genişləndirməyi hədəfləyir. Tərəflər əlaqələrin inkişafında yeni addımlar atmağı planlaşdırırlar.",
@@ -9244,7 +9244,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfləyir\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Britaniya #Əməkdaşlıq",
+  "caption": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfləyir\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1060\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Britaniya #Əməkdaşlıq",
   "tg_caption": "Dunkan Norman: Britaniya və Azərbaycan gələn il əməkdaşlığı daha da genişləndirməyi hədəfləyir",
   "custom_source": "",
   "show_source": false,
@@ -9264,11 +9264,16 @@
     "type": "video"
    }
   ],
-  "cover": "20261231-144913-u-bba0b4f2-r.jpg"
+  "cover": "20261231-144913-u-bba0b4f2-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1060",
+  "published_at": "2026-12-31T10:53:36.737653+00:00",
+  "instagram_id": "17919338136581023",
+  "permalink": "https://www.instagram.com/reel/DhnDnifhXxX/"
  },
  {
   "created": "2026-12-31T10:50:39.615783+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Britaniya və Azərbaycan gələn il əməkdaşlığı genişləndirməyi hədəfləyir",
   "summary": "Dunkan Norman bildirib ki, Böyük Britaniya və Azərbaycan gələn il ikitərəfli əməkdaşlığı daha da genişləndirməyi hədəfləyir. Tərəflər əlaqələrin inkişafında yeni addımlar atmağı planlaşdırırlar.",
@@ -9288,6 +9293,10 @@
   "src_name": "",
   "id": "20261231-144913-u-bba0b4f2-r-st",
   "kind": "story",
-  "image": "posts/20261231-144913-u-bba0b4f2-r-st.jpg"
+  "image": "posts/20261231-144913-u-bba0b4f2-r-st.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T10:53:51.012923+00:00",
+  "instagram_id": "17965313280289143",
+  "permalink": ""
  }
 ]
