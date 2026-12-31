@@ -9477,14 +9477,18 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9139,
+  "card_id": 9140,
   "manual_card_ids": [
    9138,
-   9139
+   9139,
+   9140
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
