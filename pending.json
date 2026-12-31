@@ -10554,5 +10554,36 @@
   "published_at": "2026-12-31T19:57:37.699280+00:00",
   "instagram_id": "18152835451594173",
   "permalink": ""
+ },
+ {
+  "id": "20270101-000944-u-280f9e45",
+  "kind": "news",
+  "created": "2026-12-31T20:09:44.318596+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇦🇿 Prezident İlham Əliyev: “2027-ci ildən minimum əməkhaqqı və pensiyalar yenidən artırılacaq”",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIkC2s2tn9QiRQ9CtvBp-7r-NA0McCOAAJkrQACQpa4SbZ8uQIOENBXPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇦🇿 Prezident İlham Əliyev: “2027-ci ildən minimum əməkhaqqı və pensiyalar yenidən artırıla",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇦🇿 Prezident İlham Əliyev: “2027-ci ildən minimum əməkhaqqı və pensiyalar yenidən artırılacaq”",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9228,
+  "manual_card_ids": [
+   9228
+  ],
+  "acc_asked": true
  }
 ]
