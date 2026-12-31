@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 82,
+  "count": 84,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10443,7 +10443,7 @@
  },
  {
   "created": "2026-12-31T19:56:20.181748+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyev dünya azərbaycanlıları ilə bağlı fikirlərini bölüşüb",
   "summary": "Prezident İlham Əliyev dünya azərbaycanlılarının müstəqil Azərbaycan dövləti ilə qürur duyduğunu bildirib. Dövlət başçısı xalqımızın zəngin tarixi töhfələrə və şəxsiyyətlərə malik olduğunu qeyd edib.",
@@ -10452,7 +10452,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #DünyaAzərbaycanlıları",
+  "caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1069\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #DünyaAzərbaycanlıları",
   "tg_caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.",
   "custom_source": "",
   "show_source": false,
@@ -10463,11 +10463,16 @@
   "src_name": "",
   "id": "20261231-235452-u-9004cc4e-p",
   "kind": "post",
-  "image": "posts/20261231-235452-u-9004cc4e-p.jpg"
+  "image": "posts/20261231-235452-u-9004cc4e-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1069",
+  "published_at": "2026-12-31T19:56:53.997533+00:00",
+  "instagram_id": "18004714323051185",
+  "permalink": "https://www.instagram.com/p/DhoB4feR4HL/"
  },
  {
   "created": "2026-12-31T19:56:20.181748+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyev dünya azərbaycanlıları ilə bağlı fikirlərini bölüşüb",
   "summary": "Prezident İlham Əliyev dünya azərbaycanlılarının müstəqil Azərbaycan dövləti ilə qürur duyduğunu bildirib. Dövlət başçısı xalqımızın zəngin tarixi töhfələrə və şəxsiyyətlərə malik olduğunu qeyd edib.",
@@ -10487,11 +10492,15 @@
   "src_name": "",
   "id": "20261231-235452-u-9004cc4e-s",
   "kind": "story",
-  "image": "posts/20261231-235452-u-9004cc4e-s.jpg"
+  "image": "posts/20261231-235452-u-9004cc4e-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T19:57:03.319267+00:00",
+  "instagram_id": "18667845847032435",
+  "permalink": ""
  },
  {
   "created": "2026-12-31T19:56:26.473390+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyev dünya azərbaycanlıları ilə bağlı fikirlərini bölüşüb",
   "summary": "Prezident İlham Əliyev Azərbaycan vətəndaşlarının və dünyadakı soydaşlarımızın dövlətimizlə qürur duyduğunu bildirib. Dövlət başçısı xalqımızın dünya xəzinəsinə töhfələr verdiyini və müstəqil Azərbaycanın ümid yeri olduğunu qeyd edib.",
@@ -10500,7 +10509,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #DünyaAzərbaycanlıları",
+  "caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1070\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Prezident #İlhamƏliyev #DünyaAzərbaycanlıları",
   "tg_caption": "⚡️Prezident İlham Əliyev:\n\n● Mən əminəm ki, necə ki Azərbaycan vətəndaşları öz dövlətləri ilə fəxr edirlər, dünyada yaşayan 50 milyondan çox azərbaycanlı da eyni hisslər keçirir. \n\n● Biz böyük xalqıq, həm əhali nöqteyi nəzərdən, Həm dünya xəzinəsinə verdiyimiz töhfə baxımından, dünyaya bəxş etdiyimiz tarixi şəxsiyyətlərin miqyası baxımından böyük xalqıq və haqlı olaraq. \n\n● Qürur hissi keçiririk ki, bu gün müstəqil Azərbaycan dövləti bütün dünya azərbaycanlıları üçün ümid yeridir.",
   "custom_source": "",
   "show_source": false,
@@ -10511,11 +10520,16 @@
   "src_name": "",
   "id": "20261231-235452-u-9004cc4e-bz-p",
   "kind": "post",
-  "image": "posts/20261231-235452-u-9004cc4e-bz-p.jpg"
+  "image": "posts/20261231-235452-u-9004cc4e-bz-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1070",
+  "published_at": "2026-12-31T19:57:21.281715+00:00",
+  "instagram_id": "17923476051552471",
+  "permalink": "https://www.instagram.com/p/DhoB7BlkcU-/"
  },
  {
   "created": "2026-12-31T19:56:26.473390+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Prezident İlham Əliyev dünya azərbaycanlıları ilə bağlı fikirlərini bölüşüb",
   "summary": "Prezident İlham Əliyev Azərbaycan vətəndaşlarının və dünyadakı soydaşlarımızın dövlətimizlə qürur duyduğunu bildirib. Dövlət başçısı xalqımızın dünya xəzinəsinə töhfələr verdiyini və müstəqil Azərbaycanın ümid yeri olduğunu qeyd edib.",
@@ -10535,6 +10549,10 @@
   "src_name": "",
   "id": "20261231-235452-u-9004cc4e-bz-s",
   "kind": "story",
-  "image": "posts/20261231-235452-u-9004cc4e-bz-s.jpg"
+  "image": "posts/20261231-235452-u-9004cc4e-bz-s.jpg",
+  "with_source": false,
+  "published_at": "2026-12-31T19:57:37.699280+00:00",
+  "instagram_id": "18152835451594173",
+  "permalink": ""
  }
 ]
