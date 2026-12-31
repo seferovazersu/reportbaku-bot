@@ -9064,10 +9064,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9103,
+  "card_id": 9104,
   "manual_card_ids": [
-   9103
+   9103,
+   9104
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
