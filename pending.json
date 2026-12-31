@@ -8805,11 +8805,15 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9079,
+  "card_id": 9081,
   "manual_card_ids": [
-   9079
+   9079,
+   9081
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  },
  {
   "id": "20261231-090416-u-ae609e30",
@@ -8836,10 +8840,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9080,
+  "card_id": 9082,
   "manual_card_ids": [
-   9080
+   9080,
+   9082
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
