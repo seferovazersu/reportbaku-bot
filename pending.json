@@ -9667,5 +9667,36 @@
   "published_at": "2026-12-31T17:15:03.022307+00:00",
   "instagram_id": "18155131630602373",
   "permalink": ""
+ },
+ {
+  "id": "20261231-212538-u-90c00a1d",
+  "kind": "news",
+  "created": "2026-12-31T17:25:38.194490+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🎬 Taner Turan \"Uzak şehir\" serialından ayrılır\n\nTaner Turan \"Uzak şehir\" serialı ilə vidalaşacaq. O, layihədə \"Mirza\" obrazını canlandırır.\n\nSerialın baş rollarını Sinem Ünsalla Ozan Akbaba paylaşır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIjyWs2kAiN5vZtScb2A1i6H8DiVQaMAAL4IWsbQpawSW3XdbDjTy8yAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🎬 Taner Turan \"Uzak şehir\" serialından ayrılır\n\nTaner Turan \"Uzak şehir\" serialı ilə vidal",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🎬 Taner Turan \"Uzak şehir\" serialından ayrılır\n\nTaner Turan \"Uzak şehir\" serialı ilə vidalaşacaq. O, layihədə \"Mirza\" ob",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9162,
+  "manual_card_ids": [
+   9162
+  ],
+  "acc_asked": true
  }
 ]
