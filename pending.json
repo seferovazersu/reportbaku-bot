@@ -12302,9 +12302,11 @@
    43622199,
    43622200,
    43622201,
-   43622202
+   43622202,
+   43622203,
+   43622204
   ],
-  "created": "2027-01-01T22:37:44.293032+00:00"
+  "created": "2027-01-01T22:38:01.555658+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15341,7 +15343,7 @@
   "id": "20270102-023636-u-2dc4d3ef",
   "kind": "news",
   "created": "2027-01-01T22:36:36.993814+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.",
   "media": [
@@ -15378,7 +15380,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  },
  {
   "id": "20270102-023742-u-53283d84",
@@ -15406,12 +15411,15 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9672,
+  "card_id": 9673,
   "manual_card_ids": [
-   9672
+   9672,
+   9673
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "1c1bb4c6a633059a39bb12c65d609067cb627399601ee4fefc4a3b3ad71d3d6f",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "0ed880d8d460b97568f1d9f1dee760f8c382be1e3dc59f94cc42835facb8a86e",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  }
 ]
