@@ -10914,5 +10914,36 @@
   "id": "20270101-103848-u-2130b596-s",
   "kind": "story",
   "image": "posts/20270101-103848-u-2130b596-s.jpg"
+ },
+ {
+  "id": "20270101-104319-u-4f08cc64",
+  "kind": "news",
+  "created": "2027-01-01T06:43:19.423196+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇹🇷 Türkiyənin KAAN qırıcı təyyarəsi 31 dekabr 2026 tarixində  keçirilən növbəti sınaq uçuşunda eniş şassisini yığaraq 15 min fut (təxminən 4 572 metr) yüksəkliyə qalxıb.\n\nSınaq zamanı təyyarə 295 düyün (təxminən 546 km/saat) sürətə çatıb və 34 dəqiqə havada qalıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIkIms3Svjq2NhCnkM4486-ipjKrHCzAAKWsgACQpa4SbgKjpmqGf9dPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇹🇷 Türkiyənin KAAN qırıcı təyyarəsi 31 dekabr 2026 tarixində  keçirilən növbəti sınaq uçuş",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇹🇷 Türkiyənin KAAN qırıcı təyyarəsi 31 dekabr 2026 tarixində  keçirilən növbəti sınaq uçuşunda eniş şassisini yığaraq 15",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9251,
+  "manual_card_ids": [
+   9251
+  ],
+  "acc_asked": true
  }
 ]
