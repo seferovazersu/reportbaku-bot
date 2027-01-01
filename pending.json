@@ -11967,29 +11967,28 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9379,
+  "card_id": 9380,
   "manual_card_ids": [
    9376,
-   9379
+   9379,
+   9380
   ],
   "acc_asked": true,
   "account": "bz",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "id": "20270101-164728-u-1d2306d3",
   "kind": "news",
   "created": "2027-01-01T12:47:28.739737+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": true,
-  "raw_text": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIklGs3mM8rBcfnTmJGySeHRZBG0KPhAALKtAACQpa4SQ0AAf6WZVA5FT0E",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
   "summary": "",
