@@ -12113,9 +12113,10 @@
    43621964,
    43621965,
    43621966,
-   43621967
+   43621967,
+   43621968
   ],
-  "created": "2027-01-01T14:31:09.316532+00:00"
+  "created": "2027-01-01T14:31:22.237277+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12486,22 +12487,25 @@
   "id": "20270101-183028-u-07905f4d",
   "kind": "news",
   "created": "2027-01-01T14:30:28.586342+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş diləklərini çatdıraraq hər kəsi Dünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il münasibətilə təbrik ediblər.\n\nAzyaşlılar Şaxta babadan gözlədikləri hədiyyələri dilə gətiriblər. Onların istəkləri sırasında telefon və oyuncaq maşın yer alır. Məktubunda çəhrayi ayı istədiyini qeyd edən qız isə arzuladığı hədiyyəni şam ağacının altından tapdığını bildirib.\nQısa xülasə: Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərinə xoş arzularını çatdırıblar.\nDiktor: Yeni ilin gəlişinə sayılı saatlar qalarkən Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və digər hədiyyələri istəyiblər.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIkx2s3sxd1noOkdC1Uil4uJD5DfnyWAAJOIWsbxM-5SXqGgi5SSuEKAQADAgADdwADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "ƏYLƏNCƏ",
+  "headline": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı",
+  "summary": "Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Azyaşlılar isə onlardan müxtəlif hədiyyələr istəyiblər.",
+  "caption_text": "Paytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.",
+  "voiceover": "Yeni ildə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Uşaqlar Şaxta babadan telefon və oyuncaq maşın istəyiblər. Məktubunda çəhrayi ayı arzulayan qız hədiyyəsini şam ağacının altından tapıb.",
+  "hashtags": [
+   "#YeniIl",
+   "#SaxtaBaba",
+   "#BakuZoom",
+   "#Eylence"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Şaxta baba",
+   "Yeni il"
+  ],
   "source_note": "",
   "source_title": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş dilə",
   "link": "",
@@ -12520,9 +12524,73 @@
   "acc_asked": true,
   "account": "bz",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Paytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T14:31:53.661694+00:00",
+  "status": "pending",
+  "category": "ƏYLƏNCƏ",
+  "headline": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı",
+  "summary": "Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Azyaşlılar isə onlardan müxtəlif hədiyyələr istəyiblər.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı\n\nPaytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #YeniIl #SaxtaBaba #BakuZoom #Eylence",
+  "tg_caption": "Paytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-183028-u-07905f4d-r",
+  "kind": "reel",
+  "video": "20270101-183028-u-07905f4d-r.mp4",
+  "voiceover": "Yeni ildə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Uşaqlar Şaxta babadan telefon və oyuncaq maşın istəyiblər. Məktubunda çəhrayi ayı arzulayan qız hədiyyəsini şam ağacının altından tapıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkx2s3sxd1noOkdC1Uil4uJD5DfnyWAAJOIWsbxM-5SXqGgi5SSuEKAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-183028-u-07905f4d-r.jpg"
+ },
+ {
+  "created": "2027-01-01T14:31:53.661694+00:00",
+  "category": "ƏYLƏNCƏ",
+  "headline": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı",
+  "summary": "Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Azyaşlılar isə onlardan müxtəlif hədiyyələr istəyiblər.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı\n\nPaytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #YeniIl #SaxtaBaba #BakuZoom #Eylence",
+  "tg_caption": "Paytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-183028-u-07905f4d-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-183028-u-07905f4d-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
