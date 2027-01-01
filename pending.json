@@ -12212,9 +12212,10 @@
    43622103,
    43622104,
    43622105,
-   43622106
+   43622106,
+   43622109
   ],
-  "created": "2027-01-01T19:20:45.486845+00:00"
+  "created": "2027-01-01T19:27:26.907723+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14080,6 +14081,40 @@
   ],
   "manual_card_phase": "account",
   "manual_card_key": "c8c4cf954dee633b51d54dc46266a13103e6afef9bc812fadcddb74e8bc1363d",
+  "acc_asked": true
+ },
+ {
+  "id": "20270101-232726-u-a3d90baf",
+  "kind": "news",
+  "created": "2027-01-01T19:27:26.907543+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlZms3_g1pbYTk79fJ2CQ3Q3pWsIKkAAKgKGsbxcTBSa2jXbsJai0FAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini de",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenk",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9575,
+  "manual_card_ids": [
+   9575
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "7bc82d6d99772a10d075e52925d1ed3d6c5d0b27e5d143adb92b0f24b9f6a8b6",
   "acc_asked": true
  }
 ]
