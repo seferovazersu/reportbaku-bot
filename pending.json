@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 93,
+  "count": 94,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12017,7 +12017,7 @@
  },
  {
   "created": "2027-01-01T12:50:30.265918+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
   "summary": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
@@ -12046,11 +12046,15 @@
     "type": "video"
    }
   ],
-  "cover": "20270101-164728-u-5f56114f-r.jpg"
+  "cover": "20270101-164728-u-5f56114f-r.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T12:58:41.649854+00:00",
+  "instagram_id": "17923329792511594",
+  "permalink": "https://www.instagram.com/reel/Dhp2s6mx2ol/"
  },
  {
   "created": "2027-01-01T12:50:30.265918+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
   "summary": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
@@ -12070,6 +12074,20 @@
   "src_name": "",
   "id": "20270101-164728-u-5f56114f-r-st",
   "kind": "story",
-  "image": "posts/20270101-164728-u-5f56114f-r-st.jpg"
+  "image": "posts/20270101-164728-u-5f56114f-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T12:57:23.246270+00:00",
+  "instagram_id": "17930151327450021",
+  "permalink": ""
+ },
+ {
+  "id": "meta-approval-updates",
+  "kind": "meta",
+  "status": "ok",
+  "ids": [
+   43621931,
+   43621932
+  ],
+  "created": "2027-01-01T12:58:43.871325+00:00"
  }
 ]
