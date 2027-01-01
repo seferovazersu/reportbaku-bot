@@ -12096,9 +12096,10 @@
    43621937,
    43621938,
    43621939,
-   43621940
+   43621940,
+   43621943
   ],
-  "created": "2027-01-01T13:28:37.857240+00:00"
+  "created": "2027-01-01T13:56:22.927275+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12211,5 +12212,39 @@
   "published_at": "2027-01-01T13:27:22.226955+00:00",
   "instagram_id": "17908195530681983",
   "permalink": ""
+ },
+ {
+  "id": "20270101-175622-u-840fd5e3",
+  "kind": "news",
+  "created": "2027-01-01T13:56:22.927124+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔴 Hindistanda qar uçqunu nəticəsində ölənlərin sayı 41 nəfərə çatıb, 20 nəfər itkin düşüb.\n\nHadisə dekabrın 27-dən 28-nə keçən gecə Cammu və Kəşmir bölgəsinin Gurez vadisində baş verib. Təxminən 70 evin yerləşdiyi kənddə yollar bağlanıb, mobil rabitə mövcud deyil.\n\nGüclü qar yağması və yeni uçqun təhlükəsi səbəbindən axtarış-xilasetmə əməliyyatı dayandırılıb. Bölgəyə hava yolu ilə humanitar yardım çatdırılmasına çalışılır.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIktms3sA2cAAGVBq5kBEkNJSq_x3IPRwACC6wAAkKWwElUq019GSMKlz0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔴 Hindistanda qar uçqunu nəticəsində ölənlərin sayı 41 nəfərə çatıb, 20 nəfər itkin düşüb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔴 Hindistanda qar uçqunu nəticəsində ölənlərin sayı 41 nəfərə çatıb, 20 nəfər itkin düşüb.\n\nHadisə dekabrın 27-dən 28-nə",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9399,
+  "manual_card_ids": [
+   9399
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "1d16ec288e9891b84789ee5e332d20435160c66f58e2e17c7ea874e61845cc9c",
+  "acc_asked": true
  }
 ]
