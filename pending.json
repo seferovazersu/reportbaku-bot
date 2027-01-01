@@ -8788,15 +8788,19 @@
   "created": "2026-12-31T05:04:16.036935+00:00",
   "status": "awaiting_media",
   "custom": true,
-  "raw_text": "",
+  "raw_text": "🚰 Azərbaycanda içməli su, kanalizasiya və suvarma suyu üzrə yeni tariflər təsdiqləndi\nTarif Şurasının qərarlarına əsasən, 2027-ci il yanvarın 2-dən su təchizatı, kanalizasiya, xam su və suvarma suyu üzrə yeni tariflər qüvvəyə minəcək.\nƏsas dəyişikliklər:\n▪️ Əhali üçün su ödənişləri illik istehlak həcminə uyğun olaraq pilləli tarif sistemi ilə hesablanacaq. Hər tarif yalnız müvafiq pilləyə düşən su həcminə tətbiq ediləcək.\n▪️ Sayğacı olmayan abonentlər üçün adambaşına aylıq su istehlakı norması 5 kubmetr müəyyən edilib.\n▪️ Kanalizasiya xidmətinə görə ödəniş yalnız müvafiq xidmət şəbəkəsi mövcud olduqda tutulacaq.\n▪️ Əhalinin mərkəzləşdirilmiş istilik və isti su ilə təmin edilməsi məqsədilə istifadə olunan suyun 1 kubmetrinin tarifi kanalizasiya xidməti daxil olmaqla 1,20 manat olacaq.\n▪️ “Regional Su Meliorasiya” QSC üçün suyun 1 kubmetrinin tarifi 20 qəpik müəyyən edilib.\n▪️ “İri Şəhərlərin Su Təchizatı” QSC-yə topdansatış qaydasında verilən xam suyun 1 kubmetrinin tarifi 5 qəpik olacaq.\n▪️ Əkin sahələrinin suvarılması üçün verilən suyun istifadə haqqının yuxarı həddi təsdiqlənib.\n▪️ 2028-ci il yanvarın 1-dən suölçən cihazlar quraşdırılmadığı halda müəyyən xam su istehlakçıları üzrə tariflər 50 faiz yüksək hesablanacaq.\n2027-ci il yanvarın 2-dək istehlak edilmiş suyun dəyəri əvvəlki tariflərlə hesablanacaq.\n#Azərbaycan #SuTarifi #TarifŞurası #Kommunal #Xəbər",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAIjdWs14gND2Sb3Je_IGd6tzYcZeBZcAALDoAACQpawSf0b7aS7vmbPPQQ",
     "type": "video"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIkSms3jZWUfG2sCGV2J7cVe6NmGflmAAJALGsbQpa4SeaToZXwQrL_AQADAgADeQADPQQ",
+    "type": "photo"
    }
   ],
   "category": "CƏMİYYƏT",
-  "headline": "",
+  "headline": "🚰 Azərbaycanda içməli su, kanalizasiya və suvarma suyu üzrə yeni tariflər təsdiqləndi\nTari",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
@@ -8807,16 +8811,19 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9081,
+  "card_id": 9294,
   "manual_card_ids": [
    9079,
-   9081
+   9081,
+   9294
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "card_sent": true,
-  "await_manual_text": true
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "id": "20261231-090416-u-ae609e30",
