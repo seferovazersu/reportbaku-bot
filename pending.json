@@ -12248,9 +12248,11 @@
    43622142,
    43622143,
    43622144,
-   43622145
+   43622145,
+   43622146,
+   43622147
   ],
-  "created": "2027-01-01T20:02:48.861667+00:00"
+  "created": "2027-01-01T20:03:07.836993+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14520,7 +14522,7 @@
   "id": "20270101-235633-u-cd967f62",
   "kind": "news",
   "created": "2027-01-01T19:56:33.708011+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🏍️ Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngli “Tufan S150” markalı motosikleti idarə edən azyaşlının şəhər yollarında təhlükəli hərəkətlər etdiyi bildirilir. Vətəndaşın şikayətinə görə, o, digər hərəkət iştirakçılarının həyatını təhlükəyə atır.\n\nİddia olunur ki, sürücü nömrə nişanını çıxararaq motosikletin ön təkərini qaldırır. Bakı Şəhər BPİ DYP İdarəsi videogörüntülərlə bağlı araşdırma aparıldığını, sürücünün müəyyən edilərək inzibati məsuliyyətə cəlb olunması istiqamətində tədbirlər görüldüyünü bildirib.",
   "media": [
@@ -14557,7 +14559,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "id": "20270102-000232-u-a0a51363",
@@ -14585,15 +14591,19 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9610,
+  "card_id": 9612,
   "manual_card_ids": [
    9609,
-   9610
+   9610,
+   9612
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "e74d318b057922bdebbefdf3656650d1bec0c7ca238e05bb74a74369b37656cc",
+  "manual_card_phase": "format",
+  "manual_card_key": "8c7eb4105268bb22e7329c05b8cf0b7dbdefcc7bd316886b7dad5fa93443dc86",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
