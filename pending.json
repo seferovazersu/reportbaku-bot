@@ -12217,9 +12217,10 @@
    43622112,
    43622113,
    43622114,
-   43622115
+   43622115,
+   43622116
   ],
-  "created": "2027-01-01T19:30:14.759693+00:00"
+  "created": "2027-01-01T19:44:34.029159+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14193,5 +14194,32 @@
   "published_at": "2027-01-01T19:30:01.264379+00:00",
   "instagram_id": "18035506007862946",
   "permalink": ""
+ },
+ {
+  "id": "20270101-234434-u-cf06ee18",
+  "kind": "news",
+  "created": "2027-01-01T19:44:34.028998+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚫ Masallıda avtomobil çaya aşıb, sürücü hadisə yerində ölüb\n\nMasallının Kosakül adlanan ərazisində avtomobil çay yatağına aşıb, sürücü hadisə yerində ölüb. Qəza zamanı Masallı rayon sakini, 1972-ci il təvəllüdlü Taleh Həsənov \"Mercedes\" markalı avtomobillə hərəkətdə olub.\n\nMəlumata görə, o idarəetməni itirib və nəqliyyat vasitəsi yol kənarından çay yatağına düşüb. Faktla bağlı araşdırma aparılır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlbWs4AfCv9RIcJYWsyAvXxNNF1PzIAAKtKGsbxcTBSerWXvGpeHBSAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚫ Masallıda avtomobil çaya aşıb, sürücü hadisə yerində ölüb\n\nMasallının Kosakül adlanan ər",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚫ Masallıda avtomobil çaya aşıb, sürücü hadisə yerində ölüb\n\nMasallının Kosakül adlanan ərazisində avtomobil çay yatağın",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
