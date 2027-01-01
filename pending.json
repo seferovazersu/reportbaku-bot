@@ -235,11 +235,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-28T03:27:05.248593+00:00",
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -11186,26 +11188,29 @@
   "id": "20270101-141506-u-0a183bca",
   "kind": "news",
   "created": "2027-01-01T10:15:06.756493+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, polis orqanları tərəfindən saxlanılıb. S.İmanovun dələduzluq əməlləri ilə bağlı saxlanıldığı ehtimal edilir.\n\nHazırda araşdırma aparılır.\n\nQeyd edək ki, BTV yutub kanalının faktiki sahibi Sahil İmanov aylardır onun yanında çalışan onlarla şəxslərin əməkhaqlarını vermir. Bundan əlavə S. İmanovun çoxsaylı dələduz əməlləri də var. Onun bir sıra şəxslərin xaricdən maşın gətirmək, ev-alqı satqısı adı ilə külli miqdarda dələduzluq edərək pullarını mənimsədiyi bildirilir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIkOGs3dlEco4VMsyyVbeWNnEBkT8hpAALTK2sbQpa4SSbjHHw4lW_AAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "BTV-nin rəhbəri Sahil İmanov həbs edilib",
+  "summary": "BTV Yutub kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. Onun dələduzluq töratdığı güman edilir.",
+  "caption_text": "BTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.",
+  "voiceover": "BTV Yutub kanalının direktoru Sahil İmanov polis tərəfindən tutulub. O, dələduzluq etməkdə günahlandırılır. Məlumata görə, kanal rəhbəri işçilərin maaşlarını ödəməyib və maşın, həmçinin ev alqı-satqısı bəhanəsi ilə insanların pullarını mənimsəyib. Hazırda araşdırma davam edir.",
+  "hashtags": [
+   "#BTV",
+   "#Sahilİmanov",
+   "#dələduzluq",
+   "#polis"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, pol",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Sahil İmanov",
+   "BTV"
+  ],
   "source_note": "",
   "source_title": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, polis orqanları tərəfindən saxlan",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_id": 9275,
   "manual_card_ids": [
@@ -11217,8 +11222,71 @@
   "account": "rb",
   "dual_accounts": false,
   "card_sent": true,
-  "tg_caption": "",
+  "tg_caption": "BTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T10:17:09.305547+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "BTV-nin rəhbəri Sahil İmanov həbs edilib",
+  "summary": "BTV Yutub kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. Onun dələduzluq töratdığı güman edilir.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "BTV-nin rəhbəri Sahil İmanov həbs edilib\n\nBTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BTV #Sahilİmanov #dələduzluq #polis",
+  "tg_caption": "BTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-141506-u-0a183bca-r",
+  "kind": "reel",
+  "video": "20270101-141506-u-0a183bca-r.mp4",
+  "voiceover": "BTV Yutub kanalının direktoru Sahil İmanov polis tərəfindən tutulub. O, dələduzluq etməkdə günahlandırılır. Məlumata görə, kanal rəhbəri işçilərin maaşlarını ödəməyib və maşın, həmçinin ev alqı-satqısı bəhanəsi ilə insanların pullarını mənimsəyib. Hazırda araşdırma davam edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkOGs3dlEco4VMsyyVbeWNnEBkT8hpAALTK2sbQpa4SSbjHHw4lW_AAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-141506-u-0a183bca-r.jpg"
+ },
+ {
+  "created": "2027-01-01T10:17:09.305547+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "BTV-nin rəhbəri Sahil İmanov həbs edilib",
+  "summary": "BTV Yutub kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. Onun dələduzluq töratdığı güman edilir.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "BTV-nin rəhbəri Sahil İmanov həbs edilib\n\nBTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BTV #Sahilİmanov #dələduzluq #polis",
+  "tg_caption": "BTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-141506-u-0a183bca-r-st",
+  "kind": "story",
+  "image": "posts/20270101-141506-u-0a183bca-r-st.jpg"
  }
 ]
