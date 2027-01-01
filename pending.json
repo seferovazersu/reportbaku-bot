@@ -15117,6 +15117,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9649,
+  "manual_card_ids": [
+   9649
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "8b7ccb9b14bd3d704f63bee0e10892acecfe238859ce4868a9c48a5c45117a69",
+  "acc_asked": true
  }
 ]
