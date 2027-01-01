@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 88,
+  "count": 89,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -11234,7 +11234,7 @@
  },
  {
   "created": "2027-01-01T10:17:09.305547+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "BTV-nin rəhbəri Sahil İmanov həbs edilib",
   "summary": "BTV Yutub kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. Onun dələduzluq töratdığı güman edilir.",
@@ -11243,7 +11243,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "BTV-nin rəhbəri Sahil İmanov həbs edilib\n\nBTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BTV #Sahilİmanov #dələduzluq #polis",
+  "caption": "BTV-nin rəhbəri Sahil İmanov həbs edilib\n\nBTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1076\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #BTV #Sahilİmanov #dələduzluq #polis",
   "tg_caption": "BTV YouTube kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. \"Manset.az\" nəşrinin məlumatına görə, S.İmanovun bu addımla üzləşməsinə səbəb kimi onun dələduzluqla məşğul olması ehtimalı göstərilir və hazırda istintaq tədbirləri davam etdirilir. Xatırladaq ki, BTV kanalının faktiki rəhbəri olan Sahil İmanovun aylardır öz yanında fəaliyyət göstərən onlarla işçinin maaşlarını ödəmədiyi qeyd olunur. Eyni zamanda, S.İmanovun digər qanunsuz əməlləri də mövcuddur; o, müxtəlif vətəndaşların xaricdən avtomobil gətirmək, eləcə də mənzil alqı-satqısı bəhanəsi ilə külli miqdarda vəsaitlərini aldдаdaraq mənimsəməkdə ittiham olunur.",
   "custom_source": "",
   "show_source": false,
@@ -11263,11 +11263,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-141506-u-0a183bca-r.jpg"
+  "cover": "20270101-141506-u-0a183bca-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/1076",
+  "published_at": "2027-01-01T10:19:21.733958+00:00",
+  "instagram_id": "18115621352627323",
+  "permalink": "https://www.instagram.com/reel/DhpkiBhBSVd/"
  },
  {
   "created": "2027-01-01T10:17:09.305547+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "BTV-nin rəhbəri Sahil İmanov həbs edilib",
   "summary": "BTV Yutub kanalının rəhbəri Sahil İmanov hüquq-mühafizə orqanları tərəfindən tutulub. Onun dələduzluq töratdığı güman edilir.",
@@ -11287,6 +11292,10 @@
   "src_name": "",
   "id": "20270101-141506-u-0a183bca-r-st",
   "kind": "story",
-  "image": "posts/20270101-141506-u-0a183bca-r-st.jpg"
+  "image": "posts/20270101-141506-u-0a183bca-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T10:19:34.891626+00:00",
+  "instagram_id": "18164852449513884",
+  "permalink": ""
  }
 ]
