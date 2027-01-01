@@ -265,6 +265,21 @@ def bz_category(cat, text):
     return None
 
 
+def complete_input_headline(raw):
+    """Use the supplied first headline/sentence intact; no character or word slicing."""
+    first = next((line.strip() for line in (raw or "").splitlines() if line.strip()), "")
+    first = re.sub(r"^[\W_]+", "", first).strip() or first
+    # A period inside an initial (I. Əliyev) or common abbreviation is not a
+    # sentence boundary. Preserve the rest of that sentence.
+    for m in re.finditer(r"[.!?]+(?=\s+|$)", first):
+        prefix = first[:m.start()]
+        last = prefix.rsplit(" ", 1)[-1]
+        if m.group() == "." and (len(last) == 1 or last.casefold() in ("prof", "dr", "akad", "məs", "və s", "s")):
+            continue
+        return first[:m.end()].rstrip(".!?").strip()
+    return first.rstrip(".!?").strip()
+
+
 def fill_from_text(e):
     """Özünüzün göndərdiyi mətndən başlıq, xülasə, caption, səsləndirmə mətni hazırlayır.
     AI cavab verməsə və ya xəbər kimi qəbul etməsə, mətnin özündən istifadə olunur."""
@@ -289,9 +304,7 @@ def fill_from_text(e):
     if not res or res.get("skip"):
         if re.search(r"[\u0400-\u04FF]|\b(the|and|is|are|was|were|that|with|from|have|has)\b", raw, re.IGNORECASE):
             raise RuntimeError("Mətn xarici dildədir və tərcümə alınmadı. Azərbaycanca yazın və ya yenidən göndərin.")
-        first = re.split(r"(?<=[.!?])\s+", raw.strip())[0]
-        words = first.split()
-        e["headline"] = " ".join(words[:14])[:100].rstrip(".,;:")
+        e["headline"] = complete_input_headline(raw) or "Xəbər"
         e["summary"] = raw.strip()[:280]
         e["caption_text"] = raw.strip()[:6000]
         e["tg_caption"] = raw.strip()[:6000]
@@ -301,7 +314,7 @@ def fill_from_text(e):
         e["highlight"] = []
         e["sensitive"] = False
         return True
-    e["headline"] = str(res.get("headline", "")).strip().rstrip(".") or e["headline"]
+    e["headline"] = str(res.get("headline", "")).strip().rstrip(".") or complete_input_headline(raw) or "Xəbər"
     e["summary"] = str(res.get("summary", "")).strip()
     e["caption_text"] = str(res.get("caption", "")).strip()[:6000] or e["summary"]
     e["tg_caption"] = str(res.get("tg_caption", "")).strip()[:6000]
@@ -370,11 +383,7 @@ def _manual_exact_fields(e, raw, fallback=True):
     raw = raw.strip()
     if not raw:
         raise RuntimeError("Xəbər mətni boşdur. Öz mətninizi göndərin.")
-    first = raw.splitlines()[0].strip()
-    first = re.sub(r"^[\W_]+", "", first).strip() or first
-    headline = re.split(r"(?<=[.!?])\s+", first)[0].rstrip(".!?")
-    if len(headline) > 100:
-        headline = headline[:100].rsplit(" ", 1)[0].rstrip(".,;:") or headline[:100]
+    headline = complete_input_headline(raw) or "Xəbər"
     def excerpt(text, limit):
         text = " ".join(text.split())
         if len(text) <= limit:
@@ -924,7 +933,7 @@ def read_media_draft(e):
         e["raw_text"]=raw
         e.pop("manual_edit_key", None)
         store_source(e, raw)
-        e["headline"]=raw.splitlines()[0][:90]
+        e["headline"]=complete_input_headline(raw) or "Xəbər"
         for field in ("summary","caption_text","tg_caption","voiceover","hook"):
             e[field]=""
         e["ocr_done"]=True

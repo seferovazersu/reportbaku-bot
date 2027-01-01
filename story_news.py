@@ -4,7 +4,7 @@ Original photos remain intact with a soft photo-derived background.
 """
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageChops
-from make_post import (BRAND, MARGIN, font, fit_block, draw_lines, highlight_indices,
+from make_post import (BRAND, MARGIN, font, fit_block, fit_headline, draw_lines, highlight_indices,
                        draw_topbar, draw_tag, az_upper, baku_today, clean_text,
                        gradient_mask, darken, branded_background, WHITE, MUTED, RED)
 from smart_design import (load_photo, blurred_photo,
@@ -47,7 +47,11 @@ def make_story_image(photo,category,headline,out,highlight=None,date=None,source
     sh=len(slines)*int(ssize*1.23) if s_words else 0
     title_end=1575-(sh+24 if sh else 0)
     allowed=320
-    hf,hs,hlines,htrunc=fit_block(d,words,"extrabold",w,title_cap(headline,83),38,5,1.10,max_h=allowed)
+    hf,hs,hlines,htrunc=fit_headline(d,words,w,title_cap(headline,83),38,5,1.10,max_h=allowed)
+    if htrunc:
+        s_words, slines, sh = [], [], 0
+        title_end=1575
+        hf,hs,hlines,htrunc=fit_headline(d,words,w,title_cap(headline,83),38,5,1.10,max_h=420)
     hh=len(hlines)*int(hs*1.10)
     hy=title_end-hh
     tag_y=hy-67
