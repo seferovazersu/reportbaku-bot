@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 94,
+  "count": 95,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12094,9 +12094,11 @@
    43621935,
    43621936,
    43621937,
-   43621938
+   43621938,
+   43621939,
+   43621940
   ],
-  "created": "2027-01-01T13:24:28.862360+00:00"
+  "created": "2027-01-01T13:28:37.857240+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12146,7 +12148,7 @@
  },
  {
   "created": "2027-01-01T13:24:39.487480+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
   "summary": "Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.",
@@ -12155,7 +12157,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\n\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
+  "caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\n\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1083\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
   "tg_caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
   "custom_source": "",
   "show_source": false,
@@ -12175,11 +12177,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-172235-u-05496918-r.jpg"
+  "cover": "20270101-172235-u-05496918-r.jpg",
+  "with_source": true,
+  "tg_link": "https://t.me/reportbaku_news/1083",
+  "published_at": "2027-01-01T13:28:34.243920+00:00",
+  "instagram_id": "18022945766967770",
+  "permalink": "https://www.instagram.com/reel/Dhp6LiGPRF1/"
  },
  {
   "created": "2027-01-01T13:24:39.487480+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
   "summary": "Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.",
@@ -12199,6 +12206,10 @@
   "src_name": "",
   "id": "20270101-172235-u-05496918-r-st",
   "kind": "story",
-  "image": "posts/20270101-172235-u-05496918-r-st.jpg"
+  "image": "posts/20270101-172235-u-05496918-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T13:27:22.226955+00:00",
+  "instagram_id": "17908195530681983",
+  "permalink": ""
  }
 ]
