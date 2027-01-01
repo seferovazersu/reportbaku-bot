@@ -92,11 +92,11 @@ class ApiError(Exception):
     pass
 
 
-def http(method, url, params=None, timeout=60):
+def http(method, url, params=None, timeout=60, attempts=3):
     """Sadə HTTP sorğusu. Müvəqqəti bağlantı xətalarında 3 dəfəyə qədər yenidən cəhd edir."""
     import time as _t
     last = None
-    for attempt in range(3):
+    for attempt in range(attempts):
         data = None
         u = url
         if params is not None:
@@ -114,12 +114,15 @@ def http(method, url, params=None, timeout=60):
             raise ApiError("HTTP %s: %s" % (e.code, body))
         except Exception as e:
             last = type(e).__name__
-            _t.sleep(3 * (attempt + 1))
+            if attempt + 1 < attempts:
+                _t.sleep(3 * (attempt + 1))
     raise ApiError(last or "bağlantı xətası")
 
 
 def tg(method, params):
-    res = http("POST", "https://api.telegram.org/bot%s/%s" % (TG_TOKEN, method), params)
+    # Telegram send endpoints lack idempotency keys: no blind immediate resend after timeout.
+    res = http("POST", "https://api.telegram.org/bot%s/%s" % (TG_TOKEN, method), params,
+               attempts=1 if method.startswith("send") else 3)
     return res.get("result")
 
 
@@ -333,6 +336,8 @@ def set_manual_text(e,text):
     for k in ("summary","caption_text","tg_caption","voiceover","hook"):
         e[k]=""
     e["text_mode"]="own"
+    e["card_sent"] = False
+    e.pop("manual_reel_choice",None)
     e.pop("ocr_done",None)
     e.pop("await_manual_text",None)
     if forced:e["force_category"]=forced
@@ -526,6 +531,9 @@ def handle_message(m, pending, by_id, touched):
         entry["headline"]=""
         entry.pop("ocr_done",None)
         entry.pop("text_mode",None)
+    entry.pop("manual_reel_choice", None)
+    if entry.get("manual_text_flow"):
+        entry["card_sent"] = False
     entry["media"].append({"file_id": file_id, "type": kind})
     touched.setdefault("entries", {})[entry["id"]] = entry
 
@@ -538,6 +546,54 @@ def kb_rows(id_, vids, photos=0):
         rows.append([{"text": "🧩 Birləşdirilmiş foto post", "callback_data": "combo:" + id_}])
     rows.append([{"text": "❌ Ləğv et", "callback_data": "del:" + id_}])
     return rows
+
+
+def send_manual_card(e, phase, text, rows):
+    """One active card per draft and phase; identical requests are idempotent."""
+    import hashlib
+    markup = json.dumps({"inline_keyboard": rows}, ensure_ascii=False, sort_keys=True)
+    key = hashlib.sha256((phase + "\n" + text + "\n" + markup).encode()).hexdigest()
+    old_id = e.get("card_id")
+    if (e.get("card_sent") and old_id and e.get("manual_card_key") == key):
+        return True
+    data = {"chat_id": TG_CHAT, "text": text, "reply_markup": markup}
+    # Same stage and a changed caption/album: update the existing message.
+    if old_id and e.get("manual_card_phase") == phase:
+        try:
+            sent = tg("editMessageText", dict(data, message_id=old_id))
+            if not sent:
+                return False
+            e.update(manual_card_key=key, card_sent=True)
+            return True
+        except ApiError as ex:
+            err = str(ex).lower()
+            if "message is not modified" in err:
+                e.update(manual_card_key=key, card_sent=True)
+                return True
+            if not any(x in err for x in ("message to edit not found", "message can't be edited", "message_id_invalid")):
+                return False
+    sent = tg("sendMessage", data)
+    if not remember_card(e, sent):
+        return False
+    e.update(manual_card_phase=phase, manual_card_key=key, card_sent=True)
+    # Old cards remain readable/replyable, but only the latest one has buttons.
+    if old_id and old_id != e.get("card_id"):
+        try:
+            tg("editMessageReplyMarkup", {"chat_id": TG_CHAT, "message_id": old_id,
+                                          "reply_markup": json.dumps({"inline_keyboard": []})})
+        except ApiError:
+            pass
+    return True
+
+
+def manual_reel_card(e):
+    src = "ON" if e.get("show_source") else "OFF"
+    rows = [[{"text": label, "callback_data": action + ":" + e["id"]}]
+            for label, action in (("🗣 Diktor", "rmdiktor"), ("🔊 Orijinal səs", "rmorig"),
+                                  ("🎬 Diktor girişi + orijinal", "rmintro"), ("🔉 Zəif orijinal + diktor", "rmmix"),
+                                  ("↩️ Format seç", "backformat"), ("❌ Ləğv et", "del"))]
+    text = "🎬 Reels necə paylaşılsın?\nXəbər: %s\nMənbə: %s" % (e["headline"][:120], src)
+    return send_manual_card(e, "reel", text, rows)
 
 
 def ask_account(e):
@@ -553,10 +609,11 @@ def ask_account(e):
         label = ("📩 İZLƏYİCİDƏN GƏLƏN XƏBƏR | " + e["id"] + "\n\n" +
                  e["raw_text"][:1600] + "\n\n" + VIEWER_SOURCE +
                  "\n🏷 Hansı səhifə üçün hazırlayaq? Instagram-da hələ yayımlanmayıb.")
-    sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb), "text": label})
     if e.get("manual_text_flow"):
-        e["acc_asked"]=remember_card(e,sent)
-    elif (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
+        e["acc_asked"] = send_manual_card(e, "account", label, kb["inline_keyboard"])
+        return
+    sent = tg("sendMessage", {"chat_id": TG_CHAT, "reply_markup": json.dumps(kb), "text": label})
+    if (e.get("viewer_source") or e.get("control_entry")) and isinstance(sent, dict) and sent.get("message_id"):
         e["card_id"] = sent["message_id"]
 
 
@@ -597,7 +654,10 @@ def send_touch_messages(touched):
                         ask_account(e)
                     continue
                 n=len(e.get("media",[]))
-                if e.get("await_manual_text"):
+                if e.get("await_manual_text") or e.get("await_tts_choice") or e.get("await_user_audio"):
+                    continue
+                if e.get("manual_reel_choice") and e.get("raw_text") and e.get("text_mode"):
+                    e["card_sent"] = manual_reel_card(e)
                     continue
                 if not e.get("text_mode"):
                     rows=manual_mode_rows(e["id"])
@@ -609,9 +669,8 @@ def send_touch_messages(touched):
                     rows=manual_mode_rows(e["id"])
                     label="Əvvəl görüntü və ya mətn göndərin."
                 brand_label="Hər iki səhifə" if e.get("dual_accounts") else ("BakuZoom" if e["account"]=="bz" else "ReportBaku")
-                sent=tg("sendMessage",{"chat_id":TG_CHAT,"text":"🏷 "+brand_label+"\n"+label,
-                                        "reply_markup":json.dumps({"inline_keyboard":rows})})
-                e["card_sent"]=remember_card(e,sent)
+                phase = "format" if e.get("text_mode") and e.get("raw_text") else "mode"
+                e["card_sent"] = send_manual_card(e, phase, "🏷 "+brand_label+"\n"+label, rows)
             except ApiError:
                 e["card_sent"]=False
             continue
@@ -664,6 +723,7 @@ def handle_news_action(cq, action, e, pending):
                     answer(cq,"Əvvəl bu karta foto/video Reply ilə göndərin.");return
                 e.pop("await_manual_text",None)
                 e["status"]="reading_media"
+                e.pop("manual_reel_choice", None)
                 e["text_mode"]="ocr"
                 e["card_sent"]=False
                 save(pending)
@@ -671,6 +731,7 @@ def handle_news_action(cq, action, e, pending):
                 finish_message(cq,"⏳ Görüntüdəki yazı oxunacaq. Nəticə yoxlama üçün göndəriləcək.")
             elif not e.get("raw_text") or e.get("ocr_done"):
                 e["await_manual_text"]=True
+                e.pop("manual_reel_choice",None)
                 e.pop("text_mode",None)
                 save(pending)
                 answer(cq,"Mətni bu karta cavab olaraq göndərin.")
@@ -695,6 +756,8 @@ def handle_news_action(cq, action, e, pending):
     MODE_ACTIONS = {"buildsrc": (None, True), "buildosrc": ("orig", True),
                     "buildi": ("intro_orig", False), "buildisrc": ("intro_orig", True),
                     "buildm": ("mix", False), "buildmsrc": ("mix", True)}
+    if action in ("achoice_orig", "achoice_silent", "achoice_user"):
+        e.pop("await_tts_choice", None)
     if action == "achoice_orig":
         e["original_audio"] = True
         e["build_mode"] = None
@@ -729,6 +792,7 @@ def handle_news_action(cq, action, e, pending):
         e["account"] = "bz" if action == "accbz" else "rb"
         if e.get("manual_text_flow"):
             e["dual_accounts"]=(action=="accboth")
+            e["card_sent"] = False
         label = "✅ Hər iki səhifə" if e.get("dual_accounts") else ("🎪 BakuZoom" if e["account"] == "bz" else "📰 Reportbaku")
         answer(cq, "Seçildi: " + label)
         try:
@@ -750,6 +814,21 @@ def handle_news_action(cq, action, e, pending):
     if action == "photo":
         e["want_post"], e["want_reel"] = True, False
         action = "build"
+    if action == "backformat" and e.get("manual_text_flow"):
+        e.pop("manual_reel_choice", None)
+        send_touch_messages({"entries": {e["id"]: e}})
+        save(pending)
+        answer(cq, "Formatı seçin.")
+        return
+    if action == "reelq" and e.get("manual_text_flow"):
+        e["manual_reel_choice"] = True
+        try:
+            e["card_sent"] = manual_reel_card(e)
+        except ApiError:
+            e["card_sent"] = False
+        save(pending)
+        answer(cq, "Seçin.")
+        return
     if action == "reelq":
         src = "ON" if e.get("show_source") else "OFF"
         kb = {"inline_keyboard": [
@@ -1031,6 +1110,8 @@ def run_publish(post, kind, pending, msg, channel=True):
         post["caption"] = apply_citation(post["caption"], post)
         post["generated_source_line"] = citation_line(post)
     tg_note = publish_telegram_channel(post) if (channel and kind != "story" and not post.get("tg_link")) else ""
+    if post.get("tg_link"):
+        save(pending)  # persist Telegram success before the independent Instagram API call
     if channel and post.get("tg_link") and post.get("caption"):
         if "📲 Ətraflı və tam xəbər:" in post["caption"]:
             post["caption"] = re.sub(r"📲 Ətraflı və tam xəbər: \S+",
@@ -1100,7 +1181,7 @@ def run_share(post, kind, target, pending, msg):
     """Hədəfə görə paylaşır: both (IG + kanal), ig (yalnız Instagram), tg (yalnız Telegram kanalı)."""
     cq = {"message": msg}
     if target == "tg":
-        note = publish_telegram_channel(post) if kind != "story" else ""
+        note = publish_telegram_channel(post) if kind != "story" and not post.get("tg_link") else ""
         if post.get("tg_link"):
             post["status"] = "published"
             post["published_via"] = "telegram"
@@ -1274,6 +1355,147 @@ def save(pending):
     safe_save_pending(pending, PENDING_FILE)
 
 
+def _handle_update(u, pending, by_id, touched):
+    if u.get("message"):
+        handle_message(u["message"], pending, by_id, touched)
+        return
+    cq = u.get("callback_query")
+    if not cq:
+        return
+    if str((cq.get("from") or {}).get("id")) != str(TG_CHAT):
+        answer(cq, "İcazə yoxdur.")
+        return
+
+    action, _, post_id = (cq.get("data") or "").partition(":")
+    post_id, _, extra = post_id.partition(":")
+    with_src = False
+    if action in ("bothsrc", "igsrc", "tgsrc"):
+        with_src = True
+        action = action[:-3]
+    if action in ("reelall", "photoall"):
+        batch = [x for x in pending if x.get("kind") == "news" and x.get("status") == "awaiting_media"
+                 and x.get("id", "").startswith(post_id + "-")]
+        for x in batch:
+            if action == "reelall":
+                x["want_post"], x["want_reel"] = False, True
+                x["build_mode"] = None
+            else:
+                x["want_post"], x["want_reel"] = True, False
+            x["status"] = "building"
+        save(pending)
+        answer(cq, "%d xəbər hazırlanacaq." % len(batch))
+        if batch:
+            notify("⏳ %d xəbər hazırlanır (%s). Nəticə bir neçə dəqiqəyə gələcək." % (
+                len(batch), "Reels" if action == "reelall" else "foto post"))
+        return
+    post = by_id.get(post_id)
+    print("Düymə: %s %s" % (action, post_id))
+    if not post:
+        answer(cq, "Bu post tapılmadı.")
+        finish_message(cq, "❔ Qeyd tapılmadı (köhnə post ola bilər)")
+        return
+    if post.get("kind") == "news":
+        if (post.get("manual_text_flow") and post.get("manual_card_phase") and post.get("card_id")
+                and post["card_id"] != (cq.get("message") or {}).get("message_id")
+                and not (post.get("await_tts_choice") and action in ("achoice_orig", "achoice_silent", "achoice_user", "del"))):
+            answer(cq, "Bu köhnə kartdır. Son göndərilən kartı istifadə edin.")
+            return
+        handle_news_action(cq, action, post, pending)
+        return
+    if post["status"] not in ("pending", "scheduled"):
+        answer(cq, "Bu post artıq: " + post["status"])
+        finish_message(cq, "ℹ️ Bu post artıq emal olunub (%s)" % post["status"])
+        return
+
+    if action == "ccstyle":
+        from control_bridge import change_style
+        import sys
+        change_style(sys.modules[__name__],cq,post,pending,by_id)
+        return
+    if action == "del":
+        post["status"] = "cancelled"
+        save(pending)
+        answer(cq, "Ləğv edildi.")
+        finish_message(cq, "❌ LƏĞV EDİLDİ")
+        return
+
+    kind = post.get("kind", "post")
+    if action == "src":
+        if kind != "news" or post.get("status") != "awaiting_media":
+            answer(cq, "Bu düymə yalnız yeni xəbər kartında işləyir.")
+            return
+        post["show_source"] = True
+        save(pending)
+        answer(cq, "Mənbə əlavə olunacaq.")
+        finish_message(cq, "📎 MƏNBƏLİ: mənbə Instagram və Telegram mətnində yazılacaq. Media göndərib ✅ Hazırla basın.")
+        return
+    if action == "manual":
+        post["status"] = "manual_done"
+        save(pending)
+        answer(cq, "Qeyd edildi.")
+        finish_message(cq, "✋ MANUAL PAYLAŞILDI (sistem təkrar paylaşmayacaq)")
+        return
+    if action in ("reelm", "reeli"):
+        if kind != "reel" or not post.get("src_video_file_id"):
+            answer(cq, "Bu Reels üçün bu seçim yoxdur.")
+            return
+        post["rebuild_mode"] = "mix" if action == "reelm" else "intro_orig"
+        post["status"] = "rebuild_mode"
+        save(pending)
+        answer(cq, "Hazırlanır...")
+        finish_message(cq, "⏳ YENİ REJİM İLƏ HAZIRLANIR... (bir neçə dəqiqə)")
+        return
+    if action == "reelo":
+        if kind != "reel" or not post.get("src_video_file_id"):
+            answer(cq, "Bu Reels üçün orijinal səs seçimi yoxdur.")
+            return
+        post["status"] = "rebuild_orig"
+        post["rebuild_target"] = extra if extra in ("both", "ig", "tg") else "both"
+        save(pending)
+        answer(cq, "Orijinal səslə hazırlanır...")
+        finish_message(cq, "🔊 ORİJİNAL SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
+        return
+    if action == "voice":
+        if kind != "reel" or post.get("original_audio"):
+            answer(cq, "Bu Reels üçün səs dəyişdirmək mümkün deyil.")
+            return
+        post["status"] = "rebuild_voice"
+        post["voice_idx"] = int(post.get("voice_idx", 1)) + 1
+        save(pending)
+        answer(cq, "Başqa səslə hazırlanır...")
+        finish_message(cq, "🔁 BAŞQA SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
+        return
+    target_map = {"both": "both", "pub": "both", "reel": "both", "now": "both", "story": "both",
+                  "ig": "ig", "tg": "tg"}
+    if action not in target_map:
+        answer(cq, "Naməlum əmr.")
+        return
+    target = target_map[action]
+    if kind == "story" and target == "both":
+        target = "ig"                    # Story yalnız Instagram-a
+    if kind == "story" and target == "tg":
+        answer(cq, "Story yalnız Instagram-a paylaşılır.")
+        return
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(post["created"])
+    if age > timedelta(hours=MAX_AGE_HOURS):
+        post["status"] = "expired"
+        save(pending)
+        answer(cq, "Vaxtı keçib.")
+        finish_message(cq, "⏱ VAXTI KEÇİB (%d saatdan çox)" % MAX_AGE_HOURS)
+        return
+    answer(cq, "Paylaşılır...")
+    post["with_source"] = with_src
+    save(pending)
+    run_share(post, kind, target, pending, slim_msg(cq))
+
+
+
+def has_render_work(pending):
+    return any((p.get("kind") == "news" and p.get("status") in ("building", "reading_media"))
+               or (p.get("kind") == "reel" and p.get("status") in ("rebuild_orig", "rebuild_mode", "rebuild_voice"))
+               for p in pending)
+
+
 def main():
     if not (TG_TOKEN and TG_CHAT):
         print("Telegram ayarları yoxdur.")
@@ -1289,8 +1511,9 @@ def main():
             pending = safe_load_pending(PENDING_FILE)
             missing = {x["id"]: x for x in pending if (x.get("manual_text_flow") or (ND_ENABLED and (x.get("viewer_source") or x.get("trend_source") or x.get("control_entry"))))
                        and x.get("kind") == "news" and x.get("status") == "awaiting_media"
+                       and not x.get("await_manual_text") and not x.get("await_tts_choice") and not x.get("await_user_audio")
                        and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))}
-            if any(x.get("status") in ("building","reading_media") and x.get("kind")=="news" for x in pending):
+            if has_render_work(pending):
                 out=os.environ.get("GITHUB_OUTPUT")
                 if out:
                     with open(out,"a") as f:f.write("has_work=true\n")
@@ -1305,147 +1528,43 @@ def main():
     max_update = 0
     touched = {}
 
-    for u in updates:
-        max_update = max(max_update, u["update_id"])
-        if u.get("message"):
-            handle_message(u["message"], pending, by_id, touched)
+    journal = next((x for x in pending if x.get("id") == "meta-approval-updates" and x.get("kind") == "meta"), None)
+    if journal is None:
+        journal = {"id": "meta-approval-updates", "kind": "meta", "status": "ok", "ids": [],
+                   "created": datetime.now(timezone.utc).isoformat()}
+        pending.append(journal)
+    seen = set(journal.get("ids", []))
+    for u in sorted(updates, key=lambda x: x["update_id"]):
+        uid = u["update_id"]
+        max_update = max(max_update, uid)
+        if uid in seen:
             continue
-        cq = u.get("callback_query")
-        if not cq:
-            continue
-        if str((cq.get("from") or {}).get("id")) != str(TG_CHAT):
-            answer(cq, "İcazə yoxdur.")
-            continue
-
-        action, _, post_id = (cq.get("data") or "").partition(":")
-        post_id, _, extra = post_id.partition(":")
-        with_src = False
-        if action in ("bothsrc", "igsrc", "tgsrc"):
-            with_src = True
-            action = action[:-3]
-        if action in ("reelall", "photoall"):
-            batch = [x for x in pending if x.get("kind") == "news" and x.get("status") == "awaiting_media"
-                     and x.get("id", "").startswith(post_id + "-")]
-            for x in batch:
-                if action == "reelall":
-                    x["want_post"], x["want_reel"] = False, True
-                    x["build_mode"] = None
-                else:
-                    x["want_post"], x["want_reel"] = True, False
-                x["status"] = "building"
-            save(pending)
-            answer(cq, "%d xəbər hazırlanacaq." % len(batch))
-            if batch:
-                notify("⏳ %d xəbər hazırlanır (%s). Nəticə bir neçə dəqiqəyə gələcək." % (
-                    len(batch), "Reels" if action == "reelall" else "foto post"))
-            continue
-        post = by_id.get(post_id)
-        print("Düymə: %s %s" % (action, post_id))
-        if not post:
-            answer(cq, "Bu post tapılmadı.")
-            finish_message(cq, "❔ Qeyd tapılmadı (köhnə post ola bilər)")
-            continue
-        if post.get("kind") == "news":
-            handle_news_action(cq, action, post, pending)
-            continue
-        if post["status"] not in ("pending", "scheduled"):
-            answer(cq, "Bu post artıq: " + post["status"])
-            finish_message(cq, "ℹ️ Bu post artıq emal olunub (%s)" % post["status"])
-            continue
-
-        if action == "ccstyle":
-            from control_bridge import change_style
-            import sys
-            change_style(sys.modules[__name__],cq,post,pending,by_id)
-            continue
-        if action == "del":
-            post["status"] = "cancelled"
-            save(pending)
-            answer(cq, "Ləğv edildi.")
-            finish_message(cq, "❌ LƏĞV EDİLDİ")
-            continue
-
-        kind = post.get("kind", "post")
-        if action == "src":
-            if kind != "news" or post.get("status") != "awaiting_media":
-                answer(cq, "Bu düymə yalnız yeni xəbər kartında işləyir.")
-                continue
-            post["show_source"] = True
-            save(pending)
-            answer(cq, "Mənbə əlavə olunacaq.")
-            finish_message(cq, "📎 MƏNBƏLİ: mənbə Instagram və Telegram mətnində yazılacaq. Media göndərib ✅ Hazırla basın.")
-            continue
-        if action == "manual":
-            post["status"] = "manual_done"
-            save(pending)
-            answer(cq, "Qeyd edildi.")
-            finish_message(cq, "✋ MANUAL PAYLAŞILDI (sistem təkrar paylaşmayacaq)")
-            continue
-        if action in ("reelm", "reeli"):
-            if kind != "reel" or not post.get("src_video_file_id"):
-                answer(cq, "Bu Reels üçün bu seçim yoxdur.")
-                continue
-            post["rebuild_mode"] = "mix" if action == "reelm" else "intro_orig"
-            post["status"] = "rebuild_mode"
-            save(pending)
-            answer(cq, "Hazırlanır...")
-            finish_message(cq, "⏳ YENİ REJİM İLƏ HAZIRLANIR... (bir neçə dəqiqə)")
-            continue
-        if action == "reelo":
-            if kind != "reel" or not post.get("src_video_file_id"):
-                answer(cq, "Bu Reels üçün orijinal səs seçimi yoxdur.")
-                continue
-            post["status"] = "rebuild_orig"
-            post["rebuild_target"] = extra if extra in ("both", "ig", "tg") else "both"
-            save(pending)
-            answer(cq, "Orijinal səslə hazırlanır...")
-            finish_message(cq, "🔊 ORİJİNAL SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
-            continue
-        if action == "voice":
-            if kind != "reel" or post.get("original_audio"):
-                answer(cq, "Bu Reels üçün səs dəyişdirmək mümkün deyil.")
-                continue
-            post["status"] = "rebuild_voice"
-            post["voice_idx"] = int(post.get("voice_idx", 1)) + 1
-            save(pending)
-            answer(cq, "Başqa səslə hazırlanır...")
-            finish_message(cq, "🔁 BAŞQA SƏSLƏ HAZIRLANIR... (bir neçə dəqiqə)")
-            continue
-        target_map = {"both": "both", "pub": "both", "reel": "both", "now": "both", "story": "both",
-                      "ig": "ig", "tg": "tg"}
-        if action not in target_map:
-            answer(cq, "Naməlum əmr.")
-            continue
-        target = target_map[action]
-        if kind == "story" and target == "both":
-            target = "ig"                    # Story yalnız Instagram-a
-        if kind == "story" and target == "tg":
-            answer(cq, "Story yalnız Instagram-a paylaşılır.")
-            continue
-        age = datetime.now(timezone.utc) - datetime.fromisoformat(post["created"])
-        if age > timedelta(hours=MAX_AGE_HOURS):
-            post["status"] = "expired"
-            save(pending)
-            answer(cq, "Vaxtı keçib.")
-            finish_message(cq, "⏱ VAXTI KEÇİB (%d saatdan çox)" % MAX_AGE_HOURS)
-            continue
-        answer(cq, "Paylaşılır...")
-        post["with_source"] = with_src
+        _handle_update(u, pending, by_id, touched)
+        seen.add(uid)
+        journal["ids"] = (journal.get("ids", []) + [uid])[-500:]
+        journal["created"] = datetime.now(timezone.utc).isoformat()
         save(pending)
-        run_share(post, kind, target, pending, slim_msg(cq))
 
-    # emal olunmuş düymələri Telegram-dan silmək üçün təsdiqləyirik
-    tg("getUpdates", {"offset": max_update + 1, "limit": 1,
-                      "allowed_updates": json.dumps(["callback_query", "message"])})
-    save(pending)
     for x in pending:
         if x.get("status") == "scheduled":
             x["status"] = "cancelled"        # köhnə planlaşdırmalar avtomatik işə düşməsin
     run_scheduled(pending)
     check_limit_notice(pending)
+    # Recover unsent manual cards even when this batch consists of replayed updates.
+    for x in pending:
+        if (x.get("kind") == "news" and x.get("manual_text_flow") and x.get("status") == "awaiting_media"
+                and not any(x.get(k) for k in ("await_manual_text", "await_tts_choice", "await_user_audio"))
+                and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))):
+            touched.setdefault("entries", {})[x["id"]] = x
     send_touch_messages(touched)
     save(pending)
-    if any((p.get("kind") == "news" and p.get("status") in ("building","reading_media")) or p.get("status") == "rebuild_orig" for p in pending):
+    # Acknowledge after durable local state, not before it. A failed ack can be replayed safely.
+    try:
+        tg("getUpdates", {"offset": max_update + 1, "limit": 1,
+                          "allowed_updates": json.dumps(["callback_query", "message"])})
+    except ApiError:
+        print("Telegram təsdiqi alınmadı; növbəti yoxlamada təkrar emal edilməyəcək.")
+    if has_render_work(pending):
         out = os.environ.get("GITHUB_OUTPUT")
         if out:
             with open(out, "a") as f:

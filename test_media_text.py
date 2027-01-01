@@ -27,13 +27,20 @@ class MediaFlowTests(unittest.TestCase):
         if method=="sendMessage":
             self.mid+=1
             return {"message_id":self.mid}
+        if method=="editMessageText":
+            return {"message_id":params["message_id"]}
         return {}
     def message(self,**kw):
         P.handle_message(dict({"from":{"id":123}},**kw),self.pending,self.by_id,self.touched)
     def card(self,e):
         P.send_touch_messages({"entries":{e["id"]:e}})
-        args=P.tg.call_args.args
-        return json.loads(args[1]["reply_markup"])["inline_keyboard"]
+        for call in reversed(P.tg.call_args_list):
+            args=call.args
+            if args[0] in ("sendMessage", "editMessageText") and args[1].get("reply_markup"):
+                rows=json.loads(args[1]["reply_markup"])["inline_keyboard"]
+                if rows:
+                    return rows
+        self.fail("No active card")
     def actions(self,rows):
         return [b["callback_data"].split(":")[0] for row in rows for b in row]
     def test_media_only_account_and_ocr_review(self):
