@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 90,
+  "count": 91,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -11594,7 +11594,7 @@
  },
  {
   "created": "2027-01-01T11:43:55.631221+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ölkəmizdə mavi yanacaq qiymətləri yenidən tənzimlənməyə başlayıb",
   "summary": "Tarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən mavi yanacağın nəqli, anbarlanması və realizasiyası üçün yeni qiymətlər qüvvəyə minəcək. Vətəndaşların istifadəsində olan qazın cari dəyərində isə heç bir dəyişiklik nəzərdə tutulmayıb.",
@@ -11603,7 +11603,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ölkəmizdə mavi yanacaq qiymətləri yenidən tənzimlənməyə başlayıb\n\nTarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən ölkədə mavi qazın saxlanması, daşınması, topdansatış prosesi və istehlakçılara çatdırılması istiqamətində yeni qiymətlər qüvvəyə minəcək. Hər 1000 kubmetr həcmindəki qaz üçün müəyyənləşdirilən yenilənmiş qiymətlər belədir: qazın daşınması üçün 8,50 manat, saxlanması üçün 11,50 manat, topdansatış qurumlarına təqdim olunan qaz üzrə 90 manat, pərakəndə satış subyektlərinə verilən qaz üçün 135 manat, paylanması üçün isə 77,50 manat nəzərdə tutulub. Qeyd olunan bu qiymətlər əsasən qaz təchizatı fəaliyyəti ilə məşğul olan qurumları əhatə edir. Həmin qərara əsasən, əhalinin işlətdiyi təbii qazın hazırkı satış qiymətlərində heç bir dəyişiklik planlaşdırılmır. Sözügedən yeni qərar 2027-ci il yanvarın 2-də qüvvəyə minəcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qaz #tarifşurası",
+  "caption": "Ölkəmizdə mavi yanacaq qiymətləri yenidən tənzimlənməyə başlayıb\n\nTarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən ölkədə mavi qazın saxlanması, daşınması, topdansatış prosesi və istehlakçılara çatdırılması istiqamətində yeni qiymətlər qüvvəyə minəcək. Hər 1000 kubmetr həcmindəki qaz üçün müəyyənləşdirilən yenilənmiş qiymətlər belədir: qazın daşınması üçün 8,50 manat, saxlanması üçün 11,50 manat, topdansatış qurumlarına təqdim olunan qaz üzrə 90 manat, pərakəndə satış subyektlərinə verilən qaz üçün 135 manat, paylanması üçün isə 77,50 manat nəzərdə tutulub. Qeyd olunan bu qiymətlər əsasən qaz təchizatı fəaliyyəti ilə məşğul olan qurumları əhatə edir. Həmin qərara əsasən, əhalinin işlətdiyi təbii qazın hazırkı satış qiymətlərində heç bir dəyişiklik planlaşdırılmır. Sözügedən yeni qərar 2027-ci il yanvarın 2-də qüvvəyə minəcək.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1079\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #qaz #tarifşurası",
   "tg_caption": "Tarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən ölkədə mavi qazın saxlanması, daşınması, topdansatış prosesi və istehlakçılara çatdırılması istiqamətində yeni qiymətlər qüvvəyə minəcək. Hər 1000 kubmetr həcmindəki qaz üçün müəyyənləşdirilən yenilənmiş qiymətlər belədir: qazın daşınması üçün 8,50 manat, saxlanması üçün 11,50 manat, topdansatış qurumlarına təqdim olunan qaz üzrə 90 manat, pərakəndə satış subyektlərinə verilən qaz üçün 135 manat, paylanması üçün isə 77,50 manat nəzərdə tutulub. Qeyd olunan bu qiymətlər əsasən qaz təchizatı fəaliyyəti ilə məşğul olan qurumları əhatə edir. Həmin qərara əsasən, əhalinin işlətdiyi təbii qazın hazırkı satış qiymətlərində heç bir dəyişiklik planlaşdırılmır. Sözügedən yeni qərar 2027-ci il yanvarın 2-də qüvvəyə minəcək.",
   "custom_source": "",
   "show_source": false,
@@ -11623,11 +11623,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-154235-u-aa8d4f86-r.jpg"
+  "cover": "20270101-154235-u-aa8d4f86-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1079",
+  "published_at": "2027-01-01T11:46:16.691803+00:00",
+  "instagram_id": "18203429401394611",
+  "permalink": "https://www.instagram.com/reel/DhpuevAoDZw/"
  },
  {
   "created": "2027-01-01T11:43:55.631221+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ölkəmizdə mavi yanacaq qiymətləri yenidən tənzimlənməyə başlayıb",
   "summary": "Tarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən mavi yanacağın nəqli, anbarlanması və realizasiyası üçün yeni qiymətlər qüvvəyə minəcək. Vətəndaşların istifadəsində olan qazın cari dəyərində isə heç bir dəyişiklik nəzərdə tutulmayıb.",
@@ -11647,6 +11652,10 @@
   "src_name": "",
   "id": "20270101-154235-u-aa8d4f86-r-st",
   "kind": "story",
-  "image": "posts/20270101-154235-u-aa8d4f86-r-st.jpg"
+  "image": "posts/20270101-154235-u-aa8d4f86-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T11:46:26.378922+00:00",
+  "instagram_id": "18141222535674988",
+  "permalink": ""
  }
 ]
