@@ -12150,9 +12150,13 @@
    43622027,
    43622028,
    43622029,
-   43622030
+   43622030,
+   43622031,
+   43622032,
+   43622033,
+   43622034
   ],
-  "created": "2027-01-01T16:54:53.945120+00:00"
+  "created": "2027-01-01T16:55:12.961341+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13122,16 +13126,20 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9492,
+  "card_id": 9495,
   "manual_card_ids": [
    9489,
-   9492
+   9492,
+   9495
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "6ee3178fe2d200700869c588991fdae9f5883124d9ca8852bb0a756a2cad6008",
+  "manual_card_phase": "format",
+  "manual_card_key": "2cbabcb888a66786a4ed54114adc129437f09d8749d6d4b4e4c58fdcecf0b5ef",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "id": "20270101-205353-u-89d15735",
@@ -13159,16 +13167,20 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9493,
+  "card_id": 9496,
   "manual_card_ids": [
    9490,
-   9493
+   9493,
+   9496
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "ad31be24677295cc510c6d3b5adcf9175f027c7f0c240e06982d28984dda025e",
+  "manual_card_phase": "format",
+  "manual_card_key": "430a370b3c47a758a1f53aaf4846d13bf89211c0cbc17a3784d4d5bf088ff840",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "id": "20270101-205353-u-69cf34ac",
@@ -13180,7 +13192,8 @@
   "media": [
    {
     "file_id": "AgACAgIAAxkBAAIlEGs32RD_Zg_RZRtWSaN-kKIRLuVGAALEJ2sbxcTBSXoP2KYXUJNOAQADAgADdwADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20270101-205353-u-69cf34ac/1.jpg"
    }
   ],
   "category": "CƏMİYYƏT",
