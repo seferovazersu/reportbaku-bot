@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 97,
+  "count": 98,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12120,9 +12120,11 @@
    43621973,
    43621974,
    43621975,
-   43621976
+   43621976,
+   43621977,
+   43621978
   ],
-  "created": "2027-01-01T15:16:15.915325+00:00"
+  "created": "2027-01-01T15:19:07.810023+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12656,7 +12658,7 @@
  },
  {
   "created": "2027-01-01T15:16:19.478680+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HAVA",
   "headline": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
   "summary": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
@@ -12665,7 +12667,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "caption": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1087\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
   "tg_caption": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
   "custom_source": "",
   "show_source": false,
@@ -12685,7 +12687,12 @@
     "type": "video"
    }
   ],
-  "cover": "20270101-191411-u-61e9bfb2-r.jpg"
+  "cover": "20270101-191411-u-61e9bfb2-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1087",
+  "published_at": "2027-01-01T15:18:56.447461+00:00",
+  "instagram_id": "18143741086727545",
+  "permalink": "https://www.instagram.com/reel/DhqGyEqu9o4/"
  },
  {
   "created": "2027-01-01T15:16:19.478680+00:00",
@@ -12708,8 +12715,12 @@
   "src_name": "",
   "id": "20270101-191411-u-61e9bfb2-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "published",
   "image": "posts/20270101-191411-u-61e9bfb2-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false,
+  "published_at": "2027-01-01T15:19:07.494569+00:00",
+  "instagram_id": "18118176302236657",
+  "permalink": ""
  }
 ]
