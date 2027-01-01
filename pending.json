@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 101,
+  "count": 102,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12153,9 +12153,13 @@
    43622032,
    43622033,
    43622034,
-   43622035
+   43622035,
+   43622036,
+   43622037,
+   43622038,
+   43622039
   ],
-  "created": "2027-01-01T16:55:35.083738+00:00"
+  "created": "2027-01-01T16:56:48.640135+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13125,20 +13129,22 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9495,
+  "card_id": 9500,
   "manual_card_ids": [
    9489,
    9492,
-   9495
+   9495,
+   9500
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "2cbabcb888a66786a4ed54114adc129437f09d8749d6d4b4e4c58fdcecf0b5ef",
+  "manual_card_phase": "reel",
+  "manual_card_key": "0f80d2c50c939b6497c65513e1cf2fbb351df0ba1214e56f15265615e86cea0e",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "id": "20270101-205353-u-89d15735",
@@ -13216,20 +13222,24 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9494,
+  "card_id": 9501,
   "manual_card_ids": [
    9491,
-   9494
+   9494,
+   9501
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "f826ec874e586dbe71245252023fb500298032e9de5f34d89e24bf52504fe473",
+  "manual_card_phase": "format",
+  "manual_card_key": "93ca6b49221e2b9bd969b90b495f83182580e2d48c738c1c6eddad54070f8e8c",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "created": "2027-01-01T16:56:03.675209+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi",
   "summary": "Azərbaycanda müəyyən məhkəmə rüsumlarının məbləğləri yenilənib. Dəyişikliklərə əsasən, məhkəmə əmri üçün müraciətlər və qərarlardan şikayət prosesində yeni rüsum qaydaları tətbiq olunur.",
@@ -13238,7 +13248,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nAzərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məhkəmə #rüsum #qanun",
+  "caption": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nAzərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1091\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məhkəmə #rüsum #qanun",
   "tg_caption": "Azərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
   "custom_source": "",
   "show_source": false,
@@ -13249,11 +13259,16 @@
   "src_name": "",
   "id": "20270101-205353-u-89d15735-p",
   "kind": "post",
-  "image": "posts/20270101-205353-u-89d15735-p.jpg"
+  "image": "posts/20270101-205353-u-89d15735-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1091",
+  "published_at": "2027-01-01T16:56:37.454871+00:00",
+  "instagram_id": "18131473258917243",
+  "permalink": "https://www.instagram.com/p/DhqSDEXtAsd/"
  },
  {
   "created": "2027-01-01T16:56:03.675209+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi",
   "summary": "Azərbaycanda müəyyən məhkəmə rüsumlarının məbləğləri yenilənib. Dəyişikliklərə əsasən, məhkəmə əmri üçün müraciətlər və qərarlardan şikayət prosesində yeni rüsum qaydaları tətbiq olunur.",
@@ -13273,6 +13288,10 @@
   "src_name": "",
   "id": "20270101-205353-u-89d15735-s",
   "kind": "story",
-  "image": "posts/20270101-205353-u-89d15735-s.jpg"
+  "image": "posts/20270101-205353-u-89d15735-s.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T16:56:48.003252+00:00",
+  "instagram_id": "18149629942618115",
+  "permalink": ""
  }
 ]
