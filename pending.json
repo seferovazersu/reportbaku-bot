@@ -12225,9 +12225,11 @@
    43622120,
    43622121,
    43622122,
-   43622123
+   43622123,
+   43622124,
+   43622125
   ],
-  "created": "2027-01-01T19:47:52.054978+00:00"
+  "created": "2027-01-01T19:48:09.157561+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14329,13 +14331,43 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9589,
+  "card_id": 9591,
   "manual_card_ids": [
-   9589
+   9589,
+   9591
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "87d063fe3b359cb2f9ecdb59b517105548a5e08beddec06f7830fd7c21aeec3d",
+  "manual_card_phase": "mode",
+  "manual_card_key": "fbf55b176818e96a6d86b39d396709461bea7adf8dd18f14deeac1174db20648",
   "card_sent": true,
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
+ },
+ {
+  "id": "20270101-234807-u-f83cd4ec",
+  "kind": "news",
+  "created": "2027-01-01T19:48:07.201955+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIldms4AvL8-EcwdbeNj9Lv2t5WlG_hAAKyKGsbxcTBSdA-PUSHqG5yAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
