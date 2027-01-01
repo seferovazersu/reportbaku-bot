@@ -15531,7 +15531,7 @@
  },
  {
   "created": "2027-01-01T22:40:41.874127+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
   "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
@@ -15551,6 +15551,7 @@
   "src_name": "",
   "id": "20270102-023742-u-53283d84-s",
   "kind": "story",
-  "image": "posts/20270102-023742-u-53283d84-s.jpg"
+  "image": "posts/20270102-023742-u-53283d84-s.jpg",
+  "with_source": false
  }
 ]
