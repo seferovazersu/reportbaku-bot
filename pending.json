@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 115,
+  "count": 116,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12313,9 +12313,10 @@
    43622210,
    43622211,
    43622212,
-   43622213
+   43622213,
+   43622214
   ],
-  "created": "2027-01-01T22:42:21.661946+00:00"
+  "created": "2027-01-01T22:42:33.285535+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15446,7 +15447,7 @@
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib",
   "summary": "\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb. Bildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil. Hadisə ilə bağlı araşdırmalar davam etdirilir.",
@@ -15475,7 +15476,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-023636-u-2dc4d3ef-r.jpg"
+  "cover": "20270102-023636-u-2dc4d3ef-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
@@ -15508,7 +15510,7 @@
  },
  {
   "created": "2027-01-01T22:40:41.874127+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
   "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
@@ -15517,7 +15519,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Qazaxıstan #Tokayev #Xəbərlər",
+  "caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1108\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Qazaxıstan #Tokayev #Xəbərlər",
   "tg_caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
   "custom_source": "",
   "show_source": false,
@@ -15529,7 +15531,11 @@
   "id": "20270102-023742-u-53283d84-p",
   "kind": "post",
   "image": "posts/20270102-023742-u-53283d84-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1108",
+  "published_at": "2027-01-01T22:42:32.524831+00:00",
+  "instagram_id": "17974443756217020",
+  "permalink": "https://www.instagram.com/p/Dhq5os3wKdk/"
  },
  {
   "created": "2027-01-01T22:40:41.874127+00:00",
