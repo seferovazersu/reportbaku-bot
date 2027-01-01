@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 89,
+  "count": 90,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -11345,7 +11345,7 @@
  },
  {
   "created": "2027-01-01T10:48:19.512448+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ölkəmizdə pul transferləri üzrə yeniliklər tətbiq edilir",
   "summary": "Respublikamızda əhalinin rəqəmsal pul köçürmələri baxımından yeni məhdudiyyətlər müəyyənləşdirilib. Həmçinin ay ərzində 50 min manatı, təkrarən isə hər hansı bir əməliyyat üzrə 20 min manatı aşan köçürmələr barəsində Maliyyə Monitorinqi Xidməti xəbərdar ediləcək.",
@@ -11354,7 +11354,7 @@
   "source_note": "Mənbə: Oxu.Az",
   "link": "",
   "sensitive": false,
-  "caption": "Ölkəmizdə pul transferləri üzrə yeniliklər tətbiq edilir\n\nBugündən etibarən ölkəmizdə rəqəmsal pul köçürmələri üzrə yeni limit qüvvəyə minir. Azərbaycan miqyasında vətəndaşların aylıq elektron pul ötürmələrinin ümumi dəyəri 50 min manatı aşdıqda, həmin ayın sonuna qədər icra olunan hər növbəti əməliyyat barədə Maliyyə Monitorinqi Xidməti məlumatlandırılacaq. Açıqlanan detallara əsasən, yenilənmiş tənzimləmələrə görə, tək bir əməliyyat çərçivəsində 20 min manat və ya daha çox məbləğdə rəqəmsal pul köçürmələri də adıçəkilən quruma təqdim edilməlidir. Sözügedən öhdəlik hesablararası, hesabsız və fərqli ödəniş vasitələri vasitəsilə reallaşdırılan köçürmələrə də şamil olunur. Xatırladaq ki, hər ay üçün müəyyənləşdirilən 50 min manatlıq bu məhdudiyyət hüquqi şəxs statusu almadan sahibkarlıqla məşğul olan fərdi şəxslərə şamil olunmur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #pulköçürməsi #MaliyyəMonitorinqi #bank",
+  "caption": "Ölkəmizdə pul transferləri üzrə yeniliklər tətbiq edilir\n\nBugündən etibarən ölkəmizdə rəqəmsal pul köçürmələri üzrə yeni limit qüvvəyə minir. Azərbaycan miqyasında vətəndaşların aylıq elektron pul ötürmələrinin ümumi dəyəri 50 min manatı aşdıqda, həmin ayın sonuna qədər icra olunan hər növbəti əməliyyat barədə Maliyyə Monitorinqi Xidməti məlumatlandırılacaq. Açıqlanan detallara əsasən, yenilənmiş tənzimləmələrə görə, tək bir əməliyyat çərçivəsində 20 min manat və ya daha çox məbləğdə rəqəmsal pul köçürmələri də adıçəkilən quruma təqdim edilməlidir. Sözügedən öhdəlik hesablararası, hesabsız və fərqli ödəniş vasitələri vasitəsilə reallaşdırılan köçürmələrə də şamil olunur. Xatırladaq ki, hər ay üçün müəyyənləşdirilən 50 min manatlıq bu məhdudiyyət hüquqi şəxs statusu almadan sahibkarlıqla məşğul olan fərdi şəxslərə şamil olunmur.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1077\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #pulköçürməsi #MaliyyəMonitorinqi #bank",
   "tg_caption": "Bugündən etibarən ölkəmizdə rəqəmsal pul köçürmələri üzrə yeni limit qüvvəyə minir. Azərbaycan miqyasında vətəndaşların aylıq elektron pul ötürmələrinin ümumi dəyəri 50 min manatı aşdıqda, həmin ayın sonuna qədər icra olunan hər növbəti əməliyyat barədə Maliyyə Monitorinqi Xidməti məlumatlandırılacaq. Açıqlanan detallara əsasən, yenilənmiş tənzimləmələrə görə, tək bir əməliyyat çərçivəsində 20 min manat və ya daha çox məbləğdə rəqəmsal pul köçürmələri də adıçəkilən quruma təqdim edilməlidir. Sözügedən öhdəlik hesablararası, hesabsız və fərqli ödəniş vasitələri vasitəsilə reallaşdırılan köçürmələrə də şamil olunur. Xatırladaq ki, hər ay üçün müəyyənləşdirilən 50 min manatlıq bu məhdudiyyət hüquqi şəxs statusu almadan sahibkarlıqla məşğul olan fərdi şəxslərə şamil olunmur.",
   "custom_source": "Mənbə: Oxu.Az",
   "show_source": false,
@@ -11374,11 +11374,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-144627-u-2e7fc7ee-r.jpg"
+  "cover": "20270101-144627-u-2e7fc7ee-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1077",
+  "published_at": "2027-01-01T10:52:12.404402+00:00",
+  "instagram_id": "17987131260152386",
+  "permalink": "https://www.instagram.com/reel/DhpoSvMJX74/"
  },
  {
   "created": "2027-01-01T10:48:19.512448+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Ölkəmizdə pul transferləri üzrə yeniliklər tətbiq edilir",
   "summary": "Respublikamızda əhalinin rəqəmsal pul köçürmələri baxımından yeni məhdudiyyətlər müəyyənləşdirilib. Həmçinin ay ərzində 50 min manatı, təkrarən isə hər hansı bir əməliyyat üzrə 20 min manatı aşan köçürmələr barəsində Maliyyə Monitorinqi Xidməti xəbərdar ediləcək.",
@@ -11398,6 +11403,10 @@
   "src_name": "Oxu.Az",
   "id": "20270101-144627-u-2e7fc7ee-r-st",
   "kind": "story",
-  "image": "posts/20270101-144627-u-2e7fc7ee-r-st.jpg"
+  "image": "posts/20270101-144627-u-2e7fc7ee-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T10:52:21.813806+00:00",
+  "instagram_id": "18071448599790370",
+  "permalink": ""
  }
 ]
