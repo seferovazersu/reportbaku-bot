@@ -238,10 +238,8 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -14982,20 +14980,15 @@
   "id": "20270102-004048-u-c528d537",
   "kind": "news",
   "created": "2027-01-01T20:40:48.762347+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "Blogger Arife necə ariqladığındar danişib",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIlpms4D0xZZaUNFTYitw0sPiB4baqZAAJ3tAACxcTBSYRWJJVLCXFmPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Blogger Arife necə ariqladığındar danişib",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "summary": "Blogger Arife necə ariqladığındar danişib",
+  "caption_text": "Blogger Arife necə ariqladığındar danişib",
+  "voiceover": "Blogger Arife necə ariqladığındar danişib",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
@@ -15016,13 +15009,75 @@
   "acc_asked": true,
   "account": "bz",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "Blogger Arife necə ariqladığındar danişib",
+  "hook": "Blogger Arife necə ariqladığındar danişib",
   "text_mode": "own",
   "manual_reel_choice": true,
   "want_post": false,
   "want_reel": true,
   "build_mode": "orig",
-  "original_audio": true
+  "original_audio": true,
+  "custom_source": "",
+  "preserve_text": false,
+  "mood": "neytral",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T20:44:55.434757+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Blogger Arife necə ariqladığındar danişib",
+  "summary": "Blogger Arife necə ariqladığındar danişib",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Blogger Arife necə ariqladığındar danişib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Blogger Arife necə ariqladığındar danişib",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-004048-u-c528d537-r",
+  "kind": "reel",
+  "video": "20270102-004048-u-c528d537-r.mp4",
+  "voiceover": "Blogger Arife necə ariqladığındar danişib",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIlpms4D0xZZaUNFTYitw0sPiB4baqZAAJ3tAACxcTBSYRWJJVLCXFmPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20270102-004048-u-c528d537-r.jpg"
+ },
+ {
+  "created": "2027-01-01T20:44:55.434757+00:00",
+  "category": "CƏMİYYƏT",
+  "headline": "Blogger Arife necə ariqladığındar danişib",
+  "summary": "Blogger Arife necə ariqladığındar danişib",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Blogger Arife necə ariqladığındar danişib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "Blogger Arife necə ariqladığındar danişib",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-004048-u-c528d537-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270102-004048-u-c528d537-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
