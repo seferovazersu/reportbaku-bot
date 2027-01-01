@@ -12143,9 +12143,12 @@
    43622011,
    43622012,
    43622021,
-   43622022
+   43622022,
+   43622024,
+   43622025,
+   43622026
   ],
-  "created": "2027-01-01T16:42:56.484552+00:00"
+  "created": "2027-01-01T16:53:53.759749+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13087,6 +13090,108 @@
   ],
   "manual_card_phase": "account",
   "manual_card_key": "ece56205b41e47d320b966723cb527aef0a88cde61e069ea3bd5e784f7f72e90",
+  "acc_asked": true
+ },
+ {
+  "id": "20270101-205352-u-d8a74655",
+  "kind": "news",
+  "created": "2027-01-01T16:53:52.668465+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal olunan çipslərə və şirin qazlı içkilərə əlavə vergi tətbiq edilir.\n\n▪️ 1 litr şirin qazlı içkiyə – 10 qəpik\n▪️ 1 kiloqram çipsə – 1 manat\n\nBu vergi istehsalçılardan tutulacaq. Nəticədə mağazalarda həmin məhsulların qiyməti arta bilər.\n\nHələlik satış qiymətlərinin nə qədər artacağı açıqlanmayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlDms32M826Eu_INouy1_Ocich1Ea1AALBJ2sbxcTBSXQtPdjIhYpXAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal o",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal olunan çipslərə və şirin qazlı ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9489,
+  "manual_card_ids": [
+   9489
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "19647a442a901ecaf362e8724b69fc38564d8310f0906db72d78aad57d6ea557",
+  "acc_asked": true
+ },
+ {
+  "id": "20270101-205353-u-89d15735",
+  "kind": "news",
+  "created": "2027-01-01T16:53:53.231015+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün ərizə verən şəxslər 25 manat dövlət rüsumu ödəyəcəklər.\n\nPul və ya əmlakla bağlı məhkəmə qərarından şikayət edən şəxslər isə qərarın etiraz etdikləri hissəsinə uyğun ilkin dövlət rüsumunun yarısını ödəyəcəklər.\n\nYeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlD2s32Npu1OJhUSO7S5HipKh4IhNDAALCJ2sbxcTBSYkMXMnbeuisAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün əri",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün ərizə verən şəxslər 25 manat dövl",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9490,
+  "manual_card_ids": [
+   9490
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "36c012ce89e05a559393c9f7aeb2689e7aa91ea037719a6f57f11b80bc665a5a",
+  "acc_asked": true
+ },
+ {
+  "id": "20270101-205353-u-69cf34ac",
+  "kind": "news",
+  "created": "2027-01-01T16:53:53.759552+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmir yolu marşrutu üzrə qatarların gediş haqqı dəyişəcək.\n\n📌 Minimum gediş haqqı:\n▪️ Əvvəlki qiymət – 40 qəpik\n▪️ Yeni qiymət – 50 qəpik\n\nDigər məsafələr üzrə də bilet qiymətləri dəyişəcək. Gediş haqqı əvvəlki qaydada sərnişinin getdiyi məsafəyə uyğun hesablanacaq.\n\nAzərbaycan Dəmir Yolları qiymət artımını elektrik enerjisi, yanacaq, qatarların texniki xidməti və dəmir yollarının saxlanılması xərclərinin artması ilə əlaqələndirib.\n\nYeni qiymətlər 2027-ci il yanvarın 5-dən qüvvəyə minəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlEGs32RD_Zg_RZRtWSaN-kKIRLuVGAALEJ2sbxcTBSXoP2KYXUJNOAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmir yolu marşrutu üzrə qatarları",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9491,
+  "manual_card_ids": [
+   9491
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "51f1858cc3f4d3d4ae57712234daee482efe1a2aa50351d1c195ba95821c4e94",
   "acc_asked": true
  }
 ]
