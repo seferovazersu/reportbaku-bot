@@ -10971,10 +10971,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9253,
+  "card_id": 9254,
   "manual_card_ids": [
-   9253
+   9253,
+   9254
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
