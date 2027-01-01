@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -12091,34 +12093,30 @@
    43621934,
    43621935,
    43621936,
-   43621937
+   43621937,
+   43621938
   ],
-  "created": "2027-01-01T13:24:03.940882+00:00"
+  "created": "2027-01-01T13:24:28.862360+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
   "kind": "news",
   "created": "2027-01-01T13:22:35.283982+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIkrGs3qEGv0jh3axn2i0Qbi5EMj6rrAAJNJWsbQpbASRUUcbMgMfRnAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
-  "category": "CƏMİYYƏT",
-  "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rə",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
+  "summary": "Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.",
+  "caption_text": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
+  "voiceover": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib. Belə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti ",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9392,
@@ -12133,9 +12131,74 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
+  "hook": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "mood": "neytral",
+  "manual_exact_fallback": true,
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T13:24:39.487480+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
+  "summary": "Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\n\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
+  "tg_caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-172235-u-05496918-r",
+  "kind": "reel",
+  "video": "20270101-172235-u-05496918-r.mp4",
+  "voiceover": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib. Belə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkrGs3qEGv0jh3axn2i0Qbi5EMj6rrAAJNJWsbQpbASRUUcbMgMfRnAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-172235-u-05496918-r.jpg"
+ },
+ {
+  "created": "2027-01-01T13:24:39.487480+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu",
+  "summary": "Bu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır. Oxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\n\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
+  "tg_caption": "Azərbaycanda yaşamaq üçün aylıq 6500 manat gəlir tələbi qoyuldu\nBu gündən Azərbaycanda \"rəqəmsal səyyah\" kimi müvəqqəti yaşamaq üçün icazə almaq istəyən əcnəbilərin və vətəndaşlığı olmayan şəxslərin aylıq orta gəliri azı 6 500 manat olmalıdır.\n\nOxu Az-ın məlumatına görə, bununla bağlı Miqrasiya Məcəlləsinə edilən dəyişikliklər qüvvəyə minib.\n\nBelə ki, məcəlləyə ilk dəfə \"rəqəmsal səyyah\" anlayışı daxil edilib.\n\nQanunvericiliyə əsasən, rəqəmsal texnologiyalar, süni intellekt texnologiyaları, kibertəhlükəsizlik və innovasiya sahələrində informasiya və kommunikasiya texnologiyaları vasitəsilə məsafədən işləyən, gəlirini xarici mənbələrdən əldə edən əcnəbilər və vətəndaşlığı olmayan şəxslər rəqəmsal səyyah hesab edilirlər.\n\nHəmin şəxslər Azərbaycanda müvəqqəti yaşamaq üçün icazə alarkən son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlirin minimum aylıq əməkhaqqının 13 mislindən az olmadığını təsdiqləməlidirlər.\n\nNəzərə alsaq ki, bu gündən Azərbaycanda minimum aylıq əməkhaqqı 500 manata yüksəldilib, həmin şəxslərin ortaaylıq sabit gəliri azı 6 500 manat təşkil etməlidir.\n\nBununla yanaşı, rəqəmsal səyyahlar fəaliyyətlərini və gəlirlərini təsdiq edən, apostil edilmiş və ya leqallaşdırılmış sənədlərin surətlərini təqdim etməlidirlər.\n\nÖlkədə müvəqqəti və ya daimi yaşamaq üçün bu əsasla icazə almaq istəyən şəxslərin vergi orqanında uçota alınması və texnologiyalar parkının rezidenti kimi müvafiq sahələrdə fəaliyyət göstərməsi də tələb olunur.\n\nRəqəmsal səyyahlara Azərbaycanda müvəqqəti yaşamaq üçün icazə üç ildən artıq olmamaqla veriləcək.\n\nMüvafiq əsas olduqda bu müddət hər dəfə üç ildən çox olmamaq şərtilə uzadıla biləcək.\n\nDaimi yaşamaq üçün müraciət edən rəqəmsal səyyahların son altı ay ərzində xarici mənbələrdən əldə etdikləri ortaaylıq sabit gəlir minimum əməkhaqqının 26 mislindən, yəni 13 min manatdan az olmamalıdır.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-172235-u-05496918-r-st",
+  "kind": "story",
+  "image": "posts/20270101-172235-u-05496918-r-st.jpg"
  }
 ]
