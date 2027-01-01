@@ -12227,9 +12227,11 @@
    43622122,
    43622123,
    43622124,
-   43622125
+   43622125,
+   43622126,
+   43622127
   ],
-  "created": "2027-01-01T19:48:09.157561+00:00"
+  "created": "2027-01-01T19:48:25.954492+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14331,31 +14333,30 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9591,
+  "card_id": 9593,
   "manual_card_ids": [
    9589,
-   9591
+   9591,
+   9593
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "fbf55b176818e96a6d86b39d396709461bea7adf8dd18f14deeac1174db20648",
+  "manual_card_phase": "format",
+  "manual_card_key": "6b0b8b8e327e8574020f91ddf0ddd0366ab6368bf4a8a769e5f85ca6d9d34f37",
   "card_sent": true,
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "id": "20270101-234807-u-f83cd4ec",
   "kind": "news",
   "created": "2027-01-01T19:48:07.201955+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": true,
   "raw_text": "",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIldms4AvL8-EcwdbeNj9Lv2t5WlG_hAAKyKGsbxcTBSdA-PUSHqG5yAQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "",
   "summary": "",
