@@ -12300,9 +12300,11 @@
    43622197,
    43622198,
    43622199,
-   43622200
+   43622200,
+   43622201,
+   43622202
   ],
-  "created": "2027-01-01T22:37:29.665586+00:00"
+  "created": "2027-01-01T22:37:44.293032+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15361,19 +15363,48 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9669,
+  "card_id": 9671,
   "manual_card_ids": [
    9667,
    9668,
-   9669
+   9669,
+   9671
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "58b028684bc13ba5208d9410fcfe4271b5a4dba3673fc6b1ed6643376bd44a83",
+  "manual_card_phase": "reel",
+  "manual_card_key": "8b65ee11afe39375cebc50ed6dc0cc731ba3f2e074e615194796f52c3836e60b",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
+ },
+ {
+  "id": "20270102-023742-u-53283d84",
+  "kind": "news",
+  "created": "2027-01-01T22:37:42.764233+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlxms4KqwZrgyZyNTiQgNLG2wkI4PQAAJ7KWsbxcTBSZsD0l-4FFSmAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
