@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 3,
+  "by": {
+   "reel": 3
+  },
   "limit": 30
  },
  {
@@ -14389,22 +14391,25 @@
   "id": "20270101-234852-u-a4891842",
   "kind": "news",
   "created": "2027-01-01T19:48:52.201733+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIldms4AvL8-EcwdbeNj9Lv2t5WlG_hAAKyKGsbxcTBSdA-PUSHqG5yAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Büdcədən maliyyələşən qurumların maaşları 25 faiz artırılır",
+  "summary": "Yanvarın 1-dən dövlət büdcəsindən maliyyələşən bir sıra təşkilatların rəhbər və digər işçilərinin aylıq vəzifə maaşları orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələri əhatə edir. Yeni maaşların konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "caption_text": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "voiceover": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv və maliyyə sahələrindəki qurumları əhatə edir. Yeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "hashtags": [
+   "#büdcə",
+   "#maaş",
+   "#artım",
+   "#iqtisadiyyat"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "maaşları",
+   "25 faiz"
+  ],
   "source_note": "",
   "source_title": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən ort",
   "link": "",
@@ -14423,12 +14428,73 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
   "hook": "",
   "text_mode": "own",
   "manual_reel_choice": true,
   "want_post": false,
   "want_reel": true,
-  "build_mode": null
+  "build_mode": null,
+  "preserve_text": true,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T19:55:20.962143+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Büdcədən maliyyələşən qurumların maaşları 25 faiz artırılır",
+  "summary": "Yanvarın 1-dən dövlət büdcəsindən maliyyələşən bir sıra təşkilatların rəhbər və digər işçilərinin aylıq vəzifə maaşları orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələri əhatə edir. Yeni maaşların konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #büdcə #maaş #artım",
+  "tg_caption": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-234852-u-a4891842-r",
+  "kind": "reel",
+  "video": "20270101-234852-u-a4891842-r.mp4",
+  "voiceover": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv və maliyyə sahələrindəki qurumları əhatə edir. Yeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIldms4AvL8-EcwdbeNj9Lv2t5WlG_hAAKyKGsbxcTBSdA-PUSHqG5yAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-234852-u-a4891842-r.jpg"
+ },
+ {
+  "created": "2027-01-01T19:55:20.962143+00:00",
+  "category": "İQTİSADİYYAT",
+  "headline": "Büdcədən maliyyələşən qurumların maaşları 25 faiz artırılır",
+  "summary": "Yanvarın 1-dən dövlət büdcəsindən maliyyələşən bir sıra təşkilatların rəhbər və digər işçilərinin aylıq vəzifə maaşları orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələri əhatə edir. Yeni maaşların konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #büdcə #maaş #artım",
+  "tg_caption": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-234852-u-a4891842-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-234852-u-a4891842-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
