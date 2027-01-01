@@ -238,10 +238,8 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -15400,22 +15398,25 @@
   "id": "20270102-023742-u-53283d84",
   "kind": "news",
   "created": "2027-01-01T22:37:42.764233+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlxms4KqwZrgyZyNTiQgNLG2wkI4PQAAJ7KWsbxcTBSZsD0l-4FFSmAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
+  "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
+  "caption_text": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
+  "voiceover": "Qazaxıstanda 2027-ci il Ümumxalq Quruculuq İli elan edilib. Sərəncama əsasən, bu təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib. Hökumətə zəruri tədbirlər görmək tapşırılıb.",
+  "hashtags": [
+   "#Qazaxıstan",
+   "#Tokayev",
+   "#Siyasət",
+   "#Xəbərlər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Tokayev",
+   "Qazaxıstanda"
+  ],
   "source_note": "",
   "source_title": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, ",
   "link": "",
@@ -15433,11 +15434,14 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
   "hook": "",
   "text_mode": "own",
   "want_post": true,
-  "want_reel": false
+  "want_reel": false,
+  "preserve_text": true,
+  "custom_source": "",
+  "generated_source_line": ""
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
@@ -15500,5 +15504,53 @@
   "published_at": "2027-01-01T22:39:42.409931+00:00",
   "instagram_id": "18205951264385885",
   "permalink": ""
+ },
+ {
+  "created": "2027-01-01T22:40:41.874127+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
+  "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Qazaxıstan #Tokayev #Xəbərlər",
+  "tg_caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-023742-u-53283d84-p",
+  "kind": "post",
+  "image": "posts/20270102-023742-u-53283d84-p.jpg"
+ },
+ {
+  "created": "2027-01-01T22:40:41.874127+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
+  "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #Qazaxıstan #Tokayev #Xəbərlər",
+  "tg_caption": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-023742-u-53283d84-s",
+  "kind": "story",
+  "image": "posts/20270102-023742-u-53283d84-s.jpg"
  }
 ]
