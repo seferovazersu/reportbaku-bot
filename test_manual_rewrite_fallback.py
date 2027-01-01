@@ -32,7 +32,7 @@ class ManualRewriteTests(unittest.TestCase):
         self.assertEqual(t,strip_news_credit(t))
 
     def test_rejected_rewrite_preview_both_accounts(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'), patch.object(F,'notify') as notify, patch.object(F,'tg_post'), patch.object(F,'make_post',side_effect=lambda *a,**k:Path(a[4]).write_bytes(b'photo')), patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')), patch('process_news.rewrite_full',side_effect=RewriteError('API test')):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'), patch.object(F,'notify') as notify, patch.object(F,'tg_post') as sent, patch.object(F,'make_post',side_effect=lambda *a,**k:Path(a[4]).write_bytes(b'photo')), patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')), patch('process_news.rewrite_full',side_effect=RewriteError('API test')):
             for account, mode in [('rb','own'),('bz','ocr')]:
                 e=self.entry(mode,account); pending=[]
                 F.build_for(e,pending)
@@ -48,7 +48,8 @@ class ManualRewriteTests(unittest.TestCase):
                 self.assertEqual(post['headline'],'Şəhərdə avtobus qəzaya uğrayıb')
                 self.assertIn('Haber Global xəbərinə istinadən',apply_citation(post['caption'],post,True))
                 self.assertEqual(e['status'],'built')
-            self.assertTrue(any('AI redaktəsi alınmadı' in x.args[0] for x in notify.call_args_list))
+            self.assertFalse(any('AI redaktəsi' in x.args[0] for x in notify.call_args_list))
+            self.assertTrue(any('Təsdiqlədiyiniz mətn istifadə olundu' in x.args[1].get('caption','') for x in sent.call_args_list))
 
     def test_nonmanual_still_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'),patch('process_news.rewrite_full',side_effect=RewriteError('rejected')):

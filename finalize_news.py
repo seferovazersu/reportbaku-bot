@@ -16,6 +16,7 @@ import sys
 import time
 import tempfile
 import copy
+import hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -27,7 +28,7 @@ from smart_design import (place_photo, load_photo, video_size, reel_area, contai
 from build_video import make_video, make_cover_image, VW, VH
 from story_news import make_story_image
 from build_posts import build_caption, cleanup
-from editorial_text import source_name, strip_news_credit, remove_heading, citation_line
+from editorial_text import source_name, strip_news_credit, remove_heading, citation_line, store_source, source_label
 from trend_cards import credit as trend_credit
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
 
@@ -269,10 +270,19 @@ def fill_from_text(e):
     item = {"source": "ReportBaku (öz məlumatımız)", "title": raw.split("\n")[0][:120], "link": ""}
     if e.get("manual_text_flow"):
         item["editorial_brand"]="BakuZoom" if e.get("account")=="bz" else "ReportBaku"
+        if e.get("text_mode") in ("own", "ocr") and not e.get("viewer_source") and not e.get("trend_source"):
+            item["manual_review"] = True
+            raw = strip_news_credit(raw)
+            if source_label(e):
+                item["source"] = source_label(e)
     try:
         res = ask_gemini(item, raw, [])
     except Exception:
         res = None
+    if item.get("manual_review"):
+        # Reuse only a fresh result from this exact input, never a stale draft.
+        e["_manual_ai_result"] = "ok" if res and not res.get("skip") else "unavailable"
+        e["_manual_ai_error"] = item.get("manual_error", "initial_unavailable")
     if not res or res.get("skip"):
         if re.search(r"[\u0400-\u04FF]|\b(the|and|is|are|was|were|that|with|from|have|has)\b", raw, re.IGNORECASE):
             raise RuntimeError("Mətn xarici dildədir və tərcümə alınmadı. Azərbaycanca yazın və ya yenidən göndərin.")
@@ -394,6 +404,10 @@ def build_for(e, pending):
     _bzc = bz_category(str(e.get("category", "")).upper(), e.get("headline", "") + " " + e.get("summary", ""))
     if _bzc:
         e["category"] = _bzc
+    if e.get("custom"):
+        store_source(e, e.get("raw_text", ""))
+    e.pop("_manual_ai_result", None)
+    e.pop("_manual_ai_error", None)
     download_media(e)
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):
@@ -421,9 +435,7 @@ def build_for(e, pending):
     POSTS_DIR.mkdir(exist_ok=True)
     VIDEOS_DIR.mkdir(exist_ok=True)
     if e.get("custom") and not e.get("trend_source") and not e.get("viewer_source"):
-        name = source_name(e.get("raw_text", ""))
-        if name and not e.get("source_note"):
-            e["source_note"] = "Mənbə: " + name
+        store_source(e, e.get("raw_text", ""))
         e["custom_source"] = e.get("source_note", "")
     from trend_cards import credit
     viewer_credit = credit(e)
@@ -434,7 +446,7 @@ def build_for(e, pending):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
     if e.get("custom") and not e.get("trend_source"):
-        from process_news import rewrite_full, is_official_news, RewriteError
+        from process_news import rewrite_full, is_official_news, RewriteError, rewrite_rejection
         raw = e.get("raw_text", "").strip()
         e["preserve_text"] = bool(e.get("preserve_text") or is_official_news(e, raw))
         if e.get("viewer_source"):
@@ -450,28 +462,54 @@ def build_for(e, pending):
             short_manual = (e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr")
                             and 8 <= len(raw) <= 140 and len(raw.splitlines()) == 1
                             and len(re.split(r"(?<=[.!?])\s+", raw)) == 1)
+            manual = e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr") and not e.get("viewer_source")
+            edit_key = hashlib.sha256((str(e.get("account")) + "\n" + raw).encode()).hexdigest() if manual else ""
+            cached = bool(edit_key and e.get("manual_edit_key") == edit_key and e.get("caption_text"))
             try:
-                if short_manual:
+                if cached:
+                    full = e["caption_text"]
+                    print("  Manual AI: reuse previous text for same draft/audio choice.")
+                elif short_manual:
                     full = _manual_exact_fields(e, raw, fallback=False)
                 else:
-                    full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
+                    candidate = strip_news_credit(e.get("caption_text", ""))
+                    fresh = e.get("_manual_ai_result")
+                    reason = rewrite_rejection(raw, candidate) if fresh == "ok" else ""
+                    if fresh == "ok" and not reason:
+                        full = candidate
+                        print("  Manual AI: first validated caption reused.")
+                    elif fresh == "unavailable":
+                        raise RewriteError("Initial AI unavailable", e.get("_manual_ai_error", "initial_unavailable"))
+                    else:
+                        if fresh == "ok":
+                            print("  Manual AI: first caption rejected:", reason)
+                        full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
                 full = strip_news_credit(full)
                 if not short_manual:
                     full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
-                e.pop("manual_exact_fallback", None)
-            except RewriteError:
-                # Only explicitly reviewed manual text is eligible; automated,
-                # viewer, and trend flows retain their existing safety rules.
+                if not cached:
+                    e.pop("manual_exact_fallback", None)
+                    e.pop("manual_ai_reason", None)
+            except RewriteError as ex:
+                # Explicitly reviewed manual text only. No generated facts are used.
                 if not (e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr") and raw):
                     raise
+                reason = getattr(ex, "reason", "unknown")
                 full = _manual_exact_fields(e, raw)
-                notify("⚠️ AI redaktəsi alınmadı. Təsdiqlədiyiniz mətnlə önizləmə hazırlanır. "
-                       "Yayımdan əvvəl mətnin düzgünlüyünü, mənbəni və yayım hüququnu yoxlayın.")
+                e["manual_ai_reason"] = reason
+                print("  Manual AI fallback:", reason)
+                # One status on the preview, not a second interrupting Telegram message.
+            finally:
+                e.pop("_manual_ai_result", None)
             if not full:
                 raise RuntimeError("Redaktə olunmuş mətn boşdur. Xəbəri yenidən göndərin.")
             e["caption_text"] = e["tg_caption"] = full
+            if edit_key:
+                e["manual_edit_key"] = edit_key
             for field in ("headline", "summary", "hook", "voiceover"):
                 if e.get(field): e[field] = strip_news_credit(e[field])
+    e.pop("_manual_ai_result", None)
+    e.pop("_manual_ai_error", None)
     e["generated_source_line"] = citation_line(e)
     no_brand=president_entry(e)
     no_watermark=official_entry(e)
@@ -483,23 +521,21 @@ def build_for(e, pending):
                         "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
     warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
     if e.get("manual_exact_fallback"):
-        warn += "⚠️ AI redaktəsi alınmadı: təsdiqlədiyiniz mətn istifadə olundu.\n\n"
+        reason = e.get("manual_ai_reason", "")
+        details = {"http_429": "AI sorğu limiti", "http_401": "AI giriş xətası", "http_403": "AI giriş xətası",
+                   "connection": "AI bağlantısı", "initial_unavailable": "İlk AI cavabı alınmadı",
+                   "unchanged": "AI mətni dəyişmədi", "shortened": "AI mətni qısaltdı",
+                   "numbers": "AI rəqəmləri dəyişdi", "quotes": "AI sitatı dəyişdi"}
+        why = details.get(reason, "AI redaktəsi yoxlamadan keçmədi")
+        warn += "⚠️ " + why + ". Təsdiqlədiyiniz mətn istifadə olundu. Yayımdan əvvəl yoxlayın.\n\n"
     if e.get("manual_text_flow"):
+        warn += ("📎 Mənbə aşkarlandı: " + source_label(e) if source_label(e) else "📎 Mənbə aşkar edilmədi") + "\n\n"
         warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
     if e.get("want_post", True):
         # --- 1) şəkil postu (və ya karusel: birinci slayd + sizin bütün şəkil/videolarınız) ---
         img_path = POSTS_DIR / (base + "-p.jpg")
         make_post(photo, e["category"], e["headline"], e["summary"], str(img_path), variant=variant,
                   highlight=e.get("highlight", []), source_note=viewer_credit, no_brand=no_brand, no_watermark=no_watermark)
-        entry_common = {"created": datetime.now(timezone.utc).isoformat(), "status": "pending",
-                        "category": e["category"], "headline": e["headline"], "summary": e["summary"], "president_brandless": no_brand, "no_watermark": no_watermark,
-                        "source_note": e.get("source_note", ""), "link": e.get("link", ""),
-                        "sensitive": e["sensitive"], "caption": caption, "tg_caption": e.get("tg_caption", ""), "custom_source": e.get("custom_source", ""), "show_source": bool(e.get("show_source")), "preserve_text": bool(e.get("preserve_text")), "generated_source_line": e.get("generated_source_line", ""), "account": e.get("account", ""),  "viewer_source": bool(e.get("viewer_source")), **({"trend_source": True, "trend_links": e.get("trend_links", []), **({"trend_expanded": True} if e.get("trend_expanded") else {})} if e.get("trend_source") else {}), "src_name": (e.get("source_note") or e.get("custom_source") or "").replace("Mənbə:", "").strip()}
-        warn = "⚠️ HƏSSAS MÖVZU: paylaşmazdan əvvəl yoxlayın\n\n" if e["sensitive"] else ""
-        if e.get("manual_exact_fallback"):
-            warn += "⚠️ AI redaktəsi alınmadı: təsdiqlədiyiniz mətn istifadə olundu.\n\n"
-        if e.get("manual_text_flow"):
-            warn=("🏷 BakuZoom\n" if e.get("account")=="bz" else "🏷 ReportBaku\n")+warn
         extra_photos = [] if e.get("combine") else (photos[1:] if photos else [])
         items = [{"type": "image", "path": str(img_path).replace("\\", "/")}]
         for n, ph in enumerate(extra_photos, 2):
@@ -652,6 +688,7 @@ def build_for(e, pending):
     if e.get("manual_text_flow") and e.get("status")=="awaiting_media":
         return
     e["status"] = "built"
+    e.pop("manual_edit_key", None)
     e["raw_text"] = ""          # repo açıqdır: göndərdiyiniz xam mətn və fayl yolları saxlanılmır
     e["media"] = []
 
@@ -822,6 +859,8 @@ def read_media_draft(e):
             m.pop("overlay_status",None)
         raw=recognize(e.get("media",[]))
         e["raw_text"]=raw
+        e.pop("manual_edit_key", None)
+        store_source(e, raw)
         e["headline"]=raw.splitlines()[0][:90]
         for field in ("summary","caption_text","tg_caption","voiceover","hook"):
             e[field]=""

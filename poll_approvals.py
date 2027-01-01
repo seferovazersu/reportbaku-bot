@@ -18,7 +18,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from editorial_text import strip_news_credit, apply_citation, citation_line
+from editorial_text import strip_news_credit, apply_citation, citation_line, source_label, store_source, clean_source_name
 from media_text import manual_mode_rows, remember_card, matches_card
 from news_bridge import (VIEWER_SOURCE, BridgeError, decode as decode_bridge,
                          from_expected_bot, transfer_media)
@@ -311,13 +311,15 @@ def new_custom_entry(text):
 
 def _new_custom_entry_base(text):
     now = datetime.now(timezone.utc)
-    return {
+    entry = {
         "id": (now + timedelta(hours=4)).strftime("%Y%m%d-%H%M%S") + "-u",
         "kind": "news", "created": now.isoformat(), "status": "awaiting_media", "custom": True,
         "raw_text": text[:4000], "media": [], "category": "CƏMİYYƏT", "headline": text[:90],
         "summary": "", "caption_text": "", "voiceover": "", "hashtags": [], "highlight": [],
         "source_note": "", "source_title": text[:120], "link": "", "sensitive": False,
     }
+    store_source(entry, text)
+    return entry
 
 
 def manual_entry(text):
@@ -331,7 +333,9 @@ def manual_entry(text):
 
 def set_manual_text(e,text):
     text, forced=split_target(text)
+    store_source(e, text)
     e["raw_text"]=text[:4000]
+    e.pop("manual_edit_key",None)
     e["headline"]=text[:90]
     for k in ("summary","caption_text","tg_caption","voiceover","hook"):
         e[k]=""
@@ -442,6 +446,20 @@ def handle_message(m, pending, by_id, touched):
             return
     media = message_media(m)
     text = (m.get("caption") or m.get("text") or "").strip()
+    reply_id = (m.get("reply_to_message") or {}).get("message_id")
+    if not media and reply_id:
+        target = next((p for p in pending if p.get("source_request_id") == reply_id
+                       and p.get("status") in ("pending", "scheduled")), None)
+        if target:
+            name = clean_source_name(re.sub(r"^\s*Mənbə\s*:\s*", "", text, flags=re.I))
+            if not name or len(text) > 180 or "\n" in name:
+                notify("Mənbənin yalnız adını və ya linkini həmin mesaja Reply ilə yazın.")
+                return
+            target.update(src_name=name, source_note="Mənbə: "+name, custom_source="Mənbə: "+name)
+            target.pop("source_request_id", None)
+            save(pending)
+            notify("📎 Mənbə saxlanıldı: "+name+"\nİndi əvvəlki önizləmədə Mənbə ilə paylaş düyməsini yenidən seçin.")
+            return
     if media and m.get("reply_to_message"):
         rid_card = (m.get("reply_to_message") or {}).get("message_id")
         busy = next((x for x in pending if x.get("kind") == "news" and matches_card(x,rid_card)
@@ -462,7 +480,11 @@ def handle_message(m, pending, by_id, touched):
             if target:
                 if len(text)<8:
                     notify("ℹ️ Xəbər mətnini aydın yazın (ən azı 8 simvol).");return
-                set_manual_text(target,text)
+                if re.fullmatch(r"(?i)Mənbə\s*:[^\n]+", text) and target.get("raw_text"):
+                    store_source(target, text)
+                    target["card_sent"] = False
+                else:
+                    set_manual_text(target,text)
                 touched.setdefault("entries",{})[target["id"]]=target
                 touched["current"]=target
                 return
@@ -587,12 +609,12 @@ def send_manual_card(e, phase, text, rows):
 
 
 def manual_reel_card(e):
-    src = "ON" if e.get("show_source") else "OFF"
+    src = source_label(e) or "aşkar edilmədi"
     rows = [[{"text": label, "callback_data": action + ":" + e["id"]}]
             for label, action in (("🗣 Diktor", "rmdiktor"), ("🔊 Orijinal səs", "rmorig"),
                                   ("🎬 Diktor girişi + orijinal", "rmintro"), ("🔉 Zəif orijinal + diktor", "rmmix"),
                                   ("↩️ Format seç", "backformat"), ("❌ Ləğv et", "del"))]
-    text = "🎬 Reels necə paylaşılsın?\nXəbər: %s\nMənbə: %s" % (e["headline"][:120], src)
+    text = "🎬 Reels necə paylaşılsın?\nXəbər: %s\nMənbə: %s\nMənbəli paylaşımı önizləmədə seçin." % (e["headline"][:120], src)
     return send_manual_card(e, "reel", text, rows)
 
 
@@ -665,6 +687,8 @@ def send_touch_messages(touched):
                 elif e.get("raw_text"):
                     rows=kb_rows(e["id"],sum(m["type"]=="video" for m in e["media"]),sum(m["type"]=="photo" for m in e["media"]))
                     label=("📝 Mətn hazırdır. (%d media)\n"%n)+e["raw_text"][:3400]+ "\n\nFormatı seçin. Düzəliş üçün bu karta Reply ilə mətn göndərin."
+                    if source_label(e):
+                        label += "\n📎 Mənbə: " + source_label(e)
                 else:
                     rows=manual_mode_rows(e["id"])
                     label="Əvvəl görüntü və ya mətn göndərin."
@@ -956,7 +980,12 @@ def publish_telegram_channel(post):
     else:
         line = citation_line(post)
         cap = "\n\n".join(p for p in (cap, line) if p)
-    cap, rest = split_long(cap, 1000)
+    line = citation_line(post) if not (post.get("viewer_source") or post.get("trend_source")) else ""
+    if len(cap) > 1000 and line and cap.endswith("\n\n"+line):
+        cap, rest = split_long(cap[:-len(line)-2], 970-len(line))
+        cap += "\n\n" + line
+    else:
+        cap, rest = split_long(cap, 1000)
     if rest:
         cap = cap + "\n\n(davamı aşağıda 👇)"
     msg_id = None
@@ -1124,8 +1153,12 @@ def run_publish(post, kind, pending, msg, channel=True):
                 post["caption"] += "\n\n📲 Ətraflı və tam xəbər: " + post["tg_link"]
     comment_rest = ""
     if len(post.get("caption") or "") > 2150:
-        head_txt, comment_rest = split_long(post["caption"], 2000)
-        post["caption"] = head_txt + "\n\n(davamı şərhdə 👇)"
+        line = citation_line(post)
+        full_caption = post["caption"]
+        if line and full_caption.endswith("\n\n"+line):
+            full_caption = full_caption[:-len(line)-2]
+        head_txt, comment_rest = split_long(full_caption, 2000 - len(line) - 2)
+        post["caption"] = head_txt + "\n\n(davamı şərhdə 👇)" + ("\n\n"+line if line else "")
     result = publish(post)
     if result.get("ok") and comment_rest:
         try:
@@ -1483,6 +1516,24 @@ def _handle_update(u, pending, by_id, touched):
         answer(cq, "Vaxtı keçib.")
         finish_message(cq, "⏱ VAXTI KEÇİB (%d saatdan çox)" % MAX_AGE_HOURS)
         return
+    if with_src and not source_label(post) and not (post.get("viewer_source") or post.get("trend_source")):
+        # Old previews may still contain source text; recover only explicit attribution.
+        store_source(post, post.get("tg_caption", "") + "\n" + post.get("caption", ""))
+        if not source_label(post):
+            answer(cq, "Mənbə tapılmadı. Mənbəni yazın.")
+            if post.get("source_request_id"):
+                return
+            try:
+                result = tg("sendMessage", {"chat_id": TG_CHAT,
+                    "text": "📎 Mənbə tapılmadı: " + post.get("headline", "")[:160] +
+                    "\nBu mesaja Reply ilə yalnız mənbənin adını və ya linkini yazın. Hələ paylaşılmayıb.",
+                    "reply_markup": json.dumps({"force_reply": True})})
+                if isinstance(result, dict) and result.get("message_id"):
+                    post["source_request_id"] = result["message_id"]
+                    save(pending)
+            except ApiError:
+                pass
+            return
     answer(cq, "Paylaşılır...")
     post["with_source"] = with_src
     save(pending)

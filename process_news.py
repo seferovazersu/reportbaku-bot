@@ -163,6 +163,33 @@ QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
 class RewriteError(RuntimeError):
     """AI rewrite unavailable or rejected by content guards."""
+    def __init__(self, message, reason="unknown"):
+        super().__init__(message)
+        self.reason = reason
+
+def rewrite_rejection(text, new):
+    """Keep the existing numeric/quotation and length safety gates."""
+    if not isinstance(new, str) or not new.strip():
+        return "empty"
+    if normalized(new) == normalized(text):
+        return "unchanged"
+    if len(new) < len(text) * 0.75:
+        return "shortened"
+    quotes = [m.group(0) for m in re.finditer(r'[«"“„].+?[»"”“]', text, re.DOTALL)]
+    nums = r"\d+(?:[.,]\d+)*%?"
+    if not all(q in new for q in quotes):
+        return "quotes"
+    if set(re.findall(nums, text)) != set(re.findall(nums, new)):
+        return "numbers"
+    return ""
+
+def ai_error_reason(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        return "http_" + str(exc.code)
+    if isinstance(exc, (TimeoutError, urllib.error.URLError, OSError)):
+        return "connection"
+    return "response_format"
+
 
 
 def rewrite_full(text, political=False, strict=False, style=""):
@@ -176,28 +203,42 @@ def rewrite_full(text, political=False, strict=False, style=""):
               "Dırnaq içi sitatlara toxunma. Başlığı ayrıca təkrarlama, yalnız başlıqda olan faktları da əsas mətndə saxla. Heştaq və ayrıca mənbə sətri əlavə etmə; xəbər agentliyinin giriş ifadəsini təkrarlama, amma iddianın kimə aid olduğunu və qeyri-müəyyənliyi saxla. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
     if style=="bakuzoom":
         prompt += "Üslub: BakuZoom üçün sadə, axıcı və cəlbedici, lakin neytral. İddianı fakt kimi təqdim etmə.\n"
-    try:
-        body = {"contents": [{"parts": [{"text": prompt + text}]}],
-                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5}}
-        url = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent"
-        req = urllib.request.Request(url, data=json.dumps(body).encode(),
-                                     headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            data = json.loads(r.read())
-        new = str(parse_json(data["candidates"][0]["content"]["parts"][0]["text"]).get("text", "")).strip()
-    except Exception as e:
-        print("  Tam yenidən yazma alınmadı:", str(e)[:100])
-        if strict: raise RewriteError("AI mətn redaktəsi alınmadı. Xahiş olunur xəbəri yenidən göndərin.") from e
-        return text
-    if not new or len(new) < len(text) * 0.75 or normalized(new) == normalized(text):
-        if strict: raise RewriteError("AI məzmunu etibarlı yenidən yazmadı. Xəbəri təkrar göndərin.")
-        return text                      # çox qısalıbsa, orijinal qalır
-    quotes = [m.group(0) for m in re.finditer(r"[«\"“„].+?[»\"”“]", text, re.DOTALL)]
-    nums = re.findall(r"\d+(?:[.,]\d+)*%?", text)
-    if not all(q in new for q in quotes) or set(nums) != set(re.findall(r"\d+(?:[.,]\d+)*%?", new)):
-        if strict: raise RewriteError("AI sitat və ya rəqəmi dəyişdi. Xəbəri təkrar göndərin.")
-        return text
-    return new
+    body = {"contents": [{"parts": [{"text": prompt + text}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}
+    url = "https://generativelanguage.googleapis.com/v1beta/models/" + MODEL + ":generateContent"
+    reason = ""
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = json.loads(r.read())
+            candidates = data.get("candidates") or []
+            if not candidates:
+                reason = "no_candidate"
+                break
+            cand = candidates[0]
+            if cand.get("finishReason") not in (None, "STOP"):
+                reason = "finish_" + str(cand.get("finishReason"))[:32]
+                break
+            content = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []) if not p.get("thought"))
+            new = parse_json(content).get("text", "")
+            reason = rewrite_rejection(text, new)
+            if not reason:
+                return new.strip()
+            break
+        except Exception as ex:
+            reason = ai_error_reason(ex)
+            # A single short retry only for transient service problems.
+            # Quota/credentials errors are not retried here.
+            if attempt == 0 and reason in ("http_500", "http_502", "http_503", "http_504"):
+                time.sleep(3)
+                continue
+            break
+    print("  AI rewrite rejected:", reason)
+    if strict:
+        raise RewriteError("AI mətn redaktəsi alınmadı.", reason)
+    return text
 
 
 def proofread_fields(res):
@@ -252,6 +293,11 @@ def proofread_fields(res):
 
 def ask_gemini(item, text, previous):
     prompt = PROMPT
+    if item.get("manual_review"):
+        prompt += ("\nBu redaktorun təsdiqlədiyi manual mətndir. Caption bütün faktları və sitatları saxlayan "
+                   "tam, təbii yenidən yazılmış mətn olsun. Başlıqdakı faktları da saxla. "
+                   "Mətn qısadırsa onu süni genişləndirmə; heç bir yeni detal əlavə etmə. "
+                   "Bütün rəqəmləri eyni yazılışla saxla. Xəbər agentliyi girişini ayrıca təkrarlama.")
     if item.get("editorial_brand")=="BakuZoom":
         prompt += "\nBakuZoom üçün maqazin və gündəlik mövzuları sadə, axıcı və cəlbedici ifadə et; siyasi/rəsmi, həssas və ittiham mövzularında ciddi və neytral üslubu saxla. Klikbeyt və əlavə məlumat yoxdur."
     if previous:
@@ -282,16 +328,20 @@ def ask_gemini(item, text, previous):
                 data = json.loads(r.read())
             raw = data["candidates"][0]["content"]["parts"][0]["text"]
             res = parse_json(raw)
-            return res if is_official_news(res, text) else proofread_fields(res)
+            return res if item.get("manual_review") or is_official_news(res, text) else proofread_fields(res)
         except urllib.error.HTTPError as e:
-            msg = e.read().decode()[:200]
-            if e.code in (429, 500, 503) and attempt < 2:
+            if item.get("manual_review"):
+                item["manual_error"] = ai_error_reason(e)
+            msg = e.read().decode()[:200] if e.fp else ""
+            if e.code in (429, 500, 503) and attempt < 2 and not (item.get("manual_review") and e.code == 429):
                 print("  Gemini məşğuldur (HTTP %s), gözləyirəm..." % e.code)
                 time.sleep(20 * (attempt + 1))
                 continue
             print("  Gemini xətası HTTP", e.code, msg)
             return None
         except Exception as e:
+            if item.get("manual_review"):
+                item["manual_error"] = ai_error_reason(e)
             print("  Xəta:", str(e)[:150])
             if attempt < 2:
                 time.sleep(10)

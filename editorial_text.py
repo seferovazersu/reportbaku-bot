@@ -1,6 +1,7 @@
 """Shared editorial policy for manual and collected news."""
 import re
 import unicodedata
+from urllib.parse import urlsplit
 
 _NAMES = ("AZƏRTAC", "AZERTAC", "APA", "Trend", "Report", "Oxu", "Publika",
           "Qafqazinfo", "Xəzər Xəbər", "Baku TV", "AzTV", "İctimai TV",
@@ -8,7 +9,7 @@ _NAMES = ("AZƏRTAC", "AZERTAC", "APA", "Trend", "Report", "Oxu", "Publika",
 _DOMAIN = r"(?:[\w-]+\.)+(?:az|com|net|org|tv|info|news|ru|tr|uk)"
 _NAME = r"(?:" + _DOMAIN + "|" + "|".join(map(re.escape, sorted(_NAMES,key=len,reverse=True))) + r")"
 _PREFIX = re.compile(r"(^|(?<=[.!?])\s+|\n+)(\s*)(" + _NAME + r")\s+(?:xəbər verir ki|xəbər verib ki|məlumat verir ki|yazır ki|bildirir ki|bildirib ki|məlumatına görə|xəbərinə görə|xəbərinə istinadən|məlumatına istinadən|xəbər verir|xəbər verib|yazır|bildirir|bildirib)\s*[,;:]?\s+", re.I)
-_CREDIT = re.compile(r"(?im)^\s*(?:📎\s*)?mənbə\s*[:\-]\s*([^\n]+)\s*$")
+_CREDIT = re.compile(r"(?im)^\s*(?:[📎🔗]\s*)?mənbə\s*[:\-–—]\s*([^\n]+)\s*$")
 # A standalone attribution sentence, not a statement of fact or direct quotation.
 _STANDALONE_CREDIT = re.compile(
     r'(?im)^[ \t]*Bu barədə[ \t]+["“«](?P<name>[^"”»\n]{1,100})["”»]'
@@ -19,22 +20,71 @@ _QUOTE = re.compile(r'«[^»]*»|“[^”]*”|"[^"\n]*"')
 def normalized(text):
     return " ".join(re.findall(r"\w+", unicodedata.normalize("NFKC",text or "").replace("İ","i").lower()))
 
+# Explicit references and common possessive/dative spellings. Never infer
+# a publisher from a person's name or an arbitrary mention in the article.
+_SUFFIX = r"['’\-]?(?:nın|nin|nun|nün|ın|in|un|ün|ya|yə|a|ə)"
+_DOMAIN_CREDIT = re.compile(
+    r"(?im)(^|(?<=[.!?])\s+)(?:Bu barədə[ \t]+)?"
+    r"(?P<name>"+_NAME+r")(?:"+_SUFFIX+r")?[ \t]+"
+    r"(?:xəbərinə istinadən|məlumatına istinadən|məlumatına görə|xəbərinə görə|istinadən|xəbər verir ki|xəbər verib ki|məlumat yayıb ki|məlumat verir ki|bildirir ki|yazır ki|xəbər verir|xəbər verib|məlumat yayıb|bildirib|yazıb)"
+    r"(?:[ \t]+(?:xəbər veririk|məlumat veririk|xəbər verir|bildirilir))?[ \t]*[,.:;]?[ \t]*")
+_NAMED_CREDIT = re.compile(
+    r'(?im)^[ \t]*(?:Bu barədə[ \t]+)?["“«]?(?P<name>'+_NAME+r'|Haber Global|CNN Türk|NTV|Anadolu Ajansı)["”»]?'
+    r'(?:'+_SUFFIX+r')?[ \t]+(?:xəbərinə |məlumatına )?istinadən'
+    r'(?:[ \t]+(?:xəbər veririk|məlumat veririk))?[.!]?[ \t]*$')
+_TRAILING_DOMAIN = re.compile(r"(?im)^[ \t]*(?:🔗[ \t]*)?(?P<name>(?:https?://)?"+_DOMAIN+r"(?:/[^\s]*)?)[ \t]*[.]?[ \t]*$")
+_TRAILING_NAME = re.compile(r"(?im)(?:^[ \t]*|(?<=[.!?])[ \t]+)[–—-][ \t]*(?P<name>"+_NAME+r")[ \t]*[.]?[ \t]*$")
+
+def clean_source_name(value):
+    value = (value or "").strip().strip('“”«»"').strip()
+    if re.match(r"https?://", value, re.I):
+        try:
+            value = urlsplit(value).hostname or ""
+        except ValueError:
+            return ""
+    elif "/" in value and re.match(_DOMAIN+r"/", value, re.I):
+        value = value.split("/",1)[0]
+    if value.lower().startswith("www."):
+        value = value[4:]
+    return value.rstrip(".").strip()[:120]
+
 def source_name(text):
-    m = _CREDIT.search(text or "")
-    if m:
-        return m.group(1).strip()[:120]
-    m = _STANDALONE_CREDIT.search(text or "")
-    if m:
-        return m.group("name").strip()[:120]
-    m = _PREFIX.search(text or "")
-    return m.group(3).strip() if m else ""
+    text = text or ""
+    for pattern in (_CREDIT, _STANDALONE_CREDIT, _NAMED_CREDIT, _DOMAIN_CREDIT, _PREFIX):
+        m = pattern.search(text)
+        if m:
+            return clean_source_name(m.groupdict().get("name") or m.group(3 if pattern is _PREFIX else 1))
+    for pattern in (_TRAILING_DOMAIN, _TRAILING_NAME):
+        matches = list(pattern.finditer(text))
+        if matches and not text[matches[-1].end():].strip():
+            return clean_source_name(matches[-1].group("name"))
+    return ""
+
+def store_source(entry, text, replace=False):
+    """Capture provenance before the text goes through OCR/AI/credit removal."""
+    if entry.get("viewer_source") or entry.get("trend_source"):
+        return
+    name = source_name(text)
+    if name:
+        entry.update(src_name=name, source_note="Mənbə: "+name, custom_source="Mənbə: "+name)
+    elif replace:
+        for key in ("src_name","source_note","custom_source"):
+            entry.pop(key,None)
 
 def strip_news_credit(text):
-    """Only remove editorial boilerplate, not entire factual sentences or quotes."""
-    text = _STANDALONE_CREDIT.sub("", _CREDIT.sub("", text or ""))
+    """Only remove editorial boilerplate, not factual sentences or quotes."""
+    text = _NAMED_CREDIT.sub("", _STANDALONE_CREDIT.sub("", _CREDIT.sub("", text or "")))
+    for pattern in (_TRAILING_DOMAIN, _TRAILING_NAME):
+        matches = list(pattern.finditer(text))
+        if matches and not text[matches[-1].end():].strip():
+            text = text[:matches[-1].start()]
     def substitute(m):
         return m.group(1) + m.group(2) + "Məlumata görə, "
-    # Do not alter direct quotations (including site names in them).
+    def domain_sub(m):
+        # Preserve the following factual clause and its uncertainty.
+        return m.group(1) + ("Məlumata görə, " if text[m.end():].split("\n",1)[0].strip() else "")
+    quote_ranges = [(m.start(), m.end()) for m in _QUOTE.finditer(text)]
+    text = _DOMAIN_CREDIT.sub(lambda m: m.group(0) if any(a <= m.start() < b for a,b in quote_ranges) else domain_sub(m), text)
     parts = _QUOTE.split(text)
     quotes = _QUOTE.findall(text)
     return "".join(_PREFIX.sub(substitute, p) + (quotes[i] if i < len(quotes) else "") for i,p in enumerate(parts)).strip()
@@ -55,7 +105,7 @@ def remove_heading(body, *headings):
 def source_label(entry):
     """Metadata is independent of the decision to display an attribution."""
     value = entry.get("src_name") or entry.get("source_note") or entry.get("custom_source") or ""
-    return re.sub(r"^\s*Mənbə\s*:\s*", "", value, flags=re.I).strip()
+    return clean_source_name(re.sub(r"^\s*Mənbə\s*:\s*", "", value, flags=re.I))
 
 def citation_line(entry, selected=None):
     if selected is None:
