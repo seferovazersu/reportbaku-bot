@@ -12142,9 +12142,10 @@
    43622010,
    43622011,
    43622012,
-   43622021
+   43622021,
+   43622022
   ],
-  "created": "2027-01-01T16:34:07.430083+00:00"
+  "created": "2027-01-01T16:42:56.484552+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13053,5 +13054,39 @@
   "published_at": "2027-01-01T15:49:47.377491+00:00",
   "instagram_id": "17890351017627219",
   "permalink": ""
+ },
+ {
+  "id": "20270101-204256-u-041b8a35",
+  "kind": "news",
+  "created": "2027-01-01T16:42:56.484449+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥Misirdə turistlərin qaldığı hoteldə Yeni il gecəsi yanğın baş verib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIlCWs3zJlBpaGcwwYwduJ-MEMBwk3AAAJ_sQACxcTBSUXpduzKd3s-PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥Misirdə turistlərin qaldığı hoteldə Yeni il gecəsi yanğın baş verib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥Misirdə turistlərin qaldığı hoteldə Yeni il gecəsi yanğın baş verib.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9485,
+  "manual_card_ids": [
+   9485
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "ece56205b41e47d320b966723cb527aef0a88cde61e069ea3bd5e784f7f72e90",
+  "acc_asked": true
  }
 ]
