@@ -11507,5 +11507,36 @@
   "id": "20261231-090416-u-b01e65f8-r-st",
   "kind": "story",
   "image": "posts/20261231-090416-u-b01e65f8-r-st.jpg"
+ },
+ {
+  "id": "20270101-154235-u-aa8d4f86",
+  "kind": "news",
+  "created": "2027-01-01T11:42:35.003541+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥 Azərbaycanda təbii qazla bağlı yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarına əsasən, yanvarın 2-dən təbii qazın daşınması, saxlanması, topdansatışı və istehlakçılara çatdırılması üzrə yeni tariflər tətbiq ediləcək.\n\n📊 Yeni tariflər (hər 1000 kubmetr qaz üçün):\n\n▪️ Qazın daşınması – 8,50 manat\n▪️ Qazın saxlanması – 11,50 manat\n▪️ Topdan satış müəssisələrinə verilən qaz – 90 manat\n▪️ Pərakəndə satış müəssisələrinə verilən qaz – 135 manat\n▪️ Qazın paylanması – 77,50 manat\n\n🏠 Əhali üçün nə dəyişir?\n\nBu tariflər əsasən qazın təchizatı ilə məşğul olan müəssisələrə aiddir. Sözügedən qərarda əhalinin istifadə etdiyi təbii qazın mövcud satış qiymətlərində dəyişiklik nəzərdə tutulmayıb.\n\nYeni qərar 2027-ci il yanvarın 2-dən qüvvəyə minəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkaGs3kSHNLh-i7KmGyf_FqpoFtBb5AAJcLGsbQpa4SU2BAAHjHd-RBgEAAwIAA3cAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥 Azərbaycanda təbii qazla bağlı yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarına əsasə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥 Azərbaycanda təbii qazla bağlı yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarına əsasən, yanvarın 2-dən təbii qazın ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9321,
+  "manual_card_ids": [
+   9321
+  ],
+  "acc_asked": true
  }
 ]
