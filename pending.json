@@ -12161,9 +12161,10 @@
    43622038,
    43622039,
    43622040,
-   43622041
+   43622041,
+   43622045
   ],
-  "created": "2027-01-01T16:57:02.400962+00:00"
+  "created": "2027-01-01T17:08:22.578966+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13366,5 +13367,39 @@
   "status": "pending",
   "image": "posts/20270101-205352-u-d8a74655-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270101-210822-u-acd2e6e5",
+  "kind": "news",
+  "created": "2027-01-01T17:08:22.578669+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmir yolu marşrutu üzrə qatarların gediş haqqı dəyişəcək.\n\n📌 Minimum gediş haqqı:\n▪️ Əvvəlki qiymət – 40 qəpik\n▪️ Yeni qiymət – 50 qəpik\n\nDigər məsafələr üzrə də bilet qiymətləri dəyişəcək. Gediş haqqı əvvəlki qaydada sərnişinin getdiyi məsafəyə uyğun hesablanacaq.\n\nAzərbaycan Dəmir Yolları qiymət artımını elektrik enerjisi, yanacaq, qatarların texniki xidməti və dəmir yollarının saxlanılması xərclərinin artması ilə əlaqələndirib.\n\nYeni qiymətlər 2027-ci il yanvarın 5-dən qüvvəyə minəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlEGs32RD_Zg_RZRtWSaN-kKIRLuVGAALEJ2sbxcTBSXoP2KYXUJNOAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚆 Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nYanvarın 5-dən Abşeron dairəvi dəmir yolu marşrutu üzrə qatarları",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9506,
+  "manual_card_ids": [
+   9506
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "91807d5e03dcfff11451ba5ed2d3e41357adacc8f4a78f936bed3e255add627e",
+  "acc_asked": true
  }
 ]
