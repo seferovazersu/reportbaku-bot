@@ -12220,9 +12220,10 @@
    43622115,
    43622116,
    43622117,
-   43622118
+   43622118,
+   43622119
   ],
-  "created": "2027-01-01T19:45:04.902148+00:00"
+  "created": "2027-01-01T19:45:29.154134+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14201,7 +14202,7 @@
   "id": "20270101-234434-u-cf06ee18",
   "kind": "news",
   "created": "2027-01-01T19:44:34.028998+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚫ Masallıda avtomobil çaya aşıb, sürücü hadisə yerində ölüb\n\nMasallının Kosakül adlanan ərazisində avtomobil çay yatağına aşıb, sürücü hadisə yerində ölüb. Qəza zamanı Masallı rayon sakini, 1972-ci il təvəllüdlü Taleh Həsənov \"Mercedes\" markalı avtomobillə hərəkətdə olub.\n\nMəlumata görə, o idarəetməni itirib və nəqliyyat vasitəsi yol kənarından çay yatağına düşüb. Faktla bağlı araşdırma aparılır.",
   "media": [
@@ -14236,6 +14237,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
