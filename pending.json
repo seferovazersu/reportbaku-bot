@@ -12280,9 +12280,10 @@
    43622175,
    43622176,
    43622177,
-   43622178
+   43622178,
+   43622179
   ],
-  "created": "2027-01-01T20:44:35.180822+00:00"
+  "created": "2027-01-01T20:44:49.536659+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14981,7 +14982,7 @@
   "id": "20270102-004048-u-c528d537",
   "kind": "news",
   "created": "2027-01-01T20:40:48.762347+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Blogger Arife necə ariqladığındar danişib",
   "media": [
@@ -15018,6 +15019,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
