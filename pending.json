@@ -12235,9 +12235,10 @@
    43622130,
    43622131,
    43622132,
-   43622134
+   43622134,
+   43622135
   ],
-  "created": "2027-01-01T19:54:36.927160+00:00"
+  "created": "2027-01-01T19:55:13.198375+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14388,7 +14389,7 @@
   "id": "20270101-234852-u-a4891842",
   "kind": "news",
   "created": "2027-01-01T19:48:52.201733+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən orta hesabla 25 faiz artırılır.\n\nArtım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələrdəki qurumları əhatə edir.\n\nMaaşlar bu qurumlarda artırılır:\n\nAzərbaycan Milli Elmlər Akademiyasının Rəyasət Heyəti və Aparatı, Gəncə və Naxçıvan bölmələrinin aparatları;\n\"Azərbaycan Milli Ensiklopediyası\" Elmi Mərkəzi;\nAzərbaycanda Atatürk Mərkəzi;\ndövlət arxivləri və onların filialları, rayon və şəhər dövlət arxivləri;\nNarkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyasının daimi İşçi qrupu;\nƏsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi qrupu;\nMaliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi;\nMədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi;\nMədəniyyət Nazirliyinin Dövlət Film Fondu;\nQuba şəhərindəki \"Soyqırımı memorial kompleksi\";\nSəhiyyə Nazirliyinin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyi;\nSəhiyyə Nazirliyinin Məhkəmə Psixiatrik Ekspertiza Mərkəzi;\nDövlət Turizm Agentliyinin tabeliyindəki Milli Kulinariya Mərkəzi;\nDini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyindəki Mənəvi Dəyərlərin Təbliği Fondu;\nicra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıqlar.\n\n25 faiz orta göstəricidir. Bu, hər bir əməkdaşın maaşının dəqiq 25 faiz artacağı anlamına gəlmir.\n\nYeni vəzifə maaşlarının konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
   "media": [
@@ -14425,6 +14426,9 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  }
 ]
