@@ -14406,6 +14406,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9596,
+  "manual_card_ids": [
+   9596
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "c748311eceda440bf42f9d0a7d78fac1252e79d86a6c761a41990045fc027252",
+  "acc_asked": true
  }
 ]
