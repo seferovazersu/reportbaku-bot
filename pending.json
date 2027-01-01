@@ -12245,9 +12245,10 @@
    43622139,
    43622140,
    43622141,
-   43622142
+   43622142,
+   43622143
   ],
-  "created": "2027-01-01T20:02:19.156754+00:00"
+  "created": "2027-01-01T20:02:32.103104+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14553,5 +14554,32 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own"
+ },
+ {
+  "id": "20270102-000232-u-a0a51363",
+  "kind": "news",
+  "created": "2027-01-01T20:02:32.102884+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti hazırda 1 manat 50 qəpiyə yüksəlib.\n\nSatıcıların sözlərinə görə, ötən il soğan əkininin çox olması səbəbindən məhsulun bir hissəsi satılmayıb və fermerlər zərər görüblər.\n\nOxu. Az xəbər verir ki, bu barədə Baku TV-nin videomaterialında bəhs olunur.\n\nBu səbəbdən cari ildə soğan əkini azaldılıb. Nəticədə yaranan məhsul qıtlığı qiymət artımına səbəb olub. Bəzi satıcılar isə məhsulu anbarlarda saxlayaraq qiymətlərin daha da yüksəlməsini gözləyirlər. Qiymətlərin gələcəkdə necə dəyişəcəyi ilə bağlı fikirlər fərqlidir.\n\nQiymət artımı alıcıların da narazılığına səbəb olub. Onlardan biri soğanın bahalaşmasını belə ifadə edib: \"Qızıldan dəyərli olub\".\n\nİqtisadçı Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun fikrincə, istehsal ölkənin tələbatına uyğun planlaşdırılmalıdır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIliGs4BlHq8S8uiwNVsyy_GPL1Xwg0AALFKGsbxcTBScM4HWN0IDVeAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti ha",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti hazırda 1 manat 50 qəpiyə yüksəl",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
