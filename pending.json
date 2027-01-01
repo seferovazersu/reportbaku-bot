@@ -12238,9 +12238,10 @@
    43622131,
    43622132,
    43622134,
-   43622135
+   43622135,
+   43622136
   ],
-  "created": "2027-01-01T19:55:13.198375+00:00"
+  "created": "2027-01-01T19:56:33.708213+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14441,7 +14442,7 @@
  },
  {
   "created": "2027-01-01T19:55:20.962143+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "İQTİSADİYYAT",
   "headline": "Büdcədən maliyyələşən qurumların maaşları 25 faiz artırılır",
   "summary": "Yanvarın 1-dən dövlət büdcəsindən maliyyələşən bir sıra təşkilatların rəhbər və digər işçilərinin aylıq vəzifə maaşları orta hesabla 25 faiz artırılır. Artım elm, mədəniyyət, səhiyyə, arxiv, maliyyə və digər sahələri əhatə edir. Yeni maaşların konkret məbləğlərini Nazirlər Kabineti təsdiq edəcək.",
@@ -14470,7 +14471,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-234852-u-a4891842-r.jpg"
+  "cover": "20270101-234852-u-a4891842-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T19:55:20.962143+00:00",
@@ -14496,5 +14498,32 @@
   "status": "pending",
   "image": "posts/20270101-234852-u-a4891842-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270101-235633-u-cd967f62",
+  "kind": "news",
+  "created": "2027-01-01T19:56:33.708011+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🏍️ Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngli “Tufan S150” markalı motosikleti idarə edən azyaşlının şəhər yollarında təhlükəli hərəkətlər etdiyi bildirilir. Vətəndaşın şikayətinə görə, o, digər hərəkət iştirakçılarının həyatını təhlükəyə atır.\n\nİddia olunur ki, sürücü nömrə nişanını çıxararaq motosikletin ön təkərini qaldırır. Bakı Şəhər BPİ DYP İdarəsi videogörüntülərlə bağlı araşdırma aparıldığını, sürücünün müəyyən edilərək inzibati məsuliyyətə cəlb olunması istiqamətində tədbirlər görüldüyünü bildirib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIlgGs4BKXk-Kcs-WAgzMhAHOVXJVyqAAIntAACxcTBSUVIi-RjHwaCPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🏍️ Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət q",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🏍️ Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngl",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
