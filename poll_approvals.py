@@ -1435,6 +1435,24 @@ def _handle_update(u, pending, by_id, touched):
             return
         handle_news_action(cq, action, post, pending)
         return
+    if action == "storyretry":
+        if post.get("kind") != "reel" or post.get("status") not in ("pending", "scheduled", "published"):
+            answer(cq, "Bu Reels üçün Story hazırlamaq mümkün deyil.")
+            return
+        if datetime.now(timezone.utc) - datetime.fromisoformat(post["created"]) > timedelta(hours=MAX_AGE_HOURS):
+            answer(cq, "Xəbərin vaxtı keçib.")
+            return
+        story = by_id.get(post_id+"-st")
+        if story and (story.get("story_preview_sent") or story.get("status") != "pending"):
+            answer(cq, "Story artıq hazırlanıb və ya emal olunub.")
+            return
+        if post.get("story_retry_requested"):
+            answer(cq, "Story artıq növbədədir.")
+            return
+        post["story_retry_requested"] = True
+        save(pending)
+        answer(cq, "Story ayrıca hazırlanır.")
+        return
     if post["status"] not in ("pending", "scheduled"):
         answer(cq, "Bu post artıq: " + post["status"])
         finish_message(cq, "ℹ️ Bu post artıq emal olunub (%s)" % post["status"])
@@ -1543,7 +1561,7 @@ def _handle_update(u, pending, by_id, touched):
 
 def has_render_work(pending):
     return any((p.get("kind") == "news" and p.get("status") in ("building", "reading_media"))
-               or (p.get("kind") == "reel" and p.get("status") in ("rebuild_orig", "rebuild_mode", "rebuild_voice"))
+               or (p.get("kind") == "reel" and (p.get("status") in ("rebuild_orig", "rebuild_mode", "rebuild_voice") or p.get("story_retry_requested")))
                for p in pending)
 
 
