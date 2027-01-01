@@ -12202,9 +12202,12 @@
    43622093,
    43622094,
    43622095,
-   43622096
+   43622096,
+   43622097,
+   43622098,
+   43622099
   ],
-  "created": "2027-01-01T17:49:01.291762+00:00"
+  "created": "2027-01-01T19:16:14.330086+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13908,5 +13911,43 @@
   "published_at": "2027-01-01T17:47:55.107193+00:00",
   "instagram_id": "18182417695456355",
   "permalink": ""
+ },
+ {
+  "id": "20270101-231613-u-92e97fc2",
+  "kind": "news",
+  "created": "2027-01-01T19:16:13.533906+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 milyon dollara (51 milyon manata) satıb.\n\nMalikanə geniş yaşıllıq sahəsi, tropik palma ağacları, açıq üzgüçülük hovuzu və özünəməxsus memarlıq üslubu ilə diqqət çəkir.\n\nMəşhur aktyorun malikanəsinin görüntüləri sosial şəbəkələrdə maraqla qarşılanıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlWWs3-13zckkPl-cXGowou8FVl2u5AAKEKGsbxcTBScRHiAwAAcGvJgEAAwIAA20AAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIlWms3-13ikfrlKiDng3vgC6hxN8qAAAKFKGsbxcTBSSMEJmg5FdI3AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIlW2s3-129_vNfCc5SpccT5_d6CrXbAAKGKGsbxcTBSRGCjLJUdDIlAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerr",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 mi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14390647533995482"
+  ],
+  "card_sent": false
  }
 ]
