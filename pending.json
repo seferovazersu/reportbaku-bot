@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 112,
+  "count": 113,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12280,9 +12280,10 @@
    43622177,
    43622178,
    43622179,
-   43622180
+   43622180,
+   43622181
   ],
-  "created": "2027-01-01T20:46:46.943753+00:00"
+  "created": "2027-01-01T20:48:03.849782+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15025,7 +15026,7 @@
  },
  {
   "created": "2027-01-01T20:44:55.434757+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Blogger Arife necə ariqladığındar danişib",
   "summary": "Blogger Arife necə ariqladığındar danişib",
@@ -15034,7 +15035,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Blogger Arife necə ariqladığındar danişib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Blogger Arife necə ariqladığındar danişib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1106\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Blogger Arife necə ariqladığındar danişib",
   "custom_source": "",
   "show_source": false,
@@ -15055,7 +15056,11 @@
    }
   ],
   "cover": "20270102-004048-u-c528d537-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1106",
+  "published_at": "2027-01-01T20:48:00.453332+00:00",
+  "instagram_id": "18149362282718880",
+  "permalink": "https://www.instagram.com/reel/DhqsbBZOEGC/"
  },
  {
   "created": "2027-01-01T20:44:55.434757+00:00",
@@ -15078,9 +15083,10 @@
   "src_name": "",
   "id": "20270102-004048-u-c528d537-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-004048-u-c528d537-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  },
  {
   "id": "20270102-004646-u-a8b0f4ed",
