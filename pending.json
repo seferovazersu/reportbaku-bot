@@ -14580,6 +14580,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9609,
+  "manual_card_ids": [
+   9609
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "c6688ac6278f45a416becf8b3ceaaeb3f5616b8adcf49e6e53d8c404dd1ac5b1",
+  "acc_asked": true
  }
 ]
