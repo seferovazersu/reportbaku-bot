@@ -12267,9 +12267,11 @@
    43622162,
    43622163,
    43622164,
-   43622165
+   43622165,
+   43622166,
+   43622167
   ],
-  "created": "2027-01-01T20:17:53.278167+00:00"
+  "created": "2027-01-01T20:36:09.167220+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14896,5 +14898,59 @@
   "published_at": "2027-01-01T20:16:57.566216+00:00",
   "instagram_id": "18159643477542109",
   "permalink": ""
+ },
+ {
+  "id": "20270102-003608-u-7cd71d9b",
+  "kind": "news",
+  "created": "2027-01-01T20:36:08.785190+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIln2s4DdnLmDwuqS8luEGPr_PEmX6-AAJutAACxcTBSU0z83cCLTEdPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
+ },
+ {
+  "id": "20270102-003609-u-f7d42fbc",
+  "kind": "news",
+  "created": "2027-01-01T20:36:09.167129+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIln2s4DdnLmDwuqS8luEGPr_PEmX6-AAJutAACxcTBSU0z83cCLTEdPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
