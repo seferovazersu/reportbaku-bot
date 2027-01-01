@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 116,
+  "count": 117,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12314,9 +12314,10 @@
    43622211,
    43622212,
    43622213,
-   43622214
+   43622214,
+   43622215
   ],
-  "created": "2027-01-01T22:42:33.285535+00:00"
+  "created": "2027-01-01T22:43:09.817261+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15447,7 +15448,7 @@
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib",
   "summary": "\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb. Bildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil. Hadisə ilə bağlı araşdırmalar davam etdirilir.",
@@ -15456,7 +15457,7 @@
   "source_note": "Mənbə: Report.az",
   "link": "",
   "sensitive": true,
-  "caption": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
+  "caption": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1109\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.",
   "custom_source": "Mənbə: Report.az",
   "show_source": false,
@@ -15477,7 +15478,11 @@
    }
   ],
   "cover": "20270102-023636-u-2dc4d3ef-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1109",
+  "published_at": "2027-01-01T22:43:07.390297+00:00",
+  "instagram_id": "17941210068422897",
+  "permalink": "https://www.instagram.com/reel/Dhq5qqivxmk/"
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
