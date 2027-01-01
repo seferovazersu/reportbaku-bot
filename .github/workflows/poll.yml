@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -28,6 +30,7 @@ jobs:
       - name: Düymələri və mesajları emal et
         id: poll
         env:
+          BOT_STATE_CHECKPOINT: "1"
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
@@ -90,12 +93,4 @@ jobs:
 
       - name: Vəziyyəti saxla
         if: always()
-        run: |
-          git config user.name "reportbaku-bot"
-          git config user.email "bot@users.noreply.github.com"
-          for f in pending.json posts; do
-            if [ -e "$f" ]; then git add -A "$f"; fi
-          done
-          git diff --staged --quiet || git commit -m "post statusu"
-          git pull --rebase --autostash
-          git push
+        run: python state_sync.py

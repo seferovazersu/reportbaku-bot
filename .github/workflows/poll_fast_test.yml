@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -30,6 +32,7 @@ jobs:
 
       - name: 5 dəqiqə dinlə və emal et
         env:
+          BOT_STATE_CHECKPOINT: "1"
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NEWS_DESK_TOKEN: ${{ secrets.NEWS_DESK_TOKEN }}
@@ -52,10 +55,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           push_state() {
-            for f in pending.json posts; do if [ -e "$f" ]; then git add -A "$f"; fi; done
-            git diff --staged --quiet || git commit -qm "post statusu (test)"
-            git pull -q --rebase --autostash || true
-            git push -q || true
+            python3 state_sync.py
           }
           push_media() {
             if ls videos_out/*.mp4 >/dev/null 2>&1; then
@@ -69,9 +69,10 @@ jobs:
           }
           END=$(( $(date +%s) + 300 ))
           while [ "$(date +%s)" -lt "$END" ]; do
-            python3 run_safe.py poll_approvals.py || true
-            python3 run_safe.py finalize_news.py || true
-            push_media
+            python3 run_safe.py poll_approvals.py
             push_state
+            python3 run_safe.py finalize_news.py || true
+            push_state
+            push_media
             sleep 10
           done
