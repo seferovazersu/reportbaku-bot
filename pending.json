@@ -11533,10 +11533,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9321,
+  "card_id": 9322,
   "manual_card_ids": [
-   9321
+   9321,
+   9322
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
