@@ -12249,9 +12249,11 @@
    43622145,
    43622146,
    43622147,
-   43622149
+   43622149,
+   43622150,
+   43622151
   ],
-  "created": "2027-01-01T20:08:33.516384+00:00"
+  "created": "2027-01-01T20:08:42.113426+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14672,9 +14674,39 @@
   "src_name": "",
   "id": "20270101-235633-u-cd967f62-r-st",
   "kind": "story",
-  "status": "publishing",
+  "status": "published",
   "image": "posts/20270101-235633-u-cd967f62-r-st.jpg",
   "story_preview_sent": true,
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-01T20:08:41.395491+00:00",
+  "instagram_id": "18124757849007996",
+  "permalink": ""
+ },
+ {
+  "id": "20270102-000842-u-1fd43e97",
+  "kind": "news",
+  "created": "2027-01-01T20:08:42.113202+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚔 Qaradağ rayonunda keçirilən əməliyyatlar zamanı Röyal Şahmarov və Aydın Abdullayev saxlanılıb, onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə aşkarlanaraq götürülüb. Araşdırma zamanı onların sosial şəbəkədə tanış olduqları xaricdə yaşayan narkotacirlərin tapşırıqları əsasında qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilən narkotiklərin qanunsuz dövriyyəsini təşkil etdikləri müəyyən edilib. Hər iki faktla bağlı Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi başlanılıb, məhkəmənin qərarı ilə saxlanılan şəxslər barəsində həbs qətimkan tədbiri seçilib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlkGs4B2G5s7LP9chHqljAEY4Z05CrAALMKGsbxcTBSXt3rKNGjumUAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚔 Qaradağ rayonunda keçirilən əməliyyatlar zamanı Röyal Şahmarov və Aydın Abdullayev saxla",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚔 Qaradağ rayonunda keçirilən əməliyyatlar zamanı Röyal Şahmarov və Aydın Abdullayev saxlanılıb, onlardan ümumilikdə 43 ",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
