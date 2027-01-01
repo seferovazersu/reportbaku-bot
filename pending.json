@@ -12258,9 +12258,10 @@
    43622153,
    43622154,
    43622155,
-   43622156
+   43622156,
+   43622157
   ],
-  "created": "2027-01-01T20:09:44.720385+00:00"
+  "created": "2027-01-01T20:11:13.828877+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14728,24 +14729,26 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9621,
+  "card_id": 9625,
   "manual_card_ids": [
    9618,
    9619,
-   9621
+   9621,
+   9625
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "6b8d125620c0892043c7638150cad1fe08718c0d49ebfe63bb160fd8e368fb39",
+  "manual_card_phase": "reel",
+  "manual_card_key": "2b365fea6bb7b740dd077a6ad27c26f54c1e0622931e475731fb07f855e296cf",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "created": "2027-01-01T20:09:51.994357+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "İQTİSADİYYAT",
   "headline": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib",
   "summary": "Paytaxtda soğanın qiyməti ötən ildəki 80 qəpikdən 1 manat 50 qəpiyə çatıb. Bahalaşma məhsul qıtlığı və əkin sahələrinin azalması ilə izah olunur.",
@@ -14774,7 +14777,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-000232-u-a0a51363-r.jpg"
+  "cover": "20270102-000232-u-a0a51363-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T20:09:51.994357+00:00",
