@@ -11408,5 +11408,36 @@
   "published_at": "2027-01-01T10:52:21.813806+00:00",
   "instagram_id": "18071448599790370",
   "permalink": ""
+ },
+ {
+  "id": "20270101-152822-u-3b993f07",
+  "kind": "news",
+  "created": "2027-01-01T11:28:22.961513+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚰 Azərbaycanda su tarifləri dəyişdi – yeni hesablama qaydası tətbiq ediləcək\n\nTarif Şurasının qərarına əsasən, 2027-ci il yanvarın 2-dən su təchizatı və kanalizasiya xidmətləri üzrə yeni tariflər qüvvəyə minəcək.\n\nƏhali üçün su ödənişləri illik istehlak həcminə uyğun olaraq pilləli tarif sistemi ilə hesablanacaq. Hər tarif yalnız müvafiq istehlak həddinə düşən su həcminə tətbiq ediləcək.\n\nYeni qərara əsasən:\n\n▪️ Sayğacı olmayan abonentlər üçün adambaşına aylıq su istehlakı norması 5 kubmetr müəyyən edilib.\n\n▪️ Kanalizasiya xidmətinə görə ödəniş yalnız müvafiq xidmət şəbəkəsi mövcud olduqda hesablanacaq.\n\n▪️ Mərkəzləşdirilmiş istilik və isti su təchizatı məqsədilə əhali üçün istifadə olunan suyun 1 kubmetri kanalizasiya xidməti də daxil olmaqla 1,20 manat təşkil edəcək.\n\n▪️ “Regional Su Meliorasiya” QSC üçün suyun 1 kubmetrinin tarifi 0,20 manat müəyyən edilib.\n\nYanvarın 2-dək istehlak edilmiş suyun dəyəri əvvəlki tariflərlə hesablanacaq.\n\n#Azərbaycan #SuTarifi #TarifŞurası #Kommunal #Xəbər",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkSms3jZWUfG2sCGV2J7cVe6NmGflmAAJALGsbQpa4SeaToZXwQrL_AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚰 Azərbaycanda su tarifləri dəyişdi – yeni hesablama qaydası tətbiq ediləcək\n\nTarif Şurası",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚰 Azərbaycanda su tarifləri dəyişdi – yeni hesablama qaydası tətbiq ediləcək\n\nTarif Şurasının qərarına əsasən, 2027-ci i",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9291,
+  "manual_card_ids": [
+   9291
+  ],
+  "acc_asked": true
  }
 ]
