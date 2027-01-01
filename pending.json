@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 105,
+  "count": 106,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12209,9 +12209,12 @@
    43622100,
    43622101,
    43622102,
-   43622103
+   43622103,
+   43622104,
+   43622105,
+   43622106
   ],
-  "created": "2027-01-01T19:18:40.214322+00:00"
+  "created": "2027-01-01T19:20:45.486845+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13972,7 +13975,7 @@
  },
  {
   "created": "2027-01-01T19:18:45.592249+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Cim Kerri malikanəsini 30 milyon dollara satdı",
   "summary": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli evini 30 milyon dollara satıb. Tropik ağacları və hovuzu olan mülk sosial şəbəkələrdə maraq doğurub.",
@@ -13981,7 +13984,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #CimKerri #Hollivud #Malikanə",
+  "caption": "Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1097\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #CimKerri #Hollivud #Malikanə",
   "tg_caption": "Dünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.",
   "custom_source": "",
   "show_source": false,
@@ -14009,7 +14012,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-231613-u-92e97fc2-r.jpg"
+  "cover": "20270101-231613-u-92e97fc2-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1097",
+  "published_at": "2027-01-01T19:20:32.524737+00:00",
+  "instagram_id": "18458285431131326",
+  "permalink": "https://www.instagram.com/reel/Dhqid8bp5Lv/"
  },
  {
   "created": "2027-01-01T19:18:45.592249+00:00",
@@ -14032,8 +14040,46 @@
   "src_name": "",
   "id": "20270101-231613-u-92e97fc2-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "published",
   "image": "posts/20270101-231613-u-92e97fc2-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false,
+  "published_at": "2027-01-01T19:20:44.678701+00:00",
+  "instagram_id": "18107383976539642",
+  "permalink": ""
+ },
+ {
+  "id": "20270101-232045-u-3065579b",
+  "kind": "news",
+  "created": "2027-01-01T19:20:45.486722+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇬🇧🇮🇷 Böyük Britaniya təhlükəsizlik səbəbindən İrandakı səfirliyinin əməkdaşlarını təxliyə edib.\n\nSəfirlik fəaliyyətini məsafədən davam etdirir.\n\nBöyük Britaniya vətəndaşlara İrana bütün səfərlərdən çəkinməyi tövsiyə edib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlY2s3_FBNIxke14dqbl8lkfXe3AamAAKRKGsbxcTBSbBjAwvEw_M3AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇬🇧🇮🇷 Böyük Britaniya təhlükəsizlik səbəbindən İrandakı səfirliyinin əməkdaşlarını təxliyə ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇬🇧🇮🇷 Böyük Britaniya təhlükəsizlik səbəbindən İrandakı səfirliyinin əməkdaşlarını təxliyə edib.\n\nSəfirlik fəaliyyətini m",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9573,
+  "manual_card_ids": [
+   9573
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "c8c4cf954dee633b51d54dc46266a13103e6afef9bc812fadcddb74e8bc1363d",
+  "acc_asked": true
  }
 ]
