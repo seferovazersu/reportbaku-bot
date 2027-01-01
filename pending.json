@@ -12309,9 +12309,14 @@
    43622204,
    43622205,
    43622206,
-   43622207
+   43622207,
+   43622208,
+   43622209,
+   43622210,
+   43622211,
+   43622212
   ],
-  "created": "2027-01-01T22:39:43.003492+00:00"
+  "created": "2027-01-01T22:40:36.986525+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15395,7 +15400,7 @@
   "id": "20270102-023742-u-53283d84",
   "kind": "news",
   "created": "2027-01-01T22:37:42.764233+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "📄 Tokayev Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalayıb. Sərəncama əsasən, təşəbbüs ölkədə infrastruktur inkişafının yeni mərhələsinin təmin edilməsinə, əhalinin həyat keyfiyyətinin yaxşılaşdırılmasına, biznes fəallığının artırılmasına və uzunmüddətli dayanıqlı inkişaf üçün şərait yaradılmasına yönəlib, Qazaxıstan hökumətinə zəruri tədbirləri görmək tapşırılıb, sərəncamın icrasına nəzarət Prezident Administrasiyasına həvalə olunub.",
   "media": [
@@ -15430,7 +15435,9 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
@@ -15440,18 +15447,18 @@
   "summary": "\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb. Bildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil. Hadisə ilə bağlı araşdırmalar davam etdirilir.",
   "president_brandless": false,
   "no_watermark": false,
-  "source_note": "",
+  "source_note": "Mənbə: Report.az",
   "link": "",
   "sensitive": true,
   "caption": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.",
-  "custom_source": "",
+  "custom_source": "Mənbə: Report.az",
   "show_source": false,
   "preserve_text": false,
   "generated_source_line": "",
   "account": "rb",
   "viewer_source": false,
-  "src_name": "",
+  "src_name": "Report.az",
   "id": "20270102-023636-u-2dc4d3ef-r",
   "kind": "reel",
   "video": "20270102-023636-u-2dc4d3ef-r.mp4",
@@ -15463,8 +15470,7 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-023636-u-2dc4d3ef-r.jpg",
-  "source_request_id": 9678
+  "cover": "20270102-023636-u-2dc4d3ef-r.jpg"
  },
  {
   "created": "2027-01-01T22:38:10.569055+00:00",
