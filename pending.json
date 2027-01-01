@@ -238,10 +238,8 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -12179,9 +12177,10 @@
    43622059,
    43622060,
    43622061,
-   43622062
+   43622062,
+   43622063
   ],
-  "created": "2027-01-01T17:21:19.932036+00:00"
+  "created": "2027-01-01T17:21:33.848793+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13551,26 +13550,29 @@
   "id": "20270101-212029-u-24015153",
   "kind": "news",
   "created": "2027-01-01T17:20:29.711338+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Fransanın Strasburq şəhərindəki məşhur Notr-Dam kafedralına daxil olan 51 yaşlı kişi \"Allahu Əkbər\" deyə qışqırıb, bundan sonra kafedraldakı insanlar təlaş içərisində çölə qaçmağa başlayıblar.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIlLWs34FXcmefQQYB6HVEeT_Tr3uLqAAJFsgACxcTBSUABzY7AwLI6PQQ",
-    "type": "video"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "HADİSƏ",
+  "headline": "Strasburq kafedralında təlaş yaradan şəxs saxlanılıb",
+  "summary": "Fransanın Strasburq şəhərindəki Notr-Dam kafedralına daxil olan 51 yaşlı kişi dini şüarlar səsləndirib. Bu zaman ziyarətçilər arasında təlaş yaranıb və insanlar binanı tərk ediblər.",
+  "caption_text": "Fransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.",
+  "voiceover": "Strasburqun məşhur Notr-Dam kafedralında 51 yaşlı kişi təlaş yaradıb. İbadət evinə daxil olan şəxs \"Allahu Əkbər\" deyə qışqırıb. Bundan sonra kafedraldakı insanlar təşviş içində çölə qaçmağa başlayıblar.",
+  "hashtags": [
+   "#Strasburq",
+   "#Fransa",
+   "#NotrDam",
+   "#Hadisə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "Fransanın Strasburq şəhərindəki məşhur Notr-Dam kafedralına daxil olan 51 yaşlı kişi \"Alla",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Strasburq",
+   "təlaş"
+  ],
   "source_note": "",
   "source_title": "Fransanın Strasburq şəhərindəki məşhur Notr-Dam kafedralına daxil olan 51 yaşlı kişi \"Allahu Əkbər\" deyə qışqırıb, bunda",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9524,
@@ -13585,9 +13587,74 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Fransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T17:21:40.636479+00:00",
+  "status": "pending",
+  "category": "HADİSƏ",
+  "headline": "Strasburq kafedralında təlaş yaradan şəxs saxlanılıb",
+  "summary": "Fransanın Strasburq şəhərindəki Notr-Dam kafedralına daxil olan 51 yaşlı kişi dini şüarlar səsləndirib. Bu zaman ziyarətçilər arasında təlaş yaranıb və insanlar binanı tərk ediblər.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Strasburq kafedralında təlaş yaradan şəxs saxlanılıb\n\nFransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Strasburq #Fransa #NotrDam",
+  "tg_caption": "Fransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-212029-u-24015153-r",
+  "kind": "reel",
+  "video": "20270101-212029-u-24015153-r.mp4",
+  "voiceover": "Strasburqun məşhur Notr-Dam kafedralında 51 yaşlı kişi təlaş yaradıb. İbadət evinə daxil olan şəxs \"Allahu Əkbər\" deyə qışqırıb. Bundan sonra kafedraldakı insanlar təşviş içində çölə qaçmağa başlayıblar.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIlLWs34FXcmefQQYB6HVEeT_Tr3uLqAAJFsgACxcTBSUABzY7AwLI6PQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20270101-212029-u-24015153-r.jpg"
+ },
+ {
+  "created": "2027-01-01T17:21:40.636479+00:00",
+  "category": "HADİSƏ",
+  "headline": "Strasburq kafedralında təlaş yaradan şəxs saxlanılıb",
+  "summary": "Fransanın Strasburq şəhərindəki Notr-Dam kafedralına daxil olan 51 yaşlı kişi dini şüarlar səsləndirib. Bu zaman ziyarətçilər arasında təlaş yaranıb və insanlar binanı tərk ediblər.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Strasburq kafedralında təlaş yaradan şəxs saxlanılıb\n\nFransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Strasburq #Fransa #NotrDam",
+  "tg_caption": "Fransanın Strasburq şəhərində yerləşən tarixi Notr-Dam kafedralında insident qeydə alınıb. İbadət evinə daxil olan 51 yaşlı kişi \"Allahu Əkbər\" ifadəsini işlədib. Həmin şəxsin qışqırmasından sonra kafedralda olan sakinlər və ziyarətçilər təşvişə düşərək çölə qaçmağa başlayıblar.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-212029-u-24015153-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-212029-u-24015153-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
