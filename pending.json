@@ -10844,14 +10844,18 @@
   "groups": [
    "14390283411913610"
   ],
-  "card_id": 9245,
+  "card_id": 9246,
   "manual_card_ids": [
    9244,
-   9245
+   9245,
+   9246
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
