@@ -15145,7 +15145,7 @@
  },
  {
   "created": "2027-01-01T21:20:38.590005+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "ŞOU-BİZNES",
   "headline": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb",
   "summary": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
@@ -15174,7 +15174,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-004646-u-a8b0f4ed-r.jpg"
+  "cover": "20270102-004646-u-a8b0f4ed-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T21:20:38.590005+00:00",
