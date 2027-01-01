@@ -14250,7 +14250,7 @@
  },
  {
   "created": "2027-01-01T19:45:33.665378+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Masallıda avtomobil çaya aşıb, sürücü ölüb",
   "summary": "Masallı rayonunda baş verən yol qəzasında avtomobil çaya düşüb. Hadisə nəticəsində nəqliyyat vasitəsinin sürücüsü aldığı xəsarətlərdən həyatını itirib.",
@@ -14270,7 +14270,8 @@
   "src_name": "",
   "id": "20270101-234434-u-cf06ee18-p",
   "kind": "post",
-  "image": "posts/20270101-234434-u-cf06ee18-p.jpg"
+  "image": "posts/20270101-234434-u-cf06ee18-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T19:45:33.665378+00:00",
