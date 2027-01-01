@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 87,
+  "count": 88,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10997,7 +10997,7 @@
  },
  {
   "created": "2027-01-01T06:45:43.411775+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Türkiyə istehsalı KAAN döyüş təyyarəsi sınaq zamanı 15 min fut yüksəkliyə yüksəlib",
   "summary": "Türkiyənin imkanları ilə hazırlanan KAAN qırıcısı növbəti dəfə uğurlu sınaq uçuşu reallaşdırıb. 31 dekabr 2026 il tarixində reallaşan sınaq müddətində hava vasitəsi şassisini qatlayaraq səmada 34 dəqiqə keçirib.",
@@ -11006,7 +11006,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Türkiyə istehsalı KAAN döyüş təyyarəsi sınaq zamanı 15 min fut yüksəkliyə yüksəlib\n\nTürkiyənin milli döyüş təyyarəsi KAAN-ın 31 dekabr 2026-cı il tarixində həyata keçirilən növbəti sınaq uçuşu zamanı eniş şassisi yığılıb və hava gəmisi 15 min fut, yəni təxminən 4 572 metr hündürlüyə yüksəlib. Həmin sınaqda təyyarə 295 düyün (təxminən 546 km/saat) sürət həddinə çataraq ümumilikdə 34 dəqiqə ərzində səmasında qalıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #KAAN #Türkiyə #HərbiAviasiya #MüdafiəSənayesi",
+  "caption": "Türkiyə istehsalı KAAN döyüş təyyarəsi sınaq zamanı 15 min fut yüksəkliyə yüksəlib\n\nTürkiyənin milli döyüş təyyarəsi KAAN-ın 31 dekabr 2026-cı il tarixində həyata keçirilən növbəti sınaq uçuşu zamanı eniş şassisi yığılıb və hava gəmisi 15 min fut, yəni təxminən 4 572 metr hündürlüyə yüksəlib. Həmin sınaqda təyyarə 295 düyün (təxminən 546 km/saat) sürət həddinə çataraq ümumilikdə 34 dəqiqə ərzində səmasında qalıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1075\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #texnologiya #KAAN #Türkiyə #HərbiAviasiya #MüdafiəSənayesi",
   "tg_caption": "Türkiyənin milli döyüş təyyarəsi KAAN-ın 31 dekabr 2026-cı il tarixində həyata keçirilən növbəti sınaq uçuşu zamanı eniş şassisi yığılıb və hava gəmisi 15 min fut, yəni təxminən 4 572 metr hündürlüyə yüksəlib. Həmin sınaqda təyyarə 295 düyün (təxminən 546 km/saat) sürət həddinə çataraq ümumilikdə 34 dəqiqə ərzində səmasında qalıb.",
   "custom_source": "",
   "show_source": false,
@@ -11026,11 +11026,16 @@
     "type": "video"
    }
   ],
-  "cover": "20270101-104439-u-25e66987-r.jpg"
+  "cover": "20270101-104439-u-25e66987-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1075",
+  "published_at": "2027-01-01T06:48:16.610756+00:00",
+  "instagram_id": "18123150584101570",
+  "permalink": "https://www.instagram.com/reel/DhpMVxABARC/"
  },
  {
   "created": "2027-01-01T06:45:43.411775+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "TEXNOLOGİYA",
   "headline": "Türkiyə istehsalı KAAN döyüş təyyarəsi sınaq zamanı 15 min fut yüksəkliyə yüksəlib",
   "summary": "Türkiyənin imkanları ilə hazırlanan KAAN qırıcısı növbəti dəfə uğurlu sınaq uçuşu reallaşdırıb. 31 dekabr 2026 il tarixində reallaşan sınaq müddətində hava vasitəsi şassisini qatlayaraq səmada 34 dəqiqə keçirib.",
@@ -11050,6 +11055,10 @@
   "src_name": "",
   "id": "20270101-104439-u-25e66987-r-st",
   "kind": "story",
-  "image": "posts/20270101-104439-u-25e66987-r-st.jpg"
+  "image": "posts/20270101-104439-u-25e66987-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T06:48:28.535999+00:00",
+  "instagram_id": "18106708337061320",
+  "permalink": ""
  }
 ]
