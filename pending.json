@@ -11842,5 +11842,36 @@
   "published_at": "2027-01-01T12:06:02.513247+00:00",
   "instagram_id": "18198155407415188",
   "permalink": ""
+ },
+ {
+  "id": "20270101-161546-u-f6f412d9",
+  "kind": "news",
+  "created": "2027-01-01T12:15:46.390137+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIklGs3mM8rBcfnTmJGySeHRZBG0KPhAALKtAACQpa4SQ0AAf6WZVA5FT0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9365,
+  "manual_card_ids": [
+   9365
+  ],
+  "acc_asked": true
  }
 ]
