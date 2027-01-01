@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 92,
+  "count": 93,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -11779,7 +11779,7 @@
  },
  {
   "created": "2027-01-01T12:03:40.808531+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Tarif Şurasının məlumatına görə, benzin və dizel yanacağının qiyməti artırılır",
   "summary": "Tarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən Aİ-92 markalı benzin və dizel yanacağı 20 qəpik bahalaşacaq. Dəyişiklik ölkə üzrə bütün yanacaqdoldurma məntəqələrində şamil ediləcək.",
@@ -11788,7 +11788,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Tarif Şurasının məlumatına görə, benzin və dizel yanacağının qiyməti artırılır\n\nSabahdan benzin və dizel yanacağı 20 qəpik bahalaşır. Tarif Şurasının qərarına əsasən, ölkədə yanvarın 2-dən etibarən Aİ-92 markalı benzinin və dizelin hər litri 20 qəpik bahalaşacaq. Əvvəlki və yeni qiymətlərə gəldikdə, Aİ-92 benzininin əvvəlki dəyəri 1 manat 15 qəpik olduğu halda, yeni qiyməti 1 manat 35 qəpik olacaq; dizel yanacağının əvvəlki qiyməti 1 manat 10 qəpik idi, yeni qiyməti isə 1 manat 30 qəpik təşkil edəcək. Məsələn, maşınına 50 litr yanacaq alan sürücü sabahdan etibarən əvvəlki məbləğlə müqayisədə 10 manat çox pul ödəyəcək. Bu yeni qiymətlər 2027-ci il yanvarın 2-dən etibarən bütün yanacaqdoldurma məntəqələrində qüvvəyə minəcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #TarifŞurası #benzin #dizel #yanacaq",
+  "caption": "Tarif Şurasının məlumatına görə, benzin və dizel yanacağının qiyməti artırılır\n\nSabahdan benzin və dizel yanacağı 20 qəpik bahalaşır. Tarif Şurasının qərarına əsasən, ölkədə yanvarın 2-dən etibarən Aİ-92 markalı benzinin və dizelin hər litri 20 qəpik bahalaşacaq. Əvvəlki və yeni qiymətlərə gəldikdə, Aİ-92 benzininin əvvəlki dəyəri 1 manat 15 qəpik olduğu halda, yeni qiyməti 1 manat 35 qəpik olacaq; dizel yanacağının əvvəlki qiyməti 1 manat 10 qəpik idi, yeni qiyməti isə 1 manat 30 qəpik təşkil edəcək. Məsələn, maşınına 50 litr yanacaq alan sürücü sabahdan etibarən əvvəlki məbləğlə müqayisədə 10 manat çox pul ödəyəcək. Bu yeni qiymətlər 2027-ci il yanvarın 2-dən etibarən bütün yanacaqdoldurma məntəqələrində qüvvəyə minəcək.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1082\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #TarifŞurası #benzin #dizel #yanacaq",
   "tg_caption": "Sabahdan benzin və dizel yanacağı 20 qəpik bahalaşır. Tarif Şurasının qərarına əsasən, ölkədə yanvarın 2-dən etibarən Aİ-92 markalı benzinin və dizelin hər litri 20 qəpik bahalaşacaq. Əvvəlki və yeni qiymətlərə gəldikdə, Aİ-92 benzininin əvvəlki dəyəri 1 manat 15 qəpik olduğu halda, yeni qiyməti 1 manat 35 qəpik olacaq; dizel yanacağının əvvəlki qiyməti 1 manat 10 qəpik idi, yeni qiyməti isə 1 manat 30 qəpik təşkil edəcək. Məsələn, maşınına 50 litr yanacaq alan sürücü sabahdan etibarən əvvəlki məbləğlə müqayisədə 10 manat çox pul ödəyəcək. Bu yeni qiymətlər 2027-ci il yanvarın 2-dən etibarən bütün yanacaqdoldurma məntəqələrində qüvvəyə minəcək.",
   "custom_source": "",
   "show_source": false,
@@ -11808,11 +11808,16 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-160238-u-c09c37e6-r.jpg"
+  "cover": "20270101-160238-u-c09c37e6-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1082",
+  "published_at": "2027-01-01T12:05:49.827044+00:00",
+  "instagram_id": "18142387885633300",
+  "permalink": "https://www.instagram.com/reel/Dhpwt1rhp01/"
  },
  {
   "created": "2027-01-01T12:03:40.808531+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Tarif Şurasının məlumatına görə, benzin və dizel yanacağının qiyməti artırılır",
   "summary": "Tarif Şurasının qəbul etdiyi qərara əsasən, yanvarın 2-dən etibarən Aİ-92 markalı benzin və dizel yanacağı 20 qəpik bahalaşacaq. Dəyişiklik ölkə üzrə bütün yanacaqdoldurma məntəqələrində şamil ediləcək.",
@@ -11832,6 +11837,10 @@
   "src_name": "",
   "id": "20270101-160238-u-c09c37e6-r-st",
   "kind": "story",
-  "image": "posts/20270101-160238-u-c09c37e6-r-st.jpg"
+  "image": "posts/20270101-160238-u-c09c37e6-r-st.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T12:06:02.513247+00:00",
+  "instagram_id": "18198155407415188",
+  "permalink": ""
  }
 ]
