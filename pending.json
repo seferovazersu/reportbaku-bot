@@ -10811,5 +10811,43 @@
   "published_at": "2026-12-31T20:24:16.250568+00:00",
   "instagram_id": "18151107064599169",
   "permalink": ""
+ },
+ {
+  "id": "20270101-103848-u-2130b596",
+  "kind": "news",
+  "created": "2027-01-01T06:38:48.609081+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇦🇿 Bu gündən Azərbaycanda həqiqi hərbi xidmətə növbəti çağırış başlayıb\n\n2027-ci il yanvarın 1-dən 30-dək müddətli həqiqi hərbi xidmətə növbəti çağırış keçirilir.\n\nÇağırışa 2009-cu ildə doğulmuş və çağırış gününədək 18 yaşı tamam olmuş, həmçinin 1997–2008-ci illərdə doğulmuş, yaşı 30-dək olan vətəndaşlar cəlb edilirlər.\n\nBu, müddətli həqiqi hərbi xidmət keçməmiş, möhlət hüququ olmayan və ya hərbi xidmətə çağırışdan azad edilməmiş şəxslərə aiddir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkGms3SdF24AbN38Qx-L6C2DnNwMvnAAJ4K2sbQpa4SQyCgoUeF6nHAQADAgADbQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIkG2s3SdGn-sL0Mq-2kdYjbJl_mG9BAAJ5K2sbQpa4SVET5hJBC7tbAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇦🇿 Bu gündən Azərbaycanda həqiqi hərbi xidmətə növbəti çağırış başlayıb\n\n2027-ci il yanvar",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇦🇿 Bu gündən Azərbaycanda həqiqi hərbi xidmətə növbəti çağırış başlayıb\n\n2027-ci il yanvarın 1-dən 30-dək müddətli həqiq",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14390283411913610"
+  ],
+  "card_id": 9244,
+  "manual_card_ids": [
+   9244
+  ],
+  "acc_asked": true
  }
 ]
