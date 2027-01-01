@@ -11181,5 +11181,36 @@
   "id": "20270101-111815-u-99045d94-r-st",
   "kind": "story",
   "image": "posts/20270101-111815-u-99045d94-r-st.jpg"
+ },
+ {
+  "id": "20270101-141506-u-0a183bca",
+  "kind": "news",
+  "created": "2027-01-01T10:15:06.756493+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, polis orqanları tərəfindən saxlanılıb. S.İmanovun dələduzluq əməlləri ilə bağlı saxlanıldığı ehtimal edilir.\n\nHazırda araşdırma aparılır.\n\nQeyd edək ki, BTV yutub kanalının faktiki sahibi Sahil İmanov aylardır onun yanında çalışan onlarla şəxslərin əməkhaqlarını vermir. Bundan əlavə S. İmanovun çoxsaylı dələduz əməlləri də var. Onun bir sıra şəxslərin xaricdən maşın gətirmək, ev-alqı satqısı adı ilə külli miqdarda dələduzluq edərək pullarını mənimsədiyi bildirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkOGs3dlEco4VMsyyVbeWNnEBkT8hpAALTK2sbQpa4SSbjHHw4lW_AAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, pol",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "BTV Yutub kanalının direktoru Sahil İmanov saxlanılıb.\n\n\"Manset.az\" xəbər verir ki, o, polis orqanları tərəfindən saxlan",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9273,
+  "manual_card_ids": [
+   9273
+  ],
+  "acc_asked": true
  }
 ]
