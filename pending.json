@@ -238,10 +238,8 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 2,
-  "by": {
-   "reel": 2
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -12121,9 +12119,10 @@
    43621972,
    43621973,
    43621974,
-   43621975
+   43621975,
+   43621976
   ],
-  "created": "2027-01-01T15:15:51.006489+00:00"
+  "created": "2027-01-01T15:16:15.915325+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12613,26 +12612,21 @@
   "id": "20270101-191411-u-61e9bfb2",
   "kind": "news",
   "created": "2027-01-01T15:14:11.005729+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIk2Ws3wppl7ICzlofFmCvpXMWCLhHbAAL4sAACxcTBSeXHCMkoOvIkPQQ",
-    "type": "video"
-   }
-  ],
-  "category": "CƏMİYYƏT",
-  "headline": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "raw_text": "",
+  "media": [],
+  "category": "HAVA",
+  "headline": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "summary": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "caption_text": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "voiceover": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9437,
@@ -12647,9 +12641,75 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "hook": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true,
+  "preserve_text": false,
+  "custom_source": "",
+  "mood": "neytral",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T15:16:19.478680+00:00",
+  "status": "pending",
+  "category": "HAVA",
+  "headline": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "summary": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "tg_caption": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-191411-u-61e9bfb2-r",
+  "kind": "reel",
+  "video": "20270101-191411-u-61e9bfb2-r.mp4",
+  "voiceover": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "BAACAgIAAxkBAAIk2Ws3wppl7ICzlofFmCvpXMWCLhHbAAL4sAACxcTBSeXHCMkoOvIkPQQ",
+    "type": "video"
+   }
+  ],
+  "cover": "20270101-191411-u-61e9bfb2-r.jpg"
+ },
+ {
+  "created": "2027-01-01T15:16:19.478680+00:00",
+  "category": "HAVA",
+  "headline": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "summary": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "tg_caption": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-191411-u-61e9bfb2-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-191411-u-61e9bfb2-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
