@@ -12297,9 +12297,10 @@
    43622194,
    43622195,
    43622196,
-   43622197
+   43622197,
+   43622198
   ],
-  "created": "2027-01-01T21:36:09.867262+00:00"
+  "created": "2027-01-01T22:36:36.993949+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15331,5 +15332,32 @@
   "published_at": "2027-01-01T21:35:01.685786+00:00",
   "instagram_id": "17961771273314083",
   "permalink": ""
+ },
+ {
+  "id": "20270102-023636-u-2dc4d3ef",
+  "kind": "news",
+  "created": "2027-01-01T22:36:36.993814+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb.\n\nBildirilib ki, partlayış səslərinin mənşəyi hələlik məlum deyil.\n\nHadisə ilə bağlı araşdırmalar davam etdirilir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlwms4KjgPmuBE0Qf5nWy3aiGCt4JRAAJ6KWsbxcTBSQYKNqKeJ1hoAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"T",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İranın Məşhəd şəhərində üç partlayış səsi eşidilib.\n\n\"Report\" xəbər verir ki, bu barədə \"Tasnim\" agentliyi məlumat yayıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
