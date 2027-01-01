@@ -307,6 +307,20 @@ def fit_block(d, words, weight, max_w, size_max, size_min, max_lines, line_h, ma
     return f, size_min, lines[:limit], len(lines) > limit
 
 
+def fit_headline(d, words, max_w, size_max, size_min, max_lines, line_h, max_h=None):
+    """Keep the normal styling if possible; give a long headline extra lines
+    and smaller, still readable letters before resorting to a visible ellipsis."""
+    normal = fit_block(d, words, "extrabold", max_w, size_max, size_min,
+                       max_lines, line_h, max_h=max_h)
+    if not normal[3] and all(d.textlength(w, font=normal[0]) <= max_w for w in words):
+        return normal
+    result = fit_block(d, words, "extrabold", max_w, size_min, min(size_min,30),
+                       max(max_lines,9), line_h, max_h=max_h)
+    if any(d.textlength(w, font=result[0]) > max_w for w in words):
+        return (*result[:3], True)
+    return result
+
+
 def highlight_indices(words, phrases):
     norm = [norm_word(w) for w in words]
     idx = set()
@@ -440,8 +454,14 @@ def _overlay(photo, category, headline, summary, highlight, source_note, date, n
     s_top = footer_y - 36 - s_h
 
     h_words = (headline or "Xəbər").split()
-    hf, hsize, h_lines, h_trunc = fit_block(
-        d, h_words, "extrabold", max_w, title_cap(headline, 88), 48, 6, 1.12, max_h=max(145, s_top - 36 - 480))
+    hf, hsize, h_lines, h_trunc = fit_headline(
+        d, h_words, max_w, title_cap(headline, 88), 48, 6, 1.12, max_h=max(145, s_top - 36 - 480))
+    if h_trunc and s_words:
+        # Prefer the entire headline; the summary remains in the publication caption.
+        s_words, s_lines, s_h = [], [], 0
+        s_top = footer_y - 36
+        hf, hsize, h_lines, h_trunc = fit_headline(
+            d, h_words, max_w, title_cap(headline,88),48,6,1.12,max_h=s_top-36-480)
     h_h = len(h_lines) * int(hsize * 1.12)
     h_top = s_top - 36 - h_h
 
@@ -504,7 +524,7 @@ def _panel(photo, category, headline, summary, highlight, source_note, date):
 
     s_words = summary.split()
     h_words = headline.split()
-    hf, hsize, h_lines, h_trunc = fit_block(d, h_words, "extrabold", max_w, 66, 44, 4, 1.14, max_h=250)
+    hf, hsize, h_lines, h_trunc = fit_headline(d, h_words, max_w, 66, 44, 4, 1.14, max_h=250)
     hl = highlight_indices(h_words, highlight)
     y = draw_lines(d, MARGIN, y, h_words, h_lines, hf, hsize, 1.14,
                    lambda i: ELECTRIC if i in hl else WHITE, h_trunc)

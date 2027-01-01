@@ -27,7 +27,7 @@ import requests
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from make_post import (MARGIN, NAVY, NAVY_DEEP, ELECTRIC, RED, cover,
-                       font, wrap_words, fit_block, highlight_indices, draw_lines,
+                       font, wrap_words, fit_block, fit_headline, highlight_indices, draw_lines,
                        draw_tag, draw_topbar, draw_footer, background, gradient_mask, darken,
                        az_upper, baku_today, draw_logo, MUTED, clean_text)
 from news_bridge import VIEWER_SOURCE, strip_viewer_label
@@ -343,12 +343,12 @@ def make_cover_image(photo, category, headline, out, highlight=None, date=None, 
     words = headline.split()
     max_w = REEL_RIGHT-MARGIN
     d = ImageDraw.Draw(img)
-    f, size, lines, truncated = fit_block(d, words, "extrabold", max_w,
+    f, size, lines, truncated = fit_headline(d, words, max_w,
                                          title_cap(headline,88), 42, 5, 1.12, max_h=310)
     y = 1320 - len(lines)*int(size*1.12)
     if rect and rect[3]<=1080:
         y=max(y,rect[3]+76)
-        f,size,lines,truncated=fit_block(d,words,"extrabold",max_w,
+        f,size,lines,truncated=fit_headline(d,words,max_w,
             title_cap(headline,88),42,5,1.12,max_h=REEL_FOOTER-30-y)
     if rect and not no_watermark:
         watermark(img,rect,BRAND["mode"],font,[(0,0,VW,345),(0,y-80,VW,VH)])
@@ -598,8 +598,15 @@ def make_video(category, headline, summary, source_note, out, photo=None,
     max_w=REEL_RIGHT-MARGIN
     probe=ImageDraw.Draw(Image.new("RGB",(10,10)))
     h_words=headline.split()
-    hf,hsize,h_lines,h_trunc=fit_block(probe,h_words,"extrabold",max_w,
+    hf,hsize,h_lines,h_trunc=fit_headline(probe,h_words,max_w,
                         title_cap(headline,76),38,5,1.10,max_h=title_space)
+    if h_trunc:
+        # Long headline only: slightly expand upward, not into the footer or UI.
+        head_y=REEL_HEAD-100
+        tag_y=REEL_TAG-100
+        title_space=footer_y-40-head_y
+        hf,hsize,h_lines,h_trunc=fit_headline(probe,h_words,max_w,
+                            title_cap(headline,76),38,5,1.10,max_h=title_space)
     hl=highlight_indices(h_words,highlight)
     layers=[]
     if category:
@@ -623,7 +630,7 @@ def make_video(category, headline, summary, source_note, out, photo=None,
         gradient_mask((VW,VH),95,310,0.53,0.0),
         ImageChops.multiply(gradient_mask((VW,VH),max(310,tag_y-80),head_y-20,0.0,0.66),
                              gradient_mask((VW,VH),1510,1890,1.0,0.44)))
-    if media_rect and media_rect[1]>=300 and media_rect[3]<=REEL_TAG:
+    if media_rect and media_rect[1]>=300 and media_rect[3]<=tag_y:
         shade_mask.paste(0,media_rect)
     shade_img=Image.new("RGB",(VW,VH),NAVY_DEEP)
     wm_pos,wm_layers=None,None
