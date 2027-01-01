@@ -12246,9 +12246,11 @@
    43622140,
    43622141,
    43622142,
-   43622143
+   43622143,
+   43622144,
+   43622145
   ],
-  "created": "2027-01-01T20:02:32.103104+00:00"
+  "created": "2027-01-01T20:02:48.861667+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14540,20 +14542,22 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9607,
+  "card_id": 9611,
   "manual_card_ids": [
    9605,
    9606,
-   9607
+   9607,
+   9611
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "a8b2e475408acb177b2c170f41734093220d2592675e97376d88746ee3bcdec6",
+  "manual_card_phase": "reel",
+  "manual_card_key": "83b87db4c9e4e38831f959cf297ef6f5231f19e67661ee7cfcb2fc138a980c14",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "id": "20270102-000232-u-a0a51363",
@@ -14581,12 +14585,15 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9609,
+  "card_id": 9610,
   "manual_card_ids": [
-   9609
+   9609,
+   9610
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "c6688ac6278f45a416becf8b3ceaaeb3f5616b8adcf49e6e53d8c404dd1ac5b1",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "e74d318b057922bdebbefdf3656650d1bec0c7ca238e05bb74a74369b37656cc",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  }
 ]
