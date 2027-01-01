@@ -14707,6 +14707,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9618,
+  "manual_card_ids": [
+   9618
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "cb483243f2f17a6ae68f06ec186c88b8fa2b2bbae4160f82560a8fc72dce2e0d",
+  "acc_asked": true
  }
 ]
