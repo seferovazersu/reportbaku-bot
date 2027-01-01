@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 96,
+  "count": 97,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12114,9 +12114,11 @@
    43621965,
    43621966,
    43621967,
-   43621968
+   43621968,
+   43621969,
+   43621970
   ],
-  "created": "2027-01-01T14:31:22.237277+00:00"
+  "created": "2027-01-01T14:34:15.800448+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12537,7 +12539,7 @@
  },
  {
   "created": "2027-01-01T14:31:53.661694+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "ƏYLƏNCƏ",
   "headline": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı",
   "summary": "Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərini təbrik ediblər. Azyaşlılar isə onlardan müxtəlif hədiyyələr istəyiblər.",
@@ -12546,7 +12548,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı\n\nPaytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #YeniIl #SaxtaBaba #BakuZoom #Eylence",
+  "caption": "Paytaxt sakinlərinin Şaxta babadan Yeni il istəkləri açıqlandı\n\nPaytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1086\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #YeniIl #SaxtaBaba #BakuZoom #Eylence",
   "tg_caption": "Paytaxt sakinləri Şaxta babadan nələr istədilər?\n\nDünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il bayramı münasibətilə ənənəvi simvollar olan Şaxta baba və Qar qız vətəndaşlara xoş arzularını çatdıraraq onları təbrik ediblər.\n\nBalacalar Şaxta babadan hədiyyə olaraq nə gözlədiklərini dilə gətiriblər. Bu istəklər arasında oyuncaq maşın və telefon da var. Məktubunda çəhrayi ayı arzuedən bir qız isə istədiyi hədiyyəni şam ağacının altından tapdığını qeyd edib.\n\nYeni ilin gəlişinə az bir vaxt qala Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və müxtəlif hədiyyələri istədiklərini bildiriblər.",
   "custom_source": "",
   "show_source": false,
@@ -12566,7 +12568,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-183028-u-07905f4d-r.jpg"
+  "cover": "20270101-183028-u-07905f4d-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1086",
+  "published_at": "2027-01-01T14:34:05.110731+00:00",
+  "instagram_id": "18175390213471574",
+  "permalink": "https://www.instagram.com/reel/DhqBrRmqkmV/"
  },
  {
   "created": "2027-01-01T14:31:53.661694+00:00",
@@ -12589,8 +12596,12 @@
   "src_name": "",
   "id": "20270101-183028-u-07905f4d-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "published",
   "image": "posts/20270101-183028-u-07905f4d-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false,
+  "published_at": "2027-01-01T14:34:15.478258+00:00",
+  "instagram_id": "18116462711184219",
+  "permalink": ""
  }
 ]
