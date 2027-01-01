@@ -11297,5 +11297,36 @@
   "published_at": "2027-01-01T10:19:34.891626+00:00",
   "instagram_id": "18164852449513884",
   "permalink": ""
+ },
+ {
+  "id": "20270101-144627-u-2e7fc7ee",
+  "kind": "news",
+  "created": "2027-01-01T10:46:27.548635+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bu gündən pul köçürmələri ilə bağlı yeni hədd tətbiq olunur\n\nAzərbaycanda fiziki şəxslərin bir ay ərzində elektron pul köçürmələrinin ümumi məbləği 50 min manatı keçdikdə, həmin ayın sonunadək edilən hər növbəti köçürmə barədə Maliyyə Monitorinqi Xidmətinə məlumat veriləcək.\n\nOxu.Az xəbər verir ki, yeni qaydalara əsasən, bir əməliyyat üzrə 20 min manat və daha artıq elektron pul köçürmələri də quruma bildirilməlidir.\n\nTələb hesablararası, hesab açmadan və digər ödəniş alətləri vasitəsilə həyata keçirilən köçürmələrə şamil olunur.\n\nQeyd edək ki, aylıq 50 min manatlıq hədd hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslərə aid deyil.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkQWs3g8ppj6RDw-SodwABEa_xAAEMJ04AAhAsaxtClrhJ1L0saGPt_S0BAAMCAAN4AAM9BA",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bu gündən pul köçürmələri ilə bağlı yeni hədd tətbiq olunur\n\nAzərbaycanda fiziki şəxslərin",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bu gündən pul köçürmələri ilə bağlı yeni hədd tətbiq olunur\n\nAzərbaycanda fiziki şəxslərin bir ay ərzində elektron pul k",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9282,
+  "manual_card_ids": [
+   9282
+  ],
+  "acc_asked": true
  }
 ]
