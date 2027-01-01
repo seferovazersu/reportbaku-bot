@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 109,
+  "count": 110,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12248,9 +12248,10 @@
    43622144,
    43622145,
    43622146,
-   43622147
+   43622147,
+   43622149
   ],
-  "created": "2027-01-01T20:03:07.836993+00:00"
+  "created": "2027-01-01T20:08:33.516384+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14614,7 +14615,7 @@
  },
  {
   "created": "2027-01-01T20:03:13.507444+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır",
   "summary": "Bakıda 72A327 nömrəli motosikleti idarə edən azyaşlının təhlükəli hərəkətlər etdiyi bildirilib. Vətəndaş şikayətində onun digər hərəkət iştirakçılarının həyatını təhlükəyə atdığını qeyd edib. Paytaxt DYP İdarəsi məsələ ilə bağlı araşdırma aparıldığını açıqlayıb.",
@@ -14623,7 +14624,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngli “Tufan S150” markalı motosikleti idarə edən azyaşlının şəhər yollarında təhlükəli hərəkətlər etdiyi bildirilir. Vətəndaşın şikayətinə görə, həmin şəxs digər hərəkət iştirakçılarının həyatını təhlükəyə atır. İddia olunur ki, sürücü nömrə nişanını çıxararaq motosikletin ön təkərini qaldırır. Bakı Şəhər BPİ DYP İdarəsi videogörüntülərlə bağlı araşdırma aparıldığını, sürücünün müəyyən edilərək inzibati məsuliyyətə cəlb olunması istiqamətində tədbirlər görüldüyünü bildirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #DYP #motosiklet #YolHərəkəti",
+  "caption": "Bakıda azyaşlı motosiklet sürücüsü ilə bağlı araşdırma aparılır\n\nBakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngli “Tufan S150” markalı motosikleti idarə edən azyaşlının şəhər yollarında təhlükəli hərəkətlər etdiyi bildirilir. Vətəndaşın şikayətinə görə, həmin şəxs digər hərəkət iştirakçılarının həyatını təhlükəyə atır. İddia olunur ki, sürücü nömrə nişanını çıxararaq motosikletin ön təkərini qaldırır. Bakı Şəhər BPİ DYP İdarəsi videogörüntülərlə bağlı araşdırma aparıldığını, sürücünün müəyyən edilərək inzibati məsuliyyətə cəlb olunması istiqamətində tədbirlər görüldüyünü bildirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1102\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #DYP #motosiklet #YolHərəkəti",
   "tg_caption": "Bakıda 72A327 dövlət qeydiyyat nişanlı qırmızı rəngli “Tufan S150” markalı motosikleti idarə edən azyaşlının şəhər yollarında təhlükəli hərəkətlər etdiyi bildirilir. Vətəndaşın şikayətinə görə, həmin şəxs digər hərəkət iştirakçılarının həyatını təhlükəyə atır. İddia olunur ki, sürücü nömrə nişanını çıxararaq motosikletin ön təkərini qaldırır. Bakı Şəhər BPİ DYP İdarəsi videogörüntülərlə bağlı araşdırma aparıldığını, sürücünün müəyyən edilərək inzibati məsuliyyətə cəlb olunması istiqamətində tədbirlər görüldüyünü bildirib.",
   "custom_source": "",
   "show_source": false,
@@ -14644,7 +14645,11 @@
    }
   ],
   "cover": "20270101-235633-u-cd967f62-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1102",
+  "published_at": "2027-01-01T20:08:31.330934+00:00",
+  "instagram_id": "18135431446871249",
+  "permalink": "https://www.instagram.com/reel/Dhqn8ArygPh/"
  },
  {
   "created": "2027-01-01T20:03:13.507444+00:00",
@@ -14667,8 +14672,9 @@
   "src_name": "",
   "id": "20270101-235633-u-cd967f62-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270101-235633-u-cd967f62-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
