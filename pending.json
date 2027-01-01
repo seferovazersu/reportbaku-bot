@@ -12312,9 +12312,10 @@
    43622209,
    43622210,
    43622211,
-   43622212
+   43622212,
+   43622213
   ],
-  "created": "2027-01-01T22:40:36.986525+00:00"
+  "created": "2027-01-01T22:42:21.661946+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15507,7 +15508,7 @@
  },
  {
   "created": "2027-01-01T22:40:41.874127+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
   "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
@@ -15527,11 +15528,12 @@
   "src_name": "",
   "id": "20270102-023742-u-53283d84-p",
   "kind": "post",
-  "image": "posts/20270102-023742-u-53283d84-p.jpg"
+  "image": "posts/20270102-023742-u-53283d84-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T22:40:41.874127+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Tokayev Qazaxıstanda 2027-ci ili Ümumxalq Quruculuq İli elan edib",
   "summary": "Qazaxıstanda 2027-ci ilin \"Ümumxalq Quruculuq İli\" elan edilməsi barədə sərəncam imzalanıb. Təşəbbüs infrastrukturun inkişafına, həyat keyfiyyətinin yaxşılaşdırılmasına və biznes fəallığının artırılmasına yönəlib.",
@@ -15552,6 +15554,9 @@
   "id": "20270102-023742-u-53283d84-s",
   "kind": "story",
   "image": "posts/20270102-023742-u-53283d84-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-01T22:42:21.252835+00:00",
+  "instagram_id": "18215082814375430",
+  "permalink": ""
  }
 ]
