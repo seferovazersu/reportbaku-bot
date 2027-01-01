@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 102,
+  "count": 103,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12166,9 +12166,11 @@
    43622046,
    43622047,
    43622048,
-   43622049
+   43622049,
+   43622050,
+   43622051
   ],
-  "created": "2027-01-01T17:09:51.694211+00:00"
+  "created": "2027-01-01T17:12:18.928293+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13426,7 +13428,7 @@
  },
  {
   "created": "2027-01-01T17:09:55.421821+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "YOL",
   "headline": "Abşeron dairəvi dəmir yolunda gediş haqqı artırılır",
   "summary": "Yanvarın 5-dən etibarən Abşeron dairəvi dəmir yolu marşrutunda bilet qiymətləri dəyişəcək. Minimum gediş haqqı 40 qəpikdən 50 qəpiyə qaldırılacaq.",
@@ -13435,7 +13437,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nAbşeron dairəvi dəmir yolu marşrutu üzrə qatarların gediş haqqı 2027-ci il yanvarın 5-dən etibarən dəyişəcək. Yeniliklərə əsasən, minimum gediş haqqı əvvəlki 40 qəpik əvəzinə 50 qəpik müəyyənləşdirilib. Digər məsafələr üzrə də bilet qiymətlərində dəyişiklik olacaq və ödəniş yenə də sərnişinin qət etdiyi məsafəyə uyğun hesablanacaq. Azərbaycan Dəmir Yolları qiymət artımını elektrik enerjisi, yanacaq, qatarların texniki xidməti və dəmir yollarının saxlanılması xərclərinin çoxalması ilə əlaqələndirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AbşeronDəmirYolu #AzərbaycanDəmirYolları #GedişHaqqı #İctimaiNəqliyyat",
+  "caption": "Abşeron dairəvi dəmir yolunda gediş haqqı artırılır\n\nAbşeron dairəvi dəmir yolu marşrutu üzrə qatarların gediş haqqı 2027-ci il yanvarın 5-dən etibarən dəyişəcək. Yeniliklərə əsasən, minimum gediş haqqı əvvəlki 40 qəpik əvəzinə 50 qəpik müəyyənləşdirilib. Digər məsafələr üzrə də bilet qiymətlərində dəyişiklik olacaq və ödəniş yenə də sərnişinin qət etdiyi məsafəyə uyğun hesablanacaq. Azərbaycan Dəmir Yolları qiymət artımını elektrik enerjisi, yanacaq, qatarların texniki xidməti və dəmir yollarının saxlanılması xərclərinin çoxalması ilə əlaqələndirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1092\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AbşeronDəmirYolu #AzərbaycanDəmirYolları #GedişHaqqı #İctimaiNəqliyyat",
   "tg_caption": "Abşeron dairəvi dəmir yolu marşrutu üzrə qatarların gediş haqqı 2027-ci il yanvarın 5-dən etibarən dəyişəcək. Yeniliklərə əsasən, minimum gediş haqqı əvvəlki 40 qəpik əvəzinə 50 qəpik müəyyənləşdirilib. Digər məsafələr üzrə də bilet qiymətlərində dəyişiklik olacaq və ödəniş yenə də sərnişinin qət etdiyi məsafəyə uyğun hesablanacaq. Azərbaycan Dəmir Yolları qiymət artımını elektrik enerjisi, yanacaq, qatarların texniki xidməti və dəmir yollarının saxlanılması xərclərinin çoxalması ilə əlaqələndirib.",
   "custom_source": "",
   "show_source": false,
@@ -13455,7 +13457,12 @@
     "type": "photo"
    }
   ],
-  "cover": "20270101-210822-u-acd2e6e5-r.jpg"
+  "cover": "20270101-210822-u-acd2e6e5-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1092",
+  "published_at": "2027-01-01T17:12:16.075453+00:00",
+  "instagram_id": "18004374759021949",
+  "permalink": "https://www.instagram.com/reel/DhqTyS8zr6J/"
  },
  {
   "created": "2027-01-01T17:09:55.421821+00:00",
@@ -13478,8 +13485,12 @@
   "src_name": "",
   "id": "20270101-210822-u-acd2e6e5-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "published",
   "image": "posts/20270101-210822-u-acd2e6e5-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false,
+  "published_at": "2027-01-01T17:11:34.540299+00:00",
+  "instagram_id": "17886046065550780",
+  "permalink": ""
  }
 ]
