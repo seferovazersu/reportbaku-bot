@@ -11101,14 +11101,18 @@
   "groups": [
    "14390302461923082"
   ],
-  "card_id": 9266,
+  "card_id": 9267,
   "manual_card_ids": [
    9265,
-   9266
+   9266,
+   9267
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
