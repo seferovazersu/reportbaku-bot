@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 86,
+  "count": 87,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -10864,7 +10864,7 @@
  },
  {
   "created": "2027-01-01T06:39:45.295488+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Ölkəmizdə müddətli həqiqi hərbi xidmətə növbəti çağırış elan olunub",
   "summary": "Azərbaycanda müddətli həqiqi hərbi xidmətə növbəti çağırış mərhələsi bu gündən etibarən başlayıb. Tədbir 2027-ci il yanvarın 1-dən 30-dək baş tutacaq.",
@@ -10873,7 +10873,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Ölkəmizdə müddətli həqiqi hərbi xidmətə növbəti çağırış elan olunub\n\nAzərbaycanda müddətli həqiqi hərbi xidmətə növbəti çağırış prosesinə bu gündən start verilib. 2027-ci il yanvarın 1-dən 30-dək həyata keçirilən bu çağırış kampaniyası çərçivəsində ölkə vətəndaşları hərbi xidmətə cəlb olunurlar. Siyahıya 2009-cu ildə anadan olmuş və hərbi xidmətə çağırış gününə qədər 18 yaşı tamam olan gənclər, eləcə də 1997–2008-ci illər aralığında doğulan və 30 yaşına çatmamış şəxslər daxildirlər. Qeyd olunan şərtlər hələ də müddətli həqiqi hərbi xidmətdə olmamış, qanunvericiliyə əsasən möhlət hüququ əldə etməmiş və ya hərbi xidmətdən tam azad olunmamış vətəndaşları əhatə edir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hərbixidmət #çağırış #ordu",
+  "caption": "Ölkəmizdə müddətli həqiqi hərbi xidmətə növbəti çağırış elan olunub\n\nAzərbaycanda müddətli həqiqi hərbi xidmətə növbəti çağırış prosesinə bu gündən start verilib. 2027-ci il yanvarın 1-dən 30-dək həyata keçirilən bu çağırış kampaniyası çərçivəsində ölkə vətəndaşları hərbi xidmətə cəlb olunurlar. Siyahıya 2009-cu ildə anadan olmuş və hərbi xidmətə çağırış gününə qədər 18 yaşı tamam olan gənclər, eləcə də 1997–2008-ci illər aralığında doğulan və 30 yaşına çatmamış şəxslər daxildirlər. Qeyd olunan şərtlər hələ də müddətli həqiqi hərbi xidmətdə olmamış, qanunvericiliyə əsasən möhlət hüququ əldə etməmiş və ya hərbi xidmətdən tam azad olunmamış vətəndaşları əhatə edir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1074\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #hərbixidmət #çağırış #ordu",
   "tg_caption": "Azərbaycanda müddətli həqiqi hərbi xidmətə növbəti çağırış prosesinə bu gündən start verilib. 2027-ci il yanvarın 1-dən 30-dək həyata keçirilən bu çağırış kampaniyası çərçivəsində ölkə vətəndaşları hərbi xidmətə cəlb olunurlar. Siyahıya 2009-cu ildə anadan olmuş və hərbi xidmətə çağırış gününə qədər 18 yaşı tamam olan gənclər, eləcə də 1997–2008-ci illər aralığında doğulan və 30 yaşına çatmamış şəxslər daxildirlər. Qeyd olunan şərtlər hələ də müddətli həqiqi hərbi xidmətdə olmamış, qanunvericiliyə əsasən möhlət hüququ əldə etməmiş və ya hərbi xidmətdən tam azad olunmamış vətəndaşları əhatə edir.",
   "custom_source": "",
   "show_source": false,
@@ -10884,7 +10884,12 @@
   "src_name": "",
   "id": "20270101-103848-u-2130b596-p",
   "kind": "post",
-  "image": "posts/20270101-103848-u-2130b596-p.jpg"
+  "image": "posts/20270101-103848-u-2130b596-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1074",
+  "published_at": "2027-01-01T06:40:15.427817+00:00",
+  "instagram_id": "18401011501225046",
+  "permalink": "https://www.instagram.com/p/DhpLgdXJl1T/"
  },
  {
   "created": "2027-01-01T06:39:45.295488+00:00",
