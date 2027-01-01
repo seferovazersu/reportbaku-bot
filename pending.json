@@ -12109,9 +12109,10 @@
    43621952,
    43621953,
    43621954,
-   43621955
+   43621955,
+   43621964
   ],
-  "created": "2027-01-01T14:06:32.859510+00:00"
+  "created": "2027-01-01T14:30:28.586565+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12477,5 +12478,39 @@
   "id": "20270101-175719-u-f7320dc5-r-st",
   "kind": "story",
   "image": "posts/20270101-175719-u-f7320dc5-r-st.jpg"
+ },
+ {
+  "id": "20270101-183028-u-07905f4d",
+  "kind": "news",
+  "created": "2027-01-01T14:30:28.586342+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş diləklərini çatdıraraq hər kəsi Dünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il münasibətilə təbrik ediblər.\n\nAzyaşlılar Şaxta babadan gözlədikləri hədiyyələri dilə gətiriblər. Onların istəkləri sırasında telefon və oyuncaq maşın yer alır. Məktubunda çəhrayi ayı istədiyini qeyd edən qız isə arzuladığı hədiyyəni şam ağacının altından tapdığını bildirib.\nQısa xülasə: Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərinə xoş arzularını çatdırıblar.\nDiktor: Yeni ilin gəlişinə sayılı saatlar qalarkən Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və digər hədiyyələri istəyiblər.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkx2s3sxd1noOkdC1Uil4uJD5DfnyWAAJOIWsbxM-5SXqGgi5SSuEKAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Paytaxt sakinləri Şaxta babadan nələr istədilər? \nYeni ildə ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş dilə",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9425,
+  "manual_card_ids": [
+   9425
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "eb226ac5d01d66c1b822228b223fe7be647ebafee5f42278dd4d82f114a74efe",
+  "acc_asked": true
  }
 ]
