@@ -11967,11 +11967,15 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9376,
+  "card_id": 9379,
   "manual_card_ids": [
-   9376
+   9376,
+   9379
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false,
+  "card_sent": true
  },
  {
   "id": "20270101-164728-u-1d2306d3",
@@ -11998,10 +12002,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9377,
+  "card_id": 9378,
   "manual_card_ids": [
-   9377
+   9377,
+   9378
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
