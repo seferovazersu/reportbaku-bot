@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 107,
+  "count": 108,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12221,9 +12221,10 @@
    43622116,
    43622117,
    43622118,
-   43622119
+   43622119,
+   43622120
   ],
-  "created": "2027-01-01T19:45:29.154134+00:00"
+  "created": "2027-01-01T19:47:18.209482+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14250,7 +14251,7 @@
  },
  {
   "created": "2027-01-01T19:45:33.665378+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Masallıda avtomobil çaya aşıb, sürücü ölüb",
   "summary": "Masallı rayonunda baş verən yol qəzasında avtomobil çaya düşüb. Hadisə nəticəsində nəqliyyat vasitəsinin sürücüsü aldığı xəsarətlərdən həyatını itirib.",
@@ -14259,7 +14260,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Masallıda avtomobil çaya aşıb, sürücü ölüb\n\nMasallı rayonunun Kosakül ərazisində ölümlə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. İdarəetmədən çıxan \"Mercedes\" markalı avtomobil yol kənarından çay yatağına yuvarlanıb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib. Vəfat edən şəxsin Masallı rayon sakini, 1972-ci il təvəllüdlü Taleh Həsənov olduğu müəyyən edilib. Faktla bağlı araşdırma aparılır.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masallı #qəza #xeberler",
+  "caption": "Masallıda avtomobil çaya aşıb, sürücü ölüb\n\nMasallı rayonunun Kosakül ərazisində ölümlə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. İdarəetmədən çıxan \"Mercedes\" markalı avtomobil yol kənarından çay yatağına yuvarlanıb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib. Vəfat edən şəxsin Masallı rayon sakini, 1972-ci il təvəllüdlü Taleh Həsənov olduğu müəyyən edilib. Faktla bağlı araşdırma aparılır.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1099\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Masallı #qəza #xeberler",
   "tg_caption": "Masallı rayonunun Kosakül ərazisində ölümlə nəticələnən yol nəqliyyat hadisəsi qeydə alınıb. İdarəetmədən çıxan \"Mercedes\" markalı avtomobil yol kənarından çay yatağına yuvarlanıb. Qəza nəticəsində sürücü hadisə yerində dünyasını dəyişib. Vəfat edən şəxsin Masallı rayon sakini, 1972-ci il təvəllüdlü Taleh Həsənov olduğu müəyyən edilib. Faktla bağlı araşdırma aparılır.",
   "custom_source": "",
   "show_source": false,
@@ -14271,11 +14272,15 @@
   "id": "20270101-234434-u-cf06ee18-p",
   "kind": "post",
   "image": "posts/20270101-234434-u-cf06ee18-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1099",
+  "published_at": "2027-01-01T19:47:17.158984+00:00",
+  "instagram_id": "18140217089492952",
+  "permalink": "https://www.instagram.com/p/DhqllLFNMX1/"
  },
  {
   "created": "2027-01-01T19:45:33.665378+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Masallıda avtomobil çaya aşıb, sürücü ölüb",
   "summary": "Masallı rayonunda baş verən yol qəzasında avtomobil çaya düşüb. Hadisə nəticəsində nəqliyyat vasitəsinin sürücüsü aldığı xəsarətlərdən həyatını itirib.",
@@ -14295,6 +14300,7 @@
   "src_name": "",
   "id": "20270101-234434-u-cf06ee18-s",
   "kind": "story",
-  "image": "posts/20270101-234434-u-cf06ee18-s.jpg"
+  "image": "posts/20270101-234434-u-cf06ee18-s.jpg",
+  "with_source": false
  }
 ]
