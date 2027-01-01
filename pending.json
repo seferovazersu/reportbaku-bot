@@ -12294,9 +12294,10 @@
    43622191,
    43622192,
    43622193,
-   43622194
+   43622194,
+   43622195
   ],
-  "created": "2027-01-01T21:30:28.449954+00:00"
+  "created": "2027-01-01T21:35:02.139551+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15264,7 +15265,7 @@
  },
  {
   "created": "2027-01-01T21:30:34.433385+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
   "summary": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
@@ -15293,7 +15294,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-012753-u-d853af0a-r.jpg"
+  "cover": "20270102-012753-u-d853af0a-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T21:30:34.433385+00:00",
@@ -15316,9 +15318,12 @@
   "src_name": "",
   "id": "20270102-012753-u-d853af0a-r-st",
   "kind": "story",
-  "status": "publishing",
+  "status": "published",
   "image": "posts/20270102-012753-u-d853af0a-r-st.jpg",
   "story_preview_sent": true,
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-01T21:35:01.685786+00:00",
+  "instagram_id": "17961771273314083",
+  "permalink": ""
  }
 ]
