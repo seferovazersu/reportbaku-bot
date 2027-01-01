@@ -11546,5 +11546,36 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own"
+ },
+ {
+  "id": "20270101-154317-u-384bba17",
+  "kind": "news",
+  "created": "2027-01-01T11:43:17.290808+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚰 Azərbaycanda su üzrə yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarlarına əsasən, 2027-ci il yanvarın 2-dən yeni tariflər qüvvəyə minəcək.\n\n👥 Əhali üzrə:\n▪️ Su ödənişləri illik istehlaka uyğun pilləli tariflə hesablanacaq.\n▪️ Sayğacsız abonentlər üçün aylıq norma adambaşına 5 m³ olacaq.\n▪️ Kanalizasiya haqqı yalnız xidmət şəbəkəsi mövcud olduqda tutulacaq.\n\n🏢 Müəssisələr üzrə:\n▪️ “Azəristiliktəchizat” ASC – 1,20 manat/m³ (kanalizasiya daxil).\n▪️ “Regional Su Meliorasiya” QSC – 0,20 manat/m³.\n▪️ “İri Şəhərlərin Su Təchizatı” QSC (xam suyun topdansatışı) – 0,05 manat/m³.\n\n🌱 Suvarma və xam su üzrə:\n▪️ Əkin sahələrinin suvarılması üçün istifadə haqqının yuxarı həddi təsdiqlənib.\n▪️ 2028-ci il yanvarın 1-dən müəyyən xam su istehlakçılarına sayğac olmadıqda 50% yüksək tarif tətbiq ediləcək.\n\n📌 Yanvarın 2-dək istehlak edilmiş suyun dəyəri əvvəlki tariflərlə hesablanacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkSms3jZWUfG2sCGV2J7cVe6NmGflmAAJALGsbQpa4SeaToZXwQrL_AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚰 Azərbaycanda su üzrə yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarlarına əsasən, 2027",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚰 Azərbaycanda su üzrə yeni tariflər təsdiqləndi\n\nTarif Şurasının qərarlarına əsasən, 2027-ci il yanvarın 2-dən yeni tar",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9325,
+  "manual_card_ids": [
+   9325
+  ],
+  "acc_asked": true
  }
 ]
