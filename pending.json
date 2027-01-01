@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 111,
+  "count": 112,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12264,9 +12264,10 @@
    43622159,
    43622160,
    43622161,
-   43622162
+   43622162,
+   43622163
   ],
-  "created": "2027-01-01T20:14:15.864098+00:00"
+  "created": "2027-01-01T20:16:49.794620+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14829,7 +14830,7 @@
  },
  {
   "created": "2027-01-01T20:14:23.906529+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Qaradağda 43 kiloqrama yaxın narkotiklə saxlanılan şəxslər həbs edilib",
   "summary": "Qaradağ rayonunda həyata keçirilən tədbirlər nəticəsində Röyal Şahmarov və Aydın Abdullayev saxlanılıb. Onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə aşkarlanıb və barələrində həbs qətimkan tədbiri seçilib.",
@@ -14838,7 +14839,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Qaradağda 43 kiloqrama yaxın narkotiklə saxlanılan şəxslər həbs edilib\n\nQaradağ rayonunda icra olunan əməliyyatlar çərçivəsində Röyal Şahmarov və Aydın Abdullayev tutulub. Onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə tapılaraq götürülüb. Araşdırmalar zamanı onların sosial şəbəkələrdə tanış olduqları və xaricdə fəaliyyət göstərən narkotacirlərin tapşırıqları ilə ölkəyə qaçaqmalçılıq yolu ilə gətirilən narkotiklərin qanunsuz dövriyyəsini təşkil etdikləri üzə çıxıb. Hər iki faktla əlaqədar Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi başlanılıb və məhkəmənin qərarı ilə həmin şəxslər barəsində həbs qətimkan tədbiri tətbiq olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaradağ #Narkotik #Polis #Əməliyyat",
+  "caption": "Qaradağda 43 kiloqrama yaxın narkotiklə saxlanılan şəxslər həbs edilib\n\nQaradağ rayonunda icra olunan əməliyyatlar çərçivəsində Röyal Şahmarov və Aydın Abdullayev tutulub. Onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə tapılaraq götürülüb. Araşdırmalar zamanı onların sosial şəbəkələrdə tanış olduqları və xaricdə fəaliyyət göstərən narkotacirlərin tapşırıqları ilə ölkəyə qaçaqmalçılıq yolu ilə gətirilən narkotiklərin qanunsuz dövriyyəsini təşkil etdikləri üzə çıxıb. Hər iki faktla əlaqədar Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi başlanılıb və məhkəmənin qərarı ilə həmin şəxslər barəsində həbs qətimkan tədbiri tətbiq olunub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1105\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Qaradağ #Narkotik #Polis #Əməliyyat",
   "tg_caption": "Qaradağ rayonunda icra olunan əməliyyatlar çərçivəsində Röyal Şahmarov və Aydın Abdullayev tutulub. Onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə tapılaraq götürülüb. Araşdırmalar zamanı onların sosial şəbəkələrdə tanış olduqları və xaricdə fəaliyyət göstərən narkotacirlərin tapşırıqları ilə ölkəyə qaçaqmalçılıq yolu ilə gətirilən narkotiklərin qanunsuz dövriyyəsini təşkil etdikləri üzə çıxıb. Hər iki faktla əlaqədar Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi başlanılıb və məhkəmənin qərarı ilə həmin şəxslər barəsində həbs qətimkan tədbiri tətbiq olunub.",
   "custom_source": "",
   "show_source": false,
@@ -14859,7 +14860,11 @@
    }
   ],
   "cover": "20270102-000842-u-1fd43e97-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1105",
+  "published_at": "2027-01-01T20:16:47.310001+00:00",
+  "instagram_id": "17999460933072908",
+  "permalink": "https://www.instagram.com/reel/Dhqo5Z-KRCb/"
  },
  {
   "created": "2027-01-01T20:14:23.906529+00:00",
@@ -14882,8 +14887,9 @@
   "src_name": "",
   "id": "20270102-000842-u-1fd43e97-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-000842-u-1fd43e97-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
