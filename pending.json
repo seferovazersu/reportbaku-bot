@@ -12269,9 +12269,11 @@
    43622164,
    43622165,
    43622166,
-   43622167
+   43622167,
+   43622168,
+   43622169
   ],
-  "created": "2027-01-01T20:36:09.167220+00:00"
+  "created": "2027-01-01T20:39:44.913414+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14925,27 +14927,25 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9633,
+  "card_id": 9635,
   "manual_card_ids": [
-   9633
+   9633,
+   9635
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "0ee4d6073e8146e7a90dca16ab8a77e5069c982a44e5631805dd7cc05c59d568",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "a44999ced318962863c942325549b3058fdf90d910986a791c433b9d3dc7eeca",
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false
  },
  {
   "id": "20270102-003609-u-f7d42fbc",
   "kind": "news",
   "created": "2027-01-01T20:36:09.167129+00:00",
-  "status": "awaiting_media",
+  "status": "cancelled",
   "custom": true,
-  "raw_text": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAIln2s4DdnLmDwuqS8luEGPr_PEmX6-AAJutAACxcTBSU0z83cCLTEdPQQ",
-    "type": "video"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
   "headline": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
   "summary": "",
