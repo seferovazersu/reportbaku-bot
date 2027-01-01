@@ -12273,9 +12273,10 @@
    43622168,
    43622169,
    43622170,
-   43622171
+   43622171,
+   43622172
   ],
-  "created": "2027-01-01T20:40:35.160229+00:00"
+  "created": "2027-01-01T20:40:48.762438+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14969,5 +14970,32 @@
   "manual_card_phase": "account",
   "manual_card_key": "a3222dca1e6929af5f4b863ea5a5d7484f2c5bc0e75aea4af0057c8482b55ef3",
   "acc_asked": true
+ },
+ {
+  "id": "20270102-004048-u-c528d537",
+  "kind": "news",
+  "created": "2027-01-01T20:40:48.762347+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Blogger Arife necə ariqladığındar danişib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIlpms4D0xZZaUNFTYitw0sPiB4baqZAAJ3tAACxcTBSYRWJJVLCXFmPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Blogger Arife necə ariqladığındar danişib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Blogger Arife necə ariqladığındar danişib",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
