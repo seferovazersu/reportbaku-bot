@@ -238,10 +238,8 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 3,
-  "by": {
-   "reel": 3
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -12215,9 +12213,10 @@
    43622106,
    43622109,
    43622110,
-   43622111
+   43622111,
+   43622112
   ],
-  "created": "2027-01-01T19:29:06.400323+00:00"
+  "created": "2027-01-01T19:29:20.129056+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14089,26 +14088,30 @@
   "id": "20270101-232726-u-a3d90baf",
   "kind": "news",
   "created": "2027-01-01T19:27:26.907543+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlZms3_g1pbYTk79fJ2CQ3Q3pWsIKkAAKgKGsbxcTBSa2jXbsJai0FAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "İsrailin Baş naziri Ayzenkot İranla bağlı ehtiyatlı qərarlar veriləcəyini bildirib",
+  "summary": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqlayıb. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını qeyd edib.",
+  "caption_text": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
+  "voiceover": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqladı. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını bildirdi.",
+  "hashtags": [
+   "#İsrail",
+   "#Ayzenkot",
+   "#İran",
+   "#Siyasət"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini de",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Ayzenkot",
+   "İsrail",
+   "İran"
+  ],
   "source_note": "",
   "source_title": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenk",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9577,
@@ -14122,8 +14125,61 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false,
+  "preserve_text": true,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T19:29:23.653303+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İsrailin Baş naziri Ayzenkot İranla bağlı ehtiyatlı qərarlar veriləcəyini bildirib",
+  "summary": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqlayıb. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını qeyd edib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #Ayzenkot #İran",
+  "tg_caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-232726-u-a3d90baf-p",
+  "kind": "post",
+  "image": "posts/20270101-232726-u-a3d90baf-p.jpg"
+ },
+ {
+  "created": "2027-01-01T19:29:23.653303+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "İsrailin Baş naziri Ayzenkot İranla bağlı ehtiyatlı qərarlar veriləcəyini bildirib",
+  "summary": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqlayıb. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını qeyd edib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #Ayzenkot #İran",
+  "tg_caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-232726-u-a3d90baf-s",
+  "kind": "story",
+  "image": "posts/20270101-232726-u-a3d90baf-s.jpg"
  }
 ]
