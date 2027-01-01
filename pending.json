@@ -14829,7 +14829,7 @@
  },
  {
   "created": "2027-01-01T20:14:23.906529+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Qaradağda 43 kiloqrama yaxın narkotiklə saxlanılan şəxslər həbs edilib",
   "summary": "Qaradağ rayonunda həyata keçirilən tədbirlər nəticəsində Röyal Şahmarov və Aydın Abdullayev saxlanılıb. Onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə aşkarlanıb və barələrində həbs qətimkan tədbiri seçilib.",
@@ -14858,7 +14858,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-000842-u-1fd43e97-r.jpg"
+  "cover": "20270102-000842-u-1fd43e97-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T20:14:23.906529+00:00",
