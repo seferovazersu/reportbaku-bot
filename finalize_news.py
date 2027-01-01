@@ -90,19 +90,22 @@ TG_LAST_ERR = ""
 
 
 def tg_post(method, data, files=None):
+    global TG_LAST_ERR
+    TG_LAST_ERR = ""
     if not (TG_TOKEN and TG_CHAT):
+        TG_LAST_ERR = "Telegram ayarları yoxdur"
         print("  Telegram ayarları yoxdur.")
         return False
     try:
         r = requests.post("https://api.telegram.org/bot%s/%s" % (TG_TOKEN, method),
                           data=dict(data, chat_id=TG_CHAT), files=files, timeout=180)
         if not r.ok:
-            global TG_LAST_ERR
             TG_LAST_ERR = "%s: %s" % (r.status_code, r.text[:200])
             print("  Telegram xətası:", r.status_code, r.text[:200])
         return r.ok
     except Exception as e:
-        print("  Telegram xətası:", str(e)[:150])
+        TG_LAST_ERR = "unknown: " + type(e).__name__
+        print("  Telegram xətası:", TG_LAST_ERR)
         return False
 
 
@@ -390,6 +393,75 @@ def _manual_exact_fields(e, raw, fallback=True):
     return raw
 
 
+def reel_story_preview(reel, pending, photo=None, video=None, credit="", highlight=None):
+    """Prepare/deliver the independent, manual-approval Story before the large Reel upload."""
+    rid = reel["id"]
+    sid = rid + "-st"
+    story = next((p for p in pending if p.get("id") == sid), None)
+    if story and (story.get("status") != "pending" or story.get("story_preview_sent")):
+        return True
+    story_img = POSTS_DIR / (sid + ".jpg")
+    if not story:
+        # Copy only publication metadata; never make the Story a video post.
+        story = {k:v for k,v in reel.items() if k not in (
+            "video", "cover", "media_fids", "src_video_file_id", "voiceover",
+            "mood", "original_audio", "rebuild_mode", "rebuild_target",
+            "story_retry_requested", "story_preview_sent", "story_preview_error",
+            "tg_link", "instagram_id", "permalink", "published_at", "published_via",
+            "with_source", "msg", "status", "kind", "id")}
+        story.update(id=sid, kind="story", status="pending",
+                     image=str(story_img).replace("\\", "/"),
+                     story_preview_sent=False)
+    try:
+        if not story_img.is_file() or story_img.stat().st_size == 0:
+            POSTS_DIR.mkdir(parents=True, exist_ok=True)
+            set_brand(reel.get("account", ""))
+            try:
+                make_story_image(photo, reel["category"], reel["headline"], str(story_img),
+                                 highlight=highlight or [], source_note=credit,
+                                 summary=reel["summary"], no_brand=bool(reel.get("president_brandless")),
+                                 no_watermark=bool(reel.get("no_watermark")))
+                if not story_img.is_file() or not story_img.stat().st_size:
+                    raise RuntimeError("Story faylı yaranmadı")
+            except Exception as ex:
+                print("  Story renderer:", type(ex).__name__, str(ex)[:120])
+                story_img.unlink(missing_ok=True)
+                # A rendered Reel frame already has the approved visual and branding.
+                if not video or not Path(video).is_file():
+                    raise
+                if not run_ffmpeg(["-ss", "0", "-i", str(video), "-frames:v", "1",
+                                    "-vf", contain_filter(1080,1920),
+                                    "-q:v", "2", str(story_img)]):
+                    raise RuntimeError("Story üçün video kadrı alınmadı")
+                if not story_img.is_file() or not story_img.stat().st_size:
+                    raise RuntimeError("Story üçün video kadrı boşdur")
+        if not any(p.get("id") == sid for p in pending):
+            pending.append(story)
+        brand = "BakuZoom" if reel.get("account") == "bz" else "ReportBaku"
+        data = {"caption": "🏷 "+brand+"\n📲 STORY (reels-in foto versiyası)\n\n"+reel["headline"][:200],
+                "reply_markup": buttons("📲 Story paylaş", "story", sid)}
+        with story_img.open("rb") as sf:
+            sent = tg_post("sendPhoto", data, files={"photo":sf})
+        # Only retry via document after an explicit media rejection. An ambiguous
+        # network failure might already have delivered the photo: do not duplicate.
+        if not sent and TG_LAST_ERR.startswith(("400:", "413:", "415:", "422:")):
+            with story_img.open("rb") as sf:
+                sent = tg_post("sendDocument", data, files={"document":sf})
+        story["story_preview_sent"] = bool(sent)
+        if sent:
+            story.pop("story_preview_error", None)
+            print("  Reels Story önizləməsi göndərildi:", sid)
+            return True
+        story["story_preview_error"] = TG_LAST_ERR[:200] or "Telegram göndərişi alınmadı"
+        print("  Reels Story göndərilmədi:", story["story_preview_error"])
+    except Exception as ex:
+        print("  Reels Story hazırlanmadı:", type(ex).__name__, str(ex)[:120])
+        if any(p.get("id") == sid for p in pending):
+            story["story_preview_error"] = type(ex).__name__
+    # The Reel must still be delivered. Explicit recovery via its button.
+    return False
+
+
 def build_for(e, pending):
     set_brand(e.get("account", ""))
     if e.get("growth"):
@@ -639,6 +711,8 @@ def build_for(e, pending):
                 if vid_fid and not e.get("original_audio"):
                     reel["src_video_file_id"] = vid_fid
                 pending.append(reel)
+                story_ok = reel_story_preview(reel, pending, photo=photo, video=out,
+                                               credit=viewer_credit, highlight=e.get("highlight", []))
                 rows = [[{"text": "🔁 Başqa səslə", "callback_data": "voice:" + rid}]] + share_rows(rid, "post")
                 if reel.get("src_video_file_id"):
                     rows = [[{"text": "🔉 Zəif orijinal + diktor", "callback_data": "reelm:%s" % rid}],
@@ -647,7 +721,11 @@ def build_for(e, pending):
                             [{"text": "🔊 Orijinal · Instagram", "callback_data": "reelo:%s:ig" % rid},
                              {"text": "🔊 Orijinal · Telegram", "callback_data": "reelo:%s:tg" % rid}]] + rows
                 _cap = (warn + "🎬 REELS ÖNİZLƏMƏ (%d san., səs: %s)\n\n%s" % (round(res["duration"]), res["model"], e["headline"]))[:900]
-                _kb = json.dumps({"inline_keyboard": share_src_rows(rid)})
+                preview_rows = share_src_rows(rid)
+                if not story_ok:
+                    preview_rows.insert(0, [{"text": "📲 Story-ni yenidən hazırla", "callback_data": "storyretry:" + rid}])
+                    _cap = ("⚠️ Story önizləməsi alınmadı. Aşağıdakı Story düyməsi ilə ayrıca yenidən yoxlayın.\n\n" + _cap)[:900]
+                _kb = json.dumps({"inline_keyboard": preview_rows})
                 with open(out, "rb") as f:
                     _ok = tg_post("sendVideo", {"caption": _cap, "supports_streaming": "true", "width": VW, "height": VH,
                                                 "reply_markup": _kb}, files={"video": f})
@@ -658,21 +736,6 @@ def build_for(e, pending):
                     notify("⚠️ Reels önizləməsi göndərilmədi (video Telegram-a yüklənmədi). Səbəb: %s" % TG_LAST_ERR[:200])
                 if (e.get("trend_expanded") or e.get("manual_text_flow")) and not e.get("want_post", True):
                     notify(("🏷 "+("BakuZoom" if e.get("account")=="bz" else "ReportBaku")+"\n" if e.get("manual_text_flow") else "")+"📝 Instagram-da görünəcək geniş mətn (Reels):\n\n" + caption)
-                sid_r = rid + "-st"
-                story_img = POSTS_DIR / (sid_r + ".jpg")
-                try:
-                    try:
-                        make_story_image(photo, e["category"], e["headline"], str(story_img), highlight=e.get("highlight", []), source_note=viewer_credit, summary=e.get("summary", ""), no_brand=no_brand, no_watermark=no_watermark)
-                    except Exception:
-                        run_ffmpeg(["-ss", "0.5", "-i", str(out), "-frames:v", "1",
-                                    "-vf", contain_filter(1080,1920),
-                                    "-q:v", "2", str(story_img)])
-                    pending.append(dict(entry_common, id=sid_r, kind="story", image=str(story_img).replace("\\", "/")))
-                    with open(story_img, "rb") as sf:
-                        tg_post("sendPhoto", {"caption": (("🏷 "+("BakuZoom" if e.get("account")=="bz" else "ReportBaku")+"\n") if e.get("manual_text_flow") else "")+"📲 STORY (reels-in foto versiyası)\n\n" + e["headline"][:200],
-                                              "reply_markup": buttons("📲 Story paylaş", "story", sid_r)}, files={"photo": sf})
-                except Exception as ex:
-                    print("  Reels story hazırlanmadı:", str(ex)[:100])
     if e.get("want_post", True):
         # --- 3) Story (9:16 şəkil: media tam ekran + başlıq) ---
         sid = base + "-s"
@@ -948,6 +1011,39 @@ def main():
             r["status"] = "pending"
             print("  XƏTA:", str(ex)[:200])
             notify("⚠️ Orijinal səslə hazırlanmadı: %s" % str(ex)[:200])
+        safe_save_pending(pending, PENDING_FILE)
+    for r in [p for p in pending if p.get("kind") == "reel" and p.get("story_retry_requested")]:
+        r.pop("story_retry_requested", None)
+        try:
+            set_brand(r.get("account", ""))
+            sid = r["id"]+"-st"
+            path = POSTS_DIR / (sid+".jpg")
+            photo = None
+            # If generation failed, recover the image from original Telegram media
+            # where possible; otherwise use the normal branded text-only template.
+            if not path.is_file() and r.get("media_fids"):
+                source = {"id": r["id"]+"-story", "media": copy.deepcopy(r["media_fids"])}
+                try:
+                    download_media(source)
+                    for m in rendering_media(source):
+                        if m.get("type") == "photo" and Path(m.get("file","")).is_file():
+                            photo = m["file"]
+                            break
+                        if m.get("type") == "video" and Path(m.get("file","")).is_file():
+                            frame = INCOMING / source["id"] / "story-frame.jpg"
+                            if extract_frame(m["file"], frame, 0):
+                                photo = str(frame)
+                                break
+                except Exception as ex:
+                    print("  Story mənbə mediası alınmadı:", type(ex).__name__)
+            ok = reel_story_preview(r, pending, photo=photo,
+                                    video=VIDEOS_DIR / r.get("video",""),
+                                    credit=trend_credit(r))
+            if not ok:
+                notify("⚠️ Story hələ hazırlanmadı. Reels saxlanılıb; Story düyməsi ilə yenidən yoxlaya bilərsiniz.")
+        except Exception as ex:
+            print("  Story təkrar xətası:", type(ex).__name__, str(ex)[:120])
+            notify("⚠️ Story təkrar hazırlana bilmədi. Reels dəyişdirilmədi.")
         safe_save_pending(pending, PENDING_FILE)
     if not todo:
         print("Hazırlanacaq xəbər yoxdur.")
