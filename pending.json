@@ -12208,9 +12208,10 @@
    43622099,
    43622100,
    43622101,
-   43622102
+   43622102,
+   43622103
   ],
-  "created": "2027-01-01T19:18:24.984477+00:00"
+  "created": "2027-01-01T19:18:40.214322+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13919,30 +13920,24 @@
   "id": "20270101-231613-u-92e97fc2",
   "kind": "news",
   "created": "2027-01-01T19:16:13.533906+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 milyon dollara (51 milyon manata) satıb.\n\nMalikanə geniş yaşıllıq sahəsi, tropik palma ağacları, açıq üzgüçülük hovuzu və özünəməxsus memarlıq üslubu ilə diqqət çəkir.\n\nMəşhur aktyorun malikanəsinin görüntüləri sosial şəbəkələrdə maraqla qarşılanıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlWWs3-13zckkPl-cXGowou8FVl2u5AAKEKGsbxcTBScRHiAwAAcGvJgEAAwIAA20AAz0E",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIlWms3-13ikfrlKiDng3vgC6hxN8qAAAKFKGsbxcTBSSMEJmg5FdI3AQADAgADeQADPQQ",
-    "type": "photo"
-   },
-   {
-    "file_id": "AgACAgIAAxkBAAIlW2s3-129_vNfCc5SpccT5_d6CrXbAAKGKGsbxcTBSRGCjLJUdDIlAQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "ŞOU-BİZNES",
+  "headline": "Cim Kerri malikanəsini 30 milyon dollara satdı",
+  "summary": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli evini 30 milyon dollara satıb. Tropik ağacları və hovuzu olan mülk sosial şəbəkələrdə maraq doğurub.",
+  "caption_text": "Dünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.",
+  "voiceover": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 milyon dollara və ya 51 milyon manata satıb. Geniş yaşıllıq və hovuzu olan ev sosial şəbəkələrdə maraqla qarşılanıb.",
+  "hashtags": [
+   "#CimKerri",
+   "#Hollivud",
+   "#Malikanə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerr",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Cim Kerri",
+   "30 milyon dollar"
+  ],
   "source_note": "",
   "source_title": "🏡 Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 mi",
   "link": "",
@@ -13964,9 +13959,81 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Dünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T19:18:45.592249+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Cim Kerri malikanəsini 30 milyon dollara satdı",
+  "summary": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli evini 30 milyon dollara satıb. Tropik ağacları və hovuzu olan mülk sosial şəbəkələrdə maraq doğurub.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #CimKerri #Hollivud #Malikanə",
+  "tg_caption": "Dünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-231613-u-92e97fc2-r",
+  "kind": "reel",
+  "video": "20270101-231613-u-92e97fc2-r.mp4",
+  "voiceover": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli malikanəsini 30 milyon dollara və ya 51 milyon manata satıb. Geniş yaşıllıq və hovuzu olan ev sosial şəbəkələrdə maraqla qarşılanıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlWWs3-13zckkPl-cXGowou8FVl2u5AAKEKGsbxcTBScRHiAwAAcGvJgEAAwIAA20AAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIlWms3-13ikfrlKiDng3vgC6hxN8qAAAKFKGsbxcTBSSMEJmg5FdI3AQADAgADeQADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAIlW2s3-129_vNfCc5SpccT5_d6CrXbAAKGKGsbxcTBSRGCjLJUdDIlAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-231613-u-92e97fc2-r.jpg"
+ },
+ {
+  "created": "2027-01-01T19:18:45.592249+00:00",
+  "category": "ŞOU-BİZNES",
+  "headline": "Cim Kerri malikanəsini 30 milyon dollara satdı",
+  "summary": "Məşhur Hollivud aktyoru Cim Kerri dəbdəbəli evini 30 milyon dollara satıb. Tropik ağacları və hovuzu olan mülk sosial şəbəkələrdə maraq doğurub.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Cim Kerri malikanəsini 30 milyon dollara satdı\n\nDünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #CimKerri #Hollivud #Malikanə",
+  "tg_caption": "Dünyaca tanınan Hollivud aktyoru Cim Kerri öz dəbdəbəli malikanəsini 30 milyon dollara, yəni 51 milyon manata satıb. Geniş yaşıllıq ərazisi, tropik palmaları, açıq hovuzu və fərqli memarlıq üslubu ilə seçilən bu mülkün görüntüləri sosial şəbəkə istifadəçilərinin böyük marağına səbəb olub.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-231613-u-92e97fc2-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-231613-u-92e97fc2-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
