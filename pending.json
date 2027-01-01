@@ -11323,14 +11323,18 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9283,
+  "card_id": 9284,
   "manual_card_ids": [
    9282,
-   9283
+   9283,
+   9284
   ],
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "card_sent": true
+  "card_sent": true,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
