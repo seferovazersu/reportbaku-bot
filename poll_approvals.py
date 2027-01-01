@@ -18,6 +18,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from state_sync import checkpoint, StateSyncError
 from editorial_text import strip_news_credit, apply_citation, citation_line, source_label, store_source, clean_source_name
 from media_text import manual_mode_rows, remember_card, matches_card
 from news_bridge import (VIEWER_SOURCE, BridgeError, decode as decode_bridge,
@@ -56,7 +57,8 @@ def safe_load_pending(path=None):
     import json as _j
     from pathlib import Path as _P
     p = _P(path or "pending.json")
-    for cand in (p, _P(str(p) + ".bak")):
+    candidates = (p,) if os.environ.get("BOT_STATE_CHECKPOINT") == "1" and p.exists() else (p, _P(str(p) + ".bak"))
+    for cand in candidates:
         if cand.exists():
             try:
                 data = _j.loads(cand.read_text(encoding="utf-8"))
@@ -66,6 +68,8 @@ def safe_load_pending(path=None):
                     return data
             except Exception as ex:
                 print("  Oxuma xətası (%s): %s" % (cand, str(ex)[:120]))
+    if p.exists() and os.environ.get("BOT_STATE_CHECKPOINT") == "1":
+        raise StateSyncError("pending.json oxunmadı. Köhnə qeydlər silinməyəcək.")
     return []
 
 
@@ -1135,6 +1139,7 @@ def run_publish(post, kind, pending, msg, channel=True):
         return
     post["status"] = "publishing"
     save(pending)
+    checkpoint()
     if post.get("caption"):
         post["caption"] = apply_citation(post["caption"], post)
         post["generated_source_line"] = citation_line(post)
@@ -1214,6 +1219,10 @@ def run_share(post, kind, target, pending, msg):
     """Hədəfə görə paylaşır: both (IG + kanal), ig (yalnız Instagram), tg (yalnız Telegram kanalı)."""
     cq = {"message": msg}
     if target == "tg":
+        if not post.get("tg_link"):
+            post["status"] = "publishing"
+            save(pending)
+            checkpoint()
         note = publish_telegram_channel(post) if kind != "story" and not post.get("tg_link") else ""
         if post.get("tg_link"):
             post["status"] = "published"
@@ -1424,8 +1433,18 @@ def _handle_update(u, pending, by_id, touched):
     post = by_id.get(post_id)
     print("Düymə: %s %s" % (action, post_id))
     if not post:
-        answer(cq, "Bu post tapılmadı.")
-        finish_message(cq, "❔ Qeyd tapılmadı (köhnə post ola bilər)")
+        answer(cq, "Qaralama tapılmadı. İlkin xəbəri yenidən göndərin.")
+        # Do not overwrite the user's visible card or attempt to republish
+        # based on incomplete text: the original media may be missing.
+        notify("⚠️ Bu xəbər kartının qeydi GitHub-da tapılmadı. "
+               "Əvvəlki xəbər mətnini və varsa foto/videonu yenidən göndərin. "
+               "Bu kartdan heç nə paylaşılmadı.")
+        try:
+            msg=cq.get("message") or {}
+            tg("editMessageReplyMarkup", {"chat_id":(msg.get("chat") or {}).get("id",TG_CHAT),
+                "message_id":msg.get("message_id"), "reply_markup":json.dumps({"inline_keyboard":[]})})
+        except ApiError:
+            pass
         return
     if post.get("kind") == "news":
         if (post.get("manual_text_flow") and post.get("manual_card_phase") and post.get("card_id")
@@ -1587,8 +1606,11 @@ def main():
                 if out:
                     with open(out,"a") as f:f.write("has_work=true\n")
             if missing:
+                save(pending)
+                checkpoint()
                 send_touch_messages({"entries": missing})
                 save(pending)
+                checkpoint()
         print("Yeni düymə basılması və ya mesaj yoxdur.")
         return
 
@@ -1625,9 +1647,13 @@ def main():
                 and not any(x.get(k) for k in ("await_manual_text", "await_tts_choice", "await_user_audio"))
                 and (not x.get("acc_asked") or (x.get("account") and not x.get("card_sent")))):
             touched.setdefault("entries", {})[x["id"]] = x
+    # New drafts must exist in the remote state before they become visible.
+    save(pending)
+    checkpoint()
     send_touch_messages(touched)
     save(pending)
-    # Acknowledge after durable local state, not before it. A failed ack can be replayed safely.
+    checkpoint()
+    # Acknowledge after confirmed remote persistence, not merely local disk. A failed ack can be replayed safely.
     try:
         tg("getUpdates", {"offset": max_update + 1, "limit": 1,
                           "allowed_updates": json.dumps(["callback_query", "message"])})
