@@ -349,7 +349,7 @@ def _pick_voice(seed):
     return voices[int(hashlib.md5(seed.encode("utf-8")).hexdigest(), 16) % len(voices)]
 
 
-def _manual_exact_fields(e, raw):
+def _manual_exact_fields(e, raw, fallback=True):
     """Rejected AI text must not leak into the preview; use only reviewed input.
     Keep the complete caption. The visual and narration use verbatim excerpts.
     No generated facts and no auto-publishing. Treat this draft conservatively.
@@ -375,7 +375,8 @@ def _manual_exact_fields(e, raw):
     body = raw.partition("\n")[2].strip() or raw
     e.update(headline=headline, summary=excerpt(body, 280),
              voiceover=excerpt(raw, 500), hook=headline,
-             highlight=[], hashtags=[], mood="neytral", sensitive=True, manual_exact_fallback=True)
+             highlight=[], hashtags=[], mood="neytral", sensitive=(True if fallback else bool(e.get("sensitive") or re.search(r"\b(?:ölüm|ölüb|həlak|qəza|yaralan\w*|cinayət|ittiham|şübhəli|məhkəmə|zorakılıq|yanğın)\b", raw, re.I))),
+             manual_exact_fallback=fallback)
     return raw
 
 
@@ -445,10 +446,18 @@ def build_for(e, pending):
             # Keep all input facts in the rewrite, then remove a repeated standalone title.
             first, sep, tail = raw.partition("\n")
             raw = strip_news_credit(raw)
+            # A single short, confirmed headline has no extra facts to rewrite.
+            short_manual = (e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr")
+                            and 8 <= len(raw) <= 140 and len(raw.splitlines()) == 1
+                            and len(re.split(r"(?<=[.!?])\s+", raw)) == 1)
             try:
-                full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
+                if short_manual:
+                    full = _manual_exact_fields(e, raw, fallback=False)
+                else:
+                    full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("manual_text_flow") and e.get("account")=="bz" else rewrite_full(raw, strict=True)
                 full = strip_news_credit(full)
-                full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
+                if not short_manual:
+                    full = remove_heading(full, e.get("headline"), first if sep and tail.startswith("\n") else "") or full
                 e.pop("manual_exact_fallback", None)
             except RewriteError:
                 # Only explicitly reviewed manual text is eligible; automated,
@@ -567,6 +576,8 @@ def build_for(e, pending):
                 import build_video as _BV2
                 if "429" in (_BV2.TTS_LAST_ERROR or "") and not e.get("silent_video") and not ua_path and not e.get("original_audio"):
                     e["status"] = "awaiting_media"
+                    if e.get("manual_text_flow"):
+                        e["await_tts_choice"] = True
                     kb = {"inline_keyboard": [
                         [{"text": "🔊 Orijinal səslə paylaş", "callback_data": "achoice_orig:" + e["id"]}],
                         [{"text": "🔇 Səssiz paylaş", "callback_data": "achoice_silent:" + e["id"]}],
@@ -847,6 +858,9 @@ def expand_dual(pending):
             clone.update(id=other,account="bz",dual_accounts=False)
             clone.pop("card_id",None)
             clone.pop("manual_card_ids",None)
+            clone.pop("manual_card_key",None)
+            clone.pop("manual_card_phase",None)
+            clone.pop("manual_reel_choice",None)
             clone.pop("groups",None)
             # A separately rendered record gets its own temporary file paths.
             for m in clone.get("media",[]):m.pop("file",None)
