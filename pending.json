@@ -14220,6 +14220,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9582,
+  "manual_card_ids": [
+   9582
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "4c17869edec4785ecfbf4a61a44d748ca49c1a366a71602417a6e72f628c94e5",
+  "acc_asked": true
  }
 ]
