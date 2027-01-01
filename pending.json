@@ -235,11 +235,13 @@
   "kind": "meta",
   "status": "ok",
   "created": "2026-12-28T03:27:05.248593+00:00",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -14583,22 +14585,27 @@
   "id": "20270102-000232-u-a0a51363",
   "kind": "news",
   "created": "2027-01-01T20:02:32.102884+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti hazırda 1 manat 50 qəpiyə yüksəlib.\n\nSatıcıların sözlərinə görə, ötən il soğan əkininin çox olması səbəbindən məhsulun bir hissəsi satılmayıb və fermerlər zərər görüblər.\n\nOxu. Az xəbər verir ki, bu barədə Baku TV-nin videomaterialında bəhs olunur.\n\nBu səbəbdən cari ildə soğan əkini azaldılıb. Nəticədə yaranan məhsul qıtlığı qiymət artımına səbəb olub. Bəzi satıcılar isə məhsulu anbarlarda saxlayaraq qiymətlərin daha da yüksəlməsini gözləyirlər. Qiymətlərin gələcəkdə necə dəyişəcəyi ilə bağlı fikirlər fərqlidir.\n\nQiymət artımı alıcıların da narazılığına səbəb olub. Onlardan biri soğanın bahalaşmasını belə ifadə edib: \"Qızıldan dəyərli olub\".\n\nİqtisadçı Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun fikrincə, istehsal ölkənin tələbatına uyğun planlaşdırılmalıdır.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIliGs4BlHq8S8uiwNVsyy_GPL1Xwg0AALFKGsbxcTBScM4HWN0IDVeAQADAgADeAADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib",
+  "summary": "Paytaxtda soğanın qiyməti ötən ildəki 80 qəpikdən 1 manat 50 qəpiyə çatıb. Bahalaşma məhsul qıtlığı və əkin sahələrinin azalması ilə izah olunur.",
+  "caption_text": "Paytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.",
+  "voiceover": "Bakıda soğanın qiyməti 80 qəpikdən 1 manat 50 qəpiyə yüksəlib. Satıcılar bildirir ki, ötən il məhsul çox olduğu üçün fermerlər zərər görüb və bu il əkin azaldılıb. Qıtlıq fonunda alıcılar narazılığını bildirib, iqtisadçı Ruslan Atakişiyev isə istehsalın ölkə tələbatına uyğun planlaşdırılmasını vacib sayır.",
+  "hashtags": [
+   "#soğan",
+   "#qiymət",
+   "#bazar",
+   "#iqtisadiyyat",
+   "#bakı"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti ha",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Bakıda",
+   "soğanın qiyməti",
+   "1 manat 50 qəpiyə"
+  ],
   "source_note": "",
   "source_title": "📢🧅Bakıda soğanın qiyməti artıb. Ötən il orta hesabla 80 qəpiyə satılan məhsulun qiyməti hazırda 1 manat 50 qəpiyə yüksəl",
   "link": "",
@@ -14617,13 +14624,16 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Paytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.",
   "hook": "",
   "text_mode": "own",
   "manual_reel_choice": true,
   "want_post": false,
   "want_reel": true,
-  "build_mode": null
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
  },
  {
   "created": "2027-01-01T20:03:13.507444+00:00",
@@ -14732,5 +14742,63 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own"
+ },
+ {
+  "created": "2027-01-01T20:09:51.994357+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib",
+  "summary": "Paytaxtda soğanın qiyməti ötən ildəki 80 qəpikdən 1 manat 50 qəpiyə çatıb. Bahalaşma məhsul qıtlığı və əkin sahələrinin azalması ilə izah olunur.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib\n\nPaytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #soğan #qiymət #bazar",
+  "tg_caption": "Paytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-000232-u-a0a51363-r",
+  "kind": "reel",
+  "video": "20270102-000232-u-a0a51363-r.mp4",
+  "voiceover": "Bakıda soğanın qiyməti 80 qəpikdən 1 manat 50 qəpiyə yüksəlib. Satıcılar bildirir ki, ötən il məhsul çox olduğu üçün fermerlər zərər görüb və bu il əkin azaldılıb. Qıtlıq fonunda alıcılar narazılığını bildirib, iqtisadçı Ruslan Atakişiyev isə istehsalın ölkə tələbatına uyğun planlaşdırılmasını vacib sayır.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIliGs4BlHq8S8uiwNVsyy_GPL1Xwg0AALFKGsbxcTBScM4HWN0IDVeAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270102-000232-u-a0a51363-r.jpg"
+ },
+ {
+  "created": "2027-01-01T20:09:51.994357+00:00",
+  "category": "İQTİSADİYYAT",
+  "headline": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib",
+  "summary": "Paytaxtda soğanın qiyməti ötən ildəki 80 qəpikdən 1 manat 50 qəpiyə çatıb. Bahalaşma məhsul qıtlığı və əkin sahələrinin azalması ilə izah olunur.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Bakıda soğanın qiyməti 1 manat 50 qəpiyə yüksəlib\n\nPaytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #soğan #qiymət #bazar",
+  "tg_caption": "Paytaxt Bakıda soğan dəyər qazanıb. Keçən il ortalama 80 qəpiyə təklif olunan tərəvəzin indiki qiyməti 1 manat 50 qəpiyə çatıb. Ticarətçilərin bildirdiyinə görə, əvvəlki ildə soğan əkin sahələrinin genişliyi ucbatından məhsulun müəyyən hissəsi əldə qalıb və istehsalçılar zərərə uğrayıblar. Baku TV-nin hazırladığı videomaterialda da bu məqamlara toxunulub. Məhz bu amilə görə cari ildə soğan əkimi ixtisar edilib. Yaranan məhsul çatışmazlığı isə qiymətlərin bahalaşmasına gətirib çıxarıb. Həmçinin, bəzi satıcıların məhsulu anbarlarda gizlədərək dəyərinin daha da artmasını gözlədikləri də qeyd olunur. Gələcək qiymət dinamikası barədə isə müxtəlif yanaşmalar mövcuddur. Qiymətlərin qalxması alıcılar tərəfindən də narazılıqla qarşılanıb. Vətəndaşlardan biri soğanın bahalaşmasını bu cür şərh edib: \"Qızıldan dəyərli olub\". İqtisadçı mütəxəssis Ruslan Atakişiyev qiymət artımını məhsul qıtlığı ilə əlaqələndirir. Onun gəldiyi qənaətə görə, istehsal prosesi ölkənin daxili tələbatına uyğun şəkildə tənzimlənməlidir.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-000232-u-a0a51363-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270102-000232-u-a0a51363-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
