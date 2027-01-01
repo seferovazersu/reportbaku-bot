@@ -11060,5 +11060,51 @@
   "published_at": "2027-01-01T06:48:28.535999+00:00",
   "instagram_id": "18106708337061320",
   "permalink": ""
+ },
+ {
+  "id": "20270101-111815-u-99045d94",
+  "kind": "news",
+  "created": "2027-01-01T07:18:15.038019+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡⚡Fransada Yeni il şənliyində partlayış olub, 20 nəfər yaralanıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIkLWs3Ut-ZwS-ayjJlvcJAaUyK8A1yAAK7sgACQpa4SYasp4unPWiEPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIkLms3Ut8jOXNaRFRS5uk0VA7xpGt5AAK8sgACQpa4SWWrnyHWwDQwPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIkL2s3Ut8xP5dLsJqc9A2S0tb-p-kVAAK9sgACQpa4Sb0_6jQ0L0lMPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAIkMGs3Ut9xvyynBgtd2jBFkpEG5GyZAAK-sgACQpa4SSEebPR3Dtj9PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡⚡Fransada Yeni il şənliyində partlayış olub, 20 nəfər yaralanıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡⚡Fransada Yeni il şənliyində partlayış olub, 20 nəfər yaralanıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14390302461923082"
+  ],
+  "card_id": 9265,
+  "manual_card_ids": [
+   9265
+  ],
+  "acc_asked": true
  }
 ]
