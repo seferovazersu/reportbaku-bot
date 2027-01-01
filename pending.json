@@ -15358,6 +15358,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9667,
+  "manual_card_ids": [
+   9667
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "3e55e954a5ef306a830da27f26aede0b66b604c1a78cb40885d2e592eb1c80c0",
+  "acc_asked": true
  }
 ]
