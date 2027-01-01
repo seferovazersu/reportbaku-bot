@@ -12289,9 +12289,10 @@
    43622186,
    43622187,
    43622188,
-   43622189
+   43622189,
+   43622190
   ],
-  "created": "2027-01-01T21:27:39.913326+00:00"
+  "created": "2027-01-01T21:27:53.323143+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15210,5 +15211,32 @@
   "published_at": "2027-01-01T21:27:39.476662+00:00",
   "instagram_id": "18229266874351454",
   "permalink": ""
+ },
+ {
+  "id": "20270102-012753-u-d853af0a",
+  "kind": "news",
+  "created": "2027-01-01T21:27:53.323038+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIluGs4GjLRf5rFByjkFblM1MuYLnGIAALAtAACxcTBSZ1LXbRniIrlPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
