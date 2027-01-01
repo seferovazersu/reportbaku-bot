@@ -12279,9 +12279,10 @@
    43622176,
    43622177,
    43622178,
-   43622179
+   43622179,
+   43622180
   ],
-  "created": "2027-01-01T20:44:49.536659+00:00"
+  "created": "2027-01-01T20:46:46.943753+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15024,7 +15025,7 @@
  },
  {
   "created": "2027-01-01T20:44:55.434757+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "CƏMİYYƏT",
   "headline": "Blogger Arife necə ariqladığındar danişib",
   "summary": "Blogger Arife necə ariqladığındar danişib",
@@ -15053,7 +15054,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-004048-u-c528d537-r.jpg"
+  "cover": "20270102-004048-u-c528d537-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-01T20:44:55.434757+00:00",
@@ -15079,5 +15081,32 @@
   "status": "pending",
   "image": "posts/20270102-004048-u-c528d537-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-004646-u-a8b0f4ed",
+  "kind": "news",
+  "created": "2027-01-01T20:46:46.943656+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIln2s4DdnLmDwuqS8luEGPr_PEmX6-AAJutAACxcTBSU0z83cCLTEdPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Tik toker Velizar ilə şekil çəkdirmək üstündə izdiham yaşanıb.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
