@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -405,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 95,
+  "count": 96,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12103,9 +12105,13 @@
    43621948,
    43621949,
    43621950,
-   43621951
+   43621951,
+   43621952,
+   43621953,
+   43621954,
+   43621955
   ],
-  "created": "2027-01-01T14:03:40.546138+00:00"
+  "created": "2027-01-01T14:06:32.859510+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12277,26 +12283,21 @@
   "id": "20270101-175719-u-f7320dc5",
   "kind": "news",
   "created": "2027-01-01T13:57:19.547249+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIkuGs3sLtV0r3AMnnPHssG8V72OVpuAAJ5JWsbQpbASW99NmXc_j1yAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abu",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "headline": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq",
+  "summary": "«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz…",
+  "caption_text": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
+  "voiceover": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq «Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəl",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9407,
@@ -12311,14 +12312,23 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
+  "hook": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "mood": "neytral",
+  "manual_exact_fallback": true,
+  "manual_ai_reason": "quotes",
+  "generated_source_line": ""
  },
  {
   "created": "2027-01-01T14:04:06.028269+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Hindistanda qar uçqunu qurbanlarının sayı 41 nəfərə çatıb",
   "summary": "Hindistanda baş verən qar uçqunu nəticəsində həyatını itirənlərin sayı 41 nəfərə çatıb, 20 nəfərin axtarışları davam edir. Təhlükə səbəbindən xilasetmə işləri dayandırılıb.",
@@ -12327,7 +12337,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Hindistanda qar uçqunu qurbanlarının sayı 41 nəfərə çatıb\n\nHindistanın Cammu və Kəşmir bölgəsinin Gurez vadisində qeydə alınan qar uçqunu qurbanlarının sayı 41 nəfərə çatıb. Dekabrın 27-dən 28-nə keçən gecə baş verən təbii fəlakət zamanı 20 nəfər də itkin düşüb. Təqribən 70 yaşayış məntəqəsinin yerləşdiyi kənddə yollar bağlanıb və mobil rabitə əlaqəsi kəsilib. Ərazidə intensiv qar yağması və təkrar uçqun təhlükəsi mövcud olduğundan xilasetmə və axtarış tədbirləri dayandırılıb. Hazırda həmin bölgəyə hava nəqliyyatı vasitəsilə humanitar yardımların çatdırılması istiqamətində işlər görülür.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #Uçqun",
+  "caption": "Hindistanda qar uçqunu qurbanlarının sayı 41 nəfərə çatıb\n\nHindistanın Cammu və Kəşmir bölgəsinin Gurez vadisində qeydə alınan qar uçqunu qurbanlarının sayı 41 nəfərə çatıb. Dekabrın 27-dən 28-nə keçən gecə baş verən təbii fəlakət zamanı 20 nəfər də itkin düşüb. Təqribən 70 yaşayış məntəqəsinin yerləşdiyi kənddə yollar bağlanıb və mobil rabitə əlaqəsi kəsilib. Ərazidə intensiv qar yağması və təkrar uçqun təhlükəsi mövcud olduğundan xilasetmə və axtarış tədbirləri dayandırılıb. Hazırda həmin bölgəyə hava nəqliyyatı vasitəsilə humanitar yardımların çatdırılması istiqamətində işlər görülür.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1085\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Hindistan #Uçqun",
   "tg_caption": "Hindistanın Cammu və Kəşmir bölgəsinin Gurez vadisində qeydə alınan qar uçqunu qurbanlarının sayı 41 nəfərə çatıb. Dekabrın 27-dən 28-nə keçən gecə baş verən təbii fəlakət zamanı 20 nəfər də itkin düşüb. Təqribən 70 yaşayış məntəqəsinin yerləşdiyi kənddə yollar bağlanıb və mobil rabitə əlaqəsi kəsilib. Ərazidə intensiv qar yağması və təkrar uçqun təhlükəsi mövcud olduğundan xilasetmə və axtarış tədbirləri dayandırılıb. Hazırda həmin bölgəyə hava nəqliyyatı vasitəsilə humanitar yardımların çatdırılması istiqamətində işlər görülür.",
   "custom_source": "",
   "show_source": false,
@@ -12347,7 +12357,12 @@
     "type": "video"
    }
   ],
-  "cover": "20270101-175622-u-840fd5e3-r.jpg"
+  "cover": "20270101-175622-u-840fd5e3-r.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1085",
+  "published_at": "2027-01-01T14:06:25.267453+00:00",
+  "instagram_id": "18238485436323922",
+  "permalink": "https://www.instagram.com/reel/Dhp-hSNAHHI/"
  },
  {
   "created": "2027-01-01T14:04:06.028269+00:00",
@@ -12372,5 +12387,95 @@
   "id": "20270101-175622-u-840fd5e3-r-st",
   "kind": "story",
   "image": "posts/20270101-175622-u-840fd5e3-r-st.jpg"
+ },
+ {
+  "id": "tr-d755b979de97b2a9099b-bz",
+  "kind": "news",
+  "created": "2027-01-01T14:05:26.080616+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Yeni ilin gəlişinə az qaldığı bir vaxtda paytaxtda bayram ab-havası hökm sürür. Ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş diləklərini çatdıraraq hər kəsi Dünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il münasibətilə təbrik ediblər.\n\nAzyaşlılar Şaxta babadan gözlədikləri hədiyyələri dilə gətiriblər. Onların istəkləri sırasında telefon və oyuncaq maşın yer alır. Məktubunda çəhrayi ayı istədiyini qeyd edən qız isə arzuladığı hədiyyəni şam ağacının altından tapdığını bildirib.",
+  "media": [],
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxt sakinləri Şaxta babadan nələr istədilər? - Video",
+  "summary": "Yeni il bayramı günündə Şaxta baba və Qar qız paytaxt sakinlərinə xoş arzularını çatdırıblar.",
+  "caption_text": "Yeni ilin gəlişinə az qaldığı bir vaxtda paytaxtda bayram ab-havası hökm sürür. Ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş diləklərini çatdıraraq hər kəsi Dünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il münasibətilə təbrik ediblər.\n\nAzyaşlılar Şaxta babadan gözlədikləri hədiyyələri dilə gətiriblər. Onların istəkləri sırasında telefon və oyuncaq maşın yer alır. Məktubunda çəhrayi ayı istədiyini qeyd edən qız isə arzuladığı hədiyyəni şam ağacının altından tapdığını bildirib.",
+  "voiceover": "Yeni ilin gəlişinə sayılı saatlar qalarkən Şaxta baba və Qar qız sakinləri təbrik ediblər. Uşaqlar isə arzuladıqları telefon, oyuncaq maşın və digər hədiyyələri istəyiblər.",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: Baku TV",
+  "source_title": "Paytaxt sakinləri Şaxta babadan nələr istədilər? - Video",
+  "link": "https://baku.tv/sorgu/demisdim-mene-cehrayi-ayi-getir-paytaxt-sakinleri-saxta-babadan-daha-neler-istedi-baku-tv-291885",
+  "sensitive": false,
+  "account": "bz",
+  "acc_asked": true,
+  "trend_source": true,
+  "viewer_source": false,
+  "trend_links": [
+   "https://baku.tv/sorgu/demisdim-mene-cehrayi-ayi-getir-paytaxt-sakinleri-saxta-babadan-daha-neler-istedi-baku-tv-291885"
+  ],
+  "custom_source": "Mənbə: Baku TV",
+  "show_source": true,
+  "tg_caption": "Paytaxt sakinləri Şaxta babadan nələr istədilər? - Video\n\nYeni ilin gəlişinə az qaldığı bir vaxtda paytaxtda bayram ab-havası hökm sürür. Ənənəvi personajlar Şaxta baba və Qar qız sakinlərə xoş diləklərini çatdıraraq hər kəsi Dünya Azərbaycanlıları Həmrəyliyi Günü və Yeni il münasibətilə təbrik ediblər.\n\nAzyaşlılar Şaxta babadan gözlədikləri hədiyyələri dilə gətiriblər. Onların istəkləri sırasında telefon və oyuncaq maşın yer alır. Məktubunda çəhrayi ayı istədiyini qeyd edən qız isə arzuladığı hədiyyəni şam ağacının altından tapdığını bildirib.",
+  "trend_expanded": true,
+  "card_id": 9412,
+  "card_sent": true
+ },
+ {
+  "created": "2027-01-01T14:06:39.157241+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq",
+  "summary": "«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz…",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-175719-u-f7320dc5-r",
+  "kind": "reel",
+  "video": "20270101-175719-u-f7320dc5-r.mp4",
+  "voiceover": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq «Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkuGs3sLtV0r3AMnnPHssG8V72OVpuAAJ5JWsbQpbASW99NmXc_j1yAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-175719-u-f7320dc5-r.jpg"
+ },
+ {
+  "created": "2027-01-01T14:06:39.157241+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq",
+  "summary": "«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz…",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "tg_caption": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-175719-u-f7320dc5-r-st",
+  "kind": "story",
+  "image": "posts/20270101-175719-u-f7320dc5-r-st.jpg"
  }
 ]
