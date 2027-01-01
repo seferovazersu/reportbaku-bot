@@ -12169,9 +12169,11 @@
    43622049,
    43622050,
    43622051,
-   43622052
+   43622052,
+   43622053,
+   43622054
   ],
-  "created": "2027-01-01T17:13:17.214212+00:00"
+  "created": "2027-01-01T17:19:20.378899+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13493,5 +13495,39 @@
   "published_at": "2027-01-01T17:11:34.540299+00:00",
   "instagram_id": "17886046065550780",
   "permalink": ""
+ },
+ {
+  "id": "20270101-211919-u-1ec2b0e8",
+  "kind": "news",
+  "created": "2027-01-01T17:19:19.828043+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlK2s33_Gx_xdF3H3i1V-yzanu0THRAALnJ2sbxcTBSTf-GxHg2gWmAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan et",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9516,
+  "manual_card_ids": [
+   9516
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "d97e3463a1925bf874926ce90fa184a19f349e868cc91c7611b4de85ec5315a0",
+  "acc_asked": true
  }
 ]
