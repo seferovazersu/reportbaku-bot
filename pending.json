@@ -11726,5 +11726,36 @@
   "published_at": "2027-01-01T11:50:47.284773+00:00",
   "instagram_id": "18122871080045595",
   "permalink": ""
+ },
+ {
+  "id": "20270101-160238-u-c09c37e6",
+  "kind": "news",
+  "created": "2027-01-01T12:02:38.941691+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⛽ Sabahdan benzin və dizel 20 qəpik bahalaşır\nTarif Şurasının qərarına əsasən, yanvarın 2-dən Azərbaycanda Aİ-92 benzininin və dizel yanacağının hər litrinin qiyməti 20 qəpik artacaq.\n📊 Əvvəlki və yeni qiymətlər:\n🔹 Aİ-92 benzin: ▪️ Əvvəlki qiymət – 1 manat 15 qəpik ▪️ Yeni qiymət – 1 manat 35 qəpik\n🔹 Dizel yanacağı: ▪️ Əvvəlki qiymət – 1 manat 10 qəpik ▪️ Yeni qiymət – 1 manat 30 qəpik\n🚘 Məsələn, avtomobilinə 50 litr yanacaq dolduran sürücü sabahdan əvvəlkindən 10 manat artıq ödəyəcək.\nYeni qiymətlər 2027-ci il yanvarın 2-dən bütün yanacaqdoldurma məntəqələrində tətbiq olunacaq.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkgWs3lDbwCJM4LquvGPuTsb3t_XeTAAJoLGsbQpa4SRfQNmoO2wb5AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⛽ Sabahdan benzin və dizel 20 qəpik bahalaşır\nTarif Şurasının qərarına əsasən, yanvarın 2-",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⛽ Sabahdan benzin və dizel 20 qəpik bahalaşır\nTarif Şurasının qərarına əsasən, yanvarın 2-dən Azərbaycanda Aİ-92 benzini",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9356,
+  "manual_card_ids": [
+   9356
+  ],
+  "acc_asked": true
  }
 ]
