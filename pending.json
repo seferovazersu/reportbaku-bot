@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 106,
+  "count": 107,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12214,9 +12214,11 @@
    43622109,
    43622110,
    43622111,
-   43622112
+   43622112,
+   43622113,
+   43622114
   ],
-  "created": "2027-01-01T19:29:20.129056+00:00"
+  "created": "2027-01-01T19:30:01.670360+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14136,7 +14138,7 @@
  },
  {
   "created": "2027-01-01T19:29:23.653303+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İsrailin Baş naziri Ayzenkot İranla bağlı ehtiyatlı qərarlar veriləcəyini bildirib",
   "summary": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqlayıb. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını qeyd edib.",
@@ -14145,7 +14147,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #Ayzenkot #İran",
+  "caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1098\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #Ayzenkot #İran",
   "tg_caption": "🕊️ İsrailin Baş naziri Ayzenkot hökumətin İranla bağlı qərarlarını ehtiyatla verəcəyini dedi\n\nİsrailin Baş naziri Ayzenkot bildirib ki, İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalları fonunda hökumət qərarlarını ölkənin uzunmüddətli maraqlarına uyğun verəcək. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və qərarların diqqətlə nəzərdən keçiriləcəyini deyib.\n\nAyzenkotun sözlərinə görə, müxtəlif cəbhələrdə aparılan müharibədə qarşıya qoyulan hədəflərə hələ tam çatılmayıb. Baş nazir həmçinin hökumətin addımlarını cəmiyyətə şüarlara və manipulyasiyalara yol vermədən izah edəcəyini bildirib.",
   "custom_source": "",
   "show_source": false,
@@ -14156,11 +14158,16 @@
   "src_name": "",
   "id": "20270101-232726-u-a3d90baf-p",
   "kind": "post",
-  "image": "posts/20270101-232726-u-a3d90baf-p.jpg"
+  "image": "posts/20270101-232726-u-a3d90baf-p.jpg",
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1098",
+  "published_at": "2027-01-01T19:29:51.741457+00:00",
+  "instagram_id": "18124516496599860",
+  "permalink": "https://www.instagram.com/p/DhqjlWunguZ/"
  },
  {
   "created": "2027-01-01T19:29:23.653303+00:00",
-  "status": "pending",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İsrailin Baş naziri Ayzenkot İranla bağlı ehtiyatlı qərarlar veriləcəyini bildirib",
   "summary": "İsrailin Baş naziri Ayzenkot İrana qarşı müharibənin yenidən başlaya biləcəyi ehtimalı fonunda hökumətin qərarları ölkənin uzunmüddətli maraqlarına uyğun verəcəyini açıqlayıb. O, Yeni il müraciətində tələskən addımlardan çəkinəcəklərini və hədəflərə hələ tam çatılmadığını qeyd edib.",
@@ -14180,6 +14187,10 @@
   "src_name": "",
   "id": "20270101-232726-u-a3d90baf-s",
   "kind": "story",
-  "image": "posts/20270101-232726-u-a3d90baf-s.jpg"
+  "image": "posts/20270101-232726-u-a3d90baf-s.jpg",
+  "with_source": false,
+  "published_at": "2027-01-01T19:30:01.264379+00:00",
+  "instagram_id": "18035506007862946",
+  "permalink": ""
  }
 ]
