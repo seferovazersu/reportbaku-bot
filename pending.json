@@ -11868,10 +11868,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_id": 9365,
+  "card_id": 9366,
   "manual_card_ids": [
-   9365
+   9365,
+   9366
   ],
-  "acc_asked": true
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false,
+  "card_sent": true
  }
 ]
