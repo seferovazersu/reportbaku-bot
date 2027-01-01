@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 6,
+  "by": {
+   "reel": 6
+  },
   "limit": 30
  },
  {
@@ -12130,9 +12132,12 @@
    43622000,
    43622001,
    43622002,
-   43622003
+   43622003,
+   43622004,
+   43622005,
+   43622006
   ],
-  "created": "2027-01-01T15:44:09.127419+00:00"
+  "created": "2027-01-01T15:44:51.764262+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12735,14 +12740,9 @@
   "id": "20270101-193428-01",
   "kind": "news",
   "created": "2027-01-01T15:34:28.731972+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIk92s3yPLT6VRr5PmTcjU4JGjdYdjZAAJKJ2sbxcTBSVu_MmvD-NJSAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "account": "bz",
   "headline": "Tariflərin uyğunlaşdırılması xidmət keyfiyyəti üçün zəruridir",
@@ -12766,20 +12766,20 @@
   "link": "https://metbuat.az/news/1569755/tariflerin-uygunlasdirilmasi-xidmet-keyfiyyeti-ucun-zeruridi.html",
   "sensitive": false,
   "card_id": 9459,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "generated_source_line": "",
+  "raw_text": ""
  },
  {
   "id": "20270101-193428-02",
   "kind": "news",
   "created": "2027-01-01T15:34:28.731972+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIk-Gs3yQvLVMnjgM4lppUKz09ACaxnAAJLJ2sbxcTBSePn0kWtzJWcAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "account": "rb",
   "headline": "Qarlı havada avtomobil yollarında vəziyyət necədir",
@@ -12804,20 +12804,20 @@
   "link": "https://publika.az/news/neqliyyat/655832.html",
   "sensitive": false,
   "card_id": 9460,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "generated_source_line": "",
+  "raw_text": ""
  },
  {
   "id": "20270101-193428-03",
   "kind": "news",
   "created": "2027-01-01T15:34:28.731972+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": false,
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIk-Ws3yYEj1KCqLjpk_ASyC_QKkcqVAAJTJ2sbxcTBSfsI-sHccPKCAQADAgADeQADPQQ",
-    "type": "photo"
-   }
-  ],
+  "media": [],
   "category": "YOL",
   "account": "bz",
   "headline": "Keyfiyyətli xidmət naminə qiymətlərin tənzimlənməsi qaçılmazdır",
@@ -12839,6 +12839,185 @@
   "link": "https://oxu.az/cemiyyet/ayna-ictimai-neqliyyatda-tarif-deyisikliyinden-sonra-gozlenilen-yenilikleri-aciqladi",
   "sensitive": false,
   "card_id": 9461,
-  "card_sent": true
+  "card_sent": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "generated_source_line": "",
+  "raw_text": ""
+ },
+ {
+  "created": "2027-01-01T15:44:53.086421+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Tariflərin uyğunlaşdırılması xidmət keyfiyyəti üçün zəruridir",
+  "summary": "Azərbaycan Yerüstü Nəqliyyat Agentliyi ictimai nəqliyyatda həyata keçirilən islahatlar və tarif tənzimləmələri barədə açıqlama yayıb. Qurumdan bildirilib ki, dəyişikliklər avtobus parkının yenilənməsinə, nağdsız ödənişlərin artmasına və xidmət keyfiyyətinin yüksəldilməsinə xidmət edir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569755/tariflerin-uygunlasdirilmasi-xidmet-keyfiyyeti-ucun-zeruridi.html",
+  "sensitive": false,
+  "caption": "Tariflərin uyğunlaşdırılması xidmət keyfiyyəti üçün zəruridir\n\nAzərbaycan Yerüstü Nəqliyyat Agentliyindən bildirilib ki, ictimai nəqliyyatda islahatların davam etdirilməsi və xidmət keyfiyyətinin artırılması məqsədilə tariflərin uyğunlaşdırılması vacib addımdır. Qeyd olunub ki, son illərdə ölkə üzrə min altı yüz doxsan yeni ekoloji təmiz avtobus istifadəyə verilib, onların yarısı özəl sektor tərəfindən təmin edilib. Təkcə iki min iyirmi altıncı ildə paytaxta beş yüz qırx yeni avtobus gətirilib və nəticədə Bakıda xəttə çıxan avtobusların sayı iyirmi min səkkiz yüz otuza çatıb. Eyni zamanda, paytaxtda ekoloji təmiz avtobusların payı yetmiş yeddi faizə, nağdsız ödənişlərin payı isə doxsan iki faizə yüksəlib. İki min iyirmi yeddinci ildə Bakıya daha beş yüz yeni avtobusun gətirilməsi nəzərdə tutulur. Həmçinin regionlarda da müasirləşmə tədbirləri həyata keçirilib, Gəncədə, Naxçıvanda və Xankəndidə müasir və elektrik avtobusları sərnişinlərin istifadəsinə verilib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #AYNA #İctimaiNəqliyyat #Avtobus",
+  "tg_caption": "🚗 Azərbaycan Yerüstü Nəqliyyat Agentliyi ictimai nəqliyyat sahəsində görülən işlər və tarif tənzimləmələri barədə məlumat yayıb. Bildirilib ki, nəqliyyat tələblərini qarşılamaq, avtobus parkını yeniləmək və nağdsız ödəniş sisteminə keçidi başa çatdırmaq üçün tariflərin xidmət keyfiyyətinə uyğunlaşdırılması zəruri addımdır. \n\nQurumun açıqlamasına görə, iki min iyirmi üçüncü ildən bəri ölkə üzrə min altı yüz doxsan yeni ekoloji təmiz avtobus istifadəyə verilib, təkcə iki min iyirmi altıncı ildə paytaxta beş yüz qırx yeni avtobus gətirilib. Bununla da Bakıda xəttə çıxan avtobusların sayı iyirmi min səkkiz yüz otuza çatıb. Paytaxtda ekoloji təmiz avtobusların payı yetmiş yeddi faizə, nağdsız ödənişlərin payı isə doxsan iki faizə çatıb. \n\nİslahatlar yalnız paytaxtla məhdudlaşmır, regionlarda da müasirləşmə tədbirləri icra olunur. Gəncədə iki yüz səksiz, Naxçıvanda altmış və Xankəndidə on iki elektrik avtobusu sərnişinlərə xidmət göstərməyə b",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Metbuat.az",
+  "id": "20270101-193428-01-r",
+  "kind": "reel",
+  "video": "20270101-193428-01-r.mp4",
+  "voiceover": "Azərbaycan Yerüstü Nəqliyyat Agentliyindən bildirilib ki, ictimai nəqliyyatda xidmət keyfiyyətini artırmaq üçün tariflərin uyğunlaşdırılması zəruridir. Ölkə üzrə yeni avtobuslar alınıb, nağdsız ödənişlər artıb. Regionlarda da müasir nəqliyyat vasitələri istifadəyə verilib.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIk92s3yPLT6VRr5PmTcjU4JGjdYdjZAAJKJ2sbxcTBSVu_MmvD-NJSAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-193428-01-r.jpg"
+ },
+ {
+  "created": "2027-01-01T15:44:53.086421+00:00",
+  "category": "YOL",
+  "headline": "Tariflərin uyğunlaşdırılması xidmət keyfiyyəti üçün zəruridir",
+  "summary": "Azərbaycan Yerüstü Nəqliyyat Agentliyi ictimai nəqliyyatda həyata keçirilən islahatlar və tarif tənzimləmələri barədə açıqlama yayıb. Qurumdan bildirilib ki, dəyişikliklər avtobus parkının yenilənməsinə, nağdsız ödənişlərin artmasına və xidmət keyfiyyətinin yüksəldilməsinə xidmət edir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Metbuat.az",
+  "link": "https://metbuat.az/news/1569755/tariflerin-uygunlasdirilmasi-xidmet-keyfiyyeti-ucun-zeruridi.html",
+  "sensitive": false,
+  "caption": "Tariflərin uyğunlaşdırılması xidmət keyfiyyəti üçün zəruridir\n\nAzərbaycan Yerüstü Nəqliyyat Agentliyindən bildirilib ki, ictimai nəqliyyatda islahatların davam etdirilməsi və xidmət keyfiyyətinin artırılması məqsədilə tariflərin uyğunlaşdırılması vacib addımdır. Qeyd olunub ki, son illərdə ölkə üzrə min altı yüz doxsan yeni ekoloji təmiz avtobus istifadəyə verilib, onların yarısı özəl sektor tərəfindən təmin edilib. Təkcə iki min iyirmi altıncı ildə paytaxta beş yüz qırx yeni avtobus gətirilib və nəticədə Bakıda xəttə çıxan avtobusların sayı iyirmi min səkkiz yüz otuza çatıb. Eyni zamanda, paytaxtda ekoloji təmiz avtobusların payı yetmiş yeddi faizə, nağdsız ödənişlərin payı isə doxsan iki faizə yüksəlib. İki min iyirmi yeddinci ildə Bakıya daha beş yüz yeni avtobusun gətirilməsi nəzərdə tutulur. Həmçinin regionlarda da müasirləşmə tədbirləri həyata keçirilib, Gəncədə, Naxçıvanda və Xankəndidə müasir və elektrik avtobusları sərnişinlərin istifadəsinə verilib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #AYNA #İctimaiNəqliyyat #Avtobus",
+  "tg_caption": "🚗 Azərbaycan Yerüstü Nəqliyyat Agentliyi ictimai nəqliyyat sahəsində görülən işlər və tarif tənzimləmələri barədə məlumat yayıb. Bildirilib ki, nəqliyyat tələblərini qarşılamaq, avtobus parkını yeniləmək və nağdsız ödəniş sisteminə keçidi başa çatdırmaq üçün tariflərin xidmət keyfiyyətinə uyğunlaşdırılması zəruri addımdır. \n\nQurumun açıqlamasına görə, iki min iyirmi üçüncü ildən bəri ölkə üzrə min altı yüz doxsan yeni ekoloji təmiz avtobus istifadəyə verilib, təkcə iki min iyirmi altıncı ildə paytaxta beş yüz qırx yeni avtobus gətirilib. Bununla da Bakıda xəttə çıxan avtobusların sayı iyirmi min səkkiz yüz otuza çatıb. Paytaxtda ekoloji təmiz avtobusların payı yetmiş yeddi faizə, nağdsız ödənişlərin payı isə doxsan iki faizə çatıb. \n\nİslahatlar yalnız paytaxtla məhdudlaşmır, regionlarda da müasirləşmə tədbirləri icra olunur. Gəncədə iki yüz səksiz, Naxçıvanda altmış və Xankəndidə on iki elektrik avtobusu sərnişinlərə xidmət göstərməyə b",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Metbuat.az",
+  "id": "20270101-193428-01-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-193428-01-r-st.jpg",
+  "story_preview_sent": true
+ },
+ {
+  "created": "2027-01-01T15:45:14.404362+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Qarlı havada avtomobil yollarında vəziyyət necədir",
+  "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyi qarlı hava şəraiti ilə əlaqədar gücləndirilmiş iş rejiminə keçib. Respublika və yerli əhəmiyyətli yollarda qartəmizləmə və duz-qum səpme işləri həyata keçirilir, hərəkətdə hər hansı çətinlik yoxdur.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/neqliyyat/655832.html",
+  "sensitive": false,
+  "caption": "Qarlı havada avtomobil yollarında vəziyyət necədir\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyi ölkə ərazisində müşahidə olunan qarlı hava şəraiti ilə əlaqədar nəqliyyat vasitələrinin təhlükəsiz hərəkətini təmin etmək üçün tədbirlər görür. Bildirilib ki, Şamaxı, Gədəbəy, Daşkəsən, Qax, Quba, Lənkəran, Lerik, Füzuli, Xocalı, Şuşa, Laçın və Kəlbəcər rayonlarında yollar nəzarətdə saxlanılır. Qar yağan sahələrdə xüsusi texnika və işçi qüvvəsi vasitəsilə təmizlənmə aparılır, buzlaşmanın qarşısını almaq üçün qum-duz qarışığı səpilir. Agentliyin qurumları gücləndirilmiş iş rejimində çalışır, dağlıq ərazilərdə və körpülərdə qabaqlayıcı tədbirlər görülür. Hazırda qeyd olunan istiqamətlərdə hərəkətdə heç bir çətinlik qeydə alınmayıb. Sürücülərə bayram günlərində hava şəraitinə uyğun sürət seçmələri, ara məsafəsi saxlamaları və dağlıq bölgələrə səfər edərkən avtomobilləri qış rejiminə uyğun təchiz etmələri tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AAYDA #qarl<bos>7yol #avtomobil",
+  "tg_caption": "❄️ Ölkənin bir sıra bölgələrində müşahidə olunan qarlı hava şəraiti ilə əlaqədar Azərbaycan Avtomobil Yolları Dövlət Agentliyi gücləndirilmiş iş rejiminə keçib. \n\nAgentlikdən bildirilib ki, Şamaxı, Gədəbəy, Daşkəsən, Qax, Quba, Lənkəran, Lerik, Füzuli, Xocalı, Şuşa, Laçın və Kəlbəcər rayonlarının ərazisində yollar nəzarətdədir. Qar yağan sahələrdə xüsusi texnika və işçi qüvvəsi ilə təmizlənmə işləri aparılır, buzlaşmanın qarşısını almaq məqsədilə hərəkət hissəsinə qum-duz qarışığı səpilir. \n\nDağlıq və dağətəyi ərazilərdə, eləcə də körpülərdə qabaqlayıcı tədbirlərə xüsusi diqqət yetirilir. Hazırda avtomobil yollarında nəqliyyat vasitələrinin hərəkətində heç bir çətinlik müşahidə olunmur. Bayram günlərində regionlara səfər edən sürücülərə hava və yol şəraitinə uyğun sürət seçmələri, təhlükəsiz ara məsafəsi saxlamaları və nəqliyyat vasitələrini qış mövsümünə uyğun təchiz etmələri tövsiyə olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "Publika",
+  "id": "20270101-193428-02-r",
+  "kind": "reel",
+  "video": "20270101-193428-02-r.mp4",
+  "voiceover": "Azərbaycan Avtomobil Yolları Dövlət Agentliyi qarlı hava şəraiti ilə əlaqədar gücləndirilmiş iş rejiminə keçib. Şamaxı, Gədəbəy, Daşkəsən, Qax, Quba, Lənkəran, Lerik, Füzuli, Xocalı, Şuşa, Laçın və Kəlbəcər rayonlarında yollar nəzarətdə saxlanılır. Qartəmizləmə işləri aparılır və yollara qum-duz qarışığı səpilir. Hazırda yollarda hərəkət üçün hər hansı çətinlik yoxdur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIk-Gs3yQvLVMnjgM4lppUKz09ACaxnAAJLJ2sbxcTBSePn0kWtzJWcAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-193428-02-r.jpg"
+ },
+ {
+  "created": "2027-01-01T15:45:14.404362+00:00",
+  "category": "YOL",
+  "headline": "Qarlı havada avtomobil yollarında vəziyyət necədir",
+  "summary": "Azərbaycan Avtomobil Yolları Dövlət Agentliyi qarlı hava şəraiti ilə əlaqədar gücləndirilmiş iş rejiminə keçib. Respublika və yerli əhəmiyyətli yollarda qartəmizləmə və duz-qum səpme işləri həyata keçirilir, hərəkətdə hər hansı çətinlik yoxdur.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Publika",
+  "link": "https://publika.az/news/neqliyyat/655832.html",
+  "sensitive": false,
+  "caption": "Qarlı havada avtomobil yollarında vəziyyət necədir\n\nAzərbaycan Avtomobil Yolları Dövlət Agentliyi ölkə ərazisində müşahidə olunan qarlı hava şəraiti ilə əlaqədar nəqliyyat vasitələrinin təhlükəsiz hərəkətini təmin etmək üçün tədbirlər görür. Bildirilib ki, Şamaxı, Gədəbəy, Daşkəsən, Qax, Quba, Lənkəran, Lerik, Füzuli, Xocalı, Şuşa, Laçın və Kəlbəcər rayonlarında yollar nəzarətdə saxlanılır. Qar yağan sahələrdə xüsusi texnika və işçi qüvvəsi vasitəsilə təmizlənmə aparılır, buzlaşmanın qarşısını almaq üçün qum-duz qarışığı səpilir. Agentliyin qurumları gücləndirilmiş iş rejimində çalışır, dağlıq ərazilərdə və körpülərdə qabaqlayıcı tədbirlər görülür. Hazırda qeyd olunan istiqamətlərdə hərəkətdə heç bir çətinlik qeydə alınmayıb. Sürücülərə bayram günlərində hava şəraitinə uyğun sürət seçmələri, ara məsafəsi saxlamaları və dağlıq bölgələrə səfər edərkən avtomobilləri qış rejiminə uyğun təchiz etmələri tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AAYDA #qarl<bos>7yol #avtomobil",
+  "tg_caption": "❄️ Ölkənin bir sıra bölgələrində müşahidə olunan qarlı hava şəraiti ilə əlaqədar Azərbaycan Avtomobil Yolları Dövlət Agentliyi gücləndirilmiş iş rejiminə keçib. \n\nAgentlikdən bildirilib ki, Şamaxı, Gədəbəy, Daşkəsən, Qax, Quba, Lənkəran, Lerik, Füzuli, Xocalı, Şuşa, Laçın və Kəlbəcər rayonlarının ərazisində yollar nəzarətdədir. Qar yağan sahələrdə xüsusi texnika və işçi qüvvəsi ilə təmizlənmə işləri aparılır, buzlaşmanın qarşısını almaq məqsədilə hərəkət hissəsinə qum-duz qarışığı səpilir. \n\nDağlıq və dağətəyi ərazilərdə, eləcə də körpülərdə qabaqlayıcı tədbirlərə xüsusi diqqət yetirilir. Hazırda avtomobil yollarında nəqliyyat vasitələrinin hərəkətində heç bir çətinlik müşahidə olunmur. Bayram günlərində regionlara səfər edən sürücülərə hava və yol şəraitinə uyğun sürət seçmələri, təhlükəsiz ara məsafəsi saxlamaları və nəqliyyat vasitələrini qış mövsümünə uyğun təchiz etmələri tövsiyə olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "Publika",
+  "id": "20270101-193428-02-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-193428-02-r-st.jpg",
+  "story_preview_sent": true
+ },
+ {
+  "created": "2027-01-01T15:45:39.567929+00:00",
+  "status": "pending",
+  "category": "YOL",
+  "headline": "Keyfiyyətli xidmət naminə qiymətlərin tənzimlənməsi qaçılmazdır",
+  "summary": "Gediş-gəlişə olan tələbatın ödənilməsi, eləcə də xidmətin fasiləsizliyi üçün tariflər yenidən baxılmalıdır. Belə bir addım avtobusların yenilənməsinə və elektron ödənişlərə keçidin tezləşməsinə imkan yaradır.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/ayna-ictimai-neqliyyatda-tarif-deyisikliyinden-sonra-gozlenilen-yenilikleri-aciqladi",
+  "sensitive": false,
+  "caption": "Keyfiyyətli xidmət naminə qiymətlərin tənzimlənməsi qaçılmazdır\n\nRespublika daxilində sərnişin daşımalarına artan tələbin ödənilməsi, göstərilən xidmətlərin dayanıqlılığının qorunması, avtobusların müasirləşdirilməsi və nağdsız ödənişlərə keçid prosesinin sürətləndirilməsi məqsədilə qiymətlərin göstərilən xidmətin səviyyəsinə uyğunlaşdırılması vacibdir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #nəqliyyat #ictimainəqliyyat #avtobus #tarif",
+  "tg_caption": "🚗 Ölkəmizdə sərnişindaşıma sahəsinə olan tələbatın ödənilməsi və xidmətlərin dayanıqlılığının qorunması diqqət mərkəzindədir. Avtobus parkının təzələnməsi və nağdsız ödəniş mexanizminə keçidin sürətlənməsi istiqamətində vacib tədbirlər görülür. Vurğulanıb ki, bu məqsədlərlə əlaqədar qiymətlərin xidmət səviyyəsinə uyğunlaşdırılması labüddür.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Oxu.az",
+  "id": "20270101-193428-03-r",
+  "kind": "reel",
+  "video": "20270101-193428-03-r.mp4",
+  "voiceover": "Respublikada artan sərnişin tələbatının qarşılanması və xidmətlərin fasiləsizliyinin qorunması məqsədilə qiymətlərin tənzimlənməsi vacibdir. Bu cür dəyişikliklər avtobus parkının yenilənməsinə, eləcə də nağdsız ödənişlərə keçidin tezləşməsinə təkan verəcək.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIk-Ws3yYEj1KCqLjpk_ASyC_QKkcqVAAJTJ2sbxcTBSfsI-sHccPKCAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-193428-03-r.jpg"
+ },
+ {
+  "created": "2027-01-01T15:45:39.567929+00:00",
+  "category": "YOL",
+  "headline": "Keyfiyyətli xidmət naminə qiymətlərin tənzimlənməsi qaçılmazdır",
+  "summary": "Gediş-gəlişə olan tələbatın ödənilməsi, eləcə də xidmətin fasiləsizliyi üçün tariflər yenidən baxılmalıdır. Belə bir addım avtobusların yenilənməsinə və elektron ödənişlərə keçidin tezləşməsinə imkan yaradır.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "Mənbə: Oxu.az",
+  "link": "https://oxu.az/cemiyyet/ayna-ictimai-neqliyyatda-tarif-deyisikliyinden-sonra-gozlenilen-yenilikleri-aciqladi",
+  "sensitive": false,
+  "caption": "Keyfiyyətli xidmət naminə qiymətlərin tənzimlənməsi qaçılmazdır\n\nRespublika daxilində sərnişin daşımalarına artan tələbin ödənilməsi, göstərilən xidmətlərin dayanıqlılığının qorunması, avtobusların müasirləşdirilməsi və nağdsız ödənişlərə keçid prosesinin sürətləndirilməsi məqsədilə qiymətlərin göstərilən xidmətin səviyyəsinə uyğunlaşdırılması vacibdir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #nəqliyyat #ictimainəqliyyat #avtobus #tarif",
+  "tg_caption": "🚗 Ölkəmizdə sərnişindaşıma sahəsinə olan tələbatın ödənilməsi və xidmətlərin dayanıqlılığının qorunması diqqət mərkəzindədir. Avtobus parkının təzələnməsi və nağdsız ödəniş mexanizminə keçidin sürətlənməsi istiqamətində vacib tədbirlər görülür. Vurğulanıb ki, bu məqsədlərlə əlaqədar qiymətlərin xidmət səviyyəsinə uyğunlaşdırılması labüddür.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "bz",
+  "viewer_source": false,
+  "src_name": "Oxu.az",
+  "id": "20270101-193428-03-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-193428-03-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
