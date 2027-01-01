@@ -12261,9 +12261,12 @@
    43622156,
    43622157,
    43622158,
-   43622159
+   43622159,
+   43622160,
+   43622161,
+   43622162
   ],
-  "created": "2027-01-01T20:12:58.774522+00:00"
+  "created": "2027-01-01T20:14:15.864098+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -14709,7 +14712,7 @@
   "id": "20270102-000842-u-1fd43e97",
   "kind": "news",
   "created": "2027-01-01T20:08:42.113202+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🚔 Qaradağ rayonunda keçirilən əməliyyatlar zamanı Röyal Şahmarov və Aydın Abdullayev saxlanılıb, onlardan ümumilikdə 43 kiloqrama yaxın narkotik vasitə aşkarlanaraq götürülüb. Araşdırma zamanı onların sosial şəbəkədə tanış olduqları xaricdə yaşayan narkotacirlərin tapşırıqları əsasında qaçaqmalçılıq yolu ilə ölkə ərazisinə gətirilən narkotiklərin qanunsuz dövriyyəsini təşkil etdikləri müəyyən edilib. Hər iki faktla bağlı Cinayət Məcəlləsinin müvafiq maddəsi ilə cinayət işi başlanılıb, məhkəmənin qərarı ilə saxlanılan şəxslər barəsində həbs qətimkan tədbiri seçilib.",
   "media": [
@@ -14746,7 +14749,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  },
  {
   "created": "2027-01-01T20:09:51.994357+00:00",
