@@ -11941,5 +11941,67 @@
   "id": "20270101-161546-u-f6f412d9-r-st",
   "kind": "story",
   "image": "posts/20270101-161546-u-f6f412d9-r-st.jpg"
+ },
+ {
+  "id": "20270101-164728-u-5f56114f",
+  "kind": "news",
+  "created": "2027-01-01T12:47:28.343392+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIklGs3mM8rBcfnTmJGySeHRZBG0KPhAALKtAACQpa4SQ0AAf6WZVA5FT0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9376,
+  "manual_card_ids": [
+   9376
+  ],
+  "acc_asked": true
+ },
+ {
+  "id": "20270101-164728-u-1d2306d3",
+  "kind": "news",
+  "created": "2027-01-01T12:47:28.739737+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIklGs3mM8rBcfnTmJGySeHRZBG0KPhAALKtAACQpa4SQ0AAf6WZVA5FT0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Taksi sürücüsünün bu addımı hər kəsi təəccübləndirdi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_id": 9377,
+  "manual_card_ids": [
+   9377
+  ],
+  "acc_asked": true
  }
 ]
