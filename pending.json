@@ -12097,9 +12097,11 @@
    43621938,
    43621939,
    43621940,
-   43621943
+   43621943,
+   43621944,
+   43621945
   ],
-  "created": "2027-01-01T13:56:22.927275+00:00"
+  "created": "2027-01-01T13:57:19.547432+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12239,12 +12241,49 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9399,
+  "card_id": 9401,
   "manual_card_ids": [
-   9399
+   9399,
+   9401
+  ],
+  "manual_card_phase": "mode",
+  "manual_card_key": "a8ac7f4a65cb65460ee0360396f9ce49be766bf21d8e5980c79a6ad30c18b4f8",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
+ },
+ {
+  "id": "20270101-175719-u-f7320dc5",
+  "kind": "news",
+  "created": "2027-01-01T13:57:19.547249+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəldikdə isə, əsas məqsəd vətəndaşların nəqliyyat xərclərinin optimallaşdırılmasıdır: «Yeni sistem ictimai nəqliyyatdan müntəzəm istifadə edən sərnişinlərə, eləcə də sosial cəhətdən həssas əhali qruplarına sabit aylıq ödəniş etməklə limitsiz gediş imkanından yararlanmağa və aylıq nəqliyyat xərclərini azaltmağa şərait yaradacaq. Sistemin tətbiqi, texniki hazırlıq mərhələləri və istifadəyə veriləcəyi tarix barədə ictimaiyyətə əlavə məlumat veriləcək»",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIkuGs3sLtV0r3AMnnPHssG8V72OVpuAAJ5JWsbQpbASW99NmXc_j1yAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "«BakuBus»: Aylıq abunəlik sistemi vətəndaşların nəqliyyat xərclərini azaldacaq\n\n«Aylıq abunəlik sisteminin tətbiqinə gəl",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9402,
+  "manual_card_ids": [
+   9402
   ],
   "manual_card_phase": "account",
-  "manual_card_key": "1d16ec288e9891b84789ee5e332d20435160c66f58e2e17c7ea874e61845cc9c",
+  "manual_card_key": "b691fd86fee839621d3e741926d14f2dea3c6966de3eb95b750c6455860f8fce",
   "acc_asked": true
  }
 ]
