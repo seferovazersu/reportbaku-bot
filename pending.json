@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -12157,9 +12159,11 @@
    43622036,
    43622037,
    43622038,
-   43622039
+   43622039,
+   43622040,
+   43622041
   ],
-  "created": "2027-01-01T16:56:48.640135+00:00"
+  "created": "2027-01-01T16:57:02.400962+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13107,22 +13111,27 @@
   "id": "20270101-205352-u-d8a74655",
   "kind": "news",
   "created": "2027-01-01T16:53:52.668465+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal olunan çipslərə və şirin qazlı içkilərə əlavə vergi tətbiq edilir.\n\n▪️ 1 litr şirin qazlı içkiyə – 10 qəpik\n▪️ 1 kiloqram çipsə – 1 manat\n\nBu vergi istehsalçılardan tutulacaq. Nəticədə mağazalarda həmin məhsulların qiyməti arta bilər.\n\nHələlik satış qiymətlərinin nə qədər artacağı açıqlanmayıb.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlDms32M826Eu_INouy1_Ocich1Ea1AALBJ2sbxcTBSXQtPdjIhYpXAQADAgADdwADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda çips və şirin qazlı içkilərə yeni vergi tətbiq olunur",
+  "summary": "Bu gündən ölkədə istehsal olunan şirin qazlı içkilər və çipslər üçün əlavə vergi qüvvəyə minib. İstehsalçılardan tutulacaq bu vergi səbəbindən pərakəndə satış qiymətlərinin bahalaşacağı gözlənilir.",
+  "caption_text": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.",
+  "voiceover": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə yeni vergi tətbiq edilir. Bir litr şirin qazlı içkiyə 10 qəpik, bir kiloqram çipsə isə 1 manat əlavə vergi ödəniləcək. İstehsalçılardan tutulacaq bu vergi səbəbindən mağazalarda qiymətlərin arta biləcəyi gözlənilir. Satış qiymətlərinin nə qədər bahalaşacağı hələlik açıqlanmayıb.",
+  "hashtags": [
+   "#vergi",
+   "#iqtisadiyyat",
+   "#qiymət",
+   "#Azərbaycan",
+   "#xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal o",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "çips",
+   "şirin qazlı içkilərə",
+   "yeni vergi"
+  ],
   "source_note": "",
   "source_title": "🥤 Çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nBu gündən Azərbaycanda istehsal olunan çipslərə və şirin qazlı ",
   "link": "",
@@ -13141,10 +13150,16 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
  },
  {
   "id": "20270101-205353-u-89d15735",
@@ -13293,5 +13308,63 @@
   "published_at": "2027-01-01T16:56:48.003252+00:00",
   "instagram_id": "18149629942618115",
   "permalink": ""
+ },
+ {
+  "created": "2027-01-01T16:57:09.302145+00:00",
+  "status": "pending",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda çips və şirin qazlı içkilərə yeni vergi tətbiq olunur",
+  "summary": "Bu gündən ölkədə istehsal olunan şirin qazlı içkilər və çipslər üçün əlavə vergi qüvvəyə minib. İstehsalçılardan tutulacaq bu vergi səbəbindən pərakəndə satış qiymətlərinin bahalaşacağı gözlənilir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nAzərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #vergi #qiymət",
+  "tg_caption": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-205352-u-d8a74655-r",
+  "kind": "reel",
+  "video": "20270101-205352-u-d8a74655-r.mp4",
+  "voiceover": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə yeni vergi tətbiq edilir. Bir litr şirin qazlı içkiyə 10 qəpik, bir kiloqram çipsə isə 1 manat əlavə vergi ödəniləcək. İstehsalçılardan tutulacaq bu vergi səbəbindən mağazalarda qiymətlərin arta biləcəyi gözlənilir. Satış qiymətlərinin nə qədər bahalaşacağı hələlik açıqlanmayıb.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlDms32M826Eu_INouy1_Ocich1Ea1AALBJ2sbxcTBSXQtPdjIhYpXAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-205352-u-d8a74655-r.jpg"
+ },
+ {
+  "created": "2027-01-01T16:57:09.302145+00:00",
+  "category": "İQTİSADİYYAT",
+  "headline": "Azərbaycanda çips və şirin qazlı içkilərə yeni vergi tətbiq olunur",
+  "summary": "Bu gündən ölkədə istehsal olunan şirin qazlı içkilər və çipslər üçün əlavə vergi qüvvəyə minib. İstehsalçılardan tutulacaq bu vergi səbəbindən pərakəndə satış qiymətlərinin bahalaşacağı gözlənilir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda çips və şirin qazlı içkilərə yeni vergi tətbiq olunur\n\nAzərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat #vergi #qiymət",
+  "tg_caption": "Azərbaycanda istehsal olunan çips və şirin qazlı içkilərə əlavə vergi tətbiq edilməyə başlanıb. Qərara əsasən, 1 litr şirin qazlı içki üçün 10 qəpik, 1 kiloqram çips üçün isə 1 manat vergi ödəniləcək. Sözügedən vergi birbaşa istehsalçılardan tutulacaq. Bu dəyişiklik nəticəsində mağazalarda həmin malların qiymətində artım olacağı ehtimal edilir. Hələlik məhsulların pərakəndə satış qiymətlərinin dəqiq nə qədər bahalaşacağı barədə məlumat yoxdur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-205352-u-d8a74655-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-205352-u-d8a74655-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
