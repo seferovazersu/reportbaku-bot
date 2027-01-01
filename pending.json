@@ -238,10 +238,8 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 6,
-  "by": {
-   "reel": 6
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -12154,9 +12152,10 @@
    43622031,
    43622032,
    43622033,
-   43622034
+   43622034,
+   43622035
   ],
-  "created": "2027-01-01T16:55:12.961341+00:00"
+  "created": "2027-01-01T16:55:35.083738+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13145,22 +13144,25 @@
   "id": "20270101-205353-u-89d15735",
   "kind": "news",
   "created": "2027-01-01T16:53:53.231015+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün ərizə verən şəxslər 25 manat dövlət rüsumu ödəyəcəklər.\n\nPul və ya əmlakla bağlı məhkəmə qərarından şikayət edən şəxslər isə qərarın etiraz etdikləri hissəsinə uyğun ilkin dövlət rüsumunun yarısını ödəyəcəklər.\n\nYeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlD2s32Npu1OJhUSO7S5HipKh4IhNDAALCJ2sbxcTBSYkMXMnbeuisAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün əri",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi",
+  "summary": "Azərbaycanda müəyyən məhkəmə rüsumlarının məbləğləri yenilənib. Dəyişikliklərə əsasən, məhkəmə əmri üçün müraciətlər və qərarlardan şikayət prosesində yeni rüsum qaydaları tətbiq olunur.",
+  "caption_text": "Azərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
+  "voiceover": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi. Yanvarın 1-dən məhkəmə əmri almaq üçün ərizə verən şəxslər 25 manat dövlət rüsumu ödəyəcəklər. Pul və ya əmlakla bağlı qərarlardan şikayət edənlər isə etiraz olunan hissəyə uyğun ilkin rüsumun yarısını ödəyəcək.",
+  "hashtags": [
+   "#məhkəmə",
+   "#rüsum",
+   "#qanun",
+   "#Azərbaycan",
+   "#cəmiyyət"
+  ],
+  "highlight": [
+   "məhkəmə rüsumları"
+  ],
   "source_note": "",
   "source_title": "⚖️ Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nYanvarın 1-dən məhkəmə əmri almaq üçün ərizə verən şəxslər 25 manat dövl",
   "link": "",
@@ -13178,9 +13180,14 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "Azərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
  },
  {
   "id": "20270101-205353-u-69cf34ac",
@@ -13219,5 +13226,53 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false
+ },
+ {
+  "created": "2027-01-01T16:56:03.675209+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi",
+  "summary": "Azərbaycanda müəyyən məhkəmə rüsumlarının məbləğləri yenilənib. Dəyişikliklərə əsasən, məhkəmə əmri üçün müraciətlər və qərarlardan şikayət prosesində yeni rüsum qaydaları tətbiq olunur.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nAzərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məhkəmə #rüsum #qanun",
+  "tg_caption": "Azərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-205353-u-89d15735-p",
+  "kind": "post",
+  "image": "posts/20270101-205353-u-89d15735-p.jpg"
+ },
+ {
+  "created": "2027-01-01T16:56:03.675209+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi",
+  "summary": "Azərbaycanda müəyyən məhkəmə rüsumlarının məbləğləri yenilənib. Dəyişikliklərə əsasən, məhkəmə əmri üçün müraciətlər və qərarlardan şikayət prosesində yeni rüsum qaydaları tətbiq olunur.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": false,
+  "caption": "Azərbaycanda bəzi məhkəmə rüsumları dəyişdi\n\nAzərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #məhkəmə #rüsum #qanun",
+  "tg_caption": "Azərbaycanda bəzi məhkəmə rüsumlarının məbləğləri dəyişdirilib. Gələn ilin yanvar ayının 1-dən etibarən məhkəmə əmri almaq məqsədilə müraciət edən vətəndaşlar 25 manat məbləğində dövlət rüsumu ödəməli olacaqlar. Eyni zamanda, pul və ya əmlak tələbləri ilə bağlı məhkəmə qərarlarından narazı qalan şəxslər tərəfindən verilən şikayətlər zamanı həmin qərarın mübahisələndirilən hissəsinə uyğun olaraq ilkin dövlət rüsumunun yarısı ödəniləcək. Təsdiq olunan yeni qaydalar 2027-ci il yanvarın 1-dən qüvvəyə minib.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-205353-u-89d15735-s",
+  "kind": "story",
+  "image": "posts/20270101-205353-u-89d15735-s.jpg"
  }
 ]
