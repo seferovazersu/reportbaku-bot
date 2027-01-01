@@ -14328,6 +14328,14 @@
   "source_title": "Dövlət büdcəsindən maliyyələşən bir sıra təşkilatın rəhbər və digər işçilərinin aylıq vəzifə maaşları yanvarın 1-dən ort",
   "link": "",
   "sensitive": false,
-  "manual_text_flow": true
+  "manual_text_flow": true,
+  "card_id": 9589,
+  "manual_card_ids": [
+   9589
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "87d063fe3b359cb2f9ecdb59b517105548a5e08beddec06f7830fd7c21aeec3d",
+  "card_sent": true,
+  "acc_asked": true
  }
 ]
