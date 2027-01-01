@@ -238,8 +238,10 @@
   "date": "2027-01-01",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 2,
+  "by": {
+   "reel": 2
+  },
   "limit": 30
  },
  {
@@ -12187,9 +12189,10 @@
    43622080,
    43622081,
    43622082,
-   43622083
+   43622083,
+   43622084
   ],
-  "created": "2027-01-01T17:34:19.370781+00:00"
+  "created": "2027-01-01T17:34:33.228983+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -13679,26 +13682,21 @@
   "id": "20270101-213333-u-0d72a156",
   "kind": "news",
   "created": "2027-01-01T17:33:33.755052+00:00",
-  "status": "awaiting_media",
+  "status": "built",
   "custom": true,
-  "raw_text": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAIlR2s3422GuJBOxs_DUx2jGwa0WKhvAAL2J2sbxcTBSVSkOhil8MvNAQADAgADeAADPQQ",
-    "type": "photo"
-   }
-  ],
-  "category": "CƏMİYYƏT",
-  "headline": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "raw_text": "",
+  "media": [],
+  "category": "ŞOU-BİZNES",
+  "headline": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq",
+  "summary": "Premyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək.",
+  "caption_text": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
+  "voiceover": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq. Premyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur.",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan et",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9547,
@@ -13713,9 +13711,76 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
+  "hook": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "mood": "neytral",
+  "manual_exact_fallback": true,
+  "manual_ai_reason": "quotes",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-01T17:34:44.861546+00:00",
+  "status": "pending",
+  "category": "ŞOU-BİZNES",
+  "headline": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq",
+  "summary": "Premyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "tg_caption": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-213333-u-0d72a156-r",
+  "kind": "reel",
+  "video": "20270101-213333-u-0d72a156-r.mp4",
+  "voiceover": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq. Premyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAIlR2s3422GuJBOxs_DUx2jGwa0WKhvAAL2J2sbxcTBSVSkOhil8MvNAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270101-213333-u-0d72a156-r.jpg"
+ },
+ {
+  "created": "2027-01-01T17:34:44.861546+00:00",
+  "category": "ŞOU-BİZNES",
+  "headline": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq",
+  "summary": "Premyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "tg_caption": "Marvel kainatının ən çox gözlənilən filmlərindən biri olanQisasçılar: Hökm Günü\" (Avengers: Judgment Day) 7 yanvardan etibarən \"CineMastercard\" kinoteatrlarında nümayiş olunacaq.\n\nPremyeraya olan böyük marağı işıqlandırılır, kinoteatrlar şəbəkəsinə əlavə zallar açıb və ödənişin ön satışına icazə verilir. daha çox tamaşaçı bu çoxdan gözlənilən filmi böyük ekranda izləmək imkanı əldə edəcək. Film ingilis, türk və rus dillərində, həmçinin xüsusi \"ScreenX\" və \"4DX\" formatlarında təqdim olunur. Bu texnologiyaların hadisələrini daha yaxından hiss etməyə və kinoteatr təcrübəni atmosfer fərqli bir inkişaf yaşamağa imkan verə bilər.\n\nFilmin süjetinə görə, müxtəlif kainatlardan gələn qəhrəmanlar dünyanı təhdid edən böyük bir təhlükəyə qarşı birləşirlər. Möhtəşəm qarşıdurmalar, gözlənilməz hadisələr və sevilən personajların potensialı ilə bəşəriyyətin taleyini həll etmək üçün inkişaf perspektivləri gərginləşdiriləcək.\n\nFilmdə Robert Dauni-kiçik, Kris Hemsvort, Kris Evans, Pedro Paskal, Florens Pyu, Vanessa Körbi, Entoni Maki, Pol Rad və digər tanınmış aktyorlar rol alıb. Robert Dauni-kiçik Marvel kainatına bu dəfə Viktor von Dum (Victor von Doom) obrazı ilə qayıdır. Filmin rejissorları Entoni və Co Russo qardaşlarıdır.\n\n\"Qisasçılar: Hökm Günü\" — 7 yanvardan \"CineMastercard\" kinoteatrlarında!\n\nBiletlərin ön satışı artıq mümkündür. Seanslarınızı seçin və bu möhtəşəm kino hadisəsini ilk görənlərdən biri olun!",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270101-213333-u-0d72a156-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270101-213333-u-0d72a156-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
