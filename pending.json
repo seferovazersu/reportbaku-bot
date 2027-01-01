@@ -12116,9 +12116,11 @@
    43621967,
    43621968,
    43621969,
-   43621970
+   43621970,
+   43621971,
+   43621972
   ],
-  "created": "2027-01-01T14:34:15.800448+00:00"
+  "created": "2027-01-01T15:14:11.005835+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -12603,5 +12605,39 @@
   "published_at": "2027-01-01T14:34:15.478258+00:00",
   "instagram_id": "18116462711184219",
   "permalink": ""
+ },
+ {
+  "id": "20270101-191411-u-61e9bfb2",
+  "kind": "news",
+  "created": "2027-01-01T15:14:11.005729+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIk2Ws3wppl7ICzlofFmCvpXMWCLhHbAAL4sAACxcTBSeXHCMkoOvIkPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️ Fransada “Erik” fırtınası ilə əlaqədar ən yüksək təhlükə səviyyəsi elan edildi",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": true,
+  "card_id": 9434,
+  "manual_card_ids": [
+   9434
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "8942351ecb3a9677f1b4f7f1e13964b7ac98400dedad30aa8f55c2ee197a44bc",
+  "acc_asked": true
  }
 ]
