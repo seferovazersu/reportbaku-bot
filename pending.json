@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 114,
+  "count": 115,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12295,9 +12295,10 @@
    43622192,
    43622193,
    43622194,
-   43622195
+   43622195,
+   43622196
   ],
-  "created": "2027-01-01T21:35:02.139551+00:00"
+  "created": "2027-01-01T21:35:57.200558+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15265,7 +15266,7 @@
  },
  {
   "created": "2027-01-01T21:30:34.433385+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
   "summary": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
@@ -15274,7 +15275,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Fransada Yeni il gecəsi 821 avtomobil yandırılıb\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
+  "caption": "Fransada Yeni il gecəsi 821 avtomobil yandırılıb\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1107\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "🔥Fransada Yeni il gecəsi 821 avtomobil yandırılıb",
   "custom_source": "",
   "show_source": false,
@@ -15295,7 +15296,11 @@
    }
   ],
   "cover": "20270102-012753-u-d853af0a-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1107",
+  "published_at": "2027-01-01T21:35:52.314741+00:00",
+  "instagram_id": "17913269349334614",
+  "permalink": "https://www.instagram.com/reel/Dhqx8vzBTwL/"
  },
  {
   "created": "2027-01-01T21:30:34.433385+00:00",
