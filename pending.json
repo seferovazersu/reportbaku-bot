@@ -17624,6 +17624,13 @@
   "groups": [
    "14391016374977650"
   ],
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9830,
+  "manual_card_ids": [
+   9830
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "fddb6ed7506a6ea1ef8175043a629b2fe2aa65a81f7ce636ca15e2d111de5059",
+  "acc_asked": true
  }
 ]
