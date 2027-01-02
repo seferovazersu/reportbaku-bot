@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 136,
+  "count": 137,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12508,9 +12508,10 @@
    43622412,
    43622413,
    43622414,
-   43622415
+   43622415,
+   43622416
   ],
-  "created": "2027-01-02T09:09:59.020368+00:00"
+  "created": "2027-01-02T09:10:12.281175+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18127,7 +18128,7 @@
  },
  {
   "created": "2027-01-02T09:09:31.765841+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib",
   "summary": "İran Fordo nüvə obyektinə hava və raket zərbələrinin endirildiyini Beynəlxalq Atom Enerjisi Agentliyinə rəsmən çatdırıb. BAEA bu barədə rəsmi məlumat aldığını açıqlayıb.",
@@ -18136,7 +18137,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib\n\nİran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib. BAEA quruma obyektə hava və raket zərbələrinin endirilməsi barədə rəsmi məlumat daxil olduğunu açıqlayıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #BAEA #nüvə",
+  "caption": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib\n\nİran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib. BAEA quruma obyektə hava və raket zərbələrinin endirilməsi barədə rəsmi məlumat daxil olduğunu açıqlayıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1135\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #BAEA #nüvə",
   "tg_caption": "İran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib. BAEA quruma obyektə hava və raket zərbələrinin endirilməsi barədə rəsmi məlumat daxil olduğunu açıqlayıb.",
   "custom_source": "",
   "show_source": false,
@@ -18148,7 +18149,11 @@
   "id": "20270102-130808-u-3e68e81b-p",
   "kind": "post",
   "image": "posts/20270102-130808-u-3e68e81b-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1135",
+  "published_at": "2027-01-02T09:10:11.289022+00:00",
+  "instagram_id": "18117727790190055",
+  "permalink": "https://www.instagram.com/p/DhsBdjjQY2o/"
  },
  {
   "created": "2027-01-02T09:09:31.765841+00:00",
