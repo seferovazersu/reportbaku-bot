@@ -17562,7 +17562,7 @@
  },
  {
   "created": "2027-01-02T07:55:47.986320+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "YOL",
   "headline": "Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub",
   "summary": "Azərbaycan Hava Yolları Bakı ilə Təl-Əviv arasındakı uçuşları ləğv edib. Qərar regiondakı mövcud vəziyyət fonunda təhlükəsizliyin təmin edilməsi məqsədilə verilib.",
@@ -17582,6 +17582,7 @@
   "src_name": "",
   "id": "20270102-115433-u-b6287c8e-s",
   "kind": "story",
-  "image": "posts/20270102-115433-u-b6287c8e-s.jpg"
+  "image": "posts/20270102-115433-u-b6287c8e-s.jpg",
+  "with_source": false
  }
 ]
