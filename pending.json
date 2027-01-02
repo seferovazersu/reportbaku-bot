@@ -18150,7 +18150,7 @@
  },
  {
   "created": "2027-01-02T09:09:31.765841+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib",
   "summary": "İran Fordo nüvə obyektinə hava və raket zərbələrinin endirildiyini Beynəlxalq Atom Enerjisi Agentliyinə rəsmən çatdırıb. BAEA bu barədə rəsmi məlumat aldığını açıqlayıb.",
@@ -18170,6 +18170,7 @@
   "src_name": "",
   "id": "20270102-130808-u-3e68e81b-s",
   "kind": "story",
-  "image": "posts/20270102-130808-u-3e68e81b-s.jpg"
+  "image": "posts/20270102-130808-u-3e68e81b-s.jpg",
+  "with_source": false
  }
 ]
