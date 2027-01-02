@@ -12087,8 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622039,
-   43622040,
    43622041,
    43622045,
    43622046,
@@ -12586,9 +12584,11 @@
    43622562,
    43622563,
    43622564,
-   43622565
+   43622565,
+   43622566,
+   43622567
   ],
-  "created": "2027-01-02T16:08:01.177800+00:00"
+  "created": "2027-01-02T16:09:05.164952+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20327,5 +20327,32 @@
   "status": "pending",
   "image": "posts/20270102-195513-u-05377db6-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-200905-u-5d897c48",
+  "kind": "news",
+  "created": "2027-01-02T16:09:05.164789+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın Şərqdə sülh prosesini pozub”.\n\n“Üçüncü dəfədir ki, region dialoq və əməkdaşlıq istiqamətində yeni səhifə açmağa çalışdığı bir vaxtda İran İsrail və ABŞ tərəfindən səbəbsiz və əsassız təcavüzə məruz qalır”",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAInLWs5IOP1Y0vYtjkNvu_8Lf0LIKwFAAJSKWsbxcTJSbUDXTSxEI6yAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın Şərqdə sülh prosesini pozub”.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
