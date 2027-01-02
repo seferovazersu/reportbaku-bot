@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 123,
+  "count": 124,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12384,9 +12384,10 @@
    43622285,
    43622286,
    43622287,
-   43622288
+   43622288,
+   43622289
   ],
-  "created": "2027-01-02T06:05:09.610877+00:00"
+  "created": "2027-01-02T06:05:50.442902+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16403,7 +16404,7 @@
  },
  {
   "created": "2027-01-02T06:05:15.726940+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı",
   "summary": "ABŞ Prezidenti Donald Tramp İranla yeni danışıqlarda maraqlı olmadığını bildirib. O, İran rəsmilərinin zərbə nəticəsində ölümü ehtimalını qiymətləndirib.",
@@ -16412,7 +16413,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara maraqlı olmadığını və razılaşma əldə etməyə çalışmadıqlarını bildirib.\n\n▪️ Tramp İranın ali dini lideri Müctəba Xameneinin və SEPAH komandanının zərbə nəticəsində öldürülməsi ehtimalını “50/50, bəlkə də 70/30” kimi qiymətləndirib.\n\n▪️ Onun sözlərinə görə, bununla bağlı 24–48 saat ərzində məlumat əldə edilə bilər. Hər iki şəxsin taleyi hələlik təsdiqlənməyib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #İran #DonaldTramp",
+  "caption": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara maraqlı olmadığını və razılaşma əldə etməyə çalışmadıqlarını bildirib.\n\n▪️ Tramp İranın ali dini lideri Müctəba Xameneinin və SEPAH komandanının zərbə nəticəsində öldürülməsi ehtimalını “50/50, bəlkə də 70/30” kimi qiymətləndirib.\n\n▪️ Onun sözlərinə görə, bununla bağlı 24–48 saat ərzində məlumat əldə edilə bilər. Hər iki şəxsin taleyi hələlik təsdiqlənməyib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1117\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #ABŞ #İran #DonaldTramp",
   "tg_caption": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara maraqlı olmadığını və razılaşma əldə etməyə çalışmadıqlarını bildirib.\n\n▪️ Tramp İranın ali dini lideri Müctəba Xameneinin və SEPAH komandanının zərbə nəticəsində öldürülməsi ehtimalını “50/50, bəlkə də 70/30” kimi qiymətləndirib.\n\n▪️ Onun sözlərinə görə, bununla bağlı 24–48 saat ərzində məlumat əldə edilə bilər. Hər iki şəxsin taleyi hələlik təsdiqlənməyib.",
   "custom_source": "",
   "show_source": false,
@@ -16424,11 +16425,15 @@
   "id": "20270102-100132-u-9571325d-p",
   "kind": "post",
   "image": "posts/20270102-100132-u-9571325d-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1117",
+  "published_at": "2027-01-02T06:05:49.196239+00:00",
+  "instagram_id": "18087941915741450",
+  "permalink": "https://www.instagram.com/p/DhrsW_4BeLx/"
  },
  {
   "created": "2027-01-02T06:05:15.726940+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı",
   "summary": "ABŞ Prezidenti Donald Tramp İranla yeni danışıqlarda maraqlı olmadığını bildirib. O, İran rəsmilərinin zərbə nəticəsində ölümü ehtimalını qiymətləndirib.",
@@ -16448,6 +16453,7 @@
   "src_name": "",
   "id": "20270102-100132-u-9571325d-s",
   "kind": "story",
-  "image": "posts/20270102-100132-u-9571325d-s.jpg"
+  "image": "posts/20270102-100132-u-9571325d-s.jpg",
+  "with_source": false
  }
 ]
