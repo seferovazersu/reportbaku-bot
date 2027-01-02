@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622001,
    43622002,
    43622003,
    43622004,
@@ -12584,9 +12583,10 @@
    43622532,
    43622533,
    43622534,
-   43622535
+   43622535,
+   43622536
   ],
-  "created": "2027-01-02T14:41:26.309719+00:00"
+  "created": "2027-01-02T14:41:39.790012+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19854,5 +19854,32 @@
   "published_at": "2027-01-02T14:40:58.814954+00:00",
   "instagram_id": "17978182833199742",
   "permalink": ""
+ },
+ {
+  "id": "20270102-184139-u-752cecce",
+  "kind": "news",
+  "created": "2027-01-02T14:41:39.789877+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Təl-Əviv şəhərinin səmasında İran ballistik raketlərinin hava hücumundan müdafiə sistemləri tərəfindən zərərsizləşdirilməsi nəticəsində onlarla raket izi müşahidə olunub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInCWs5DJyQTKPjg1vJ5123rV419zMTAAJFrgACxcTJST4nHHSroq6VPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Təl-Əviv şəhərinin səmasında İran ballistik raketlərinin hava hücumundan müdafiə sisteml",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Təl-Əviv şəhərinin səmasında İran ballistik raketlərinin hava hücumundan müdafiə sistemləri tərəfindən zərərsizləşdiri",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
