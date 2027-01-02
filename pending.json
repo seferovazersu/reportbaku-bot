@@ -17224,38 +17224,21 @@
   "id": "20270102-113625-u-3aef1592",
   "kind": "news",
   "created": "2027-01-02T07:36:25.879105+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
-  "media": [
-   {
-    "file_id": "BAACAgIAAxkBAAImTGs4qPX7wF0QxqP-8XohD1szCkM1AAILqgACxcTJSZ44m6wTfDhTPQQ",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAImTWs4qPV9jomrYyg89lhcwUfTbDARAAIMqgACxcTJSbpIwOEFTVsFPQQ",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAImTms4qPVlJprlAAFW3abqHKSKIg8HQAACDaoAAsXEyUmiGdeA0m50Uj0E",
-    "type": "video"
-   },
-   {
-    "file_id": "BAACAgIAAxkBAAImT2s4qPUXeN1G0NLuaLEOU2bRZZFBAAIOqgACxcTJSQb1ZbWBRJLTPQQ",
-    "type": "video"
-   }
-  ],
-  "category": "CƏMİYYƏT",
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
   "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
+  "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "caption_text": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "voiceover": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "hashtags": [],
   "highlight": [],
   "source_note": "",
   "source_title": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "groups": [
    "14391003051428258"
@@ -17272,10 +17255,83 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
-  "hook": "",
+  "tg_caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "hook": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "text_mode": "own",
   "want_post": true,
-  "want_reel": false
+  "want_reel": false,
+  "preserve_text": false,
+  "custom_source": "",
+  "mood": "neytral",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-02T07:40:26.263767+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "tg_caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-113625-u-3aef1592-k",
+  "kind": "carousel",
+  "items": [
+   {
+    "type": "image",
+    "path": "posts/20270102-113625-u-3aef1592-p.jpg"
+   },
+   {
+    "type": "video",
+    "file": "20270102-113625-u-3aef1592-k1_1.mp4"
+   },
+   {
+    "type": "video",
+    "file": "20270102-113625-u-3aef1592-k2_1.mp4"
+   },
+   {
+    "type": "video",
+    "file": "20270102-113625-u-3aef1592-k3_1.mp4"
+   },
+   {
+    "type": "video",
+    "file": "20270102-113625-u-3aef1592-k4_1.mp4"
+   }
+  ]
+ },
+ {
+  "created": "2027-01-02T07:40:26.263767+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "tg_caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-113625-u-3aef1592-s",
+  "kind": "story",
+  "image": "posts/20270102-113625-u-3aef1592-s.jpg"
  }
 ]
