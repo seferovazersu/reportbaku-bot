@@ -12519,9 +12519,10 @@
    43622423,
    43622424,
    43622425,
-   43622426
+   43622426,
+   43622427
   ],
-  "created": "2027-01-02T09:53:01.955882+00:00"
+  "created": "2027-01-02T10:01:55.522476+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18305,5 +18306,32 @@
   "published_at": "2027-01-02T09:52:48.861992+00:00",
   "instagram_id": "17927062482468159",
   "permalink": ""
+ },
+ {
+  "id": "20270102-140155-u-0fce1856",
+  "kind": "news",
+  "created": "2027-01-02T10:01:55.522341+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️ Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nXəritədə İranın 27 vilayətində baş verdiyi bildirilən 159 partlayış və hücumun yeri qeyd olunub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImlWs4yumexMqUCgJ_jF4Ufq7mHbBEAAJ7J2sbxcTJSWuoN9yu_rtSAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️ Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nXəritədə İranın ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️ Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nXəritədə İranın 27 vilayətində baş verdiyi bil",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
