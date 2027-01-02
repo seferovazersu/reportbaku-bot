@@ -20149,7 +20149,7 @@
  },
  {
   "created": "2027-01-02T15:12:24.772709+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Xırdalanda yaşayış binasında yanğın baş verib, sakinlər təxliyə olunub",
   "summary": "Xırdalan şəhərində 12 mərtəbəli binanın elektrik şaxtasında yanğın qeydə alınıb. Hadisə nəticəsində 23 nəfər təxliyə edilib, xəsarət alan yoxdur.",
@@ -20178,7 +20178,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-190753-u-fe1d73e3-r.jpg"
+  "cover": "20270102-190753-u-fe1d73e3-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T15:12:24.772709+00:00",
