@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 119,
+  "count": 120,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12348,9 +12348,10 @@
    43622245,
    43622246,
    43622247,
-   43622248
+   43622248,
+   43622249
   ],
-  "created": "2027-01-02T05:36:07.500181+00:00"
+  "created": "2027-01-02T05:37:33.467185+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15946,7 +15947,7 @@
  },
  {
   "created": "2027-01-02T05:35:03.055240+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi",
   "summary": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
@@ -15955,7 +15956,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1113\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
   "custom_source": "",
   "show_source": false,
@@ -15976,7 +15977,11 @@
    }
   ],
   "cover": "20270102-092931-u-6652ef4c-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1113",
+  "published_at": "2027-01-02T05:37:31.455382+00:00",
+  "instagram_id": "18158851501543866",
+  "permalink": "https://www.instagram.com/reel/DhrpE-Zh8cy/"
  },
  {
   "created": "2027-01-02T05:35:03.055240+00:00",
@@ -15999,8 +16004,9 @@
   "src_name": "",
   "id": "20270102-092931-u-6652ef4c-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-092931-u-6652ef4c-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
