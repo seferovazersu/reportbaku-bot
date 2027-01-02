@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 138,
+  "count": 139,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12523,9 +12523,10 @@
    43622427,
    43622428,
    43622429,
-   43622430
+   43622430,
+   43622431
   ],
-  "created": "2027-01-02T10:07:33.367398+00:00"
+  "created": "2027-01-02T10:08:09.239830+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18361,7 +18362,7 @@
  },
  {
   "created": "2027-01-02T10:07:38.473361+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb",
   "summary": "Tramp İran ərazisindəki zərbə və partlayışların yerlərini əks etdirən xəritəni paylaşıb. Xəritədə ölkənin 27 vilayətini əhatə edən 159 nöqtə qeyd olunub.",
@@ -18370,7 +18371,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nTramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb. Paylaşılan xəritədə İranın 27 vilayətində baş verdiyi bildirilən 159 partlayış və hücumun yeri qeyd olunub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tramp #İran #Xəritə",
+  "caption": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nTramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb. Paylaşılan xəritədə İranın 27 vilayətində baş verdiyi bildirilən 159 partlayış və hücumun yeri qeyd olunub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1138\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #Tramp #İran #Xəritə",
   "tg_caption": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb. Paylaşılan xəritədə İranın 27 vilayətində baş verdiyi bildirilən 159 partlayış və hücumun yeri qeyd olunub.",
   "custom_source": "",
   "show_source": false,
@@ -18382,11 +18383,15 @@
   "id": "20270102-140155-u-0fce1856-p",
   "kind": "post",
   "image": "posts/20270102-140155-u-0fce1856-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1138",
+  "published_at": "2027-01-02T10:08:08.274983+00:00",
+  "instagram_id": "18430724278159863",
+  "permalink": "https://www.instagram.com/p/DhsIF8zFI6D/"
  },
  {
   "created": "2027-01-02T10:07:38.473361+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb",
   "summary": "Tramp İran ərazisindəki zərbə və partlayışların yerlərini əks etdirən xəritəni paylaşıb. Xəritədə ölkənin 27 vilayətini əhatə edən 159 nöqtə qeyd olunub.",
@@ -18406,6 +18411,7 @@
   "src_name": "",
   "id": "20270102-140155-u-0fce1856-s",
   "kind": "story",
-  "image": "posts/20270102-140155-u-0fce1856-s.jpg"
+  "image": "posts/20270102-140155-u-0fce1856-s.jpg",
+  "with_source": false
  }
 ]
