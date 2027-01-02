@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 142,
+  "count": 143,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12556,9 +12556,10 @@
    43622460,
    43622461,
    43622462,
-   43622463
+   43622463,
+   43622464
   ],
-  "created": "2027-01-02T10:58:57.737995+00:00"
+  "created": "2027-01-02T10:59:11.568933+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18887,7 +18888,7 @@
  },
  {
   "created": "2027-01-02T10:58:28.904145+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb",
   "summary": "İsrail media qurumları İranın Ali dini lideri Müctəba Xameneinin həyatını itirdiyini bildirib. Məlumat hələ ki rəsmi mənbələr tərəfindən təsdiqlənməyib.",
@@ -18896,7 +18897,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb\n\nİsrail mediası tərəfindən yayılan məlumata görə, İranın Ali dini lideri Müctəba Xamenei öldürülüb. Yayılan xəbərlərdə hələlik başqa təfərrüatlar açıqlanmayıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #İran #MüctəbaXamenei #Xەbər",
+  "caption": "İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb\n\nİsrail mediası tərəfindən yayılan məlumata görə, İranın Ali dini lideri Müctəba Xamenei öldürülüb. Yayılan xəbərlərdə hələlik başqa təfərrüatlar açıqlanmayıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1142\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #İran #MüctəbaXamenei #Xەbər",
   "tg_caption": "İsrail mediası tərəfindən yayılan məlumata görə, İranın Ali dini lideri Müctəba Xamenei öldürülüb. Yayılan xəbərlərdə hələlik başqa təfərrüatlar açıqlanmayıb.",
   "custom_source": "",
   "show_source": false,
@@ -18908,7 +18909,11 @@
   "id": "20270102-145700-u-cf0cfe36-p",
   "kind": "post",
   "image": "posts/20270102-145700-u-cf0cfe36-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1142",
+  "published_at": "2027-01-02T10:59:10.800134+00:00",
+  "instagram_id": "18126554965984182",
+  "permalink": "https://www.instagram.com/p/DhsN7orB12T/"
  },
  {
   "created": "2027-01-02T10:58:28.904145+00:00",
