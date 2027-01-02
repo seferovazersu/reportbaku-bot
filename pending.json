@@ -17034,7 +17034,7 @@
  },
  {
   "created": "2027-01-02T06:45:06.182911+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Pezeşkian: İranın cavabı sarsıdıcı olacaq",
   "summary": "İran prezidenti ölkəsinin cavabının sarsıdıcı olacağını bildirib. O, İran xalqının iradəsinin sarsılmaz olduğunu qeyd edib.",
@@ -17054,7 +17054,8 @@
   "src_name": "",
   "id": "20270102-104420-u-7e9227f6-p",
   "kind": "post",
-  "image": "posts/20270102-104420-u-7e9227f6-p.jpg"
+  "image": "posts/20270102-104420-u-7e9227f6-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T06:45:06.182911+00:00",
