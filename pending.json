@@ -19210,6 +19210,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9941,
+  "manual_card_ids": [
+   9941
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "d052a92941bb7a198bf14c22406fcc1cf664ebada302645642da3fcd173edc89",
+  "acc_asked": true
  }
 ]
