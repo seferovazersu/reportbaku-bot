@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622104,
    43622105,
    43622106,
    43622109,
@@ -12586,9 +12585,10 @@
    43622613,
    43622614,
    43622615,
-   43622616
+   43622616,
+   43622617
   ],
-  "created": "2027-01-02T17:25:51.720005+00:00"
+  "created": "2027-01-02T17:26:05.084829+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -21006,7 +21006,7 @@
   "id": "20270102-212507-u-55f45974",
   "kind": "news",
   "created": "2027-01-02T17:25:07.149352+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "İsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib.\n\nDünyadakı dostlarımıza xatırlatmaq istəyirəm ki, nüvə, kimyəvi və ya bioloji silahlarla silahlanmış İran bütün dünya üçün təhlükə yaradır.\n\nBu, təkcə İsrailin və ya Amerikanın problemi deyil.\n\nBu qlobal problemdir.",
   "media": [
@@ -21043,6 +21043,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
