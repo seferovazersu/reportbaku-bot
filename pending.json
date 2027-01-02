@@ -12545,9 +12545,10 @@
    43622449,
    43622450,
    43622451,
-   43622452
+   43622452,
+   43622453
   ],
-  "created": "2027-01-02T10:51:47.112225+00:00"
+  "created": "2027-01-02T10:52:11.394539+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18685,7 +18686,7 @@
   "id": "20270102-144949-u-f8f460f9",
   "kind": "news",
   "created": "2027-01-02T10:49:49.950124+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🚨 Hacıqabulda avtomobil elektrik dirəyinə çırpılıb\n\nHacıqabulun Birinci Udullu kəndində baş verən qəzada 39 yaşlı sürücü ağır kəllə-beyin travması alıb.\n\n🚑 O, reanimasiya şöbəsinə yerləşdirilib.\nApa.az",
   "media": [
@@ -18722,6 +18723,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
