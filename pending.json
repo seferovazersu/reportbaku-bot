@@ -12492,9 +12492,10 @@
    43622396,
    43622397,
    43622398,
-   43622399
+   43622399,
+   43622400
   ],
-  "created": "2027-01-02T08:22:45.044247+00:00"
+  "created": "2027-01-02T08:22:58.150010+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17843,7 +17844,7 @@
   "id": "20270102-122140-u-fee6d1d4",
   "kind": "news",
   "created": "2027-01-02T08:21:40.806508+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Azərbaycanda siqaretlər bahalaşıb.\n\n“Qafqazinfo”  xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir.\n\nPərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.\n\nQeyd edək ki, Azərbaycanda siqaretlərin qiymətində bundan əvvəl sonuncu ümumi artım 2026-cı il yanvarın əvvəlində qeydə alınıb. \n\nHəmin vaxt siqaretlərin qiyməti marka və çeşidindən asılı olaraq orta hesabla 20-40 qəpik artmışdı.",
   "media": [
@@ -17880,6 +17881,9 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  }
 ]
