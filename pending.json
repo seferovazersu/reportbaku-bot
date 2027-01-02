@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622051,
    43622052,
    43622053,
    43622054,
@@ -12584,9 +12583,10 @@
    43622571,
    43622572,
    43622573,
-   43622574
+   43622574,
+   43622575
   ],
-  "created": "2027-01-02T16:19:54.743052+00:00"
+  "created": "2027-01-02T16:24:10.506677+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20424,5 +20424,32 @@
   "published_at": "2027-01-02T16:19:41.871947+00:00",
   "instagram_id": "18183550147453029",
   "permalink": ""
+ },
+ {
+  "id": "20270102-202410-u-377ee785",
+  "kind": "news",
+  "created": "2027-01-02T16:24:10.506418+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📢📢📢Ağ Ev İrana qarşı əməliyyatın nə vaxt bitəcəyini açıqladı\n\n🗣Ağ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İrana qarşı hərbi əməliyyatı qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcək. \n\nOnun sözlərinə görə, əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq və yekun qərarı Donald Tramp verəcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAInNGs5JKTQaEIL6pDCAAF144Q6LuYrHgACkClrG8XEyUm2PI73O9-o6AEAAwIAA3kAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📢📢📢Ağ Ev İrana qarşı əməliyyatın nə vaxt bitəcəyini açıqladı\n\n🗣Ağ Evin mətbuat katibi Mayk",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📢📢📢Ağ Ev İrana qarşı əməliyyatın nə vaxt bitəcəyini açıqladı\n\n🗣Ağ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İra",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
