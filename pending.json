@@ -18961,7 +18961,7 @@
  },
  {
   "created": "2027-01-02T11:00:03.611124+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Azərbaycan İrana humanitar yardım göstərməyə hazırdır",
   "summary": "Azərbaycan İran və ətrafındakı hərbi gərginlikdən narahatdır. XİN tərəfləri təmkinə və diploma dəvət edib, həmçinin yardım təklif edib.",
@@ -18981,7 +18981,8 @@
   "src_name": "",
   "id": "20270102-145822-u-7bc21f4c-p",
   "kind": "post",
-  "image": "posts/20270102-145822-u-7bc21f4c-p.jpg"
+  "image": "posts/20270102-145822-u-7bc21f4c-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:00:03.611124+00:00",
