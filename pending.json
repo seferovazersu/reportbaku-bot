@@ -12360,9 +12360,11 @@
    43622259,
    43622260,
    43622261,
-   43622262
+   43622262,
+   43622263,
+   43622264
   ],
-  "created": "2027-01-02T05:40:11.929356+00:00"
+  "created": "2027-01-02T05:41:44.056016+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15932,7 +15934,7 @@
   "id": "20270102-093451-u-c12e9440",
   "kind": "news",
   "created": "2027-01-02T05:34:51.494777+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
   "media": [
@@ -15967,7 +15969,9 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  },
  {
   "created": "2027-01-02T05:35:03.055240+00:00",
@@ -16062,13 +16066,16 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9722,
+  "card_id": 9726,
   "manual_card_ids": [
-   9722
+   9722,
+   9726
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "97bbebcd1c10591b0c349fea6eec9dd94b2472841f98b4c025ad4daa344afa83",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "0f6c4d92f5dcb8b812c871608bda7fa39b39fc38aec35ad99ef299b26b0c5855",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
@@ -16124,8 +16131,9 @@
   "src_name": "",
   "id": "20270102-093450-u-1d820be5-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-093450-u-1d820be5-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
