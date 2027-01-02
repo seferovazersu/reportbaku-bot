@@ -12563,9 +12563,10 @@
    43622467,
    43622468,
    43622469,
-   43622470
+   43622470,
+   43622471
   ],
-  "created": "2027-01-02T11:00:49.839256+00:00"
+  "created": "2027-01-02T11:03:06.396217+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19018,5 +19019,32 @@
   "published_at": "2027-01-02T11:00:37.397721+00:00",
   "instagram_id": "18025801307978366",
   "permalink": ""
+ },
+ {
+  "id": "20270102-150306-u-972421e3",
+  "kind": "news",
+  "created": "2027-01-02T11:03:06.396078+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImw2s42WBMwkhJ1SVo5ISpwrxLsVLeAALuqwACxcTJScm7jUN1khGhPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
