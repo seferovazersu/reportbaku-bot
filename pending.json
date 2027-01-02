@@ -17503,6 +17503,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9822,
+  "manual_card_ids": [
+   9822
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "e7a428b1e780c1cb7527a5581d10701f9892e13ddb0d147eae99a4eb7c088f48",
+  "acc_asked": true
  }
 ]
