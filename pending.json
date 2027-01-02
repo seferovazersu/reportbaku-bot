@@ -12484,9 +12484,10 @@
    43622388,
    43622389,
    43622390,
-   43622391
+   43622391,
+   43622392
   ],
-  "created": "2027-01-02T08:12:18.351609+00:00"
+  "created": "2027-01-02T08:12:31.407074+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17717,7 +17718,7 @@
   "id": "20270102-121135-u-212b07bf",
   "kind": "news",
   "created": "2027-01-02T08:11:35.864696+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "ABD ve İsrail'in saldırıları sonrası İran, Irak ve Suriye hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı.\n\nSaldırıların ardından bölgedeki hava trafiği...\nTRT HABER",
   "media": [
@@ -17754,6 +17755,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
