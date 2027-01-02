@@ -12425,9 +12425,10 @@
    43622328,
    43622329,
    43622330,
-   43622331
+   43622331,
+   43622332
   ],
-  "created": "2027-01-02T06:44:03.001554+00:00"
+  "created": "2027-01-02T06:44:20.699780+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16979,5 +16980,32 @@
   "published_at": "2027-01-02T06:42:56.565879+00:00",
   "instagram_id": "18104888195430929",
   "permalink": ""
+ },
+ {
+  "id": "20270102-104420-u-7e9227f6",
+  "kind": "news",
+  "created": "2027-01-02T06:44:20.699669+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImMGs4m2OB8GKaPjbXmDRSYdzwyuAgAAIsKmsbxcTBSR9EdfU4n7kpAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
