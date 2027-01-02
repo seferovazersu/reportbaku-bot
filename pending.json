@@ -17407,7 +17407,7 @@
  },
  {
   "created": "2027-01-02T07:50:48.240084+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib",
   "summary": "Ukrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərindəki kimya müəssisəsinə zərbə endirib. Hücuma məruz qalan zavodda partlayıcı maddələr üçün ammonium nitrat istehsal olunur.",
@@ -17436,7 +17436,8 @@
     "type": "video",
     "file": "20270102-114836-u-f2a7cc78-k1_1.mp4"
    }
-  ]
+  ],
+  "with_source": false
  },
  {
   "created": "2027-01-02T07:50:48.240084+00:00",
