@@ -15600,6 +15600,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9688,
+  "manual_card_ids": [
+   9688
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "10cb08bb21e31792cdfb7341c970e5403cd2d75d024c74bcc332c9adac005fa3",
+  "acc_asked": true
  }
 ]
