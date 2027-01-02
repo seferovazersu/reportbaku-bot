@@ -20235,6 +20235,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10021,
+  "manual_card_ids": [
+   10021
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "fb4bb89142f9e1c2e4fa339ee40c44232fdcbd02e2f5ea9bd1acf140c3376d4e",
+  "acc_asked": true
  }
 ]
