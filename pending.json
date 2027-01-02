@@ -12335,9 +12335,10 @@
    43622232,
    43622233,
    43622234,
-   43622235
+   43622235,
+   43622236
   ],
-  "created": "2027-01-02T05:31:38.168675+00:00"
+  "created": "2027-01-02T05:33:20.797062+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15770,24 +15771,26 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9702,
+  "card_id": 9706,
   "manual_card_ids": [
    9699,
    9701,
-   9702
+   9702,
+   9706
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "d6810edf234154bf7b85ca42187aa41f4a26fcc5a8ea3631543af2f2790287f4",
+  "manual_card_phase": "reel",
+  "manual_card_key": "49adb54290af0ff6607f103e14c92feefa31c535acd4950f0ad7fdb7a5e6da11",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "created": "2027-01-02T05:31:43.071612+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
   "summary": "‼️İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
@@ -15816,7 +15819,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-092831-u-641cceee-r.jpg"
+  "cover": "20270102-092831-u-641cceee-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T05:31:43.071612+00:00",
