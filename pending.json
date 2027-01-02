@@ -19355,7 +19355,7 @@
  },
  {
   "created": "2027-01-02T11:15:49.850936+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Əl-Furat» telekanalının operatorunun sözügedən bölgədə yerləşən hüseyniyyəni hədəf alan növbəti hücum zamanı səhər saatlarında çəkiliş həyata keçirərkən həlak olduğu bildirilir",
   "summary": "«Əl-Furat» telekanalının operatorunun sözügedən bölgədə yerləşən hüseyniyyəni hədəf alan növbəti hücum zamanı səhər saatlarında çəkiliş həyata keçirərkən həlak olduğu bildirilir.",
@@ -19384,7 +19384,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-150946-u-835e5bd7-r.jpg"
+  "cover": "20270102-150946-u-835e5bd7-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:15:49.850936+00:00",
