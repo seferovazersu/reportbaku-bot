@@ -12578,9 +12578,10 @@
    43622482,
    43622483,
    43622484,
-   43622485
+   43622485,
+   43622486
   ],
-  "created": "2027-01-02T11:07:27.633763+00:00"
+  "created": "2027-01-02T11:08:15.731922+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19038,7 +19039,7 @@
   "id": "20270102-150306-u-972421e3",
   "kind": "news",
   "created": "2027-01-02T11:03:06.396078+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
   "media": [
@@ -19082,7 +19083,7 @@
   "text_mode": "own",
   "want_post": false,
   "want_reel": true,
-  "build_mode": "orig",
+  "build_mode": "intro_orig",
   "original_audio": true,
   "custom_source": "",
   "editorial_retry_reason": "initial_unavailable",
