@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 147,
+  "count": 148,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621999,
    43622000,
    43622001,
    43622002,
@@ -12584,9 +12583,10 @@
    43622530,
    43622531,
    43622532,
-   43622533
+   43622533,
+   43622534
   ],
-  "created": "2027-01-02T14:40:59.256010+00:00"
+  "created": "2027-01-02T14:41:13.549830+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19800,7 +19800,7 @@
  },
  {
   "created": "2027-01-02T14:39:58.248966+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ-İsrail zərbələri nəticəsində iranlı general Məcid İbn Rza öldürülüb",
   "summary": "ABŞ və İsrailin həyata keçirdiyi zərbələr nəticəsində İranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza həlak olub.",
@@ -19809,7 +19809,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ABŞ-İsrail zərbələri nəticəsində iranlı general Məcid İbn Rza öldürülüb\n\nABŞ və İsrail qüvvələrinin endirdiyi zərbələr nəticəsində İranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza həyatını itirib. Hadisə ilə bağlı başqa təfərrüatlar açıqlanmayıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #İran #general",
+  "caption": "ABŞ-İsrail zərbələri nəticəsində iranlı general Məcid İbn Rza öldürülüb\n\nABŞ və İsrail qüvvələrinin endirdiyi zərbələr nəticəsində İranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza həyatını itirib. Hadisə ilə bağlı başqa təfərrüatlar açıqlanmayıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1149\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #İran #general",
   "tg_caption": "ABŞ və İsrail qüvvələrinin endirdiyi zərbələr nəticəsində İranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza həyatını itirib. Hadisə ilə bağlı başqa təfərrüatlar açıqlanmayıb.",
   "custom_source": "",
   "show_source": false,
@@ -19821,7 +19821,11 @@
   "id": "20270102-183833-u-12246df1-p",
   "kind": "post",
   "image": "posts/20270102-183833-u-12246df1-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1149",
+  "published_at": "2027-01-02T14:41:12.229105+00:00",
+  "instagram_id": "18123745478007202",
+  "permalink": "https://www.instagram.com/p/DhsnV6zs9zp/"
  },
  {
   "created": "2027-01-02T14:39:58.248966+00:00",
