@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622047,
    43622048,
    43622049,
    43622050,
@@ -12584,9 +12583,10 @@
    43622567,
    43622568,
    43622569,
-   43622570
+   43622570,
+   43622571
   ],
-  "created": "2027-01-02T16:15:13.634989+00:00"
+  "created": "2027-01-02T16:17:52.070380+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20330,7 +20330,7 @@
   "id": "20270102-200905-u-5d897c48",
   "kind": "news",
   "created": "2027-01-02T16:09:05.164789+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın Şərqdə sülh prosesini pozub”.\n\n“Üçüncü dəfədir ki, region dialoq və əməkdaşlıq istiqamətində yeni səhifə açmağa çalışdığı bir vaxtda İran İsrail və ABŞ tərəfindən səbəbsiz və əsassız təcavüzə məruz qalır”",
   "media": [
