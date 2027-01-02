@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621950,
    43621951,
    43621952,
    43621953,
@@ -12584,9 +12583,10 @@
    43622505,
    43622506,
    43622507,
-   43622508
+   43622508,
+   43622509
   ],
-  "created": "2027-01-02T11:20:56.138129+00:00"
+  "created": "2027-01-02T11:21:10.272714+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19426,7 +19426,7 @@
   "id": "20270102-151803-u-a977d279",
   "kind": "news",
   "created": "2027-01-02T11:18:03.343583+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "❗️ “Patriot” kompleksinin PAC-3 raketi Dubay üzərində İranın ballistik raketini vuraraq zərərsizləşdirib. BƏƏ-nin kifayət qədər belə sursatı olduğu üçün Dubayda əyləncə və istirahət davam edib.",
   "media": [
@@ -19463,6 +19463,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
