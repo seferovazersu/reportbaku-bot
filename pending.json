@@ -19470,7 +19470,7 @@
  },
  {
   "created": "2027-01-02T11:21:17.546648+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Birləşmiş Ərəb Əmirliklərinin sahib olduğu kifayət qədər döyüş sursatı sayəsində Dubayda şənlik və istirahət tədbirləri pozulmadan davam edib",
   "summary": "Birləşmiş Ərəb Əmirliklərinin sahib olduğu kifayət qədər döyüş sursatı sayəsində Dubayda şənlik və istirahət tədbirləri pozulmadan davam edib.",
@@ -19499,7 +19499,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-151803-u-a977d279-r.jpg"
+  "cover": "20270102-151803-u-a977d279-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:21:17.546648+00:00",
