@@ -19824,7 +19824,7 @@
  },
  {
   "created": "2027-01-02T14:39:58.248966+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "ABŞ-İsrail zərbələri nəticəsində iranlı general Məcid İbn Rza öldürülüb",
   "summary": "ABŞ və İsrailin həyata keçirdiyi zərbələr nəticəsində İranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza həlak olub.",
@@ -19844,6 +19844,7 @@
   "src_name": "",
   "id": "20270102-183833-u-12246df1-s",
   "kind": "story",
-  "image": "posts/20270102-183833-u-12246df1-s.jpg"
+  "image": "posts/20270102-183833-u-12246df1-s.jpg",
+  "with_source": false
  }
 ]
