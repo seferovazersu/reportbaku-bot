@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622005,
    43622006,
    43622007,
    43622008,
@@ -12584,9 +12583,10 @@
    43622536,
    43622537,
    43622538,
-   43622539
+   43622539,
+   43622540
   ],
-  "created": "2027-01-02T14:43:08.374283+00:00"
+  "created": "2027-01-02T14:43:21.950185+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19859,7 +19859,7 @@
   "id": "20270102-184139-u-752cecce",
   "kind": "news",
   "created": "2027-01-02T14:41:39.789877+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "‼️Təl-Əviv şəhərinin səmasında İran ballistik raketlərinin hava hücumundan müdafiə sistemləri tərəfindən zərərsizləşdirilməsi nəticəsində onlarla raket izi müşahidə olunub.",
   "media": [
@@ -19896,6 +19896,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
