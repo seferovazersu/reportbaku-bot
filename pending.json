@@ -19880,6 +19880,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9994,
+  "manual_card_ids": [
+   9994
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "893ea7e3ed577ee4bd8537f881cdbd01ceeed82f5981988071893cb5ac0ff918",
+  "acc_asked": true
  }
 ]
