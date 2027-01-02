@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 145,
+  "count": 146,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621936,
    43621937,
    43621938,
    43621939,
@@ -12584,9 +12583,10 @@
    43622493,
    43622494,
    43622495,
-   43622496
+   43622496,
+   43622497
   ],
-  "created": "2027-01-02T11:11:49.718742+00:00"
+  "created": "2027-01-02T11:13:07.777445+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19285,7 +19285,7 @@
  },
  {
   "created": "2027-01-02T11:10:25.480803+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İranda “Şazand” neft-kimya kompleksinə hücum edilib",
   "summary": "İranda yerləşən “Şazand” neft-kimya kompleksinə hücum olunub. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
@@ -19294,7 +19294,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İranda “Şazand” neft-kimya kompleksinə hücum edilib\n\nİranda yerləşən nəhəng “Şazand” neft-kimya kompleksinə qarşı hücum həyata keçirilib. Hazırda insidentlə bağlı əlavə məlumat mövcud deyil.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İran #Şazand",
+  "caption": "İranda “Şazand” neft-kimya kompleksinə hücum edilib\n\nİranda yerləşən nəhəng “Şazand” neft-kimya kompleksinə qarşı hücum həyata keçirilib. Hazırda insidentlə bağlı əlavə məlumat mövcud deyil.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1145\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #İran #Şazand",
   "tg_caption": "İranda yerləşən nəhəng “Şazand” neft-kimya kompleksinə qarşı hücum həyata keçirilib. Hazırda insidentlə bağlı əlavə məlumat mövcud deyil.",
   "custom_source": "",
   "show_source": false,
@@ -19315,7 +19315,11 @@
    }
   ],
   "cover": "20270102-150850-u-789523a3-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1145",
+  "published_at": "2027-01-02T11:13:04.963274+00:00",
+  "instagram_id": "18040633262885291",
+  "permalink": "https://www.instagram.com/reel/DhsPeQRg9xP/"
  },
  {
   "created": "2027-01-02T11:10:25.480803+00:00",
@@ -19338,8 +19342,9 @@
   "src_name": "",
   "id": "20270102-150850-u-789523a3-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-150850-u-789523a3-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
