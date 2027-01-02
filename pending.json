@@ -16758,6 +16758,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9770,
+  "manual_card_ids": [
+   9770
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "ae692d6f8a1064d95da9bd938ea97e992c1f521dd45a06eef94266c5abca59cb",
+  "acc_asked": true
  }
 ]
