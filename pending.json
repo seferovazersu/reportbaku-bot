@@ -12085,8 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621933,
-   43621934,
    43621935,
    43621936,
    43621937,
@@ -12584,9 +12582,11 @@
    43622490,
    43622491,
    43622492,
-   43622493
+   43622493,
+   43622494,
+   43622495
   ],
-  "created": "2027-01-02T11:10:04.480666+00:00"
+  "created": "2027-01-02T11:10:20.054483+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19192,7 +19192,7 @@
   "id": "20270102-150850-u-789523a3",
   "kind": "news",
   "created": "2027-01-02T11:08:50.969057+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
   "media": [
@@ -19229,7 +19229,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "id": "20270102-150946-u-835e5bd7",
@@ -19257,15 +19261,19 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9947,
+  "card_id": 9948,
   "manual_card_ids": [
    9945,
-   9947
+   9947,
+   9948
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "177e49d99b72cb6c1f42d332019f9c480893cef1e6f8df15a40b56d9ece9a319",
+  "manual_card_phase": "format",
+  "manual_card_key": "16d9009409ebe9226cad01a83e143ed2464fc6a2da70c9c794a8462c8effaeda",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
