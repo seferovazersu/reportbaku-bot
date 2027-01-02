@@ -238,10 +238,8 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -17968,26 +17966,29 @@
   "id": "20270102-130641-u-ca607218",
   "kind": "news",
   "created": "2027-01-02T09:06:41.399265+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAImfms4vgGeFaxcAAGzE425HgV9L6IGBAACQydrG8XEyUmw8TrbQLT-lQEAAwIAA3kAAz0E",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "SİYASƏT",
+  "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
+  "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
+  "caption_text": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
+  "voiceover": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt bitəcəyini yalnız İran xalqının müəyyən edəcəyini bildirib. O, müharibənin dayandırılması üçün yalvarışların yenidən eşidiləcəyini qeyd edib.",
+  "hashtags": [
+   "#SEPAH",
+   "#ƏhmədVahidi",
+   "#İran",
+   "#Müharibə"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üç",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "Əhməd Vahidi",
+   "SEPAH"
+  ],
   "source_note": "",
   "source_title": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bi",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 9857,
@@ -18001,11 +18002,14 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
   "hook": "",
   "text_mode": "own",
   "want_post": true,
-  "want_reel": false
+  "want_reel": false,
+  "preserve_text": true,
+  "custom_source": "",
+  "generated_source_line": ""
  },
  {
   "id": "20270102-130808-u-3e68e81b",
@@ -18040,5 +18044,53 @@
   "manual_card_phase": "account",
   "manual_card_key": "5cc254ba4d99afa4d8006515a8ecc5c08bc2d6325dce2000029e790cc99e1353",
   "acc_asked": true
+ },
+ {
+  "created": "2027-01-02T09:08:16.817799+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
+  "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SEPAH #ƏhmədVahidi #İran #Müharibə",
+  "tg_caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-130641-u-ca607218-p",
+  "kind": "post",
+  "image": "posts/20270102-130641-u-ca607218-p.jpg"
+ },
+ {
+  "created": "2027-01-02T09:08:16.817799+00:00",
+  "status": "pending",
+  "category": "SİYASƏT",
+  "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
+  "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
+  "president_brandless": false,
+  "no_watermark": true,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SEPAH #ƏhmədVahidi #İran #Müharibə",
+  "tg_caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": true,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-130641-u-ca607218-s",
+  "kind": "story",
+  "image": "posts/20270102-130641-u-ca607218-s.jpg"
  }
 ]
