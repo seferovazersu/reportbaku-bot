@@ -16403,7 +16403,7 @@
  },
  {
   "created": "2027-01-02T06:05:15.726940+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı",
   "summary": "ABŞ Prezidenti Donald Tramp İranla yeni danışıqlarda maraqlı olmadığını bildirib. O, İran rəsmilərinin zərbə nəticəsində ölümü ehtimalını qiymətləndirib.",
@@ -16423,7 +16423,8 @@
   "src_name": "",
   "id": "20270102-100132-u-9571325d-p",
   "kind": "post",
-  "image": "posts/20270102-100132-u-9571325d-p.jpg"
+  "image": "posts/20270102-100132-u-9571325d-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T06:05:15.726940+00:00",
