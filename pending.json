@@ -12401,9 +12401,11 @@
    43622304,
    43622305,
    43622306,
-   43622307
+   43622307,
+   43622308,
+   43622309
   ],
-  "created": "2027-01-02T06:34:32.061515+00:00"
+  "created": "2027-01-02T06:35:34.601553+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16691,5 +16693,32 @@
   "published_at": "2027-01-02T06:34:31.566381+00:00",
   "instagram_id": "17917076070395329",
   "permalink": ""
+ },
+ {
+  "id": "20270102-103534-u-280d26d8",
+  "kind": "news",
+  "created": "2027-01-02T06:35:34.601423+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImJms4mm93fetlEhKiIOw1gzsQFZoYAAIutgACxcTBSR7EaZKtA1YqPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
