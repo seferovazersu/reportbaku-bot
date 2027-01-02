@@ -12470,9 +12470,11 @@
    43622374,
    43622375,
    43622376,
-   43622377
+   43622377,
+   43622378,
+   43622379
   ],
-  "created": "2027-01-02T08:00:21.567955+00:00"
+  "created": "2027-01-02T08:00:43.779771+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17562,7 +17564,7 @@
  },
  {
   "created": "2027-01-02T07:55:47.986320+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub",
   "summary": "Azərbaycan Hava Yolları Bakı ilə Təl-Əviv arasındakı uçuşları ləğv edib. Qərar regiondakı mövcud vəziyyət fonunda təhlükəsizliyin təmin edilməsi məqsədilə verilib.",
@@ -17583,6 +17585,9 @@
   "id": "20270102-115433-u-b6287c8e-s",
   "kind": "story",
   "image": "posts/20270102-115433-u-b6287c8e-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T08:00:43.310720+00:00",
+  "instagram_id": "18148023883687365",
+  "permalink": ""
  }
 ]
