@@ -19555,6 +19555,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9967,
+  "manual_card_ids": [
+   9967
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "babda75fc2ff0674284c7255b6eef8e3683a3bc8c8bcf10b54ee27a394e53141",
+  "acc_asked": true
  }
 ]
