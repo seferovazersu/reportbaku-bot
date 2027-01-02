@@ -19774,6 +19774,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9987,
+  "manual_card_ids": [
+   9987
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "4e66e05e8507d7318e65e0f6fbcd0c4c60e955e89205e639d3b0cfdcf6920ee9",
+  "acc_asked": true
  }
 ]
