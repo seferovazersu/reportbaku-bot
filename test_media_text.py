@@ -148,7 +148,7 @@ class OCRTests(unittest.TestCase):
                      media=[{"file_id":"pic","type":"photo","file":str(source)}])
             pending=[e];F.expand_dual(pending)
             for item in pending:item["media"][0]["file"]=str(source)
-            with patch.object(F,"POSTS_DIR",p/"posts"),patch.object(F,"VIDEOS_DIR",p/"videos"),patch.object(F,"download_media"),patch.object(F,"tg_post"),patch.object(F,"notify"):
+            with patch.object(F,"POSTS_DIR",p/"posts"),patch.object(F,"VIDEOS_DIR",p/"videos"),patch.object(F,"download_media"),patch.object(F,"tg_post"),patch.object(F,"notify"),patch("process_news.rewrite_full",return_value="Azərbaycan Prezidenti İlham Əliyev bir görüş keçirib."):
                 for item in list(pending):
                     F.build_for(item,pending)
             posts=[x for x in pending if x.get("kind")=="post"]

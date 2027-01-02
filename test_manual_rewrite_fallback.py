@@ -31,26 +31,36 @@ class ManualRewriteTests(unittest.TestCase):
         t='Qurum "Haber Global"a istinadən araşdırma aparıldığını bildirdi.'
         self.assertEqual(t,strip_news_credit(t))
 
-    def test_rejected_rewrite_preview_both_accounts(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'), patch.object(F,'notify') as notify, patch.object(F,'tg_post') as sent, patch.object(F,'make_post',side_effect=lambda *a,**k:Path(a[4]).write_bytes(b'photo')), patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')), patch('process_news.rewrite_full',side_effect=RewriteError('API test')):
+    def test_rejected_rewrite_never_publishes_raw(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'), patch.object(F,'make_post') as render, patch.object(F,'tg_post') as sent, patch('process_news.rewrite_full',side_effect=RewriteError('API test')):
             for account, mode in [('rb','own'),('bz','ocr')]:
                 e=self.entry(mode,account); pending=[]
-                F.build_for(e,pending)
-                post=next(x for x in pending if x['kind']=='post')
-                self.assertEqual(post['status'],'pending')
-                self.assertEqual(post['account'],account)
-                self.assertIn('3 briqada',post['caption'])
-                self.assertIn('araşdırmanın davam etdiyini',post['caption'])
-                self.assertNotIn('AI yeni məlumat',post['caption'])
-                self.assertNotIn('Haber Global',post['caption'])
-                self.assertEqual(post['src_name'],'Haber Global')
-                self.assertTrue(post['sensitive'])
-                self.assertEqual(post['headline'],'Şəhərdə avtobus qəzaya uğrayıb')
-                self.assertIn('Haber Global xəbərinə istinadən',apply_citation(post['caption'],post,True))
-                self.assertEqual(e['status'],'built')
-            self.assertFalse(any('AI redaktəsi' in x.args[0] for x in notify.call_args_list))
-            self.assertTrue(any('Təsdiqlədiyiniz mətn istifadə olundu' in x.args[1].get('caption','') for x in sent.call_args_list))
+                with self.assertRaises(RewriteError):
+                    F.build_for(e,pending)
+                self.assertEqual(pending,[])
+                self.assertEqual(e['src_name'],'Haber Global')
+            render.assert_not_called()
+            sent.assert_not_called()
 
+    def test_editorial_protection_and_foreign_detection(self):
+        from process_news import preserve_official_statement, rewrite_rejection
+        self.assertTrue(preserve_official_statement('Prezident bildirib: “Bu qərar qüvvədədir.”'))
+        self.assertFalse(preserve_official_statement('Nazirlik yeni qərarın qəbul edildiyini bildirib.'))
+        self.assertFalse(preserve_official_statement('Prezident görüş keçirib.'))
+        self.assertEqual(rewrite_rejection('Şəhərdə tədbir keçirilib.', 'Şəhərdə tədbir keçirilib.'), 'unchanged')
+        self.assertEqual(rewrite_rejection('The event was held.', 'The event has been held.'), 'untranslated')
+        self.assertEqual(rewrite_rejection('Taksi sürücüsü isdən cıxıb.', 'Taksi sürücüsü işdən çıxıb.'), '')
+        for name in ('Qafqazinfo','oxu.az','lent.az','apa.az'):
+            raw=f'{name} xəbər verir ki, şəhərdə tədbir keçirilib.'
+            self.assertEqual(source_name(raw).lower(),name.lower())
+            clean=strip_news_credit(raw)
+            self.assertNotIn(name.lower(),clean.lower())
+            for brand in ('rb','bz'):
+                e=dict(account=brand,src_name=name)
+                self.assertNotIn(name,apply_citation(clean,e,False))
+                self.assertIn(name,apply_citation(clean,e,True))
+                self.assertEqual(apply_citation(apply_citation(clean,e,True),e,True),apply_citation(clean,e,True))
+    
     def test_nonmanual_still_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)), patch.object(F,'VIDEOS_DIR',Path(tmp)), patch.object(F,'download_media'),patch('process_news.rewrite_full',side_effect=RewriteError('rejected')):
             e=self.entry(manual=False)
@@ -65,7 +75,7 @@ class ManualRewriteTests(unittest.TestCase):
                 self.assertEqual(k['audio_from'],str(src))
                 self.assertIn('3 briqada',k['voiceover'])
                 return dict(duration=4,model='original')
-            with patch.object(F,'POSTS_DIR',p),patch.object(F,'VIDEOS_DIR',p),patch.object(F,'download_media'),patch.object(F,'notify'),patch.object(F,'tg_post',return_value=True),patch.object(F,'extract_frame',return_value=False),patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')),patch.object(F,'make_video',side_effect=fake_video),patch('process_news.rewrite_full',side_effect=RewriteError('rejected')):
+            with patch.object(F,'POSTS_DIR',p),patch.object(F,'VIDEOS_DIR',p),patch.object(F,'download_media'),patch.object(F,'notify'),patch.object(F,'tg_post',return_value=True),patch.object(F,'extract_frame',return_value=False),patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')),patch.object(F,'make_video',side_effect=fake_video),patch('process_news.rewrite_full',return_value='Şəhərdə avtobus qəzası baş verib. Hadisə yerinə 3 briqada göndərilib. Qurumun rəhbəri araşdırmanın davam etdiyini bildirib.'):
                 F.build_for(e,pending)
             reel=next(x for x in pending if x['kind']=='reel')
             self.assertEqual(reel['status'],'pending')

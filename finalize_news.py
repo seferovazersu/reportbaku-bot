@@ -302,7 +302,7 @@ def fill_from_text(e):
         e["_manual_ai_result"] = "ok" if res and not res.get("skip") else "unavailable"
         e["_manual_ai_error"] = item.get("manual_error", "initial_unavailable")
     if not res or res.get("skip"):
-        if re.search(r"[\u0400-\u04FF]|\b(the|and|is|are|was|were|that|with|from|have|has)\b", raw, re.IGNORECASE):
+        if not item.get("manual_review") and re.search(r"[\u0400-\u04FF]|\b(the|and|is|are|was|were|that|with|from|have|has)\b", raw, re.IGNORECASE):
             raise RuntimeError("Mətn xarici dildədir və tərcümə alınmadı. Azərbaycanca yazın və ya yenidən göndərin.")
         e["headline"] = complete_input_headline(raw) or "Xəbər"
         e["summary"] = raw.strip()[:280]
@@ -323,7 +323,11 @@ def fill_from_text(e):
     e["hashtags"] = [h for h in (res.get("hashtags") or []) if isinstance(h, str) and h.startswith("#")][:5]
     e["highlight"] = [w for w in (res.get("highlight") or []) if isinstance(w, str) and w in e["headline"]][:3]
     e["sensitive"] = bool(res.get("sensitive"))
-    e["preserve_text"] = is_official_news(res, raw)
+    if item.get("manual_review"):
+        from process_news import preserve_official_statement, obvious_foreign_text
+        e["preserve_text"] = preserve_official_statement(raw) and not obvious_foreign_text(raw)
+    else:
+        e["preserve_text"] = is_official_news(res, raw)
     return bool(e["headline"] and e["summary"])
 
 
@@ -490,9 +494,16 @@ def build_for(e, pending):
     e.pop("_manual_ai_result", None)
     e.pop("_manual_ai_error", None)
     download_media(e)
+    standard_manual = bool(e.get("custom") and e.get("manual_text_flow")
+                           and e.get("text_mode") in ("own", "ocr")
+                           and not (e.get("viewer_source") or e.get("trend_source")))
     if e.get("custom") and not e.get("summary"):
         if not fill_from_text(e):
-            raise RuntimeError("Mətndən xəbər hazırlanmadı (AI xülasə yaza bilmədi)")
+            if standard_manual:
+                # The full-body editor can recover a partial JSON response.
+                e["_manual_ai_result"] = "partial"
+            else:
+                raise RuntimeError("Mətndən xəbər hazırlanmadı (AI xülasə yaza bilmədi)")
         if e.get("force_category"):
             e["category"] = e["force_category"]
 
@@ -526,7 +537,48 @@ def build_for(e, pending):
         for field in ("headline", "summary", "hook", "voiceover", "caption_text", "tg_caption"):
             if e.get(field):
                 e[field] = strip_viewer_label(e[field])
-    if e.get("custom") and not e.get("trend_source"):
+    if standard_manual:
+        from process_news import (rewrite_full, RewriteError, rewrite_rejection,
+                                  preserve_official_statement, obvious_foreign_text)
+        raw = strip_news_credit(e.get("raw_text", ""))
+        if not raw.strip():
+            raise RewriteError("Xəbər mətni boşdur.", "empty")
+        # Versioned cache: old unedited fallback and old preserve flags are not trusted.
+        key = hashlib.sha256(("editorial-37\n" + str(e.get("account")) + "\n" + raw).encode()).hexdigest()
+        protected = preserve_official_statement(raw) and not obvious_foreign_text(raw)
+        e["preserve_text"] = protected
+        if protected:
+            full = _manual_exact_fields(e, raw, fallback=False)
+        elif e.get("manual_edit_key") == key and e.get("caption_text") and not e.get("manual_exact_fallback"):
+            full = e["caption_text"]
+        else:
+            fresh = e.get("_manual_ai_result")
+            first = strip_news_credit(e.get("caption_text", ""))
+            reason = rewrite_rejection(raw, first)
+            if fresh == "ok" and not reason:
+                full = first
+                # Never publish an untranslated heading, summary or narration.
+                if any(obvious_foreign_text(e.get(k, "")) for k in ("headline", "summary", "voiceover")):
+                    _manual_exact_fields(e, full, fallback=False)
+            elif fresh == "unavailable":
+                raise RewriteError("AI redaktəsi alınmadı.", e.get("_manual_ai_error", "initial_unavailable"))
+            else:
+                # Rejected first output: regenerate body once, with the existing factual gates.
+                full = rewrite_full(raw, strict=True, style="bakuzoom") if e.get("account") == "bz" else rewrite_full(raw, strict=True)
+                full = strip_news_credit(full)
+                # Do not reuse possibly inaccurate metadata from the rejected AI response.
+                _manual_exact_fields(e, full, fallback=False)
+            for field in ("headline", "summary", "hook", "voiceover"):
+                if e.get(field):
+                    e[field] = strip_news_credit(e[field])
+            if not e.get("headline") or not e.get("summary"):
+                _manual_exact_fields(e, full, fallback=False)
+        e["caption_text"] = e["tg_caption"] = full
+        e["manual_edit_key"] = key
+        e.pop("manual_exact_fallback", None)
+        e.pop("manual_ai_reason", None)
+        e.pop("editorial_retry_reason", None)
+    elif e.get("custom") and not e.get("trend_source"):
         from process_news import rewrite_full, is_official_news, RewriteError, rewrite_rejection
         raw = e.get("raw_text", "").strip()
         e["preserve_text"] = bool(e.get("preserve_text") or is_official_news(e, raw))
@@ -1062,9 +1114,23 @@ def main():
         try:
             build_for(e, pending)
         except Exception as ex:
-            e["status"] = "failed"
-            print("  XƏTA:", str(ex)[:200])
-            notify("⚠️ Xəbər hazırlanmadı: %s\n%s" % (e["headline"][:80], str(ex)[:200]))
+            from process_news import RewriteError
+            if isinstance(ex, RewriteError) and e.get("manual_text_flow") and e.get("text_mode") in ("own", "ocr") and not (e.get("viewer_source") or e.get("trend_source")):
+                # Preserve media/source/brand and make the same draft selectable again.
+                e.update(status="awaiting_media", card_sent=False, headline=complete_input_headline(e.get("raw_text", "")) or "Xəbər")
+                for field in ("summary", "caption_text", "tg_caption", "voiceover", "hook"):
+                    e[field] = ""
+                for field in ("manual_edit_key", "manual_exact_fallback", "manual_reel_choice", "_manual_ai_result", "_manual_ai_error", "preserve_text"):
+                    e.pop(field, None)
+                e["editorial_retry_reason"] = getattr(ex, "reason", "unknown")
+                safe_save_pending(pending, PENDING_FILE)
+                print("  Editorial retry:", e["editorial_retry_reason"])
+                from poll_approvals import send_touch_messages
+                send_touch_messages({"entries": {e["id"]: e}})
+            else:
+                e["status"] = "failed"
+                print("  XƏTA:", str(ex)[:200])
+                notify("⚠️ Xəbər hazırlanmadı: %s\n%s" % (e["headline"][:80], str(ex)[:200]))
         sync_tts(pending)
         safe_save_pending(pending, PENDING_FILE)
         time.sleep(2)
