@@ -19254,6 +19254,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9945,
+  "manual_card_ids": [
+   9945
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "6ac8dd2b52f614abb2fcb1758a1f3eb9c2ac8b67999d38d90ac28698bf9e0ace",
+  "acc_asked": true
  }
 ]
