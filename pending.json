@@ -12339,9 +12339,16 @@
    43622236,
    43622237,
    43622238,
-   43622239
+   43622239,
+   43622240,
+   43622241,
+   43622242,
+   43622243,
+   43622244,
+   43622245,
+   43622246
   ],
-  "created": "2027-01-02T05:34:36.004892+00:00"
+  "created": "2027-01-02T05:34:51.494878+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15752,7 +15759,7 @@
   "id": "20270102-092931-u-6652ef4c",
   "kind": "news",
   "created": "2027-01-02T05:29:31.131452+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
   "media": [
@@ -15789,7 +15796,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2027-01-02T05:31:43.071612+00:00",
@@ -15857,5 +15868,59 @@
   "published_at": "2027-01-02T05:34:35.391653+00:00",
   "instagram_id": "17919334083486700",
   "permalink": ""
+ },
+ {
+  "id": "20270102-093450-u-1d820be5",
+  "kind": "news",
+  "created": "2027-01-02T05:34:50.866531+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIl62s4jDQycqChzWrzCKLWae572nzBAALltQACxcTBSffZa--2uHyKPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
+ },
+ {
+  "id": "20270102-093451-u-c12e9440",
+  "kind": "news",
+  "created": "2027-01-02T05:34:51.494777+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIl7Ws4jHNzYhcZda3_iEgix4sZ9xEnAAIQKmsbxcTBSdxTCx3hYzVEAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
