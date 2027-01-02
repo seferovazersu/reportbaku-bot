@@ -16625,7 +16625,7 @@
  },
  {
   "created": "2027-01-02T06:32:00.920892+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "ŞOU-BİZNES",
   "headline": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
   "summary": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
@@ -16654,7 +16654,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-102813-u-2d965315-r.jpg"
+  "cover": "20270102-102813-u-2d965315-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T06:32:00.920892+00:00",
