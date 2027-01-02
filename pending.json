@@ -12572,9 +12572,10 @@
    43622476,
    43622477,
    43622478,
-   43622479
+   43622479,
+   43622480
   ],
-  "created": "2027-01-02T11:05:36.285431+00:00"
+  "created": "2027-01-02T11:06:09.075049+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19055,16 +19056,17 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9932,
+  "card_id": 9936,
   "manual_card_ids": [
    9924,
    9925,
    9926,
    9931,
-   9932
+   9932,
+   9936
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "0fd02770bdf734f20cd1dcef3d2fd46d0bb7bb68c109d8468fbfbaa62d29f59b",
+  "manual_card_phase": "reel",
+  "manual_card_key": "b332dc11a1579f9bb87704c8330fe577e706e2e105b66bb7d593c798c59e7e16",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
@@ -19076,7 +19078,8 @@
   "build_mode": "orig",
   "original_audio": true,
   "custom_source": "",
-  "editorial_retry_reason": "initial_unavailable"
+  "editorial_retry_reason": "initial_unavailable",
+  "manual_reel_choice": true
  },
  {
   "id": "20270102-150414-u-d6fe84dd",
