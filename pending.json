@@ -19662,6 +19662,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9978,
+  "manual_card_ids": [
+   9978
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "aed170d0d86a32104a1f63358864b18a49a56b33f4e643355c19be12cdc1f2ba",
+  "acc_asked": true
  }
 ]
