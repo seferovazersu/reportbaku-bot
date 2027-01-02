@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622056,
    43622057,
    43622058,
    43622059,
@@ -12584,9 +12583,10 @@
    43622576,
    43622577,
    43622578,
-   43622579
+   43622579,
+   43622580
   ],
-  "created": "2027-01-02T16:30:44.569713+00:00"
+  "created": "2027-01-02T16:30:53.554583+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20506,7 +20506,7 @@
  },
  {
   "created": "2027-01-02T16:30:12.329581+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı",
   "summary": "Ağ Ev İrana qarşı hərbi əməliyyatın qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcəyini bildirib. Əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq.",
@@ -20527,6 +20527,9 @@
   "id": "20270102-202410-u-377ee785-s",
   "kind": "story",
   "image": "posts/20270102-202410-u-377ee785-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T16:30:53.169816+00:00",
+  "instagram_id": "18125227388052712",
+  "permalink": ""
  }
 ]
