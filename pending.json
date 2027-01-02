@@ -12522,9 +12522,10 @@
    43622426,
    43622427,
    43622428,
-   43622429
+   43622429,
+   43622430
   ],
-  "created": "2027-01-02T10:06:54.355248+00:00"
+  "created": "2027-01-02T10:07:33.367398+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18313,7 +18314,7 @@
   "id": "20270102-140155-u-0fce1856",
   "kind": "news",
   "created": "2027-01-02T10:01:55.522341+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚡️ Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb\n\nXəritədə İranın 27 vilayətində baş verdiyi bildirilən 159 partlayış və hücumun yeri qeyd olunub.",
   "media": [
@@ -18348,6 +18349,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
