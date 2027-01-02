@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622058,
    43622059,
    43622060,
    43622061,
@@ -12584,9 +12583,10 @@
    43622578,
    43622579,
    43622580,
-   43622581
+   43622581,
+   43622582
   ],
-  "created": "2027-01-02T16:31:06.385887+00:00"
+  "created": "2027-01-02T16:58:14.000347+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20531,5 +20531,32 @@
   "published_at": "2027-01-02T16:30:53.169816+00:00",
   "instagram_id": "18125227388052712",
   "permalink": ""
+ },
+ {
+  "id": "20270102-205814-u-dfa42956",
+  "kind": "news",
+  "created": "2027-01-02T16:58:14.000250+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Zamiq : O dünyanın varlığına inanmıram.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInO2s5LGsQ24Y4QPLnKNQ-UZWBdyDOAAI6sAACxcTJSeWjyzrFJsNdPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Zamiq : O dünyanın varlığına inanmıram.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Zamiq : O dünyanın varlığına inanmıram.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
