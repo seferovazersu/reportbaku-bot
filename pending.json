@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622080,
    43622081,
    43622082,
    43622083,
@@ -12584,9 +12583,10 @@
    43622589,
    43622590,
    43622591,
-   43622592
+   43622592,
+   43622593
   ],
-  "created": "2027-01-02T17:08:34.971314+00:00"
+  "created": "2027-01-02T17:08:48.490248+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20651,7 +20651,7 @@
   "id": "20270102-210733-u-626bf4e6",
   "kind": "news",
   "created": "2027-01-02T17:07:33.811091+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "📢📢📢Davam edən müharibə səbəbindən yüzlərlə reysin ləğv edilməsi və ya təxirə salınmasından sonra Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb.",
   "media": [
@@ -20688,6 +20688,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
