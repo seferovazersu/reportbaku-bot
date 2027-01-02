@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 135,
+  "count": 136,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12502,9 +12502,10 @@
    43622406,
    43622407,
    43622408,
-   43622409
+   43622409,
+   43622410
   ],
-  "created": "2027-01-02T09:08:36.117374+00:00"
+  "created": "2027-01-02T09:08:49.042398+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18051,7 +18052,7 @@
  },
  {
   "created": "2027-01-02T09:08:16.817799+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
   "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
@@ -18060,7 +18061,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SEPAH #ƏhmədVahidi #İran #Müharibə",
+  "caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1134\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #SEPAH #ƏhmədVahidi #İran #Müharibə",
   "tg_caption": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
   "custom_source": "",
   "show_source": false,
@@ -18072,11 +18073,15 @@
   "id": "20270102-130641-u-ca607218-p",
   "kind": "post",
   "image": "posts/20270102-130641-u-ca607218-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1134",
+  "published_at": "2027-01-02T09:08:48.069926+00:00",
+  "instagram_id": "18108936005379146",
+  "permalink": "https://www.instagram.com/p/DhsBTa6QJmR/"
  },
  {
   "created": "2027-01-02T09:08:16.817799+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
   "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
@@ -18096,6 +18101,7 @@
   "src_name": "",
   "id": "20270102-130641-u-ca607218-s",
   "kind": "story",
-  "image": "posts/20270102-130641-u-ca607218-s.jpg"
+  "image": "posts/20270102-130641-u-ca607218-s.jpg",
+  "with_source": false
  }
 ]
