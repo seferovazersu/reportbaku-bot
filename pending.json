@@ -12501,9 +12501,10 @@
    43622405,
    43622406,
    43622407,
-   43622408
+   43622408,
+   43622409
   ],
-  "created": "2027-01-02T09:08:09.499713+00:00"
+  "created": "2027-01-02T09:08:36.117374+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18037,17 +18038,20 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9859,
+  "card_id": 9863,
   "manual_card_ids": [
-   9859
+   9859,
+   9863
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "5cc254ba4d99afa4d8006515a8ecc5c08bc2d6325dce2000029e790cc99e1353",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "9f2067c6cc053819a4fd8e54fc305caa1c272c01515e7f66c49015298251bb55",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T09:08:16.817799+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin gedişi ilə bağlı açıqlama verib",
   "summary": "SEPAH-ın baş komandanı Əhməd Vahidi müharibənin nə vaxt başa çatacağını yalnız İran xalqının müəyyən edəcəyini bildirib. O, həmçinin müharibənin dayandırılması ilə bağlı çağırışların yenidən eşidiləcəyini qeyd edib.",
@@ -18067,7 +18071,8 @@
   "src_name": "",
   "id": "20270102-130641-u-ca607218-p",
   "kind": "post",
-  "image": "posts/20270102-130641-u-ca607218-p.jpg"
+  "image": "posts/20270102-130641-u-ca607218-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T09:08:16.817799+00:00",
