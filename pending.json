@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 117,
+  "count": 118,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12327,9 +12327,10 @@
    43622224,
    43622225,
    43622226,
-   43622227
+   43622227,
+   43622228
   ],
-  "created": "2027-01-02T05:29:32.399484+00:00"
+  "created": "2027-01-02T05:29:44.479750+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15676,7 +15677,7 @@
  },
  {
   "created": "2027-01-02T05:29:13.858976+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub",
   "summary": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub. Hadisə zamanı onun ailə üzvləri də dünyasını dəyişib.",
@@ -15685,7 +15686,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub\n\nİranın ali rəhbərinin Ali Milli Təhlükəsizlık Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin həyata keçirdiyi yeni hərbi zərbələr nəticəsində həyatını itirib. Bildirilib ki, bu hücumlar zamanı onun ailə üzvləri də həlak olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #SəidCəlili #İran #ABŞ #İsrail",
+  "caption": "Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub\n\nİranın ali rəhbərinin Ali Milli Təhlükəsizlık Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin həyata keçirdiyi yeni hərbi zərbələr nəticəsində həyatını itirib. Bildirilib ki, bu hücumlar zamanı onun ailə üzvləri də həlak olub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1111\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #SəidCəlili #İran #ABŞ #İsrail",
   "tg_caption": "İranın ali rəhbərinin Ali Milli Təhlükəsizlık Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin həyata keçirdiyi yeni hərbi zərbələr nəticəsində həyatını itirib. Bildirilib ki, bu hücumlar zamanı onun ailə üzvləri də həlak olub.",
   "custom_source": "",
   "show_source": false,
@@ -15697,11 +15698,15 @@
   "id": "20270102-092718-u-433b158e-p",
   "kind": "post",
   "image": "posts/20270102-092718-u-433b158e-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1111",
+  "published_at": "2027-01-02T05:29:43.856357+00:00",
+  "instagram_id": "18406244719201683",
+  "permalink": "https://www.instagram.com/p/DhroO6hh3hZ/"
  },
  {
   "created": "2027-01-02T05:29:13.858976+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub",
   "summary": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub. Hadisə zamanı onun ailə üzvləri də dünyasını dəyişib.",
@@ -15721,7 +15726,8 @@
   "src_name": "",
   "id": "20270102-092718-u-433b158e-s",
   "kind": "story",
-  "image": "posts/20270102-092718-u-433b158e-s.jpg"
+  "image": "posts/20270102-092718-u-433b158e-s.jpg",
+  "with_source": false
  },
  {
   "id": "20270102-092931-u-6652ef4c",
