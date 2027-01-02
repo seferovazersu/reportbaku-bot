@@ -12559,9 +12559,10 @@
    43622463,
    43622464,
    43622465,
-   43622466
+   43622466,
+   43622467
   ],
-  "created": "2027-01-02T10:59:24.958299+00:00"
+  "created": "2027-01-02T10:59:59.848851+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18855,7 +18856,7 @@
   "id": "20270102-145822-u-7bc21f4c",
   "kind": "news",
   "created": "2027-01-02T10:58:22.664333+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇦🇿XİN: Azərbaycan İrana humanitar yardım göstərməyə hazırdır\n\n▪️ Azərbaycan İran və ətrafında hərbi eskalasiyanın yenidən başlamasından narahatlığını bildirib.\n\n▪️ Tərəfləri təmkinli olmağa və diplomatik səylərə qayıtmağa çağırıb.\n\n▪️ Azərbaycan İranda zərər çəkmiş mülki əhaliyə humanitar yardım göstərməyə hazır olduğunu açıqlayıb.",
   "media": [
@@ -18890,7 +18891,9 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  },
  {
   "created": "2027-01-02T10:58:28.904145+00:00",
