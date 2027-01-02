@@ -12538,9 +12538,10 @@
    43622442,
    43622443,
    43622444,
-   43622445
+   43622445,
+   43622446
   ],
-  "created": "2027-01-02T10:31:25.476320+00:00"
+  "created": "2027-01-02T10:31:38.439170+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18557,7 +18558,7 @@
   "id": "20270102-142831-u-83ff9e9b",
   "kind": "news",
   "created": "2027-01-02T10:28:31.758614+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyasının Təbrizdə yaşayış binasına endirdiyi zərbə nəticəsində ən azı üç nəfər həlak olub.",
   "media": [
@@ -18594,6 +18595,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
