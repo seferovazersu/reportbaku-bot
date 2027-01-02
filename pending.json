@@ -238,8 +238,10 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -20771,26 +20773,28 @@
   "id": "20270102-211255-u-096e3ff7",
   "kind": "news",
   "created": "2027-01-02T17:12:55.712893+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda da partlayışların baş verməsi ilə bağlı məlumatlar yayılır.\n\nBu xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Teleqram kanallarında tirajlanır.\n\nYayılan məlumatların məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu bildirilir.\n\n❗️Rəsmi təsdiqi olmayan məlumatlara inanmamaq və onları paylaşmamaq tövsiyə olunur.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAInTWs5MBMjamRDenAhHGdZlqta-2uVAALQKWsbxcTJSZDW5ZWqxwNjAQADAgADdwADPQQ",
-    "type": "photo"
-   }
-  ],
+  "raw_text": "",
+  "media": [],
   "category": "CƏMİYYƏT",
-  "headline": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda k",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "headline": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət",
+  "summary": "ABŞ və İsrailin İrandakı əməliyyatları fonunda Azərbaycanda partlayışların olması barədə xəbərlər yayılır. Bu məlumatların əhali arasında təşviş yaratmaq məqsədi daşıdığı bildirilir.",
+  "caption_text": "ABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.",
+  "voiceover": "ABŞ və İsrailin İrandakı hərbi əməliyyatları fonunda Azərbaycanda partlayışların baş verməsi barədə məlumatlar yayılır. Bu xəbərlər əsasən İrandan idarə olunan Telegram kanallarında tirajlanır və məqsədin ajiotaj yaratmaq olduğu bildirilir. Rəsmi təsdiqi olmayan belə məlumatlara inanmamaq tövsiyə olunur.",
+  "hashtags": [
+   "#Azərbaycan",
+   "#Xəbər",
+   "#Təhlükəsizlik",
+   "#Məlumat"
+  ],
+  "highlight": [
+   "Azərbaycanda partlayışlarla bağlı"
+  ],
   "source_note": "",
   "source_title": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda keçirdiyi hərbi əməliyyatlar fo",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 10065,
@@ -20805,12 +20809,73 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "ABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.",
   "hook": "",
   "text_mode": "own",
   "manual_reel_choice": true,
   "want_post": false,
   "want_reel": true,
-  "build_mode": null
+  "build_mode": null,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-02T17:14:54.967554+00:00",
+  "status": "pending",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət",
+  "summary": "ABŞ və İsrailin İrandakı əməliyyatları fonunda Azərbaycanda partlayışların olması barədə xəbərlər yayılır. Bu məlumatların əhali arasında təşviş yaratmaq məqsədi daşıdığı bildirilir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət\n\nABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhlükəsizlik #Məlumat",
+  "tg_caption": "ABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-211255-u-096e3ff7-r",
+  "kind": "reel",
+  "video": "20270102-211255-u-096e3ff7-r.mp4",
+  "voiceover": "ABŞ və İsrailin İrandakı hərbi əməliyyatları fonunda Azərbaycanda partlayışların baş verməsi barədə məlumatlar yayılır. Bu xəbərlər əsasən İrandan idarə olunan Telegram kanallarında tirajlanır və məqsədin ajiotaj yaratmaq olduğu bildirilir. Rəsmi təsdiqi olmayan belə məlumatlara inanmamaq tövsiyə olunur.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAInTWs5MBMjamRDenAhHGdZlqta-2uVAALQKWsbxcTJSZDW5ZWqxwNjAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270102-211255-u-096e3ff7-r.jpg"
+ },
+ {
+  "created": "2027-01-02T17:14:54.967554+00:00",
+  "category": "CƏMİYYƏT",
+  "headline": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət",
+  "summary": "ABŞ və İsrailin İrandakı əməliyyatları fonunda Azərbaycanda partlayışların olması barədə xəbərlər yayılır. Bu məlumatların əhali arasında təşviş yaratmaq məqsədi daşıdığı bildirilir.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət\n\nABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhlükəsizlik #Məlumat",
+  "tg_caption": "ABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-211255-u-096e3ff7-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270102-211255-u-096e3ff7-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
