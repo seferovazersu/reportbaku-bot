@@ -19688,7 +19688,7 @@
  },
  {
   "created": "2027-01-02T14:06:59.406002+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu",
   "summary": "Bağdad və Ər-Riyadda yerləşən ABŞ səfirlikləri pilotsuz uçuş aparatları ilə hədəfə alınıb. Hadisə nəticəsində baş verənlərlə bağlı əlavə rəsmi açıqlama verilməyib.",
@@ -19717,7 +19717,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-175545-u-8b84d87f-r.jpg"
+  "cover": "20270102-175545-u-8b84d87f-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T14:06:59.406002+00:00",
