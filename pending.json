@@ -12570,9 +12570,11 @@
    43622474,
    43622475,
    43622476,
-   43622477
+   43622477,
+   43622478,
+   43622479
   ],
-  "created": "2027-01-02T11:05:00.570564+00:00"
+  "created": "2027-01-02T11:05:36.285431+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19030,7 +19032,7 @@
   "id": "20270102-150306-u-972421e3",
   "kind": "news",
   "created": "2027-01-02T11:03:06.396078+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
   "media": [
@@ -19067,13 +19069,17 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "id": "20270102-150414-u-d6fe84dd",
   "kind": "news",
   "created": "2027-01-02T11:04:14.808915+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇮🇷 İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib.\n\nBu barədə Böyük Britaniyanın \"The Guardian\" nəşri məlumat yayıb.\nBildirilir ki, nazir regional liderlərlə söhbətində Xameneinin sağ olduğunu və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.\nEyni zamanda nəşr qeyd edib:\n\"Hələlik bu məlumatın müstəqil şəkildə təsdiqlənməsi və ya hər hansı əlavə detallar barədə xəbər yoxdur\".\n\nOxu.az",
   "media": [
@@ -19110,6 +19116,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
