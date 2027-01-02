@@ -19091,6 +19091,13 @@
   "src_name": "Oxu.az",
   "custom_source": "Mənbə: Oxu.az",
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9928,
+  "manual_card_ids": [
+   9928
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "ee647061733787dd263a454d5b8b974914bb7b53c792de645af019020c0c1431",
+  "acc_asked": true
  }
 ]
