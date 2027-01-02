@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 129,
+  "count": 130,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12447,9 +12447,10 @@
    43622350,
    43622351,
    43622352,
-   43622353
+   43622353,
+   43622354
   ],
-  "created": "2027-01-02T07:40:17.164790+00:00"
+  "created": "2027-01-02T07:46:00.456029+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17267,7 +17268,7 @@
  },
  {
   "created": "2027-01-02T07:40:26.263767+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
@@ -17276,7 +17277,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1123\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "custom_source": "",
   "show_source": false,
@@ -17309,11 +17310,15 @@
     "file": "20270102-113625-u-3aef1592-k4_1.mp4"
    }
   ],
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1123",
+  "published_at": "2027-01-02T07:45:59.507181+00:00",
+  "instagram_id": "17919053526479093",
+  "permalink": "https://www.instagram.com/p/Dhr30iPFn_l/"
  },
  {
   "created": "2027-01-02T07:40:26.263767+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
@@ -17333,6 +17338,7 @@
   "src_name": "",
   "id": "20270102-113625-u-3aef1592-s",
   "kind": "story",
-  "image": "posts/20270102-113625-u-3aef1592-s.jpg"
+  "image": "posts/20270102-113625-u-3aef1592-s.jpg",
+  "with_source": false
  }
 ]
