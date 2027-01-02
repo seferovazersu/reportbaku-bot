@@ -12403,9 +12403,11 @@
    43622306,
    43622307,
    43622308,
-   43622309
+   43622309,
+   43622310,
+   43622311
   ],
-  "created": "2027-01-02T06:35:34.601553+00:00"
+  "created": "2027-01-02T06:37:15.402280+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16720,12 +16722,42 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9767,
+  "card_id": 9769,
   "manual_card_ids": [
-   9767
+   9767,
+   9769
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "05df69ad5750f93c217929872b9cf92e5d56a42e67e05a6b098ac781d37c591c",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "ed7e83bbd0abf3270db1455034f1439c7776366d3eb8b6ad991cce5815218f88",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
+ },
+ {
+  "id": "20270102-103715-u-d44efd86",
+  "kind": "news",
+  "created": "2027-01-02T06:37:15.402177+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImKGs4mt_x0rXtAoG9duR4hIG_8NNZAAIwtgACxcTBSbYnG2rOlelxPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
