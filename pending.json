@@ -12409,9 +12409,11 @@
    43622312,
    43622313,
    43622314,
-   43622315
+   43622315,
+   43622316,
+   43622317
   ],
-  "created": "2027-01-02T06:38:02.538814+00:00"
+  "created": "2027-01-02T06:38:28.351336+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16704,7 +16706,7 @@
   "id": "20270102-103534-u-280d26d8",
   "kind": "news",
   "created": "2027-01-02T06:35:34.601423+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
   "media": [
@@ -16741,7 +16743,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "id": "20270102-103715-u-d44efd86",
@@ -16769,19 +16775,21 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9774,
+  "card_id": 9775,
   "manual_card_ids": [
    9770,
    9772,
-   9774
+   9774,
+   9775
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "d8475006b6a29ba22341719875feb0f23961dad83fc7da59446b56cad8a02473",
+  "manual_card_phase": "reel",
+  "manual_card_key": "a17e54a6ea4f09cdfbfc046c3f6b74fbd8068868f54b1b10d7d50eb3176e29f7",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  }
 ]
