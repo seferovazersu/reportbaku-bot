@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 125,
+  "count": 126,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12413,9 +12413,11 @@
    43622316,
    43622317,
    43622318,
-   43622319
+   43622319,
+   43622320,
+   43622321
   ],
-  "created": "2027-01-02T06:39:43.035512+00:00"
+  "created": "2027-01-02T06:40:31.594560+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16799,7 +16801,7 @@
  },
  {
   "created": "2027-01-02T06:38:33.921388+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
   "summary": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
@@ -16808,7 +16810,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1119\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
   "custom_source": "",
   "show_source": false,
@@ -16829,7 +16831,11 @@
    }
   ],
   "cover": "20270102-103534-u-280d26d8-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1119",
+  "published_at": "2027-01-02T06:40:27.594367+00:00",
+  "instagram_id": "18134620510892330",
+  "permalink": "https://www.instagram.com/reel/DhrwRg3RWhL/"
  },
  {
   "created": "2027-01-02T06:38:33.921388+00:00",
@@ -16852,9 +16858,10 @@
   "src_name": "",
   "id": "20270102-103534-u-280d26d8-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-103534-u-280d26d8-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  },
  {
   "id": "20270102-103942-u-a17e89fc",
