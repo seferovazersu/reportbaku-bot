@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621953,
    43621954,
    43621955,
    43621964,
@@ -12584,9 +12583,10 @@
    43622508,
    43622509,
    43622510,
-   43622511
+   43622511,
+   43622512
   ],
-  "created": "2027-01-02T11:24:30.637060+00:00"
+  "created": "2027-01-02T11:27:12.072158+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19529,5 +19529,32 @@
   "status": "pending",
   "image": "posts/20270102-151803-u-a977d279-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-152712-u-b7d9b24d",
+  "kind": "news",
+  "created": "2027-01-02T11:27:12.071992+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚠️ XİN-dən azərbaycanlılara Yaxın Şərq ölkələrinə səfərlərlə bağlı XƏBƏRDARLIQ\n\n▪️ Azərbaycan vətəndaşlarına hərbi eskalasiyadan təsirlənən ölkələrə səfər etməkdən çəkinmək tövsiyə olunub.\n\n▪️ Regionda olan vətəndaşlar ehtiyatlı olmağa, təhlükəsizlik qaydalarına və yerli hakimiyyət orqanlarının göstərişlərinə əməl etməyə çağırılıb.\n\n▪️ Uçuşlarda mümkün gecikmə və ləğvlərlə bağlı hava limanına getməzdən əvvəl aviaşirkətlə əlaqə saxlamaq tövsiyə edilib.\n\n▪️ XİN region ölkələrindəki Azərbaycan səfirliklərinin və konsulluqlarının qaynar xətt nömrələrini açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIm7ms43si4t-9OFbFdd3_a2TzDdDINAAIEKGsbxcTJSTyr3luyImjEAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚠️ XİN-dən azərbaycanlılara Yaxın Şərq ölkələrinə səfərlərlə bağlı XƏBƏRDARLIQ\n\n▪️ Azərbay",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚠️ XİN-dən azərbaycanlılara Yaxın Şərq ölkələrinə səfərlərlə bağlı XƏBƏRDARLIQ\n\n▪️ Azərbaycan vətəndaşlarına hərbi eskal",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
