@@ -19126,7 +19126,7 @@
  },
  {
   "created": "2027-01-02T11:05:48.687620+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.",
@@ -19146,7 +19146,8 @@
   "src_name": "Oxu.az",
   "id": "20270102-150414-u-d6fe84dd-p",
   "kind": "post",
-  "image": "posts/20270102-150414-u-d6fe84dd-p.jpg"
+  "image": "posts/20270102-150414-u-d6fe84dd-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:05:48.687620+00:00",
