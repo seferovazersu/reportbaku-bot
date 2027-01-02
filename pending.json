@@ -20477,7 +20477,7 @@
  },
  {
   "created": "2027-01-02T16:30:12.329581+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı",
   "summary": "Ağ Ev İrana qarşı hərbi əməliyyatın qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcəyini bildirib. Əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq.",
@@ -20497,7 +20497,8 @@
   "src_name": "",
   "id": "20270102-202410-u-377ee785-p",
   "kind": "post",
-  "image": "posts/20270102-202410-u-377ee785-p.jpg"
+  "image": "posts/20270102-202410-u-377ee785-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T16:30:12.329581+00:00",
