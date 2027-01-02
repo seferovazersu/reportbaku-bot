@@ -12085,8 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622006,
-   43622007,
    43622008,
    43622009,
    43622010,
@@ -12584,9 +12582,11 @@
    43622537,
    43622538,
    43622539,
-   43622540
+   43622540,
+   43622542,
+   43622543
   ],
-  "created": "2027-01-02T14:43:21.950185+00:00"
+  "created": "2027-01-02T14:47:21.234725+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19966,5 +19966,39 @@
   "status": "pending",
   "image": "posts/20270102-184139-u-752cecce-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-184720-u-c62f0935",
+  "kind": "news",
+  "created": "2027-01-02T14:47:20.338978+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInEWs5DcQ1c7iqsNZZjPZgERh2oR1uAAJYrgACxcTJSWb6vwzDOBiMPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAInEms5DcRYC7Im8Gx2DbRecJ9YRUtCAAJZrgACxcTJSdjRRN1Im8VrPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14391209505422426"
+  ],
+  "card_sent": false
  }
 ]
