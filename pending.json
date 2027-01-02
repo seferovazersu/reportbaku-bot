@@ -17118,6 +17118,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9796,
+  "manual_card_ids": [
+   9796
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "3b877614e7ddfe31e1a6e67f0bcee6910499299103927588f199e1f00efa337a",
+  "acc_asked": true
  }
 ]
