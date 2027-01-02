@@ -12460,9 +12460,10 @@
    43622364,
    43622365,
    43622366,
-   43622367
+   43622367,
+   43622368
   ],
-  "created": "2027-01-02T07:54:09.491693+00:00"
+  "created": "2027-01-02T07:54:20.294720+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17446,7 +17447,7 @@
  },
  {
   "created": "2027-01-02T07:50:48.240084+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib",
   "summary": "Ukrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərindəki kimya müəssisəsinə zərbə endirib. Hücuma məruz qalan zavodda partlayıcı maddələr üçün ammonium nitrat istehsal olunur.",
@@ -17467,6 +17468,9 @@
   "id": "20270102-114836-u-f2a7cc78-s",
   "kind": "story",
   "image": "posts/20270102-114836-u-f2a7cc78-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T07:54:19.916968+00:00",
+  "instagram_id": "18160704451487034",
+  "permalink": ""
  }
 ]
