@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 120,
+  "count": 121,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12363,9 +12363,11 @@
    43622262,
    43622263,
    43622264,
-   43622265
+   43622265,
+   43622266,
+   43622267
   ],
-  "created": "2027-01-02T05:41:53.496656+00:00"
+  "created": "2027-01-02T05:42:41.313966+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16080,7 +16082,7 @@
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib",
   "summary": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
@@ -16089,7 +16091,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1114\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
   "custom_source": "",
   "show_source": false,
@@ -16110,7 +16112,11 @@
    }
   ],
   "cover": "20270102-093450-u-1d820be5-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1114",
+  "published_at": "2027-01-02T05:42:38.815669+00:00",
+  "instagram_id": "17983747137172336",
+  "permalink": "https://www.instagram.com/reel/DhrpqFZiHMp/"
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
