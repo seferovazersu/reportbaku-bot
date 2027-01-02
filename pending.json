@@ -12480,9 +12480,10 @@
    43622384,
    43622385,
    43622386,
-   43622387
+   43622387,
+   43622388
   ],
-  "created": "2027-01-02T08:09:01.524075+00:00"
+  "created": "2027-01-02T08:11:35.864843+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17708,5 +17709,32 @@
   "published_at": "2027-01-02T08:08:37.114838+00:00",
   "instagram_id": "18085142027417714",
   "permalink": ""
+ },
+ {
+  "id": "20270102-121135-u-212b07bf",
+  "kind": "news",
+  "created": "2027-01-02T08:11:35.864696+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABD ve İsrail'in saldırıları sonrası İran, Irak ve Suriye hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı.\n\nSaldırıların ardından bölgedeki hava trafiği...\nTRT HABER",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImbGs4sREbzPoQUn0h_8Lxf3tPgieTAAJYqgACxcTJScjO_u0QDnloPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABD ve İsrail'in saldırıları sonrası İran, Irak ve Suriye hava sahası 24 saat boyunca tüm ",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABD ve İsrail'in saldırıları sonrası İran, Irak ve Suriye hava sahası 24 saat boyunca tüm uçuşlar için kapatıldı.\n\nSaldı",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
