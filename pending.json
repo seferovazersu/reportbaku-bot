@@ -12574,9 +12574,11 @@
    43622478,
    43622479,
    43622480,
-   43622481
+   43622481,
+   43622482,
+   43622483
   ],
-  "created": "2027-01-02T11:06:42.159935+00:00"
+  "created": "2027-01-02T11:06:53.183792+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19034,7 +19036,7 @@
   "id": "20270102-150306-u-972421e3",
   "kind": "news",
   "created": "2027-01-02T11:03:06.396078+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
   "media": [
@@ -19156,7 +19158,7 @@
  },
  {
   "created": "2027-01-02T11:05:48.687620+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.",
@@ -19177,6 +19179,9 @@
   "id": "20270102-150414-u-d6fe84dd-s",
   "kind": "story",
   "image": "posts/20270102-150414-u-d6fe84dd-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T11:06:51.950839+00:00",
+  "instagram_id": "18079368671774185",
+  "permalink": ""
  }
 ]
