@@ -20450,6 +20450,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10037,
+  "manual_card_ids": [
+   10037
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "41023352da86cb78c292d83c4bd0fed6e9583cf354ee4af1bf9d19ad6b6125be",
+  "acc_asked": true
  }
 ]
