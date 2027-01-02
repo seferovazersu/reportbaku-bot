@@ -12549,9 +12549,10 @@
    43622453,
    43622454,
    43622455,
-   43622456
+   43622456,
+   43622457
   ],
-  "created": "2027-01-02T10:53:09.300565+00:00"
+  "created": "2027-01-02T10:57:00.058412+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18791,5 +18792,32 @@
   "published_at": "2027-01-02T10:52:56.071319+00:00",
   "instagram_id": "18176603302481706",
   "permalink": ""
+ },
+ {
+  "id": "20270102-145700-u-cf0cfe36",
+  "kind": "news",
+  "created": "2027-01-02T10:57:00.058307+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️⚡️⚡️⚡️⚡️ 🇮🇱🇮🇷 İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImtWs418H3cIg8p9ScCdrF7OhzmgteAALFJ2sbxcTJSfk-v0KkjfNoAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️⚡️⚡️⚡️⚡️ 🇮🇱🇮🇷 İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️⚡️⚡️⚡️⚡️ 🇮🇱🇮🇷 İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
