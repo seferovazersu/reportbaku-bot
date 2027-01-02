@@ -16600,6 +16600,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9758,
+  "manual_card_ids": [
+   9758
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "25bdc0abf2a0f533c0bca8eee467fffb849046bebfe3d768f1e104a93e07f59e",
+  "acc_asked": true
  }
 ]
