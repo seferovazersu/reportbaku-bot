@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 156,
+  "count": 157,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12087,8 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622097,
-   43622098,
    43622099,
    43622100,
    43622101,
@@ -12586,9 +12584,11 @@
    43622606,
    43622607,
    43622608,
-   43622609
+   43622609,
+   43622610,
+   43622611
   ],
-  "created": "2027-01-02T17:20:54.203659+00:00"
+  "created": "2027-01-02T17:23:58.486343+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20941,7 +20941,7 @@
  },
  {
   "created": "2027-01-02T17:21:00.017709+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "YOL",
   "headline": "AZAL regiondakı vəziyyətlə əlaqədar bir sıra reysləri təxirə salıb",
   "summary": "Azərbaycan Hava Yolları regionda mövcud vəziyyət səbəbindən yanvarın 2-nə nəzərdə tutulan bəzi yerli və beynəlxalq uçuşları ləğv edib. Qərar sərnişinlərin təhlükəsizliyini təmin etmək üçün verilib.",
@@ -20950,7 +20950,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "AZAL regiondakı vəziyyətlə əlaqədar bir sıra reysləri təxirə salıb\n\nRegionda yaranan vəziyyətlə əlaqədar Azərbaycan Hava Yollarının (AZAL) yanvarın 2-nə planlaşdırdığı bir sıra yerli və beynəlxalq reyslər təxirə salınıb. Aviaşirkətdən verilən məlumata görə, bu addım uçuşların təhlükəsizliyinin qorunması məqsədilə atılıb. AZAL sərnişinlərə hava limanına gəlməyə ehtiyac olmadığını, cədvəldəki dəyişikliklər və yeni uçuş vaxtları barədə operativ şəkildə məlumatlandırılacaqlarını bildirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AZAL #reys #uçuş #təhlükəsizlik",
+  "caption": "AZAL regiondakı vəziyyətlə əlaqədar bir sıra reysləri təxirə salıb\n\nRegionda yaranan vəziyyətlə əlaqədar Azərbaycan Hava Yollarının (AZAL) yanvarın 2-nə planlaşdırdığı bir sıra yerli və beynəlxalq reyslər təxirə salınıb. Aviaşirkətdən verilən məlumata görə, bu addım uçuşların təhlükəsizliyinin qorunması məqsədilə atılıb. AZAL sərnişinlərə hava limanına gəlməyə ehtiyac olmadığını, cədvəldəki dəyişikliklər və yeni uçuş vaxtları barədə operativ şəkildə məlumatlandırılacaqlarını bildirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1158\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AZAL #reys #uçuş #təhlükəsizlik",
   "tg_caption": "Regionda yaranan vəziyyətlə əlaqədar Azərbaycan Hava Yollarının (AZAL) yanvarın 2-nə planlaşdırdığı bir sıra yerli və beynəlxalq reyslər təxirə salınıb. Aviaşirkətdən verilən məlumata görə, bu addım uçuşların təhlükəsizliyinin qorunması məqsədilə atılıb. AZAL sərnişinlərə hava limanına gəlməyə ehtiyac olmadığını, cədvəldəki dəyişikliklər və yeni uçuş vaxtları barədə operativ şəkildə məlumatlandırılacaqlarını bildirib.",
   "custom_source": "",
   "show_source": false,
@@ -20971,7 +20971,11 @@
    }
   ],
   "cover": "20270102-211942-u-6bd17fc0-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1158",
+  "published_at": "2027-01-02T17:23:54.578498+00:00",
+  "instagram_id": "18136012573978026",
+  "permalink": "https://www.instagram.com/reel/Dhs56hkBfiI/"
  },
  {
   "created": "2027-01-02T17:21:00.017709+00:00",
