@@ -20353,6 +20353,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10030,
+  "manual_card_ids": [
+   10030
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "e36dfce27efc5ea9d7514a00dacb2e07da1393f0bd2a45e6b030c2ccf88db717",
+  "acc_asked": true
  }
 ]
