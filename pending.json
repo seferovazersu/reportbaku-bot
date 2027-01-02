@@ -21055,7 +21055,7 @@
  },
  {
   "created": "2027-01-02T17:26:33.715392+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Yair Lapid İranın qlobal təhlükə yaratdığını bildirib",
   "summary": "İsrailin xarici işlər naziri Yair Lapid İran məsələsinin qlobal xarakter daşıdığını bildirib. O, nüvə, kimyəvi və ya bioloji silahlanmanın bütün dünya üçün təhlükə töratdiyini qeyd edib.",
@@ -21084,7 +21084,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-212507-u-55f45974-r.jpg"
+  "cover": "20270102-212507-u-55f45974-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T17:26:33.715392+00:00",
