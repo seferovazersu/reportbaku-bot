@@ -16371,6 +16371,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9742,
+  "manual_card_ids": [
+   9742
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "5f17978b387ebbd6296fe39bc349e9018e94e62d1851fc4412626b118d756f3c",
+  "acc_asked": true
  }
 ]
