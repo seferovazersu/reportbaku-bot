@@ -12554,9 +12554,10 @@
    43622458,
    43622459,
    43622460,
-   43622461
+   43622461,
+   43622462
   ],
-  "created": "2027-01-02T10:58:23.212763+00:00"
+  "created": "2027-01-02T10:58:46.639276+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18872,13 +18873,16 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9914,
+  "card_id": 9918,
   "manual_card_ids": [
-   9914
+   9914,
+   9918
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "a5061fce0422ec913e74b03dd24d3ca8c3163ce7ab9d36cd2a80557edb984ead",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "3b752a19351c4d22c4f5e99a700ec0754d30648eb77ce42a615de4ba2cbd8dd7",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T10:58:28.904145+00:00",
@@ -18906,7 +18910,7 @@
  },
  {
   "created": "2027-01-02T10:58:28.904145+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb",
   "summary": "İsrail media qurumları İranın Ali dini lideri Müctəba Xameneinin həyatını itirdiyini bildirib. Məlumat hələ ki rəsmi mənbələr tərəfindən təsdiqlənməyib.",
@@ -18926,6 +18930,7 @@
   "src_name": "",
   "id": "20270102-145700-u-cf0cfe36-s",
   "kind": "story",
-  "image": "posts/20270102-145700-u-cf0cfe36-s.jpg"
+  "image": "posts/20270102-145700-u-cf0cfe36-s.jpg",
+  "with_source": false
  }
 ]
