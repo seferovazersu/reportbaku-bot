@@ -18818,6 +18818,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9910,
+  "manual_card_ids": [
+   9910
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "b422f0312df13b4bd4d29f7fc68f3377fe9e09e7e2fad096c0aa88cc845dedc8",
+  "acc_asked": true
  }
 ]
