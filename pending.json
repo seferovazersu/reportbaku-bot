@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621966,
    43621967,
    43621968,
    43621969,
@@ -12586,9 +12585,10 @@
    43622513,
    43622514,
    43622515,
-   43622516
+   43622516,
+   43622517
   ],
-  "created": "2027-01-02T11:28:58.850112+00:00"
+  "created": "2027-01-02T11:30:42.177542+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19608,7 +19608,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-152712-u-b7d9b24d-r.jpg"
+  "cover": "20270102-152712-u-b7d9b24d-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:29:06.041718+00:00",
@@ -19631,8 +19632,9 @@
   "src_name": "",
   "id": "20270102-152712-u-b7d9b24d-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-152712-u-b7d9b24d-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
