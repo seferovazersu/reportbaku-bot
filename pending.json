@@ -12561,9 +12561,10 @@
    43622465,
    43622466,
    43622467,
-   43622468
+   43622468,
+   43622469
   ],
-  "created": "2027-01-02T11:00:30.898059+00:00"
+  "created": "2027-01-02T11:00:37.682756+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18991,7 +18992,7 @@
  },
  {
   "created": "2027-01-02T11:00:03.611124+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Azərbaycan İrana humanitar yardım göstərməyə hazırdır",
   "summary": "Azərbaycan İran və ətrafındakı hərbi gərginlikdən narahatdır. XİN tərəfləri təmkinə və diploma dəvət edib, həmçinin yardım təklif edib.",
@@ -19012,6 +19013,9 @@
   "id": "20270102-145822-u-7bc21f4c-s",
   "kind": "story",
   "image": "posts/20270102-145822-u-7bc21f4c-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T11:00:37.397721+00:00",
+  "instagram_id": "18025801307978366",
+  "permalink": ""
  }
 ]
