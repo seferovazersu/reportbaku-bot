@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621965,
    43621966,
    43621967,
    43621968,
@@ -12584,9 +12583,10 @@
    43622512,
    43622513,
    43622514,
-   43622515
+   43622515,
+   43622516
   ],
-  "created": "2027-01-02T11:28:44.138197+00:00"
+  "created": "2027-01-02T11:28:58.850112+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19534,7 +19534,7 @@
   "id": "20270102-152712-u-b7d9b24d",
   "kind": "news",
   "created": "2027-01-02T11:27:12.071992+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚠️ XİN-dən azərbaycanlılara Yaxın Şərq ölkələrinə səfərlərlə bağlı XƏBƏRDARLIQ\n\n▪️ Azərbaycan vətəndaşlarına hərbi eskalasiyadan təsirlənən ölkələrə səfər etməkdən çəkinmək tövsiyə olunub.\n\n▪️ Regionda olan vətəndaşlar ehtiyatlı olmağa, təhlükəsizlik qaydalarına və yerli hakimiyyət orqanlarının göstərişlərinə əməl etməyə çağırılıb.\n\n▪️ Uçuşlarda mümkün gecikmə və ləğvlərlə bağlı hava limanına getməzdən əvvəl aviaşirkətlə əlaqə saxlamaq tövsiyə edilib.\n\n▪️ XİN region ölkələrindəki Azərbaycan səfirliklərinin və konsulluqlarının qaynar xətt nömrələrini açıqlayıb.",
   "media": [
@@ -19571,6 +19571,9 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  }
 ]
