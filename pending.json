@@ -12085,8 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622036,
-   43622037,
    43622038,
    43622039,
    43622040,
@@ -12584,9 +12582,11 @@
    43622559,
    43622560,
    43622561,
-   43622562
+   43622562,
+   43622563,
+   43622564
   ],
-  "created": "2027-01-02T16:05:29.484179+00:00"
+  "created": "2027-01-02T16:05:43.250833+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20214,7 +20214,7 @@
   "id": "20270102-195513-u-05377db6",
   "kind": "news",
   "created": "2027-01-02T15:55:13.150492+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayının 161 nəfərə çatdığı bildirilir. Bölgədə yaranmış gərginlik fonunda vəziyyətlə bağlı narahatlıq artmaqda davam edir.",
   "media": [
@@ -20251,6 +20251,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
