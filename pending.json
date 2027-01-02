@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622084,
    43622085,
    43622086,
    43622087,
@@ -12584,9 +12583,10 @@
    43622593,
    43622594,
    43622595,
-   43622596
+   43622596,
+   43622597
   ],
-  "created": "2027-01-02T17:11:49.477257+00:00"
+  "created": "2027-01-02T17:12:55.713209+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20766,5 +20766,32 @@
   "published_at": "2027-01-02T17:11:36.550004+00:00",
   "instagram_id": "17985187218157733",
   "permalink": ""
+ },
+ {
+  "id": "20270102-211255-u-096e3ff7",
+  "kind": "news",
+  "created": "2027-01-02T17:12:55.712893+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda da partlayışların baş verməsi ilə bağlı məlumatlar yayılır.\n\nBu xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Teleqram kanallarında tirajlanır.\n\nYayılan məlumatların məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu bildirilir.\n\n❗️Rəsmi təsdiqi olmayan məlumatlara inanmamaq və onları paylaşmamaq tövsiyə olunur.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAInTWs5MBMjamRDenAhHGdZlqta-2uVAALQKWsbxcTJSZDW5ZWqxwNjAQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda k",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚠️ Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət!\n\nABŞ və İsrailin İranda keçirdiyi hərbi əməliyyatlar fo",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
