@@ -12468,9 +12468,10 @@
    43622372,
    43622373,
    43622374,
-   43622375
+   43622375,
+   43622376
   ],
-  "created": "2027-01-02T07:55:27.500406+00:00"
+  "created": "2027-01-02T07:55:40.916262+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17484,7 +17485,7 @@
   "id": "20270102-115433-u-b6287c8e",
   "kind": "news",
   "created": "2027-01-02T07:54:33.227404+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "‼️Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nBu barədə \"Azərbaycan Hava Yolları\" (AZAL) QSC-dən bildirilib.\n\nMəlumata əsasən, Azərbaycan Hava Yolları regionda mövcud vəziyyəti diqqətlə izləməyə davam edir və uçuşların təhlükəsizliyinin təmin edilməsi üçün bütün zəruri tədbirləri görür. Uçuş cədvəlində baş verə biləcək dəyişikliklər barədə sərnişinlərə operativ məlumat veriləcək.",
   "media": [
@@ -17519,6 +17520,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
