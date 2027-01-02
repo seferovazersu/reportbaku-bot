@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 130,
+  "count": 131,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12459,9 +12459,10 @@
    43622363,
    43622364,
    43622365,
-   43622366
+   43622366,
+   43622367
   ],
-  "created": "2027-01-02T07:50:43.528398+00:00"
+  "created": "2027-01-02T07:54:09.491693+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17407,7 +17408,7 @@
  },
  {
   "created": "2027-01-02T07:50:48.240084+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib",
   "summary": "Ukrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərindəki kimya müəssisəsinə zərbə endirib. Hücuma məruz qalan zavodda partlayıcı maddələr üçün ammonium nitrat istehsal olunur.",
@@ -17416,7 +17417,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib\n\nUkrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib. Gecə saatlarında baş tutan zərbənin hədəfi olan bu müəssisədə partlayıcı maddələrin hazırlanmasında istifadə edilən ammonium nitrat istehsal olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #Tula #AzotZavodu",
+  "caption": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib\n\nUkrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib. Gecə saatlarında baş tutan zərbənin hədəfi olan bu müəssisədə partlayıcı maddələrin hazırlanmasında istifadə edilən ammonium nitrat istehsal olunur.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1128\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Ukrayna #Rusiya #Tula #AzotZavodu",
   "tg_caption": "Ukrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib. Gecə saatlarında baş tutan zərbənin hədəfi olan bu müəssisədə partlayıcı maddələrin hazırlanmasında istifadə edilən ammonium nitrat istehsal olunur.",
   "custom_source": "",
   "show_source": false,
@@ -17437,11 +17438,15 @@
     "file": "20270102-114836-u-f2a7cc78-k1_1.mp4"
    }
   ],
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1128",
+  "published_at": "2027-01-02T07:54:08.655875+00:00",
+  "instagram_id": "17906735412612973",
+  "permalink": "https://www.instagram.com/p/Dhr4wRjxZ-R/"
  },
  {
   "created": "2027-01-02T07:50:48.240084+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Ukrayna Rusiyanın Tula vilayətindəki “Azot” zavoduna hücum edib",
   "summary": "Ukrayna qüvvələri Rusiyanın Tula vilayətinin Novomoskovsk şəhərindəki kimya müəssisəsinə zərbə endirib. Hücuma məruz qalan zavodda partlayıcı maddələr üçün ammonium nitrat istehsal olunur.",
@@ -17461,6 +17466,7 @@
   "src_name": "",
   "id": "20270102-114836-u-f2a7cc78-s",
   "kind": "story",
-  "image": "posts/20270102-114836-u-f2a7cc78-s.jpg"
+  "image": "posts/20270102-114836-u-f2a7cc78-s.jpg",
+  "with_source": false
  }
 ]
