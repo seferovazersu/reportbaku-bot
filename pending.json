@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 133,
+  "count": 134,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12485,9 +12485,10 @@
    43622389,
    43622390,
    43622391,
-   43622392
+   43622392,
+   43622393
   ],
-  "created": "2027-01-02T08:12:31.407074+00:00"
+  "created": "2027-01-02T08:16:41.066450+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17767,7 +17768,7 @@
  },
  {
   "created": "2027-01-02T08:13:10.565176+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrailin hücumlarından sonra üç ölkənin hava məkanı bağlanıb",
   "summary": "ABŞ və İsrailin hücumlarından sonra İran, İraq və Suriyanın hava məkanı bütün uçuşlar üçün 24 saatlıq bağlanıb. Hadisənin ardından regionda hava hərəkəti dayandırılıb.",
@@ -17776,7 +17777,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ABŞ və İsrailin hücumlarından sonra üç ölkənin hava məkanı bağlanıb\n\nABŞ və İsrailin həyata keçirdiyi hücumlardan sonra İran, İraq və Suriya hava məkanını bütün uçuşlar üçün 24 saat müddətinə bağlayıb. Məlumata görə, bu qərardan sonra regionda ümumi hava trafiği dayandırılıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #İraq #Suriya #ABŞ",
+  "caption": "ABŞ və İsrailin hücumlarından sonra üç ölkənin hava məkanı bağlanıb\n\nABŞ və İsrailin həyata keçirdiyi hücumlardan sonra İran, İraq və Suriya hava məkanını bütün uçuşlar üçün 24 saat müddətinə bağlayıb. Məlumata görə, bu qərardan sonra regionda ümumi hava trafiği dayandırılıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1132\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #İraq #Suriya #ABŞ",
   "tg_caption": "ABŞ və İsrailin həyata keçirdiyi hücumlardan sonra İran, İraq və Suriya hava məkanını bütün uçuşlar üçün 24 saat müddətinə bağlayıb. Məlumata görə, bu qərardan sonra regionda ümumi hava trafiği dayandırılıb.",
   "custom_source": "",
   "show_source": false,
@@ -17797,7 +17798,11 @@
    }
   ],
   "cover": "20270102-121135-u-212b07bf-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1132",
+  "published_at": "2027-01-02T08:16:38.395139+00:00",
+  "instagram_id": "17997359033858951",
+  "permalink": "https://www.instagram.com/reel/Dhr7Q_8iyTG/"
  },
  {
   "created": "2027-01-02T08:13:10.565176+00:00",
@@ -17820,8 +17825,9 @@
   "src_name": "",
   "id": "20270102-121135-u-212b07bf-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-121135-u-212b07bf-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
