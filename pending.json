@@ -12540,9 +12540,10 @@
    43622444,
    43622445,
    43622446,
-   43622447
+   43622447,
+   43622448
   ],
-  "created": "2027-01-02T10:33:30.575162+00:00"
+  "created": "2027-01-02T10:33:37.809358+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18668,9 +18669,12 @@
   "src_name": "",
   "id": "20270102-142831-u-83ff9e9b-r-st",
   "kind": "story",
-  "status": "publishing",
+  "status": "published",
   "image": "posts/20270102-142831-u-83ff9e9b-r-st.jpg",
   "story_preview_sent": true,
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T10:33:37.490005+00:00",
+  "instagram_id": "18364108825169667",
+  "permalink": ""
  }
 ]
