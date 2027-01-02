@@ -12383,9 +12383,10 @@
    43622284,
    43622285,
    43622286,
-   43622287
+   43622287,
+   43622288
   ],
-  "created": "2027-01-02T06:04:56.005341+00:00"
+  "created": "2027-01-02T06:05:09.610877+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16354,7 +16355,7 @@
   "id": "20270102-100132-u-9571325d",
   "kind": "news",
   "created": "2027-01-02T06:01:32.697752+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara maraqlı olmadığını və razılaşma əldə etməyə çalışmadıqlarını bildirib.\n\n▪️ Tramp İranın ali dini lideri Müctəba Xameneinin və SEPAH komandanının zərbə nəticəsində öldürülməsi ehtimalını “50/50, bəlkə də 70/30” kimi qiymətləndirib.\n\n▪️ Onun sözlərinə görə, bununla bağlı 24–48 saat ərzində məlumat əldə edilə bilər. Hər iki şəxsin taleyi hələlik təsdiqlənməyib.",
   "media": [
@@ -16389,6 +16390,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
