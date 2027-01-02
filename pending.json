@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 118,
+  "count": 119,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12336,9 +12336,10 @@
    43622233,
    43622234,
    43622235,
-   43622236
+   43622236,
+   43622237
   ],
-  "created": "2027-01-02T05:33:20.797062+00:00"
+  "created": "2027-01-02T05:34:27.007135+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15790,7 +15791,7 @@
  },
  {
   "created": "2027-01-02T05:31:43.071612+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
   "summary": "‼️İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
@@ -15799,7 +15800,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1112\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "‼️İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
   "custom_source": "",
   "show_source": false,
@@ -15820,7 +15821,11 @@
    }
   ],
   "cover": "20270102-092831-u-641cceee-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1112",
+  "published_at": "2027-01-02T05:34:25.097341+00:00",
+  "instagram_id": "18137862166684770",
+  "permalink": "https://www.instagram.com/reel/DhrouuDBjOS/"
  },
  {
   "created": "2027-01-02T05:31:43.071612+00:00",
@@ -15843,8 +15848,9 @@
   "src_name": "",
   "id": "20270102-092831-u-641cceee-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-092831-u-641cceee-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
