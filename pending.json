@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 146,
+  "count": 147,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621975,
    43621976,
    43621977,
    43621978,
@@ -12584,9 +12583,10 @@
    43622523,
    43622524,
    43622525,
-   43622526
+   43622526,
+   43622527
   ],
-  "created": "2027-01-02T14:06:53.683945+00:00"
+  "created": "2027-01-02T14:08:55.783609+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19688,7 +19688,7 @@
  },
  {
   "created": "2027-01-02T14:06:59.406002+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu",
   "summary": "Bağdad və Ər-Riyadda yerləşən ABŞ səfirlikləri pilotsuz uçuş aparatları ilə hədəfə alınıb. Hadisə nəticəsində baş verənlərlə bağlı əlavə rəsmi açıqlama verilməyib.",
@@ -19697,7 +19697,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu\n\nBağdad və Ər-Riyad şəhərlərində yerləşən ABŞ səfirliklərinə pilotsuz uçuş aparatları vasitəsilə hücumlar həyata keçirilib. Hər iki diplomatik nümayəndəliyin hədəf alındığı hadisə bölgədə narahatlıq doğurub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
+  "caption": "Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu\n\nBağdad və Ər-Riyad şəhərlərində yerləşən ABŞ səfirliklərinə pilotsuz uçuş aparatları vasitəsilə hücumlar həyata keçirilib. Hər iki diplomatik nümayəndəliyin hədəf alındığı hadisə bölgədə narahatlıq doğurub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1148\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "Bağdad və Ər-Riyad şəhərlərində yerləşən ABŞ səfirliklərinə pilotsuz uçuş aparatları vasitəsilə hücumlar həyata keçirilib. Hər iki diplomatik nümayəndəliyin hədəf alındığı hadisə bölgədə narahatlıq doğurub.",
   "custom_source": "",
   "show_source": false,
@@ -19718,7 +19718,11 @@
    }
   ],
   "cover": "20270102-175545-u-8b84d87f-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1148",
+  "published_at": "2027-01-02T14:08:53.013909+00:00",
+  "instagram_id": "18089490947706686",
+  "permalink": "https://www.instagram.com/reel/DhsjmOrBqez/"
  },
  {
   "created": "2027-01-02T14:06:59.406002+00:00",
