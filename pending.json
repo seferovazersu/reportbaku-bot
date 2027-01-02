@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 121,
+  "count": 122,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12367,9 +12367,10 @@
    43622266,
    43622267,
    43622268,
-   43622271
+   43622271,
+   43622272
   ],
-  "created": "2027-01-02T05:46:01.557469+00:00"
+  "created": "2027-01-02T05:46:11.454128+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16154,7 +16155,7 @@
  },
  {
   "created": "2027-01-02T05:43:46.896926+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib",
   "summary": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
@@ -16163,7 +16164,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1115\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
   "custom_source": "",
   "show_source": false,
@@ -16175,11 +16176,15 @@
   "id": "20270102-093451-u-c12e9440-p",
   "kind": "post",
   "image": "posts/20270102-093451-u-c12e9440-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1115",
+  "published_at": "2027-01-02T05:46:10.550225+00:00",
+  "instagram_id": "18119244482169504",
+  "permalink": "https://www.instagram.com/p/DhrqHphN6E4/"
  },
  {
   "created": "2027-01-02T05:43:46.896926+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib",
   "summary": "⚡ İran ABŞ hərbçilərinin olduğu otelə Bəhreyndə zərbələr endirib.",
@@ -16199,6 +16204,7 @@
   "src_name": "",
   "id": "20270102-093451-u-c12e9440-s",
   "kind": "story",
-  "image": "posts/20270102-093451-u-c12e9440-s.jpg"
+  "image": "posts/20270102-093451-u-c12e9440-s.jpg",
+  "with_source": false
  }
 ]
