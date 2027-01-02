@@ -20912,6 +20912,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10071,
+  "manual_card_ids": [
+   10071
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "4ccf9f0dff4a71e6c425635eafbf0d6e0a059bbf4b86c4baaded2c97c8092244",
+  "acc_asked": true
  }
 ]
