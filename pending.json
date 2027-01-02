@@ -12544,9 +12544,10 @@
    43622448,
    43622449,
    43622450,
-   43622451
+   43622451,
+   43622452
   ],
-  "created": "2027-01-02T10:51:32.399215+00:00"
+  "created": "2027-01-02T10:51:47.112225+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18708,15 +18709,19 @@
   "custom_source": "Mənbə: Apa.az",
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9904,
+  "card_id": 9905,
   "manual_card_ids": [
    9903,
-   9904
+   9904,
+   9905
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "fbed97917393db75865b91f18c9b0aca715a0cd706726e222f374d09e8d98121",
+  "manual_card_phase": "format",
+  "manual_card_key": "f17626ec02703ef8c290c9b9a93228b49dd4b06a831ba93b4fa2eba80f53ee23",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
