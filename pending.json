@@ -12436,9 +12436,10 @@
    43622339,
    43622340,
    43622341,
-   43622342
+   43622342,
+   43622343
   ],
-  "created": "2027-01-02T07:31:11.671532+00:00"
+  "created": "2027-01-02T07:31:25.565269+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17100,7 +17101,7 @@
   "id": "20270102-112825-u-00f58004",
   "kind": "news",
   "created": "2027-01-02T07:28:25.833906+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇮🇱 Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir.",
   "media": [
@@ -17137,6 +17138,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
