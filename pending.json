@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 152,
+  "count": 153,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622055,
    43622056,
    43622057,
    43622058,
@@ -12584,9 +12583,10 @@
    43622575,
    43622576,
    43622577,
-   43622578
+   43622578,
+   43622579
   ],
-  "created": "2027-01-02T16:30:02.703004+00:00"
+  "created": "2027-01-02T16:30:44.569713+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20477,7 +20477,7 @@
  },
  {
   "created": "2027-01-02T16:30:12.329581+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı",
   "summary": "Ağ Ev İrana qarşı hərbi əməliyyatın qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcəyini bildirib. Əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq.",
@@ -20486,7 +20486,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı\n\nAğ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İrana qarşı hərbi əməliyyatı qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcək. Onun sözlərinə görə, əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq və yekun qərarı Donald Tramp verəcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AğEv #ABŞ #İran",
+  "caption": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı\n\nAğ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İrana qarşı hərbi əməliyyatı qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcək. Onun sözlərinə görə, əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq və yekun qərarı Donald Tramp verəcək.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1154\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #AğEv #ABŞ #İran",
   "tg_caption": "Ağ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İrana qarşı hərbi əməliyyatı qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcək. Onun sözlərinə görə, əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq və yekun qərarı Donald Tramp verəcək.",
   "custom_source": "",
   "show_source": false,
@@ -20498,11 +20498,15 @@
   "id": "20270102-202410-u-377ee785-p",
   "kind": "post",
   "image": "posts/20270102-202410-u-377ee785-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1154",
+  "published_at": "2027-01-02T16:30:43.524571+00:00",
+  "instagram_id": "18136950866311432",
+  "permalink": "https://www.instagram.com/p/Dhsz365lCK0/"
  },
  {
   "created": "2027-01-02T16:30:12.329581+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Ağ Ev İrana qarşı hərbi əməliyyatın müddətini açıqladı",
   "summary": "Ağ Ev İrana qarşı hərbi əməliyyatın qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcəyini bildirib. Əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq.",
@@ -20522,6 +20526,7 @@
   "src_name": "",
   "id": "20270102-202410-u-377ee785-s",
   "kind": "story",
-  "image": "posts/20270102-202410-u-377ee785-s.jpg"
+  "image": "posts/20270102-202410-u-377ee785-s.jpg",
+  "with_source": false
  }
 ]
