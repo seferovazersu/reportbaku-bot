@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 122,
+  "count": 123,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12376,9 +12376,10 @@
    43622277,
    43622278,
    43622279,
-   43622280
+   43622280,
+   43622281
   ],
-  "created": "2027-01-02T05:59:48.807684+00:00"
+  "created": "2027-01-02T06:00:34.435901+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16275,7 +16276,7 @@
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Tehran küçələrindən görüntülər",
   "summary": "İranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
@@ -16284,7 +16285,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1116\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "🇮🇷 Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
   "custom_source": "",
   "show_source": false,
@@ -16305,7 +16306,11 @@
    }
   ],
   "cover": "20270102-094011-u-47394ba7-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1116",
+  "published_at": "2027-01-02T06:00:32.687138+00:00",
+  "instagram_id": "18241411207323165",
+  "permalink": "https://www.instagram.com/reel/DhrrtNZuFBY/"
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
@@ -16328,8 +16333,9 @@
   "src_name": "",
   "id": "20270102-094011-u-47394ba7-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-094011-u-47394ba7-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
