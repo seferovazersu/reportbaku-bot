@@ -16259,6 +16259,13 @@
   "groups": [
    "14390956029343714"
   ],
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9736,
+  "manual_card_ids": [
+   9736
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "d3daa7f4e13a6131bda6a1ec72ebfaa9761e637c213ccdfbe440760845062dff",
+  "acc_asked": true
  }
 ]
