@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 148,
+  "count": 149,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622021,
    43622022,
    43622024,
    43622025,
@@ -12584,9 +12583,10 @@
    43622545,
    43622546,
    43622547,
-   43622548
+   43622548,
+   43622549
   ],
-  "created": "2027-01-02T15:06:09.399450+00:00"
+  "created": "2027-01-02T15:06:51.952600+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20025,7 +20025,7 @@
  },
  {
   "created": "2027-01-02T15:04:54.581475+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib",
   "summary": "İsrail qüvvələri SEPAH-ın hərbi infrastrukturuna zərbələr endirib. Hücum nəticəsində dəyən ziyanla bağlı ətraflı məlumat verilməyib.",
@@ -20034,7 +20034,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib\n\nİsrail tərəfindən SEPAH-ın hərbi infrastrukturuna zərbələr endirilib. Əməliyyatın təfərrüatları və hədəflər barədə hələlik əlavə rəsmi açıqlama verilməyib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #SEPAH #hərbi #zərbə",
+  "caption": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib\n\nİsrail tərəfindən SEPAH-ın hərbi infrastrukturuna zərbələr endirilib. Əməliyyatın təfərrüatları və hədəflər barədə hələlik əlavə rəsmi açıqlama verilməyib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1150\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İsrail #SEPAH #hərbi #zərbə",
   "tg_caption": "İsrail tərəfindən SEPAH-ın hərbi infrastrukturuna zərbələr endirilib. Əməliyyatın təfərrüatları və hədəflər barədə hələlik əlavə rəsmi açıqlama verilməyib.",
   "custom_source": "",
   "show_source": false,
@@ -20059,7 +20059,11 @@
    }
   ],
   "cover": "20270102-184720-u-c62f0935-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1150",
+  "published_at": "2027-01-02T15:06:49.762125+00:00",
+  "instagram_id": "18125875691038546",
+  "permalink": "https://www.instagram.com/reel/DhsqOreNcC4/"
  },
  {
   "created": "2027-01-02T15:04:54.581475+00:00",
