@@ -12515,9 +12515,10 @@
    43622419,
    43622420,
    43622421,
-   43622422
+   43622422,
+   43622423
   ],
-  "created": "2027-01-02T09:24:41.137215+00:00"
+  "created": "2027-01-02T09:51:29.861032+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18237,7 +18238,7 @@
  },
  {
   "created": "2027-01-02T09:25:46.299125+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "CƏMİYYƏT",
   "headline": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb",
   "summary": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
@@ -18266,7 +18267,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-132321-u-e68efdc6-r.jpg"
+  "cover": "20270102-132321-u-e68efdc6-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T09:25:46.299125+00:00",
