@@ -12375,9 +12375,10 @@
    43622276,
    43622277,
    43622278,
-   43622279
+   43622279,
+   43622280
   ],
-  "created": "2027-01-02T05:58:36.185274+00:00"
+  "created": "2027-01-02T05:59:48.807684+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16261,17 +16262,20 @@
    "14390956029343714"
   ],
   "card_sent": true,
-  "card_id": 9736,
+  "card_id": 9740,
   "manual_card_ids": [
-   9736
+   9736,
+   9740
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "d3daa7f4e13a6131bda6a1ec72ebfaa9761e637c213ccdfbe440760845062dff",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "77a27b063e12605327ecf9fdc8019d1c8ba0ca92c7f3309a0e167c67311617cd",
+  "acc_asked": true,
+  "account": "bz",
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "CƏMİYYƏT",
   "headline": "Tehran küçələrindən görüntülər",
   "summary": "İranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
@@ -16300,7 +16304,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-094011-u-47394ba7-r.jpg"
+  "cover": "20270102-094011-u-47394ba7-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
