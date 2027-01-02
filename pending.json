@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 137,
+  "count": 138,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12516,9 +12516,10 @@
    43622420,
    43622421,
    43622422,
-   43622423
+   43622423,
+   43622424
   ],
-  "created": "2027-01-02T09:51:29.861032+00:00"
+  "created": "2027-01-02T09:52:36.958104+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18238,7 +18239,7 @@
  },
  {
   "created": "2027-01-02T09:25:46.299125+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb",
   "summary": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
@@ -18247,7 +18248,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
+  "caption": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1137\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət",
   "tg_caption": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
   "custom_source": "",
   "show_source": false,
@@ -18268,7 +18269,11 @@
    }
   ],
   "cover": "20270102-132321-u-e68efdc6-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1137",
+  "published_at": "2027-01-02T09:52:33.647105+00:00",
+  "instagram_id": "18112817630630324",
+  "permalink": "https://www.instagram.com/reel/DhsGRlwhebZ/"
  },
  {
   "created": "2027-01-02T09:25:46.299125+00:00",
@@ -18291,8 +18296,9 @@
   "src_name": "",
   "id": "20270102-132321-u-e68efdc6-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-132321-u-e68efdc6-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
