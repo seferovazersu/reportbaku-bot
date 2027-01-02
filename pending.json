@@ -12529,9 +12529,10 @@
    43622433,
    43622434,
    43622435,
-   43622436
+   43622436,
+   43622437
   ],
-  "created": "2027-01-02T10:25:24.227310+00:00"
+  "created": "2027-01-02T10:25:48.468121+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18448,19 +18449,21 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9887,
+  "card_id": 9888,
   "manual_card_ids": [
    9885,
    9886,
-   9887
+   9887,
+   9888
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "dda13dc0784834fd15e5c360f16a17e68826df87f8f53b8d8d0044394d99c1af",
+  "manual_card_phase": "reel",
+  "manual_card_key": "32516eed934b6565b21ad3044c3fe49a7da6a1f18f8d8e06bcbd2bf1f2fa07a6",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  }
 ]
