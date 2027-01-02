@@ -12524,9 +12524,10 @@
    43622428,
    43622429,
    43622430,
-   43622431
+   43622431,
+   43622432
   ],
-  "created": "2027-01-02T10:08:09.239830+00:00"
+  "created": "2027-01-02T10:08:19.274676+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18391,7 +18392,7 @@
  },
  {
   "created": "2027-01-02T10:07:38.473361+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb",
   "summary": "Tramp İran ərazisindəki zərbə və partlayışların yerlərini əks etdirən xəritəni paylaşıb. Xəritədə ölkənin 27 vilayətini əhatə edən 159 nöqtə qeyd olunub.",
@@ -18412,6 +18413,9 @@
   "id": "20270102-140155-u-0fce1856-s",
   "kind": "story",
   "image": "posts/20270102-140155-u-0fce1856-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T10:08:18.710918+00:00",
+  "instagram_id": "18112263335527882",
+  "permalink": ""
  }
 ]
