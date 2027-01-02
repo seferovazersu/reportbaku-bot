@@ -17767,7 +17767,7 @@
  },
  {
   "created": "2027-01-02T08:13:10.565176+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrailin hücumlarından sonra üç ölkənin hava məkanı bağlanıb",
   "summary": "ABŞ və İsrailin hücumlarından sonra İran, İraq və Suriyanın hava məkanı bütün uçuşlar üçün 24 saatlıq bağlanıb. Hadisənin ardından regionda hava hərəkəti dayandırılıb.",
@@ -17796,7 +17796,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-121135-u-212b07bf-r.jpg"
+  "cover": "20270102-121135-u-212b07bf-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T08:13:10.565176+00:00",
