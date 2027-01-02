@@ -12378,9 +12378,12 @@
    43622279,
    43622280,
    43622281,
-   43622282
+   43622282,
+   43622283,
+   43622284,
+   43622285
   ],
-  "created": "2027-01-02T06:00:43.451022+00:00"
+  "created": "2027-01-02T06:01:32.697887+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16231,7 +16234,7 @@
   "id": "20270102-095834-u-1d9e10bd",
   "kind": "news",
   "created": "2027-01-02T05:58:34.217343+00:00",
-  "status": "awaiting_media",
+  "status": "reading_media",
   "custom": true,
   "raw_text": "",
   "media": [
@@ -16263,7 +16266,7 @@
   "groups": [
    "14390956029343714"
   ],
-  "card_sent": true,
+  "card_sent": false,
   "card_id": 9740,
   "manual_card_ids": [
    9736,
@@ -16273,7 +16276,8 @@
   "manual_card_key": "77a27b063e12605327ecf9fdc8019d1c8ba0ca92c7f3309a0e167c67311617cd",
   "acc_asked": true,
   "account": "bz",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "text_mode": "ocr"
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
@@ -16341,5 +16345,32 @@
   "published_at": "2027-01-02T06:00:42.926940+00:00",
   "instagram_id": "17997294839859188",
   "permalink": ""
+ },
+ {
+  "id": "20270102-100132-u-9571325d",
+  "kind": "news",
+  "created": "2027-01-02T06:01:32.697752+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara maraqlı olmadığını və razılaşma əldə etməyə çalışmadıqlarını bildirib.\n\n▪️ Tramp İranın ali dini lideri Müctəba Xameneinin və SEPAH komandanının zərbə nəticəsində öldürülməsi ehtimalını “50/50, bəlkə də 70/30” kimi qiymətləndirib.\n\n▪️ Onun sözlərinə görə, bununla bağlı 24–48 saat ərzində məlumat əldə edilə bilər. Hər iki şəxsin taleyi hələlik təsdiqlənməyib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImDWs4kpLDQ8-JvXW3Y3YECAaLS-KRAAIfKmsbxcTBSa8tn-AFwhk0AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tram",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚡️ Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı\n\n▪️ ABŞ Prezidenti Donald Tramp İranla yeni danışıqlara mara",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
