@@ -12358,9 +12358,11 @@
    43622257,
    43622258,
    43622259,
-   43622260
+   43622260,
+   43622261,
+   43622262
   ],
-  "created": "2027-01-02T05:39:58.270675+00:00"
+  "created": "2027-01-02T05:40:11.929356+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15884,7 +15886,7 @@
   "id": "20270102-093450-u-1d820be5",
   "kind": "news",
   "created": "2027-01-02T05:34:50.866531+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
   "media": [
@@ -15921,7 +15923,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "id": "20270102-093451-u-c12e9440",
@@ -16030,5 +16036,32 @@
   "published_at": "2027-01-02T05:37:41.563558+00:00",
   "instagram_id": "18033141623921082",
   "permalink": ""
+ },
+ {
+  "id": "20270102-094011-u-47394ba7",
+  "kind": "news",
+  "created": "2027-01-02T05:40:11.346238+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇮🇷 Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIl-Ws4jbQzOpMAAew9xqDz2iOvdydFIAAC7LUAAsXEwUlI7L1Jg5d-pz0E",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇮🇷 Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görün",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇮🇷 Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
