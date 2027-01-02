@@ -238,8 +238,10 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 0,
-  "by": {},
+  "count": 1,
+  "by": {
+   "reel": 1
+  },
   "limit": 30
  },
  {
@@ -20214,26 +20216,29 @@
   "id": "20270102-195513-u-05377db6",
   "kind": "news",
   "created": "2027-01-02T15:55:13.150492+00:00",
-  "status": "building",
+  "status": "built",
   "custom": true,
-  "raw_text": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayının 161 nəfərə çatdığı bildirilir. Bölgədə yaranmış gərginlik fonunda vəziyyətlə bağlı narahatlıq artmaqda davam edir.",
-  "media": [
-   {
-    "file_id": "AgACAgIAAxkBAAInI2s5HckgAVaiOmeMLw-I34uGku7hAAI9KWsbxcTJSRrwEKHkZVj5AQADAgADeQADPQQ",
-    "type": "photo"
-   }
+  "raw_text": "",
+  "media": [],
+  "category": "DÜNYA",
+  "headline": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub",
+  "summary": "İrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayı 161 nəfərə çatıb. Bölgədəki gərginlik fonunda mövcud vəziyyətlə əlaqədar narahatlıq artmaqdadır.",
+  "caption_text": "İrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.",
+  "voiceover": "İrana edilən hücumlar nəticəsində 161 nəfər həyatını itirib. Bölgədə yaranan gərginlik fonunda vəziyyətlə bağlı narahatlıq artmaqda davam edir.",
+  "hashtags": [
+   "#İran",
+   "#Hücum",
+   "#Dünya",
+   "#Xəbər"
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücu",
-  "summary": "",
-  "caption_text": "",
-  "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "highlight": [
+   "İrana",
+   "161 nəfər"
+  ],
   "source_note": "",
   "source_title": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin say",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 10024,
@@ -20248,13 +20253,74 @@
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
-  "tg_caption": "",
+  "tg_caption": "İrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.",
   "hook": "",
   "text_mode": "own",
   "manual_reel_choice": true,
   "want_post": false,
   "want_reel": true,
   "build_mode": "orig",
-  "original_audio": true
+  "original_audio": true,
+  "preserve_text": false,
+  "custom_source": "",
+  "generated_source_line": ""
+ },
+ {
+  "created": "2027-01-02T16:05:55.254465+00:00",
+  "status": "pending",
+  "category": "DÜNYA",
+  "headline": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub",
+  "summary": "İrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayı 161 nəfərə çatıb. Bölgədəki gərginlik fonunda mövcud vəziyyətlə əlaqədar narahatlıq artmaqdadır.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Hücum",
+  "tg_caption": "İrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-195513-u-05377db6-r",
+  "kind": "reel",
+  "video": "20270102-195513-u-05377db6-r.mp4",
+  "voiceover": "İrana edilən hücumlar nəticəsində 161 nəfər həyatını itirib. Bölgədə yaranan gərginlik fonunda vəziyyətlə bağlı narahatlıq artmaqda davam edir.",
+  "mood": "neytral",
+  "media_fids": [
+   {
+    "file_id": "AgACAgIAAxkBAAInI2s5HckgAVaiOmeMLw-I34uGku7hAAI9KWsbxcTJSRrwEKHkZVj5AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "cover": "20270102-195513-u-05377db6-r.jpg"
+ },
+ {
+  "created": "2027-01-02T16:05:55.254465+00:00",
+  "category": "DÜNYA",
+  "headline": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub",
+  "summary": "İrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayı 161 nəfərə çatıb. Bölgədəki gərginlik fonunda mövcud vəziyyətlə əlaqədar narahatlıq artmaqdadır.",
+  "president_brandless": false,
+  "no_watermark": false,
+  "source_note": "",
+  "link": "",
+  "sensitive": true,
+  "caption": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Hücum",
+  "tg_caption": "İrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.",
+  "custom_source": "",
+  "show_source": false,
+  "preserve_text": false,
+  "generated_source_line": "",
+  "account": "rb",
+  "viewer_source": false,
+  "src_name": "",
+  "id": "20270102-195513-u-05377db6-r-st",
+  "kind": "story",
+  "status": "pending",
+  "image": "posts/20270102-195513-u-05377db6-r-st.jpg",
+  "story_preview_sent": true
  }
 ]
