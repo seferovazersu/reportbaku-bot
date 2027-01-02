@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 149,
+  "count": 150,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622029,
    43622030,
    43622031,
    43622032,
@@ -12584,9 +12583,10 @@
    43622552,
    43622553,
    43622554,
-   43622555
+   43622555,
+   43622556
   ],
-  "created": "2027-01-02T15:11:11.348240+00:00"
+  "created": "2027-01-02T15:54:58.876202+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20149,7 +20149,7 @@
  },
  {
   "created": "2027-01-02T15:12:24.772709+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Xırdalanda yaşayış binasında yanğın baş verib, sakinlər təxliyə olunub",
   "summary": "Xırdalan şəhərində 12 mərtəbəli binanın elektrik şaxtasında yanğın qeydə alınıb. Hadisə nəticəsində 23 nəfər təxliyə edilib, xəsarət alan yoxdur.",
@@ -20158,7 +20158,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Xırdalanda yaşayış binasında yanğın baş verib, sakinlər təxliyə olunub\n\nAbşeronun Xırdalan şəhərində yerləşən 12 mərtəbəli yaşayış binasında yanğın hadisəsi baş verib. Alov binanın elektrik şaxtasında qeydə alınıb. Yanğın qısa müddət ərzində söndürülüb. Hadisə zamanı aralarında 5 azyaşlı olmaqla ümumilikdə 23 sakin təxliyə edilib. İlkin məlumata görə, hadisə nəticəsində xəsarət alan olmayıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xırdalan #yanğın #Abşeron #təxliyə",
+  "caption": "Xırdalanda yaşayış binasında yanğın baş verib, sakinlər təxliyə olunub\n\nAbşeronun Xırdalan şəhərində yerləşən 12 mərtəbəli yaşayış binasında yanğın hadisəsi baş verib. Alov binanın elektrik şaxtasında qeydə alınıb. Yanğın qısa müddət ərzində söndürülüb. Hadisə zamanı aralarında 5 azyaşlı olmaqla ümumilikdə 23 sakin təxliyə edilib. İlkin məlumata görə, hadisə nəticəsində xəsarət alan olmayıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1151\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Xırdalan #yanğın #Abşeron #təxliyə",
   "tg_caption": "Abşeronun Xırdalan şəhərində yerləşən 12 mərtəbəli yaşayış binasında yanğın hadisəsi baş verib. Alov binanın elektrik şaxtasında qeydə alınıb. Yanğın qısa müddət ərzində söndürülüb. Hadisə zamanı aralarında 5 azyaşlı olmaqla ümumilikdə 23 sakin təxliyə edilib. İlkin məlumata görə, hadisə nəticəsində xəsarət alan olmayıb.",
   "custom_source": "",
   "show_source": false,
@@ -20179,7 +20179,11 @@
    }
   ],
   "cover": "20270102-190753-u-fe1d73e3-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1151",
+  "published_at": "2027-01-02T15:54:55.865860+00:00",
+  "instagram_id": "18119301725172935",
+  "permalink": "https://www.instagram.com/reel/DhsvtsEPhga/"
  },
  {
   "created": "2027-01-02T15:12:24.772709+00:00",
