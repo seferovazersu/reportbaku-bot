@@ -12582,9 +12582,11 @@
    43622486,
    43622487,
    43622488,
-   43622489
+   43622489,
+   43622490,
+   43622491
   ],
-  "created": "2027-01-02T11:09:07.083821+00:00"
+  "created": "2027-01-02T11:09:46.727598+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19212,15 +19214,46 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9942,
+  "card_id": 9944,
   "manual_card_ids": [
    9941,
-   9942
+   9942,
+   9944
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "c58274488a264f963abd084f3694cb20ebcb5c942144c2c92f1dab0deb5d542c",
+  "manual_card_phase": "format",
+  "manual_card_key": "ee1148b0bf462828b838b3a5b27edf6b69471d4d2f12d3210fd8304d840fb0be",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
+ },
+ {
+  "id": "20270102-150946-u-835e5bd7",
+  "kind": "news",
+  "created": "2027-01-02T11:09:46.727439+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "«Əl-Furat» telekanalının operatoru bu gün səhər saatlarında Bəviyyat bölgəsində hədəfə alınan hüseyniyyəyə qarşı yeni hücum zamanı çəkiliş apararkən öldürülüb”.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIm12s42vJtdneHfsjMAVaLCyipouRzAAL_qwACxcTJSc_UNyuxGZXcPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "«Əl-Furat» telekanalının operatoru bu gün səhər saatlarında Bəviyyat bölgəsində hədəfə alı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "«Əl-Furat» telekanalının operatoru bu gün səhər saatlarında Bəviyyat bölgəsində hədəfə alınan hüseyniyyəyə qarşı yeni hü",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
