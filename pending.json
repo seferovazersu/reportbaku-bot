@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622092,
    43622093,
    43622094,
    43622095,
@@ -12586,9 +12585,10 @@
    43622601,
    43622602,
    43622603,
-   43622604
+   43622604,
+   43622605
   ],
-  "created": "2027-01-02T17:18:41.702416+00:00"
+  "created": "2027-01-02T17:19:42.744975+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20886,5 +20886,32 @@
   "published_at": "2027-01-02T17:18:13.238585+00:00",
   "instagram_id": "18129291644519526",
   "permalink": ""
+ },
+ {
+  "id": "20270102-211942-u-6bd17fc0",
+  "kind": "news",
+  "created": "2027-01-02T17:19:42.744798+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "✈️ AZAL bir sıra reysləri təxirə salıb\n\nRegionda mövcud vəziyyətlə əlaqədar Azərbaycan Hava Yollarının (AZAL) yanvarın 2-nə planlaşdırılan bir sıra yerli və beynəlxalq reysləri təxirə salınıb.\n\nQərar uçuşların təhlükəsizliyinin təmin edilməsi məqsədilə qəbul olunub.\n\nAZAL sərnişinlərə hava limanında gözləməyə ehtiyac olmadığını bildirib. Təxirə salınmış reyslərin yeni uçuş vaxtları və cədvəldəki digər dəyişikliklər barədə sərnişinlərə operativ məlumat veriləcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAInVms5MapEtsxd7PrPvYNEJ_Ld45rMAALcKWsbxcTJSchTQb26phe0AQADAgADdwADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "✈️ AZAL bir sıra reysləri təxirə salıb\n\nRegionda mövcud vəziyyətlə əlaqədar Azərbaycan Hav",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "✈️ AZAL bir sıra reysləri təxirə salıb\n\nRegionda mövcud vəziyyətlə əlaqədar Azərbaycan Hava Yollarının (AZAL) yanvarın 2",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
