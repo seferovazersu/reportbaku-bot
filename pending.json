@@ -20702,7 +20702,7 @@
  },
  {
   "created": "2027-01-02T17:08:59.515842+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb",
   "summary": "Müharibə səbəbindən yüzlərlə reysin ləğvi və təxirə salınması Dubay Beynəlxalq Hava Limanında sıxlığa səbəb olub. Aeroportda sərnişin axını fonunda qarışıqlıq müşahidə edilir.",
@@ -20731,7 +20731,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-210733-u-626bf4e6-r.jpg"
+  "cover": "20270102-210733-u-626bf4e6-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T17:08:59.515842+00:00",
