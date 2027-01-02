@@ -12566,9 +12566,10 @@
    43622470,
    43622471,
    43622472,
-   43622473
+   43622473,
+   43622474
   ],
-  "created": "2027-01-02T11:04:00.401100+00:00"
+  "created": "2027-01-02T11:04:14.809177+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19062,5 +19063,34 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own"
+ },
+ {
+  "id": "20270102-150414-u-d6fe84dd",
+  "kind": "news",
+  "created": "2027-01-02T11:04:14.808915+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇮🇷 İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib.\n\nBu barədə Böyük Britaniyanın \"The Guardian\" nəşri məlumat yayıb.\nBildirilir ki, nazir regional liderlərlə söhbətində Xameneinin sağ olduğunu və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.\nEyni zamanda nəşr qeyd edib:\n\"Hələlik bu məlumatın müstəqil şəkildə təsdiqlənməsi və ya hər hansı əlavə detallar barədə xəbər yoxdur\".\n\nOxu.az",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImx2s42aiL4Y2NEV5G0dHaBFO92s7lAALWJ2sbxcTJSTSRV4Dzy7wiAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇮🇷 İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ oldu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: Oxu.az",
+  "source_title": "🇮🇷 İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib.\n\nBu barədə Bö",
+  "link": "",
+  "sensitive": false,
+  "src_name": "Oxu.az",
+  "custom_source": "Mənbə: Oxu.az",
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
