@@ -12552,9 +12552,11 @@
    43622456,
    43622457,
    43622458,
-   43622459
+   43622459,
+   43622460,
+   43622461
   ],
-  "created": "2027-01-02T10:58:10.231680+00:00"
+  "created": "2027-01-02T10:58:23.212763+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18799,7 +18801,7 @@
   "id": "20270102-145700-u-cf0cfe36",
   "kind": "news",
   "created": "2027-01-02T10:57:00.058307+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚡️⚡️⚡️⚡️⚡️ 🇮🇱🇮🇷 İsrail mediası İranın Ali dini lideri Müctəba Xameneinin öldürüldüyünü açıqlayıb.",
   "media": [
@@ -18834,6 +18836,35 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
+ },
+ {
+  "id": "20270102-145822-u-7bc21f4c",
+  "kind": "news",
+  "created": "2027-01-02T10:58:22.664333+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇦🇿XİN: Azərbaycan İrana humanitar yardım göstərməyə hazırdır\n\n▪️ Azərbaycan İran və ətrafında hərbi eskalasiyanın yenidən başlamasından narahatlığını bildirib.\n\n▪️ Tərəfləri təmkinli olmağa və diplomatik səylərə qayıtmağa çağırıb.\n\n▪️ Azərbaycan İranda zərər çəkmiş mülki əhaliyə humanitar yardım göstərməyə hazır olduğunu açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImuWs42EWIlnFw3_X3k0dlP-ndd9j3AALHJ2sbxcTJSYPSNgrbJjvXAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇦🇿XİN: Azərbaycan İrana humanitar yardım göstərməyə hazırdır\n\n▪️ Azərbaycan İran və ətrafı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇦🇿XİN: Azərbaycan İrana humanitar yardım göstərməyə hazırdır\n\n▪️ Azərbaycan İran və ətrafında hərbi eskalasiyanın yenidə",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
