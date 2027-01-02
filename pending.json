@@ -20267,7 +20267,7 @@
  },
  {
   "created": "2027-01-02T16:05:55.254465+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub",
   "summary": "İrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayı 161 nəfərə çatıb. Bölgədəki gərginlik fonunda mövcud vəziyyətlə əlaqədar narahatlıq artmaqdadır.",
@@ -20296,7 +20296,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-195513-u-05377db6-r.jpg"
+  "cover": "20270102-195513-u-05377db6-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T16:05:55.254465+00:00",
