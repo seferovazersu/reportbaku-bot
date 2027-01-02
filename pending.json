@@ -20586,7 +20586,7 @@
  },
  {
   "created": "2027-01-02T17:00:01.204061+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "ŞOU-BİZNES",
   "headline": "Zamiq o dünyanın varlığına inanmadığını bildirib",
   "summary": "Müğənni Zamiq o dünyanın varlığına inanmadığını açıqlayıb. O, bu barədə fikirlərini bölüşüb.",
@@ -20615,7 +20615,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-205814-u-dfa42956-r.jpg"
+  "cover": "20270102-205814-u-dfa42956-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T17:00:01.204061+00:00",
