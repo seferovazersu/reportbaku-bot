@@ -20119,6 +20119,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10012,
+  "manual_card_ids": [
+   10012
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "0b298587a295c39bb01eb3edabfdad63cbcb5d30e239e195b696bb9227fccd63",
+  "acc_asked": true
  }
 ]
