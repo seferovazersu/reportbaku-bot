@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622065,
    43622077,
    43622078,
    43622079,
@@ -12584,9 +12583,10 @@
    43622585,
    43622586,
    43622587,
-   43622588
+   43622588,
+   43622589
   ],
-  "created": "2027-01-02T17:04:08.887816+00:00"
+  "created": "2027-01-02T17:07:33.811192+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20646,5 +20646,32 @@
   "status": "pending",
   "image": "posts/20270102-205814-u-dfa42956-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-210733-u-626bf4e6",
+  "kind": "news",
+  "created": "2027-01-02T17:07:33.811091+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "📢📢📢Davam edən müharibə səbəbindən yüzlərlə reysin ləğv edilməsi və ya təxirə salınmasından sonra Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInRGs5Ls-FhUnUhBRl8V3b98yxS-zdAAJOsAACxcTJSa5XGhUV3qJgPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "📢📢📢Davam edən müharibə səbəbindən yüzlərlə reysin ləğv edilməsi və ya təxirə salınmasından",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "📢📢📢Davam edən müharibə səbəbindən yüzlərlə reysin ləğv edilməsi və ya təxirə salınmasından sonra Dubay Beynəlxalq Hava L",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
