@@ -12385,9 +12385,10 @@
    43622286,
    43622287,
    43622288,
-   43622289
+   43622289,
+   43622290
   ],
-  "created": "2027-01-02T06:05:50.442902+00:00"
+  "created": "2027-01-02T06:06:01.588442+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16433,7 +16434,7 @@
  },
  {
   "created": "2027-01-02T06:05:15.726940+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Tramp İranla razılaşma deyil, qələbə istədiyini açıqladı",
   "summary": "ABŞ Prezidenti Donald Tramp İranla yeni danışıqlarda maraqlı olmadığını bildirib. O, İran rəsmilərinin zərbə nəticəsində ölümü ehtimalını qiymətləndirib.",
@@ -16454,6 +16455,9 @@
   "id": "20270102-100132-u-9571325d-s",
   "kind": "story",
   "image": "posts/20270102-100132-u-9571325d-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T06:06:00.963135+00:00",
+  "instagram_id": "17952164556367862",
+  "permalink": ""
  }
 ]
