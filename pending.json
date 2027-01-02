@@ -17267,7 +17267,7 @@
  },
  {
   "created": "2027-01-02T07:40:26.263767+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
@@ -17308,7 +17308,8 @@
     "type": "video",
     "file": "20270102-113625-u-3aef1592-k4_1.mp4"
    }
-  ]
+  ],
+  "with_source": false
  },
  {
   "created": "2027-01-02T07:40:26.263767+00:00",
