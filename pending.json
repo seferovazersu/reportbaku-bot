@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622100,
    43622101,
    43622102,
    43622103,
@@ -12586,9 +12585,10 @@
    43622609,
    43622610,
    43622611,
-   43622612
+   43622612,
+   43622613
   ],
-  "created": "2027-01-02T17:24:11.280234+00:00"
+  "created": "2027-01-02T17:25:07.149519+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -21001,5 +21001,32 @@
   "status": "pending",
   "image": "posts/20270102-211942-u-6bd17fc0-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-212507-u-55f45974",
+  "kind": "news",
+  "created": "2027-01-02T17:25:07.149352+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib.\n\nDünyadakı dostlarımıza xatırlatmaq istəyirəm ki, nüvə, kimyəvi və ya bioloji silahlarla silahlanmış İran bütün dünya üçün təhlükə yaradır.\n\nBu, təkcə İsrailin və ya Amerikanın problemi deyil.\n\nBu qlobal problemdir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInX2s5MurpaUuAk68JL-QiNmfCnQ4HAAKEsAACxcTJSdDG7YC1i-JpPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib.\n\nDünyadakı dostlarımı",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib.\n\nDünyadakı dostlarımıza xatırlatmaq istəyirəm ki, n",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
