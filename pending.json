@@ -12514,9 +12514,10 @@
    43622418,
    43622419,
    43622420,
-   43622421
+   43622421,
+   43622422
   ],
-  "created": "2027-01-02T09:24:28.388688+00:00"
+  "created": "2027-01-02T09:24:41.137215+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18192,7 +18193,7 @@
   "id": "20270102-132321-u-e68efdc6",
   "kind": "news",
   "created": "2027-01-02T09:23:21.486394+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
   "media": [
@@ -18229,6 +18230,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
