@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 150,
+  "count": 151,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622038,
    43622039,
    43622040,
    43622041,
@@ -12586,9 +12585,10 @@
    43622561,
    43622562,
    43622563,
-   43622564
+   43622564,
+   43622565
   ],
-  "created": "2027-01-02T16:05:43.250833+00:00"
+  "created": "2027-01-02T16:08:01.177800+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20267,7 +20267,7 @@
  },
  {
   "created": "2027-01-02T16:05:55.254465+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub",
   "summary": "İrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayı 161 nəfərə çatıb. Bölgədəki gərginlik fonunda mövcud vəziyyətlə əlaqədar narahatlıq artmaqdadır.",
@@ -20276,7 +20276,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Hücum",
+  "caption": "İrana edilən hücumlar nəticəsində 161 nəfər həlak olub\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1152\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #İran #Hücum",
   "tg_caption": "İrana qarşı həyata keçirilən hücumlar nəticəsində həyatını itirənlərin sayı 161 nəfərə çatıb. Bölgədə hökm sürən gərginlik fonunda baş verənlərlə bağlı narahatlıq artmaqda davam edir.",
   "custom_source": "",
   "show_source": false,
@@ -20297,7 +20297,11 @@
    }
   ],
   "cover": "20270102-195513-u-05377db6-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1152",
+  "published_at": "2027-01-02T16:07:58.973566+00:00",
+  "instagram_id": "17974139364209377",
+  "permalink": "https://www.instagram.com/reel/DhsxObGKad5/"
  },
  {
   "created": "2027-01-02T16:05:55.254465+00:00",
