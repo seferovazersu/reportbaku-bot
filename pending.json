@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 155,
+  "count": 156,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622089,
    43622090,
    43622091,
    43622092,
@@ -12586,9 +12585,10 @@
    43622598,
    43622599,
    43622600,
-   43622601
+   43622601,
+   43622602
   ],
-  "created": "2027-01-02T17:14:37.241591+00:00"
+  "created": "2027-01-02T17:18:03.907731+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20822,7 +20822,7 @@
  },
  {
   "created": "2027-01-02T17:14:54.967554+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət",
   "summary": "ABŞ və İsrailin İrandakı əməliyyatları fonunda Azərbaycanda partlayışların olması barədə xəbərlər yayılır. Bu məlumatların əhali arasında təşviş yaratmaq məqsədi daşıdığı bildirilir.",
@@ -20831,7 +20831,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət\n\nABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhlükəsizlik #Məlumat",
+  "caption": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət\n\nABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1157\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Təhlükəsizlik #Məlumat",
   "tg_caption": "ABŞ və İsrailin İranda həyata keçirdiyi hərbi əməliyyatlar fonunda Azərbaycanda partlayışların baş verməsi barədə xəbərlər yayılmaqdadır. Həmin xəbərlər əsasən İranda fəaliyyət göstərən və ya həmin ölkədən idarə olunan Telegram kanalları vasitəsilə tirajlanır. Yayılan bu cür məlumatların əsas məqsədinin Azərbaycan əhalisi arasında təşviş və ajiotaj yaratmaq olduğu qeyd edilir. Vətəndaşlara rəsmi təsdiqi olmayan xəbərlərə etibar etməmək və onları paylaşmamaq tövsiyə olunur.",
   "custom_source": "",
   "show_source": false,
@@ -20852,7 +20852,11 @@
    }
   ],
   "cover": "20270102-211255-u-096e3ff7-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1157",
+  "published_at": "2027-01-02T17:17:59.380315+00:00",
+  "instagram_id": "18004019096833461",
+  "permalink": "https://www.instagram.com/reel/Dhs5O34s4zH/"
  },
  {
   "created": "2027-01-02T17:14:54.967554+00:00",
@@ -20875,8 +20879,9 @@
   "src_name": "",
   "id": "20270102-211255-u-096e3ff7-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-211255-u-096e3ff7-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
