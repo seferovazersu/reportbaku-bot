@@ -12501,9 +12501,11 @@
    43622403,
    43622404,
    43622405,
-   43622406
+   43622406,
+   43622407,
+   43622408
   ],
-  "created": "2027-01-02T09:07:34.095240+00:00"
+  "created": "2027-01-02T09:08:09.499713+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17966,7 +17968,7 @@
   "id": "20270102-130641-u-ca607218",
   "kind": "news",
   "created": "2027-01-02T09:06:41.399265+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇮🇷⚡️ SEPAH-ın baş komandanı, general-mayor Əhməd Vahidi:\n\n💬 “Müharibənin dayandırılması üçün çarəsiz yalvarışlarınızı bir daha eşidəcəyik. Lakin Uca Allaha olan inamımızla müharibənin nə vaxt başa çatacağını yalnız İran xalqı müəyyən edəcək”.",
   "media": [
@@ -18001,6 +18003,35 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
+ },
+ {
+  "id": "20270102-130808-u-3e68e81b",
+  "kind": "news",
+  "created": "2027-01-02T09:08:08.606346+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "⚠️ İran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib\n\nBAEA İranın Fordo nüvə obyektinə hava və raket zərbələrinin endirilməsi barədə rəsmi məlumat aldığını açıqlayıb.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImgms4vnQqGhx42kEx_TQWVjIQY6UJAAJEJ2sbxcTJSaR_015ztfGNAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "⚠️ İran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bild",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "⚠️ İran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib\n\nBAEA İranın Fordo nüvə o",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
