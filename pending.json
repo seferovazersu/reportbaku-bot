@@ -12526,9 +12526,10 @@
    43622430,
    43622431,
    43622432,
-   43622433
+   43622433,
+   43622434
   ],
-  "created": "2027-01-02T10:08:31.752697+00:00"
+  "created": "2027-01-02T10:24:53.523570+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18418,5 +18419,32 @@
   "published_at": "2027-01-02T10:08:18.710918+00:00",
   "instagram_id": "18112263335527882",
   "permalink": ""
+ },
+ {
+  "id": "20270102-142453-u-d2d89bb7",
+  "kind": "news",
+  "created": "2027-01-02T10:24:53.523377+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImnGs40FcCwMhqPh2_aFP0piOtgMSEAAKWqwACxcTJSUX7VgnQU2hZPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
