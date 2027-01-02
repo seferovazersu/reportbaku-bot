@@ -407,7 +407,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 134,
+  "count": 135,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12495,9 +12495,10 @@
    43622397,
    43622398,
    43622399,
-   43622400
+   43622400,
+   43622401
   ],
-  "created": "2027-01-02T08:22:58.150010+00:00"
+  "created": "2027-01-02T08:51:37.538380+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17891,7 +17892,7 @@
  },
  {
   "created": "2027-01-02T08:24:04.713586+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda siqaretlər bahalaşıb",
   "summary": "“Qafqazinfo” xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir. Pərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.",
@@ -17900,7 +17901,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Azərbaycanda siqaretlər bahalaşıb\n\n“Qafqazinfo”  xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir.\n\nPərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.\n\nQeyd edək ki, Azərbaycanda siqaretlərin qiymətində bundan əvvəl sonuncu ümumi artım 2026-cı il yanvarın əvvəlində qeydə alınıb. \n\nHəmin vaxt siqaretlərin qiyməti marka və çeşidindən asılı olaraq orta hesabla 20-40 qəpik artmışdı.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
+  "caption": "Azərbaycanda siqaretlər bahalaşıb\n\n“Qafqazinfo”  xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir.\n\nPərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.\n\nQeyd edək ki, Azərbaycanda siqaretlərin qiymətində bundan əvvəl sonuncu ümumi artım 2026-cı il yanvarın əvvəlində qeydə alınıb. \n\nHəmin vaxt siqaretlərin qiyməti marka və çeşidindən asılı olaraq orta hesabla 20-40 qəpik artmışdı.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1133\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #iqtisadiyyat",
   "tg_caption": "Azərbaycanda siqaretlər bahalaşıb.\n\n“Qafqazinfo”  xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir.\n\nPərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.\n\nQeyd edək ki, Azərbaycanda siqaretlərin qiymətində bundan əvvəl sonuncu ümumi artım 2026-cı il yanvarın əvvəlində qeydə alınıb. \n\nHəmin vaxt siqaretlərin qiyməti marka və çeşidindən asılı olaraq orta hesabla 20-40 qəpik artmışdı.",
   "custom_source": "",
   "show_source": false,
@@ -17921,7 +17922,11 @@
    }
   ],
   "cover": "20270102-122140-u-fee6d1d4-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1133",
+  "published_at": "2027-01-02T08:51:35.402927+00:00",
+  "instagram_id": "18142163968678694",
+  "permalink": "https://www.instagram.com/reel/Dhr_SQwBT2O/"
  },
  {
   "created": "2027-01-02T08:24:04.713586+00:00",
@@ -17944,8 +17949,9 @@
   "src_name": "",
   "id": "20270102-122140-u-fee6d1d4-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-122140-u-fee6d1d4-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
