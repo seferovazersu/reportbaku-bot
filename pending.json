@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 126,
+  "count": 127,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12419,9 +12419,10 @@
    43622322,
    43622323,
    43622324,
-   43622325
+   43622325,
+   43622326
   ],
-  "created": "2027-01-02T06:42:56.862344+00:00"
+  "created": "2027-01-02T06:43:48.782811+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16908,7 +16909,7 @@
  },
  {
   "created": "2027-01-02T06:40:59.466987+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
   "summary": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
@@ -16917,7 +16918,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
+  "caption": "İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1120\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə",
   "tg_caption": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
   "custom_source": "",
   "show_source": false,
@@ -16938,7 +16939,11 @@
    }
   ],
   "cover": "20270102-103715-u-d44efd86-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1120",
+  "published_at": "2027-01-02T06:43:46.723651+00:00",
+  "instagram_id": "17898189360620705",
+  "permalink": "https://www.instagram.com/reel/DhrwpdrCKK6/"
  },
  {
   "created": "2027-01-02T06:40:59.466987+00:00",
