@@ -18610,7 +18610,7 @@
  },
  {
   "created": "2027-01-02T10:31:43.049459+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub",
   "summary": "ABŞ və İsrail aviasiyasının Təbrizdəki yaşayış binasına endirdiyi zərbə nəticəsində ən azı üç nəfər həlak olub.",
@@ -18639,7 +18639,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-142831-u-83ff9e9b-r.jpg"
+  "cover": "20270102-142831-u-83ff9e9b-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T10:31:43.049459+00:00",
