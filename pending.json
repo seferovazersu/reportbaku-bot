@@ -12087,7 +12087,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621969,
    43621970,
    43621971,
    43621972,
@@ -12586,9 +12585,10 @@
    43622516,
    43622517,
    43622518,
-   43622519
+   43622519,
+   43622520
   ],
-  "created": "2027-01-02T11:31:49.962600+00:00"
+  "created": "2027-01-02T13:55:45.801859+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19421,7 +19421,7 @@
  {
   "id": "meta-limit",
   "kind": "meta",
-  "status": "waiting",
+  "status": "done",
   "created": "2027-01-02T11:17:09.393704+00:00"
  },
  {
@@ -19636,5 +19636,32 @@
   "image": "posts/20270102-152712-u-b7d9b24d-r-st.jpg",
   "story_preview_sent": true,
   "with_source": false
+ },
+ {
+  "id": "20270102-175545-u-8b84d87f",
+  "kind": "news",
+  "created": "2027-01-02T13:55:45.801707+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIm-Gs5AZcWp_HUeo5ukFX-diPEGZuWAAK4rQACxcTJSUGLiKqy-YQMPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🚨Bağdad və Ər-Riyadda ABŞ səfirliklərinə PUA hücumu oldu.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
