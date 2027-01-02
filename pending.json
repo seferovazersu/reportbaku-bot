@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622028,
    43622029,
    43622030,
    43622031,
@@ -12584,9 +12583,10 @@
    43622551,
    43622552,
    43622553,
-   43622554
+   43622554,
+   43622555
   ],
-  "created": "2027-01-02T15:10:58.155124+00:00"
+  "created": "2027-01-02T15:11:11.348240+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20098,7 +20098,7 @@
   "id": "20270102-190753-u-fe1d73e3",
   "kind": "news",
   "created": "2027-01-02T15:07:53.246398+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🔥 Xırdalanda yaşayış binasında yanğın: 23 sakin təxliyə edildi\n\nAbşeronun Xırdalan şəhərində 12 mərtəbəli binanın elektrik şaxtasında yanğın baş verib.\n\n🚒 Yanğın qısa müddətdə söndürülüb. 5-i azyaşlı olmaqla 23 sakin təxliyə edilib.\n\n⚠️ Xəsarət alan olmayıb.",
   "media": [
@@ -20135,6 +20135,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
