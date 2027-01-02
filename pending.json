@@ -12411,9 +12411,11 @@
    43622314,
    43622315,
    43622316,
-   43622317
+   43622317,
+   43622318,
+   43622319
   ],
-  "created": "2027-01-02T06:38:28.351336+00:00"
+  "created": "2027-01-02T06:39:43.035512+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16752,7 +16754,7 @@
   "id": "20270102-103715-u-d44efd86",
   "kind": "news",
   "created": "2027-01-02T06:37:15.402177+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🔥 İranda Urmiya ilə Təbrizi birləşdirən Şəhid Kələntəri körpüsü dağıdılıb",
   "media": [
@@ -16789,11 +16791,15 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2027-01-02T06:38:33.921388+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
   "summary": "KİV: İran Ərbildəki ABŞ bazasına dronlarla zərbə endirib",
@@ -16822,7 +16828,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-103534-u-280d26d8-r.jpg"
+  "cover": "20270102-103534-u-280d26d8-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T06:38:33.921388+00:00",
@@ -16848,5 +16855,32 @@
   "status": "pending",
   "image": "posts/20270102-103534-u-280d26d8-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-103942-u-a17e89fc",
+  "kind": "news",
+  "created": "2027-01-02T06:39:42.021856+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImMGs4m2OB8GKaPjbXmDRSYdzwyuAgAAIsKmsbxcTBSR9EdfU4n7kpAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
