@@ -12325,9 +12325,11 @@
    43622222,
    43622223,
    43622224,
-   43622225
+   43622225,
+   43622226,
+   43622227
   ],
-  "created": "2027-01-02T05:29:09.528367+00:00"
+  "created": "2027-01-02T05:29:32.399484+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15657,20 +15659,24 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9693,
+  "card_id": 9698,
   "manual_card_ids": [
    9692,
-   9693
+   9693,
+   9698
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "f1814fa5453bb9043fa7a1d283259fcf9cdf8b21168124d099ff28e7ca5b710f",
+  "manual_card_phase": "format",
+  "manual_card_key": "eb1455bf5bb5e1a34c460736f484e773aa0a4b6618595f18e7abbd1de893b88a",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  },
  {
   "created": "2027-01-02T05:29:13.858976+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub",
   "summary": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin zərbələri nəticəsində həlak olub. Hadisə zamanı onun ailə üzvləri də dünyasını dəyişib.",
@@ -15690,7 +15696,8 @@
   "src_name": "",
   "id": "20270102-092718-u-433b158e-p",
   "kind": "post",
-  "image": "posts/20270102-092718-u-433b158e-p.jpg"
+  "image": "posts/20270102-092718-u-433b158e-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T05:29:13.858976+00:00",
@@ -15715,5 +15722,32 @@
   "id": "20270102-092718-u-433b158e-s",
   "kind": "story",
   "image": "posts/20270102-092718-u-433b158e-s.jpg"
+ },
+ {
+  "id": "20270102-092931-u-6652ef4c",
+  "kind": "news",
+  "created": "2027-01-02T05:29:31.131452+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIl3ms4iyVrstvqCy7i0v2jZF9ybo1gAALWtQACxcTBSaZpRATGL2m5PQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
