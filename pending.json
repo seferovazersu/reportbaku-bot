@@ -20822,7 +20822,7 @@
  },
  {
   "created": "2027-01-02T17:14:54.967554+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "CƏMİYYƏT",
   "headline": "Azərbaycanda partlayışlarla bağlı yayılan məlumatlara diqqət",
   "summary": "ABŞ və İsrailin İrandakı əməliyyatları fonunda Azərbaycanda partlayışların olması barədə xəbərlər yayılır. Bu məlumatların əhali arasında təşviş yaratmaq məqsədi daşıdığı bildirilir.",
@@ -20851,7 +20851,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-211255-u-096e3ff7-r.jpg"
+  "cover": "20270102-211255-u-096e3ff7-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T17:14:54.967554+00:00",
