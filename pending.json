@@ -12458,9 +12458,10 @@
    43622362,
    43622363,
    43622364,
-   43622365
+   43622365,
+   43622366
   ],
-  "created": "2027-01-02T07:50:30.540658+00:00"
+  "created": "2027-01-02T07:50:43.528398+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17358,7 +17359,7 @@
   "id": "20270102-114836-u-f2a7cc78",
   "kind": "news",
   "created": "2027-01-02T07:48:36.508369+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Bu gecə Ukrayna Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib.\n\nZavodda partlayıcı maddələrin hazırlanmasında istifadə olunan ammonium nitrat istehsal edilir.",
   "media": [
@@ -17393,6 +17394,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
