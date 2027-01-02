@@ -17891,7 +17891,7 @@
  },
  {
   "created": "2027-01-02T08:24:04.713586+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "İQTİSADİYYAT",
   "headline": "Azərbaycanda siqaretlər bahalaşıb",
   "summary": "“Qafqazinfo” xəbər verir ki, bu gündən bütün siqaret markalarının bir qutusunun qiymətində 10 qəpik artım müşahidə edilir. Pərakəndə satışla məşğul olan məntəqələrdən bildirilib ki, qiymət distribütör fimalar tərəfindən artırılıb və daşıma xərclərinin artımı ilə izah edilir.",
@@ -17920,7 +17920,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-122140-u-fee6d1d4-r.jpg"
+  "cover": "20270102-122140-u-fee6d1d4-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T08:24:04.713586+00:00",
