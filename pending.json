@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 139,
+  "count": 140,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12532,9 +12532,10 @@
    43622436,
    43622437,
    43622438,
-   43622439
+   43622439,
+   43622440
   ],
-  "created": "2027-01-02T10:28:31.758787+00:00"
+  "created": "2027-01-02T10:29:15.523068+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18482,7 +18483,7 @@
  },
  {
   "created": "2027-01-02T10:27:00.971411+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub",
   "summary": "Paytaxtda qarın təsirini metroda davam etdirən azyaşlıların videogörüntüləri sosial şəbəkələrdə maraqla qarşılanıb. Həmin anlar izləyicilərin diqqətini çəkib.",
@@ -18491,7 +18492,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub\n\nPaytaxtda qardan qalxan əyləncə abu-havasını metro stansiyasına daşıyan uşaqların görüntüləri maraq doğurub. Sosial şəbəkələrdə yayılan həmin kadrlar izləyicilərin diqqətini cəlb edərək müzakirələrə səbəb olub.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Metro #Qar #Uşaqlar",
+  "caption": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub\n\nPaytaxtda qardan qalxan əyləncə abu-havasını metro stansiyasına daşıyan uşaqların görüntüləri maraq doğurub. Sosial şəbəkələrdə yayılan həmin kadrlar izləyicilərin diqqətini cəlb edərək müzakirələrə səbəb olub.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1139\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #cəmiyyət #Metro #Qar #Uşaqlar",
   "tg_caption": "Paytaxtda qardan qalxan əyləncə abu-havasını metro stansiyasına daşıyan uşaqların görüntüləri maraq doğurub. Sosial şəbəkələrdə yayılan həmin kadrlar izləyicilərin diqqətini cəlb edərək müzakirələrə səbəb olub.",
   "custom_source": "",
   "show_source": false,
@@ -18512,7 +18513,11 @@
    }
   ],
   "cover": "20270102-142453-u-d2d89bb7-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1139",
+  "published_at": "2027-01-02T10:29:13.068675+00:00",
+  "instagram_id": "17982354423174547",
+  "permalink": "https://www.instagram.com/reel/DhsKdhTvll3/"
  },
  {
   "created": "2027-01-02T10:27:00.971411+00:00",
@@ -18535,9 +18540,10 @@
   "src_name": "",
   "id": "20270102-142453-u-d2d89bb7-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-142453-u-d2d89bb7-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  },
  {
   "id": "20270102-142831-u-83ff9e9b",
