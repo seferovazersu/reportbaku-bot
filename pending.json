@@ -12362,9 +12362,10 @@
    43622261,
    43622262,
    43622263,
-   43622264
+   43622264,
+   43622265
   ],
-  "created": "2027-01-02T05:41:44.056016+00:00"
+  "created": "2027-01-02T05:41:53.496656+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16079,7 +16080,7 @@
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib",
   "summary": "İran Yaxın Şərqdəki ABŞ aviabazalarına hücum edib.",
@@ -16108,7 +16109,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-093450-u-1d820be5-r.jpg"
+  "cover": "20270102-093450-u-1d820be5-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
@@ -16131,9 +16133,12 @@
   "src_name": "",
   "id": "20270102-093450-u-1d820be5-r-st",
   "kind": "story",
-  "status": "publishing",
+  "status": "published",
   "image": "posts/20270102-093450-u-1d820be5-r-st.jpg",
   "story_preview_sent": true,
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T05:41:53.193452+00:00",
+  "instagram_id": "18175888807489880",
+  "permalink": ""
  }
 ]
