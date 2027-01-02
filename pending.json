@@ -12448,9 +12448,10 @@
    43622351,
    43622352,
    43622353,
-   43622354
+   43622354,
+   43622355
   ],
-  "created": "2027-01-02T07:46:00.456029+00:00"
+  "created": "2027-01-02T07:46:09.918933+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17318,7 +17319,7 @@
  },
  {
   "created": "2027-01-02T07:40:26.263767+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "summary": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
@@ -17339,6 +17340,9 @@
   "id": "20270102-113625-u-3aef1592-s",
   "kind": "story",
   "image": "posts/20270102-113625-u-3aef1592-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T07:46:09.516562+00:00",
+  "instagram_id": "18087774593727277",
+  "permalink": ""
  }
 ]
