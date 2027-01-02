@@ -20081,8 +20081,9 @@
   "src_name": "",
   "id": "20270102-184720-u-c62f0935-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-184720-u-c62f0935-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
