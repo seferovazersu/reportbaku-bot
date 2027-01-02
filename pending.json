@@ -19211,13 +19211,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false,
-  "card_id": 9941,
+  "card_sent": true,
+  "card_id": 9942,
   "manual_card_ids": [
-   9941
+   9941,
+   9942
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "d052a92941bb7a198bf14c22406fcc1cf664ebada302645642da3fcd173edc89",
+  "manual_card_phase": "mode",
+  "manual_card_key": "c58274488a264f963abd084f3694cb20ebcb5c942144c2c92f1dab0deb5d542c",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false
