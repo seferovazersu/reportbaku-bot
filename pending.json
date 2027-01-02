@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 154,
+  "count": 155,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622081,
    43622082,
    43622083,
    43622084,
@@ -12584,9 +12583,10 @@
    43622590,
    43622591,
    43622592,
-   43622593
+   43622593,
+   43622594
   ],
-  "created": "2027-01-02T17:08:48.490248+00:00"
+  "created": "2027-01-02T17:11:26.588880+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20702,7 +20702,7 @@
  },
  {
   "created": "2027-01-02T17:08:59.515842+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb",
   "summary": "Müharibə səbəbindən yüzlərlə reysin ləğvi və təxirə salınması Dubay Beynəlxalq Hava Limanında sıxlığa səbəb olub. Aeroportda sərnişin axını fonunda qarışıqlıq müşahidə edilir.",
@@ -20711,7 +20711,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb\n\nDavam edən müharibə səbəbindən yüzlərlə uçuşun ləğv edilməsi və ya təxirə salınması fonunda Dubay Beynəlxalq Hava Limanında sıxlıq və qarışıqlıq qeydə alınıb.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Dubay #HavaLimanı #Reys #Müharibə",
+  "caption": "Dubay Beynəlxalq Hava Limanında sərnişin sıxlığı və qarışıqlıq yaranıb\n\nDavam edən müharibə səbəbindən yüzlərlə uçuşun ləğv edilməsi və ya təxirə salınması fonunda Dubay Beynəlxalq Hava Limanında sıxlıq və qarışıqlıq qeydə alınıb.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1156\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #hadisə #Dubay #HavaLimanı #Reys #Müharibə",
   "tg_caption": "Davam edən müharibə səbəbindən yüzlərlə uçuşun ləğv edilməsi və ya təxirə salınması fonunda Dubay Beynəlxalq Hava Limanında sıxlıq və qarışıqlıq qeydə alınıb.",
   "custom_source": "",
   "show_source": false,
@@ -20732,7 +20732,11 @@
    }
   ],
   "cover": "20270102-210733-u-626bf4e6-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1156",
+  "published_at": "2027-01-02T17:11:18.802105+00:00",
+  "instagram_id": "17931205800451370",
+  "permalink": "https://www.instagram.com/reel/Dhs4egiNEaG/"
  },
  {
   "created": "2027-01-02T17:08:59.515842+00:00",
@@ -20755,8 +20759,9 @@
   "src_name": "",
   "id": "20270102-210733-u-626bf4e6-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-210733-u-626bf4e6-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
