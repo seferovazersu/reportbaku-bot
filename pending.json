@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 157,
+  "count": 158,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622105,
    43622106,
    43622109,
    43622110,
@@ -12584,9 +12583,10 @@
    43622614,
    43622615,
    43622616,
-   43622617
+   43622617,
+   43622618
   ],
-  "created": "2027-01-02T17:26:05.084829+00:00"
+  "created": "2027-01-02T17:29:20.003280+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -21055,7 +21055,7 @@
  },
  {
   "created": "2027-01-02T17:26:33.715392+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Yair Lapid İranın qlobal təhlükə yaratdığını bildirib",
   "summary": "İsrailin xarici işlər naziri Yair Lapid İran məsələsinin qlobal xarakter daşıdığını bildirib. O, nüvə, kimyəvi və ya bioloji silahlanmanın bütün dünya üçün təhlükə töratdiyini qeyd edib.",
@@ -21064,7 +21064,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Yair Lapid İranın qlobal təhlükə yaratdığını bildirib\n\nİsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib. O, dünyadakı dostlarına xatırlatmaq istədiyini bildirərək qeyd edib: \"Dünyadakı dostlarımıza xatırlatmaq istəyirəm ki, nüvə, kimyəvi və ya bioloji silahlarla silahlanmış İran bütün dünya üçün təhlükə yaradır.\" Nazir həmçinin vurğulayıb ki, bu, təkcə İsrailin və ya Amerikanın problemi deyil, əksinə, qlobal problemdir.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #İran #YairLapid #Dünya",
+  "caption": "Yair Lapid İranın qlobal təhlükə yaratdığını bildirib\n\nİsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib. O, dünyadakı dostlarına xatırlatmaq istədiyini bildirərək qeyd edib: \"Dünyadakı dostlarımıza xatırlatmaq istəyirəm ki, nüvə, kimyəvi və ya bioloji silahlarla silahlanmış İran bütün dünya üçün təhlükə yaradır.\" Nazir həmçinin vurğulayıb ki, bu, təkcə İsrailin və ya Amerikanın problemi deyil, əksinə, qlobal problemdir.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1159\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İsrail #İran #YairLapid #Dünya",
   "tg_caption": "İsrailin xarici işlər naziri Yair Lapid İranla bağlı açıqlama verib. O, dünyadakı dostlarına xatırlatmaq istədiyini bildirərək qeyd edib: \"Dünyadakı dostlarımıza xatırlatmaq istəyirəm ki, nüvə, kimyəvi və ya bioloji silahlarla silahlanmış İran bütün dünya üçün təhlükə yaradır.\" Nazir həmçinin vurğulayıb ki, bu, təkcə İsrailin və ya Amerikanın problemi deyil, əksinə, qlobal problemdir.",
   "custom_source": "",
   "show_source": false,
@@ -21085,7 +21085,11 @@
    }
   ],
   "cover": "20270102-212507-u-55f45974-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1159",
+  "published_at": "2027-01-02T17:29:17.351275+00:00",
+  "instagram_id": "18028774061959382",
+  "permalink": "https://www.instagram.com/reel/Dhs6h4yRj3P/"
  },
  {
   "created": "2027-01-02T17:26:33.715392+00:00",
