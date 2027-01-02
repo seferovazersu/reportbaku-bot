@@ -15894,7 +15894,14 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9710,
+  "manual_card_ids": [
+   9710
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "7912a371b7330c6589316ed729400fc15ddf0d085d6cf7881c90239cfae2bfdf",
+  "acc_asked": true
  },
  {
   "id": "20270102-093451-u-c12e9440",
@@ -15921,6 +15928,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9711,
+  "manual_card_ids": [
+   9711
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "8526efbc79b0091f895d89dc873c0272baf41e9d9a835ee32a5cd5839147d8e6",
+  "acc_asked": true
  }
 ]
