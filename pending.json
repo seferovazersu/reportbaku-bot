@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621940,
    43621943,
    43621944,
    43621945,
@@ -12584,9 +12583,10 @@
    43622497,
    43622498,
    43622499,
-   43622500
+   43622500,
+   43622501
   ],
-  "created": "2027-01-02T11:15:32.665713+00:00"
+  "created": "2027-01-02T11:17:01.098903+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19355,7 +19355,7 @@
  },
  {
   "created": "2027-01-02T11:15:49.850936+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "HADİSƏ",
   "headline": "Əl-Furat» telekanalının operatorunun sözügedən bölgədə yerləşən hüseyniyyəni hədəf alan növbəti hücum zamanı səhər saatlarında çəkiliş həyata keçirərkən həlak olduğu bildirilir",
   "summary": "«Əl-Furat» telekanalının operatorunun sözügedən bölgədə yerləşən hüseyniyyəni hədəf alan növbəti hücum zamanı səhər saatlarında çəkiliş həyata keçirərkən həlak olduğu bildirilir.",
@@ -19385,7 +19385,10 @@
    }
   ],
   "cover": "20270102-150946-u-835e5bd7-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1146",
+  "published_via": "telegram",
+  "published_at": "2027-01-02T11:17:00.775752+00:00"
  },
  {
   "created": "2027-01-02T11:15:49.850936+00:00",
@@ -19408,8 +19411,9 @@
   "src_name": "",
   "id": "20270102-150946-u-835e5bd7-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-150946-u-835e5bd7-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
