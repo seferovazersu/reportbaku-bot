@@ -12510,9 +12510,10 @@
    43622414,
    43622415,
    43622416,
-   43622417
+   43622417,
+   43622418
   ],
-  "created": "2027-01-02T09:10:24.956466+00:00"
+  "created": "2027-01-02T09:23:21.486496+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18183,5 +18184,32 @@
   "published_at": "2027-01-02T09:09:58.578892+00:00",
   "instagram_id": "18234121309335534",
   "permalink": ""
+ },
+ {
+  "id": "20270102-132321-u-e68efdc6",
+  "kind": "news",
+  "created": "2027-01-02T09:23:21.486394+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImjGs4wcPsIKXWtQV-xrOq15zCNZl6AAL2qgACxcTJSS2UqaKmx0aUPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Kərbəlada hava hücumu nəticəsində canlı yayım zamanı iraqlı jurnalist yaralanıb.",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
