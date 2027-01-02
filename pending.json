@@ -12506,9 +12506,10 @@
    43622410,
    43622411,
    43622412,
-   43622413
+   43622413,
+   43622414
   ],
-  "created": "2027-01-02T09:09:13.076181+00:00"
+  "created": "2027-01-02T09:09:26.687827+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18020,7 +18021,7 @@
   "id": "20270102-130808-u-3e68e81b",
   "kind": "news",
   "created": "2027-01-02T09:08:08.606346+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚠️ İran Fordo nüvə obyektinin vurulduğunu Beynəlxalq Atom Enerjisi Agentliyinə rəsmən bildirib\n\nBAEA İranın Fordo nüvə obyektinə hava və raket zərbələrinin endirilməsi barədə rəsmi məlumat aldığını açıqlayıb.",
   "media": [
@@ -18055,7 +18056,9 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  },
  {
   "created": "2027-01-02T09:08:16.817799+00:00",
