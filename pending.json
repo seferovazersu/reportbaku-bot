@@ -12440,9 +12440,13 @@
    43622343,
    43622344,
    43622345,
-   43622346
+   43622346,
+   43622347,
+   43622348,
+   43622349,
+   43622350
   ],
-  "created": "2027-01-02T07:34:47.354850+00:00"
+  "created": "2027-01-02T07:36:27.466259+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17212,5 +17216,47 @@
   "published_at": "2027-01-02T07:32:39.767584+00:00",
   "instagram_id": "18123491675044387",
   "permalink": ""
+ },
+ {
+  "id": "20270102-113625-u-3aef1592",
+  "kind": "news",
+  "created": "2027-01-02T07:36:25.879105+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImTGs4qPX7wF0QxqP-8XohD1szCkM1AAILqgACxcTJSZ44m6wTfDhTPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAImTWs4qPV9jomrYyg89lhcwUfTbDARAAIMqgACxcTJSbpIwOEFTVsFPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAImTms4qPVlJprlAAFW3abqHKSKIg8HQAACDaoAAsXEyUmiGdeA0m50Uj0E",
+    "type": "video"
+   },
+   {
+    "file_id": "BAACAgIAAxkBAAImT2s4qPUXeN1G0NLuaLEOU2bRZZFBAAIOqgACxcTJSQb1ZbWBRJLTPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14391003051428258"
+  ],
+  "card_sent": false
  }
 ]
