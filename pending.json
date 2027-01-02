@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622054,
    43622055,
    43622056,
    43622057,
@@ -12584,9 +12583,10 @@
    43622574,
    43622575,
    43622576,
-   43622577
+   43622577,
+   43622578
   ],
-  "created": "2027-01-02T16:28:03.135849+00:00"
+  "created": "2027-01-02T16:30:02.703004+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20429,7 +20429,7 @@
   "id": "20270102-202410-u-377ee785",
   "kind": "news",
   "created": "2027-01-02T16:24:10.506418+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "📢📢📢Ağ Ev İrana qarşı əməliyyatın nə vaxt bitəcəyini açıqladı\n\n🗣Ağ Evin mətbuat katibi Mayk Uolts bildirib ki, ABŞ-ın İrana qarşı hərbi əməliyyatı qarşıya qoyulan vəzifələr yerinə yetirilənədək davam edəcək. \n\nOnun sözlərinə görə, əməliyyatın başa çatma vaxtı vəziyyətin gedişatından asılı olacaq və yekun qərarı Donald Tramp verəcək.",
   "media": [
@@ -20464,6 +20464,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
