@@ -12371,9 +12371,13 @@
    43622272,
    43622273,
    43622274,
-   43622275
+   43622275,
+   43622276,
+   43622277,
+   43622278,
+   43622279
   ],
-  "created": "2027-01-02T05:58:20.263638+00:00"
+  "created": "2027-01-02T05:58:36.185274+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16052,7 +16056,7 @@
   "id": "20270102-094011-u-47394ba7",
   "kind": "news",
   "created": "2027-01-02T05:40:11.346238+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "🇮🇷 Tehran küçələrindən görüntülər\n\nİranın paytaxtı Tehranın küçələrində lentə alınan görüntülər.",
   "media": [
@@ -16089,7 +16093,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2027-01-02T05:40:43.287315+00:00",
@@ -16214,5 +16222,43 @@
   "published_at": "2027-01-02T05:46:20.177774+00:00",
   "instagram_id": "18139645432677083",
   "permalink": ""
+ },
+ {
+  "id": "20270102-095834-u-1d9e10bd",
+  "kind": "news",
+  "created": "2027-01-02T05:58:34.217343+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImBWs4kf_s3MuYkFdmfYopFxb2M1ihAAL1tQACxcTBSWWeuctulJsoPQQ",
+    "type": "video"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAImBms4kf9hwhicAAFejsXr8FLMRARZHQACHCprG8XEwUmYhZrewOWbsAEAAwIAA3gAAz0E",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAImB2s4kf9G_kukeK5LyaqH2DHVBN5XAAIdKmsbxcTBSSCToEqxR-H1AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14390956029343714"
+  ],
+  "card_sent": false
  }
 ]
