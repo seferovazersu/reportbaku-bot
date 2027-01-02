@@ -12420,9 +12420,14 @@
    43622323,
    43622324,
    43622325,
-   43622326
+   43622326,
+   43622327,
+   43622328,
+   43622329,
+   43622330,
+   43622331
   ],
-  "created": "2027-01-02T06:43:48.782811+00:00"
+  "created": "2027-01-02T06:44:03.001554+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16874,7 +16879,7 @@
   "id": "20270102-103942-u-a17e89fc",
   "kind": "news",
   "created": "2027-01-02T06:39:42.021856+00:00",
-  "status": "awaiting_media",
+  "status": "reading_media",
   "custom": true,
   "raw_text": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
   "media": [
@@ -16895,7 +16900,7 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": true,
+  "card_sent": false,
   "card_id": 9785,
   "manual_card_ids": [
    9781,
@@ -16905,7 +16910,8 @@
   "manual_card_key": "dbaf26a0278421481826319a1f119c4b98d720c7b51da522fe6798e8e433ba4e",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "text_mode": "ocr"
  },
  {
   "created": "2027-01-02T06:40:59.466987+00:00",
