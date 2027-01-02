@@ -20941,7 +20941,7 @@
  },
  {
   "created": "2027-01-02T17:21:00.017709+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "YOL",
   "headline": "AZAL regiondakı vəziyyətlə əlaqədar bir sıra reysləri təxirə salıb",
   "summary": "Azərbaycan Hava Yolları regionda mövcud vəziyyət səbəbindən yanvarın 2-nə nəzərdə tutulan bəzi yerli və beynəlxalq uçuşları ləğv edib. Qərar sərnişinlərin təhlükəsizliyini təmin etmək üçün verilib.",
@@ -20970,7 +20970,8 @@
     "type": "photo"
    }
   ],
-  "cover": "20270102-211942-u-6bd17fc0-r.jpg"
+  "cover": "20270102-211942-u-6bd17fc0-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T17:21:00.017709+00:00",
