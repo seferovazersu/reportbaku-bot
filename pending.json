@@ -12446,9 +12446,10 @@
    43622349,
    43622350,
    43622351,
-   43622352
+   43622352,
+   43622353
   ],
-  "created": "2027-01-02T07:39:25.454439+00:00"
+  "created": "2027-01-02T07:40:17.164790+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17223,7 +17224,7 @@
   "id": "20270102-113625-u-3aef1592",
   "kind": "news",
   "created": "2027-01-02T07:36:25.879105+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Ərbildə ABŞ-nin hərbi bazasına raket zərbəsi endirilib",
   "media": [
@@ -17273,6 +17274,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
