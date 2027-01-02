@@ -12531,9 +12531,10 @@
    43622435,
    43622436,
    43622437,
-   43622438
+   43622438,
+   43622439
   ],
-  "created": "2027-01-02T10:26:55.472572+00:00"
+  "created": "2027-01-02T10:28:31.758787+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18481,7 +18482,7 @@
  },
  {
   "created": "2027-01-02T10:27:00.971411+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "CƏMİYYƏT",
   "headline": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub",
   "summary": "Paytaxtda qarın təsirini metroda davam etdirən azyaşlıların videogörüntüləri sosial şəbəkələrdə maraqla qarşılanıb. Həmin anlar izləyicilərin diqqətini çəkib.",
@@ -18510,7 +18511,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-142453-u-d2d89bb7-r.jpg"
+  "cover": "20270102-142453-u-d2d89bb7-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T10:27:00.971411+00:00",
@@ -18536,5 +18538,32 @@
   "status": "pending",
   "image": "posts/20270102-142453-u-d2d89bb7-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-142831-u-83ff9e9b",
+  "kind": "news",
+  "created": "2027-01-02T10:28:31.758614+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyasının Təbrizdə yaşayış binasına endirdiyi zərbə nəticəsində ən azı üç nəfər həlak olub.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImoWs40PmvO-dlPiSrxWbr-6AbZ-8IAAKhqwACxcTJSYZrb_0eNAsvPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyasının Təbr",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyasının Təbrizdə yaşayış binasına endirdiy",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
