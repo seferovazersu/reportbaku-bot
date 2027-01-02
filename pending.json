@@ -16234,21 +16234,24 @@
   "id": "20270102-095834-u-1d9e10bd",
   "kind": "news",
   "created": "2027-01-02T05:58:34.217343+00:00",
-  "status": "reading_media",
+  "status": "awaiting_media",
   "custom": true,
   "raw_text": "",
   "media": [
    {
     "file_id": "BAACAgIAAxkBAAImBWs4kf_s3MuYkFdmfYopFxb2M1ihAAL1tQACxcTBSWWeuctulJsoPQQ",
-    "type": "video"
+    "type": "video",
+    "file": "incoming/20270102-095834-u-1d9e10bd/1.mp4"
    },
    {
     "file_id": "AgACAgIAAxkBAAImBms4kf9hwhicAAFejsXr8FLMRARZHQACHCprG8XEwUmYhZrewOWbsAEAAwIAA3gAAz0E",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20270102-095834-u-1d9e10bd/2.jpg"
    },
    {
     "file_id": "AgACAgIAAxkBAAImB2s4kf9G_kukeK5LyaqH2DHVBN5XAAIdKmsbxcTBSSCToEqxR-H1AQADAgADeQADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20270102-095834-u-1d9e10bd/3.jpg"
    }
   ],
   "category": "CƏMİYYƏT",
@@ -16266,7 +16269,7 @@
   "groups": [
    "14390956029343714"
   ],
-  "card_sent": false,
+  "card_sent": true,
   "card_id": 9740,
   "manual_card_ids": [
    9736,
@@ -16276,8 +16279,7 @@
   "manual_card_key": "77a27b063e12605327ecf9fdc8019d1c8ba0ca92c7f3309a0e167c67311617cd",
   "acc_asked": true,
   "account": "bz",
-  "dual_accounts": false,
-  "text_mode": "ocr"
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T05:58:42.637763+00:00",
