@@ -17675,7 +17675,7 @@
  },
  {
   "created": "2027-01-02T08:08:07.424853+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrail İrana qarşı zərbələri davam etdirməyi planlaşdırır",
   "summary": "ABŞ və İsrail yaxın 24 saat ərzində İrana hücumları davam etdirməyi nəzərdə tutur. Hazırkı səylər İranın raket potensialını zəiflətməyə və havada üstünlük qazanmağa yönəlib.",
@@ -17695,6 +17695,7 @@
   "src_name": "",
   "id": "20270102-120442-u-b5e5cb79-s",
   "kind": "story",
-  "image": "posts/20270102-120442-u-b5e5cb79-s.jpg"
+  "image": "posts/20270102-120442-u-b5e5cb79-s.jpg",
+  "with_source": false
  }
 ]
