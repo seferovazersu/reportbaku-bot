@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 124,
+  "count": 125,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12399,9 +12399,10 @@
    43622302,
    43622303,
    43622304,
-   43622305
+   43622305,
+   43622306
   ],
-  "created": "2027-01-02T06:31:54.550581+00:00"
+  "created": "2027-01-02T06:34:13.728611+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16625,7 +16626,7 @@
  },
  {
   "created": "2027-01-02T06:32:00.920892+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
   "summary": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
@@ -16634,7 +16635,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər",
+  "caption": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1118\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər",
   "tg_caption": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
   "custom_source": "",
   "show_source": false,
@@ -16655,7 +16656,11 @@
    }
   ],
   "cover": "20270102-102813-u-2d965315-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1118",
+  "published_at": "2027-01-02T06:34:10.875104+00:00",
+  "instagram_id": "18432299620159558",
+  "permalink": "https://www.instagram.com/reel/DhrvkIKgucE/"
  },
  {
   "created": "2027-01-02T06:32:00.920892+00:00",
@@ -16678,8 +16683,9 @@
   "src_name": "",
   "id": "20270102-102813-u-2d965315-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-102813-u-2d965315-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
