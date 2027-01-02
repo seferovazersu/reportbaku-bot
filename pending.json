@@ -12387,9 +12387,10 @@
    43622288,
    43622289,
    43622290,
-   43622291
+   43622291,
+   43622292
   ],
-  "created": "2027-01-02T06:06:14.728344+00:00"
+  "created": "2027-01-02T06:09:20.804137+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16460,5 +16461,32 @@
   "published_at": "2027-01-02T06:06:00.963135+00:00",
   "instagram_id": "17952164556367862",
   "permalink": ""
+ },
+ {
+  "id": "20270102-100920-u-94cde8df",
+  "kind": "news",
+  "created": "2027-01-02T06:09:20.804057+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImBWs4kf_s3MuYkFdmfYopFxb2M1ihAAL1tQACxcTBSWWeuctulJsoPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksi",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
