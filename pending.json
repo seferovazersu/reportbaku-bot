@@ -12319,9 +12319,10 @@
    43622216,
    43622217,
    43622218,
-   43622219
+   43622219,
+   43622220
   ],
-  "created": "2027-01-02T02:24:56.712882+00:00"
+  "created": "2027-01-02T05:27:18.401427+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15573,5 +15574,32 @@
   "published_at": "2027-01-01T22:42:21.252835+00:00",
   "instagram_id": "18215082814375430",
   "permalink": ""
+ },
+ {
+  "id": "20270102-092718-u-433b158e",
+  "kind": "news",
+  "created": "2027-01-02T05:27:18.401305+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin yeni hərbi zərbələri nəticəsində ailə üzvləri ilə birlikdə həlak olub.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAIl12s4ilz0-S8HLuzpkeBisdHR3WevAAILKmsbxcTBSbFlRKSO_037AQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "İranın ali rəhbərinin Ali Milli Təhlükəsizlik Şurasının katibliyindəki nümayəndəsi Səid Cəlili ABŞ və İsrailin yeni hərb",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
