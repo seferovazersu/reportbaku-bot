@@ -18734,7 +18734,7 @@
  },
  {
   "created": "2027-01-02T10:52:16.116984+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "Hacıqabulda avtomobil elektrik dirəyinə çırpılıb",
   "summary": "Hacıqabul rayonunda minik avtomobilinin dirəyə çırpılması nəticəsində sürücü ağır xəsarət alıb. Otuz doqquz yaşlı sürücü reanimasiya şöbəsinə yerləşdirilib.",
@@ -18754,7 +18754,8 @@
   "src_name": "Apa.az",
   "id": "20270102-144949-u-f8f460f9-p",
   "kind": "post",
-  "image": "posts/20270102-144949-u-f8f460f9-p.jpg"
+  "image": "posts/20270102-144949-u-f8f460f9-p.jpg",
+  "with_source": true
  },
  {
   "created": "2027-01-02T10:52:16.116984+00:00",
