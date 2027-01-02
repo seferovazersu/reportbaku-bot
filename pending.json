@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 140,
+  "count": 141,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12539,9 +12539,10 @@
    43622443,
    43622444,
    43622445,
-   43622446
+   43622446,
+   43622447
   ],
-  "created": "2027-01-02T10:31:38.439170+00:00"
+  "created": "2027-01-02T10:33:30.575162+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18610,7 +18611,7 @@
  },
  {
   "created": "2027-01-02T10:31:43.049459+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub",
   "summary": "ABŞ və İsrail aviasiyasının Təbrizdəki yaşayış binasına endirdiyi zərbə nəticəsində ən azı üç nəfər həlak olub.",
@@ -18619,7 +18620,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyası tərəfindən Təbriz şəhərində yaşayış binası hədəfə alınıb. Həyata keçirilən zərbə nəticəsində ən azı üç nəfər həyatını itirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #Təbriz #Hadisə",
+  "caption": "ABŞ və İsrail aviasiyası Təbrizdə yaşayış binasını vurub\n\nABŞ və İsrail aviasiyası tərəfindən Təbriz şəhərində yaşayış binası hədəfə alınıb. Həyata keçirilən zərbə nəticəsində ən azı üç nəfər həyatını itirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1140\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #Təbriz #Hadisə",
   "tg_caption": "ABŞ və İsrail aviasiyası tərəfindən Təbriz şəhərində yaşayış binası hədəfə alınıb. Həyata keçirilən zərbə nəticəsində ən azı üç nəfər həyatını itirib.",
   "custom_source": "",
   "show_source": false,
@@ -18640,7 +18641,11 @@
    }
   ],
   "cover": "20270102-142831-u-83ff9e9b-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1140",
+  "published_at": "2027-01-02T10:33:28.376869+00:00",
+  "instagram_id": "18124319198470017",
+  "permalink": "https://www.instagram.com/reel/DhsK8pfJsTJ/"
  },
  {
   "created": "2027-01-02T10:31:43.049459+00:00",
@@ -18663,8 +18668,9 @@
   "src_name": "",
   "id": "20270102-142831-u-83ff9e9b-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "publishing",
   "image": "posts/20270102-142831-u-83ff9e9b-r-st.jpg",
-  "story_preview_sent": true
+  "story_preview_sent": true,
+  "with_source": false
  }
 ]
