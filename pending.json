@@ -12507,9 +12507,10 @@
    43622411,
    43622412,
    43622413,
-   43622414
+   43622414,
+   43622415
   ],
-  "created": "2027-01-02T09:09:26.687827+00:00"
+  "created": "2027-01-02T09:09:59.020368+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18126,7 +18127,7 @@
  },
  {
   "created": "2027-01-02T09:09:31.765841+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib",
   "summary": "İran Fordo nüvə obyektinə hava və raket zərbələrinin endirildiyini Beynəlxalq Atom Enerjisi Agentliyinə rəsmən çatdırıb. BAEA bu barədə rəsmi məlumat aldığını açıqlayıb.",
@@ -18146,11 +18147,12 @@
   "src_name": "",
   "id": "20270102-130808-u-3e68e81b-p",
   "kind": "post",
-  "image": "posts/20270102-130808-u-3e68e81b-p.jpg"
+  "image": "posts/20270102-130808-u-3e68e81b-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T09:09:31.765841+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "İran Fordo nüvə obyektinin vurulduğunu BAEA-ya rəsmən bildirib",
   "summary": "İran Fordo nüvə obyektinə hava və raket zərbələrinin endirildiyini Beynəlxalq Atom Enerjisi Agentliyinə rəsmən çatdırıb. BAEA bu barədə rəsmi məlumat aldığını açıqlayıb.",
@@ -18171,6 +18173,9 @@
   "id": "20270102-130808-u-3e68e81b-s",
   "kind": "story",
   "image": "posts/20270102-130808-u-3e68e81b-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T09:09:58.578892+00:00",
+  "instagram_id": "18234121309335534",
+  "permalink": ""
  }
 ]
