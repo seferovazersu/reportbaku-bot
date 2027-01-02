@@ -12472,9 +12472,11 @@
    43622376,
    43622377,
    43622378,
-   43622379
+   43622379,
+   43622380,
+   43622381
   ],
-  "created": "2027-01-02T08:00:43.779771+00:00"
+  "created": "2027-01-02T08:04:42.769916+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17589,5 +17591,39 @@
   "published_at": "2027-01-02T08:00:43.310720+00:00",
   "instagram_id": "18148023883687365",
   "permalink": ""
+ },
+ {
+  "id": "20270102-120442-u-b5e5cb79",
+  "kind": "news",
+  "created": "2027-01-02T08:04:42.370881+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗ ABŞ və İsrail İrana ən azı daha 24 saat zərbələr endirmək niyyətindədir\n\nİsrail və Birləşmiş Ştatlar yaxın sutka ərzində İrana zərbələr endirməyə davam etmək niyyətindədir.\n\nBu barədə İsrail hərbi mənbələrinə istinadən \"Israel Hayom\" qəzeti məlumat yayıb.\nMəlumata görə, tərəflər müvafiq razılıq əldə ediblər və ən azı yaxın 24 saat ərzində İrana zərbələr endirməyə davam edəcəklər.\nQeyd olunub ki, hazırda əsas səylər İranın raket potensialının azaldılmasına və havada üstünlüyün təmin edilməsinə yönəldilib.\nÖz növbəsində, \"AlJazeera\" telekanalının müxbiri Qüdsdə güclü partlayışlar barədə məlumat verib.\nİsrail ordusunun Arxa Cəbhə Komandanlığı sirenlərin İsrailin mərkəzi və cənub hissələri də daxil olmaqla 15 rayonda səsləndiyini bildirib.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImZGs4r3ZYMzQNeY30hJr_uzZLT76wAAIQJ2sbxcTJSQlJ10h9SJT6AQADAgADdwADPQQ",
+    "type": "photo"
+   },
+   {
+    "file_id": "AgACAgIAAxkBAAImZWs4r3ZnVVAKo9ocXwSYl-r9bLf1AAIRJ2sbxcTJST4dMIQaN8fmAQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗ ABŞ və İsrail İrana ən azı daha 24 saat zərbələr endirmək niyyətindədir\n\nİsrail və Birlə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗ ABŞ və İsrail İrana ən azı daha 24 saat zərbələr endirmək niyyətindədir\n\nİsrail və Birləşmiş Ştatlar yaxın sutka ərzin",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "groups": [
+   "14391016374977650"
+  ],
+  "card_sent": false
  }
 ]
