@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621939,
    43621940,
    43621943,
    43621944,
@@ -12584,9 +12583,10 @@
    43622496,
    43622497,
    43622498,
-   43622499
+   43622499,
+   43622500
   ],
-  "created": "2027-01-02T11:14:47.094060+00:00"
+  "created": "2027-01-02T11:15:32.665713+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19244,7 +19244,7 @@
   "id": "20270102-150946-u-835e5bd7",
   "kind": "news",
   "created": "2027-01-02T11:09:46.727439+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "«Əl-Furat» telekanalının operatoru bu gün səhər saatlarında Bəviyyat bölgəsində hədəfə alınan hüseyniyyəyə qarşı yeni hücum zamanı çəkiliş apararkən öldürülüb”.",
   "media": [
@@ -19281,7 +19281,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2027-01-02T11:10:25.480803+00:00",
