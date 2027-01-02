@@ -12530,9 +12530,10 @@
    43622434,
    43622435,
    43622436,
-   43622437
+   43622437,
+   43622438
   ],
-  "created": "2027-01-02T10:25:48.468121+00:00"
+  "created": "2027-01-02T10:26:55.472572+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18427,7 +18428,7 @@
   "id": "20270102-142453-u-d2d89bb7",
   "kind": "news",
   "created": "2027-01-02T10:24:53.523377+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Paytaxtda qar əyləncəsini metroda yaşadan uşaqların görüntüləri marağa səbəb olub.",
   "media": [
@@ -18464,6 +18465,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
