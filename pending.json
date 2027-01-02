@@ -18361,7 +18361,7 @@
  },
  {
   "created": "2027-01-02T10:07:38.473361+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Tramp İrana endirilən zərbələrin yerlərini göstərən xəritə yayımlayıb",
   "summary": "Tramp İran ərazisindəki zərbə və partlayışların yerlərini əks etdirən xəritəni paylaşıb. Xəritədə ölkənin 27 vilayətini əhatə edən 159 nöqtə qeyd olunub.",
@@ -18381,7 +18381,8 @@
   "src_name": "",
   "id": "20270102-140155-u-0fce1856-p",
   "kind": "post",
-  "image": "posts/20270102-140155-u-0fce1856-p.jpg"
+  "image": "posts/20270102-140155-u-0fce1856-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T10:07:38.473361+00:00",
