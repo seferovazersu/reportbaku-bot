@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 127,
+  "count": 128,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12429,9 +12429,10 @@
    43622332,
    43622333,
    43622334,
-   43622335
+   43622335,
+   43622336
   ],
-  "created": "2027-01-02T06:45:02.307531+00:00"
+  "created": "2027-01-02T06:45:33.980867+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17034,7 +17035,7 @@
  },
  {
   "created": "2027-01-02T06:45:06.182911+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "Pezeşkian: İranın cavabı sarsıdıcı olacaq",
   "summary": "İran prezidenti ölkəsinin cavabının sarsıdıcı olacağını bildirib. O, İran xalqının iradəsinin sarsılmaz olduğunu qeyd edib.",
@@ -17043,7 +17044,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #Pezeşkian",
+  "caption": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1121\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət #İran #Pezeşkian",
   "tg_caption": "‼️Pezeşkian: İranın cavabı sarsıdıcı olacaq. İran xalqının iradəsi sarsılmazdır.",
   "custom_source": "",
   "show_source": false,
@@ -17055,11 +17056,15 @@
   "id": "20270102-104420-u-7e9227f6-p",
   "kind": "post",
   "image": "posts/20270102-104420-u-7e9227f6-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1121",
+  "published_at": "2027-01-02T06:45:32.860778+00:00",
+  "instagram_id": "18146349598731644",
+  "permalink": "https://www.instagram.com/p/Dhrw6UtNpX1/"
  },
  {
   "created": "2027-01-02T06:45:06.182911+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "Pezeşkian: İranın cavabı sarsıdıcı olacaq",
   "summary": "İran prezidenti ölkəsinin cavabının sarsıdıcı olacağını bildirib. O, İran xalqının iradəsinin sarsılmaz olduğunu qeyd edib.",
@@ -17079,6 +17084,7 @@
   "src_name": "",
   "id": "20270102-104420-u-7e9227f6-s",
   "kind": "story",
-  "image": "posts/20270102-104420-u-7e9227f6-s.jpg"
+  "image": "posts/20270102-104420-u-7e9227f6-s.jpg",
+  "with_source": false
  }
 ]
