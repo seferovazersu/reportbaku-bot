@@ -12568,9 +12568,11 @@
    43622472,
    43622473,
    43622474,
-   43622475
+   43622475,
+   43622476,
+   43622477
   ],
-  "created": "2027-01-02T11:04:30.785720+00:00"
+  "created": "2027-01-02T11:05:00.570564+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19050,20 +19052,22 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9926,
+  "card_id": 9931,
   "manual_card_ids": [
    9924,
    9925,
-   9926
+   9926,
+   9931
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "760f84da702e7d49aa36eca51b048b8d0df50dff7c414bd10a785bff856eacc8",
+  "manual_card_phase": "reel",
+  "manual_card_key": "4248655d9d4eb4e1e9669c4401a560ed6cb2eb2fb90bb17867e56b02fe1a4c25",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "id": "20270102-150414-u-d6fe84dd",
@@ -19093,15 +19097,19 @@
   "custom_source": "Mənbə: Oxu.az",
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9929,
+  "card_id": 9930,
   "manual_card_ids": [
    9928,
-   9929
+   9929,
+   9930
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "9239dbaaf98edd0616ef91180162e47666c23b741b18ac0b9436dbd1dc27b802",
+  "manual_card_phase": "format",
+  "manual_card_key": "e397059513fc50f0ddb797ddabc2c96ef8b5fbb6ff6856681583cd4cead9181e",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
