@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621997,
    43621998,
    43621999,
    43622000,
@@ -12584,9 +12583,10 @@
    43622528,
    43622529,
    43622530,
-   43622531
+   43622531,
+   43622532
   ],
-  "created": "2027-01-02T14:39:15.750574+00:00"
+  "created": "2027-01-02T14:39:50.933505+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19753,7 +19753,7 @@
   "id": "20270102-183833-u-12246df1",
   "kind": "news",
   "created": "2027-01-02T14:38:33.598952+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "⚡️ABŞ-İsrail zərbələri nəticəsində iranlı general öldürülüb\n\nİranın sabiq müdafiə naziri əvəzi, general Məcid İbn Rza ABŞ-İsrail zərbələri nəticəsində öldürülüb.\"",
   "media": [
@@ -19788,6 +19788,8 @@
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "want_post": true,
+  "want_reel": false
  }
 ]
