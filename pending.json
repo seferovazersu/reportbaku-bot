@@ -19999,6 +19999,13 @@
   "groups": [
    "14391209505422426"
   ],
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 10003,
+  "manual_card_ids": [
+   10003
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "98ae992b36581b3d874e157a85879e82effe27dbacd17217d764bfd507911009",
+  "acc_asked": true
  }
 ]
