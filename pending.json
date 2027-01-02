@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621951,
    43621952,
    43621953,
    43621954,
@@ -12584,9 +12583,10 @@
    43622506,
    43622507,
    43622508,
-   43622509
+   43622509,
+   43622510
   ],
-  "created": "2027-01-02T11:21:10.272714+00:00"
+  "created": "2027-01-02T11:23:25.204444+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19470,7 +19470,7 @@
  },
  {
   "created": "2027-01-02T11:21:17.546648+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Birləşmiş Ərəb Əmirliklərinin sahib olduğu kifayət qədər döyüş sursatı sayəsində Dubayda şənlik və istirahət tədbirləri pozulmadan davam edib",
   "summary": "Birləşmiş Ərəb Əmirliklərinin sahib olduğu kifayət qədər döyüş sursatı sayəsində Dubayda şənlik və istirahət tədbirləri pozulmadan davam edib.",
@@ -19500,7 +19500,10 @@
    }
   ],
   "cover": "20270102-151803-u-a977d279-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1147",
+  "published_via": "telegram",
+  "published_at": "2027-01-02T11:23:24.573861+00:00"
  },
  {
   "created": "2027-01-02T11:21:17.546648+00:00",
