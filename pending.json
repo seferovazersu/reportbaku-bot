@@ -12085,9 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621944,
-   43621945,
-   43621946,
    43621947,
    43621948,
    43621949,
@@ -12584,9 +12581,12 @@
    43622499,
    43622500,
    43622501,
-   43622502
+   43622502,
+   43622503,
+   43622504,
+   43622505
   ],
-  "created": "2027-01-02T11:17:09.418072+00:00"
+  "created": "2027-01-02T11:18:03.975837+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19411,7 +19411,7 @@
   "src_name": "",
   "id": "20270102-150946-u-835e5bd7-r-st",
   "kind": "story",
-  "status": "pending",
+  "status": "manual_done",
   "image": "posts/20270102-150946-u-835e5bd7-r-st.jpg",
   "story_preview_sent": true,
   "with_source": false
@@ -19421,5 +19421,32 @@
   "kind": "meta",
   "status": "waiting",
   "created": "2027-01-02T11:17:09.393704+00:00"
+ },
+ {
+  "id": "20270102-151803-u-a977d279",
+  "kind": "news",
+  "created": "2027-01-02T11:18:03.343583+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "❗️ “Patriot” kompleksinin PAC-3 raketi Dubay üzərində İranın ballistik raketini vuraraq zərərsizləşdirib. BƏƏ-nin kifayət qədər belə sursatı olduğu üçün Dubayda əyləncə və istirahət davam edib.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAIm5Ws43KpGXc-zE0og1oSaiaEDVTptAAIVrAACxcTJSZnTb7eK-RxWPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "❗️ “Patriot” kompleksinin PAC-3 raketi Dubay üzərində İranın ballistik raketini vuraraq zə",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "❗️ “Patriot” kompleksinin PAC-3 raketi Dubay üzərində İranın ballistik raketini vuraraq zərərsizləşdirib. BƏƏ-nin kifayə",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
