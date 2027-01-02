@@ -12437,9 +12437,10 @@
    43622340,
    43622341,
    43622342,
-   43622343
+   43622343,
+   43622344
   ],
-  "created": "2027-01-02T07:31:25.565269+00:00"
+  "created": "2027-01-02T07:32:40.291042+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17145,7 +17146,7 @@
  },
  {
   "created": "2027-01-02T07:31:31.574874+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir",
   "summary": "🇮🇱 Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir.",
@@ -17174,7 +17175,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-112825-u-00f58004-r.jpg"
+  "cover": "20270102-112825-u-00f58004-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T07:31:31.574874+00:00",
@@ -17197,9 +17199,12 @@
   "src_name": "",
   "id": "20270102-112825-u-00f58004-r-st",
   "kind": "story",
-  "status": "publishing",
+  "status": "published",
   "image": "posts/20270102-112825-u-00f58004-r-st.jpg",
   "story_preview_sent": true,
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T07:32:39.767584+00:00",
+  "instagram_id": "18123491675044387",
+  "permalink": ""
  }
 ]
