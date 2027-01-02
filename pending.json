@@ -12461,9 +12461,14 @@
    43622365,
    43622366,
    43622367,
-   43622368
+   43622368,
+   43622369,
+   43622370,
+   43622371,
+   43622372,
+   43622373
   ],
-  "created": "2027-01-02T07:54:20.294720+00:00"
+  "created": "2027-01-02T07:54:35.054536+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17472,5 +17477,32 @@
   "published_at": "2027-01-02T07:54:19.916968+00:00",
   "instagram_id": "18160704451487034",
   "permalink": ""
+ },
+ {
+  "id": "20270102-115433-u-b6287c8e",
+  "kind": "news",
+  "created": "2027-01-02T07:54:33.227404+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "‼️Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nBu barədə \"Azərbaycan Hava Yolları\" (AZAL) QSC-dən bildirilib.\n\nMəlumata əsasən, Azərbaycan Hava Yolları regionda mövcud vəziyyəti diqqətlə izləməyə davam edir və uçuşların təhlükəsizliyinin təmin edilməsi üçün bütün zəruri tədbirləri görür. Uçuş cədvəlində baş verə biləcək dəyişikliklər barədə sərnişinlərə operativ məlumat veriləcək.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImXWs4rREWJPS-TNYaaLm-jlcAAX0vnQACCCdrG8XEyUmIAxXVP7IV1QEAAwIAA3cAAz0E",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "‼️Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nBu barədə \"Azərbaycan Hava Yolları\"",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "‼️Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nBu barədə \"Azərbaycan Hava Yolları\" (AZAL) QSC-dən bildirilib.\n\nM",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
