@@ -12567,9 +12567,10 @@
    43622471,
    43622472,
    43622473,
-   43622474
+   43622474,
+   43622475
   ],
-  "created": "2027-01-02T11:04:14.809177+00:00"
+  "created": "2027-01-02T11:04:30.785720+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19092,12 +19093,15 @@
   "custom_source": "Mənbə: Oxu.az",
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9928,
+  "card_id": 9929,
   "manual_card_ids": [
-   9928
+   9928,
+   9929
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "ee647061733787dd263a454d5b8b974914bb7b53c792de645af019020c0c1431",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "9239dbaaf98edd0616ef91180162e47666c23b741b18ac0b9436dbd1dc27b802",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  }
 ]
