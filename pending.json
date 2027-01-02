@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622004,
    43622005,
    43622006,
    43622007,
@@ -12584,9 +12583,10 @@
    43622535,
    43622536,
    43622537,
-   43622538
+   43622538,
+   43622539
   ],
-  "created": "2027-01-02T14:42:21.942268+00:00"
+  "created": "2027-01-02T14:43:08.374283+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19881,19 +19881,21 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9996,
+  "card_id": 9997,
   "manual_card_ids": [
    9994,
    9995,
-   9996
+   9996,
+   9997
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "8afd4bd77cd3892154446da07ef4dc26453c98e9b9cd0bfa6395ef40a04df147",
+  "manual_card_phase": "reel",
+  "manual_card_key": "fb429b0b7751ad844628204550ecf6d376e72307c149d8de035d7599719a1f56",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  }
 ]
