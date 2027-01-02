@@ -340,6 +340,9 @@ def set_manual_text(e,text):
     store_source(e, text)
     e["raw_text"]=text[:4000]
     e.pop("manual_edit_key",None)
+    e.pop("manual_exact_fallback",None)
+    e.pop("editorial_retry_reason",None)
+    e.pop("preserve_text",None)
     e["headline"]=text[:90]
     for k in ("summary","caption_text","tg_caption","voiceover","hook"):
         e[k]=""
@@ -691,6 +694,11 @@ def send_touch_messages(touched):
                 elif e.get("raw_text"):
                     rows=kb_rows(e["id"],sum(m["type"]=="video" for m in e["media"]),sum(m["type"]=="photo" for m in e["media"]))
                     label=("📝 Mətn hazırdır. (%d media)\n"%n)+e["raw_text"][:3400]+ "\n\nFormatı seçin. Düzəliş üçün bu karta Reply ilə mətn göndərin."
+                    if e.get("editorial_retry_reason"):
+                        why = {"http_429": "AI sorğu limiti", "http_401": "AI giriş xətası", "http_403": "AI giriş xətası",
+                               "untranslated": "Tərcümə alınmadı", "numbers": "Rəqəmlər uyğun gəlmədi", "quotes": "Sitat uyğun gəlmədi",
+                               "unchanged": "AI mətni dəyişmədi", "shortened": "AI mətni qısaltdı"}.get(e["editorial_retry_reason"], "AI redaktəsi alınmadı")
+                        label = "⚠️ " + why + ". Orijinal avtomatik paylaşılmayacaq. Yenidən format seçin və ya Reply ilə mətni düzəldin.\n\n" + label
                     if source_label(e):
                         label += "\n📎 Mənbə: " + source_label(e)
                 else:

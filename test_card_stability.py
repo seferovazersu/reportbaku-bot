@@ -60,13 +60,13 @@ class Stability(unittest.TestCase):
             self.assertEqual(len([e for e in p if e.get('kind')=='news']),1)
             self.assertEqual(self.count('sendMessage'),1)
             self.assertEqual(next(e for e in p if e['id']=='meta-approval-updates')['ids'],[1234])
-    def test_short_confirmed_news_skips_rewrite(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)),patch.object(F,'VIDEOS_DIR',Path(tmp)),patch.object(F,'download_media'),patch.object(F,'notify') as n,patch.object(F,'tg_post'),patch.object(F,'make_post',side_effect=lambda *a,**k:Path(a[4]).write_bytes(b'photo')),patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')),patch('process_news.rewrite_full',side_effect=AssertionError('no second AI request')):
+    def test_short_confirmed_news_gets_rewrite(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(F,'POSTS_DIR',Path(tmp)),patch.object(F,'VIDEOS_DIR',Path(tmp)),patch.object(F,'download_media'),patch.object(F,'notify') as n,patch.object(F,'tg_post'),patch.object(F,'make_post',side_effect=lambda *a,**k:Path(a[4]).write_bytes(b'photo')),patch.object(F,'make_story_image',side_effect=lambda *a,**k:Path(a[3]).write_bytes(b'story')),patch('process_news.rewrite_full',return_value='Sərnişinə taksi sürücüsü kömək göstərib.'):
             for account in ('rb','bz'):
                 e=self.draft(account);e.update(media=[],want_post=True,want_reel=False,summary='Invented',headline='Invented',sensitive=False)
                 pending=[];F.build_for(e,pending)
                 post=next(x for x in pending if x['kind']=='post')
-                self.assertIn('Taksi sürücüsü sərnişinə kömək edib',post['caption'])
+                self.assertIn('Sərnişinə taksi sürücüsü kömək göstərib',post['caption'])
                 self.assertNotIn('Invented',post['caption'])
                 self.assertEqual(post['status'],'pending')
             self.assertFalse(any('AI redaktəsi alınmadı' in c.args[0] for c in n.call_args_list))

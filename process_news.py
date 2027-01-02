@@ -157,6 +157,34 @@ def is_official_news(res, text=""):
     return bool(OFFICIAL_RX.search(blob))
 
 
+# This is separate from the broad political category / visual branding policy.
+# Preserve an actual official statement, not an ordinary article mentioning a ministry.
+_OFFICIAL_PERSON = re.compile(
+    r"\b(?:prezident\w*|baş nazir\w*|nazir(?!lik)\w*|dövlət başç\w*|deputat\w*|"
+    r"səfir\w*|vitse[- ]?prezident\w*|qubernator\w*|ilham\s+əliyev\w*|"
+    r"dövlət xadim\w*|siyasi lider\w*|dövlət rəhbər\w*|ölkə rəhbər\w*|"
+    r"polis rəis\w*|general\w*|prokuror\w*|komandan\w*|komitə sədr\w*|"
+    r"xidmət rəis\w*|icra başç\w*|rəhbər şəxs\w*)\b", re.I)
+_SPEECH = re.compile(r"\b(?:deyib|dedi|bildirib|bildirdi|açıqlayıb|açıqladı|vurğulayıb|"
+                     r"qeyd edib|qeyd etdi|çıxış edib|çıxış etdi|bəyan edib|bəyan etdi|söyləyib|"
+                     r"müsahibə verib|müraciət edib|sözlərinə görə)\b", re.I)
+
+def preserve_official_statement(text):
+    """Keep official utterances, not every political/agency news item."""
+    return bool(_OFFICIAL_PERSON.search(text or "") and
+                (_SPEECH.search(text or "") or re.search(r':\s*[«"“]', text or "")))
+
+def obvious_foreign_text(text):
+    """Reject clearly untranslated prose; proper names and verbatim quotes are allowed."""
+    outside = re.sub(r'[«"“„].+?[»"”“]', ' ', text or '', flags=re.S)
+    if re.search(r'[\u0400-\u052f\u0600-\u06ff\u4e00-\u9fff\u3040-\u30ff\u0900-\u097f]', outside):
+        return True
+    foreign = re.findall(r"\b(?:the|and|is|are|was|were|has|have|will|with|from|"
+                         r"birçok|tarafından|yapılan|açıklama|olduğunu|olacak|ettiği|"
+                         r"için|değil|olarak|dünya'nın|göre|yapıldı|gerçekleşti)\b", outside, re.I)
+    # AZ 'is' may occur in a typo for 'iş'; require multiple signals.
+    return len(foreign) >= 2
+
 PROOF_FIELDS = ["headline", "summary", "caption", "tg_caption", "voiceover"]
 QUOTE_RX = re.compile(r"[«\"“„](.+?)[»\"”“]", re.DOTALL)
 
@@ -173,6 +201,8 @@ def rewrite_rejection(text, new):
         return "empty"
     if normalized(new) == normalized(text):
         return "unchanged"
+    if obvious_foreign_text(new):
+        return "untranslated"
     if len(new) < len(text) * 0.75:
         return "shortened"
     quotes = [m.group(0) for m in re.finditer(r'[«"“„].+?[»"”“]', text, re.DOTALL)]
@@ -199,8 +229,8 @@ def rewrite_full(text, political=False, strict=False, style=""):
     if not text or political:
         return text
     prompt = ("Aşağıdakı mətni Azərbaycan dilində yenidən yaz: BÜTÜN məzmunu, bütün faktları, rəqəmləri və adları saxla, "
-              "heç nəyi qısaltma və əlavə etmə. Cümlələri öz sözlərinlə, fərqli quruluşla yaz ki, kopya kimi görünməsin. "
-              "Dırnaq içi sitatlara toxunma. Başlığı ayrıca təkrarlama, yalnız başlıqda olan faktları da əsas mətndə saxla. Heştaq və ayrıca mənbə sətri əlavə etmə; xəbər agentliyinin giriş ifadəsini təkrarlama, amma iddianın kimə aid olduğunu və qeyri-müəyyənliyi saxla. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
+              "heç nəyi qısaltma və əlavə etmə. Giriş hansı dildə olsa da, Azərbaycan ədəbi dilinə tərcümə et. Orfoqrafiya, sintaksis, qrammatika, durğu və i/ı, I/İ, e/ə səhvlərini düzəlt. Cümlələri öz sözlərinlə, fərqli quruluşla yaz ki, kopya kimi görünməsin. "
+              "Dırnaq içi sitatlara toxunma; xarici dildədirsə orijinalı saxla və Azərbaycan dilində dəqiq tərcüməsini ayrıca göstər. Başlığı ayrıca təkrarlama, yalnız başlıqda olan faktları da əsas mətndə saxla. Heştaq və ayrıca mənbə sətri əlavə etmə; xəbər agentliyinin giriş ifadəsini təkrarlama, amma iddianın kimə aid olduğunu və qeyri-müəyyənliyi saxla. Yalnız JSON qaytar: {\"text\": \"...\"}.\n\n")
     if style=="bakuzoom":
         prompt += "Üslub: BakuZoom üçün sadə, axıcı və cəlbedici, lakin neytral. İddianı fakt kimi təqdim etmə.\n"
     body = {"contents": [{"parts": [{"text": prompt + text}]}],
@@ -294,7 +324,7 @@ def proofread_fields(res):
 def ask_gemini(item, text, previous):
     prompt = PROMPT
     if item.get("manual_review"):
-        prompt += ("\nBu redaktorun təsdiqlədiyi manual mətndir. Caption bütün faktları və sitatları saxlayan "
+        prompt += ("\nManual xəbər üçün əvvəlki minimum 250 simvol, 17b qısa siyasi mətn və tg_caption uzunluq məhdudiyyətləri tətbiq edilmir. "                   "İstənilən dildən Azərbaycan ədəbi dilinə tərcümə et. Orfoqrafiya, sintaksis, qrammatika, i/ı, I/İ, e/ə səhvlərini düzəlt. Hətta bir cümlədirsə fərqli quruluşda düzgün yaz. "                   "Xarici sitatın orijinalını qoruyub Azərbaycan tərcüməsini ayrıca ver. "                   "Mənbə saytının reklam/giriş ifadəsini yazma, faktı kim açıqlayıbsa onu saxla. "                   "Bu redaktorun təsdiqlədiyi manual mətndir. Caption bütün faktları və sitatları saxlayan "
                    "tam, təbii yenidən yazılmış mətn olsun. Başlıqdakı faktları da saxla. "
                    "Mətn qısadırsa onu süni genişləndirmə; heç bir yeni detal əlavə etmə. "
                    "Bütün rəqəmləri eyni yazılışla saxla. Xəbər agentliyi girişini ayrıca təkrarlama.")
@@ -326,7 +356,13 @@ def ask_gemini(item, text, previous):
             )
             with urllib.request.urlopen(req, timeout=90) as r:
                 data = json.loads(r.read())
-            raw = data["candidates"][0]["content"]["parts"][0]["text"]
+            cand = data["candidates"][0]
+            if cand.get("finishReason") not in (None, "STOP"):
+                if item.get("manual_review"):
+                    item["manual_error"] = "finish_" + str(cand.get("finishReason"))
+                    return None
+                raise ValueError("Incomplete AI response")
+            raw = "".join(part.get("text", "") for part in cand["content"]["parts"] if not part.get("thought"))
             res = parse_json(raw)
             return res if item.get("manual_review") or is_official_news(res, text) else proofread_fields(res)
         except urllib.error.HTTPError as e:
