@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 131,
+  "count": 132,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12469,9 +12469,10 @@
    43622373,
    43622374,
    43622375,
-   43622376
+   43622376,
+   43622377
   ],
-  "created": "2027-01-02T07:55:40.916262+00:00"
+  "created": "2027-01-02T08:00:21.567955+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17532,7 +17533,7 @@
  },
  {
   "created": "2027-01-02T07:55:47.986320+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "YOL",
   "headline": "Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub",
   "summary": "Azərbaycan Hava Yolları Bakı ilə Təl-Əviv arasındakı uçuşları ləğv edib. Qərar regiondakı mövcud vəziyyət fonunda təhlükəsizliyin təmin edilməsi məqsədilə verilib.",
@@ -17541,7 +17542,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nRegiondakı mövcud durum nəzərə alınaraq, Bakı və Təl-Əviv arasında uçuşlar dayandırılıb. Bu barədə məlumatı \"Azərbaycan Hava Yolları\" (AZAL) QSC yayıb. Qurumdan qeyd olunub ki, Azərbaycan Hava Yolları bölgədeki vəziyyəti diqqətlə izləməyə davam edir və uçuşların təhlükəsizliyini təmin etmək məqsədilə lazım olan bütün tədbirləri həyata keçirir. Sərnişinlərə uçuş cədvəlində ola biləcək hər hansı dəyişikliklə bağlı operativ şəkildə məlumat veriləcək.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AZAL #TəlƏviv #Aviareys",
+  "caption": "Bakı–Təl-Əviv marşrutu üzrə aviareyslər ləğv olunub\n\nRegiondakı mövcud durum nəzərə alınaraq, Bakı və Təl-Əviv arasında uçuşlar dayandırılıb. Bu barədə məlumatı \"Azərbaycan Hava Yolları\" (AZAL) QSC yayıb. Qurumdan qeyd olunub ki, Azərbaycan Hava Yolları bölgədeki vəziyyəti diqqətlə izləməyə davam edir və uçuşların təhlükəsizliyini təmin etmək məqsədilə lazım olan bütün tədbirləri həyata keçirir. Sərnişinlərə uçuş cədvəlində ola biləcək hər hansı dəyişikliklə bağlı operativ şəkildə məlumat veriləcək.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1130\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #AZAL #TəlƏviv #Aviareys",
   "tg_caption": "Regiondakı mövcud durum nəzərə alınaraq, Bakı və Təl-Əviv arasında uçuşlar dayandırılıb. Bu barədə məlumatı \"Azərbaycan Hava Yolları\" (AZAL) QSC yayıb. Qurumdan qeyd olunub ki, Azərbaycan Hava Yolları bölgədeki vəziyyəti diqqətlə izləməyə davam edir və uçuşların təhlükəsizliyini təmin etmək məqsədilə lazım olan bütün tədbirləri həyata keçirir. Sərnişinlərə uçuş cədvəlində ola biləcək hər hansı dəyişikliklə bağlı operativ şəkildə məlumat veriləcək.",
   "custom_source": "",
   "show_source": false,
@@ -17553,7 +17554,11 @@
   "id": "20270102-115433-u-b6287c8e-p",
   "kind": "post",
   "image": "posts/20270102-115433-u-b6287c8e-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1130",
+  "published_at": "2027-01-02T08:00:20.784144+00:00",
+  "instagram_id": "17999088984116245",
+  "permalink": "https://www.instagram.com/p/Dhr5eFhFBae/"
  },
  {
   "created": "2027-01-02T07:55:47.986320+00:00",
