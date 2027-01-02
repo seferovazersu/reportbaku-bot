@@ -18706,6 +18706,13 @@
   "src_name": "Apa.az",
   "custom_source": "Mənbə: Apa.az",
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9903,
+  "manual_card_ids": [
+   9903
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "5b903c2b9138c7644c74d05dda454acecfa738e94e037018f29093b1c36236d3",
+  "acc_asked": true
  }
 ]
