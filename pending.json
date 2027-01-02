@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43621935,
    43621936,
    43621937,
    43621938,
@@ -12584,9 +12583,10 @@
    43622492,
    43622493,
    43622494,
-   43622495
+   43622495,
+   43622496
   ],
-  "created": "2027-01-02T11:10:20.054483+00:00"
+  "created": "2027-01-02T11:11:49.718742+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19266,24 +19266,26 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9948,
+  "card_id": 9952,
   "manual_card_ids": [
    9945,
    9947,
-   9948
+   9948,
+   9952
   ],
-  "manual_card_phase": "format",
-  "manual_card_key": "16d9009409ebe9226cad01a83e143ed2464fc6a2da70c9c794a8462c8effaeda",
+  "manual_card_phase": "reel",
+  "manual_card_key": "5b5eaf786fcc541fe08e2e9e04e11efae4a1ea2e41cb6cad32865082d114fb0d",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
   "tg_caption": "",
   "hook": "",
-  "text_mode": "own"
+  "text_mode": "own",
+  "manual_reel_choice": true
  },
  {
   "created": "2027-01-02T11:10:25.480803+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "HADİSƏ",
   "headline": "İranda “Şazand” neft-kimya kompleksinə hücum edilib",
   "summary": "İranda yerləşən “Şazand” neft-kimya kompleksinə hücum olunub. Hadisə ilə bağlı başqa təfərrüat açıqlanmayıb.",
@@ -19312,7 +19314,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-150850-u-789523a3-r.jpg"
+  "cover": "20270102-150850-u-789523a3-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T11:10:25.480803+00:00",
