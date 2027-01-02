@@ -19036,7 +19036,7 @@
   "id": "20270102-150306-u-972421e3",
   "kind": "news",
   "created": "2027-01-02T11:03:06.396078+00:00",
-  "status": "building",
+  "status": "awaiting_media",
   "custom": true,
   "raw_text": "🔥 İranda nəhəng “Şazand” neft-kimya kompleksinə hücum edilib.",
   "media": [
@@ -19059,17 +19059,18 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9936,
+  "card_id": 9937,
   "manual_card_ids": [
    9924,
    9925,
    9926,
    9931,
    9932,
-   9936
+   9936,
+   9937
   ],
-  "manual_card_phase": "reel",
-  "manual_card_key": "b332dc11a1579f9bb87704c8330fe577e706e2e105b66bb7d593c798c59e7e16",
+  "manual_card_phase": "format",
+  "manual_card_key": "0fd02770bdf734f20cd1dcef3d2fd46d0bb7bb68c109d8468fbfbaa62d29f59b",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
@@ -19081,8 +19082,7 @@
   "build_mode": "orig",
   "original_audio": true,
   "custom_source": "",
-  "editorial_retry_reason": "initial_unavailable",
-  "manual_reel_choice": true
+  "editorial_retry_reason": "initial_unavailable"
  },
  {
   "id": "20270102-150414-u-d6fe84dd",
