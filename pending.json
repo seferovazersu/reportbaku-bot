@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622011,
    43622012,
    43622021,
    43622022,
@@ -12584,9 +12583,10 @@
    43622543,
    43622544,
    43622545,
-   43622546
+   43622546,
+   43622547
   ],
-  "created": "2027-01-02T15:04:05.667628+00:00"
+  "created": "2027-01-02T15:04:45.093483+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19971,7 +19971,7 @@
   "id": "20270102-184720-u-c62f0935",
   "kind": "news",
   "created": "2027-01-02T14:47:20.338978+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "İsrail SEPAH-ın hərbi infrastrukturuna zərbə endirib",
   "media": [
@@ -20015,6 +20015,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
