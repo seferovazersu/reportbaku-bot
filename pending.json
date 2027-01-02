@@ -12346,9 +12346,11 @@
    43622243,
    43622244,
    43622245,
-   43622246
+   43622246,
+   43622247,
+   43622248
   ],
-  "created": "2027-01-02T05:34:51.494878+00:00"
+  "created": "2027-01-02T05:36:07.500181+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15894,13 +15896,16 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9710,
+  "card_id": 9715,
   "manual_card_ids": [
-   9710
+   9710,
+   9715
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "7912a371b7330c6589316ed729400fc15ddf0d085d6cf7881c90239cfae2bfdf",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "2c90b30ebc0ed89802814cf44e7606537468eac06ca428ce0e3499075e196188",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  },
  {
   "id": "20270102-093451-u-c12e9440",
@@ -15928,17 +15933,20 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9711,
+  "card_id": 9716,
   "manual_card_ids": [
-   9711
+   9711,
+   9716
   ],
-  "manual_card_phase": "account",
-  "manual_card_key": "8526efbc79b0091f895d89dc873c0272baf41e9d9a835ee32a5cd5839147d8e6",
-  "acc_asked": true
+  "manual_card_phase": "mode",
+  "manual_card_key": "f709c6ae963a30930fc3e9f7a280d2724f32546f0f519bed6619b61e48744219",
+  "acc_asked": true,
+  "account": "rb",
+  "dual_accounts": false
  },
  {
   "created": "2027-01-02T05:35:03.055240+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "DÜNYA",
   "headline": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi",
   "summary": "BƏƏ hakimiyyəti sakinlərə və turistlərə təcili sığınacaqlara keçməyi tövsiyə etdi.",
@@ -15967,7 +15975,8 @@
     "type": "video"
    }
   ],
-  "cover": "20270102-092931-u-6652ef4c-r.jpg"
+  "cover": "20270102-092931-u-6652ef4c-r.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T05:35:03.055240+00:00",
