@@ -12542,9 +12542,10 @@
    43622446,
    43622447,
    43622448,
-   43622449
+   43622449,
+   43622450
   ],
-  "created": "2027-01-02T10:34:26.496347+00:00"
+  "created": "2027-01-02T10:49:49.950284+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -18677,5 +18678,34 @@
   "published_at": "2027-01-02T10:33:37.490005+00:00",
   "instagram_id": "18364108825169667",
   "permalink": ""
+ },
+ {
+  "id": "20270102-144949-u-f8f460f9",
+  "kind": "news",
+  "created": "2027-01-02T10:49:49.950124+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🚨 Hacıqabulda avtomobil elektrik dirəyinə çırpılıb\n\nHacıqabulun Birinci Udullu kəndində baş verən qəzada 39 yaşlı sürücü ağır kəllə-beyin travması alıb.\n\n🚑 O, reanimasiya şöbəsinə yerləşdirilib.\nApa.az",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAImrms41htojQFlzyjym9Jm6Hqscu7WAAK5J2sbxcTJSbO_69SOU1oEAQADAgADeAADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🚨 Hacıqabulda avtomobil elektrik dirəyinə çırpılıb\n\nHacıqabulun Birinci Udullu kəndində ba",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "Mənbə: Apa.az",
+  "source_title": "🚨 Hacıqabulda avtomobil elektrik dirəyinə çırpılıb\n\nHacıqabulun Birinci Udullu kəndində baş verən qəzada 39 yaşlı sürücü",
+  "link": "",
+  "sensitive": false,
+  "src_name": "Apa.az",
+  "custom_source": "Mənbə: Apa.az",
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
