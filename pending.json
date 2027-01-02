@@ -12085,9 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622030,
-   43622031,
-   43622032,
    43622033,
    43622034,
    43622035,
@@ -12584,9 +12581,12 @@
    43622553,
    43622554,
    43622555,
-   43622556
+   43622556,
+   43622557,
+   43622558,
+   43622559
   ],
-  "created": "2027-01-02T15:54:58.876202+00:00"
+  "created": "2027-01-02T15:55:14.017682+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20209,5 +20209,32 @@
   "status": "pending",
   "image": "posts/20270102-190753-u-fe1d73e3-r-st.jpg",
   "story_preview_sent": true
+ },
+ {
+  "id": "20270102-195513-u-05377db6",
+  "kind": "news",
+  "created": "2027-01-02T15:55:13.150492+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin sayının 161 nəfərə çatdığı bildirilir. Bölgədə yaranmış gərginlik fonunda vəziyyətlə bağlı narahatlıq artmaqda davam edir.",
+  "media": [
+   {
+    "file_id": "AgACAgIAAxkBAAInI2s5HckgAVaiOmeMLw-I34uGku7hAAI9KWsbxcTJSRrwEKHkZVj5AQADAgADeQADPQQ",
+    "type": "photo"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücu",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🇮🇷 İrana hücumlar nəticəsində 161 nəfər həyatını itirib\n\nİrana qarşı həyata keçirilən hücumlar nəticəsində ölənlərin say",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
