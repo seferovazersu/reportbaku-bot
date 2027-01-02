@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622049,
    43622050,
    43622051,
    43622052,
@@ -12584,9 +12583,10 @@
    43622569,
    43622570,
    43622571,
-   43622572
+   43622572,
+   43622573
   ],
-  "created": "2027-01-02T16:19:30.791470+00:00"
+  "created": "2027-01-02T16:19:42.204601+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20399,7 +20399,7 @@
  },
  {
   "created": "2027-01-02T16:18:22.627239+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçının sözlərinə görə, Amerika Birləşmiş Ştatları Təl-Əvivlə birgə Tehrana qarşı təzə hərbi müdaxiləyə əl ataraq regionda sülhün bərqərar olunması istiqamətindəki səyləri heçə endirib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçının sözlərinə görə, Amerika Birləşmiş Ştatları Təl-Əvivlə birgə Tehrana qarşı təzə hərbi müdaxiləyə əl ataraq regionda sülhün bərqərar olunması istiqamətindəki səyləri heçə endirib.",
@@ -20420,6 +20420,9 @@
   "id": "20270102-200905-u-5d897c48-s",
   "kind": "story",
   "image": "posts/20270102-200905-u-5d897c48-s.jpg",
-  "with_source": false
+  "with_source": false,
+  "published_at": "2027-01-02T16:19:41.871947+00:00",
+  "instagram_id": "18183550147453029",
+  "permalink": ""
  }
 ]
