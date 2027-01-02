@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 128,
+  "count": 129,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12438,9 +12438,10 @@
    43622341,
    43622342,
    43622343,
-   43622344
+   43622344,
+   43622345
   ],
-  "created": "2027-01-02T07:32:40.291042+00:00"
+  "created": "2027-01-02T07:33:26.233548+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17146,7 +17147,7 @@
  },
  {
   "created": "2027-01-02T07:31:31.574874+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir",
   "summary": "🇮🇱 Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir.",
@@ -17155,7 +17156,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
+  "caption": "Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1122\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya",
   "tg_caption": "🇮🇱 Təl-Əvivdə mülki əhali sığınacaqlara yerləşdirilir.",
   "custom_source": "",
   "show_source": false,
@@ -17176,7 +17177,11 @@
    }
   ],
   "cover": "20270102-112825-u-00f58004-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1122",
+  "published_at": "2027-01-02T07:33:22.979262+00:00",
+  "instagram_id": "17946764409402734",
+  "permalink": "https://www.instagram.com/reel/Dhr2VcJh53Q/"
  },
  {
   "created": "2027-01-02T07:31:31.574874+00:00",
