@@ -12333,9 +12333,11 @@
    43622230,
    43622231,
    43622232,
-   43622233
+   43622233,
+   43622234,
+   43622235
   ],
-  "created": "2027-01-02T05:30:09.331650+00:00"
+  "created": "2027-01-02T05:31:38.168675+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -15643,7 +15645,7 @@
   "id": "20270102-092831-u-641cceee",
   "kind": "news",
   "created": "2027-01-02T05:28:31.195411+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "‼️İran İsrailə “Sejjil-2” ballistik raketi ilə zərbə endirib",
   "media": [
@@ -15680,7 +15682,11 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  },
  {
   "created": "2027-01-02T05:29:13.858976+00:00",
@@ -15765,15 +15771,19 @@
   "sensitive": false,
   "manual_text_flow": true,
   "card_sent": true,
-  "card_id": 9701,
+  "card_id": 9702,
   "manual_card_ids": [
    9699,
-   9701
+   9701,
+   9702
   ],
-  "manual_card_phase": "mode",
-  "manual_card_key": "dffb4f7b754f59ae8d40080c0464468bbc4182cba2984ba162e4969d95f009db",
+  "manual_card_phase": "format",
+  "manual_card_key": "d6810edf234154bf7b85ca42187aa41f4a26fcc5a8ea3631543af2f2790287f4",
   "acc_asked": true,
   "account": "rb",
-  "dual_accounts": false
+  "dual_accounts": false,
+  "tg_caption": "",
+  "hook": "",
+  "text_mode": "own"
  }
 ]
