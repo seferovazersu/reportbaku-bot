@@ -20370,7 +20370,7 @@
  },
  {
   "created": "2027-01-02T16:18:22.627239+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçının sözlərinə görə, Amerika Birləşmiş Ştatları Təl-Əvivlə birgə Tehrana qarşı təzə hərbi müdaxiləyə əl ataraq regionda sülhün bərqərar olunması istiqamətindəki səyləri heçə endirib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçının sözlərinə görə, Amerika Birləşmiş Ştatları Təl-Əvivlə birgə Tehrana qarşı təzə hərbi müdaxiləyə əl ataraq regionda sülhün bərqərar olunması istiqamətindəki səyləri heçə endirib.",
@@ -20390,7 +20390,8 @@
   "src_name": "",
   "id": "20270102-200905-u-5d897c48-p",
   "kind": "post",
-  "image": "posts/20270102-200905-u-5d897c48-p.jpg"
+  "image": "posts/20270102-200905-u-5d897c48-p.jpg",
+  "with_source": false
  },
  {
   "created": "2027-01-02T16:18:22.627239+00:00",
