@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622062,
    43622063,
    43622064,
    43622065,
@@ -12584,9 +12583,10 @@
    43622582,
    43622583,
    43622584,
-   43622585
+   43622585,
+   43622586
   ],
-  "created": "2027-01-02T16:59:41.949298+00:00"
+  "created": "2027-01-02T16:59:55.463771+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20536,7 +20536,7 @@
   "id": "20270102-205814-u-dfa42956",
   "kind": "news",
   "created": "2027-01-02T16:58:14.000250+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Zamiq : O dünyanın varlığına inanmıram.",
   "media": [
@@ -20573,6 +20573,10 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": "orig",
+  "original_audio": true
  }
 ]
