@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 153,
+  "count": 154,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12085,7 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622063,
    43622064,
    43622065,
    43622077,
@@ -12584,9 +12583,10 @@
    43622583,
    43622584,
    43622585,
-   43622586
+   43622586,
+   43622587
   ],
-  "created": "2027-01-02T16:59:55.463771+00:00"
+  "created": "2027-01-02T17:02:35.888044+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20586,7 +20586,7 @@
  },
  {
   "created": "2027-01-02T17:00:01.204061+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "ŞOU-BİZNES",
   "headline": "Zamiq o dünyanın varlığına inanmadığını bildirib",
   "summary": "Müğənni Zamiq o dünyanın varlığına inanmadığını açıqlayıb. O, bu barədə fikirlərini bölüşüb.",
@@ -20595,7 +20595,7 @@
   "source_note": "",
   "link": "",
   "sensitive": false,
-  "caption": "Zamiq o dünyanın varlığına inanmadığını bildirib\n\nMüğənni Zamiq o dünyanın varlığına inanmadığını bildirib. Sənətçi bu barədə açıqlama verərək mövzu ilə bağlı şəxsi fikirlərini dilə gətirib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #Zamiq #Müğənni #ŞouBiznes",
+  "caption": "Zamiq o dünyanın varlığına inanmadığını bildirib\n\nMüğənni Zamiq o dünyanın varlığına inanmadığını bildirib. Sənətçi bu barədə açıqlama verərək mövzu ilə bağlı şəxsi fikirlərini dilə gətirib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1155\n\n#BakuZoom #Azərbaycan #Bakı #xəbər #sonxəbər #Zamiq #Müğənni #ŞouBiznes",
   "tg_caption": "Müğənni Zamiq o dünyanın varlığına inanmadığını bildirib. Sənətçi bu barədə açıqlama verərək mövzu ilə bağlı şəxsi fikirlərini dilə gətirib.",
   "custom_source": "",
   "show_source": false,
@@ -20616,7 +20616,11 @@
    }
   ],
   "cover": "20270102-205814-u-dfa42956-r.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1155",
+  "published_at": "2027-01-02T17:02:32.562575+00:00",
+  "instagram_id": "18191540944422787",
+  "permalink": "https://www.instagram.com/reel/Dhs3cO0yV3p/"
  },
  {
   "created": "2027-01-02T17:00:01.204061+00:00",
