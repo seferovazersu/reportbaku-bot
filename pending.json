@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 132,
+  "count": 133,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12478,9 +12478,10 @@
    43622382,
    43622383,
    43622384,
-   43622385
+   43622385,
+   43622386
   ],
-  "created": "2027-01-02T08:08:37.519914+00:00"
+  "created": "2027-01-02T08:08:48.686228+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17652,7 +17653,7 @@
  },
  {
   "created": "2027-01-02T08:08:07.424853+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "DÜNYA",
   "headline": "ABŞ və İsrail İrana qarşı zərbələri davam etdirməyi planlaşdırır",
   "summary": "ABŞ və İsrail yaxın 24 saat ərzində İrana hücumları davam etdirməyi nəzərdə tutur. Hazırkı səylər İranın raket potensialını zəiflətməyə və havada üstünlük qazanmağa yönəlib.",
@@ -17661,7 +17662,7 @@
   "source_note": "",
   "link": "",
   "sensitive": true,
-  "caption": "ABŞ və İsrail İrana qarşı zərbələri davam etdirməyi planlaşdırır\n\nİsrail və Amerika Birləşmiş Ştatları ən azı daha bir sutka ərzində İrana qarşı hücumları davam etdirməyi planlaşdırır. \"Israel Hayom\" qəzetinin İsrail ordusundakı mənbələrə dayandıraraq yaydığı xəbərə əsasən, tərəflər bu xüsusda razılığa gəliblər və minimum növbəti 24 saat ərzində İrana zərbələr endirməyi sürdürəcəklər. Bildirilib ki, indiki mərhələdə bütün diqqət İranın raket imkanlarının zəiflədilməsinə və hava məkanında üstünlüyün əldə olunmasına yönəlib. Digər tərəfdən, \"AlJazeera\" telekanalının müxbiri Qüds şəhərində güclü partlayış səslərinin eşidildiyini bildirib. İsrail hərbçilərinin Arxa Cəbhə Komandanlığının verdiyi məlumata görə, ölkənin mərkəzi və cənub bölgələri də daxil olmaqla ümumilikdə 15 rayonda həyəcan siqnalı verilib.\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #İran #YaxınŞərq",
+  "caption": "ABŞ və İsrail İrana qarşı zərbələri davam etdirməyi planlaşdırır\n\nİsrail və Amerika Birləşmiş Ştatları ən azı daha bir sutka ərzində İrana qarşı hücumları davam etdirməyi planlaşdırır. \"Israel Hayom\" qəzetinin İsrail ordusundakı mənbələrə dayandıraraq yaydığı xəbərə əsasən, tərəflər bu xüsusda razılığa gəliblər və minimum növbəti 24 saat ərzində İrana zərbələr endirməyi sürdürəcəklər. Bildirilib ki, indiki mərhələdə bütün diqqət İranın raket imkanlarının zəiflədilməsinə və hava məkanında üstünlüyün əldə olunmasına yönəlib. Digər tərəfdən, \"AlJazeera\" telekanalının müxbiri Qüds şəhərində güclü partlayış səslərinin eşidildiyini bildirib. İsrail hərbçilərinin Arxa Cəbhə Komandanlığının verdiyi məlumata görə, ölkənin mərkəzi və cənub bölgələri də daxil olmaqla ümumilikdə 15 rayonda həyəcan siqnalı verilib.\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1131\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #dünya #ABŞ #İsrail #İran #YaxınŞərq",
   "tg_caption": "İsrail və Amerika Birləşmiş Ştatları ən azı daha bir sutka ərzində İrana qarşı hücumları davam etdirməyi planlaşdırır. \"Israel Hayom\" qəzetinin İsrail ordusundakı mənbələrə dayandıraraq yaydığı xəbərə əsasən, tərəflər bu xüsusda razılığa gəliblər və minimum növbəti 24 saat ərzində İrana zərbələr endirməyi sürdürəcəklər. Bildirilib ki, indiki mərhələdə bütün diqqət İranın raket imkanlarının zəiflədilməsinə və hava məkanında üstünlüyün əldə olunmasına yönəlib. Digər tərəfdən, \"AlJazeera\" telekanalının müxbiri Qüds şəhərində güclü partlayış səslərinin eşidildiyini bildirib. İsrail hərbçilərinin Arxa Cəbhə Komandanlığının verdiyi məlumata görə, ölkənin mərkəzi və cənub bölgələri də daxil olmaqla ümumilikdə 15 rayonda həyəcan siqnalı verilib.",
   "custom_source": "",
   "show_source": false,
@@ -17673,7 +17674,11 @@
   "id": "20270102-120442-u-b5e5cb79-p",
   "kind": "post",
   "image": "posts/20270102-120442-u-b5e5cb79-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1131",
+  "published_at": "2027-01-02T08:08:48.021241+00:00",
+  "instagram_id": "18121579528832806",
+  "permalink": "https://www.instagram.com/p/Dhr6cJ2wb5o/"
  },
  {
   "created": "2027-01-02T08:08:07.424853+00:00",
