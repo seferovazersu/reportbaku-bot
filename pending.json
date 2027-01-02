@@ -238,10 +238,8 @@
   "date": "2027-01-02",
   "warn80": false,
   "warn100": false,
-  "count": 1,
-  "by": {
-   "reel": 1
-  },
+  "count": 0,
+  "by": {},
   "limit": 30
  },
  {
@@ -20332,26 +20330,37 @@
   "id": "20270102-200905-u-5d897c48",
   "kind": "news",
   "created": "2027-01-02T16:09:05.164789+00:00",
-  "status": "building",
+  "status": "awaiting_media",
   "custom": true,
   "raw_text": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın Şərqdə sülh prosesini pozub”.\n\n“Üçüncü dəfədir ki, region dialoq və əməkdaşlıq istiqamətində yeni səhifə açmağa çalışdığı bir vaxtda İran İsrail və ABŞ tərəfindən səbəbsiz və əsassız təcavüzə məruz qalır”",
   "media": [
    {
     "file_id": "AgACAgIAAxkBAAInLWs5IOP1Y0vYtjkNvu_8Lf0LIKwFAAJSKWsbxcTJSbUDXTSxEI6yAQADAgADeQADPQQ",
-    "type": "photo"
+    "type": "photo",
+    "file": "incoming/20270102-200905-u-5d897c48/1.jpg"
    }
   ],
-  "category": "CƏMİYYƏT",
-  "headline": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın",
+  "category": "SİYASƏT",
+  "headline": "Abbas Əraqçı:",
   "summary": "",
   "caption_text": "",
   "voiceover": "",
-  "hashtags": [],
-  "highlight": [],
+  "hashtags": [
+   "#AbbasƏraqçı",
+   "#ABŞ",
+   "#İsrail",
+   "#İran",
+   "#YaxınŞərq"
+  ],
+  "highlight": [
+   "Abbas Əraqçı",
+   "ABŞ",
+   "İsrail"
+  ],
   "source_note": "",
   "source_title": "‼️Abbas Əraqçı:\n\n“ABŞ İsraillə birlikdə İrana qarşı yeni hərbi əməliyyata başlayaraq Yaxın Şərqdə sülh prosesini pozub”.",
   "link": "",
-  "sensitive": false,
+  "sensitive": true,
   "manual_text_flow": true,
   "card_sent": true,
   "card_id": 10032,
@@ -20361,7 +20370,7 @@
    10032
   ],
   "manual_card_phase": "format",
-  "manual_card_key": "067aa410d4015fc1a0a3537be2874e38d2322c92bf4775d3b5fe27624bcb6f87",
+  "manual_card_key": "fadcf8a97595db073592261ce6b865035ac3b98e407a3f34ed6aacb0941ac59a",
   "acc_asked": true,
   "account": "rb",
   "dual_accounts": false,
@@ -20369,6 +20378,8 @@
   "hook": "",
   "text_mode": "own",
   "want_post": true,
-  "want_reel": false
+  "want_reel": false,
+  "custom_source": "",
+  "editorial_retry_reason": "quotes"
  }
 ]
