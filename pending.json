@@ -12392,9 +12392,11 @@
    43622293,
    43622294,
    43622295,
-   43622296
+   43622296,
+   43622297,
+   43622298
   ],
-  "created": "2027-01-02T06:15:02.221318+00:00"
+  "created": "2027-01-02T06:15:16.323437+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -16470,7 +16472,7 @@
   "id": "20270102-100920-u-94cde8df",
   "kind": "news",
   "created": "2027-01-02T06:09:20.804057+00:00",
-  "status": "awaiting_media",
+  "status": "building",
   "custom": true,
   "raw_text": "Niyam Salami xanım sənətkarların adın çəkən zaman, Damla adın eşidəndə verdiyi sərt reaksia diqqətdən qaçmayıb",
   "media": [
@@ -16507,6 +16509,9 @@
   "tg_caption": "",
   "hook": "",
   "text_mode": "own",
-  "manual_reel_choice": true
+  "manual_reel_choice": true,
+  "want_post": false,
+  "want_reel": true,
+  "build_mode": null
  }
 ]
