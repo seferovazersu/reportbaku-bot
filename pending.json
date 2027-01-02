@@ -12455,9 +12455,10 @@
    43622358,
    43622359,
    43622360,
-   43622362
+   43622362,
+   43622363
   ],
-  "created": "2027-01-02T07:47:30.261376+00:00"
+  "created": "2027-01-02T07:48:36.508498+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -17350,5 +17351,32 @@
   "published_at": "2027-01-02T07:46:09.516562+00:00",
   "instagram_id": "18087774593727277",
   "permalink": ""
+ },
+ {
+  "id": "20270102-114836-u-f2a7cc78",
+  "kind": "news",
+  "created": "2027-01-02T07:48:36.508369+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "Bu gecə Ukrayna Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib.\n\nZavodda partlayıcı maddələrin hazırlanmasında istifadə olunan ammonium nitrat istehsal edilir.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAImVms4q8nX0lCxMzVmoVvWzvYzXD3iAAI0qgACxcTJSSVIN2bfJGKdPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "Bu gecə Ukrayna Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya za",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "Bu gecə Ukrayna Rusiyanın Tula vilayətinin Novomoskovsk şəhərində yerləşən “Azot” kimya zavoduna hücum edib.\n\nZavodda pa",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
