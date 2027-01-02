@@ -405,7 +405,7 @@
   "id": "meta-quota",
   "kind": "meta",
   "status": "ok",
-  "count": 144,
+  "count": 145,
   "created": "2026-12-28T03:31:13.907230+00:00"
  },
  {
@@ -12573,9 +12573,10 @@
    43622477,
    43622478,
    43622479,
-   43622480
+   43622480,
+   43622481
   ],
-  "created": "2027-01-02T11:06:09.075049+00:00"
+  "created": "2027-01-02T11:06:42.159935+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -19126,7 +19127,7 @@
  },
  {
   "created": "2027-01-02T11:05:48.687620+00:00",
-  "status": "publishing",
+  "status": "published",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.",
@@ -19135,7 +19136,7 @@
   "source_note": "Mənbə: Oxu.az",
   "link": "",
   "sensitive": true,
-  "caption": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib\n\nİranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb. Eyni zamanda nəşr qeyd edib: \"Hələlik bu məlumatın müstəqil şəkildə təsdiqlənməsi və ya hər hansı əlavə detallar barədə xəbər yoxdur\".\n\n📲 Ətraflı və tam xəbər: t.me/reportbaku_news\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət",
+  "caption": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib\n\nİranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb. Eyni zamanda nəşr qeyd edib: \"Hələlik bu məlumatın müstəqil şəkildə təsdiqlənməsi və ya hər hansı əlavə detallar barədə xəbər yoxdur\".\n\n📲 Ətraflı və tam xəbər: https://t.me/reportbaku_news/1144\n\n#ReportBaku #Azərbaycan #Bakı #xəbər #sonxəbər #siyasət",
   "tg_caption": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb. Eyni zamanda nəşr qeyd edib: \"Hələlik bu məlumatın müstəqil şəkildə təsdiqlənməsi və ya hər hansı əlavə detallar barədə xəbər yoxdur\".",
   "custom_source": "Mənbə: Oxu.az",
   "show_source": false,
@@ -19147,11 +19148,15 @@
   "id": "20270102-150414-u-d6fe84dd-p",
   "kind": "post",
   "image": "posts/20270102-150414-u-d6fe84dd-p.jpg",
-  "with_source": false
+  "with_source": false,
+  "tg_link": "https://t.me/reportbaku_news/1144",
+  "published_at": "2027-01-02T11:06:41.286563+00:00",
+  "instagram_id": "18022676504961197",
+  "permalink": "https://www.instagram.com/p/DhsOy70N6wj/"
  },
  {
   "created": "2027-01-02T11:05:48.687620+00:00",
-  "status": "pending",
+  "status": "publishing",
   "category": "SİYASƏT",
   "headline": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib",
   "summary": "İranın xarici işlər naziri Abbas Əraqçı ölkənin ali rəhbəri Müctəba Xameneinin sağ olduğunu bəyan edib. Böyük Britaniyanın \"The Guardian\" nəşrinin məlumatına görə, nazir regional liderlərlə söhbətində Xameneinin sağ qaldığını və ABŞ-nin hücumu zamanı ölmədiyini vurğulayıb.",
@@ -19171,6 +19176,7 @@
   "src_name": "Oxu.az",
   "id": "20270102-150414-u-d6fe84dd-s",
   "kind": "story",
-  "image": "posts/20270102-150414-u-d6fe84dd-s.jpg"
+  "image": "posts/20270102-150414-u-d6fe84dd-s.jpg",
+  "with_source": false
  }
 ]
