@@ -12085,8 +12085,6 @@
   "kind": "meta",
   "status": "ok",
   "ids": [
-   43622022,
-   43622024,
    43622025,
    43622026,
    43622027,
@@ -12584,9 +12582,11 @@
    43622546,
    43622547,
    43622548,
-   43622549
+   43622549,
+   43622550,
+   43622551
   ],
-  "created": "2027-01-02T15:06:51.952600+00:00"
+  "created": "2027-01-02T15:07:53.246579+00:00"
  },
  {
   "id": "20270101-172235-u-05496918",
@@ -20093,5 +20093,32 @@
   "published_at": "2027-01-02T15:06:09.052671+00:00",
   "instagram_id": "18158550427542603",
   "permalink": ""
+ },
+ {
+  "id": "20270102-190753-u-fe1d73e3",
+  "kind": "news",
+  "created": "2027-01-02T15:07:53.246398+00:00",
+  "status": "awaiting_media",
+  "custom": true,
+  "raw_text": "🔥 Xırdalanda yaşayış binasında yanğın: 23 sakin təxliyə edildi\n\nAbşeronun Xırdalan şəhərində 12 mərtəbəli binanın elektrik şaxtasında yanğın baş verib.\n\n🚒 Yanğın qısa müddətdə söndürülüb. 5-i azyaşlı olmaqla 23 sakin təxliyə edilib.\n\n⚠️ Xəsarət alan olmayıb.",
+  "media": [
+   {
+    "file_id": "BAACAgIAAxkBAAInGms5EnZTnxUR0HKyEYMsVU9_F4QKAAK4rgACxcTJSSz5GOTBFwuOPQQ",
+    "type": "video"
+   }
+  ],
+  "category": "CƏMİYYƏT",
+  "headline": "🔥 Xırdalanda yaşayış binasında yanğın: 23 sakin təxliyə edildi\n\nAbşeronun Xırdalan şəhərin",
+  "summary": "",
+  "caption_text": "",
+  "voiceover": "",
+  "hashtags": [],
+  "highlight": [],
+  "source_note": "",
+  "source_title": "🔥 Xırdalanda yaşayış binasında yanğın: 23 sakin təxliyə edildi\n\nAbşeronun Xırdalan şəhərində 12 mərtəbəli binanın elektr",
+  "link": "",
+  "sensitive": false,
+  "manual_text_flow": true,
+  "card_sent": false
  }
 ]
