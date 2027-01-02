@@ -18210,6 +18210,13 @@
   "link": "",
   "sensitive": false,
   "manual_text_flow": true,
-  "card_sent": false
+  "card_sent": true,
+  "card_id": 9869,
+  "manual_card_ids": [
+   9869
+  ],
+  "manual_card_phase": "account",
+  "manual_card_key": "94e94db62fc070c5e3e8a7dcc7f11172bbbb34bfb0d5ac4dd42b24c9b1d4edf6",
+  "acc_asked": true
  }
 ]
